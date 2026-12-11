@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block meta %}
+<meta property="article:published_time" content="{{ iso(s.dt) }}">
+<meta property="article:modified_time" content="{{ iso(s.updated_dt) }}">
+<meta property="article:section" content="{{ s.cat.name }}">
+{% for t in s.tags or [] %}<meta property="article:tag" content="{{ t }}">
+{% endfor %}
+{% endblock %}
+{% block main %}
+<article class="wrap story" style="--c:{{ s.cat.color }}">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/category/' ~ s.category ~ '/') }}">{{ s.cat.name }}</a> <span>/</span> <a href="{{ u('/archive/' ~ s.day[:4] ~ '/' ~ s.day[5:7] ~ '/' ~ s.day[8:] ~ '/') }}">{{ fmt_date(s.dt) }}</a></nav>
+  <header class="story-head">
+    <p class="meta">{{ m.cat_pill(s.cat) }}<time datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt, 'day') }}</time></p>
+    <h1 class="story-title">{{ s.title }}</h1>
+    <p class="story-dek">{{ plain(s.summary_text, 200) if s.summary_text|length > 220 else '' }}</p>
+  </header>
+  {% if s.image %}
+  <figure class="story-figure">
+    <img src="{{ s.image.url }}" alt="{{ s.image.alt or s.title }}" referrerpolicy="no-referrer" decoding="async" data-fallback data-hide-on-error>
+    <figcaption>Image: {{ s.image.credit or s.sources[0].publisher if s.sources else '' }}</figcaption>
+  </figure>
+  {% endif %}
+  <div class="story-grid">
+    <div class="story-body">
+      <section aria-labelledby="what-h">
+        <h2 id="what-h" class="story-h">What happened</h2>
+        <p class="story-summary">{{ s.summary_text }}</p>
+      </section>
+      {% if s.key_points %}
+      <section aria-labelledby="kp-h">
+        <h2 id="kp-h" class="story-h">Key points</h2>
+        <ul class="key-points">{% for k in s.key_points %}<li>{{ k }}</li>{% endfor %}</ul>
+      </section>
+      {% endif %}
+      {% if s.why_it_matters %}
+      <section class="why-box" aria-labelledby="why-h">
+        <h2 id="why-h" class="story-h">Why it matters</h2>
+        <p>{{ s.why_it_matters }}</p>
+      </section>
+      {% endif %}
+      <section aria-labelledby="src-h">
+        <h2 id="src-h" class="story-h">Read the original reporting</h2>
+        <ol class="sources">
+          {% for src in s.sources %}
+          <li><a href="{{ src.url }}" rel="noopener" target="_blank" data-source="{{ src.domain }}"><b>{{ src.publisher }}</b><span>{{ src.title or src.url }}</span></a></li>
+          {% endfor %}
+          {% if s.hn_url %}<li><a href="{{ s.hn_url }}" rel="noopener" target="_blank"><b>Hacker News discussion</b><span>{{ s.signals.hn_points }} points · {{ s.signals.hn_comments }} comments</span></a></li>{% endif %}
+        </ol>
+      </section>
+      {% if s.tags %}<p class="tags">{% for t in s.tags %}<span class="tag">{{ t }}</span>{% endfor %}</p>{% endif %}
+      <p class="small muted note">{% if s.ai %}Summary written with AI from the linked reporting and checked by automated rules.{% else %}Summary taken from the source's own description.{% endif %} Last updated <time datetime="{{ iso(s.updated_dt) }}">{{ fmt_date(s.updated_dt) }}</time>.</p>
+    </div>
+    <aside class="story-aside">
+      {% if related %}
+      <section>
+        <h2 class="side-h">More in {{ s.cat.name }}</h2>
+        <ul class="compact-list">{% for r in related %}{{ m.compact(r) }}{% endfor %}</ul>
+      </section>
+      {% endif %}
+      {% if same_day %}
+      <section>
+        <h2 class="side-h">Same day</h2>
+        <ul class="compact-list">{% for r in same_day %}{{ m.compact(r) }}{% endfor %}</ul>
+      </section>
+      {% endif %}
+      <section class="aside-cta">
+        <p><b>Get every story</b> in your reader.</p>
+        <p><a href="{{ u('/feed.xml') }}">All news RSS</a> · <a href="{{ u('/category/' ~ s.category ~ '/feed.xml') }}">{{ s.cat.short }} RSS</a></p>
+      </section>
+    </aside>
+  </div>
+</article>
+{% endblock %}

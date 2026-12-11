@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="wrap cat-head">
+  <h1 class="page-title">Search</h1>
+  <form class="search-form" role="search" action="{{ u('/search/') }}" method="get">
+    <label class="visually-hidden" for="q">Search AI news</label>
+    <input id="q" name="q" type="search" placeholder="Try “AlphaFold”, “prompt injection”, “Nvidia”…" autocomplete="off" autofocus>
+    <button type="submit" class="btn">Search</button>
+  </form>
+  <p class="small muted" id="search-status" aria-live="polite"></p>
+</section>
+<div class="wrap"><ol class="search-results" id="search-results" data-index="{{ u('/search-index.json') }}" data-base="{{ u('') }}"
+  data-cats='{{ cats | map(attribute="slug") | list | tojson }}'></ol></div>
+{% endblock %}

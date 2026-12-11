@@ -1,0 +1,99 @@
+# News categories. Order = nav order. `keywords` drive the deterministic classifier
+# (pipeline/classify.py); the AI layer may only pick one of these slugs.
+# Keywords are matched case-insensitively on word boundaries; a trailing * is a prefix match.
+- slug: models
+  name: Models & Releases
+  short: Models
+  color: "#5b5bd6"
+  description: New AI models, launches, benchmarks and capability jumps from every major lab.
+  keywords: [gpt-*, chatgpt model, claude opus, claude sonnet, claude haiku, gemini, llama, mistral, deepseek, qwen, grok, model release, new model, releases model, launches model, frontier model, reasoning model, multimodal, benchmark*, sora, veo, imagen, midjourney, image model, video model, open-weight*, parameters, context window, o1, o3, o4]
+- slug: companies
+  name: Company Announcements
+  short: Companies
+  color: "#0d74ce"
+  description: What OpenAI, Anthropic, Google, Microsoft, Meta, Apple, xAI and the rest announced, shipped and changed.
+  keywords: [openai, anthropic, google, deepmind, microsoft, meta, apple, amazon, aws, xai, ibm, salesforce, oracle, announces, announced, partnership, partners with, ceo, executive, layoffs, hires, hiring, earnings, revenue, reorg*, keynote, devday]
+- slug: funding
+  name: Funding & Deals
+  short: Funding
+  color: "#218358"
+  description: Funding rounds, valuations, acquisitions, IPOs and the money moving through AI.
+  keywords: [raises, raised, funding, series a, series b, series c, series d, seed round, valuation, valued at, ipo, acquires, acquired, acquisition, merger, investment, invests, invested, venture, billion deal, stake]
+- slug: research
+  name: Research
+  short: Research
+  color: "#8e4ec6"
+  description: Papers, methods and results from AI research labs and universities.
+  keywords: [paper, arxiv, researchers, research, study, preprint, neurips, icml, iclr, training method, architecture, transformer*, scaling law*, reinforcement learning, distillation, mixture of experts, interpretab*, dataset]
+- slug: math
+  name: Math
+  short: Math
+  color: "#c2298a"
+  description: AI proving theorems, solving olympiad problems, formal verification and new mathematics.
+  keywords: [math, mathematics, mathematician*, theorem*, proof, proofs, lean, lean4, olympiad, imo, putnam, conjecture, erdős, erdos, formal verification, formalized, frontiermath, combinatorics, number theory, geometry problem]
+- slug: biology
+  name: Biology & Medicine
+  short: Biology
+  color: "#2b9a66"
+  description: AI in biology, drug discovery, genomics, medicine and health care.
+  keywords: [biology, biolog*, protein*, alphafold, drug discovery, drug*, genome, genomic*, dna, rna, gene, cell*, medical, medicine, health, healthcare, clinical, cancer, diagnos*, hospital, patients, fda, vaccine, enzyme, antibiot*, virus]
+- slug: science
+  name: Science
+  short: Science
+  color: "#0c8b9c"
+  description: AI accelerating physics, chemistry, materials, climate, weather and space science.
+  keywords: [physics, chemistry, materials, material science, climate, weather, forecast model, fusion, plasma, astronomy, telescope, quantum, scientific discovery, scientists, earthquake, energy research, superconductor]
+- slug: security
+  name: Security
+  short: Security
+  color: "#d13415"
+  description: Cybersecurity and AI — vulnerabilities, defenses, fraud, deepfakes, privacy and data leaks.
+  keywords: [security, cybersecurity, vulnerab*, cve, malware, ransomware, phishing, deepfake*, fraud, scam*, data breach, breach, privacy, leaked, leak, surveillance, spyware, authentication, supply chain attack]
+- slug: hacking
+  name: Hacking & Exploits
+  short: Hacking
+  color: "#e54d2e"
+  description: Jailbreaks, prompt injection, AI-powered attacks, red teaming and exploits found by (and in) AI.
+  keywords: [jailbreak*, prompt injection, exploit*, hacked, hacker*, hacking, red team*, bug bounty, zero-day, 0-day, backdoor*, adversarial, exfiltrat*, pwn*, ctf, capture the flag, poisoning, attack]
+- slug: policy
+  name: Policy & Law
+  short: Policy
+  color: "#a35829"
+  description: Regulation, lawsuits, copyright fights, government action and AI law around the world.
+  keywords: [regulation, regulator*, law, laws, legislation, bill, act, congress, senate, eu ai act, executive order, lawsuit, sued, sues, court, judge, ruling, copyright, ftc, doj, antitrust, ban, banned, government, white house, policy, export control*, parliament]
+- slug: hardware
+  name: Chips & Compute
+  short: Chips
+  color: "#3a5bc7"
+  description: GPUs, custom chips, data centers, power and the compute race behind AI.
+  keywords: [nvidia, gpu*, chip, chips, tpu, data center*, datacenter*, semiconductor*, tsmc, h100, h200, b200, blackwell, rubin, compute, supercomputer, power grid, nuclear power, amd, intel, cerebras, groq, asic]
+- slug: robotics
+  name: Robotics
+  short: Robotics
+  color: "#ad5700"
+  description: Humanoids, self-driving cars, drones and AI in the physical world.
+  keywords: [robot*, humanoid*, self-driving, autonomous vehicle*, autonomous driving, robotaxi*, waymo, optimus, figure ai, drone*, embodied, manipulation]
+- slug: open-source
+  name: Open Source
+  short: Open Source
+  color: "#46a758"
+  description: Open-weight models, open-source tools and the community building in the open.
+  keywords: [open source, open-source, open weights, open-weight, hugging face, huggingface, github, apache 2.0, mit license, llama.cpp, ollama, vllm, local model*, self-host*, weights released]
+- slug: safety
+  name: Safety & Alignment
+  short: Safety
+  color: "#6e56cf"
+  description: Alignment, evaluations, interpretability, model behavior and the debate over AI risk.
+  keywords: [alignment, ai safety, safety, existential, misalign*, scheming, deceptive, deception, sycophan*, evals, evaluation*, catastrophic, superintelligence, agi, risk, interpretability, model welfare]
+- slug: products
+  name: Apps & Agents
+  short: Apps & Agents
+  color: "#1f7ae0"
+  description: AI products people use — assistants, coding agents, browsers, search and new features.
+  keywords: [agent*, agentic, app, apps, assistant, chatbot, chatgpt, copilot, cursor, claude code, codex, coding assistant, feature, browser, search engine, plugin*, integration, launches, rolls out, available now, voice mode]
+- slug: society
+  name: Work & Society
+  short: Society
+  color: "#7c6f64"
+  description: How AI is changing jobs, schools, culture, the arts and everyday life.
+  keywords: [jobs, workers, workforce, employment, unemploy*, education, students, teachers, school*, artists, creative, writers, actors, music, culture, society, kids, children, mental health, companion*, misinformation, election*]

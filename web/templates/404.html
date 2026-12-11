@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block main %}
+<section class="wrap cat-head">
+  <h1 class="page-title">That page isn't here</h1>
+  <p class="page-dek">It may have moved. Try <a href="{{ u('/search/') }}">search</a>, the <a href="{{ u('/archive/') }}">archive</a>, or one of the newest stories:</p>
+</section>
+<div class="wrap"><div class="stream">{% for s in recent %}{{ m.row(s) }}{% endfor %}</div></div>
+{% endblock %}

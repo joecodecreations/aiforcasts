@@ -1,0 +1,50 @@
+{% macro thumb(s, size='card', eager=False) -%}
+<a class="thumb thumb-{{ size }}" href="{{ u(s.url) }}" style="--c:{{ s.cat.color }}" tabindex="-1" aria-hidden="true">
+  {% if s.image %}<img src="{{ s.image.url }}" alt="" {% if not eager %}loading="lazy" {% endif %}decoding="async" referrerpolicy="no-referrer" data-fallback>{% endif %}
+  <span class="thumb-fallback"><span>{{ s.cat.short }}</span></span>
+</a>
+{%- endmacro %}
+
+{% macro cat_pill(c) -%}
+<a class="cat" href="{{ u('/category/' ~ c.slug ~ '/') }}" style="--c:{{ c.color }}">{{ c.short }}</a>
+{%- endmacro %}
+
+{% macro meta(s) -%}
+<p class="meta">{{ cat_pill(s.cat) }}<time datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt) }}</time>{% if s.sources %}<span class="dot">·</span><span>{{ s.sources[0].publisher }}{% if s.sources|length > 1 %} +{{ s.sources|length - 1 }}{% endif %}</span>{% endif %}</p>
+{%- endmacro %}
+
+{% macro card(s, show_img=True) -%}
+<article class="card">
+  {% if show_img %}{{ thumb(s) }}{% endif %}
+  <div class="card-body">
+    {{ meta(s) }}
+    <h3 class="card-title"><a href="{{ u(s.url) }}">{{ s.title }}</a></h3>
+    <p class="card-teaser">{{ s.teaser }}</p>
+  </div>
+</article>
+{%- endmacro %}
+
+{% macro row(s) -%}
+<article class="row">
+  <div class="row-body">
+    {{ meta(s) }}
+    <h3 class="row-title"><a href="{{ u(s.url) }}">{{ s.title }}</a></h3>
+    <p class="row-teaser">{{ s.teaser }}</p>
+  </div>
+  {{ thumb(s, 'row') }}
+</article>
+{%- endmacro %}
+
+{% macro compact(s) -%}
+<li class="compact"><a href="{{ u(s.url) }}">{{ s.title }}</a> <time class="muted small" datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt, 'short') }}</time></li>
+{%- endmacro %}
+
+{% macro pager(base, page, pages) -%}
+{% if pages > 1 %}
+<nav class="pager" aria-label="Pages">
+  {% if page > 1 %}<a rel="prev" href="{{ u(base if page == 2 else base ~ 'page/' ~ (page - 1) ~ '/') }}">← Newer</a>{% else %}<span></span>{% endif %}
+  <span class="muted">Page {{ page }} of {{ pages }}</span>
+  {% if page < pages %}<a rel="next" href="{{ u(base ~ 'page/' ~ (page + 1) ~ '/') }}">Older →</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endif %}
+{%- endmacro %}

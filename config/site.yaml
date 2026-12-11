@@ -1,0 +1,17 @@
+# Site-wide settings. Everything the build needs to know about the brand lives here.
+name: AIForcasts
+tagline: AI news, sorted by field, summarized daily — plus forecasts on where it is going.
+description: >-
+  AIForcasts tracks artificial intelligence news across math, biology, security,
+  hacking, models, chips, policy and company announcements. Every story is summarized
+  in plain English with links to the original reporting, updated three times a day.
+url: https://aiforcasts.com
+language: en-US
+locale: en_US
+# Google Analytics 4 measurement ID (G-XXXXXXX). Empty = no analytics tag.
+ga_measurement_id: ""
+twitter: ""
+publisher_logo: /static/img/logo-512.png
+og_default: /static/img/og-default.png
+stories_per_page: 30
+home_top_count: 8

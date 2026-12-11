@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block main %}
+<section class="wrap hero-intro">
+  <h1 class="visually-hidden">{{ site.name }}: AI news by field, summarized daily</h1>
+  {% if day_digest %}
+  <div class="briefing">
+    <p class="kicker">Today's briefing · <a href="{{ u('/archive/' ~ latest_day[:4] ~ '/' ~ latest_day[5:7] ~ '/' ~ latest_day[8:] ~ '/') }}">{{ fmt_date(latest_dt) }}</a></p>
+    <p class="briefing-title">{{ day_digest.title }}</p>
+    <p class="briefing-intro">{{ day_digest.intro }}</p>
+  </div>
+  {% endif %}
+</section>
+
+{% if top %}
+<section class="wrap top" aria-labelledby="top-h">
+  <h2 id="top-h" class="section-h">Top stories</h2>
+  <div class="top-grid">
+    {% set lead = top[0] %}
+    <article class="lead">
+      {{ m.thumb(lead, 'lead', eager=True) }}
+      <div class="lead-body">
+        {{ m.meta(lead) }}
+        <h3 class="lead-title"><a href="{{ u(lead.url) }}">{{ lead.title }}</a></h3>
+        <p class="lead-teaser">{{ plain(lead.summary_text, 320) }}</p>
+        {% if lead.why_it_matters %}<p class="why"><b>Why it matters</b> {{ lead.why_it_matters }}</p>{% endif %}
+      </div>
+    </article>
+    <div class="top-side">
+      {% for s in top[1:4] %}{{ m.row(s) }}{% endfor %}
+    </div>
+  </div>
+  <div class="grid-4">
+    {% for s in top[4:] %}{{ m.card(s) }}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="forecast-band">
+  <div class="wrap forecast-inner">
+    <div>
+      <p class="kicker kicker-light">Forecasts</p>
+      <h2 class="forecast-h">Where is AI going next?</h2>
+      <p class="forecast-copy">Dated, specific predictions about AI, scored when they come due.</p>
+      <a class="btn" href="{{ u('/predictions/') }}">Read the predictions</a>
+    </div>
+    <ul class="forecast-list">
+      {% for p in predictions %}
+      <li><a href="{{ u(p.url) }}"><span class="fc-horizon">{{ p.horizon or fmt_date(p.dt) }}</span>{{ p.title }}</a></li>
+      {% else %}
+      <li class="fc-empty">The first forecasts are being written. Subscribe to the <a href="{{ u('/predictions/feed.xml') }}">predictions feed</a> to get them first.</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<div class="wrap two-col">
+  <section aria-labelledby="latest-h">
+    <h2 id="latest-h" class="section-h">Latest</h2>
+    <div class="stream">
+      {% for s in latest %}{{ m.row(s) }}{% endfor %}
+    </div>
+    <p><a class="more" href="{{ u('/archive/') }}">Browse the full archive →</a></p>
+  </section>
+  <aside class="sidebar" aria-label="By field">
+    {% for c, items in cat_rows %}
+    <section class="side-cat" style="--c:{{ c.color }}">
+      <h2 class="side-h"><a href="{{ u('/category/' ~ c.slug ~ '/') }}">{{ c.name }}</a></h2>
+      <ul class="compact-list">{% for s in items[:3] %}{{ m.compact(s) }}{% endfor %}</ul>
+    </section>
+    {% endfor %}
+  </aside>
+</div>
+
+{% if months %}
+<section class="wrap months" aria-labelledby="months-h">
+  <h2 id="months-h" class="section-h">A year of AI, month by month</h2>
+  <ul class="month-grid">
+    {% for mo in months %}
+    <li><a href="{{ u('/archive/' ~ mo[:4] ~ '/' ~ mo[5:] ~ '/') }}"><b>{{ fmt_date(by_month[mo][0].dt, 'month') }}</b><span class="muted">{{ by_month[mo]|length }} stories</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endblock %}

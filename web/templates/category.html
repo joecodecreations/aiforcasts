@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block main %}
+<section class="wrap cat-head" style="--c:{{ c.color }}">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <span>{{ c.name }}</span></nav>
+  <h1 class="page-title"><span class="swatch"></span>{{ c.name }}</h1>
+  <p class="page-dek">{{ c.description }}</p>
+  <p class="small muted">{{ cat_counts[c.slug] }} stories · <a href="{{ u('/category/' ~ c.slug ~ '/feed.xml') }}">RSS feed</a></p>
+</section>
+<div class="wrap">
+  {% if items %}
+    {% if page == 1 %}
+    <div class="grid-3 cat-top">{% for s in items[:3] %}{{ m.card(s) }}{% endfor %}</div>
+    <div class="stream">{% for s in items[3:] %}{{ m.row(s) }}{% endfor %}</div>
+    {% else %}
+    <div class="stream">{% for s in items %}{{ m.row(s) }}{% endfor %}</div>
+    {% endif %}
+    {{ m.pager('/category/' ~ c.slug ~ '/', page, pages) }}
+  {% else %}
+    <p class="empty">No {{ c.name|lower }} stories yet. New stories are added three times a day.</p>
+  {% endif %}
+  {% if faq %}
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h" class="section-h">Questions</h2>
+    {% for f in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

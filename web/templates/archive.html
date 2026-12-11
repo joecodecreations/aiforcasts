@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="wrap cat-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <span>Archive</span></nav>
+  <h1 class="page-title">AI news archive</h1>
+  <p class="page-dek">Every story on {{ site.name }}, month by month. Each month has a recap, its biggest stories and a day-by-day list.</p>
+</section>
+<div class="wrap">
+  <ul class="archive-list">
+    {% for mo in months %}
+    {% set items = by_month[mo] %}
+    {% set d = month_digests.get(mo) %}
+    <li class="archive-item">
+      <a class="archive-month" href="{{ u('/archive/' ~ mo[:4] ~ '/' ~ mo[5:] ~ '/') }}">{{ fmt_date(items[0].dt, 'month') }}</a>
+      <span class="muted small">{{ items|length }} stories</span>
+      {% if d and d.intro %}<p class="archive-intro">{{ plain(d.intro, 260) }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block main %}
+<section class="wrap cat-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/archive/') }}">Archive</a> <span>/</span> <a href="{{ u('/archive/' ~ day[:4] ~ '/' ~ day[5:7] ~ '/') }}">{{ fmt_date(ddt, 'month') }}</a> <span>/</span> <span>{{ fmt_date(ddt) }}</span></nav>
+  <p class="kicker">Daily briefing · {{ fmt_date(ddt, 'day') }}</p>
+  <h1 class="page-title">{{ digest.title if digest and digest.title else 'AI news on ' ~ fmt_date(ddt, 'day') }}</h1>
+  {% if digest and digest.intro %}<p class="page-dek">{{ digest.intro }}</p>{% endif %}
+  <nav class="daynav">
+    {% if prev_day %}<a href="{{ u('/archive/' ~ prev_day[:4] ~ '/' ~ prev_day[5:7] ~ '/' ~ prev_day[8:] ~ '/') }}">← {{ prev_day }}</a>{% else %}<span></span>{% endif %}
+    <span class="muted small">{{ items|length }} stories</span>
+    {% if next_day %}<a href="{{ u('/archive/' ~ next_day[:4] ~ '/' ~ next_day[5:7] ~ '/' ~ next_day[8:] ~ '/') }}">{{ next_day }} →</a>{% else %}<span></span>{% endif %}
+  </nav>
+</section>
+<div class="wrap">
+  {% for c, group in grouped %}
+  <section class="day-group" style="--c:{{ c.color }}" aria-labelledby="g-{{ c.slug }}">
+    <h2 id="g-{{ c.slug }}" class="section-h section-h-cat"><a href="{{ u('/category/' ~ c.slug ~ '/') }}">{{ c.name }}</a></h2>
+    <div class="stream">{% for s in group %}{{ m.row(s) }}{% endfor %}</div>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

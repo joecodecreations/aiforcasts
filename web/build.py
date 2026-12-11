@@ -1,0 +1,657 @@
+#!/usr/bin/env python3
+"""Build the static AIForcasts site into _site/.
+
+    python web/build.py              # production build for https://aiforcasts.com
+    BASE_PATH=/aiforcasts python web/build.py   # e.g. for a github.io project URL
+
+Deterministic: the same data/ + content/ + config/ always produce the same files
+(the only clock read is BUILD_TIME, used for the "updated" stamp and feeds).
+"""
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import math
+import os
+import re
+import shutil
+import sys
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
+
+import markdown as md
+import yaml
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from pipeline.common import (  # noqa: E402
+    CONTENT, DATA, categories, domain_of, load_stories, parse_iso, site_config, story_url,
+)
+
+OUT = ROOT / "_site"
+WEB = ROOT / "web"
+BASE_PATH = os.environ.get("BASE_PATH", "").rstrip("/")
+BUILD_TIME = datetime.now(timezone.utc).replace(microsecond=0)
+if os.environ.get("BUILD_TIME"):
+    BUILD_TIME = parse_iso(os.environ["BUILD_TIME"])
+
+SITE = site_config()
+SITE_URL = SITE["url"].rstrip("/") + BASE_PATH
+CATS = categories()
+CAT = {c["slug"]: c for c in CATS}
+PER_PAGE = int(SITE.get("stories_per_page", 30))
+
+
+# --------------------------------------------------------------------------- helpers
+
+def u(path: str) -> str:
+    """Site-relative URL with base path."""
+    if path.startswith("http"):
+        return path
+    return f"{BASE_PATH}{path}"
+
+
+def abs_url(path: str) -> str:
+    if path.startswith("http"):
+        return path
+    return f"{SITE_URL}{path}"
+
+
+def fmt_date(dt: datetime, style: str = "long") -> str:
+    if style == "short":
+        return dt.strftime("%b %-d")
+    if style == "day":
+        return dt.strftime("%A, %B %-d, %Y")
+    if style == "month":
+        return dt.strftime("%B %Y")
+    return dt.strftime("%b %-d, %Y")
+
+
+def iso(dt: datetime) -> str:
+    return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def plain(text: str | None, limit: int | None = None) -> str:
+    text = re.sub(r"\s+", " ", (text or "")).strip()
+    if limit and len(text) > limit:
+        cut = text[:limit].rsplit(" ", 1)[0].rstrip(",;:-–—")
+        text = cut + "…"
+    return text
+
+
+def asset_hash(path: Path) -> str:
+    return hashlib.sha1(path.read_bytes()).hexdigest()[:10]
+
+
+def write(rel: str, content: str | bytes) -> None:
+    path = OUT / rel.lstrip("/")
+    if rel.endswith("/"):
+        path = path / "index.html"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if isinstance(content, bytes):
+        path.write_bytes(content)
+    else:
+        path.write_text(content, encoding="utf-8")
+
+
+def front_matter(text: str) -> tuple[dict, str]:
+    if text.startswith("---"):
+        _, fm, body = text.split("---", 2)
+        return yaml.safe_load(fm) or {}, body.lstrip("\n")
+    return {}, text
+
+
+def render_md(text: str) -> str:
+    return md.markdown(text, extensions=["extra", "sane_lists", "smarty", "toc"])
+
+
+# --------------------------------------------------------------------------- data
+
+def prepare_stories() -> list[dict]:
+    stories = []
+    for s in load_stories():
+        if s.get("category") not in CAT:
+            s["category"] = "companies"
+        dt = parse_iso(s["date"])
+        desc = (s.get("signals") or {}).get("description") or ""
+        summary = s.get("summary") or plain(desc, 420) or ""
+        sources = []
+        for src in s.get("sources") or []:
+            if not src.get("url"):
+                continue
+            sources.append({
+                **src,
+                "domain": domain_of(src["url"]),
+                "publisher": src.get("publisher") or domain_of(src["url"]),
+            })
+        img = s.get("image") or None
+        if img and not str(img.get("url", "")).startswith("https://"):
+            img = None
+        hn = (s.get("signals") or {}).get("hn_id")
+        s.update({
+            "dt": dt,
+            "day": dt.strftime("%Y-%m-%d"),
+            "url": story_url(s),
+            "cat": CAT[s["category"]],
+            "summary_text": summary,
+            "teaser": plain(summary, 190),
+            "sources": sources,
+            "image": img,
+            "hn_url": f"https://news.ycombinator.com/item?id={hn}" if hn else None,
+            "importance": int(s.get("importance") or 0),
+            "updated_dt": parse_iso(s["updated"]) if s.get("updated") else dt,
+        })
+        stories.append(s)
+    stories.sort(key=lambda s: (s["dt"], s["importance"], s["id"]), reverse=True)
+    return stories
+
+
+def load_predictions() -> list[dict]:
+    posts = []
+    for p in sorted((CONTENT / "predictions").glob("*.md")):
+        if p.name.startswith("_"):
+            continue
+        fm, body = front_matter(p.read_text(encoding="utf-8"))
+        if fm.get("draft"):
+            continue
+        dt = fm.get("date")
+        dt = parse_iso(dt) if isinstance(dt, str) else datetime.combine(dt, datetime.min.time(), timezone.utc)
+        stem_slug = p.stem[11:] if re.match(r"^\d{4}-\d{2}-\d{2}-", p.stem) else p.stem
+        slug = fm.get("slug") or stem_slug
+        upd = fm.get("updated")
+        upd = (parse_iso(upd) if isinstance(upd, str) else datetime.combine(upd, datetime.min.time(), timezone.utc)) if upd else dt
+        posts.append({
+            **fm,
+            "slug": slug,
+            "dt": dt,
+            "updated_dt": upd,
+            "url": f"/predictions/{slug}/",
+            "html": render_md(body),
+            "teaser": plain(fm.get("summary") or re.sub(r"<[^>]+>", " ", render_md(body)), 200),
+        })
+    posts.sort(key=lambda p: p["dt"], reverse=True)
+    return posts
+
+
+def load_pages() -> list[dict]:
+    pages = []
+    for p in sorted((CONTENT / "pages").glob("*.md")):
+        fm, body = front_matter(p.read_text(encoding="utf-8"))
+        pages.append({**fm, "slug": p.stem, "url": f"/{p.stem}/", "html": render_md(body)})
+    return pages
+
+
+def load_digests() -> tuple[dict, dict]:
+    days, months = {}, {}
+    for p in (DATA / "digests" / "days").glob("*.json"):
+        days[p.stem] = json.loads(p.read_text(encoding="utf-8"))
+    for p in (DATA / "digests" / "months").glob("*.json"):
+        months[p.stem] = json.loads(p.read_text(encoding="utf-8"))
+    return days, months
+
+
+# --------------------------------------------------------------------------- JSON-LD
+
+def org_ld() -> dict:
+    return {
+        "@type": "Organization",
+        "@id": f"{SITE_URL}/#org",
+        "name": SITE["name"],
+        "url": SITE_URL + "/",
+        "logo": {"@type": "ImageObject", "url": abs_url(u(SITE["publisher_logo"])), "width": 512, "height": 512},
+    }
+
+
+def breadcrumbs_ld(items: list[tuple[str, str]]) -> dict:
+    return {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": name, "item": abs_url(u(path))}
+            for i, (name, path) in enumerate(items)
+        ],
+    }
+
+
+def ld(*nodes: dict) -> str:
+    data = {"@context": "https://schema.org", "@graph": list(nodes)}
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
+# --------------------------------------------------------------------------- feeds
+
+def rss(title: str, path: str, link: str, description: str, items: list[dict]) -> str:
+    out = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
+        'xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">',
+        "<channel>",
+        f"<title>{xml_escape(title)}</title>",
+        f"<link>{xml_escape(abs_url(u(link)))}</link>",
+        f'<atom:link href="{xml_escape(abs_url(u(path)))}" rel="self" type="application/rss+xml"/>',
+        f"<description>{xml_escape(description)}</description>",
+        f"<language>{SITE.get('language', 'en-US')}</language>",
+        f"<lastBuildDate>{format_datetime(BUILD_TIME)}</lastBuildDate>",
+        "<ttl>240</ttl>",
+        f"<image><url>{xml_escape(abs_url(u(SITE['publisher_logo'])))}</url><title>{xml_escape(title)}</title>"
+        f"<link>{xml_escape(abs_url(u(link)))}</link></image>",
+    ]
+    for it in items:
+        out.append("<item>")
+        out.append(f"<title>{xml_escape(it['title'])}</title>")
+        out.append(f"<link>{xml_escape(abs_url(u(it['url'])))}</link>")
+        out.append(f'<guid isPermaLink="true">{xml_escape(abs_url(u(it["url"])))}</guid>')
+        out.append(f"<pubDate>{format_datetime(it['dt'])}</pubDate>")
+        if it.get("category_name"):
+            out.append(f"<category>{xml_escape(it['category_name'])}</category>")
+        out.append(f"<dc:creator>{xml_escape(SITE['name'])}</dc:creator>")
+        out.append(f"<description>{xml_escape(it['description_html'])}</description>")
+        if it.get("image"):
+            out.append(f'<media:content url="{xml_escape(it["image"])}" medium="image"/>')
+        out.append("</item>")
+    out += ["</channel>", "</rss>"]
+    return "\n".join(out) + "\n"
+
+
+def story_feed_item(s: dict) -> dict:
+    parts = [f"<p>{html.escape(s['summary_text'])}</p>"]
+    if s.get("key_points"):
+        parts.append("<ul>" + "".join(f"<li>{html.escape(k)}</li>" for k in s["key_points"]) + "</ul>")
+    if s.get("why_it_matters"):
+        parts.append(f"<p><strong>Why it matters:</strong> {html.escape(s['why_it_matters'])}</p>")
+    if s["sources"]:
+        links = ", ".join(
+            f'<a href="{html.escape(src["url"])}">{html.escape(src["publisher"])}</a>' for src in s["sources"]
+        )
+        parts.append(f"<p>Sources: {links}</p>")
+    return {
+        "title": s["title"], "url": s["url"], "dt": s["dt"], "category_name": s["cat"]["name"],
+        "description_html": "".join(parts), "image": (s["image"] or {}).get("url"),
+    }
+
+
+def json_feed(title: str, path: str, link: str, items: list[dict]) -> str:
+    feed = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": title,
+        "home_page_url": abs_url(u(link)),
+        "feed_url": abs_url(u(path)),
+        "description": SITE["description"],
+        "icon": abs_url(u(SITE["publisher_logo"])),
+        "language": SITE.get("language", "en-US"),
+        "items": [
+            {
+                "id": abs_url(u(s["url"])),
+                "url": abs_url(u(s["url"])),
+                "title": s["title"],
+                "summary": s["teaser"],
+                "content_text": s["summary_text"] + (f"\n\nWhy it matters: {s['why_it_matters']}" if s.get("why_it_matters") else ""),
+                "date_published": iso(s["dt"]),
+                "date_modified": iso(s["updated_dt"]),
+                "tags": [s["cat"]["name"]] + list(s.get("tags") or []),
+                **({"image": s["image"]["url"]} if s.get("image") else {}),
+                "external_url": s["sources"][0]["url"] if s["sources"] else None,
+            }
+            for s in items
+        ],
+    }
+    return json.dumps(feed, ensure_ascii=False, indent=1) + "\n"
+
+
+# --------------------------------------------------------------------------- build
+
+def main() -> None:
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir(parents=True)
+
+    stories = prepare_stories()
+    predictions = load_predictions()
+    pages = load_pages()
+    day_digests, month_digests = load_digests()
+
+    # Static assets with content hashes for cache busting.
+    shutil.copytree(WEB / "static", OUT / "static")
+    css_v = asset_hash(WEB / "static/css/site.css")
+    js_v = asset_hash(WEB / "static/js/site.js")
+
+    env = Environment(
+        loader=FileSystemLoader(WEB / "templates"),
+        autoescape=select_autoescape(["html"]),
+        trim_blocks=True,
+        lstrip_blocks=True,
+    )
+    by_cat: dict[str, list[dict]] = defaultdict(list)
+    by_day: dict[str, list[dict]] = defaultdict(list)
+    by_month: dict[str, list[dict]] = defaultdict(list)
+    for s in stories:
+        by_cat[s["category"]].append(s)
+        by_day[s["day"]].append(s)
+        by_month[s["day"][:7]].append(s)
+
+    latest_dt = stories[0]["dt"] if stories else BUILD_TIME
+    cat_counts = {c["slug"]: len(by_cat[c["slug"]]) for c in CATS}
+    nav_cats = CATS
+
+    env.globals.update(
+        site=SITE, u=u, abs_url=abs_url, fmt_date=fmt_date, iso=iso, plain=plain,
+        cats=nav_cats, cat_counts=cat_counts, css_v=css_v, js_v=js_v,
+        build_time=BUILD_TIME, latest_dt=latest_dt, year=BUILD_TIME.year,
+        total_stories=len(stories), has_predictions=bool(predictions),
+    )
+
+    def render(tpl: str, out_path: str, **ctx) -> None:
+        ctx.setdefault("canonical", abs_url(u(out_path)))
+        write(out_path, env.get_template(tpl).render(path=out_path, **ctx))
+
+    # ---- story pages
+    for s in stories:
+        same_cat = [x for x in by_cat[s["category"]] if x["id"] != s["id"]]
+        # nearest in time within the category
+        related = sorted(same_cat, key=lambda x: abs((x["dt"] - s["dt"]).total_seconds()))[:4]
+        same_day = [x for x in by_day[s["day"]] if x["id"] != s["id"]][:6]
+        desc = plain(s["summary_text"], 158)
+        article = {
+            "@type": "NewsArticle",
+            "@id": abs_url(u(s["url"])) + "#article",
+            "headline": s["title"][:110],
+            "description": desc,
+            "datePublished": iso(s["dt"]),
+            "dateModified": iso(s["updated_dt"]),
+            "articleSection": s["cat"]["name"],
+            "keywords": ", ".join([s["cat"]["name"]] + list(s.get("tags") or [])),
+            "mainEntityOfPage": abs_url(u(s["url"])),
+            "author": {"@id": f"{SITE_URL}/#org"},
+            "publisher": {"@id": f"{SITE_URL}/#org"},
+            "isAccessibleForFree": True,
+            "citation": [src["url"] for src in s["sources"]],
+            "isBasedOn": s["sources"][0]["url"] if s["sources"] else None,
+        }
+        if s["image"]:
+            article["image"] = [s["image"]["url"]]
+        else:
+            article["image"] = [abs_url(u(f"/static/img/og-{s['category']}.png"))]
+        crumbs = breadcrumbs_ld([("Home", "/"), (s["cat"]["name"], f"/category/{s['category']}/"), (s["title"], s["url"])])
+        render(
+            "story.html", s["url"], s=s, related=related, same_day=same_day,
+            title=s["title"], description=desc,
+            og_image=(s["image"] or {}).get("url") or abs_url(u(f"/static/img/og-{s['category']}.png")),
+            og_type="article", jsonld=ld(org_ld(), article, crumbs),
+        )
+
+    # ---- category pages (paginated)
+    for c in CATS:
+        items = by_cat[c["slug"]]
+        pages_n = max(1, math.ceil(len(items) / PER_PAGE))
+        for n in range(1, pages_n + 1):
+            chunk = items[(n - 1) * PER_PAGE: n * PER_PAGE]
+            path = f"/category/{c['slug']}/" if n == 1 else f"/category/{c['slug']}/page/{n}/"
+            latest3 = items[:3]
+            faq = []
+            if latest3:
+                faq.append({
+                    "q": f"What is the latest AI news in {c['name'].lower()}?",
+                    "a": " ".join(f"{fmt_date(x['dt'])}: {x['title']}." for x in latest3),
+                })
+            faq.append({
+                "q": f"How often is the {c['name']} page updated?",
+                "a": f"{SITE['name']} checks its sources three times a day and adds new {c['name'].lower()} stories as they are published. Each story links to the original reporting.",
+            })
+            nodes = [
+                org_ld(),
+                {
+                    "@type": "CollectionPage", "@id": abs_url(u(path)), "name": f"{c['name']} — AI news",
+                    "description": c["description"], "isPartOf": {"@id": f"{SITE_URL}/#website"},
+                    "mainEntity": {
+                        "@type": "ItemList",
+                        "itemListElement": [
+                            {"@type": "ListItem", "position": i + 1, "url": abs_url(u(x["url"])), "name": x["title"]}
+                            for i, x in enumerate(chunk[:20])
+                        ],
+                    },
+                },
+                breadcrumbs_ld([("Home", "/"), (c["name"], f"/category/{c['slug']}/")]),
+            ]
+            if n == 1:
+                nodes.append({
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
+                        for f in faq
+                    ],
+                })
+            render(
+                "category.html", path, c=c, items=chunk, page=n, pages=pages_n, faq=faq if n == 1 else [],
+                title=f"{c['name']} — AI news" + (f" (page {n})" if n > 1 else ""),
+                description=c["description"], og_image=abs_url(u(f"/static/img/og-{c['slug']}.png")),
+                jsonld=ld(*nodes), feed_path=f"/category/{c['slug']}/feed.xml",
+                noindex=False,
+            )
+        feed_items = [story_feed_item(x) for x in items[:50]]
+        write(f"/category/{c['slug']}/feed.xml", rss(
+            f"{SITE['name']} — {c['name']}", f"/category/{c['slug']}/feed.xml", f"/category/{c['slug']}/",
+            c["description"], feed_items))
+
+    # ---- archive: days and months
+    months_sorted = sorted(by_month, reverse=True)
+    for m in months_sorted:
+        mdt = datetime.strptime(m, "%Y-%m").replace(tzinfo=timezone.utc)
+        items = by_month[m]
+        days_in = sorted({x["day"] for x in items}, reverse=True)
+        top = sorted(items, key=lambda x: (x["importance"], x["dt"]), reverse=True)[:10]
+        digest = month_digests.get(m)
+        cat_mix = sorted(((CAT[k], len([x for x in items if x["category"] == k])) for k in CAT), key=lambda t: -t[1])
+        path = f"/archive/{m[:4]}/{m[5:]}/"
+        render(
+            "month.html", path, month=m, mdt=mdt, items=items, days=days_in, by_day=by_day, top=top,
+            digest=digest, cat_mix=[cm for cm in cat_mix if cm[1]],
+            title=f"AI news in {fmt_date(mdt, 'month')}", description=(
+                plain(digest.get("intro"), 158) if digest else
+                f"Every AI story from {fmt_date(mdt, 'month')}, by field: {len(items)} stories summarized with links to the original reporting."),
+            og_image=abs_url(u("/static/img/og-default.png")),
+            jsonld=ld(org_ld(), breadcrumbs_ld([("Home", "/"), ("Archive", "/archive/"), (fmt_date(mdt, "month"), path)])),
+        )
+    for d, items in by_day.items():
+        ddt = datetime.strptime(d, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        digest = day_digests.get(d)
+        ranked = sorted(items, key=lambda x: (x["importance"], x["dt"]), reverse=True)
+        grouped = [(c, [x for x in ranked if x["category"] == c["slug"]]) for c in CATS]
+        path = f"/archive/{d[:4]}/{d[5:7]}/{d[8:]}/"
+        all_days = sorted(by_day)
+        i = all_days.index(d)
+        render(
+            "day.html", path, day=d, ddt=ddt, items=ranked, grouped=[g for g in grouped if g[1]], digest=digest,
+            prev_day=all_days[i - 1] if i > 0 else None, next_day=all_days[i + 1] if i + 1 < len(all_days) else None,
+            title=(digest or {}).get("title") or f"AI news on {fmt_date(ddt, 'day')}",
+            description=plain((digest or {}).get("intro"), 158) or
+            f"{len(items)} AI stories from {fmt_date(ddt, 'day')}: " + "; ".join(x["title"] for x in ranked[:3]),
+            og_image=abs_url(u("/static/img/og-default.png")),
+            jsonld=ld(org_ld(), breadcrumbs_ld([("Home", "/"), ("Archive", "/archive/"),
+                                                (fmt_date(ddt, "month"), f"/archive/{d[:4]}/{d[5:7]}/"), (fmt_date(ddt), path)])),
+        )
+    render(
+        "archive.html", "/archive/", months=months_sorted, by_month=by_month, month_digests=month_digests,
+        title="AI news archive", description="Every AI story on AIForcasts, month by month.",
+        og_image=abs_url(u("/static/img/og-default.png")), jsonld=ld(org_ld()),
+    )
+
+    # ---- predictions
+    for p in predictions:
+        posting = {
+            "@type": "BlogPosting", "headline": p["title"], "datePublished": iso(p["dt"]),
+            "dateModified": iso(p["updated_dt"]), "description": p["teaser"],
+            "mainEntityOfPage": abs_url(u(p["url"])),
+            "author": {"@type": "Person", "name": p.get("author", "Joey Sanchez")},
+            "publisher": {"@id": f"{SITE_URL}/#org"},
+            "image": [abs_url(u(p.get("image") or "/static/img/og-predictions.png"))],
+        }
+        render(
+            "prediction.html", p["url"], p=p, others=[x for x in predictions if x["slug"] != p["slug"]][:4],
+            title=p["title"], description=p["teaser"], og_type="article",
+            og_image=abs_url(u(p.get("image") or "/static/img/og-predictions.png")),
+            jsonld=ld(org_ld(), posting, breadcrumbs_ld([("Home", "/"), ("Predictions", "/predictions/"), (p["title"], p["url"])])),
+        )
+    render(
+        "predictions.html", "/predictions/", posts=predictions,
+        title="AI predictions & forecasts",
+        description="Forecasts on where artificial intelligence is heading: dated, specific and scored when they come due.",
+        og_image=abs_url(u("/static/img/og-predictions.png")),
+        jsonld=ld(org_ld(), {"@type": "Blog", "name": f"{SITE['name']} Predictions", "url": abs_url(u("/predictions/"))}),
+        feed_path="/predictions/feed.xml",
+    )
+    write("/predictions/feed.xml", rss(
+        f"{SITE['name']} — Predictions", "/predictions/feed.xml", "/predictions/",
+        "Forecasts on where AI is heading.",
+        [{"title": p["title"], "url": p["url"], "dt": p["dt"], "category_name": "Predictions",
+          "description_html": p["html"], "image": None} for p in predictions[:30]]))
+
+    # ---- static pages
+    for pg in pages:
+        render("page.html", pg["url"], pg=pg, title=pg.get("title", pg["slug"].title()),
+               description=pg.get("description", SITE["description"]),
+               og_image=abs_url(u("/static/img/og-default.png")), jsonld=ld(org_ld()))
+
+    # ---- home
+    window = [s for s in stories if s["dt"] >= latest_dt - timedelta(hours=36)]
+    if len(window) < 8:
+        window = [s for s in stories if s["dt"] >= latest_dt - timedelta(hours=96)]
+    top = sorted(window, key=lambda x: (x["importance"], x["dt"]), reverse=True)[: int(SITE.get("home_top_count", 8))]
+    top_ids = {x["id"] for x in top}
+    latest = [s for s in stories if s["id"] not in top_ids][:24]
+    cat_rows = [(c, by_cat[c["slug"]][:4]) for c in CATS if by_cat[c["slug"]]]
+    latest_day = stories[0]["day"] if stories else None
+    website = {
+        "@type": "WebSite", "@id": f"{SITE_URL}/#website", "name": SITE["name"], "url": SITE_URL + "/",
+        "description": SITE["description"], "publisher": {"@id": f"{SITE_URL}/#org"},
+        "inLanguage": SITE.get("language", "en-US"),
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": {"@type": "EntryPoint", "urlTemplate": abs_url(u("/search/")) + "?q={search_term_string}"},
+            "query-input": "required name=search_term_string",
+        },
+    }
+    render(
+        "home.html", "/", top=top, latest=latest, cat_rows=cat_rows, predictions=predictions[:3],
+        latest_day=latest_day, day_digest=day_digests.get(latest_day) if latest_day else None,
+        months=months_sorted[:12], by_month=by_month,
+        title=f"{SITE['name']} — AI news by field, summarized daily", description=SITE["description"],
+        og_image=abs_url(u(SITE["og_default"])), jsonld=ld(org_ld(), website), home=True,
+        feed_path="/feed.xml",
+    )
+
+    # ---- search, 404
+    render("search.html", "/search/", title="Search AI news", description="Search every AIForcasts story.",
+           og_image=abs_url(u(SITE["og_default"])), jsonld=ld(org_ld()), noindex=True)
+    write("/404.html", env.get_template("404.html").render(
+        path="/404.html", canonical=abs_url(u("/404.html")), title="Page not found", description="",
+        og_image=abs_url(u(SITE["og_default"])), jsonld=ld(org_ld()), noindex=True, recent=stories[:6]))
+    index = [
+        {"t": s["title"], "u": s["url"], "c": s["category"], "d": s["day"], "s": plain(s["summary_text"], 170),
+         "g": " ".join(s.get("tags") or [])}
+        for s in stories
+    ]
+    write("/search-index.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+
+    # ---- feeds
+    write("/feed.xml", rss(SITE["name"], "/feed.xml", "/", SITE["description"],
+                           [story_feed_item(s) for s in stories[:60]]))
+    write("/feed.json", json_feed(SITE["name"], "/feed.json", "/", stories[:60]))
+
+    # ---- sitemaps, robots, llms.txt
+    urls: list[tuple[str, datetime, str]] = [("/", BUILD_TIME, "hourly"), ("/predictions/", BUILD_TIME, "weekly"),
+                                             ("/archive/", BUILD_TIME, "daily")]
+    for c in CATS:
+        if by_cat[c["slug"]]:
+            urls.append((f"/category/{c['slug']}/", by_cat[c["slug"]][0]["dt"], "daily"))
+    for m in months_sorted:
+        urls.append((f"/archive/{m[:4]}/{m[5:]}/", by_month[m][0]["updated_dt"], "weekly"))
+    for d, items in by_day.items():
+        urls.append((f"/archive/{d[:4]}/{d[5:7]}/{d[8:]}/", max(x["updated_dt"] for x in items), "monthly"))
+    for p in predictions:
+        urls.append((p["url"], p["updated_dt"], "monthly"))
+    for pg in pages:
+        urls.append((pg["url"], BUILD_TIME, "yearly"))
+    for s in stories:
+        urls.append((s["url"], s["updated_dt"], "monthly"))
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path, dt, freq in urls:
+        sm.append(f"<url><loc>{xml_escape(abs_url(u(path)))}</loc><lastmod>{iso(dt)}</lastmod>"
+                  f"<changefreq>{freq}</changefreq></url>")
+    sm.append("</urlset>")
+    write("/sitemap.xml", "\n".join(sm) + "\n")
+
+    # Google News sitemap: articles from the last 48 hours only.
+    recent = [s for s in stories if s["dt"] >= BUILD_TIME - timedelta(hours=48)]
+    nsm = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
+    for s in recent:
+        nsm.append(
+            f"<url><loc>{xml_escape(abs_url(u(s['url'])))}</loc><news:news><news:publication>"
+            f"<news:name>{xml_escape(SITE['name'])}</news:name><news:language>en</news:language>"
+            f"</news:publication><news:publication_date>{iso(s['dt'])}</news:publication_date>"
+            f"<news:title>{xml_escape(s['title'])}</news:title></news:news></url>")
+    nsm.append("</urlset>")
+    write("/news-sitemap.xml", "\n".join(nsm) + "\n")
+
+    write("/robots.txt", "\n".join([
+        "# AIForcasts welcomes search engines and AI answer engines.",
+        "User-agent: *",
+        "Allow: /",
+        "Disallow: /search/",
+        "",
+        "User-agent: GPTBot", "Allow: /", "",
+        "User-agent: OAI-SearchBot", "Allow: /", "",
+        "User-agent: ChatGPT-User", "Allow: /", "",
+        "User-agent: ClaudeBot", "Allow: /", "",
+        "User-agent: Claude-SearchBot", "Allow: /", "",
+        "User-agent: PerplexityBot", "Allow: /", "",
+        "User-agent: Google-Extended", "Allow: /", "",
+        "User-agent: Applebot-Extended", "Allow: /", "",
+        f"Sitemap: {abs_url(u('/sitemap.xml'))}",
+        f"Sitemap: {abs_url(u('/news-sitemap.xml'))}",
+        "",
+    ]))
+
+    llms = [
+        f"# {SITE['name']}",
+        "",
+        f"> {SITE['description']}",
+        "",
+        "Every story page has a plain-English summary, key points, why it matters, and links to the original sources. "
+        "Pages are static HTML with schema.org NewsArticle markup. Updated three times a day.",
+        "",
+        "## Sections",
+        "",
+        f"- [Latest AI news]({abs_url(u('/'))}): top stories and the newest summaries",
+        f"- [Predictions]({abs_url(u('/predictions/'))}): dated forecasts about where AI is heading",
+        f"- [Archive]({abs_url(u('/archive/'))}): every day and month since {months_sorted[-1] if months_sorted else ''}",
+        f"- [RSS feed]({abs_url(u('/feed.xml'))}) and [JSON feed]({abs_url(u('/feed.json'))})",
+        "",
+        "## Categories",
+        "",
+    ]
+    for c in CATS:
+        llms.append(f"- [{c['name']}]({abs_url(u('/category/' + c['slug'] + '/'))}): {c['description']}")
+    llms += ["", "## Latest stories", ""]
+    for s in stories[:60]:
+        llms.append(f"- [{s['title']}]({abs_url(u(s['url']))}) ({s['day']}, {s['cat']['name']}): {plain(s['summary_text'], 200)}")
+    write("/llms.txt", "\n".join(llms) + "\n")
+
+    # GitHub Pages: custom domain + no Jekyll processing.
+    if not BASE_PATH:
+        write("/CNAME", SITE["url"].split("://", 1)[1].rstrip("/") + "\n")
+    write("/.nojekyll", "")
+
+    n_files = sum(1 for _ in OUT.rglob("*") if _.is_file())
+    print(json.dumps({"stories": len(stories), "predictions": len(predictions), "files": n_files,
+                      "out": str(OUT.relative_to(ROOT)), "base_path": BASE_PATH or "/"}))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block meta %}
+<meta property="article:published_time" content="{{ iso(p.dt) }}">
+<meta property="article:modified_time" content="{{ iso(p.updated_dt) }}">
+<meta property="article:section" content="Predictions">
+{% endblock %}
+{% block main %}
+<article class="wrap prose-wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/predictions/') }}">Predictions</a></nav>
+  <header class="story-head">
+    <p class="kicker">Prediction</p>
+    <h1 class="story-title">{{ p.title }}</h1>
+    <p class="meta"><span>By {{ p.author or 'Joey Sanchez' }}</span><span class="dot">·</span><time datetime="{{ iso(p.dt) }}">{{ fmt_date(p.dt, 'day') }}</time></p>
+  </header>
+  {% if p.horizon or p.confidence or p.status %}
+  <dl class="forecast-card">
+    {% if p.claim %}<div class="fc-claim"><dt>The call</dt><dd>{{ p.claim }}</dd></div>{% endif %}
+    {% if p.horizon %}<div><dt>Check by</dt><dd>{{ p.horizon }}</dd></div>{% endif %}
+    {% if p.confidence %}<div><dt>Confidence</dt><dd>{{ p.confidence }}</dd></div>{% endif %}
+    <div><dt>Status</dt><dd class="status status-{{ p.status or 'open' }}">{{ p.status or 'open' }}</dd></div>
+  </dl>
+  {% endif %}
+  <div class="prose">{{ p.html | safe }}</div>
+  {% if others %}
+  <section class="more-preds">
+    <h2 class="section-h">More predictions</h2>
+    <ul class="compact-list">{% for o in others %}<li class="compact"><a href="{{ u(o.url) }}">{{ o.title }}</a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

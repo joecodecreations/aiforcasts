@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="wrap prose-wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <span>{{ pg.title }}</span></nav>
+  <h1 class="page-title">{{ pg.title }}</h1>
+  <div class="prose">{{ pg.html | safe }}</div>
+</article>
+{% endblock %}

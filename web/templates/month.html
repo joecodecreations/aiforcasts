@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block main %}
+<section class="wrap cat-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/archive/') }}">Archive</a> <span>/</span> <span>{{ fmt_date(mdt, 'month') }}</span></nav>
+  <h1 class="page-title">{{ digest.title if digest and digest.title else 'AI news in ' ~ fmt_date(mdt, 'month') }}</h1>
+  {% if digest and digest.intro %}<p class="page-dek">{{ digest.intro }}</p>{% else %}<p class="page-dek">{{ items|length }} AI stories from {{ fmt_date(mdt, 'month') }}, sorted by field and day.</p>{% endif %}
+  <p class="mix">{% for c, n in cat_mix %}<a class="cat" href="{{ u('/category/' ~ c.slug ~ '/') }}" style="--c:{{ c.color }}">{{ c.short }} {{ n }}</a>{% endfor %}</p>
+</section>
+<div class="wrap">
+  {% if digest and digest.themes %}
+  <section aria-labelledby="themes-h">
+    <h2 id="themes-h" class="section-h">The month's big themes</h2>
+    <div class="themes">
+      {% set ids = {} %}
+      {% for t in digest.themes %}
+      <div class="theme"><h3>{{ t.name }}</h3>
+        <ul class="compact-list">{% for s in items if s.id in t.story_ids %}{{ m.compact(s) }}{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  <section aria-labelledby="mtop-h">
+    <h2 id="mtop-h" class="section-h">Biggest stories</h2>
+    <div class="grid-3">{% for s in top[:6] %}{{ m.card(s) }}{% endfor %}</div>
+    <ol class="ranked">{% for s in top[6:] %}<li><a href="{{ u(s.url) }}">{{ s.title }}</a> <span class="muted small">{{ fmt_date(s.dt, 'short') }}</span></li>{% endfor %}</ol>
+  </section>
+  <section aria-labelledby="days-h">
+    <h2 id="days-h" class="section-h">Day by day</h2>
+    {% for d in days %}
+    <div class="day-block">
+      <h3 class="day-h"><a href="{{ u('/archive/' ~ d[:4] ~ '/' ~ d[5:7] ~ '/' ~ d[8:] ~ '/') }}">{{ fmt_date(by_day[d][0].dt, 'day') }}</a> <span class="muted small">{{ by_day[d]|length }} stories</span></h3>
+      <ul class="compact-list">{% for s in by_day[d][:8] %}<li class="compact">{{ m.cat_pill(s.cat) }} <a href="{{ u(s.url) }}">{{ s.title }}</a></li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </section>
+</div>
+{% endblock %}

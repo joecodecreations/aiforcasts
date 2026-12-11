@@ -1,13 +1,25 @@
 {
   "id": "s-d344b714c684",
   "slug": "heretic-removes-restrictions-from-language-models",
-  "title": "Heretic removes restrictions from language models",
+  "title": "Heretic tool modifies language models to remove restrictions without training",
   "date": "2026-09-21T04:35:22Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "heretic"
+  ],
+  "summary": "Heretic, a project published at heretic-project.org, offers a training-free method for modifying language models. According to the project, the tool can remove censorship, suppress low-quality output, and reduce sycophancy.",
+  "key_points": [
+    "Heretic alters language models without requiring additional training",
+    "The tool is designed to remove censorship from models",
+    "It also aims to suppress low-quality output and reduce sycophancy"
+  ],
+  "why_it_matters": "Training-free tools that strip restrictions from models give users more control over outputs while making built-in safety guardrails easier to bypass.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Easily stripping restrictions from language models can weaken safety guardrails, even if it reduces sycophancy.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://heretic-project.org/",
@@ -26,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:32Z"
 }

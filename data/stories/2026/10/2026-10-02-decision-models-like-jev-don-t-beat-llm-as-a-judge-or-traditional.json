@@ -1,13 +1,27 @@
 {
   "id": "s-19dbdc1f6661",
   "slug": "decision-models-like-jev-don-t-beat-llm-as-a-judge-or-traditional",
-  "title": "Decision models like Jev don't beat LLM-as-a-judge or traditional classifiers",
+  "title": "Decision models like Jev do not beat LLM-as-a-judge or traditional classifiers",
   "date": "2026-10-02T13:47:41Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "jev",
+    "red hat",
+    "red hat developer"
+  ],
+  "summary": "Decision models such as Jev do not outperform LLM-as-a-judge setups or traditional classifiers, according to Red Hat Developer. The analysis compares Jev decision models against Red Hat guardrails across safety performance, cost, and latency for enterprise deployments.",
+  "key_points": [
+    "Red Hat Developer compared Jev decision models with Red Hat guardrails",
+    "The evaluation measured AI safety performance, operational cost, and latency for enterprise use",
+    "Jev did not outperform LLM-as-a-judge methods or traditional classifiers"
+  ],
+  "why_it_matters": "Enterprise teams choosing safety guardrails can weigh simpler classifiers and LLM-as-a-judge tools against newer decision models on cost and speed.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Empirical safety benchmarks help enterprise teams choose faster, more cost-effective guardrails over underperforming alternatives",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails",
@@ -30,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:33Z"
 }

@@ -5,11 +5,22 @@
   "date": "2026-10-21T13:37:00Z",
   "category": "biology",
   "tags": [
-    "openai"
+    "openai",
+    "perturbai",
+    "scripps research"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI, PerturbAI, and Scripps Research deployed thousands of distributed AI agents to analyze biological data, according to OpenAI. The collaboration examined records from millions of brain cells to identify new research leads.",
+  "key_points": [
+    "OpenAI partnered with PerturbAI and Scripps Research to analyze biological data with thousands of agents",
+    "The distributed agents searched data from millions of brain cells to find new research leads"
+  ],
+  "why_it_matters": "Running large numbers of distributed agents lets researchers sift through millions of cellular records for new biological leads.",
+  "outlook": {
+    "side": "good",
+    "score": 62,
+    "why": "Thousands of agents sift millions of brain-cell records for new biology leads",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data/",
@@ -32,6 +43,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:28Z"
 }

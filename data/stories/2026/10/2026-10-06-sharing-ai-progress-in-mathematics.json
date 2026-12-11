@@ -1,16 +1,26 @@
 {
   "id": "s-47b9255d8fa0",
   "slug": "sharing-ai-progress-in-mathematics",
-  "title": "Sharing AI progress in mathematics",
+  "title": "OpenAI shares AI progress on open math problems",
   "date": "2026-10-06T22:17:21Z",
   "category": "math",
   "tags": [
     "openai",
+    "lean",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI released findings from an internal frontier model on unsolved mathematics questions. Proof formalizations in Lean, along with research notes, were shared on GitHub.",
+  "key_points": [
+    "An internal OpenAI frontier model tackled open mathematics questions",
+    "Lean formalizations and research notes were posted on GitHub"
+  ],
+  "why_it_matters": "Public Lean artifacts let mathematicians and AI builders check and reuse the claimed math progress.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "OpenAI shared public Lean formalizations and research notes from an AI tackling unsolved math problems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
@@ -33,6 +43,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:41Z"
 }

@@ -1,13 +1,22 @@
 {
   "id": "s-ff327903fc76",
   "slug": "ai-handles-incidents-engineers-lose-touch-with-their-systems",
-  "title": "AI handles incidents, engineers lose touch with their systems",
+  "title": "AI incident response may leave engineers less prepared for complex outages",
   "date": "2026-09-05T07:52:50Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on sylvainkalache.com warns that using AI for incident response can reduce mean time to recovery while eroding engineers' familiarity with their systems. According to the post, relying on automation for routine issues can leave teams less prepared when complex incidents occur that AI cannot resolve.",
+  "key_points": [
+    "AI-assisted incident response can lower mean time to recovery for engineering teams",
+    "Automation may leave engineers less prepared for complex incidents that AI cannot solve"
+  ],
+  "why_it_matters": "Engineering teams adopting AI for operations may need new training practices to keep human responders ready for severe outages.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Skill atrophy from automated incident handling increases risk when complex system failures occur.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.sylvainkalache.com/blog/ai-handles-incidents-engineers-lose-touch-with-their-systems",
@@ -30,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:21Z"
 }

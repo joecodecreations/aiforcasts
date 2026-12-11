@@ -1,13 +1,25 @@
 {
   "id": "s-de1b04aef218",
   "slug": "all-ai-generated-code-should-be-open-source",
-  "title": "All AI-generated code should be Open Source",
+  "title": "All AI-generated code should be open source, blog post argues",
   "date": "2026-11-15T14:46:58Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jakub t. jankiewicz",
+    "creative commons zero",
+    "cc0"
+  ],
+  "summary": "A post on the Jakub T. Jankiewicz Blog argues that any software code created with the assistance of AI should be released as open source or placed under the Creative Commons Zero (CC0) license.",
+  "key_points": [
+    "The post proposes releasing all AI-assisted code under open-source terms or a CC0 license"
+  ],
+  "why_it_matters": "Mandating open-source or CC0 licensing for AI-assisted code would reshape how developers and companies claim ownership over software built with coding tools.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Essay argues AI-assisted code should be released open source or CC0",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
@@ -30,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:23Z"
 }

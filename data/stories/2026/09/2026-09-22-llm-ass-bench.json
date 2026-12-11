@@ -4,10 +4,21 @@
   "title": "LLM Ass Bench",
   "date": "2026-09-22T20:34:19Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "llm-assbench"
+  ],
+  "summary": "According to LLM AssBench, the project is a benchmark that runs one prompt across multiple models and multiple dates. It is meant to compare how answers vary by model and over time.",
+  "key_points": [
+    "LLM AssBench runs one prompt across multiple models and dates",
+    "The tool compares answers by model and across time"
+  ],
+  "why_it_matters": "Builders can track how model answers to the same prompt shift across systems and dates.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Multi-model, multi-date prompting aids clearer comparison of LLM answer quality.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.assbench.com/",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:36Z"
 }

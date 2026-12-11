@@ -3,14 +3,25 @@
   "slug": "us-tech-giants-hidden-ai-debt-swells-90-to-3-2t-in-6-months",
   "title": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
   "date": "2026-11-03T21:26:44Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "google",
-    "meta"
+    "meta",
+    "nikkei asia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Nikkei Asia, undisclosed AI-related debt at major US tech firms rose 90% to $3.2 trillion over 6 months. Commitments and obligations at Google, Meta and others now reach 80% of assets.",
+  "key_points": [
+    "Hidden AI debt at US tech giants reached $3.2 trillion",
+    "The total rose 90% within 6 months",
+    "Google, Meta and peers face commitments equal to 80% of assets"
+  ],
+  "why_it_matters": "AI buildouts are loading balance sheets with obligations that buyers, investors and regulators will need to track.",
+  "outlook": {
+    "side": "bad",
+    "score": -48,
+    "why": "Hidden AI debt at U.S. tech giants jumped 90% to $3.2T versus asset bases",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months",
@@ -33,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:22Z"
 }

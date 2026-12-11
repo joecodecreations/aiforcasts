@@ -1,13 +1,24 @@
 {
   "id": "s-16169d530ca6",
   "slug": "i-have-adhd-a-skill-to-stop-coding-agents-from-burying-the-answer",
-  "title": "I-have-ADHD: A skill to stop coding agents from burying the answer",
+  "title": "I-have-ADHD: a skill to stop coding agents from burying the answer",
   "date": "2026-09-08T14:13:26Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "github"
+  ],
+  "summary": "A GitHub repository called ayghri/i-have-adhd offers a skill designed to format coding agent responses in an ADHD-friendly way. According to GitHub, the tool keeps coding agents from hiding the main answer inside their output.",
+  "key_points": [
+    "The ayghri/i-have-adhd project on GitHub targets coding agent response formatting",
+    "It aims to surface direct answers in an ADHD-friendly layout"
+  ],
+  "why_it_matters": "Small workflow tools help developers tailor coding assistants to different reading styles and accessibility needs.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open tools that make coding assistants more accessible improve everyday usability for neurodivergent developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/ayghri/i-have-adhd",
@@ -30,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:27Z"
 }

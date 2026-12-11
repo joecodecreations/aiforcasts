@@ -1,15 +1,26 @@
 {
   "id": "s-309be27bdcfe",
   "slug": "path-to-astra-critical-capabilities-and-frontier-safeguards",
-  "title": "Path to Astra: critical capabilities and frontier safeguards",
+  "title": "OpenAI details frontier safeguards for Astra model",
   "date": "2026-09-01T20:20:41Z",
   "category": "safety",
   "tags": [
-    "openai"
+    "openai",
+    "astra",
+    "preparedness framework"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced that Astra is its first model to reach the Critical cybersecurity capability threshold under the company's Preparedness Framework. According to OpenAI, reaching that level of capability prompted the lab to introduce stronger safeguards ahead of the model's release.",
+  "key_points": [
+    "Astra is OpenAI's first model to reach the Critical cybersecurity threshold under its Preparedness Framework",
+    "OpenAI is pairing the model with stronger release safeguards"
+  ],
+  "why_it_matters": "Models crossing high cybersecurity thresholds raise dual-use risks, making pre-release safeguards and evaluation frameworks more consequential for defenders and attackers.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Stronger safeguards for high-risk cybersecurity capabilities show safety frameworks being applied before release.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/path-to-astra/",
@@ -32,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:03Z"
 }

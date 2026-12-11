@@ -5,11 +5,22 @@
   "date": "2026-11-05T14:08:35Z",
   "category": "products",
   "tags": [
+    "runlayer",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Runlayer has published MCP Explained, a step-by-step walkthrough of how MCP messages travel over the wire. According to MCP Explained, it covers codemode, tool search, and authentication as well as transports, tasks, sampling, and tools.",
+  "key_points": [
+    "Runlayer authored the MCP Explained guide to detail MCP wire messages in sequence",
+    "Topics include codemode, tool search, tasks, and sampling",
+    "The walkthrough also explains authentication, transports, and tools"
+  ],
+  "why_it_matters": "Developers building with MCP can use the walkthrough to understand how protocol messages, authentication, and tool features work on the wire.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Technical walkthrough of MCP wire protocol helps developers build interoperable agent tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mcp-explained.com/",
@@ -32,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:46Z"
 }

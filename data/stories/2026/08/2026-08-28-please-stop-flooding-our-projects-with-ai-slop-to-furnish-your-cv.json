@@ -1,15 +1,25 @@
 {
   "id": "s-bc4e85f2709a",
   "slug": "please-stop-flooding-our-projects-with-ai-slop-to-furnish-your-cv",
-  "title": "Please stop flooding our projects with AI slop to furnish your CV",
+  "title": "Maintainer urges halt to AI-generated CV-padding on open-source projects",
   "date": "2026-08-28T03:49:33Z",
   "category": "society",
   "tags": [
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to neilalexander.dev, open-source work functions as career currency because GitHub shows contributor avatars, activity feeds, and daily contribution graphs that hiring managers often notice. The post asks people to stop flooding projects with low-quality AI submissions meant mainly to pad resumes.",
+  "key_points": [
+    "GitHub highlights contributors via avatars, feeds, and profile graphs",
+    "Hiring managers often watch those contribution signals",
+    "The author criticizes AI submissions used mainly to pad CVs"
+  ],
+  "why_it_matters": "Resume-driven AI pull requests burden maintainers and muddy hiring signals.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "AI spam for CVs harms open-source maintainers and hiring signal quality",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://neilalexander.dev/2026/06/30/flooding-contributions",
@@ -28,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

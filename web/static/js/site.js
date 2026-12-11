@@ -24,6 +24,49 @@
     }
   });
 
+  // Good AI / Bad AI: the header switch remembers a side; list pages then show only that side.
+  var KEY = "aif-side";
+  var root = document.documentElement;
+  var sidePage = document.body.getAttribute("data-side-page");
+  function getPick() { return root.getAttribute("data-pick"); }
+  function setPick(p) {
+    try { if (p === "good" || p === "bad") localStorage.setItem(KEY, p); else localStorage.removeItem(KEY); } catch (e) {}
+    if (p === "good" || p === "bad") root.setAttribute("data-pick", p); else root.removeAttribute("data-pick");
+    updateNote();
+  }
+  function updateNote() {
+    var note = document.querySelector(".pick-note");
+    if (!note) return;
+    var p = getPick();
+    var items = document.querySelectorAll("main [data-side]");
+    if (!p || sidePage || !items.length) { note.hidden = true; return; }
+    var shown = 0;
+    items.forEach(function (el) { if (el.getAttribute("data-side") === p) shown++; });
+    var label = p === "good" ? "Good AI" : "Bad AI";
+    note.querySelector(".pick-note-txt").textContent =
+      "Showing " + label + " stories only (" + shown + " of " + items.length + " on this page).";
+    note.hidden = false;
+  }
+  if (sidePage) { try { localStorage.setItem(KEY, sidePage); } catch (e) {} root.setAttribute("data-pick", sidePage); }
+  document.addEventListener("click", function (e) {
+    var el = e.target.closest && e.target.closest("[data-pick]");
+    if (!el) return;
+    var p = el.getAttribute("data-pick");
+    if (el.tagName === "BUTTON" || (p === "all" && !sidePage && location.pathname !== el.pathname)) {
+      // "Show all" keeps you on this page.
+      if (el.tagName === "BUTTON") { setPick("all"); return; }
+    }
+    setPick(p);
+    if (typeof window.gtag === "function") window.gtag("event", "pick_side", { side: p });
+    // On a category page, jump to that field's page for the side.
+    var m = location.pathname.match(/\/category\/([a-z0-9-]+)\//);
+    if (m && (p === "good" || p === "bad") && el.tagName === "A") {
+      e.preventDefault();
+      location.href = el.getAttribute("href") + m[1] + "/";
+    }
+  });
+  updateNote();
+
   // Search page.
   var list = document.getElementById("search-results");
   if (!list) return;

@@ -1,13 +1,27 @@
 {
   "id": "s-d49e0aa3b887",
   "slug": "ai-fuels-more-than-half-of-cybercrime-in-africa-as-scams-surge-interpol",
-  "title": "AI fuels more than half of cybercrime in Africa as scams surge – Interpol",
+  "title": "AI fuels more than half of cybercrime in Africa as scams surge",
   "date": "2026-08-04T22:01:41Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "interpol",
+    "africa",
+    "africanews"
+  ],
+  "summary": "INTERPOL’s African Cyberthreat Assessment Report 2026 finds artificial intelligence behind more than half of reported cybercrime in Africa, Africanews says. The report links AI to scams and attacks that run faster, look more convincing, and reach larger scale.",
+  "key_points": [
+    "INTERPOL’s 2026 African Cyberthreat Assessment Report cites the finding",
+    "AI accounts for more than half of reported cybercrime in Africa",
+    "Attacks are described as faster, more convincing, and larger-scale"
+  ],
+  "why_it_matters": "Users, banks, and regulators across Africa face AI-boosted fraud that is harder to spot and contain.",
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "AI-driven scams and cybercrime at continental scale raise clear harm and abuse risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.africanews.com/2026/08/04/ai-fuels-more-than-half-of-cybercrime-in-africa-as-digital-scams-surge-interpol/",
@@ -30,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

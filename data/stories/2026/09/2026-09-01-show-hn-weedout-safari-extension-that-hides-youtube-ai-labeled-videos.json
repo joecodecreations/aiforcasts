@@ -1,13 +1,26 @@
 {
   "id": "s-8a013d3b01f2",
   "slug": "show-hn-weedout-safari-extension-that-hides-youtube-ai-labeled-videos",
-  "title": "Show HN: Weedout – Safari extension that hides YouTube AI-labeled videos",
+  "title": "Weedout Safari extension hides AI-labeled YouTube videos",
   "date": "2026-09-01T22:06:57Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "weedout",
+    "safari",
+    "youtube"
+  ],
+  "summary": "A developer has released Weedout, a Safari browser extension designed to hide AI-labeled videos on YouTube. According to the project page on masteranza.github.io, the extension removes videos tagged Made with AI from a user's feed.",
+  "key_points": [
+    "Weedout is a Safari extension built to filter YouTube feeds",
+    "The tool hides videos that carry YouTube's Made with AI label"
+  ],
+  "why_it_matters": "Browser filters give viewers more control over whether they see AI-generated content on major video platforms.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Giving users tools to filter AI-labeled media increases transparency and personal control over feeds.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://masteranza.github.io/weedout/",
@@ -30,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:03Z"
 }

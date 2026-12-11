@@ -5,12 +5,23 @@
   "date": "2026-09-18T21:00:32Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code",
+    "agents.md",
+    "claude.md"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude Code can now read AGENTS.md when Claude.md is missing. The update is listed in Claude Code release notes that also cover other features, improvements, and bug fixes.",
+  "key_points": [
+    "Claude Code falls back to AGENTS.md without Claude.md",
+    "Anthropic listed the change in Claude Code release notes"
+  ],
+  "why_it_matters": "Developers can keep agent instructions in AGENTS.md and still have Claude Code pick them up.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A small coding-agent improvement that eases project instruction setup.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/changelog",
@@ -33,6 +44,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:15Z"
 }

@@ -5,12 +5,21 @@
   "date": "2026-11-10T16:07:15Z",
   "category": "models",
   "tags": [
-    "gemini-4",
-    "gemini"
+    "google",
+    "gemini 4 carbon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has released Gemini 4 Carbon, saying the model is now available to developers, enterprises, scientists, and consumers.",
+  "key_points": [
+    "Google made Gemini 4 Carbon available",
+    "Access covers developers, enterprises, scientists, and consumers"
+  ],
+  "why_it_matters": "Developers and enterprises can start building and deploying on Gemini 4 Carbon.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Google releases Gemini 4 Carbon for developers, enterprises, scientists, and consumers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
@@ -33,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:59Z"
 }

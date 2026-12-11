@@ -1,13 +1,25 @@
 {
   "id": "s-8d8bc38f54a7",
   "slug": "my-ai-agents-found-an-unmapped-maya-site",
-  "title": "My AI agents found an unmapped Maya site?",
+  "title": "AI agents locate Maya site in public lidar data",
   "date": "2026-11-11T12:05:22Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "mexico",
+    "maya"
+  ],
+  "summary": "According to a post on pietromiotti.com, AI agents processed public lidar data overnight and identified a Maya site beneath the jungle canopy. Archaeologists had already mapped the location, though it had not yet been added to Mexico's official register.",
+  "key_points": [
+    "AI agents ran overnight to scan publicly available lidar data",
+    "The site was previously mapped by archaeologists but absent from Mexico's official register"
+  ],
+  "why_it_matters": "Automated analysis of public geospatial data shows how AI agents can surface archaeological features that are missing from official records.",
+  "outlook": {
+    "side": "good",
+    "score": 42,
+    "why": "AI agents scan public lidar overnight and surface a Maya site missing from official records",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pietromiotti.com/latest/maya-site",
@@ -30,6 +42,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:04Z"
 }

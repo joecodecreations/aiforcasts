@@ -1,15 +1,24 @@
 {
   "id": "s-6352c31fe11c",
   "slug": "show-hn-tinyaiarena-watch-ai-agents-battle-it-out",
-  "title": "Show HN: TinyAIArena watch AI agents battle it out",
+  "title": "TinyAIArena pits four AI models against each other on an 8x8 grid",
   "date": "2026-09-27T15:51:28Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "github"
+    "tinyaiarena"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TinyAIArena is a project that stages head-to-head matches between 4 AI models on an 8x8 grid, according to tinyaiarena.com. Designed as an alternative to standard benchmarks, the site lets visitors click on matches to spectate agents competing against one another.",
+  "key_points": [
+    "TinyAIArena places 4 AI models in direct matches on an 8x8 grid",
+    "Visitors can click any match on tinyaiarena.com to watch agents compete"
+  ],
+  "why_it_matters": "Interactive arenas offer developers and observers a visual way to compare how AI agents perform in competitive settings.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Interactive grid arena gives developers and observers a visual way to compare AI agent performance outside standard benchmarks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tinyaiarena.com/",
@@ -28,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:03Z"
 }

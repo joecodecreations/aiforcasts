@@ -1,16 +1,28 @@
 {
   "id": "s-ad8b3d5bdfd0",
   "slug": "show-hn-deepseek-v3-in-200-lines-of-pure-jax",
-  "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+  "title": "DeepSeek V3 reimplemented in about 200 lines of pure JAX",
   "date": "2026-11-14T15:04:15Z",
   "category": "open-source",
   "tags": [
     "deepseek-v3",
-    "deepseek"
+    "jax",
+    "deepseek",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project presents DeepSeek V3 in roughly 200 lines of pure JAX, covering MLA, DeepSeekMoE, aux-loss-free balancing, and MTP. Credited to Vaibhaav-Tiwari/deepseek-v3-jax, the implementation was trained on a MacBook Air.",
+  "key_points": [
+    "DeepSeek V3 rewritten in pure JAX in about 200 lines",
+    "Includes MLA, DeepSeekMoE, aux-loss-free balancing, and MTP",
+    "Trained on a MacBook Air per the project"
+  ],
+  "why_it_matters": "Compact open reimplementations help developers study and run frontier model designs on ordinary hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "Compact open JAX reimplementation of DeepSeek V3 aids study on ordinary hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
@@ -33,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:24Z"
 }

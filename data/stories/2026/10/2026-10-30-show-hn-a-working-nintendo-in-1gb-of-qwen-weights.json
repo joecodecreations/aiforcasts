@@ -1,16 +1,28 @@
 {
   "id": "s-58bdc6b4d610",
   "slug": "show-hn-a-working-nintendo-in-1gb-of-qwen-weights",
-  "title": "Show HN: A working Nintendo in ~1GB of Qwen weights",
+  "title": "Developer compiles working NES CPU into ~1GB of Qwen3.5 weights",
   "date": "2026-10-30T16:40:22Z",
   "category": "open-source",
   "tags": [
-    "qwen",
-    "qwen3.5"
+    "qwen3.5",
+    "nesformer",
+    "dbreunig",
+    "nintendo",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named nesformer, published by dbreunig, compiles a working Nintendo Entertainment System CPU into about 1GB of weights from a stock Qwen3.5 model.",
+  "key_points": [
+    "The dbreunig/nesformer repository on GitHub encodes an NES CPU inside stock Qwen3.5 weights",
+    "The working Nintendo implementation fits in roughly 1GB of model weights"
+  ],
+  "why_it_matters": "Compiling conventional processor logic directly into transformer weights demonstrates an unusual way to repurpose standard open-weight models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open project encodes a working NES CPU inside about 1GB of Qwen weights",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/dbreunig/nesformer",
@@ -33,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:45Z"
 }

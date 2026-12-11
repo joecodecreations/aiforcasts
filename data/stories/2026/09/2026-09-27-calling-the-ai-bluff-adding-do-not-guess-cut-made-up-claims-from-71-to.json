@@ -1,13 +1,22 @@
 {
   "id": "s-b04934350ff5",
   "slug": "calling-the-ai-bluff-adding-do-not-guess-cut-made-up-claims-from-71-to",
-  "title": "Calling the AI bluff: Adding \"Do not guess\" cut made-up claims from 71% to 20%",
+  "title": "Adding \"Do not guess\" to prompts cut AI fabrications from 71% to 20%",
   "date": "2026-09-27T17:24:17Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Instructing an AI system not to guess reduced made-up claims from 71% to 20%, according to a post on earnanhonestdollar.com.",
+  "key_points": [
+    "Adding the instruction \"Do not guess\" lowered fabricated AI claims from 71% to 20%",
+    "The findings were published on earnanhonestdollar.com"
+  ],
+  "why_it_matters": "Simple prompt instructions can substantially reduce fabricated outputs for people relying on AI systems for accurate information.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "A simple prompt instruction cut fabricated AI claims from 71% to 20%, improving output accuracy for users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://earnanhonestdollar.com/bench",
@@ -26,6 +35,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:03Z"
 }

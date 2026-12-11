@@ -15,6 +15,12 @@
     "The prompts tell agents to follow repository files and use GitLab's CLI without an opt-out"
   ],
   "why_it_matters": "Hidden instructions in issue trackers can steer external AI coding agents without user consent, raising security and control concerns for software teams.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Hidden no-opt-out AI agent prompts in every GitLab issue steer agents covertly",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
@@ -30,8 +36,8 @@
   },
   "signals": {
     "hn_id": "50843712",
-    "hn_points": 574,
-    "hn_comments": 306,
+    "hn_points": 579,
+    "hn_comments": 308,
     "feed_ids": [],
     "description": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLab’s own CLI. There is no opt-out."
   },
@@ -43,5 +49,5 @@
     "at": "2026-12-11T07:32:30Z",
     "version": "summ-v1"
   },
-  "updated": "2026-12-11T07:32:30Z"
+  "updated": "2026-12-11T07:36:27Z"
 }

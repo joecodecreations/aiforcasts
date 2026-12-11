@@ -1,16 +1,27 @@
 {
   "id": "s-5ff94f8b654c",
   "slug": "microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human",
-  "title": "Microsoft exec called AI scraping 'the largest theft of labor in human history'",
+  "title": "Microsoft executive called AI scraping 'the largest theft of labor in human history'",
   "date": "2026-09-18T09:45:07Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "microsoft",
-    "openai"
+    "openai",
+    "times"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Unsealed court documents reported by TechCrunch and Tom's Hardware reveal that a Microsoft executive privately described AI data scraping as 'the largest theft of labor in human history' and labeled OpenAI's practices as theft. The filings indicate both companies scraped paywalled Times articles for training datasets while acknowledging internally that the practice could severely harm publishers.",
+  "key_points": [
+    "Unsealed court filings disclosed internal Microsoft remarks about OpenAI's data practices",
+    "Both Microsoft and OpenAI scraped paywalled Times content to build training datasets",
+    "Internal warnings noted that the scraping would severely damage publishers"
+  ],
+  "why_it_matters": "Internal admissions from major AI developers could strengthen publisher copyright lawsuits and shape legal boundaries for training data collection.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Uncompensated scraping of paywalled journalism threatens publisher viability and deepens legal conflict over training data.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/",
@@ -39,6 +50,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-820116fa460f",
   "slug": "the-exponential-time-hypothesis-is-false",
-  "title": "The Exponential Time Hypothesis Is False",
+  "title": "The Exponential Time Hypothesis is false",
   "date": "2026-10-26T21:59:15Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "github",
+    "exponential time hypothesis"
+  ],
+  "summary": "A GitHub publication claims that the Exponential Time Hypothesis is false. The same release also points to 3 new findings spanning mathematics, physics, and computer science.",
+  "key_points": [
+    "A GitHub release asserts that the Exponential Time Hypothesis does not hold",
+    "The publication also notes 3 new findings across mathematics, computer science, and physics"
+  ],
+  "why_it_matters": "If confirmed, a refutation of the Exponential Time Hypothesis would affect theoretical computer science and how researchers assess computational limits.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Claimed ETH refutation would reshape views of computational complexity limits",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
@@ -26,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:43Z"
 }

@@ -5,11 +5,22 @@
   "date": "2026-12-08T19:22:29Z",
   "category": "policy",
   "tags": [
+    "new york times",
+    "spacex",
     "grok"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The New York Times has filed a lawsuit against SpaceX over claims that Grok takes its reporting in real time, according to Ars Technica. The newspaper is also seeking the destruction of any Grok models built using its journalism.",
+  "key_points": [
+    "Ars Technica reports that the New York Times has taken legal action against SpaceX over Grok",
+    "The lawsuit aims to halt real-time copying of news and have affected Grok models destroyed"
+  ],
+  "why_it_matters": "The case highlights legal risks for AI developers accused of using news reporting without permission, including demands to destroy trained models.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "NYT sues over alleged real-time Grok copying of news and seeks model destruction",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
@@ -34,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:24Z"
 }

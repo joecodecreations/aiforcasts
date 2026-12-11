@@ -5,11 +5,22 @@
   "date": "2026-09-29T17:07:57Z",
   "category": "products",
   "tags": [
-    "openai"
+    "openai",
+    "dots"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI launched Dots, described as always-on agents that work ahead on large projects and routine chores. The company says people remain in control while the assistants keep tasks moving.",
+  "key_points": [
+    "OpenAI released Dots as always-on agent assistants",
+    "Dots can continue work on projects and everyday tasks",
+    "OpenAI says users remain in control while work proceeds"
+  ],
+  "why_it_matters": "People using OpenAI tools gain agents that keep projects moving without constant manual prompting.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Always-on agents advance projects while company says users stay in control",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-dots/",
@@ -32,6 +43,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:37Z"
 }

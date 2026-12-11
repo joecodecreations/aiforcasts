@@ -3,14 +3,23 @@
   "slug": "opus-5-5-agents-discover-two-room-temperature-magnetic-semiconductor",
   "title": "Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
   "date": "2026-10-05T21:00:21Z",
-  "category": "hardware",
+  "category": "science",
   "tags": [
-    "claude-opus-5.5",
-    "claude"
+    "claude opus 5.5",
+    "vals.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to vals.ai, Claude Opus 5.5 agents found two room-temperature antiferromagnetic semiconductor candidates. The report includes calculations, code, and caveats on those findings.",
+  "key_points": [
+    "Claude Opus 5.5 agents proposed two room-temperature antiferromagnetic semiconductor candidates",
+    "vals.ai published calculations, code, and caveats alongside the claims"
+  ],
+  "why_it_matters": "Materials teams can review AI-proposed room-temperature magnetic semiconductors with shared code and caveats.",
+  "outlook": {
+    "side": "good",
+    "score": 70,
+    "why": "Opus agents propose room-temperature magnetic semiconductor candidates with code and caveats",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
@@ -33,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:59Z"
 }

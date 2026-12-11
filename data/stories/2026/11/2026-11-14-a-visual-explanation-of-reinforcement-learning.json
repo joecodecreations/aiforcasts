@@ -4,10 +4,22 @@
   "title": "A visual explanation of reinforcement learning",
   "date": "2026-11-14T13:31:06Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "myriad",
+    "reinforcement-learning"
+  ],
+  "summary": "According to Myriad, a new piece walks through reinforcement learning with visuals. The publisher frames the material as an illustrated guide meant to help readers see how the learning method operates.",
+  "key_points": [
+    "Myriad published an illustrated guide to reinforcement learning",
+    "The piece focuses on explaining how the method works"
+  ],
+  "why_it_matters": "Builders and learners get a clearer picture of reinforcement learning through Myriad’s visual walkthrough.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Illustrated guide explains how reinforcement learning works for builders and learners",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aatishb.com/myriad/how-brains-learn/",
@@ -30,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:24Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-1a7a590593f0",
   "slug": "eight-myths-on-software-engineering-and-genai",
-  "title": "Eight Myths on Software Engineering and GenAI",
+  "title": "Eight myths on software engineering and GenAI",
   "date": "2026-08-04T23:50:52Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "acm queue",
+    "genai"
+  ],
+  "summary": "ACM Queue published Eight Myths on Software Engineering and GenAI. According to queue.acm.org, the piece examines common claims about generative AI in software engineering.",
+  "key_points": [
+    "queue.acm.org published Eight Myths on Software Engineering and GenAI",
+    "The article targets myths linking GenAI and software engineering"
+  ],
+  "why_it_matters": "Engineering teams can separate hype from practice when adopting generative AI in software work.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Myth-busting guidance helps teams use GenAI in software work more realistically.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://queue.acm.org/detail.cfm?id=3807963",
@@ -26,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

@@ -1,13 +1,27 @@
 {
   "id": "s-ab6a90f5d123",
   "slug": "one-month-without-ai",
-  "title": "One Month Without AI",
+  "title": "One month without AI in a FOSS project",
   "date": "2026-09-26T10:08:21Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "libreweddingplanner",
+    "foss",
+    "bustikiller"
+  ],
+  "summary": "On Bustikiller's Blog, the maintainer of LibreWeddingPlanner recounts barring AI contributions from the free and open-source project. The author notes that contributions so far were translations and feature requests, and reflects on a month spent without AI.",
+  "key_points": [
+    "LibreWeddingPlanner stopped welcoming AI contributions",
+    "Prior contributions were translations and feature requests",
+    "The maintainer wrote about a month working without AI"
+  ],
+  "why_it_matters": "FOSS rules on AI patches shape how open projects accept or reject automated contributions.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "An open-source maintainer barred AI contributions from LibreWeddingPlanner, reflecting friction over automated patches in FOSS projects",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html",
@@ -26,6 +40,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:56Z"
 }

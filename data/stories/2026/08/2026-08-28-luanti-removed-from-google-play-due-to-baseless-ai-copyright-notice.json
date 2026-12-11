@@ -5,12 +5,24 @@
   "date": "2026-08-28T06:33:57Z",
   "category": "policy",
   "tags": [
-    "google",
-    "copyright"
+    "luanti",
+    "google play",
+    "tracer.ai",
+    "dmca"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Luanti says Google Play pulled the app after Tracer.AI filed a DMCA notice. Maintainers filed a counter-notice and say removals like this have happened before.",
+  "key_points": [
+    "Google Play removed Luanti after a Tracer.AI DMCA notice",
+    "Luanti filed a counter-notice according to its blog",
+    "The project calls the copyright claim baseless"
+  ],
+  "why_it_matters": "Disputed AI-linked copyright notices can yank software from major app stores.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Baseless AI copyright notices can remove apps without a clear merits fight",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.luanti.org/2026/08/27/luanti-dmca-tracer-ai/",
@@ -33,6 +45,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

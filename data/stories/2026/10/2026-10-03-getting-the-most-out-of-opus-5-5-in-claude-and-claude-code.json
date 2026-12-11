@@ -1,17 +1,27 @@
 {
   "id": "s-fc994d69ad09",
   "slug": "getting-the-most-out-of-opus-5-5-in-claude-and-claude-code",
-  "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
+  "title": "Guide explains how to get the most from Opus 5.5 in Claude and Claude Code",
   "date": "2026-10-03T18:29:30Z",
   "category": "products",
   "tags": [
-    "claude-opus-5.5",
+    "opus 5.5",
     "claude",
-    "claude-code"
+    "claude code",
+    "claude.dev blog"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on the claude.dev Blog outlines best practices for using Opus 5.5 across Claude apps and Claude Code. The guide covers writing effective prompts, steering long-running tasks, and verifying outputs.",
+  "key_points": [
+    "The claude.dev Blog published a usage guide for Opus 5.5",
+    "Advice covers prompting, steering long runs, and checking results in Claude and Claude Code"
+  ],
+  "why_it_matters": "Practical prompting and verification guidance helps developers and users get more reliable outputs from Opus 5.5.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Usage guide helps users prompt, steer, and verify Opus 5.5 for more reliable outputs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5/",
@@ -34,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:28Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-c34963e03a4a",
   "slug": "bend-a-language-that-blocks-ai-mistakes-via-proof-and-runs-on-gpus",
-  "title": "Bend – a language that blocks AI mistakes via proof and runs on GPUs",
+  "title": "Bend: a language that uses proofs to catch AI errors and runs on GPUs",
   "date": "2026-09-17T20:36:13Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "bend",
+    "bend-lang"
+  ],
+  "summary": "Bend is a fast programming language designed to catch AI errors through formal proof, according to bend-lang.com. The project also says the language can run on GPUs.",
+  "key_points": [
+    "Bend aims to stop AI mistakes with formal proof",
+    "The language is described as fast",
+    "It is said to run on GPUs"
+  ],
+  "why_it_matters": "Builders get a tool that ties GPU speed to proof checks that can reduce AI coding mistakes.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Proof-based checks can reduce AI errors while still running on GPUs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bend-lang.com/",
@@ -26,6 +39,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

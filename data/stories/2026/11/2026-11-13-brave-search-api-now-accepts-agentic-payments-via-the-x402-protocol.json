@@ -4,10 +4,25 @@
   "title": "Brave Search API now accepts agentic payments via the x402 protocol",
   "date": "2026-11-13T03:08:08Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "brave",
+    "brave search api",
+    "x402",
+    "usdc"
+  ],
+  "summary": "Brave says its Search API now takes agentic payments through the open x402 protocol. Developers and AI agents can settle each query with USDC in real time. No account or API key is required for those on-demand payments.",
+  "key_points": [
+    "Brave Search API supports payments via the x402 protocol",
+    "USDC settles each query in real time",
+    "On-demand use needs no account or API key"
+  ],
+  "why_it_matters": "Agents can buy search results programmatically without human-managed API credentials.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open x402 protocol lets agents pay for search on demand without accounts or keys",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://brave.com/blog/search-api-agentic-payments/",
@@ -30,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:43Z"
 }

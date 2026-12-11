@@ -1,13 +1,27 @@
 {
   "id": "s-c30c38a613a7",
   "slug": "a-tiny-world-model-running-games-on-a-raspberry-pi-pico-2-w",
-  "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
+  "title": "Tiny world model generates and runs games on a Raspberry Pi Pico 2 W",
   "date": "2026-10-29T20:32:28Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "raspberry pi pico 2 w",
+    "github",
+    "tinyworldformer",
+    "sheepseb"
+  ],
+  "summary": "An open-source project on GitHub called SheepSeb/tinyworldformer runs a compact world model on a Raspberry Pi Pico 2 W. According to the repository, the model generates games and plays them directly on the Pico 2 W hardware.",
+  "key_points": [
+    "SheepSeb/tinyworldformer is an open-source world model project hosted on GitHub",
+    "The model generates and runs playable games directly on a Raspberry Pi Pico 2 W"
+  ],
+  "why_it_matters": "Running world models on low-power microcontroller hardware demonstrates how small generative AI systems can become.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "An open-source world model running on a tiny microcontroller widens low-cost AI access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/SheepSeb/tinyworldformer",
@@ -30,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:03Z"
 }

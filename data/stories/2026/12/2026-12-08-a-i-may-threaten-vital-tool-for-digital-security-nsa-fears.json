@@ -1,13 +1,23 @@
 {
   "id": "s-b20956a064cf",
   "slug": "a-i-may-threaten-vital-tool-for-digital-security-nsa-fears",
-  "title": "A.I. may threaten vital tool for digital security, NSA fears",
+  "title": "AI may threaten vital tool for digital security, NSA fears",
   "date": "2026-12-08T18:55:56Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nsa"
+  ],
+  "summary": "The NSA is concerned that AI could pose a threat to an essential tool used for digital security, according to a report from The New York Times.",
+  "key_points": [
+    "The NSA fears AI could undermine a key digital security tool"
+  ],
+  "why_it_matters": "Warnings from the NSA highlight growing national security concerns that advancing AI capabilities could weaken core digital defenses.",
+  "outlook": {
+    "side": "bad",
+    "score": -60,
+    "why": "NSA fears AI could undermine a vital tool for digital security",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
@@ -26,6 +36,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:24Z"
 }

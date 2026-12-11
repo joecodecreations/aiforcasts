@@ -5,12 +5,25 @@
   "date": "2026-09-29T14:25:41Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude",
-    "claude-code"
+    "claude.ai",
+    "claude code",
+    "claude cowork",
+    "claude api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude hit a partial outage with elevated error rates. The company's status page said the web product, the API, the coding assistant, and the Cowork feature were affected.",
+  "key_points": [
+    "Anthropic status page reported elevated errors on Claude services",
+    "Web product, API, coding assistant, and Cowork were affected"
+  ],
+  "why_it_matters": "People using Claude for chat, coding, or API work may see failed requests until service recovers.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Partial Claude outage with elevated errors across web, API, and coding",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/4xvtc2gnq73l",
@@ -29,6 +42,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:37Z"
 }

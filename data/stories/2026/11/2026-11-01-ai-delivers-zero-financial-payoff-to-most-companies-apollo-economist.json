@@ -1,13 +1,24 @@
 {
   "id": "s-b23877b88e69",
   "slug": "ai-delivers-zero-financial-payoff-to-most-companies-apollo-economist",
-  "title": "AI delivers 'zero financial payoff' to most companies, Apollo economist says",
+  "title": "AI delivers zero financial payoff to most companies, Apollo economist says",
   "date": "2026-11-01T22:10:45Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "apollo"
+  ],
+  "summary": "An economist at Apollo said artificial intelligence has produced no financial return for most US companies outside the technology sector, according to TechCrunch. The assessment contrasts heavy corporate spending on AI with the lack of measurable financial gains across non-tech industries.",
+  "key_points": [
+    "An Apollo economist reported zero financial payoff from AI for most non-tech US companies",
+    "The comments highlight a gap between corporate AI spending and financial returns"
+  ],
+  "why_it_matters": "Skepticism from financial analysts could increase pressure on businesses and AI vendors to demonstrate measurable returns on AI investments.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Lack of measurable financial returns outside tech highlights a gap between AI spending and real value",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:16Z"
 }

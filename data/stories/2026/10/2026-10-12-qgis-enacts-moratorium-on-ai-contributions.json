@@ -4,10 +4,22 @@
   "title": "QGIS enacts moratorium on AI contributions",
   "date": "2026-10-12T11:22:24Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "qgis",
+    "github"
+  ],
+  "summary": "The QGIS project has put a moratorium on AI contributions, according to a GitHub post. The change formally updates the project's AI policy to prohibit AI-generated contributions.",
+  "key_points": [
+    "QGIS enacted a formal moratorium blocking AI contributions on GitHub",
+    "The updated policy strictly disallows AI-generated submissions to the project"
+  ],
+  "why_it_matters": "Open-source contributors and maintainers face stricter project-level rules as communities decide whether to accept AI-assisted code.",
+  "outlook": {
+    "side": "bad",
+    "score": -18,
+    "why": "Major open-source project formally bans AI-generated code contributions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/qgis/QGIS-Enhancement-Proposals/pull/387",
@@ -30,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:25Z"
 }

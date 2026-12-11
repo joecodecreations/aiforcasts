@@ -1,15 +1,26 @@
 {
   "id": "s-c35e0b6aa8bd",
   "slug": "cerebras-deploys-trillion-parameter-ai-models",
-  "title": "Cerebras Deploys Trillion-Parameter AI Models",
+  "title": "Cerebras deploys trillion-parameter AI models",
   "date": "2026-10-25T01:33:49Z",
   "category": "hardware",
   "tags": [
-    "cerebras"
+    "cerebras",
+    "wse-3t"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cerebras says it spreads trillion-parameter frontier models across WSE-3T wafers for scalable inference. The company cites throughput of 1,000–2,000+ tokens per second.",
+  "key_points": [
+    "Cerebras runs trillion-parameter frontier models on WSE-3T wafers",
+    "Cited inference speed is 1,000–2,000+ tokens per second",
+    "Focus is scalable inference for frontier-scale models"
+  ],
+  "why_it_matters": "Wafer-scale systems change how labs host and serve the largest AI models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Wafer-scale hardware deploys trillion-parameter models at high inference throughput, expanding scalable AI serving capacity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
@@ -32,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:32Z"
 }

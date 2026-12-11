@@ -1,16 +1,26 @@
 {
   "id": "s-a309e17eedca",
   "slug": "cohere-transcribe-2-open-weight-speech-recognition",
-  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "title": "Cohere Transcribe 2: open-weight speech recognition",
   "date": "2026-12-07T19:49:54Z",
   "category": "open-source",
   "tags": [
     "cohere",
-    "open-weights"
+    "cohere-transcribe-2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cohere launched Cohere Transcribe 2, an open-weight speech recognition model that, as of December 2026, leads open-weight systems on English word error rate. The release includes a 450M Nano model and word-level timestamps.",
+  "key_points": [
+    "Cohere Transcribe 2 is an open-weight speech recognition model",
+    "Cohere reports the best English word error rate among open-weight models in December 2026",
+    "The release adds a 450M Nano model and word-level timestamps"
+  ],
+  "why_it_matters": "Builders can ship open speech recognition with stronger English accuracy, timestamps, and a smaller Nano option.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Open-weight speech recognition model improves English accuracy and adds a compact Nano option",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cohere.com/blog/transcribe-2",
@@ -33,6 +43,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

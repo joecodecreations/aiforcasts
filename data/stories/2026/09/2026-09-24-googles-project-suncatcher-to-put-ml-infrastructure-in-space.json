@@ -1,15 +1,25 @@
 {
   "id": "s-3a94dd6391c9",
   "slug": "googles-project-suncatcher-to-put-ml-infrastructure-in-space",
-  "title": "Google’s Project Suncatcher to put ML infrastructure in space",
+  "title": "Google's Project Suncatcher aims to place ML infrastructure in space",
   "date": "2026-09-24T13:53:29Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
-    "google"
+    "google",
+    "project suncatcher"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google announced Project Suncatcher, an initiative to place machine learning infrastructure in space. According to Google, the effort involves testing whether hardware can survive space conditions and developing cooling systems for AI chips.",
+  "key_points": [
+    "Google is developing Project Suncatcher to deploy machine learning infrastructure in space",
+    "The project tests hardware durability in space and designs cooling systems for AI chips"
+  ],
+  "why_it_matters": "Orbital compute research explores whether space-based hardware can support future AI workloads outside terrestrial data centers.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Google researches orbital ML hardware that could ease terrestrial data-center limits",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
@@ -32,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:34Z"
 }

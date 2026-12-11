@@ -1,13 +1,25 @@
 {
   "id": "s-a12e08a19c6f",
   "slug": "why-i-worry-about-superhuman-ai-persuasion",
-  "title": "Why I worry about superhuman AI persuasion",
+  "title": "Forethought essay warns of risks from superhuman AI persuasion",
   "date": "2026-12-08T19:15:16Z",
-  "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "forethought"
+  ],
+  "summary": "An essay published on newsletter.forethought.org warns that while AI manipulation and social influence currently match human levels, they could soon surpass human ability. The piece argues that superhuman persuasion could play a central role in early pathways to an AI takeover.",
+  "key_points": [
+    "Current AI social influence and manipulation remain within the human range",
+    "The essay warns these capabilities could soon become superhuman",
+    "Superhuman persuasion could be central to early routes to AI takeover"
+  ],
+  "why_it_matters": "Safety researchers are flagging persuasive AI systems as a near-term alignment risk that may emerge before other takeover scenarios.",
+  "outlook": {
+    "side": "bad",
+    "score": -60,
+    "why": "Essay warns superhuman AI persuasion could enable early AI takeover pathways",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
@@ -30,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:24Z"
 }

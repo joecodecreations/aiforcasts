@@ -1,13 +1,24 @@
 {
   "id": "s-da2138201611",
   "slug": "how-to-write-with-an-llm",
-  "title": "How to Write with an LLM",
+  "title": "How to write with an LLM",
   "date": "2026-09-17T21:48:38Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "a final ward"
+  ],
+  "summary": "An essay from A Final Ward outlines a method for using large language models without flattening a writer's voice. The author recommends 2 core rules: reject every phrasing suggestion from the model and ignore its encouragement, while delegating tedious tasks to it.",
+  "key_points": [
+    "A Final Ward advises writers never to accept wording suggested by an LLM",
+    "The piece recommends ignoring model encouragement and offloading tedious writing tasks instead"
+  ],
+  "why_it_matters": "Clear editorial boundaries help writers use language models for routine support without losing originality or voice.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical habits help people use language models for tedious work while preserving human creativity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/",
@@ -30,6 +41,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

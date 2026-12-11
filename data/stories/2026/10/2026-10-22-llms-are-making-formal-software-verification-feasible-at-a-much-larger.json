@@ -3,13 +3,23 @@
   "slug": "llms-are-making-formal-software-verification-feasible-at-a-much-larger",
   "title": "LLMs are making formal software verification feasible at a much larger scale",
   "date": "2026-10-22T22:54:43Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, large language models are enabling formal software verification across far bigger codebases. Using Claude, the company verified security guarantees across compiled binaries for 123 open-source libraries. During the process, the model also uncovered software bugs that had gone unnoticed for years.",
+  "key_points": [
+    "Anthropic used Claude to verify security guarantees across 123 compiled open-source libraries",
+    "The verification effort uncovered long-standing bugs that had gone undetected for years"
+  ],
+  "why_it_matters": "Automating formal verification with language models could help security teams mathematically check widely used open-source libraries and catch hidden bugs faster.",
+  "outlook": {
+    "side": "good",
+    "score": 60,
+    "why": "LLMs formally verified security guarantees across 123 open-source libraries and uncovered long-standing hidden software bugs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/formal-verification",
@@ -32,6 +42,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:06Z"
 }

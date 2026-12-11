@@ -11,7 +11,9 @@ from __future__ import annotations
 
 import hashlib
 import html
+import importlib.util
 import json
+import types
 import math
 import os
 import re
@@ -32,8 +34,9 @@ sys.path.insert(0, str(ROOT))
 from pipeline.common import (  # noqa: E402
     CONTENT, DATA, categories, domain_of, load_stories, parse_iso, site_config, story_url,
 )
+from pipeline.outlook import outlook_for  # noqa: E402
 
-OUT = ROOT / "_site"
+OUT = Path(os.environ["AIF_OUT"]).resolve() if os.environ.get("AIF_OUT") else ROOT / "_site"
 WEB = ROOT / "web"
 BASE_PATH = os.environ.get("BASE_PATH", "").rstrip("/")
 BUILD_TIME = datetime.now(timezone.utc).replace(microsecond=0)
@@ -203,7 +206,10 @@ def prepare_stories() -> list[dict]:
         if img and not str(img.get("url", "")).startswith("https://"):
             img = None
         hn = (s.get("signals") or {}).get("hn_id")
+        o = outlook_for(s)
         s.update({
+            "outlook": o,
+            "side": o["side"],
             "dt": dt,
             "day": dt.strftime("%Y-%m-%d"),
             "url": story_url(s),
@@ -375,6 +381,98 @@ def json_feed(title: str, path: str, link: str, items: list[dict]) -> str:
 
 # --------------------------------------------------------------------------- build
 
+
+SIDES = {
+    "good": {"key": "good", "label": "Good AI", "long": "Good AI outcomes", "tagline": "Toward a better future: cures, discoveries, abundance, safety wins",
+             "color": "#0f9d76", "path": "/good/"},
+    "bad": {"key": "bad", "label": "Bad AI", "long": "Bad AI outcomes", "tagline": "Toward a worse future: weapons, surveillance, scams, job loss, loss of control",
+            "color": "#d6453d", "path": "/bad/"},
+}
+WINDOWS = [("7d", "Last 7 days", 7), ("30d", "Last 30 days", 30), ("60d", "Last 60 days", 60),
+           ("6m", "Last 6 months", 182), ("1y", "Last year", 365), ("5y", "Last 5 years", 1826)]
+
+
+def _split(items: list[dict]) -> dict:
+    g = sum(1 for s in items if s["side"] == "good")
+    b = len(items) - g
+    n = len(items)
+    return {"good": g, "bad": b, "total": n,
+            "good_pct": round(100 * g / n, 1) if n else None,
+            "bad_pct": round(100 * b / n, 1) if n else None,
+            "avg_score": round(sum(s["outlook"]["score"] for s in items) / n, 1) if n else None}
+
+
+def outlook_summary(stories: list[dict], by_cat: dict, topics: dict) -> dict:
+    """Everything the side switch, the Good/Bad hubs and the /data/ page show. Written to /data/outlook.json."""
+    end = BUILD_TIME
+    windows = []
+    for key, label, days in WINDOWS:
+        cur = [s for s in stories if s["dt"] > end - timedelta(days=days)]
+        prev = [s for s in stories if end - timedelta(days=2 * days) < s["dt"] <= end - timedelta(days=days)]
+        w = {"key": key, "label": label, "days": days, **_split(cur)}
+        ps = _split(prev)
+        w["prev_good_pct"] = ps["good_pct"]
+        w["delta"] = round(w["good_pct"] - ps["good_pct"], 1) if w["good_pct"] is not None and ps["good_pct"] is not None else None
+        windows.append(w)
+    total = {"key": "all", "label": "All time", **_split(stories)}
+
+    daily_map: dict[str, list[int]] = {}
+    for s in stories:
+        row = daily_map.setdefault(s["day"], [0, 0, 0])
+        row[0 if s["side"] == "good" else 1] += 1
+        row[2] += s["outlook"]["score"]
+    daily = []
+    if stories:
+        d0 = datetime.strptime(stories[-1]["day"], "%Y-%m-%d")
+        d1 = datetime.strptime(stories[0]["day"], "%Y-%m-%d")
+        d = d0
+        while d <= d1:
+            k = d.strftime("%Y-%m-%d")
+            g, b, sc = daily_map.get(k, [0, 0, 0])
+            daily.append([k, g, b, sc])
+            d += timedelta(days=1)
+
+    cats_out = []
+    for c in CATS:
+        items = by_cat.get(c["slug"]) or []
+        if not items:
+            continue
+        recent = [s for s in items if s["dt"] > end - timedelta(days=30)]
+        cats_out.append({"slug": c["slug"], "name": c["name"], "short": c["short"], "color": c["color"],
+                         **_split(items), "d30": _split(recent),
+                         "url": u(f"/category/{c['slug']}/"), "good_url": u(f"/good/{c['slug']}/"),
+                         "bad_url": u(f"/bad/{c['slug']}/")})
+
+    topics_out = []
+    for slug, items in sorted(topics.items(), key=lambda kv: -len(kv[1]))[:48]:
+        topics_out.append({"slug": slug, "name": topic_name(slug), **_split(items), "url": u(f"/topic/{slug}/")})
+
+    def mini(s: dict) -> dict:
+        return {"d": s["day"], "t": s["title"], "u": u(s["url"]), "side": s["side"], "score": s["outlook"]["score"],
+                "why": s["outlook"].get("why") or "", "by": s["outlook"].get("by"), "c": s["category"],
+                "imp": s["importance"], "img": (s.get("image") or {}).get("url")}
+
+    notable = sorted(stories, key=lambda s: (s["importance"] + abs(s["outlook"]["score"]) / 4, s["dt"]), reverse=True)[:500]
+    notable.sort(key=lambda s: s["dt"])
+    last30 = [s for s in stories if s["dt"] > end - timedelta(days=30)]
+    rank = lambda s: abs(s["outlook"]["score"]) * (1 + s["importance"] / 100)  # noqa: E731
+    best = sorted([s for s in last30 if s["side"] == "good"], key=rank, reverse=True)[:6]
+    worst = sorted([s for s in last30 if s["side"] == "bad"], key=rank, reverse=True)[:6]
+    by_method = defaultdict(int)
+    for s in stories:
+        by_method[s["outlook"].get("by") or "rules"] += 1
+    return {
+        "generated": iso(BUILD_TIME), "first_day": stories[-1]["day"] if stories else None,
+        "latest_day": stories[0]["day"] if stories else None,
+        "sides": SIDES, "total": total, "windows": windows,
+        "daily_fields": ["day", "good", "bad", "score_sum"], "daily": daily,
+        "categories": cats_out, "topics": topics_out,
+        "notable": [mini(s) for s in notable],
+        "extremes": {"good": [mini(s) for s in best], "bad": [mini(s) for s in worst]},
+        "method": dict(by_method),
+    }
+
+
 def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -420,6 +518,8 @@ def main() -> None:
     trending = sorted(trend_counts, key=lambda k: (-trend_counts[k], k))[:14]
     cat_counts = {c["slug"]: len(by_cat[c["slug"]]) for c in CATS}
     nav_cats = CATS
+    outlook = outlook_summary(stories, by_cat, topics)
+    win = {w["key"]: w for w in outlook["windows"]}
 
     env.globals.update(
         site=SITE, u=u, abs_url=abs_url, fmt_date=fmt_date, iso=iso, plain=plain,
@@ -427,6 +527,7 @@ def main() -> None:
         build_time=BUILD_TIME, latest_dt=latest_dt, year=BUILD_TIME.year,
         total_stories=len(stories), has_predictions=bool(predictions),
         topics=topics, topic_name=topic_name, topic_slug=topic_slug, trending=trending,
+        outlook=outlook, sides=SIDES, win=win,
     )
 
     def render(tpl: str, out_path: str, **ctx) -> None:
@@ -643,6 +744,74 @@ def main() -> None:
                description=pg.get("description", SITE["description"]),
                og_image=abs_url(u("/static/img/og-default.png")), jsonld=ld(org_ld()))
 
+    # ---- Good AI / Bad AI hubs, side feeds and per-field side pages
+    write("/data/outlook.json", json.dumps(outlook, ensure_ascii=False, separators=(",", ":")))
+    week_start = BUILD_TIME - timedelta(days=7)
+    side_rank = lambda s: abs(s["outlook"]["score"]) * (1 + s["importance"] / 100)  # noqa: E731
+    side_urls: list[tuple[str, datetime, str]] = []
+    for side, sm in SIDES.items():
+        other = SIDES["bad" if side == "good" else "good"]
+        items = [s for s in stories if s["side"] == side]
+        top_week = sorted([s for s in items if s["dt"] >= week_start], key=side_rank, reverse=True)[:7]
+        groups = [(None, items)] + [(c, [s for s in by_cat[c["slug"]] if s["side"] == side]) for c in CATS]
+        for c, group in groups:
+            if not group:
+                continue
+            base = f"/{side}/" if c is None else f"/{side}/{c['slug']}/"
+            pages_n = max(1, math.ceil(len(group) / PER_PAGE))
+            name = sm["label"] if c is None else f"{sm['label']}: {c['name']}"
+            desc = (f"{sm['long']} in AI news: {sm['tagline'].lower()}. {len(group):,} stories, summarized with links to the sources."
+                    if c is None else
+                    f"{c['name']} AI news that points toward {'a better' if side == 'good' else 'a worse'} future. {len(group):,} stories, summarized with links to the sources.")
+            for n in range(1, pages_n + 1):
+                chunk = group[(n - 1) * PER_PAGE: n * PER_PAGE]
+                path = base if n == 1 else f"{base}page/{n}/"
+                crumbs = [("Home", "/"), (sm["label"], f"/{side}/")] + ([(c["name"], base)] if c else [])
+                nodes = [org_ld(), {
+                    "@type": "CollectionPage", "@id": abs_url(u(path)), "name": f"{name} — AI news",
+                    "description": desc, "isPartOf": {"@id": f"{SITE_URL}/#website"},
+                    "mainEntity": {"@type": "ItemList", "itemListElement": [
+                        {"@type": "ListItem", "position": i + 1, "url": abs_url(u(x["url"])), "name": x["title"]}
+                        for i, x in enumerate(chunk[:20])]},
+                }, breadcrumbs_ld(crumbs)]
+                cat_split = None
+                if c is not None:
+                    cat_split = next((x for x in outlook["categories"] if x["slug"] == c["slug"]), None)
+                render("side.html", path, side=sm, other=other, c=c, items=chunk, page=n, pages=pages_n,
+                       base=base, count=len(group), top_week=top_week if (c is None and n == 1) else [],
+                       cat_split=cat_split, title=f"{name} — AI news" + (f" (page {n})" if n > 1 else ""),
+                       description=desc, og_image=abs_url(u(f"/static/img/og-{side}.png")), jsonld=ld(*nodes),
+                       feed_path=f"/{side}/feed.xml", body_side=side)
+            side_urls.append((base, group[0]["dt"], "daily"))
+        write(f"/{side}/feed.xml", rss(f"{SITE['name']} — {sm['long']}", f"/{side}/feed.xml", f"/{side}/",
+                                       f"{sm['long']} in AI news: {sm['tagline'].lower()}.",
+                                       [story_feed_item(x) for x in items[:60]]))
+
+    # ---- page modules: web/pages_*.py each define build(ctx) (the /data/ and /superintelligence/ pages)
+    ctx = types.SimpleNamespace(
+        env=env, render=render, write=write, stories=stories, cats=CATS, cat=CAT, by_cat=by_cat,
+        by_day=by_day, by_month=by_month, topics=topics, topic_name=topic_name, topic_slug=topic_slug,
+        outlook=outlook, sides=SIDES, site=SITE, site_url=SITE_URL, build_time=BUILD_TIME, root=ROOT,
+        out=OUT, web=WEB, data=DATA, u=u, abs_url=abs_url, ld=ld, org_ld=org_ld, breadcrumbs_ld=breadcrumbs_ld,
+        fmt_date=fmt_date, iso=iso, plain=plain, rss=rss, story_feed_item=story_feed_item, asset_hash=asset_hash,
+        sitemap=[], llms=[], home={},
+    )
+    for mod_path in sorted(WEB.glob("pages_*.py")):
+        spec = importlib.util.spec_from_file_location(f"aif_{mod_path.stem}", mod_path)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        mod.build(ctx)
+    # Until the chart modules exist, keep the nav links working with a simple page.
+    for path, name, desc in (("/data/", "Good AI vs Bad AI, by the numbers", "Charts of the Good AI vs Bad AI split are being built."),
+                             ("/superintelligence/", "Superintelligence watch", "Charts of AI growth toward superintelligence are being built.")):
+        if not (OUT / path.strip("/") / "index.html").exists():
+            pg = {"title": name, "slug": path.strip("/"), "url": path,
+                  "html": f"<p>{desc} Check back later today.</p><p>All time so far: {outlook['total']['good_pct']}% of "
+                          f"{outlook['total']['total']:,} stories lean Good AI and {outlook['total']['bad_pct']}% lean Bad AI. "
+                          f"Raw numbers: <a href=\"{u('/data/outlook.json')}\">outlook.json</a>.</p>"}
+            render("page.html", path, pg=pg, title=name, description=desc, noindex=True,
+                   og_image=abs_url(u("/static/img/og-default.png")), jsonld=ld(org_ld()))
+
     # ---- home
     window = [s for s in stories if s["dt"] >= latest_dt - timedelta(hours=36)]
     if len(window) < 8:
@@ -668,7 +837,9 @@ def main() -> None:
         months=months_sorted[:12], by_month=by_month,
         title=f"{SITE['name']} — AI news by field, summarized daily", description=SITE["description"],
         og_image=abs_url(u(SITE["og_default"])), jsonld=ld(org_ld(), website), home=True,
-        feed_path="/feed.xml",
+        feed_path="/feed.xml", glance=ctx.home, side_top={
+            sd: sorted([s for s in stories if s["side"] == sd and s["dt"] >= week_start], key=side_rank, reverse=True)[:4]
+            for sd in SIDES},
     )
 
     # ---- search, 404
@@ -695,6 +866,8 @@ def main() -> None:
     for c in CATS:
         if by_cat[c["slug"]]:
             urls.append((f"/category/{c['slug']}/", by_cat[c["slug"]][0]["dt"], "daily"))
+    urls.extend(side_urls)
+    urls.extend(ctx.sitemap)
     for m in months_sorted:
         urls.append((f"/archive/{m[:4]}/{m[5:]}/", by_month[m][0]["updated_dt"], "weekly"))
     for d, items in by_day.items():
@@ -766,6 +939,11 @@ def main() -> None:
         f"- [Predictions]({abs_url(u('/predictions/'))}): dated forecasts about where AI is heading",
         f"- [Archive]({abs_url(u('/archive/'))}): every day and month since {months_sorted[-1] if months_sorted else ''}",
         f"- [RSS feed]({abs_url(u('/feed.xml'))}) and [JSON feed]({abs_url(u('/feed.json'))})",
+        f"- [Good AI]({abs_url(u('/good/'))}) and [Bad AI]({abs_url(u('/bad/'))}): every story is sorted by whether it "
+        f"points toward a better or a worse AI future. All time: {outlook['total']['good_pct']}% good, "
+        f"{outlook['total']['bad_pct']}% bad; last 30 days: {win['30d']['good_pct']}% good. "
+        f"Raw numbers: {abs_url(u('/data/outlook.json'))}",
+        *ctx.llms,
         "",
         "## Categories",
         "",
@@ -787,7 +965,7 @@ def main() -> None:
 
     n_files = sum(1 for _ in OUT.rglob("*") if _.is_file())
     print(json.dumps({"stories": len(stories), "predictions": len(predictions), "files": n_files,
-                      "out": str(OUT.relative_to(ROOT)), "base_path": BASE_PATH or "/"}))
+                      "out": str(OUT), "base_path": BASE_PATH or "/"}))
 
 
 if __name__ == "__main__":

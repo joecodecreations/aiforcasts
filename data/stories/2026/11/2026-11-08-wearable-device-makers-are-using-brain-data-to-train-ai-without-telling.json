@@ -3,11 +3,22 @@
   "slug": "wearable-device-makers-are-using-brain-data-to-train-ai-without-telling",
   "title": "Wearable device makers are using brain data to train AI without telling users",
   "date": "2026-11-08T02:02:38Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "science"
+  ],
+  "summary": "According to Science, companies that sell wearables are training AI systems on neural signals collected from customers without disclosing that practice.",
+  "key_points": [
+    "Science reports wearables firms train AI on users' neural signals",
+    "Customers are not informed about that use of their data"
+  ],
+  "why_it_matters": "People who wear brain-sensing gadgets may have neural data used for AI training without consent.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Wearable makers train AI on customers' neural signals without disclosure or user consent",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users",
@@ -26,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:26Z"
 }

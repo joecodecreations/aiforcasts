@@ -4,10 +4,22 @@
   "title": "Patch the Planet: global response coordination as agents uncover vulnerabilities",
   "date": "2026-10-21T14:03:43Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openai",
+    "patch the planet"
+  ],
+  "summary": "OpenAI announced Patch the Planet, a coordination effort linking security researchers, software maintainers, and incident responders. According to OpenAI, the initiative is designed to help fix critical security flaws in open-source projects as automated agents discover vulnerabilities.",
+  "key_points": [
+    "OpenAI launched Patch the Planet to coordinate global responses to newly discovered software vulnerabilities",
+    "The effort connects security researchers, open-source maintainers, and incident responders to fix critical flaws"
+  ],
+  "why_it_matters": "Coordinating maintainers and responders could help open-source projects patch critical bugs faster as automated agents find more vulnerabilities.",
+  "outlook": {
+    "side": "good",
+    "score": 52,
+    "why": "Coordinates global patching as agents find critical open-source vulnerabilities",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
@@ -30,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:28Z"
 }

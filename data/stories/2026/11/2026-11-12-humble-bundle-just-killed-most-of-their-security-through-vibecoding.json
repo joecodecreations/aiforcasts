@@ -1,13 +1,25 @@
 {
   "id": "s-5a43f428431e",
   "slug": "humble-bundle-just-killed-most-of-their-security-through-vibecoding",
-  "title": "\"Humble Bundle just killed most of their security through vibecoding\"",
+  "title": "Humble Bundle website update removes two-factor authentication",
   "date": "2026-11-12T06:52:48Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "humble-bundle"
+  ],
+  "summary": "A SpaceBattles post says Humble Bundle launched a new website that stripped major account protections. Two-factor authentication is gone, and logins no longer request tokens, so a password alone is enough. The post ties the weak security to vibecoding.",
+  "key_points": [
+    "Humble Bundle’s new site dropped two-factor authentication",
+    "Logins now depend on passwords alone, SpaceBattles says",
+    "The post links the security loss to vibecoding"
+  ],
+  "why_it_matters": "Weaker login protections on a major digital storefront raise account-theft risks for customers.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Website update linked to vibecoding removed two-factor authentication, increasing account-theft risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/",
@@ -26,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:42Z"
 }

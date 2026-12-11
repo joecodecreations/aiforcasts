@@ -1,15 +1,28 @@
 {
   "id": "s-8499e5245393",
   "slug": "show-hn-i-built-a-tool-to-track-what-ai-leaders-say-and-how-their-views",
-  "title": "Show HN: I built a tool to track what AI leaders say and how their views change",
+  "title": "Tool tracks what AI leaders say and how their views change",
   "date": "2026-10-14T01:09:13Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "apple"
+    "youtube",
+    "spotify",
+    "apple podcasts",
+    "blumify"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A free web tool accepts a YouTube, Spotify, or Apple Podcasts link and returns a transcript, summary, chapters, and notes on a shareable page. Blumify presents it as a way to follow what AI leaders say and how those positions shift over time.",
+  "key_points": [
+    "Users paste YouTube, Spotify, or Apple Podcasts links for transcripts and summaries",
+    "Output includes chapters and notes on a page built for sharing",
+    "The free tool is framed around tracking AI leaders' shifting views"
+  ],
+  "why_it_matters": "People who follow AI policy and product claims get a faster way to review leaders' public remarks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Free tool helps the public track AI leaders' statements and shifting positions over time",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blumify.io/people",
@@ -32,6 +45,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:56Z"
 }

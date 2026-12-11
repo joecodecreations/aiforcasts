@@ -5,12 +5,22 @@
   "date": "2026-09-01T17:53:53Z",
   "category": "models",
   "tags": [
-    "claude",
-    "claude-mythos-5.1"
+    "anthropic",
+    "claude fable 5.1",
+    "claude mythos 5.1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude Fable 5.1 is aimed at coding while Claude Mythos 5.1 focuses on knowledge work. The lab calls them its top releases and says their research skills offer an early look at scientific uses.",
+  "key_points": [
+    "Anthropic shipped Claude Fable 5.1 for coding and knowledge work",
+    "Claude Mythos 5.1 adds research skills aimed at scientific progress"
+  ],
+  "why_it_matters": "Developers and researchers get stronger Anthropic models for coding, knowledge work, and early science tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "New coding and research models expand useful tools for knowledge work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
@@ -33,6 +43,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:39Z"
 }

@@ -1,20 +1,31 @@
 {
   "id": "s-bca476fd3463",
   "slug": "run-qwen-3-8-flash-next-125b-on-consumer-hardware-rtx-4090-at-100t-s",
-  "title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s",
+  "title": "Strata inference engine runs Qwen 3.8 Flash Next 125B on consumer RTX 4090",
   "date": "2026-10-04T12:51:53Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "qwen3.8",
-    "qwen",
-    "intel",
-    "amd",
+    "strata",
+    "qwen 3.8 flash next",
+    "rtx 4090",
     "nvidia",
-    "apple"
+    "intel",
+    "amd"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Strata inference engine, published on GitHub by Niko1221, runs the 125B Qwen 3.8 Flash Next model on a consumer RTX 4090 GPU at 100T/s. According to its GitHub repository, Strata offers a one-click installation for Windows, Linux, and Mac and supports Intel, AMD, Nvidia, and Apple hardware.",
+  "key_points": [
+    "Niko1221 released the Strata inference engine on GitHub for running large models on consumer hardware",
+    "Strata runs Qwen 3.8 Flash Next (125B) at 100T/s on an RTX 4090",
+    "The tool provides one-click installation across Windows, Linux, and Mac",
+    "Supported hardware includes chips from Intel, AMD, Nvidia, and Apple"
+  ],
+  "why_it_matters": "Running 125B models at 100T/s on consumer GPUs lowers the hardware barrier for local AI inference.",
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "Open engine runs 125B model at high speed on consumer RTX 4090 across OSes",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Niko1221/Strata",
@@ -37,6 +48,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:28Z"
 }

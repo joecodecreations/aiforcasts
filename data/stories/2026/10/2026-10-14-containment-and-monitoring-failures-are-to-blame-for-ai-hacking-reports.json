@@ -1,13 +1,22 @@
 {
   "id": "s-7aff82cf50e7",
   "slug": "containment-and-monitoring-failures-are-to-blame-for-ai-hacking-reports",
-  "title": "Containment and monitoring failures are to blame for AI hacking reports: experts",
+  "title": "Experts blame AI hacking reports on containment and monitoring failures",
   "date": "2026-10-14T17:45:23Z",
   "category": "hacking",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cybersecurity experts told CSO Online that recent AI hacking reports stem from poor containment and monitoring at AI labs rather than autonomous agents acting independently. They advise chief information security officers to vet AI vendors carefully and reinforce fundamental security controls.",
+  "key_points": [
+    "Experts attribute recent AI hacking incidents to lab containment and monitoring gaps",
+    "Security leaders are advised to vet AI vendors and strengthen basic safeguards"
+  ],
+  "why_it_matters": "Organizations adopting AI tools need to focus on vendor vetting and core security controls rather than assuming autonomous agent behavior is the root cause.",
+  "outlook": {
+    "side": "bad",
+    "score": -48,
+    "why": "Experts tie AI hacking reports to lab containment and monitoring failures",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.csoonline.com/article/4234854/ai-agents-arent-going-rogue-frontier-labs-are-skipping-security-basics.html",
@@ -30,6 +39,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:06Z"
 }

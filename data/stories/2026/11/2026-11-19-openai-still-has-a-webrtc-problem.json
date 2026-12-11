@@ -16,6 +16,12 @@
     "Media over QUIC says MoQ avoids that word loss"
   ],
   "why_it_matters": "Voice product reliability for OpenAI users depends on how live audio is transported.",
+  "outlook": {
+    "side": "bad",
+    "score": -12,
+    "why": "OpenAI voice drops spoken words over WebRTC, forcing users to repeat",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://moq.dev/blog/webrtc-is-still-the-problem/",

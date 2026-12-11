@@ -5,12 +5,22 @@
   "date": "2026-10-31T21:49:07Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says ChatGPT and Codex now share one usage allowance on Plus, Pro, and Business plans. The company explains how the shared pool works and what subscribers should do when they hit the limit.",
+  "key_points": [
+    "ChatGPT and Codex share one allowance on Plus, Pro, and Business",
+    "OpenAI published guidance for users who reach the shared limit"
+  ],
+  "why_it_matters": "Plus, Pro, and Business users must budget ChatGPT and Codex against a single combined cap.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Routine product change merges ChatGPT and Codex usage into one shared allowance",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
@@ -29,6 +39,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

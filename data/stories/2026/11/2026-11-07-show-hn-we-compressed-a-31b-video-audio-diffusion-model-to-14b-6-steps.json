@@ -1,15 +1,29 @@
 {
   "id": "s-f45973610354",
   "slug": "show-hn-we-compressed-a-31b-video-audio-diffusion-model-to-14b-6-steps",
-  "title": "Show HN: We compressed a 31B video+audio diffusion model to 14B, 6 steps, INT8",
+  "title": "Video Rebirth compresses 31B MiniMax-H3 video-audio model to 13.7B",
   "date": "2026-11-07T15:16:01Z",
   "category": "open-source",
   "tags": [
-    "minimax"
+    "video rebirth",
+    "hyperflow h3 flash",
+    "minimax-h3",
+    "github",
+    "gguf"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Video Rebirth released HyperFlow H3 Flash on GitHub, a compressed version of the 31B MiniMax-H3 diffusion model for joint video and audio generation. The new release shrinks the model to 13.7B parameters, or roughly 14B, and runs in 4 to 8 steps, including a 6-step configuration. It is available in INT8 and GGUF formats.",
+  "key_points": [
+    "HyperFlow H3 Flash compresses the 31B MiniMax-H3 video and audio diffusion model to 13.7B parameters",
+    "The compressed model generates joint video and audio in 4 to 8 steps, including 6-step inference",
+    "Video Rebirth published the release on GitHub with support for INT8 and GGUF formats"
+  ],
+  "why_it_matters": "Smaller, quantized models with fewer diffusion steps make joint video and audio generation easier to run on less hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Open-source compression shrinks a 31B video-audio model to 13.7B, enabling faster inference on less hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
@@ -32,6 +46,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:32Z"
 }

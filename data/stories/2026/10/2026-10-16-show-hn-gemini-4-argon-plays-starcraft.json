@@ -1,16 +1,26 @@
 {
   "id": "s-3d3011b3b2f6",
   "slug": "show-hn-gemini-4-argon-plays-starcraft",
-  "title": "Show HN: Gemini 4 Argon plays StarCraft",
+  "title": "Gemini 4 Argon plays StarCraft on StarSkirmish",
   "date": "2026-10-16T14:18:44Z",
   "category": "models",
   "tags": [
-    "gemini-4",
-    "gemini"
+    "gemini 4 argon",
+    "starcraft",
+    "starskirmish"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "StarSkirmish showcased Gemini 4 Argon playing StarCraft on its platform. According to StarSkirmish, the project has large language models write code to compete in the game.",
+  "key_points": [
+    "Gemini 4 Argon is playing StarCraft through the StarSkirmish platform",
+    "StarSkirmish evaluates large language models by having them write code to play the game"
+  ],
+  "why_it_matters": "Having models write code to play strategy games offers a practical test of their programming and planning abilities.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Model writes code to play StarCraft, testing programming and planning skill",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://starskirmish.com/bench/v0-2/",
@@ -33,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:36Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-9e37c40a85b3",
   "slug": "ai-isn-t-replacing-sres-it-s-deskilling-them",
-  "title": "AI isn't replacing SREs, it's deskilling them",
+  "title": "AI is deskilling SREs rather than replacing them",
   "date": "2026-10-30T15:52:18Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "signoz",
+    "sre"
+  ],
+  "summary": "A newsletter.signoz.io piece argues that when AI covers 95% of incident response, site reliability engineers risk losing skill on the harder 5% that still needs people.",
+  "key_points": [
+    "AI may handle 95% of SRE incident response work",
+    "The remaining 5% may suffer if human skills fade"
+  ],
+  "why_it_matters": "Outage teams that lean on AI may be less ready when rare critical failures still need humans.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "AI covering most SRE incidents risks deskilling humans for the critical remainder",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling",
@@ -30,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:51Z"
 }

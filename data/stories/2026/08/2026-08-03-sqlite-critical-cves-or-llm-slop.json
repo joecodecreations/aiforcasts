@@ -1,13 +1,27 @@
 {
   "id": "s-6e38ee0db9d6",
   "slug": "sqlite-critical-cves-or-llm-slop",
-  "title": "SQLite Critical CVEs or LLM Slop?",
+  "title": "JFrog finds supply chain attack in compromised xinference PyPI releases",
   "date": "2026-08-03T11:28:54Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jfrog",
+    "xinference",
+    "pypi"
+  ],
+  "summary": "JFrog security researchers report a supply chain breach in the xinference project published on PyPI. Maintainers yanked three tainted releases spanning 2.6.0 to 2.6.2 after users noticed suspicious behavior. Anyone who installed or imported those builds should treat their environment as compromised, according to research.jfrog.com.",
+  "key_points": [
+    "JFrog flagged a supply chain attack against xinference on PyPI",
+    "Maintainers yanked three compromised releases from 2.6.0 to 2.6.2",
+    "Users who installed those builds should assume a full compromise"
+  ],
+  "why_it_matters": "Compromised AI tooling on PyPI can quietly infect developer machines and downstream systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Supply chain malware in an AI package puts developer environments at risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://research.jfrog.com/post/sqlite-critical-cves-or-llm-slops/",
@@ -30,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

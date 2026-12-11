@@ -1,13 +1,24 @@
 {
   "id": "s-bd43dca7b973",
   "slug": "zombie-stats-where-the-numbers-ai-quotes-come-from",
-  "title": "Zombie stats: Where the numbers AI quotes come from",
+  "title": "Trakkr traces 1,285 statistics cited by 5 AI assistants to their sources",
   "date": "2026-10-29T15:06:17Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "trakkr"
+  ],
+  "summary": "Trakkr investigated where AI assistants get the numbers they cite by asking 5 assistants 200 numeric questions. According to Trakkr, the study traced 1,285 cited statistics back to their original sources.",
+  "key_points": [
+    "Trakkr asked 5 AI assistants 200 questions requiring numerical answers",
+    "Researchers traced 1,285 statistics cited by the assistants back to their sources"
+  ],
+  "why_it_matters": "Auditing where AI assistants pull statistics helps users and developers assess the reliability of AI-generated facts.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Tracing cited AI statistics back to original sources improves transparency and factual reliability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://trakkr.ai/trakkr-research/zombie-stats",
@@ -30,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:03Z"
 }

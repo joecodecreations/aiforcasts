@@ -1,13 +1,25 @@
 {
   "id": "s-0913988ccbed",
   "slug": "show-hn-llmspeed-feel-how-fast-a-local-llm-runs-before-you-buy-the",
-  "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+  "title": "Llmspeed simulates local LLM speed before hardware purchases",
   "date": "2026-10-17T04:36:53Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "llmspeed"
+  ],
+  "summary": "Llmspeed lets users choose hardware and a model to preview how quickly a local LLM would run before buying gear. It estimates tokens per second and time-to-first-token from verified benchmarks covering GPUs, Macs, and other devices.",
+  "key_points": [
+    "Users pick hardware and a model to preview local LLM speed",
+    "Simulations cover tokens per second and time-to-first-token",
+    "Benchmarks span GPUs, Macs, and more devices"
+  ],
+  "why_it_matters": "Buyers can estimate local inference performance before spending on GPUs or Macs.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Benchmark simulator helps users estimate local LLM performance before purchasing hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://llmspeed.dev/",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:30Z"
 }

@@ -1,15 +1,27 @@
 {
   "id": "s-1673cfd4c00e",
   "slug": "previewing-the-model-hardware-standard",
-  "title": "Previewing the Model Hardware Standard",
+  "title": "Anthropic opens research preview of the Model Hardware Standard",
   "date": "2026-08-27T18:04:50Z",
-  "category": "models",
+  "category": "robotics",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "model hardware standard",
+    "mhs"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has opened a research preview of the Model Hardware Standard for a first cohort of scientific research labs and advanced manufacturers. The shared specification is meant to let AI agents operate physical devices safely.",
+  "key_points": [
+    "Anthropic launched a Model Hardware Standard research preview",
+    "The spec aims for safe AI-agent control of physical devices",
+    "First access goes to scientific labs and advanced manufacturers"
+  ],
+  "why_it_matters": "A common interface could make agent control of lab and factory gear safer.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Shared safe-device standards can reduce risk when agents control hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
@@ -32,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

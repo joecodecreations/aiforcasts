@@ -1,16 +1,29 @@
 {
   "id": "s-7cbf4c5315db",
   "slug": "weathernext-3",
-  "title": "WeatherNext 3",
+  "title": "Google DeepMind introduces WeatherNext 3 for hourly global forecasts",
   "date": "2026-09-03T16:06:08Z",
-  "category": "models",
+  "category": "science",
   "tags": [
+    "google deepmind",
+    "weathernext 3",
     "google",
+    "search",
+    "maps",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind has unveiled WeatherNext 3, describing it as the first global weather model capable of producing forecasts every hour. The system supplies localized weather data for individuals and businesses and is integrated into Google services including Search, Maps, and Gemini.",
+  "key_points": [
+    "WeatherNext 3 generates global weather forecasts on an hourly basis",
+    "Google is bringing the model's local data into Search, Maps, and Gemini"
+  ],
+  "why_it_matters": "More frequent global forecasts can help consumers and businesses plan around rapidly changing weather conditions.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Hourly global weather forecasting improves everyday planning and disaster readiness.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://deepmind.google/science/weathernext/",
@@ -33,6 +46,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:39Z"
 }

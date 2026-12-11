@@ -1,15 +1,26 @@
 {
   "id": "s-fdfa315dd9e2",
   "slug": "muse-metas-personal-ai-agent",
-  "title": "Muse – Meta’s personal AI agent",
+  "title": "Meta launches Muse, its personal AI agent",
   "date": "2026-09-08T19:25:00Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "meta"
+    "meta",
+    "muse",
+    "meta ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta introduced Muse, billed as a personal AI agent for everyday tasks. Meta AI says the product is designed to help people accomplish more across routine activities.",
+  "key_points": [
+    "Meta unveiled Muse as a personal AI agent",
+    "Product targets everyday tasks and getting more done"
+  ],
+  "why_it_matters": "A Meta personal agent expands how consumers may use AI for daily work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Consumer personal agent aims to help with everyday tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ai.meta.com/muse/",
@@ -32,6 +43,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

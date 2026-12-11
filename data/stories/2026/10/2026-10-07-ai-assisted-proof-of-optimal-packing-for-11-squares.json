@@ -4,10 +4,23 @@
   "title": "AI-assisted proof of optimal packing for 11 squares",
   "date": "2026-10-07T14:10:55Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "lean",
+    "11squaresformalized",
+    "queuingtheorydotcom"
+  ],
+  "summary": "A GitHub project from Queuingtheorydotcom uses Lean to formalize an optimality proof for packing 11 squares. The repository 11SquaresFormalized holds that AI-assisted formalization.",
+  "key_points": [
+    "Lean formalizes an optimality argument for packing 11 squares",
+    "Queuingtheorydotcom published the work as 11SquaresFormalized on GitHub"
+  ],
+  "why_it_matters": "Formal Lean proofs help mathematicians and AI builders verify hard packing results with machine-checkable certainty.",
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "An AI-assisted Lean formalization provides a machine-checkable optimality proof for packing 11 squares",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Queuingtheorydotcom/11SquaresFormalized",
@@ -30,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:41Z"
 }

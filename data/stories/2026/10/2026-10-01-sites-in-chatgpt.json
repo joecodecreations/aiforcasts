@@ -1,15 +1,25 @@
 {
   "id": "s-cc9eb70adea3",
   "slug": "sites-in-chatgpt",
-  "title": "Sites in ChatGPT",
+  "title": "ChatGPT adds Sites for building and sharing web projects",
   "date": "2026-10-01T22:22:21Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "chatgpt sites"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ChatGPT has introduced Sites, a feature for building websites, dashboards, games, slide decks, and apps, according to chatgpt.com. Users describe an idea, iterate on it through conversation, and share the resulting project.",
+  "key_points": [
+    "ChatGPT Sites builds websites, dashboards, games, slide decks, and apps",
+    "Users create and refine projects through conversation before sharing them"
+  ],
+  "why_it_matters": "Conversational site creation lowers the barrier for non-technical users to build and publish interactive web tools.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Conversational web-building tools lower technical barriers for users creating and sharing interactive projects",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://chatgpt.com/features/sites/",
@@ -32,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:33Z"
 }

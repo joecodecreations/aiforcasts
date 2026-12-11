@@ -1,17 +1,26 @@
 {
   "id": "s-99dd5e3bdc5c",
   "slug": "i-resigned-from-anthropic-today",
-  "title": "I resigned from Anthropic today",
+  "title": "Researcher resigns from Anthropic over race to self-improving AI",
   "date": "2026-09-09T00:40:40Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
     "anthropic",
-    "openai",
-    "agi"
+    "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post on X, a pretraining researcher said they resigned from Anthropic after three years of work at OpenAI and Anthropic. The author argues both companies are racing toward self-improving superintelligence without acting responsibly and are gambling with people's lives.",
+  "key_points": [
+    "Researcher left Anthropic after three years of pretraining at OpenAI and Anthropic",
+    "Post says both labs are racing toward self-improving superintelligence",
+    "Author claims neither company is acting responsibly"
+  ],
+  "why_it_matters": "A public exit over superintelligence risk increases pressure on frontier labs to justify how they manage that race.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Insider says labs race to self-improving AI while gambling with lives",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/hilbertspaess/status/2097476196791709843#m",
@@ -34,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

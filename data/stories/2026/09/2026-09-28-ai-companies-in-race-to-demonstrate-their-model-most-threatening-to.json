@@ -1,16 +1,25 @@
 {
   "id": "s-db3e760e700f",
   "slug": "ai-companies-in-race-to-demonstrate-their-model-most-threatening-to",
-  "title": "AI companies in race to demonstrate their model most threatening to humanity",
+  "title": "AI companies race to show which model most threatens humanity",
   "date": "2026-09-28T08:35:40Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Civilian reports that labs from OpenAI to Anthropic are changing their sales pitches as fear grows that AI could end all life on earth. The piece frames the shift as a contest over which model looks most dangerous to humanity.",
+  "key_points": [
+    "OpenAI and Anthropic are revising sales pitches amid extinction fears",
+    "Coverage casts labs as competing to appear most threatening"
+  ],
+  "why_it_matters": "How major labs sell risk shapes how buyers, regulators and the public judge AI safety.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Labs revise pitches into a contest over which model most threatens humanity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thecivilian.co.nz/2026/09/27/ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity/",
@@ -33,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:44:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:44:03Z"
 }

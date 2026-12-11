@@ -4,10 +4,22 @@
   "title": "Recursive self-improvement through collective intelligence",
   "date": "2026-10-11T22:22:10Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sakana ai"
+  ],
+  "summary": "Sakana AI describes recursive self-improvement built on agents that coordinate more effectively while sharing a single language model. The setup relies on self-supervision across those agents rather than isolated training runs.",
+  "key_points": [
+    "Sakana AI frames recursive gains through collective intelligence",
+    "Agents improve via tighter coordination on one shared language model",
+    "Self-supervision is the mechanism behind the approach"
+  ],
+  "why_it_matters": "Stronger multi-agent coordination on one model could change how labs chase iterative capability gains.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Research frames multi-agent self-supervision as path to recursive capability gains",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pub.sakana.ai/mass/",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:53Z"
 }

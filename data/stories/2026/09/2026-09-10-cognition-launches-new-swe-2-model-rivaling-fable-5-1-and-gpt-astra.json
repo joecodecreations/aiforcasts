@@ -1,15 +1,28 @@
 {
   "id": "s-69669daef825",
   "slug": "cognition-launches-new-swe-2-model-rivaling-fable-5-1-and-gpt-astra",
-  "title": "Cognition launches new SWE-2 model, Rivaling Fable 5.1 and GPT-Astra",
+  "title": "Cognition launches SWE-2 coding model rivaling Fable 5.1 and GPT-Astra",
   "date": "2026-09-10T15:29:47Z",
   "category": "models",
   "tags": [
-    "gpt"
+    "cognition",
+    "swe-2",
+    "fable 5.1",
+    "gpt-astra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cognition launched SWE-2, which the company describes as its most advanced coding model to date. According to Cognition, SWE-2 delivers competitive agentic coding performance across multiple effort levels and rivals Fable 5.1 and GPT-Astra.",
+  "key_points": [
+    "Cognition released SWE-2 as its newest coding model",
+    "The company says SWE-2 supports agentic coding across multiple effort levels",
+    "Cognition positions SWE-2 as a rival to Fable 5.1 and GPT-Astra"
+  ],
+  "why_it_matters": "Stronger coding models give software teams more competition and choice when adopting agentic development tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New coding models expand developer productivity and increase competition among AI labs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cognition.com/blog/swe-2",
@@ -32,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

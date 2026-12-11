@@ -1,16 +1,27 @@
 {
   "id": "s-167bce5d47e7",
   "slug": "how-gpt5-6-sol-helps-run-quantum-computing-experiments",
-  "title": "How GPT‑5.6 Sol helps run quantum computing experiments",
+  "title": "MIT researcher uses GPT-5.6 Sol to run quantum computing experiments",
   "date": "2026-09-09T07:22:46Z",
   "category": "science",
   "tags": [
-    "gpt-5.6",
+    "openai",
+    "mit",
+    "gpt-5.6 sol",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An MIT researcher is using GPT-5.6 Sol alongside Codex to autonomously conduct quantum computing experiments, according to OpenAI. The setup handles running tests, analyzing experimental data, and calibrating qubits.",
+  "key_points": [
+    "An MIT researcher paired GPT-5.6 Sol with Codex for quantum computing work",
+    "The system autonomously runs experiments, analyzes results, and calibrates qubits"
+  ],
+  "why_it_matters": "Autonomous AI tools that calibrate hardware and analyze lab results could speed up experimental physics and quantum computing research.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Automating quantum experiments and qubit calibration accelerates scientific research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/codex-quantum-computing-experiments/",
@@ -33,6 +44,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:40Z"
 }

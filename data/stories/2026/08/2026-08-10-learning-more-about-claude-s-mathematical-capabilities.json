@@ -1,15 +1,26 @@
 {
   "id": "s-fc9a1d9acb0b",
   "slug": "learning-more-about-claude-s-mathematical-capabilities",
-  "title": "Learning more about Claude's mathematical capabilities",
+  "title": "Unreleased Claude model advances Riemann zeta function lower bound",
   "date": "2026-08-10T17:41:13Z",
-  "category": "products",
+  "category": "math",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "riemann zeta function"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported new mathematical results from an unreleased version of Claude. According to the company, the system lifted the proven lower bound for Riemann zeta function zeroes that meet the hypothesis from 41.6% to 67.2%.",
+  "key_points": [
+    "Anthropic shared mathematical findings from an unreleased Claude system",
+    "The model raised the proven share of qualifying Riemann zeta zeroes from 41.6% to 67.2%"
+  ],
+  "why_it_matters": "Progress on classic number theory problems suggests frontier language models are becoming useful tools for advanced mathematical research.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "AI-assisted progress on major mathematical conjectures points toward faster scientific and mathematical discovery.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/riemann-zeta",
@@ -32,6 +43,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:54Z"
 }

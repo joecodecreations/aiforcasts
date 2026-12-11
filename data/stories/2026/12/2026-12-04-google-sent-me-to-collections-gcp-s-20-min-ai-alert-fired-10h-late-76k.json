@@ -1,15 +1,25 @@
 {
   "id": "s-fd55e5d2d0fc",
   "slug": "google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10h-late-76k",
-  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "title": "GCP user reports $76K bill and collections after delayed AI alert",
   "date": "2026-12-04T13:35:38Z",
-  "category": "policy",
+  "category": "products",
   "tags": [
-    "google"
+    "google",
+    "gcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A user on reddit.com reported being sent to collections by Google after incurring a $76,000 bill on GCP. According to the post, a 20-minute AI alert on the platform triggered 10 hours late.",
+  "key_points": [
+    "A reddit.com user reported receiving a $76,000 GCP bill and being sent to collections by Google",
+    "The post states that a 20-minute AI alert fired 10 hours late"
+  ],
+  "why_it_matters": "Delayed billing or usage alerts on cloud AI platforms can leave customers facing unexpected charges and collections disputes.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "A ten-hour delay in a cloud AI usage alert left a customer with an unexpected $76,000 bill and collections",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
@@ -28,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:02Z"
 }

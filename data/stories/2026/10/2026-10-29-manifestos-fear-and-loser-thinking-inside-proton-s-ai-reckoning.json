@@ -1,13 +1,27 @@
 {
   "id": "s-6a4dc94a574c",
   "slug": "manifestos-fear-and-loser-thinking-inside-proton-s-ai-reckoning",
-  "title": "Manifestos, Fear, and 'Loser Thinking': Inside Proton's AI Reckoning",
+  "title": "Proton CEO pushes AI inside while criticizing Big Tech",
   "date": "2026-10-29T14:29:06Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "companies",
+  "tags": [
+    "proton",
+    "andy yen",
+    "404 media"
+  ],
+  "summary": "A 404 Media report says Proton CEO Andy Yen publicly criticizes Big Tech and AI while projecting calm. Internally, the report says he is pressing engineers to use AI in Proton’s products despite security concerns among staff.",
+  "key_points": [
+    "404 Media covers Proton’s internal tension over AI adoption",
+    "CEO Andy Yen criticizes Big Tech and AI in public",
+    "Engineers face pressure to ship AI features amid security worries"
+  ],
+  "why_it_matters": "Security-focused product teams must weigh AI adoption against the privacy risks they sell against.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Pressuring engineers to ship AI despite staff security concerns reflects reckless adoption",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/",
@@ -30,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:53Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-19355795289b",
   "slug": "docker-agent",
-  "title": "Docker Agent",
+  "title": "Docker Engineering releases Docker Agent builder and runtime",
   "date": "2026-10-07T17:48:38Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "docker",
+    "docker-agent",
+    "docker engineering"
+  ],
+  "summary": "According to GitHub, Docker Engineering has published Docker Agent, framed as an AI agent builder and runtime. The work is available under the docker/docker-agent project.",
+  "key_points": [
+    "Docker Engineering published Docker Agent as a builder and runtime for AI agents",
+    "The release is hosted on GitHub as docker/docker-agent"
+  ],
+  "why_it_matters": "Developers get a Docker Engineering toolkit for building and running AI agents in their own stacks.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Docker Engineering released an open-source agent builder and runtime, expanding developer infrastructure for AI agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/docker/docker-agent",
@@ -30,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:41Z"
 }

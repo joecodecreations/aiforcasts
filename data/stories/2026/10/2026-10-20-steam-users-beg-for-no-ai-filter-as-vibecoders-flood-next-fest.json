@@ -1,13 +1,28 @@
 {
   "id": "s-a87757c6fb36",
   "slug": "steam-users-beg-for-no-ai-filter-as-vibecoders-flood-next-fest",
-  "title": "Steam Users Beg for \"No AI\" Filter as Vibecoders Flood Next Fest",
+  "title": "Steam users ask for a No AI filter as vibecoders fill Next Fest",
   "date": "2026-10-20T15:48:26Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "steam",
+    "valve",
+    "steam next fest",
+    "ign"
+  ],
+  "summary": "Steam Next Fest, Valve's indie game and demo festival, began earlier today. IGN reports players want a No AI filter as vibecoders fill the lineup, and says low-effort games look more common than usual.",
+  "key_points": [
+    "Steam Next Fest is Valve's indie game and demo festival",
+    "IGN says users want a No AI filter for the event",
+    "Vibecoders and low-effort titles are filling more of the lineup"
+  ],
+  "why_it_matters": "Players and indie developers face a crowded festival where AI-made games are harder to filter out.",
+  "outlook": {
+    "side": "bad",
+    "score": -24,
+    "why": "Players seek No AI filter as low-effort vibecoded games crowd Next Fest",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ign.com/articles/steam-fans-are-begging-for-a-no-ai-filter-as-steam-next-fest-is-filled-with-slop",
@@ -26,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:58Z"
 }

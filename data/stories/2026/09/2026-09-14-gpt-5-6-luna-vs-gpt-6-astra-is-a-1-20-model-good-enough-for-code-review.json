@@ -1,16 +1,28 @@
 {
   "id": "s-82404ffdc91b",
   "slug": "gpt-5-6-luna-vs-gpt-6-astra-is-a-1-20-model-good-enough-for-code-review",
-  "title": "GPT-5.6 Luna vs. GPT-6 Astra: Is a $1.20 Model Good Enough for Code Review?",
+  "title": "GPT-5.6 Luna and GPT-6 Astra tested for low-cost code review",
   "date": "2026-09-14T19:56:20Z",
   "category": "models",
   "tags": [
-    "gpt-5.6",
-    "gpt-6"
+    "gpt-5.6 luna",
+    "gpt-6 astra",
+    "gpt-5.6 sol",
+    "entelligence ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Entelligence AI tested an inexpensive model on each pull request, then escalated to a stronger one when needed. On 50 PRs that approach found 120 verified bugs for $4.13, against 108 bugs with GPT-5.6 Sol alone. The comparison covers GPT-5.6 Luna, GPT-6 Astra, and whether a $1.20 model suffices for review.",
+  "key_points": [
+    "Hybrid cheap-plus-stronger review found 120 verified bugs on 50 PRs",
+    "That run cost $4.13 versus 108 bugs with GPT-5.6 Sol alone",
+    "The piece compares GPT-5.6 Luna, GPT-6 Astra, and a $1.20 model"
+  ],
+  "why_it_matters": "Engineering teams can lower review spend while catching more verified bugs by escalating only when needed.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Cheaper model routing found more verified bugs at lower review cost.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://entelligence.ai/blogs/gpt-5.6-luna-vs-gpt-6-astra-is-a-1.20-model-good-enough-for-code-review",
@@ -33,6 +45,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:01Z"
 }

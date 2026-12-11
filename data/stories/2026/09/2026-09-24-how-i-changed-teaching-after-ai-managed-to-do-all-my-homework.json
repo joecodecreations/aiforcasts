@@ -1,13 +1,26 @@
 {
   "id": "s-ddf8ab4c5189",
   "slug": "how-i-changed-teaching-after-ai-managed-to-do-all-my-homework",
-  "title": "How I changed teaching after AI managed to do all my homework assignments",
+  "title": "Teaching redesigned after AI finished all homework assignments",
   "date": "2026-09-24T20:51:50Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "substack",
+    "17-645"
+  ],
+  "summary": "A Substack post describes overhauling instruction after AI finished every homework task. The instructor set aside prior evidence-based teaching methods, emphasized oral and written exams, and rebuilt most assignments in course 17-645.",
+  "key_points": [
+    "AI finished every homework task in the course",
+    "Assessment moved toward oral and written exams",
+    "Most assignments were rebuilt for course 17-645"
+  ],
+  "why_it_matters": "Instructors must redesign grading when standard homework can be completed by AI.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "AI completing all homework forces assessment overhaul and weakens traditional coursework integrity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thelastsoftwareengineer.substack.com/p/how-i-changed-teaching-after-ai-managed",
@@ -30,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:39Z"
 }

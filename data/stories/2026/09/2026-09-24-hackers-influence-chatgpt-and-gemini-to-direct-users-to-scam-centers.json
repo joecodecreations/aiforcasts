@@ -1,16 +1,25 @@
 {
   "id": "s-225478237654",
   "slug": "hackers-influence-chatgpt-and-gemini-to-direct-users-to-scam-centers",
-  "title": "Hackers influence ChatGPT and Gemini to direct users to scam centers",
+  "title": "Hackers manipulate ChatGPT and Gemini to send users to scam centers",
   "date": "2026-09-24T11:54:38Z",
   "category": "security",
   "tags": [
     "chatgpt",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report published on Medium says hackers have found ways to influence ChatGPT and Gemini so that the assistants steer users toward scam centers.",
+  "key_points": [
+    "Attackers have manipulated ChatGPT and Gemini outputs, according to a Medium report",
+    "The compromised responses direct users to scam centers"
+  ],
+  "why_it_matters": "Users relying on AI chatbots for guidance face fraud risks when attackers can steer model recommendations.",
+  "outlook": {
+    "side": "bad",
+    "score": -72,
+    "why": "Attackers steer ChatGPT and Gemini replies to send users toward scam centers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://medium.com/@arielsimon/dark-sourcery-how-hackers-manipulate-ai-to-scam-you-88df434d2073",
@@ -29,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:34Z"
 }

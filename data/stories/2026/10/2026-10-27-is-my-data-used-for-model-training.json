@@ -1,13 +1,24 @@
 {
   "id": "s-470e7f2ce2bd",
   "slug": "is-my-data-used-for-model-training",
-  "title": "Is my data used for model training?",
+  "title": "Anthropic on whether user data is used for model training",
   "date": "2026-10-27T13:56:15Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "companies",
+  "tags": [
+    "anthropic"
+  ],
+  "summary": "Anthropic has published guidance on whether user data is used for model training. According to Anthropic, the company addresses that question directly for its customers.",
+  "key_points": [
+    "Anthropic published guidance on data use for model training",
+    "The company addresses whether user data trains its models"
+  ],
+  "why_it_matters": "Users evaluating Anthropic products can review the firm's stated training-data practices.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Published guidance clarifies whether customer data is used for training",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
@@ -26,6 +37,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:16Z"
 }

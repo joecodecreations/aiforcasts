@@ -4,10 +4,21 @@
   "title": "Real-SWE: Benchmarking AI models on private, real-world, enterprise codebases",
   "date": "2026-09-12T20:25:48Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "real-swe"
+  ],
+  "summary": "Real-SWE evaluates frontier AI models using private production code licensed from enterprise companies, according to withspecific.com. The benchmark tests eighteen models across twenty-five real-world software engineering tasks.",
+  "key_points": [
+    "Real-SWE evaluates eighteen frontier AI models across twenty-five tasks",
+    "The benchmark relies on private production codebases licensed directly from real companies"
+  ],
+  "why_it_matters": "Testing models on private enterprise codebases gives engineering teams a more realistic measure of coding performance than public benchmarks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Evaluating models on realistic private codebases helps developers judge actual software engineering reliability.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://withspecific.com/benchmarks/real-swe",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

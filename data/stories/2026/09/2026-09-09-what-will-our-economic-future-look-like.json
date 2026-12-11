@@ -1,15 +1,25 @@
 {
   "id": "s-cb301330a0e6",
   "slug": "what-will-our-economic-future-look-like",
-  "title": "What will our economic future look like?",
+  "title": "Anthropic models the economic impact of AI through 2030",
   "date": "2026-09-09T13:38:23Z",
-  "category": "models",
+  "category": "society",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "anthropic economics team"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published a report from its Anthropic Economics Team that models how artificial intelligence could affect the economy of 2030.",
+  "key_points": [
+    "The Anthropic Economics Team modeled potential AI effects on the 2030 economy",
+    "The analysis was published directly by Anthropic"
+  ],
+  "why_it_matters": "Economic forecasts from major AI labs help policymakers and businesses plan for shifts in productivity and labor markets.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Modeling future economic impacts helps society prepare for AI-driven changes.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/institute/econ-scenarios",
@@ -32,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:40Z"
 }

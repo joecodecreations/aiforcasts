@@ -1,13 +1,24 @@
 {
   "id": "s-61d94d659895",
   "slug": "contrastive-language-models",
-  "title": "Contrastive Language Models",
+  "title": "Contrastive Language Models introduced for fast decision-making",
   "date": "2026-09-24T04:20:59Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "contrastive language models"
+  ],
+  "summary": "A publication from contrastive-lm on Notion presents Contrastive Language Models, described as a System One approach designed for fast and generalizable decision-making.",
+  "key_points": [
+    "Contrastive Language Models are framed as a System One model",
+    "The approach targets fast and generalizable decision-making, according to contrastive-lm on Notion"
+  ],
+  "why_it_matters": "Faster, generalizable decision-making models could reduce latency for AI systems operating in real-time tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "New contrastive language models aim for faster, generalizable real-time decisions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://contrastive-lm.notion.site/",
@@ -30,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:34Z"
 }

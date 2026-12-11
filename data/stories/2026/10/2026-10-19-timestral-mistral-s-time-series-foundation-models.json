@@ -5,11 +5,23 @@
   "date": "2026-10-19T09:59:32Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral",
+    "mistral ai",
+    "timestral"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI has introduced Timestral, a family of time-series foundation models aimed at probabilistic forecasting. The lineup comes in four sizes spanning 5M to 209M parameters, and Mistral says the models are CPU-efficient and ready for zero-shot use.",
+  "key_points": [
+    "Timestral is Mistral's new time-series foundation model family",
+    "Four sizes range from 5M to 209M parameters",
+    "Positioned for probabilistic forecasting with CPU-efficient, zero-shot use"
+  ],
+  "why_it_matters": "Builders needing forecasts on ordinary hardware gain open options that skip heavy GPU setups.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "CPU-efficient time-series foundation models make probabilistic forecasting accessible without heavy GPUs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/timestral/",
@@ -32,6 +44,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:14Z"
 }

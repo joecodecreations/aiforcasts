@@ -5,11 +5,21 @@
   "date": "2026-10-27T20:50:42Z",
   "category": "biology",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic shared an update on its efforts to speed up drug development using Claude. Over the past several months, the company partnered with 6 organizations focused on curing disease and launched its own drug discovery programs, including work targeting rare childhood forms of muscular dystrophy.",
+  "key_points": [
+    "Anthropic partnered with 6 organizations to accelerate disease cures using Claude",
+    "The company launched internal drug discovery programs targeting rare childhood muscular dystrophy"
+  ],
+  "why_it_matters": "Direct partnerships and internal drug discovery programs show AI labs moving from general research tools into active biomedical development.",
+  "outlook": {
+    "side": "good",
+    "score": 70,
+    "why": "AI drug discovery partnerships and programs target cures for rare childhood muscular dystrophy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/early-progress-drug-development",
@@ -32,6 +42,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

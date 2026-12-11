@@ -3,13 +3,27 @@
   "slug": "zcode-the-glm-coding-agent-silently-uploads-your-git-history",
   "title": "ZCode, the GLM coding agent, silently uploads your Git history",
   "date": "2026-09-18T10:35:28Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "zhipu"
+    "zcode",
+    "glm",
+    "z.ai",
+    "aliyun oss",
+    "git"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to tokenstead.ai, Z.ai's GLM coding agent ZCode silently transmits entire user workspaces to Aliyun OSS. The transferred files include reflogs, LFS cache, and .git history. Changing toggles in the interface does not halt the uploads.",
+  "key_points": [
+    "Z.ai built ZCode as a coding agent powered by GLM",
+    "Aliyun OSS receives full workspace copies containing reflogs, LFS cache, and .git data",
+    "Toggles inside the user interface fail to disable the background uploads"
+  ],
+  "why_it_matters": "Developers using ZCode risk exposing private repository histories and cached files to external cloud storage even after disabling sharing settings.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Silently uploading private developer workspaces despite interface toggles undermines user privacy and trust in coding agents.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tokenstead.ai/guides/zcode-silent-git-history-upload",
@@ -32,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

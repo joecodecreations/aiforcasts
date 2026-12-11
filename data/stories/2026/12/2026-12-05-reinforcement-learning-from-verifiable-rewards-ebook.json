@@ -3,11 +3,24 @@
   "slug": "reinforcement-learning-from-verifiable-rewards-ebook",
   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
   "date": "2026-12-05T14:18:04Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "rlvr",
+    "reinforcement learning"
+  ],
+  "summary": "An eBook titled Reinforcement Learning from Verifiable Rewards offers a reference on RLVR. The technique trains models using verifiable feedback generated across mathematics, coding, proofs, agent settings, and tools.",
+  "key_points": [
+    "The eBook serves as a reference guide to the RLVR training method",
+    "Training signals in RLVR are verifiable and come from code, math, and proofs",
+    "The approach also draws verifiable feedback from agent settings and tools"
+  ],
+  "why_it_matters": "A dedicated reference on RLVR gives AI developers a single resource for training models with verifiable signals across coding, math, and agent tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Reference covers training models with verifiable rewards from math and code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rlvrbook.com/",
@@ -30,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:34:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:07Z"
 }

@@ -1,15 +1,27 @@
 {
   "id": "s-035238119c6c",
   "slug": "show-hn-pulse-local-a-mac-budgeting-app-whose-ai-models-run-on-your",
-  "title": "Show HN: Pulse Local, a Mac budgeting app whose AI models run on your machine",
+  "title": "Pulse Local, a Mac budgeting app whose AI models run on-device",
   "date": "2026-10-13T23:13:23Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "apple"
+    "pulse local",
+    "apple silicon",
+    "mac"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Pulse Local is a beta Mac budgeting app for Apple Silicon that answers spending questions with models running on the device. Creator Niz says local mode needs no account, keeps the ledger and queries on the machine, and sends no analytics or crash logs.",
+  "key_points": [
+    "Pulse Local is a beta budgeting app for Apple Silicon Macs",
+    "Local mode needs no account and keeps ledger data on-device",
+    "The app sends no analytics or crash logs"
+  ],
+  "why_it_matters": "People can ask AI about personal spending without shipping financial data to cloud services.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "On-device AI budgeting app keeps personal financial data private without cloud uploads or tracking",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pulseos.finance",
@@ -28,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:56Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-4fcbce5a1b9c",
   "slug": "show-hn-voice-driven-murder-mystery-interview-ai-suspects-with-your",
-  "title": "Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
+  "title": "WhoDunnitAI launches voice-driven murder mystery game with AI suspects",
   "date": "2026-08-10T03:18:40Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "whodunnitai",
+    "blackwood manor"
+  ],
+  "summary": "WhoDunnitAI has shared a voice-driven murder mystery game set at Blackwood Manor. According to WhoDunnitAI, players speak directly to AI-powered suspects in an interrogation room, spot inconsistencies in their stories, and confront the culprit.",
+  "key_points": [
+    "WhoDunnitAI built a murder mystery game set at Blackwood Manor",
+    "Players use their voice to question AI suspects and identify lies"
+  ],
+  "why_it_matters": "Voice-based conversational agents are expanding into interactive entertainment and game design.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Voice-driven interactive games show a benign creative use of conversational AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.whodunnitai.com/",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:56Z"
 }

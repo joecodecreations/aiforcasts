@@ -3,14 +3,23 @@
   "slug": "apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai",
   "title": "Apple says more ex-employees may have taken confidential data to OpenAI",
   "date": "2026-08-04T15:37:42Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "apple",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple has expanded its trade secrets investigation involving OpenAI, according to TechCrunch. In a recent court filing, Apple alleges that additional former employees may have kept or accessed confidential company data before moving to OpenAI.",
+  "key_points": [
+    "Apple submitted a new court filing expanding its trade secrets investigation into OpenAI",
+    "The filing alleges more former Apple staff may have accessed or kept confidential data"
+  ],
+  "why_it_matters": "Trade secret disputes between major technology firms can restrict hiring and increase legal scrutiny over how AI labs recruit talent.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Alleged theft of confidential data points to intensifying legal and ethical conflicts in AI competition.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/08/04/apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai/",
@@ -33,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:00Z"
 }

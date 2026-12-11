@@ -3,11 +3,23 @@
   "slug": "ask-hn-can-we-please-limit-the-ai-news-flood",
   "title": "Ask HN: Can we please limit the AI news flood?",
   "date": "2026-09-11T13:11:04Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "A Hacker News member asked whether the site should rein in how much AI coverage appears. The poster argues that in recent months the frontpage has been dominated by AI topics, leaving classic hacker material with little room. Items they once expected to spark debate now draw almost no replies.",
+  "key_points": [
+    "An Ask HN thread seeks limits on AI-heavy frontpage coverage",
+    "Poster says non-AI hacker topics get sidelined lately",
+    "Personal posts that once drew discussion now get little traction"
+  ],
+  "why_it_matters": "Heavy AI coverage on major forums can crowd out other technical work builders want to discuss.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "AI topics crowding out other technical discussion on a major forum.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=49657850",
@@ -26,6 +38,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

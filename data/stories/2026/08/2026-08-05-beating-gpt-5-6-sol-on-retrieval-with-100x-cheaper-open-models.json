@@ -3,13 +3,24 @@
   "slug": "beating-gpt-5-6-sol-on-retrieval-with-100x-cheaper-open-models",
   "title": "Beating GPT-5.6 Sol on retrieval with 100x cheaper open models",
   "date": "2026-08-05T18:18:56Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "gpt-5.6"
+    "gpt-5.6 sol",
+    "castform",
+    "neon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Neon, an open-source 4B model using Castform post-training matched GPT-5.6 Sol in search retrieval accuracy. Neon reported that the smaller model operates at 100x lower cost than GPT-5.6 Sol.",
+  "key_points": [
+    "Castform post-training enabled a 4B open-source model to match GPT-5.6 Sol on search retrieval",
+    "Neon reported the open-source approach costs 100x less than GPT-5.6 Sol"
+  ],
+  "why_it_matters": "Matching larger models on search retrieval at 100x lower cost could make open-source retrieval systems more practical for developers and organizations.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Cheaper open-source models matching proprietary retrieval accuracy broaden access to capable AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://neon.com/blog/how-castform-neon-beats-frontier-models-on-price-and-efficiency",
@@ -32,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:29Z"
 }

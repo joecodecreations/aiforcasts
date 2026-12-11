@@ -1,13 +1,23 @@
 {
   "id": "s-3208b0500294",
   "slug": "next-token-predictor-is-the-wrong-mental-model-for-llms",
-  "title": "“Next-token predictor” is the wrong mental model for LLMs",
+  "title": "Next-token predictor is the wrong mental model for LLMs",
   "date": "2026-09-04T17:09:24Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "llms"
+  ],
+  "summary": "According to Garrin's Blog, treating large language models as next-token predictors is a mistaken mental model.",
+  "key_points": [
+    "Garrin's Blog rejects the next-token predictor framing for LLMs"
+  ],
+  "why_it_matters": "How builders frame models shapes design, evaluation, and safety choices.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clearer mental models can improve how people build and judge LLMs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html",
@@ -26,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:52Z"
 }

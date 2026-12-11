@@ -3,11 +3,22 @@
   "slug": "neural-networks-are-clean",
   "title": "Neural networks are clean",
   "date": "2026-10-15T16:04:01Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "goodfire"
+  ],
+  "summary": "Goodfire offers a working hypothesis on how neurons relate to generalization and how circuits form an ecology. The post frames that idea under the claim that neural networks are clean.",
+  "key_points": [
+    "Goodfire publishes a working hypothesis on neural network structure",
+    "Topics include neurons, generalization, and circuit ecology"
+  ],
+  "why_it_matters": "Clearer accounts of network structure help researchers interpret and improve models.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Working hypothesis clarifies neural structure, aiding interpretability and model improvement",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://already-clean.goodfire.com/",
@@ -30,6 +41,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:49Z"
 }

@@ -1,15 +1,23 @@
 {
   "id": "s-133541a06ad0",
   "slug": "openai-withdraws-3-math-papers",
-  "title": "OpenAI Withdraws 3 Math Papers",
+  "title": "OpenAI withdraws 3 math papers",
   "date": "2026-10-08T08:08:37Z",
   "category": "math",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has withdrawn 3 math papers, according to GitHub. The withdrawal covers three mathematical papers linked to OpenAI.",
+  "key_points": [
+    "OpenAI withdrew 3 math papers according to GitHub"
+  ],
+  "why_it_matters": "Pulled math papers can affect how researchers trust AI lab claims in formal mathematics.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Withdrawing three math papers highlights reliability issues in AI-generated mathematical claims",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/math/blob/main/history.md",
@@ -28,6 +36,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

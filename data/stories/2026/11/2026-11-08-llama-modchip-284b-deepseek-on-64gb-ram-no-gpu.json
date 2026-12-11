@@ -3,16 +3,28 @@
   "slug": "llama-modchip-284b-deepseek-on-64gb-ram-no-gpu",
   "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
   "date": "2026-11-08T10:22:04Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "llama",
-    "deepseek",
+    "llama-modchip",
+    "deepseek-v4",
     "qwen3.8",
-    "deepseek-v4"
+    "nemotron-30b",
+    "synchopate"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Llama-modchip from synchopate runs mixture-of-experts models from 26B to 284B parameters on CPU alone, including DeepSeek-V4 at 284B on 64GB of RAM without a GPU. It also supports Nemotron-30B, Qwen3.8 at 176.5B, and Inkling-2-Mini Monza-RS v3, plus AVX-512 Fusion and RouteCrack 2.0, according to GitHub.",
+  "key_points": [
+    "Llama-modchip runs 26B to 284B MoE models on CPU without a GPU",
+    "DeepSeek-V4 284B is shown working on 64GB of RAM",
+    "Also supports Qwen3.8 176.5B, Nemotron-30B, and Inkling-2-Mini Monza-RS v3",
+    "Adds AVX-512 Fusion and RouteCrack 2.0"
+  ],
+  "why_it_matters": "Builders can try very large open models on high-memory machines without buying GPUs.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Open-source tool runs 284B-parameter models on CPU and 64GB RAM without GPUs, widening local AI access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/synchopate/llama-modchip",
@@ -35,6 +47,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:26Z"
 }

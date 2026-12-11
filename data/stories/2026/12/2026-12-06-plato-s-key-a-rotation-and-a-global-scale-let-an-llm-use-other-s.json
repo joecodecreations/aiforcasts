@@ -1,13 +1,27 @@
 {
   "id": "s-58b91e16b675",
   "slug": "plato-s-key-a-rotation-and-a-global-scale-let-an-llm-use-other-s",
-  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "title": "Plato's Key maps one LLM's representations onto another with rotation and scale",
   "date": "2026-12-06T02:30:00Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "plato's key",
+    "stanford",
+    "platonic representation hypothesis"
+  ],
+  "summary": "Researchers at Stanford's Hazy Research group say a closed-form fit using a rotation plus one global scale lets a language model read another model's internal representations. Their Plato's Key experiments probe whether shared geometry holds for fact retrieval across 12 LLMs, according to the lab's write-up.",
+  "key_points": [
+    "Closed-form rotation plus one scale factor align one model space to another",
+    "Plato's Key probes shared-representation claims via factual recall tests",
+    "The evaluation covers 12 language models"
+  ],
+  "why_it_matters": "Builders may reuse another model's internal features once a simple rotation and scale are fit.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Method maps one model's internal representations onto another across twelve LLMs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
@@ -26,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

@@ -5,12 +5,21 @@
   "date": "2026-10-23T11:39:54Z",
   "category": "policy",
   "tags": [
+    "sweden",
     "chatgpt",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Swedish government offices are set to ban the use of both ChatGPT and Claude, according to a report from sverigesradio.se.",
+  "key_points": [
+    "Swedish government offices plan to prohibit staff from using ChatGPT and Claude"
+  ],
+  "why_it_matters": "Public-sector bans on commercial chatbots signal growing government caution over how third-party AI tools are used in official workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Swedish government offices plan to ban ChatGPT and Claude amid caution over third-party AI tools in official workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.sverigesradio.se/artikel/chat-gpt-och-claude-forbjuder-regeringskansliet",
@@ -29,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:06Z"
 }

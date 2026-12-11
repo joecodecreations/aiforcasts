@@ -1,18 +1,27 @@
 {
   "id": "s-3725772a5216",
   "slug": "which-tools-do-claude-codex-and-cursor-choose-we-measured-17k-runs-to",
-  "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
+  "title": "Armature measures tool choices of Claude Code, Codex and Cursor across 17k runs",
   "date": "2026-09-03T21:20:34Z",
   "category": "products",
   "tags": [
-    "claude",
+    "armature",
+    "claude code",
     "codex",
-    "cursor",
-    "claude-code"
+    "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Armature analyzed nearly 17,000 sessions to see which tools 3 coding agents, Claude Code, Codex, and Cursor, select during software tasks. The study spanned multiple personas, 1,163 prompt variations, and 75 repositories, tracking the agents as they implemented solutions rather than only suggesting them.",
+  "key_points": [
+    "Armature tracked nearly 17,000 sessions across 75 repositories and 1,163 prompt variations",
+    "The benchmark evaluated Claude Code, Codex, and Cursor implementing real solutions"
+  ],
+  "why_it_matters": "Large-scale empirical data helps developers and toolmakers understand how coding agents behave in practice.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Empirical testing of coding agents improves transparency into how developer tools make decisions.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://armature.tech/blog/which-tools-coding-agents-install",
@@ -35,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:39Z"
 }

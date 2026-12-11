@@ -1,15 +1,26 @@
 {
   "id": "s-75178faab54c",
   "slug": "five-months-treating-bugs-like-patients-and-coding-agents-like-a",
-  "title": "Five months treating bugs like patients and coding agents like a medical team",
+  "title": "Cockroach Labs builds MOLT Sinai coding agent system modeled on a medical team",
   "date": "2026-10-09T15:26:33Z",
-  "category": "biology",
+  "category": "products",
   "tags": [
-    "ibm"
+    "cockroach labs",
+    "molt sinai",
+    "ibm db2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cockroach Labs spent 5 months developing MOLT Sinai, an AI coding system structured like a teaching hospital where coding agents treat software bugs like patients, according to cockroachlabs.com. The company said the system delivered IBM Db2 migration support in under 2 days.",
+  "key_points": [
+    "Cockroach Labs built MOLT Sinai over 5 months using a medical-team model for coding agents",
+    "The system shipped IBM Db2 migration support in under 2 days"
+  ],
+  "why_it_matters": "Structured multi-agent workflows can help engineering teams ship complex database migration features much faster than traditional development.",
+  "outlook": {
+    "side": "good",
+    "score": 38,
+    "why": "Multi-agent coding system shipped complex database migration in under two days",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cockroachlabs.com/blog/experiment-running-hospital-code/",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:51Z"
 }

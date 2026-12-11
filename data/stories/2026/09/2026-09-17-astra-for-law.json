@@ -1,15 +1,26 @@
 {
   "id": "s-363bbead77de",
   "slug": "astra-for-law",
-  "title": "Astra for Law",
+  "title": "OpenAI launches Astra for Law for firm workflows and client data",
   "date": "2026-09-17T20:17:48Z",
-  "category": "policy",
+  "category": "products",
   "tags": [
-    "openai"
+    "openai",
+    "astra for law"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI introduced Astra for Law, pitched as frontier intelligence for legal practice. The offering includes custom firm workflows, links to legal data sources, and controls built for confidential client work, according to OpenAI.",
+  "key_points": [
+    "OpenAI released Astra for Law for legal teams",
+    "It supports custom firm workflows and legal data sources",
+    "Controls target confidential client work"
+  ],
+  "why_it_matters": "Law firms get an OpenAI product aimed at workflows, legal data, and confidential client handling.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A legal AI product with controls for confidential client work aids professional use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/astra-for-law/",
@@ -32,6 +43,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

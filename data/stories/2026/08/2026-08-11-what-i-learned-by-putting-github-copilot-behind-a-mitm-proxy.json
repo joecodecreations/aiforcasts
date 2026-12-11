@@ -1,16 +1,25 @@
 {
   "id": "s-38a2e37dbfc2",
   "slug": "what-i-learned-by-putting-github-copilot-behind-a-mitm-proxy",
-  "title": "What I learned by putting GitHub Copilot behind a MitM proxy",
+  "title": "Analysis of GitHub Copilot traffic through a MitM proxy",
   "date": "2026-08-11T10:40:47Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "github",
-    "copilot"
+    "github copilot",
+    "mitm proxy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on lighthousenewsletter.com, routing GitHub Copilot through a MitM proxy reveals details about its network traffic, harness, and memory. The analysis examines how context is increasingly becoming the core product for the coding assistant.",
+  "key_points": [
+    "An analysis on lighthousenewsletter.com inspected GitHub Copilot using a MitM proxy",
+    "The post examines the tool's network traffic, harness, memory, and role of context"
+  ],
+  "why_it_matters": "Understanding how coding tools manage context and network traffic helps developers evaluate their architecture and privacy behavior.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Closer inspection of coding assistant traffic and context handling improves developer understanding of how these tools work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lighthousenewsletter.com/p/i-put-github-copilot-behind-a-mitm",
@@ -33,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:54Z"
 }

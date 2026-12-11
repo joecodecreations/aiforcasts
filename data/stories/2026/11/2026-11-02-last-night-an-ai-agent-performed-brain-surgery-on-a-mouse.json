@@ -1,13 +1,25 @@
 {
   "id": "s-d7eb8c9ceea3",
   "slug": "last-night-an-ai-agent-performed-brain-surgery-on-a-mouse",
-  "title": "Last night an AI agent performed brain surgery on a mouse",
+  "title": "AI agent performs brain surgery on a mouse in epilepsy experiment",
   "date": "2026-11-02T12:50:59Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "biology",
+  "tags": [
+    "epilepsy"
+  ],
+  "summary": "A post on X described an experiment in which an AI agent conducted brain surgery on a mouse model of epilepsy to reduce seizures. Given a spreadsheet of 19 gene therapy vectors and control of a motorized surgery rig equipped with cameras, the agent selected the drug, chose the target brain region, and calculated surgical coordinates.",
+  "key_points": [
+    "An AI agent operated a motorized surgery rig with cameras on an epileptic mouse",
+    "Researchers provided the agent with a spreadsheet listing 19 gene therapy vectors",
+    "The agent selected the drug, target brain region, and surgical coordinates to reduce seizures"
+  ],
+  "why_it_matters": "Combining autonomous software agents with motorized laboratory hardware points toward automated decision-making and execution in preclinical medical research.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "Autonomous AI agent selected gene therapy and performed preclinical epilepsy brain surgery, advancing medical research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/OcanaSantero/status/2115442964574908902",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:16Z"
 }

@@ -4,10 +4,24 @@
   "title": "Nikon photography contest winner loses title after scientists spot signs of AI",
   "date": "2026-10-25T09:51:17Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nikon",
+    "small world in motion",
+    "techspot"
+  ],
+  "summary": "According to TechSpot, a winner of Nikon's 16th annual Small World in Motion contest lost the title after scientists spotted signs of AI. The competition accepts motion and digital time-lapse images captured through a microscope.",
+  "key_points": [
+    "TechSpot reports a Nikon Small World in Motion winner lost the title",
+    "Scientists flagged signs of AI in the winning entry",
+    "The 16th annual contest covers microscope movies and time-lapses"
+  ],
+  "why_it_matters": "Scientific imaging contests are treating AI-altered entries as grounds to strip awards.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI-altered imagery infiltrated and initially won a scientific microscopy contest before scientists detected it",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.techspot.com/news/114171-nikon-photography-contest-winner-loses-title-after-scientists.html",
@@ -30,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:32Z"
 }

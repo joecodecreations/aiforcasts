@@ -1,15 +1,26 @@
 {
   "id": "s-cce714811b51",
   "slug": "gemini-decisions-api",
-  "title": "Gemini Decisions API",
+  "title": "Google launches Gemini Decisions API",
   "date": "2026-11-11T18:32:42Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "gemini"
+    "google",
+    "gemini-decisions-api",
+    "gemini-decision"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google introduced the Gemini Decisions API, powered by its Gemini Decision model. The company says the API targets fast, calibrated multimodal decisions.",
+  "key_points": [
+    "Google launched the Gemini Decisions API",
+    "The API is powered by the Gemini Decision model"
+  ],
+  "why_it_matters": "Builders get a Google API aimed at calibrated multimodal decision tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine product launch offering fast, calibrated multimodal decision capabilities via API",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -32,6 +43,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:42Z"
 }

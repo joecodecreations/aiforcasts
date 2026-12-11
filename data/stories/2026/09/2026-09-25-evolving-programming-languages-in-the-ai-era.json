@@ -3,11 +3,22 @@
   "slug": "evolving-programming-languages-in-the-ai-era",
   "title": "Evolving programming languages in the AI era",
   "date": "2026-09-25T02:34:39Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "dashbit"
+  ],
+  "summary": "A dashbit.co article looks at how programming languages should change when people stop writing most code. It centers on language design under heavy AI involvement in software.",
+  "key_points": [
+    "dashbit.co examines languages as AI authors more of the code",
+    "The piece asks what language design means when humans write less"
+  ],
+  "why_it_matters": "Language designers and engineering teams must adapt tools for codebases written largely by AI.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Language design adapts so tools fit codebases written largely by AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dashbit.co/blog/evolving-ai-era",
@@ -26,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:39Z"
 }

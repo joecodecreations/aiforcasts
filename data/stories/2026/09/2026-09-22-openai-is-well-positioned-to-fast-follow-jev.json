@@ -5,11 +5,22 @@
   "date": "2026-09-22T14:42:59Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "typesafe",
+    "jev"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An analysis from arcturus-labs.com argues that OpenAI could quickly replicate Jev, a product from TypeSafe that outputs snap judgments with calibrated probabilities rather than generated text. The author predicts OpenAI is likely working to build similar functionality directly into its own models, where TypeSafe cannot compete.",
+  "key_points": [
+    "TypeSafe built Jev to produce rapid judgments with calibrated probabilities instead of text",
+    "Commentary on arcturus-labs.com suggests OpenAI may copy and integrate the approach into its models"
+  ],
+  "why_it_matters": "Major labs absorbing novel techniques directly into their core models can threaten standalone startups.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Large labs replicating and bundling startup innovations could further concentrate market power.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arcturus-labs.com/blog/2026/09/21/will-openai-eat-jevs-lunch/",
@@ -32,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:35Z"
 }

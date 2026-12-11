@@ -1,13 +1,23 @@
 {
   "id": "s-8af34d90d669",
   "slug": "here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
-  "title": "Here be monsters: What do you still need to know when agents do the work?",
+  "title": "Engineers still need fundamentals as AI agents write more code",
   "date": "2026-10-27T13:23:22Z",
-  "category": "products",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An Engineering Notes piece argues that AI agents now produce code faster than people can review it. Engineers still need strong fundamentals, broad skills, and readiness to dig in when agent-written software breaks.",
+  "key_points": [
+    "AI agents can write code faster than humans can review it",
+    "Engineers still need fundamentals and technical breadth",
+    "Debugging broken agent output remains a core skill"
+  ],
+  "why_it_matters": "Software teams adopting coding agents must keep human skills for review and repair.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Coding agents raise output while stressing human review and fundamentals",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
@@ -30,6 +40,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:16Z"
 }

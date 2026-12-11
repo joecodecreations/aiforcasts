@@ -4,10 +4,23 @@
   "title": "Harness Engineering",
   "date": "2026-08-27T13:54:57Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ai literacy",
+    "cupid"
+  ],
+  "summary": "A post on habitat-thinking.github.io outlines the AI Literacy framework and its development workflow. The approach combines harness engineering with literate programming and CUPID code review. It also covers orchestrating agents, compound learning, and 3 enforcement loops.",
+  "key_points": [
+    "The workflow is part of the AI Literacy framework on habitat-thinking.github.io",
+    "Practices include harness engineering, literate programming, and CUPID code review",
+    "The method pairs agent orchestration with compound learning and 3 enforcement loops"
+  ],
+  "why_it_matters": "Structured workflows for agent orchestration and code review aim to help developers manage AI-assisted engineering more reliably.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Structured review and enforcement loops can make AI-assisted software development more reliable.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://Habitat-Thinking.github.io/ai-literacy-superpowers/plugins/ai-literacy-superpowers/explanation/harness-engineering/",
@@ -26,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

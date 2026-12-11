@@ -1,15 +1,26 @@
 {
   "id": "s-1c67cba858c5",
   "slug": "anthropic-is-building-a-predictive-surveillance-system-to-monitor",
-  "title": "Anthropic Is Building a Predictive Surveillance System to Monitor Activists",
+  "title": "Anthropic is building a predictive surveillance system to monitor activists",
   "date": "2026-09-09T16:01:41Z",
   "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "the american prospect"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic is developing a predictive surveillance system designed to track activists, according to a report from The American Prospect. The publication cites recent hiring decisions and interview remarks indicating the company is directing its AI tools toward monitoring dissenters.",
+  "key_points": [
+    "The American Prospect reports Anthropic is building a predictive surveillance tool",
+    "The system is intended to monitor activists and dissenters",
+    "The report cites new hires and interview remarks as evidence"
+  ],
+  "why_it_matters": "Using AI for predictive surveillance raises civil liberties concerns for activists and increases scrutiny on AI company practices.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Predictive surveillance aimed at activists points to expanded monitoring of political dissent.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://prospect.org/2026/09/09/anthropic-artificial-intelligence-surveillance-system-monitor-activists/",
@@ -32,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:40Z"
 }

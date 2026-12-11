@@ -1,15 +1,28 @@
 {
   "id": "s-95d5916fd628",
   "slug": "cross-request-kv-cache-exposure-in-the-glm-5-3-workers-ai-model-155",
-  "title": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model (155 responses)",
+  "title": "Cloudflare reports cross-request KV cache exposure in GLM-5.3 on Workers AI",
   "date": "2026-10-26T22:41:48Z",
-  "category": "society",
+  "category": "security",
   "tags": [
-    "glm-5.3"
+    "cloudflare",
+    "workers ai",
+    "glm-5.3",
+    "sglang"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cloudflare disclosed on its blog that a configuration mismatch in the GLM-5.3 model on Workers AI triggered a bug in SGLang, exposing KV cache pages across separate requests. The incident affected 155 responses, and Cloudflare detailed how it remediated the flaw.",
+  "key_points": [
+    "A GLM-5.3 configuration mismatch on Workers AI triggered an SGLang bug",
+    "The flaw exposed KV cache pages across different user requests",
+    "Cloudflare reported that 155 responses were affected before the issue was addressed"
+  ],
+  "why_it_matters": "Shared inference infrastructure bugs can leak data across tenants, underscoring the security risks of multi-user model caching.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "Shared inference cache bug exposed data across separate user requests",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/",
@@ -32,6 +45,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:43Z"
 }

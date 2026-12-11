@@ -18,6 +18,12 @@
     "Hirundo says the fix preserves both accuracy and safety"
   ],
   "why_it_matters": "Organizations relying on Qwen-based decision models can face unintended restrictions on China-related requests, while targeted patches may reduce that bias without harming performance.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Deployed Qwen-based decision models from major providers restrict China-related queries, though a patch reduces the bias",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",

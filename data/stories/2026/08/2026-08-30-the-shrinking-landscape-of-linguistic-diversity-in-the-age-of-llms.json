@@ -3,13 +3,25 @@
   "slug": "the-shrinking-landscape-of-linguistic-diversity-in-the-age-of-llms",
   "title": "The shrinking landscape of linguistic diversity in the age of LLMs",
   "date": "2026-08-30T12:12:56Z",
-  "category": "products",
+  "category": "research",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "sourati",
+    "nature"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Sourati et al. report that after ChatGPT launched, writing complexity became less varied across social media, news, and scientific prose. Coverage in Nature says LLM polishing also erases cues tied to gender, age, ideology, and moral values, pushing style toward sameness.",
+  "key_points": [
+    "Writing complexity grew more uniform after ChatGPT’s release",
+    "Social media, news, and science writing all showed the shift",
+    "LLM polishing strips cues of gender, age, ideology, and morals"
+  ],
+  "why_it_matters": "More uniform LLM-edited prose weakens distinctive voice and makes authorship harder to read in public writing.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Lost linguistic diversity and erased identity cues point to cultural flattening.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nature.com/articles/s41562-026-02550-0",
@@ -32,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

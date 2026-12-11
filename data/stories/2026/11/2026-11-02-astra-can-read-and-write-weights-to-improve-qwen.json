@@ -5,11 +5,23 @@
   "date": "2026-11-02T18:21:28Z",
   "category": "models",
   "tags": [
-    "qwen"
+    "astra",
+    "qwen",
+    "llms"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A rikiyat.github.io post says frontier LLMs can natively read and write neural network weights much as they handle code, sometimes via a Python kernel and sometimes from raw weights alone. A separate honnibal.dev piece calls that Astra-and-Qwen write-up misleading.",
+  "key_points": [
+    "Authors say frontier LLMs can read and write weights like code",
+    "Tools can include a Python kernel or raw weights alone",
+    "honnibal.dev says the Astra improving Qwen claim is misleading"
+  ],
+  "why_it_matters": "Claims that models can edit other models' weights affect how labs evaluate and communicate new capabilities.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Demonstrates potential model weight-editing capabilities, though independent analysis disputes the claim as misleading",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rikiyat.github.io/blog/weight-space-programming/",
@@ -38,6 +50,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:14Z"
 }

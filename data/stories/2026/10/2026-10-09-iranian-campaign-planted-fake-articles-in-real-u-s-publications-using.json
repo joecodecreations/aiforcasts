@@ -3,13 +3,24 @@
   "slug": "iranian-campaign-planted-fake-articles-in-real-u-s-publications-using",
   "title": "Iranian campaign planted fake articles in real U.S. publications using ChatGPT",
   "date": "2026-10-09T12:21:24Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "iran",
+    "the washington post"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from The Washington Post says an operation linked to Iran relied on ChatGPT to get fabricated stories published in legitimate American outlets. The campaign used the AI tool to insert false articles into real U.S. media.",
+  "key_points": [
+    "The Washington Post reported that an Iran-linked effort used ChatGPT to place fabricated stories in American outlets",
+    "The operation got false articles created with the chatbot published by legitimate U.S. media organizations"
+  ],
+  "why_it_matters": "The report shows how foreign influence operations can use consumer AI tools to slip fabricated content into mainstream news publications.",
+  "outlook": {
+    "side": "bad",
+    "score": -78,
+    "why": "Iran-linked campaign used ChatGPT to plant fabricated stories in US outlets",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.washingtonpost.com/technology/2026/10/09/chatgpt-users-iran-planted-ai-generated-articles-us-news-media/",
@@ -28,6 +39,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:51Z"
 }

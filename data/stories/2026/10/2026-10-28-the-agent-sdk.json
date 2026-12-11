@@ -1,13 +1,28 @@
 {
   "id": "s-f40066880a48",
   "slug": "the-agent-sdk",
-  "title": "The Agent SDK",
+  "title": "Cursor introduces The Agent SDK for building managed agents",
   "date": "2026-10-28T14:02:20Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cursor",
+    "the agent sdk",
+    "bugbot",
+    "security reviewer",
+    "rollouts"
+  ],
+  "summary": "Cursor introduced The Agent SDK, the framework it uses internally to build managed agents including Bugbot, Security Reviewer, and Rollouts. According to Cursor, developers can define agents directly in code and deploy them using a single command.",
+  "key_points": [
+    "Cursor uses The Agent SDK to build Bugbot, Security Reviewer, and Rollouts",
+    "Developers can define agents in code and deploy them with a single command"
+  ],
+  "why_it_matters": "A code-first SDK with single-command deployment lowers the effort required for teams to build and ship managed AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "A code-first SDK with single-command deployment simplifies building and shipping managed agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cursor.com/blog/agent-sdk",
@@ -30,6 +45,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

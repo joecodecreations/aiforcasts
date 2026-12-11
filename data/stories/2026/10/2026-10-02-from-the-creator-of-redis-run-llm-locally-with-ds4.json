@@ -1,17 +1,30 @@
 {
   "id": "s-c307e4722551",
   "slug": "from-the-creator-of-redis-run-llm-locally-with-ds4",
-  "title": "From the creator of Redis; run LLM locally with ds4",
+  "title": "Redis creator antirez ships ds4 for local LLM inference",
   "date": "2026-10-02T18:01:16Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "deepseek-v4",
+    "ds4",
+    "antirez",
+    "redis",
     "deepseek",
-    "qwen3.8"
+    "qwen3.8-flash-next",
+    "glm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ds4 is a C inference engine from antirez, known for creating Redis, aimed at running large language models on a local machine. Accompanying material covers documentation, benchmarks, and install guidance for Metal, CUDA, and ROCm. Supported targets span DeepSeek's V4 line, Qwen3.8 Flash Next, plus GLM 5.x.",
+  "key_points": [
+    "antirez built ds4 in C as a local LLM inference engine",
+    "Hardware backends include Metal, CUDA, and ROCm",
+    "Model coverage includes DeepSeek V4 variants alongside Qwen and GLM releases"
+  ],
+  "why_it_matters": "Developers can run recent open models locally across common GPU stacks with a lightweight C engine.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "A lightweight open-source C inference engine broadens local access to recent open models across major GPU backends",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dwarfstar.sh/",
@@ -34,6 +47,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:30Z"
 }

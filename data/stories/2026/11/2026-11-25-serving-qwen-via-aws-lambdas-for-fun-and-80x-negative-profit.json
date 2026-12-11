@@ -15,6 +15,12 @@
     "The setup produced an 80x negative profit and did not prove viable for self-hosted inference"
   ],
   "why_it_matters": "Running self-hosted language models on serverless functions can carry steep cost penalties compared to conventional hosting.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Qwen on AWS Lambdas hit 80x negative profit, blocking cheap serverless self-host",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",

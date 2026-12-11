@@ -6,12 +6,25 @@
   "category": "hardware",
   "tags": [
     "nvidia",
-    "jensen-huang",
-    "data-centers"
+    "jensen huang",
+    "wall street journal",
+    "wccftech",
+    "techpowerup"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Wall Street Journal investigation, cited by Wccftech and TechPowerUp, alleges that NVIDIA worsened chip and memory supply constraints after Jensen Huang stepped down as CEO. According to the report, the company financed AI startups that later purchased NVIDIA processors and erected data centers, which the article says amplified scarcity.",
+  "key_points": [
+    "Wall Street Journal report alleges NVIDIA worsened GPU supply constraints",
+    "Company financed startups that then bought its chips for data centers",
+    "Coverage follows Jensen Huang’s exit as NVIDIA chief executive",
+    "TechPowerUp and Wccftech relayed the Journal’s findings"
+  ],
+  "why_it_matters": "Allegations that NVIDIA steered demand for its own chips matter for anyone buying GPUs or funding AI infrastructure.",
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "WSJ alleges Nvidia financed startups that bought its chips, amplifying scarcity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
@@ -34,6 +47,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:24Z"
 }

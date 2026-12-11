@@ -1,16 +1,26 @@
 {
   "id": "s-bd6fa933a33e",
   "slug": "sam-altman-thinks-you-re-wasting-dram",
-  "title": "Sam Altman Thinks You're Wasting DRAM",
+  "title": "Sam Altman says consumer DRAM ownership wastes scarce memory",
   "date": "2026-10-30T15:58:39Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
-    "sam-altman",
-    "openai"
+    "openai",
+    "sam altman",
+    "dram"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI CEO Sam Altman said in a recent podcast that ordinary people holding DRAM needed by data centres is a terrible outcome, according to FRVR. He framed that consumer ownership as a misuse of memory capacity.",
+  "key_points": [
+    "Altman said consumers holding DRAM data centres need is terrible",
+    "Remarks came during a recent podcast discussion"
+  ],
+  "why_it_matters": "The comment frames home memory as competing with AI data-centre demand for limited DRAM.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Altman frames consumer DRAM ownership as wasting memory data centres need",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://frvr.com/blog/news/openai-ceo-sam-altman-says-its-terrible-to-have-everybody-have-a-bunch-of-the-worlds-limited-supply-of-dram-instead-of-shoving-it-all-in-datacentres/",
@@ -33,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:51Z"
 }

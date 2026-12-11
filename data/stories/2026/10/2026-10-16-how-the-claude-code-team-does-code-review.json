@@ -5,12 +5,21 @@
   "date": "2026-10-16T19:04:47Z",
   "category": "products",
   "tags": [
-    "claude",
     "claude-code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Claude Code team described how it reviews code that agents produce at high volume, according to the claude.dev Blog. After reaching strong coverage and thorough reviews, the team cut human review time to the lowest level that avoids more reverts or incidents.",
+  "key_points": [
+    "Claude Code faces heavy review volume from agent-written changes",
+    "The team first built high coverage and thorough reviews",
+    "It then minimized human review time without raising reverts or incidents"
+  ],
+  "why_it_matters": "Teams shipping agent-written code need review practices that keep incidents down without slowing delivery.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Sharing high-coverage review practices helps teams safely manage high-volume AI-generated code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.dev/blog/solving-code-review-at-anthropic/",
@@ -33,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:30Z"
 }

@@ -4,10 +4,27 @@
   "title": "The same AI request emits 8.5 times more CO2 in Texas than in Sweden",
   "date": "2026-10-23T06:41:11Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "berget ai",
+    "sei",
+    "watttime",
+    "klimatkollen",
+    "texas",
+    "sweden"
+  ],
+  "summary": "Swedish AI provider Berget AI has published an open-source methodology for measuring carbon output for each individual query. Created alongside researchers at SEI, WattTime, and Klimatkollen, the approach lets console users track their per-request footprint. Berget AI reports that running an identical query in Texas produces 8.5 times the CO2 generated in Sweden.",
+  "key_points": [
+    "Berget AI partnered with SEI, WattTime, and Klimatkollen to build the open-source accounting method",
+    "Running an identical query in Texas yields 8.5 times the carbon dioxide produced in Sweden",
+    "Berget AI customers can monitor per-request carbon output directly inside the console"
+  ],
+  "why_it_matters": "Transparent per-request emissions tracking helps organizations measure the environmental footprint of AI workloads and compare the impact of different data center regions.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source per-request carbon accounting methodology helps organizations measure and reduce AI data center emissions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://berget.ai/en/blog/per-request-co2-press-release",
@@ -30,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:06Z"
 }

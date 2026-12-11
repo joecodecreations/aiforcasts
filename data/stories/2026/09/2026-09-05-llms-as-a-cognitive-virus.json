@@ -1,13 +1,25 @@
 {
   "id": "s-b6a75cdb30da",
   "slug": "llms-as-a-cognitive-virus",
-  "title": "LLMs as a Cognitive Virus",
+  "title": "Researchers model spread of LLM use as a cognitive virus",
   "date": "2026-09-05T20:02:35Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper on arXiv proposes studying the spread of large language models through populations using a viral analogy. The authors examine how LLM adoption becomes embedded in cognitive and cultural habits as models reshape how people create, share, and use information. Their framework models how users transition among uncoupled, coupled, and persistently dependent states.",
+  "key_points": [
+    "An arXiv paper compares the cultural diffusion of large language models to a virus",
+    "The study models transitions among uncoupled, coupled, and persistently dependent user groups",
+    "Authors examine how LLM use becomes embedded in everyday cognitive and cultural practices"
+  ],
+  "why_it_matters": "Formal models of user dependence could help researchers and policymakers evaluate long-term cognitive and cultural effects of widespread AI adoption.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Modeling persistent user dependence highlights risks of over-reliance on AI in human cognition.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2609.03344",
@@ -26,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:21Z"
 }

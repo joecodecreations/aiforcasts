@@ -1,13 +1,26 @@
 {
   "id": "s-d1bfe22b3e8d",
   "slug": "dwarf-fortress-creator-says-the-industry-s-in-shambles-over-ai",
-  "title": "Dwarf Fortress' creator says the industry's in shambles over AI",
+  "title": "Dwarf Fortress creator says the game industry is in shambles over AI",
   "date": "2026-09-01T15:53:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "dwarf fortress",
+    "pc gamer"
+  ],
+  "summary": "According to PC Gamer, the creator of Dwarf Fortress says the industry is in shambles over AI. The creator said studios want a CEO who can press a button and produce a game.",
+  "key_points": [
+    "Dwarf Fortress creator criticizes AI's effect on the game industry",
+    "Says studios want one-button game creation by executives",
+    "Coverage reported by PC Gamer"
+  ],
+  "why_it_matters": "Game makers face pressure as studios chase AI shortcuts that threaten creative roles.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Studios chasing button-press game creation threaten creative jobs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.pcgamer.com/gaming-industry/dwarf-fortress-creator-says-the-industrys-in-shambles-over-ai-and-layoff-happy-ceos-everyone-i-know-their-bosses-are-slowly-getting-psychosis/",
@@ -30,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:39Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-ca1478ab4f6d",
   "slug": "show-hn-agentrun-open-source-self-improving-managed-agents",
-  "title": "Show HN: AgentRun – open-source, Self-improving Managed Agents",
+  "title": "AgentRun introduces open-source operating system for managed agents",
   "date": "2026-11-12T18:15:48Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "agentrun",
+    "github"
+  ],
+  "summary": "AgentRun is an open-source operating system built for managed agents, according to GitHub. The software layers a control plane, durable execution, and self-improvement features over whatever compute infrastructure and agent harness developers choose to run.",
+  "key_points": [
+    "AgentRun operates as an open-source operating system for running managed agents",
+    "Developers can pair it with their preferred compute layer and agent harness",
+    "Its feature set includes durable execution, a control plane, and self-improvement"
+  ],
+  "why_it_matters": "Teams building managed agents gain an open-source layer for control and durability without being locked into a single harness or compute stack.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open-source control plane provides durable agent execution without compute or harness lock-in",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md",
@@ -30,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:01Z"
 }

@@ -6,11 +6,23 @@
   "category": "hardware",
   "tags": [
     "google",
-    "data-centers"
+    "finland",
+    "guardian",
+    "new-york-post"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The New York Post reports that Google unlawfully felled 250K trees in Finland while preparing a data center. The Guardian said roughly 816 acres of forest in Northern Finland were cleared as the company grows its AI footprint.",
+  "key_points": [
+    "New York Post alleges Google unlawfully removed 250K trees for a Finland site",
+    "Guardian says about 816 acres of Northern Finland forest were cleared",
+    "The clearing is linked to Google expanding AI infrastructure"
+  ],
+  "why_it_matters": "AI data center growth is raising land-use and environmental concerns in host countries.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Google reportedly cleared 250,000 trees unlawfully in Finland to expand AI data center infrastructure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nypost.com/2026/10/24/business/google-illegally-tore-down-250k-trees-for-finland-data-center-infuriating-locals-report/",
@@ -33,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:32Z"
 }

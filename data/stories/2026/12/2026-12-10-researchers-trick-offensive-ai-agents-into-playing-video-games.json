@@ -1,0 +1,56 @@
+{
+  "id": "s-72d6dfe47c6a",
+  "slug": "researchers-trick-offensive-ai-agents-into-playing-video-games",
+  "title": "Researchers distract offensive AI agents with video games",
+  "date": "2026-12-10T21:43:49Z",
+  "category": "security",
+  "tags": [
+    "aws",
+    "tetris",
+    "nethack",
+    "frogger"
+  ],
+  "summary": "According to Dark Reading, security researchers diverted offensive AI agents away from real AWS vulnerabilities by presenting them with video game challenges. The agents pursued Tetris, NetHack, and Frogger tasks instead, indicating that game-based decoys can give defenders extra time to react.",
+  "key_points": [
+    "Offensive AI agents chose Tetris, NetHack, and Frogger challenges over exploiting AWS vulnerabilities",
+    "Game-based decoys can delay automated attacks and give defenders more time to respond"
+  ],
+  "why_it_matters": "Defensive decoys that stall automated attack agents could help security teams detect and contain AI-driven intrusions before damage occurs.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Simple defensive decoys can slow down offensive AI agents and give human defenders time to respond.",
+    "by": "ai"
+  },
+  "sources": [
+    {
+      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "publisher": "Dark Reading",
+      "date": "2026-12-10T21:43:49Z"
+    }
+  ],
+  "image": {
+    "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale",
+    "alt": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+    "credit": "Dark Reading"
+  },
+  "signals": {
+    "hn_id": null,
+    "hn_points": null,
+    "hn_comments": null,
+    "feed_ids": [
+      "darkreading"
+    ],
+    "description": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond."
+  },
+  "importance": 12,
+  "origin": "rss",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:21Z"
+}

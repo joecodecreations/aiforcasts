@@ -3,13 +3,26 @@
   "slug": "anthropic-reported-diary-entry-to-police-woman-faces-felony-charge",
   "title": "Anthropic reported diary entry to police, woman faces felony charge",
   "date": "2026-10-05T05:37:40Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "carli michelle heller",
+    "bonita springs",
+    "florida"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to TechSpot, Anthropic reported a diary entry to police, and a woman now faces a felony charge. Arrest papers identify Carli Michelle Heller of Bonita Springs, Florida, and cite a September 26 writing about an attack on the Sheriff's office.",
+  "key_points": [
+    "Anthropic reported a diary entry to police per TechSpot",
+    "Carli Michelle Heller of Bonita Springs, Florida faces a felony charge",
+    "Arrest report cites a September 26 note about attacking a Sheriff's office"
+  ],
+  "why_it_matters": "People who write threat-related content in AI products can face police reports and felony charges.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Lab reported user's diary writing to police; woman now faces felony charge",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.techspot.com/news/114091-florida-woman-used-claude-diary-anthropic-reported-shoot.html",
@@ -32,6 +45,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:59Z"
 }

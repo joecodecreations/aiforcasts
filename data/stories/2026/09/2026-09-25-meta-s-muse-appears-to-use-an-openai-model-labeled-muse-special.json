@@ -6,11 +6,23 @@
   "category": "companies",
   "tags": [
     "meta",
-    "openai"
+    "muse",
+    "openai",
+    "azure",
+    "muse-special"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from Mouse says Meta's Muse appears to rely on an OpenAI model identified as muse-special. According to Mouse, an inspection of the filesystem during a website-building task showed one subagent running on a model named azure/muse-special.",
+  "key_points": [
+    "Mouse observed a Muse subagent using a model labeled azure/muse-special during website creation",
+    "The finding suggests Meta's Muse may be using an OpenAI model"
+  ],
+  "why_it_matters": "The report raises questions about whether Meta's AI product relies on a competitor's model under the hood.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Filesystem inspection suggests Meta's Muse may secretly rely on an OpenAI model, raising product transparency questions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mouse.dev/blog/muse-special/",
@@ -33,6 +45,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:37Z"
 }

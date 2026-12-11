@@ -1,13 +1,26 @@
 {
   "id": "s-7b93706aafff",
   "slug": "progress-on-provable-inference-for-large-language-models",
-  "title": "Progress on provable inference for large language models",
+  "title": "Anthropic shares progress on provable inference for LLMs",
   "date": "2026-11-04T17:17:46Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "anthropic",
+    "zksnark"
+  ],
+  "summary": "Anthropic says it is sharing progress on using zkSNARKs for provable inference with large language models. The company calls that form of cryptographic proof a strong fit for verifying inference.",
+  "key_points": [
+    "Anthropic is advancing zkSNARK-based provable inference",
+    "The work targets large language model inference",
+    "zkSNARKs are the cryptographic proof type in focus"
+  ],
+  "why_it_matters": "Cryptographic proofs of inference could help builders and regulators verify what a model actually produced.",
+  "outlook": {
+    "side": "good",
+    "score": 58,
+    "why": "zkSNARK-based provable inference progress aids verifying what large models actually produce",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/provable-inference",
@@ -30,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:35Z"
 }

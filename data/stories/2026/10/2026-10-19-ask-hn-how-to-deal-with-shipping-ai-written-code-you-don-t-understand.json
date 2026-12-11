@@ -1,15 +1,26 @@
 {
   "id": "s-e7fd8cf2b322",
   "slug": "ask-hn-how-to-deal-with-shipping-ai-written-code-you-don-t-understand",
-  "title": "Ask HN: How to deal with shipping AI-written code you don't understand?",
+  "title": "Engineers debate shipping AI-written code they cannot explain",
   "date": "2026-10-19T11:24:34Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
-    "meta"
+    "meta",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Hacker News thread asks how developers should handle releasing AI-generated code they do not fully understand. It points to a LinkedIn post from a Meta engineer who said the work now feels like a black box as AI-assisted shipping accelerates.",
+  "key_points": [
+    "Ask HN focuses on shipping AI-written code without full understanding",
+    "A Meta engineer described discomfort with opaque AI-assisted coding",
+    "The discussion links speed of AI delivery to review burden"
+  ],
+  "why_it_matters": "Teams adopting AI coding tools must decide how much human review is required before production releases.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Shipping opaque AI-generated code without full understanding raises software reliability and review risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=50151036",
@@ -28,6 +39,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:14Z"
 }

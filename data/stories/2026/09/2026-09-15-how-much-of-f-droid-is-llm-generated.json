@@ -1,13 +1,25 @@
 {
   "id": "s-9005c448cf68",
   "slug": "how-much-of-f-droid-is-llm-generated",
-  "title": "How much of F-Droid is LLM generated?",
+  "title": "Investigation examines how much of F-Droid is LLM-generated",
   "date": "2026-09-15T09:47:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "f-droid",
+    "android"
+  ],
+  "summary": "According to tintotint's site, a probe looks at how extensively large language models show up in F-Droid and across the Android free and open-source software community.",
+  "key_points": [
+    "tintotint's site probes LLM-generated material in F-Droid",
+    "The work also covers LLM use in the Android FOSS community"
+  ],
+  "why_it_matters": "Open-source Android builders and users get a clearer view of how much LLM output shapes that ecosystem.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Scrutiny of LLM-written FOSS code supports transparency for open-source users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tintotint.eu/whacky-corner/f-droid_slop/",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:01Z"
 }

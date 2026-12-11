@@ -5,12 +5,22 @@
   "date": "2026-08-10T03:50:00Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced that Claude Code will soon default to auto mode for subscribers on Pro, Max, Ultra, and Team plans. According to Anthropic, the update supports extended autonomous tasks while detecting more hazardous commands.",
+  "key_points": [
+    "Auto mode is becoming the default setting in Claude Code for four paid plans",
+    "The change covers Pro, Max, Ultra, and Team tiers",
+    "Anthropic says the mode supports longer autonomous sessions and flags riskier commands"
+  ],
+  "why_it_matters": "Developers on paid Anthropic plans can delegate longer coding tasks to Claude Code with added safeguards against dangerous commands.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Longer autonomous coding with stronger checks against dangerous commands improves developer productivity and safety.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
@@ -33,6 +43,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:56Z"
 }

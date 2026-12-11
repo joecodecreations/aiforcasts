@@ -14,6 +14,12 @@
     "Some providers failed to honor Zero Data Retention settings during the test"
   ],
   "why_it_matters": "Organizations relying on third-party AI providers cannot assume Zero Data Retention settings are enforced without independent security verification.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Security study uncovers three AI provider breaches, prompt theft, and ignored Zero Data Retention commitments",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",

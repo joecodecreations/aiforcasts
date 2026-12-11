@@ -1,15 +1,25 @@
 {
   "id": "s-26149269af1e",
   "slug": "airllm-70b-inference-with-single-4gb-gpu",
-  "title": "AirLLM 70B inference with single 4GB GPU",
+  "title": "AirLLM runs 70B inference on a single 4GB GPU",
   "date": "2026-08-03T11:15:48Z",
   "category": "hardware",
   "tags": [
+    "airllm",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the lyogavin/airllm project on GitHub, AirLLM can run 70B-parameter inference on one 4GB GPU. The same project also describes 2.8T LLM inference under that memory limit.",
+  "key_points": [
+    "AirLLM targets 70B inference on a single 4GB GPU",
+    "Project materials also cite 2.8T LLM inference at that memory size"
+  ],
+  "why_it_matters": "Lower GPU memory needs can put large-model inference on cheaper hardware for more developers.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Lower memory barriers expand who can run large models locally",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/lyogavin/airllm",
@@ -32,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

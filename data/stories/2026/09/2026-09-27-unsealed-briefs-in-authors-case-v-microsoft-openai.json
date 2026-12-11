@@ -1,16 +1,25 @@
 {
   "id": "s-9fe0a063f817",
   "slug": "unsealed-briefs-in-authors-case-v-microsoft-openai",
-  "title": "Unsealed Briefs in Authors’ Case v. Microsoft/OpenAI",
+  "title": "Briefs unsealed in authors' lawsuit against Microsoft and OpenAI",
   "date": "2026-09-27T06:19:33Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "microsoft",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Court briefs have been unsealed in the authors' legal case against Microsoft and OpenAI, according to a notice published on authorsguild.org.",
+  "key_points": [
+    "Briefs were unsealed in the authors' case against Microsoft and OpenAI",
+    "The release was noted on authorsguild.org"
+  ],
+  "why_it_matters": "Unsealed filings in copyright litigation against Microsoft and OpenAI give the public and industry more visibility into the legal dispute.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Unsealed court briefs in the authors' copyright lawsuit against Microsoft and OpenAI increase public visibility into the dispute",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://authorsguild.org/news/ag-v-openai-top-execs-knew-mass-book-piracy-was-illegal/",
@@ -29,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:03Z"
 }

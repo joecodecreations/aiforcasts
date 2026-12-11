@@ -1,15 +1,28 @@
 {
   "id": "s-dd00e65b9013",
   "slug": "openai-might-have-stolen-another-major-proof",
-  "title": "OpenAI might have stolen another major proof",
+  "title": "Andreas Thom says OpenAI may have trained Astra on soficity chats",
   "date": "2026-09-10T04:19:48Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "astra",
+    "andreas thom",
+    "gromov"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a Mastodon post, Andreas Thom cites evidence that OpenAI may have trained Astra on conversations where he and Gábor Kun worked on Gromov's soficity. Coverage on X described the claim as OpenAI possibly taking another major proof.",
+  "key_points": [
+    "Andreas Thom cites evidence OpenAI may have trained Astra on his chats",
+    "The talks covered work with Gábor Kun on Gromov's soficity",
+    "The allegation spread widely on X"
+  ],
+  "why_it_matters": "Unpublished math discussed in AI chats may be absorbed if labs train on those exchanges.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Alleged training on private proof chats threatens credit and research trust.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/ValerioCapraro/status/2097791836269977996",
@@ -32,6 +45,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:50Z"
 }

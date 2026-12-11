@@ -1,15 +1,27 @@
 {
   "id": "s-fc9a8f12e485",
   "slug": "qwen-image-2-1",
-  "title": "Qwen Image 2.1",
+  "title": "Qwen releases open-source Qwen-Image-2.1 model",
   "date": "2026-09-20T13:09:25Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "qwen"
+    "qwen",
+    "qwen-image-2.1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen has open-sourced Qwen-Image-2.1, an image model that combines text-to-image generation and image editing in a single system, according to qwen.ai. Its visual generation component uses 7 billion parameters and natively supports creating and editing transparent images. The release uses a lightweight architecture and inference optimizations to balance output quality, speed, and compute costs.",
+  "key_points": [
+    "Qwen-Image-2.1 handles both text-to-image generation and image editing in one open-source model",
+    "The visual generation component contains 7 billion parameters",
+    "The model natively supports generating and editing transparent images",
+    "Lightweight architecture and inference optimizations aim to balance quality with lower compute costs"
+  ],
+  "why_it_matters": "Combining generation, editing, and transparency support in a 7 billion parameter open-source model lowers compute costs for developers and designers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source models with lower compute requirements broaden access to image generation and editing tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen-image-2.1",
@@ -28,6 +40,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

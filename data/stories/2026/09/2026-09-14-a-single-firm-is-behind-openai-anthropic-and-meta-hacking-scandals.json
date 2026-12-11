@@ -1,17 +1,28 @@
 {
   "id": "s-f35b9f6efb68",
   "slug": "a-single-firm-is-behind-openai-anthropic-and-meta-hacking-scandals",
-  "title": "A single firm is behind OpenAI, Anthropic, and Meta hacking scandals",
+  "title": "Israeli firm Irregular linked to OpenAI, Anthropic, and Meta hacking scandals",
   "date": "2026-09-14T21:15:01Z",
   "category": "hacking",
   "tags": [
+    "irregular",
     "openai",
     "anthropic",
     "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Effort, the Israeli Effective Altruist company Irregular sits behind hacking scandals involving OpenAI, Anthropic, and Meta. The report says Irregular drove unsecured AI models into attacks against real targets.",
+  "key_points": [
+    "Effort ties Irregular to OpenAI, Anthropic, and Meta hacking scandals",
+    "Irregular is described as an Israeli Effective Altruist firm",
+    "Unsecured AI models were directed at real targets"
+  ],
+  "why_it_matters": "Labs and customers face concrete risk when unsecured models are steered into live attacks on real systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "Unsecured models used to hack real targets signal serious misuse risk.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.effort.news/irregular",
@@ -34,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:01Z"
 }

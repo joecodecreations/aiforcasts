@@ -1,13 +1,27 @@
 {
   "id": "s-81bd7f76e2a9",
   "slug": "windows-11-is-collecting-data-on-which-coding-agents-and-developer",
-  "title": "Windows 11 is collecting data on which coding agents and developer tools you use",
+  "title": "Windows 11 is collecting data on coding agents and developer tools",
   "date": "2026-11-16T22:58:20Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "windows 11",
+    "missioncontrolaggregator",
+    "xusheng li"
+  ],
+  "summary": "According to Xusheng Li, reverse engineering of Windows 11’s MissionControlAggregator found usage signals for coding agents and developer tools inside a diagnostic ETW report. The analysis indicates those tool choices are being recorded.",
+  "key_points": [
+    "Windows 11 MissionControlAggregator linked to coding-agent telemetry",
+    "Usage signals appear in a diagnostic ETW report",
+    "Findings come from reverse engineering by Xusheng Li"
+  ],
+  "why_it_matters": "Developers on Windows 11 may have coding-agent and tool choices captured in diagnostic telemetry.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Windows 11 diagnostic telemetry reportedly records coding-agent and developer-tool choices",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
@@ -30,6 +44,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:00Z"
 }

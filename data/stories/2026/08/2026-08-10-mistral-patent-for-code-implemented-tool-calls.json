@@ -1,15 +1,25 @@
 {
   "id": "s-7209b4a069ab",
   "slug": "mistral-patent-for-code-implemented-tool-calls",
-  "title": "Mistral Patent for “Code implemented tool calls”",
+  "title": "Mistral patent for code implemented tool calls",
   "date": "2026-08-10T13:29:12Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
-    "mistral"
+    "mistral",
+    "uspto"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to patentsgazette.uspto.gov, Mistral has a patent for code implemented tool calls. The USPTO patents gazette records the matter under that title.",
+  "key_points": [
+    "Mistral holds a patent on code implemented tool calls",
+    "Coverage appears via patentsgazette.uspto.gov"
+  ],
+  "why_it_matters": "The patent may affect how builders let AI systems invoke tools through code.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Patent documents Mistral methods for tool calling via code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://patentsgazette.uspto.gov/week26/OG/html/1547-5/US12670045-20260630.html",
@@ -28,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

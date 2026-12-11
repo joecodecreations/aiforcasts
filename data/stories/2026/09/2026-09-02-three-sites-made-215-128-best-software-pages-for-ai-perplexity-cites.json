@@ -1,15 +1,27 @@
 {
   "id": "s-164af9b86142",
   "slug": "three-sites-made-215-128-best-software-pages-for-ai-perplexity-cites",
-  "title": "Three sites made 215,128 “best software” pages for AI. Perplexity cites them",
+  "title": "Three sites made 215,128 best-software pages that Perplexity cites",
   "date": "2026-09-02T13:59:59Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "perplexity"
+    "perplexity",
+    "trellner"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Three websites produced 215,128 best-software pages aimed at AI systems, and Perplexity cites them, according to Trellner. Across 380 software categories, 59.8% of sources behind grounded AI recommendations fall outside the 100,000 most-visited sites, and some heavily cited pages were written for models rather than people.",
+  "key_points": [
+    "Three sites produced 215,128 best-software pages for AI",
+    "Perplexity cites those pages in grounded answers",
+    "59.8% of recommendation sources sit outside the top 100,000 sites",
+    "The Trellner analysis covered 380 software categories"
+  ],
+  "why_it_matters": "Software recommendations from AI search may lean on low-traffic pages built for models.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Model-targeted pages can skew which software AI systems recommend.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://trellner.com/reports/manufactured-sources-behind-ai-recommendations/",
@@ -32,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

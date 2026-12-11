@@ -1,16 +1,26 @@
 {
   "id": "s-b3cb6b9ecffc",
   "slug": "openai-cli",
-  "title": "OpenAI CLI",
+  "title": "OpenAI publishes an official CLI for its API",
   "date": "2026-10-22T05:23:11Z",
   "category": "open-source",
   "tags": [
     "openai",
+    "openai-cli",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has released an official command-line interface for its API on GitHub. The openai/openai-cli repository is open for community contributions.",
+  "key_points": [
+    "Official command-line tool targets the OpenAI API",
+    "Code hosted at openai/openai-cli on GitHub"
+  ],
+  "why_it_matters": "Developers get a supported way to call OpenAI’s API from local command-line workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "OpenAI released an open-source official CLI on GitHub, improving local developer access to its API",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/openai-cli",
@@ -33,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:52Z"
 }

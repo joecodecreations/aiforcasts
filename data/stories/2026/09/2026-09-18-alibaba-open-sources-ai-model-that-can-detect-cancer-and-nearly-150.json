@@ -1,15 +1,26 @@
 {
   "id": "s-3c2fb59646fe",
   "slug": "alibaba-open-sources-ai-model-that-can-detect-cancer-and-nearly-150",
-  "title": "Alibaba open-sources AI model that can detect cancer and nearly 150 conditions",
+  "title": "Alibaba open-sources AI model that detects cancer and nearly 150 conditions",
   "date": "2026-09-18T23:54:42Z",
   "category": "biology",
   "tags": [
-    "alibaba"
+    "alibaba",
+    "science"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Alibaba has open-sourced a medical AI model capable of detecting cancer and nearly 150 other conditions, according to the South China Morning Post. A study published in Science found that the model outperformed most radiologists when evaluated on nearly 40,000 real-world exams.",
+  "key_points": [
+    "Alibaba released an open-source AI model that detects cancer and nearly 150 medical conditions",
+    "A study in Science tested the system on nearly 40,000 real-world medical exams",
+    "The model outperformed most radiologists in the evaluation"
+  ],
+  "why_it_matters": "An open-source diagnostic model that rivals or exceeds radiologist performance could expand access to early cancer and disease screening.",
+  "outlook": {
+    "side": "good",
+    "score": 65,
+    "why": "Open-source medical AI that detects cancer and outperforms most radiologists could save lives worldwide.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.scmp.com/tech/big-tech/article/3368055/alibaba-open-sources-medical-ai-model-can-detect-cancer-and-nearly-150-conditions",
@@ -32,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

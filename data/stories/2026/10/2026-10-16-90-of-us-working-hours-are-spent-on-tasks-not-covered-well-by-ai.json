@@ -4,10 +4,23 @@
   "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
   "date": "2026-10-16T17:08:38Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "us benchmark map",
+    "us"
+  ],
+  "summary": "A report from mercor.com says 90% of US working hours involve tasks that current AI benchmarks do not measure well. The US Benchmark Map charts public, unsaturated, agentic benchmarks across the American economy to show which segments of the labor force they actually cover.",
+  "key_points": [
+    "Tasks making up 90% of US working hours lack strong AI benchmark coverage",
+    "The US Benchmark Map charts public, unsaturated, agentic benchmarks across the American economy",
+    "The project measures which segments of the labor force existing evaluations represent"
+  ],
+  "why_it_matters": "Benchmark gaps make it harder for developers and businesses to judge how well AI models perform on most real-world jobs.",
+  "outlook": {
+    "side": "bad",
+    "score": -18,
+    "why": "Most US work hours lack AI benchmarks, limiting reliable judgment of real job performance",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mercor.com/research/labor-index/benchmark-map/",
@@ -26,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:36Z"
 }

@@ -1,18 +1,26 @@
 {
   "id": "s-793baf0e5454",
   "slug": "ask-hn-what-s-your-current-ai-agentic-setup",
-  "title": "Ask HN: What's your current AI agentic setup?",
+  "title": "Hacker News thread asks users about their daily AI agentic setups",
   "date": "2026-11-04T14:37:22Z",
   "category": "products",
   "tags": [
+    "hacker news",
     "claude",
-    "chatgpt",
-    "codex",
     "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A discussion thread on Hacker News invited community members to share details about their daily AI agentic setups. The post asked users which personal AI subscriptions and service tiers they pay for, naming tools such as Claude, ChatGPT/Codex, and Cursor, and whether they hold multiple subscriptions from the same provider.",
+  "key_points": [
+    "A Hacker News post polled readers on how they use AI agents day to day",
+    "Questions focused on paid subscriptions, pricing tiers, and tools like Claude, ChatGPT/Codex, and Cursor"
+  ],
+  "why_it_matters": "User discussions about paid AI tools and tiers reflect how developers and everyday buyers combine multiple agentic products in practice.",
+  "outlook": {
+    "side": "good",
+    "score": 8,
+    "why": "Community thread maps everyday paid agent setups across Claude, ChatGPT, and Cursor",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=50366117",
@@ -31,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:20Z"
 }

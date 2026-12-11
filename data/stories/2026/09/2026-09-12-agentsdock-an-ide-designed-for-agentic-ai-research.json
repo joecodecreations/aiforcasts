@@ -3,17 +3,27 @@
   "slug": "agentsdock-an-ide-designed-for-agentic-ai-research",
   "title": "AgentsDock: An IDE designed for agentic AI research",
   "date": "2026-09-12T23:45:58Z",
-  "category": "research",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "agentsdock",
+    "claude code",
     "codex",
+    "opencode",
     "cursor",
-    "gemini"
+    "gemini api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AgentsDock is an integrated development environment built for research involving agentic AI, according to AgentsDock. The self-hosted tool lets users run Gemini API, Cursor, OpenCode, Codex, and Claude Code directly on their own servers.",
+  "key_points": [
+    "AgentsDock provides a self-hosted development environment tailored to agentic AI research",
+    "The platform supports running Gemini API, Cursor, OpenCode, Codex, and Claude Code on private servers"
+  ],
+  "why_it_matters": "Researchers can test and combine multiple coding agents and APIs in one self-hosted workspace without relying on external infrastructure.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Self-hosted tools for multi-agent research give developers more control and flexibility.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://agentsdock.net/",
@@ -36,6 +46,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

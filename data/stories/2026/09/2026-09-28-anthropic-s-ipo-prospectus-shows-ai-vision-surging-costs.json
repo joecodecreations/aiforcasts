@@ -5,12 +5,20 @@
   "date": "2026-09-28T23:40:59Z",
   "category": "funding",
   "tags": [
-    "anthropic",
-    "ipo"
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic's IPO prospectus outlines the company's AI vision while also revealing surging costs, according to a report from Reuters.",
+  "key_points": [
+    "Anthropic's IPO prospectus details its AI vision and rising costs",
+    "Reuters reported on the contents of the filing"
+  ],
+  "why_it_matters": "The filing gives investors a direct look at how Anthropic balances its AI ambitions with growing operational expenses.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "IPO filing discloses company AI vision alongside rising operating costs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/business/finance/anthropics-ipo-prospectus-shows-sweeping-ai-vision-surging-costs-2026-09-28/",
@@ -29,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:00Z"
 }

@@ -1,13 +1,28 @@
 {
   "id": "s-fa7623ee1ba9",
   "slug": "ceo-fired-developers-to-make-room-for-ai-developers-create-open-source",
-  "title": "CEO fired developers to make room for AI. Developers create open source AI CEO",
+  "title": "Developers create open-source AI CEO with 8 specialist agents",
   "date": "2026-08-27T01:46:22Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "foreactlabs",
+    "openexecutive",
+    "fastapi",
+    "next.js"
+  ],
+  "summary": "Developers have published OpenExecutive from ForeactLabs, an open-source virtual executive. It presents one coherent executive persona supported by 8 specialist agents and is built with FastAPI and Next.js. The project answers cases where leaders cut developers to make room for AI.",
+  "key_points": [
+    "ForeactLabs published OpenExecutive as an open-source AI executive",
+    "One executive persona is supported by 8 specialist agents",
+    "The stack uses FastAPI and Next.js"
+  ],
+  "why_it_matters": "Automated executive agents may reshape who holds decision roles when firms replace staff with AI.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Story pairs developer layoffs for AI with automated executive replacements",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/SenteLabsAI/OpenExecutive",
@@ -30,6 +45,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

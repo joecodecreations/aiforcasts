@@ -1,13 +1,25 @@
 {
   "id": "s-38ad840aa31f",
   "slug": "tao-open-math-problems-being-non-renewably-mined-by-ai",
-  "title": "Tao: Open math problems being non-renewably mined by AI",
+  "title": "Tao says AI is non-renewably mining open math problems",
   "date": "2026-09-08T21:00:52Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tao"
+  ],
+  "summary": "On Mathstodon, Tao argued that AI is depleting the stock of fruitful open mathematics problems in a non-renewable way, which could make them scarce. He compares the risk to a country facing a drinking-water shortage even though the set of possible questions is infinite.",
+  "key_points": [
+    "Tao says AI mining of open math problems is non-renewable",
+    "He warns useful open problems could become scarce",
+    "Analogy likens the risk to a drinking-water shortage"
+  ],
+  "why_it_matters": "Mathematicians and AI builders may need new ways to create and steward open problems.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Warns AI may exhaust scarce fruitful open math problems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mathstodon.xyz/@tao/117237320796901560",
@@ -26,6 +38,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

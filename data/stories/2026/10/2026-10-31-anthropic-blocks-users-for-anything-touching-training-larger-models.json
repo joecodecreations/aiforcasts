@@ -3,15 +3,26 @@
   "slug": "anthropic-blocks-users-for-anything-touching-training-larger-models",
   "title": "Anthropic blocks users for anything touching training larger models",
   "date": "2026-10-31T19:39:19Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
     "anthropic",
     "claude",
-    "claude-opus-5.5"
+    "opus-5.5",
+    "dario-amodei"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X claims Anthropic is blocking users over work tied to training larger models, including RFT and SFT. The author says they were flagged for training a competitor after using Claude only to submit jobs and run analysis, and that they received an Opus 5.5 downgrade.",
+  "key_points": [
+    "Anthropic is reportedly blocking users over training larger models",
+    "Cited triggers include RFT, SFT, and training a competitor",
+    "One user says Claude job help led to an Opus 5.5 downgrade"
+  ],
+  "why_it_matters": "Builders who use Claude beside model-training pipelines risk account limits under Anthropic enforcement.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Reported blocks on users doing RFT, SFT, or competitor model-training work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/jiahaoshao1/status/2116475922190922088",
@@ -34,6 +45,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-dfc861ef0f35",
   "slug": "openai-the-partition-principle-and-mathematics",
-  "title": "OpenAI, the Partition Principle, and Mathematics",
+  "title": "OpenAI, the Partition Principle, and mathematics",
   "date": "2026-10-08T23:29:43Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "partition principle"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on karagila.org discusses an OpenAI announcement concerning the Partition Principle in mathematics. Several people raised the news with the author the same morning.",
+  "key_points": [
+    "karagila.org covers an OpenAI notice on the Partition Principle",
+    "The mathematical topic drew quick attention from readers"
+  ],
+  "why_it_matters": "AI-lab claims about mathematical principles draw close scrutiny from working mathematicians.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "OpenAI announced work on a mathematical principle, drawing active engagement and scrutiny from mathematicians",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://karagila.org/2026/openai-pp/",
@@ -32,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

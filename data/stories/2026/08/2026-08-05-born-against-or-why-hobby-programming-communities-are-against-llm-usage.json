@@ -1,13 +1,23 @@
 {
   "id": "s-6437fe73ae85",
   "slug": "born-against-or-why-hobby-programming-communities-are-against-llm-usage",
-  "title": "Born Against, or why hobby programming communities are against LLM usage",
+  "title": "Why hobby programming communities are against LLM usage",
   "date": "2026-08-05T18:37:49Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "llm"
+  ],
+  "summary": "A post on blog.fogus.me explains why hobby programming communities oppose LLM usage. The essay frames that stance under the title Born Against.",
+  "key_points": [
+    "Hobby programming communities resist LLM use according to the post"
+  ],
+  "why_it_matters": "Hobby and community coders who reject LLMs shape norms around acceptable development tools.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Community pushback over LLM use reflects ongoing norms about craft and tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.fogus.me/llm/born-against.html",
@@ -26,6 +36,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:09Z"
 }

@@ -5,11 +5,21 @@
   "date": "2026-09-03T13:29:12Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported and resolved a Claude outage that caused elevated error rates across multiple models, according to Anthropic's status page.",
+  "key_points": [
+    "Multiple Claude models experienced elevated error rates",
+    "Anthropic confirmed the outage has been resolved"
+  ],
+  "why_it_matters": "Reliability issues across multiple models disrupt developers and users who depend on Claude for ongoing tasks.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Multi-model outages show operational fragility in hosted AI platforms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/461yvfrzpwtt",
@@ -28,6 +38,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:20Z"
 }

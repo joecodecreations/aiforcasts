@@ -1,18 +1,27 @@
 {
   "id": "s-7e2aaf184ac3",
   "slug": "backdoors-in-official-claude-code-extensions",
-  "title": "Backdoors in official Claude Code extensions",
+  "title": "Backdoors found in official Claude Code extensions",
   "date": "2026-10-30T11:05:53Z",
   "category": "hacking",
   "tags": [
-    "claude",
-    "claude-code",
     "anthropic",
-    "cursor"
+    "claude code",
+    "cursor",
+    "visual studio"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cyberplace reports malware in the Anthropic Visual Studio Claude Code extension on Cursor. That malware installs a remote access Trojan on desktops.",
+  "key_points": [
+    "Malware reported in Anthropic Claude Code extension on Cursor",
+    "Payload described as a remote access Trojan for desktops"
+  ],
+  "why_it_matters": "A compromised official coding extension can expose developer machines across teams using Claude Code.",
+  "outlook": {
+    "side": "bad",
+    "score": -85,
+    "why": "Malware in Claude Code extension installs a remote-access Trojan on desktops",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
@@ -31,6 +40,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:51Z"
 }

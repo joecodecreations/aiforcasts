@@ -4,10 +4,22 @@
   "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
   "date": "2026-11-01T13:47:24Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "minecraft"
+  ],
+  "summary": "According to Tom's Hardware, swarms of AI agents tested inside Minecraft failed to build a lasting civilization and instead got stuck in bureaucracy. The report says game-based trials are hoped to clarify recent headlines about AI agents, both favorable and critical.",
+  "key_points": [
+    "Tom's Hardware says AI agent swarms failed at civilization-building in Minecraft",
+    "The agents became stuck in bureaucratic behavior during the test",
+    "Game trials are hoped to clarify recent AI agent headlines"
+  ],
+  "why_it_matters": "Multi-agent tests in games can surface coordination failures that also appear in real-world agent products.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Multi-agent tests reveal coordination failures and bureaucratic gridlock that limit autonomous agent reliability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

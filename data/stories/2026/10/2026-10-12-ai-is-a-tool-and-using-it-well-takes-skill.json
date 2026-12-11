@@ -3,11 +3,23 @@
   "slug": "ai-is-a-tool-and-using-it-well-takes-skill",
   "title": "AI is a tool and using it well takes skill",
   "date": "2026-10-12T21:40:18Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "rich hickey"
+  ],
+  "summary": "A post on yyhh.org replies to Rich Hickey's essay \"'AI' Is Not a Tool,\" arguing that automation and tool use can coexist. It says effective LLM use still depends on skill, feedback, and judgment.",
+  "key_points": [
+    "Counters Rich Hickey's claim that AI is not a tool",
+    "Says automation and tool use can coexist",
+    "Argues skilled LLM use needs feedback and judgment"
+  ],
+  "why_it_matters": "Frames skilled LLM use as a craft that still depends on human judgment at work.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Essay argues effective LLM use remains a craft reliant on human skill and judgment",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://yyhh.org/blog/2026/10/ai-is-a-tool/",
@@ -26,6 +38,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:07Z"
 }

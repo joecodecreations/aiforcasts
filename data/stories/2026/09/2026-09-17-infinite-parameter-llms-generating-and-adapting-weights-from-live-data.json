@@ -1,13 +1,29 @@
 {
   "id": "s-bc4d9876dccc",
   "slug": "infinite-parameter-llms-generating-and-adapting-weights-from-live-data",
-  "title": "Infinite-Parameter LLMs: Generating and Adapting Weights from Live Data",
+  "title": "Infinite-Parameter LLMs proposes adapting weights from live data",
   "date": "2026-09-17T16:55:14Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "infinite-parameter llms",
+    "mixture-of-experts",
+    "moe"
+  ],
+  "summary": "An arXiv paper on Infinite-Parameter LLMs looks at generating and adapting weights from live data. It reviews how scaling laws link capability to more parameters and data, and how Mixture-of-Experts (MoE) models use only part of a large parameter bank per token. The work argues static pretraining misses facts and corrections that arrive during live use.",
+  "key_points": [
+    "arXiv paper studies weight generation from live data",
+    "Scaling laws tie gains to parameters and training data",
+    "MoE models activate only part of a large parameter bank",
+    "Static pretraining omits live user facts and corrections"
+  ],
+  "why_it_matters": "Researchers exploring models that update from live interaction may change how deployed systems learn after training.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Adapting weights from live data could improve models beyond static pretraining.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2609.18842",
@@ -26,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

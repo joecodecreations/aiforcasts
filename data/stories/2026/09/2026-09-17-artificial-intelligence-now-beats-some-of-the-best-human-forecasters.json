@@ -1,13 +1,24 @@
 {
   "id": "s-0049f38f12a1",
   "slug": "artificial-intelligence-now-beats-some-of-the-best-human-forecasters",
-  "title": "Artificial intelligence now beats some of the best human forecasters",
+  "title": "Machine systems surpass certain elite human prediction specialists",
   "date": "2026-09-17T15:13:30Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "the economist"
+  ],
+  "summary": "A report from The Economist says machine systems have moved ahead of certain elite human prediction specialists on forecasting tasks. The piece frames the result as a shift in how automated tools stack up against seasoned judgment.",
+  "key_points": [
+    "The Economist says machines outrank some elite human predictors",
+    "The comparison covers forecasting skill versus seasoned judgment"
+  ],
+  "why_it_matters": "Teams that buy or build prediction tools gain evidence that automated forecasts can rival expert judgment.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Stronger forecasting skill can aid planning and cut costly prediction errors",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.economist.com/science-and-technology/2026/09/16/artificial-intelligence-now-beats-some-of-the-best-human-forecasters",
@@ -26,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

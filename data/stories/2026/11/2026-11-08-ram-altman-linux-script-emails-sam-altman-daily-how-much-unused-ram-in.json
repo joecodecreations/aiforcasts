@@ -1,16 +1,27 @@
 {
   "id": "s-449595a5fc04",
   "slug": "ram-altman-linux-script-emails-sam-altman-daily-how-much-unused-ram-in",
-  "title": "RAM Altman: Linux Script Emails Sam Altman Daily How Much Unused RAM in Your PC",
+  "title": "Ram-Altman Linux script reports unused PC memory to Sam Altman daily",
   "date": "2026-11-08T17:20:29Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "sam-altman",
-    "openai"
+    "ram-altman",
+    "sam altman",
+    "openai",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer created Ram-Altman, Linux software that measures idle desktop memory and sends those figures to OpenAI chief Sam Altman every day, according to RespawnFirst.",
+  "key_points": [
+    "Ram-Altman is a Linux tool that tracks idle desktop memory",
+    "It messages OpenAI CEO Sam Altman with those figures each day"
+  ],
+  "why_it_matters": "The script turns spare PC memory stats into daily outreach aimed at OpenAI's chief executive.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "A novelty Linux script automatically sends daily idle memory stats to OpenAI's CEO as unsolicited outreach",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://respawnfirst.com/linux-script-emails-sam-altman-unused-ram-ram-altman/",
@@ -33,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:26Z"
 }

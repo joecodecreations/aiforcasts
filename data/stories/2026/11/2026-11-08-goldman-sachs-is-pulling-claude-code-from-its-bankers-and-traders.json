@@ -3,15 +3,26 @@
   "slug": "goldman-sachs-is-pulling-claude-code-from-its-bankers-and-traders",
   "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
   "date": "2026-11-08T18:16:07Z",
-  "category": "products",
+  "category": "companies",
   "tags": [
-    "claude",
-    "claude-code",
+    "goldman sachs",
+    "claude code",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Goldman Sachs is removing Claude Code from bankers and traders under new internal guidance that returns AI coding agents to engineering teams. According to State of AI, the shift comes weeks before Goldman takes Anthropic public, after the firm's tech chief praised trader-built AI coding tools in July.",
+  "key_points": [
+    "Goldman Sachs is removing Claude Code access for bankers and traders",
+    "New internal guidance returns AI coding agents to engineers",
+    "The change comes weeks before Goldman takes Anthropic public",
+    "In July, Goldman's tech chief praised trader-built AI coding tools"
+  ],
+  "why_it_matters": "Bankers and traders lose direct Claude Code access as Goldman limits who may use AI coding agents.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Goldman Sachs restricts AI coding agent access for bankers and traders, rolling back broader workplace adoption",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
@@ -34,6 +45,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:26Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-a9ce9215ef28",
   "slug": "do-the-math-how-we-took-over-chatgpt-accounts",
-  "title": "Do the math: How we took over ChatGPT accounts",
+  "title": "Researchers detail link-based ChatGPT account takeover vulnerability",
   "date": "2026-10-31T10:30:11Z",
-  "category": "math",
+  "category": "hacking",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "parameter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers at Parameter report that they found a way to compromise any ChatGPT account by sending the target a single link. Their technique worked by circumventing both the ChatGPT sandbox and its content security policy.",
+  "key_points": [
+    "Parameter researchers bypassed the ChatGPT sandbox and content security policy",
+    "Sending a single link was enough to take over a target ChatGPT account"
+  ],
+  "why_it_matters": "Sandbox and content security policy flaws in widely used AI web apps can expose user accounts to low-friction takeover attacks.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "Single-link ChatGPT account takeover bypassed sandbox and content security policy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
@@ -32,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:45Z"
 }

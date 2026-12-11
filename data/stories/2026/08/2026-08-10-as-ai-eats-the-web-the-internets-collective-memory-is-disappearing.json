@@ -1,13 +1,23 @@
 {
   "id": "s-8c3206c9c958",
   "slug": "as-ai-eats-the-web-the-internets-collective-memory-is-disappearing",
-  "title": "As AI eats the web, the internet’s collective memory is disappearing",
+  "title": "Report examines how AI is eroding the internet's collective memory",
   "date": "2026-08-10T22:36:30Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "the walrus"
+  ],
+  "summary": "An article from The Walrus examines how the spread of AI across the web is contributing to the disappearance of the internet's collective memory.",
+  "key_points": [
+    "The Walrus reports on the loss of the internet's collective memory as AI spreads across the web"
+  ],
+  "why_it_matters": "Losing archived and shared online information could weaken historical records and reduce the reliability of the open web.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Erosion of the internet's collective memory threatens shared public knowledge and online preservation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thewalrus.ca/google-search-is-dying/",
@@ -30,6 +40,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:54Z"
 }

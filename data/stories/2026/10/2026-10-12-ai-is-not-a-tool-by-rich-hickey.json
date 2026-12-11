@@ -1,13 +1,25 @@
 {
   "id": "s-9af2d4a6d3d7",
   "slug": "ai-is-not-a-tool-by-rich-hickey",
-  "title": "'AI' Is Not a Tool by Rich Hickey",
+  "title": "'AI' is not a tool, by Rich Hickey",
   "date": "2026-10-12T18:00:25Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "rich hickey"
+  ],
+  "summary": "Rich Hickey argues that calling AI a tool is empty unless \"tool\" keeps a clear, distinguishing meaning. In a LinkedIn post expanding on a quip, he rejects treating the word as a stand-in for anything useful.",
+  "key_points": [
+    "Rich Hickey contends AI should not casually be labeled a tool",
+    "Says \"tool\" needs a precise meaning or it explains nothing",
+    "Posted as an expanded take on LinkedIn"
+  ],
+  "why_it_matters": "Challenges how practitioners talk about LLM agency when designing, buying, or regulating AI systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Rich Hickey critiques labeling AI a tool, warning it obscures LLM agency in design and regulation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.linkedin.com/pulse/ai-tool-rich-hickey-kjl8e",
@@ -30,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:07Z"
 }

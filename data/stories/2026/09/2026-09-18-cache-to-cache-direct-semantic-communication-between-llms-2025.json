@@ -1,13 +1,27 @@
 {
   "id": "s-6496bc270219",
   "slug": "cache-to-cache-direct-semantic-communication-between-llms-2025",
-  "title": "Cache-to-Cache: Direct Semantic Communication Between LLMs (2025)",
+  "title": "Cache-to-Cache: direct semantic communication between LLMs (2025)",
   "date": "2026-09-18T18:55:35Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cache-to-cache",
+    "arxiv",
+    "llms"
+  ],
+  "summary": "A 2025 arXiv paper on Cache-to-Cache argues that multi-model systems can combine different LLMs for stronger results than one model alone. Today those models usually talk by emitting text, which strips internal meaning and adds the cost of producing tokens one by one. The work explores letting models pass semantic content more directly through their caches instead.",
+  "key_points": [
+    "arXiv paper studies Cache-to-Cache links among LLMs",
+    "Text-only exchange drops internal meaning and adds token cost",
+    "Multi-LLM setups aim for gains one model cannot reach alone"
+  ],
+  "why_it_matters": "Builders of multi-model systems may cut waste from text-only handoffs between LLMs.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More efficient multi-LLM communication could improve performance without extra token chatter.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2510.03215",
@@ -26,6 +40,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:15Z"
 }

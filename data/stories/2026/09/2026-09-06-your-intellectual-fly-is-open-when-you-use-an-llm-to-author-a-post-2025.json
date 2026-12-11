@@ -1,13 +1,26 @@
 {
   "id": "s-0c4cbb7ffcc5",
   "slug": "your-intellectual-fly-is-open-when-you-use-an-llm-to-author-a-post-2025",
-  "title": "Your intellectual fly is open when you use an LLM to author a post (2025)",
+  "title": "Essay criticizes using LLMs to write social media posts",
   "date": "2026-09-06T11:56:43Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "linkedin",
+    "the observation deck"
+  ],
+  "summary": "An essay from The Observation Deck argues that relying on a large language model to draft a post leaves the writer's intellectual flaws exposed. Originally shared on LinkedIn on November 11, 2025, the piece also reflects on how LinkedIn became an important social network for the author despite its limitations.",
+  "key_points": [
+    "The Observation Deck republished a November 11, 2025 essay originally posted on LinkedIn",
+    "The piece criticizes using large language models to author social media posts",
+    "The author describes LinkedIn as a normal social network left standing among rivals"
+  ],
+  "why_it_matters": "Criticism of AI-generated posts highlights growing skepticism among readers toward automated writing on professional social networks.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Automated writing on social networks raises concerns about authenticity and declining human expression.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bcantrill.dtrace.org/2025/12/05/your-intellectual-fly-is-open/",
@@ -26,6 +39,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:21Z"
 }

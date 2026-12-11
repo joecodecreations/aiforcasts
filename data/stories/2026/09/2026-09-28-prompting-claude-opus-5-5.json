@@ -5,13 +5,23 @@
   "date": "2026-09-28T07:33:29Z",
   "category": "models",
   "tags": [
-    "claude-opus-5.5",
-    "claude",
-    "claude-opus-5"
+    "anthropic",
+    "claude opus 5.5",
+    "claude opus 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published guidance on how Claude Opus 5.5 behaves differently from Claude Opus 5. The note covers how to tune effort, manage reasoning in chat and API settings, handle long-running agent jobs, design interfaces, work with hard images, coordinate several apps, and deal with pasted content plus refusal edge cases.",
+  "key_points": [
+    "Claude Opus 5.5 needs different prompting than Claude Opus 5",
+    "Anthropic outlines harness patterns for API and chat integrations",
+    "Guidance spans effort tuning, agent jobs, visuals, and refusals"
+  ],
+  "why_it_matters": "Developers building on Claude Opus 5.5 get concrete prompting patterns for new behavioral quirks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Anthropic published practical prompting patterns helping developers tune reasoning, agent jobs, and refusal edge cases in Claude Opus 5.5",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5",
@@ -34,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:44:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:44:03Z"
 }

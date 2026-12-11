@@ -1,17 +1,25 @@
 {
   "id": "s-1cd9fcc3d224",
   "slug": "feds-target-ai-critics-as-foreign-agents",
-  "title": "Feds Target AI Critics as \"Foreign Agents\"",
+  "title": "Federal officials target AI data center critics as foreign agents",
   "date": "2026-09-24T00:41:31Z",
-  "category": "products",
+  "category": "policy",
   "tags": [
-    "donald-trump",
-    "china",
-    "data-centers"
+    "trump administration",
+    "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from kenklippenstein.com says federal officials are targeting critics of AI as foreign agents. According to the report, the Trump administration views China as being behind opposition to AI data centers.",
+  "key_points": [
+    "Federal officials are reportedly targeting AI critics as foreign agents",
+    "The Trump administration attributes opposition to AI data centers to China"
+  ],
+  "why_it_matters": "Labeling domestic opposition to data centers as foreign influence could affect public debate and regulatory oversight of AI infrastructure.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Targeting critics of AI infrastructure as foreign agents risks chilling public oversight and civil discourse.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.kenklippenstein.com/p/feds-think-ai-critics-are-foreign",
@@ -34,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:21Z"
 }

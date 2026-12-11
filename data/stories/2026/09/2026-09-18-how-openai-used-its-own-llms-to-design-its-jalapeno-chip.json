@@ -1,15 +1,26 @@
 {
   "id": "s-64adcb8eecb3",
   "slug": "how-openai-used-its-own-llms-to-design-its-jalapeno-chip",
-  "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
+  "title": "How OpenAI used its own LLMs to design its Jalapeño chip",
   "date": "2026-09-18T23:04:17Z",
   "category": "hardware",
   "tags": [
-    "openai"
+    "openai",
+    "ieee spectrum"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to IEEE Spectrum, OpenAI used its own LLMs to design a chip called Jalapeño. The report says that AI work shortened the design timeline and that the approach is expected to become quicker still.",
+  "key_points": [
+    "OpenAI applied its own LLMs to Jalapeño chip design",
+    "IEEE Spectrum reports the AI work cut design time",
+    "The outlet says the design process should keep speeding up"
+  ],
+  "why_it_matters": "Chip teams may rely more on in-house models to compress silicon design cycles.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Faster chip design with internal LLMs points to higher AI hardware productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/llms-for-chip-design",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:15Z"
 }

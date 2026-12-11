@@ -3,13 +3,25 @@
   "slug": "smaller-faster-safer-running-kimi-and-glm-at-scale",
   "title": "Smaller, faster, safer: running Kimi and GLM at scale",
   "date": "2026-08-03T17:08:46Z",
-  "category": "models",
+  "category": "hardware",
   "tags": [
-    "kimi"
+    "cloudflare",
+    "kimi",
+    "glm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the Cloudflare Blog, teams serving frontier models such as Kimi and GLM face tight GPU memory limits. The post describes quantizing KV caches, compressing weights, and adding integrity checks so those models can be served more cheaply and with stronger safety controls.",
+  "key_points": [
+    "Cloudflare Blog outlines how it serves Kimi and GLM at scale",
+    "Techniques include KV-cache quantization and weight compression",
+    "Integrity checks are added to keep serving safer"
+  ],
+  "why_it_matters": "Builders hosting frontier models can cut memory cost while adding checks that protect production serving.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Cheaper serving plus integrity checks strengthen safe, efficient model deployment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.cloudflare.com/smaller-faster-safer-models/",
@@ -32,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

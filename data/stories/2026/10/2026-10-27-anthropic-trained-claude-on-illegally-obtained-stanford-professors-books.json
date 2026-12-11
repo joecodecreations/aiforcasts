@@ -3,15 +3,25 @@
   "slug": "anthropic-trained-claude-on-illegally-obtained-stanford-professors-books",
   "title": "Anthropic trained Claude on illegally obtained Stanford professors' books",
   "date": "2026-10-27T15:28:26Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "anthropic",
     "claude",
-    "copyright"
+    "stanford"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Stanford Daily reports that Anthropic trained Claude on books from Stanford professors obtained illegally. The company used work from at least 10 Stanford academics in connection with a $1.5 billion copyright settlement.",
+  "key_points": [
+    "Anthropic trained Claude on Stanford professors' books obtained illegally",
+    "At least 10 Stanford academics' works were involved",
+    "The case is tied to a $1.5 billion copyright settlement"
+  ],
+  "why_it_matters": "Authors and AI labs face clearer stakes in copyright disputes over training data.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Claude training used illegally obtained professors’ books in copyright dispute",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude/",
@@ -34,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:16Z"
 }

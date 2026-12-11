@@ -5,11 +5,20 @@
   "date": "2026-11-09T05:30:11Z",
   "category": "companies",
   "tags": [
-    "apple"
+    "apple",
+    "stork.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple has set a daily spending limit of $200 on AI usage for its engineers, according to a report from stork.ai.",
+  "key_points": [
+    "Apple imposed a $200 per day AI budget cap on engineers"
+  ],
+  "why_it_matters": "Per-engineer spending caps highlight how large technology companies are trying to control rising internal AI compute and tool costs.",
+  "outlook": {
+    "side": "bad",
+    "score": -12,
+    "why": "Apple caps engineer AI spend at $200 daily amid rising internal compute costs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.stork.ai/newsletter/2026-11-08-apple-capped-engineers-at-a-200-daily-ai-budget",
@@ -32,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:20Z"
 }

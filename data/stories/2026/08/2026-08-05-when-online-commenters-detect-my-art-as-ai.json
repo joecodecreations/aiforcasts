@@ -1,13 +1,23 @@
 {
   "id": "s-9349be08954e",
   "slug": "when-online-commenters-detect-my-art-as-ai",
-  "title": "When online commenters detect my art as AI",
+  "title": "When online commenters detect David Revoy's art as AI",
   "date": "2026-08-05T20:58:52Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "david revoy"
+  ],
+  "summary": "David Revoy writes about online commenters treating his art as AI-generated. The piece centers on that false detection of human work.",
+  "key_points": [
+    "David Revoy describes commenters labeling his art as AI-made"
+  ],
+  "why_it_matters": "Artists face public doubt when audiences mistake human work for machine output.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "False AI art accusations erode trust in human creative work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.davidrevoy.com/article1164/when-online-commenters-detect-my-art-as-ai",
@@ -30,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:09Z"
 }

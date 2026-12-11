@@ -4,10 +4,24 @@
   "title": "Brown student maps the hidden global labor powering AI",
   "date": "2026-10-26T12:58:27Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "brown university",
+    "cunyan ma",
+    "global south"
+  ],
+  "summary": "Brown University reports that student Cunyan Ma built an interactive tool charting the labor behind everyday AI systems. The project focuses on low-wage data workers in the Global South and the power structure that depends on that work.",
+  "key_points": [
+    "Cunyan Ma at Brown built an interactive labor-mapping tool",
+    "The project centers on data workers in the Global South",
+    "It shows how that labor supports everyday AI algorithms"
+  ],
+  "why_it_matters": "Users and policymakers can see the human labor supply chain that everyday AI systems rely on.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Maps low-wage Global South data labor behind everyday AI systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.brown.edu/news/2026-10-26/ai-data-workers",
@@ -30,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

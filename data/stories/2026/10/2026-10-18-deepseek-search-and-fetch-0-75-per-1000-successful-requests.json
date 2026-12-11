@@ -1,15 +1,26 @@
 {
   "id": "s-48479cd7194a",
   "slug": "deepseek-search-and-fetch-0-75-per-1000-successful-requests",
-  "title": "DeepSeek search and fetch – $0.75 per 1000 successful requests",
+  "title": "DeepSeek launches Search API and Fetch API at $0.75 per 1,000 requests",
   "date": "2026-10-18T06:50:36Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "deepseek"
+    "deepseek",
+    "search api",
+    "fetch api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek is offering a Search API and a Fetch API priced at $0.75 per 1,000 successful requests, according to the company. Both interfaces provide AI agents and RAG applications with access to live web content.",
+  "key_points": [
+    "DeepSeek priced its Search API and Fetch API at $0.75 per 1,000 successful requests",
+    "The APIs supply live web content for AI agents and RAG applications"
+  ],
+  "why_it_matters": "Low-cost web search and retrieval APIs give developers a direct way to connect agents and retrieval-augmented systems to current online information.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Low-cost search and fetch APIs expand affordable live web access for AI agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://api-docs.deepseek.com/guides/search/",
@@ -28,6 +39,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:23Z"
 }

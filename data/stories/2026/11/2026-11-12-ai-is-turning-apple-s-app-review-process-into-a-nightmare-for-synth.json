@@ -1,15 +1,25 @@
 {
   "id": "s-10ab37804642",
   "slug": "ai-is-turning-apple-s-app-review-process-into-a-nightmare-for-synth",
-  "title": "AI is turning Apple's app review process into a nightmare for synth developers",
+  "title": "AI-generated apps strain Apple app review for synth developers",
   "date": "2026-11-12T21:09:49Z",
   "category": "products",
   "tags": [
-    "apple"
+    "apple",
+    "synth anatomy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A growing wave of AI-generated apps is straining Apple's app review process, according to SYNTH ANATOMY. The publication highlighted two cases where synthesizer app developers were caught up in the resulting review bottlenecks.",
+  "key_points": [
+    "High volumes of AI-generated submissions are straining Apple's app review system",
+    "SYNTH ANATOMY cited two examples of synth developers affected by the disruption"
+  ],
+  "why_it_matters": "Overloaded app store review pipelines can delay releases and complicate distribution for independent software developers.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "High volumes of AI-generated apps overload app review and delay independent developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html",
@@ -32,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:01Z"
 }

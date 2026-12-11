@@ -1,15 +1,26 @@
 {
   "id": "s-39c946736500",
   "slug": "grok-outage",
-  "title": "Grok outage",
+  "title": "Grok experiences service outage",
   "date": "2026-09-03T15:26:01Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "grok"
+    "xai",
+    "grok",
+    "spacexsi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "xAI reported a service outage affecting Grok, according to an official status page that tracks the availability of SpaceXSI products and APIs.",
+  "key_points": [
+    "xAI listed an outage affecting the Grok service",
+    "The notice appeared on the status page for SpaceXSI products and APIs"
+  ],
+  "why_it_matters": "Outages disrupt users and developers who rely on hosted AI assistants and APIs for daily workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Service downtime highlights reliability risks for people depending on hosted AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.x.ai/",
@@ -32,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:39Z"
 }

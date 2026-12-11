@@ -1,15 +1,24 @@
 {
   "id": "s-6d34d8a035be",
   "slug": "sam-altman-all-the-ram-should-belong-to-me-so-i-can-charge-people-to",
-  "title": "Sam Altman: All the RAM Should Belong to Me, So I Can Charge People to Use It",
+  "title": "Gizmodo reports on Sam Altman's comments about controlling and charging for RAM",
   "date": "2026-11-02T13:51:06Z",
   "category": "companies",
   "tags": [
-    "sam-altman"
+    "sam altman"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Gizmodo published a report focusing on remarks attributed to Sam Altman about controlling access to RAM and charging users for it.",
+  "key_points": [
+    "Gizmodo highlighted comments from Sam Altman regarding RAM ownership",
+    "The remarks center on charging people to use memory resources"
+  ],
+  "why_it_matters": "Public comments from major AI leaders about controlling memory resources highlight ongoing competition over hardware supply.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Remarks about controlling and monetizing RAM access raise concerns over hardware monopolization and power concentration",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gizmodo.com/sam-altman-all-the-ram-should-belong-to-me-so-i-can-charge-people-to-use-it-2000833412",
@@ -32,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:16Z"
 }

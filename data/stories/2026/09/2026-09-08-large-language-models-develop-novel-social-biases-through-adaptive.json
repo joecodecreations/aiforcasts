@@ -4,10 +4,21 @@
   "title": "Large language models develop novel social biases through adaptive exploration",
   "date": "2026-09-08T21:47:38Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openreview"
+  ],
+  "summary": "A paper on openreview.net reports that large language models can form new social biases when they explore adaptively. The work focuses on how that exploration produces biases that were not present beforehand.",
+  "key_points": [
+    "openreview.net paper links adaptive exploration to new LLM social biases",
+    "Findings concern biases that models develop rather than only inherit"
+  ],
+  "why_it_matters": "Bias that emerges from exploration affects anyone deploying language models in social settings.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Research finds LLMs can form new social biases via exploration",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3Dpc7fqaOcAH",
@@ -26,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-8c79cd7d02d1",
   "slug": "what-would-a-serious-ai-product-look-like",
-  "title": "What would a serious AI product look like?",
+  "title": "Serious AI products still lack features needed for real work",
   "date": "2026-09-28T11:02:12Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "glyph"
+  ],
+  "summary": "A post on blog.glyph.im argues that current AI tools omit capabilities required for genuine production work. The essay sketches what those missing pieces would need to look like if they existed.",
+  "key_points": [
+    "Today's AI tools omit capabilities needed for production work",
+    "The essay outlines what a more complete product would include"
+  ],
+  "why_it_matters": "Builders and buyers get a clearer map of gaps that keep AI tools out of serious workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Essay maps missing production features that keep AI tools out of real work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.glyph.im/2026/09/serious-ai-product.html",
@@ -26,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:44:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:44:03Z"
 }

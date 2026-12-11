@@ -1,15 +1,25 @@
 {
   "id": "s-d45e6cc9bb31",
   "slug": "grok-bot",
-  "title": "Grok Bot",
+  "title": "xAI offers Grok Bot as always-on AI teammates",
   "date": "2026-08-11T17:23:09Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "grok"
+    "xai",
+    "grok bot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "xAI’s Grok Bot is presented as a team of always-on AI teammates. The bots can sign in to a user’s tools, operate them the same way a person would, and return finished work.",
+  "key_points": [
+    "Grok Bot is framed as always-on AI teammates from xAI",
+    "Bots can sign into tools and deliver finished work"
+  ],
+  "why_it_matters": "Tool-using bots that finish tasks may change how teams assign routine digital work.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Always-on agents that complete tool-based tasks raise productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://x.ai/bot",
@@ -32,6 +42,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

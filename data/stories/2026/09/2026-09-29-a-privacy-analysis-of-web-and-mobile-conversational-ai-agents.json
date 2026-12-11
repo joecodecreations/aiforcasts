@@ -1,13 +1,22 @@
 {
   "id": "s-c92e39202c4c",
   "slug": "a-privacy-analysis-of-web-and-mobile-conversational-ai-agents",
-  "title": "A Privacy Analysis of Web and Mobile Conversational AI Agents",
+  "title": "A privacy analysis of web and mobile conversational AI agents",
   "date": "2026-09-29T09:03:41Z",
   "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A new article published on jorgegarciaherrero.com presents a privacy analysis examining how conversational AI agents operate across both web and mobile platforms.",
+  "key_points": [
+    "The analysis evaluates privacy practices in web and mobile conversational AI agents",
+    "It was published on jorgegarciaherrero.com"
+  ],
+  "why_it_matters": "Privacy assessments help users and organizations evaluate data handling risks before adopting conversational AI agents on web and mobile devices.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Privacy analysis helps assess data risks of web and mobile AI agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
@@ -26,6 +35,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:00Z"
 }

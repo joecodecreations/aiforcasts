@@ -1,15 +1,25 @@
 {
   "id": "s-6a01ce2d8f26",
   "slug": "publish-fake-stats-get-cited-in-llms",
-  "title": "Publish fake stats, get cited in LLMs",
+  "title": "50,000 fake statistics kept getting cited by ChatGPT",
   "date": "2026-10-20T13:06:22Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "peec.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to peec.ai, 50,000 fabricated statistics that were published kept being cited by ChatGPT.",
+  "key_points": [
+    "peec.ai examined fabricated statistics cited by ChatGPT",
+    "The set involved 50,000 fake stats"
+  ],
+  "why_it_matters": "People who rely on ChatGPT for numbers can absorb published false statistics as if they were real.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "ChatGPT kept citing 50,000 fabricated published statistics as real",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web",
@@ -32,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:58Z"
 }

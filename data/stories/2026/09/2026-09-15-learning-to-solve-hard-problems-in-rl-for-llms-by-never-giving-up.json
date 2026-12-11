@@ -1,13 +1,25 @@
 {
   "id": "s-7b4c6fdab96f",
   "slug": "learning-to-solve-hard-problems-in-rl-for-llms-by-never-giving-up",
-  "title": "Learning to solve hard problems in RL for LLMs by never giving up",
+  "title": "Paper explores persistence in reinforcement learning for LLMs",
   "date": "2026-09-15T19:07:38Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "reinforcement learning",
+    "llms"
+  ],
+  "summary": "A paper published on mnoukhov.github.io examines how reinforcement learning trains large language models to handle easy problems. The research explores how persisting through difficulty enables those models to solve harder problems as well.",
+  "key_points": [
+    "The paper studies reinforcement learning for large language models",
+    "It examines how persistence helps models move from easy to harder problems"
+  ],
+  "why_it_matters": "Improving how reinforcement learning handles difficult tasks could help researchers train more capable reasoning models.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Research into solving harder problems with reinforcement learning advances general AI capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mnoukhov.github.io/posts/ngu/",
@@ -26,6 +38,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:58Z"
 }

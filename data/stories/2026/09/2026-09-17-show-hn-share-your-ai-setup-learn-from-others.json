@@ -1,13 +1,25 @@
 {
   "id": "s-3f594670663f",
   "slug": "show-hn-share-your-ai-setup-learn-from-others",
-  "title": "Show HN: Share your AI Setup, Learn from others",
+  "title": "mysetup.ai lets people share AI setups and sync skills",
   "date": "2026-09-17T13:01:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "mysetup.ai"
+  ],
+  "summary": "mysetup.ai shows how people work with AI day to day. Users can sync skills across computers and share them with a team or community, according to mysetup.ai.",
+  "key_points": [
+    "mysetup.ai shows how people work with AI",
+    "Skills can sync across a user's computers",
+    "Skills can be shared with a team or community"
+  ],
+  "why_it_matters": "Teams can copy real AI workflows and keep skills consistent across machines.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Sharing setups and syncing skills can raise everyday AI productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mysetup.ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

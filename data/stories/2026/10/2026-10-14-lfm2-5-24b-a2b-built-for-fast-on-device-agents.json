@@ -3,13 +3,24 @@
   "slug": "lfm2-5-24b-a2b-built-for-fast-on-device-agents",
   "title": "LFM2.5-24B-A2B: Built for fast on-device agents",
   "date": "2026-10-14T23:59:37Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "open-weights"
+    "liquid ai",
+    "lfm2.5-24b-a2b"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Liquid AI released LFM2.5-24B-A2B, an open-weight reasoning model with 24B total parameters and 2B active. The company positions it for quick, private agents that run on-device.",
+  "key_points": [
+    "LFM2.5-24B-A2B uses 24B parameters with 2B active",
+    "The model is open-weight and aimed at on-device agents",
+    "Liquid AI targets fast private local agent workloads"
+  ],
+  "why_it_matters": "Sparse on-device models can cut cloud reliance and keep agent data on the user's device.",
+  "outlook": {
+    "side": "good",
+    "score": 48,
+    "why": "Open-weight sparse model targets fast private on-device agents without cloud",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.liquid.ai/blog/lfm2-5-24b-a2b",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:49Z"
 }

@@ -4,10 +4,22 @@
   "title": "Training a 3.8B LLM to 0.384 CORE for $998",
   "date": "2026-09-10T02:04:11Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hugo-vergnes"
+  ],
+  "summary": "Hugo Vergnes reports training a 3.8B language model from a blank start until it hit 0.384 CORE. The job consumed 65B tokens over 43 hours and billed $998. Those figures outline a budget-minded path to that score.",
+  "key_points": [
+    "3.8B model reached 0.384 CORE after consuming 65B tokens",
+    "Full pretraining run took 43 hours and cost $998",
+    "Work credited to Hugo Vergnes"
+  ],
+  "why_it_matters": "Low-cost training runs show smaller teams can reach competitive CORE scores without large budgets.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Cheap from-scratch training points toward more open access to capable models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hugovergnes.github.io/little-lm-3-8b/",
@@ -26,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:50Z"
 }

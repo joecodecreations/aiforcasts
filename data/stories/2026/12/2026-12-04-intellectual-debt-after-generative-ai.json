@@ -1,13 +1,24 @@
 {
   "id": "s-25e8d7178483",
   "slug": "intellectual-debt-after-generative-ai",
-  "title": "Intellectual Debt After Generative AI",
+  "title": "NOEMA examines intellectual debt after generative AI",
   "date": "2026-12-04T07:24:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "noema"
+  ],
+  "summary": "An article in NOEMA examines the concept of intellectual debt in the era of generative AI. The piece considers who bears the cost when individuals and institutions stop developing genuine expertise.",
+  "key_points": [
+    "NOEMA published an essay on intellectual debt following the rise of generative AI",
+    "The piece explores the cost to individuals and institutions when real expertise is no longer cultivated"
+  ],
+  "why_it_matters": "Reliance on generative AI could erode institutional knowledge and create long-term skill gaps for organizations.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Essay warns that reliance on generative AI can erode genuine expertise and create long-term institutional skill gaps",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
@@ -30,6 +41,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:02Z"
 }

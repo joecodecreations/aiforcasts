@@ -1,13 +1,25 @@
 {
   "id": "s-4b795773d113",
   "slug": "it-wasn-t-ai-that-flipped-proton-s-charge",
-  "title": "It wasn't AI that flipped Proton's charge",
+  "title": "Writer criticizes Proton CEO for calling security testing request loser thinking",
   "date": "2026-11-01T18:53:55Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "proton",
+    "raed chammam"
+  ],
+  "summary": "In a post by Raed Chammam, the author argued that Proton's issue was not using AI to write code, but the company's approach to security safeguards. According to the post, Proton's CEO dismissed a request for security testing as loser thinking, even though guardrails around code are central to a privacy company's product.",
+  "key_points": [
+    "Proton's CEO reportedly called a request for security testing loser thinking",
+    "The author argued that security guardrails matter more than whether AI wrote the code"
+  ],
+  "why_it_matters": "As software teams adopt AI coding tools, leadership attitudes toward security testing directly affect user trust in privacy-focused products.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Dismissing security testing for AI-written code undermines critical safeguards at a privacy-focused company",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.raed.dev/posts/proton-loser-thinking/",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:16Z"
 }

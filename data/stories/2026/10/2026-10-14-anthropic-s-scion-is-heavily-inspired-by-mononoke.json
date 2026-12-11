@@ -5,11 +5,22 @@
   "date": "2026-10-14T20:30:54Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "scion",
+    "mononoke"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on sunshowers, Anthropic's Scion draws heavy inspiration from Mononoke. The author stresses that giving proper credit for that influence matters.",
+  "key_points": [
+    "A sunshowers post links Anthropic's Scion closely to Mononoke",
+    "The post argues that acknowledging prior work with proper credit is important"
+  ],
+  "why_it_matters": "Attribution disputes can shape how developers and open-source communities view commercial AI companies and their tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -32,
+    "why": "Post says Anthropic’s Scion heavily copies Mononoke and needs proper credit",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sunshowers.io/posts/anthropic-mononoke/",
@@ -32,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:06Z"
 }

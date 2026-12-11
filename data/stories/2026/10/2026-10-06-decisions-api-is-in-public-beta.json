@@ -1,13 +1,26 @@
 {
   "id": "s-a585154abde8",
   "slug": "decisions-api-is-in-public-beta",
-  "title": "Decisions API is in public beta",
+  "title": "OpenAI Decisions API enters public beta",
   "date": "2026-10-06T20:57:25Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openai",
+    "decisions api"
+  ],
+  "summary": "OpenAI has opened a public beta of its Decisions API. Developers can evaluate conditions, pick from a fixed set of choices, and grade text, images, and JSON with a rubric.",
+  "key_points": [
+    "OpenAI’s Decisions API is available in public beta",
+    "The API evaluates conditions and chooses among fixed options",
+    "It grades text, images, and JSON with a rubric"
+  ],
+  "why_it_matters": "Builders get a dedicated API for structured judgment over text, images, and JSON.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "OpenAI launched a public beta API for structured rubric-based evaluation of text, images, and JSON",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developers.openai.com/api/docs/guides/decisions",
@@ -30,6 +43,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:41Z"
 }

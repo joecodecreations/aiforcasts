@@ -1,13 +1,25 @@
 {
   "id": "s-eeaedb8347d0",
   "slug": "show-hn-hackerbooks-hackertube-but-for-books-mentioned-on-hn",
-  "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+  "title": "HackerBooks indexes and ranks books recommended in Hacker News comments",
   "date": "2026-11-01T15:58:28Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "hackerbooks",
+    "hacker news"
+  ],
+  "summary": "HackerBooks is a web tool that compiles thousands of books mentioned in Hacker News comments between 2007 and 2026, according to its launch post. The site ranks titles based on the number of distinct users who recommended them.",
+  "key_points": [
+    "HackerBooks collects thousands of books cited in Hacker News comments from 2007 to 2026",
+    "Books are ranked by how many different commenters recommended them"
+  ],
+  "why_it_matters": "The directory gives developers and readers a structured way to find frequently recommended books from nearly two decades of community discussions.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New web directory organizes nearly two decades of community book recommendations for easier discovery",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hackerbooks.org",
@@ -26,6 +38,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:16Z"
 }

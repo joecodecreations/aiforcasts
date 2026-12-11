@@ -5,12 +5,23 @@
   "date": "2026-08-04T15:51:51Z",
   "category": "hardware",
   "tags": [
+    "ed-zitron",
     "nvidia",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Ed Zitron's Where's Your Ed At, The AI Demand Bubble asks whether appetite for artificial intelligence is overheating. His paid weekly letter typically runs 10,000 to 18,000 words and includes deep looks at NVIDIA and Anthropic. Plans cost $70 per year, $18 per quarter, and $7 per month.",
+  "key_points": [
+    "Ed Zitron published The AI Demand Bubble on Where's Your Ed At",
+    "His weekly letter usually spans 10,000 to 18,000 words",
+    "Paid plans run $70 yearly, $18 quarterly, or $7 monthly"
+  ],
+  "why_it_matters": "Critical takes on AI demand shape how investors and buyers judge chip and model spending tied to NVIDIA and Anthropic.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Frames AI demand as a bubble that may distort spending on chips and labs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wheresyoured.at/the-ai-demand-bubble/",
@@ -29,6 +40,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

@@ -3,11 +3,22 @@
   "slug": "software-development-with-ai-is-starting-to-feel-like-cooking-steak",
   "title": "Software development with AI is starting to feel like cooking steak",
   "date": "2026-08-06T15:30:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "yurii sydorets"
+  ],
+  "summary": "Yurii Sydorets argues that AI can speed software work while developers still need judgment and understanding to ship solid code. The essay frames that mix of pace and craft as akin to cooking steak.",
+  "key_points": [
+    "AI can make software development faster per the author",
+    "Human judgment remains needed for consistently good software"
+  ],
+  "why_it_matters": "Engineers adopting AI coding tools get a framing that keeps craft and judgment central.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Faster coding with retained human judgment supports productive use of AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.sydorets.com/en/posts/almost-no-skill-required-to-cook-a-steak/",
@@ -26,6 +37,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:09Z"
 }

@@ -3,11 +3,24 @@
   "slug": "draftkings-is-using-ai-to-behaviorally-target-chronic-gamblers",
   "title": "DraftKings is using AI to behaviorally target chronic gamblers",
   "date": "2026-09-29T16:30:48Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "draftkings",
+    "electronic frontier foundation"
+  ],
+  "summary": "According to the Electronic Frontier Foundation, DraftKings is using AI to focus on customers most likely to place losing bets and react to gambling promotions. The group frames that practice as online behavioral advertising that personalizes ads from user data.",
+  "key_points": [
+    "DraftKings uses AI to target users likely to lose bets",
+    "The targeting also aims at people who respond to gambling promotions",
+    "The Electronic Frontier Foundation calls it behavioral advertising"
+  ],
+  "why_it_matters": "Regulators and bettors face AI-driven ads that steer promotions toward people most prone to losses.",
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "AI ads target users most likely to lose bets and respond to promotions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.eff.org/deeplinks/2026/09/draftkings-using-ai-supercharge-harms-online-behavioral-advertising",
@@ -30,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:37Z"
 }

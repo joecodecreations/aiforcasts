@@ -1,13 +1,25 @@
 {
   "id": "s-c76ae3362f17",
   "slug": "ask-hn-i-m-burned-out",
-  "title": "Ask HN: I'm burned out",
+  "title": "Hacker News post sparks discussion on developer burnout from rapid AI change",
   "date": "2026-12-08T14:25:02Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "A developer posting on Hacker News described feeling career-high burnout while trying to keep pace with rapid advances in AI, agentic coding, and frontier models. The author wrote that despite enthusiasm for what the new tools make possible, the constant stream of changes and ideas to explore has become overwhelming. The post reflects growing fatigue among technologists struggling to keep up with the speed of AI development.",
+  "key_points": [
+    "A Hacker News user reported experiencing their worst career burnout amid fast AI progress",
+    "The author cited agentic coding and frontier models as both promising and overwhelming",
+    "Rapid changes and an abundance of ideas left the developer feeling unable to keep pace"
+  ],
+  "why_it_matters": "The pace of change in AI tooling and agentic coding is creating burnout pressures for software developers trying to stay current.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Rapid pace of AI tooling changes is causing career-high burnout among developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=50808749",
@@ -26,6 +38,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:46Z"
 }

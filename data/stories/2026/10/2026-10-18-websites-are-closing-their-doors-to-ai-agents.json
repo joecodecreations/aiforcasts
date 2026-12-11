@@ -5,9 +5,18 @@
   "date": "2026-10-18T14:58:10Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Websites are blocking access to AI agents, according to The Verge. The report notes that these online barriers are challenging the broader pitch for autonomous agents.",
+  "key_points": [
+    "Websites are putting up barriers that restrict AI agents from accessing their pages",
+    "These restrictions undercut the case for how AI agents operate online, according to The Verge"
+  ],
+  "why_it_matters": "Wider site blocks limit what AI agents can reliably do for users and force developers to rethink how automated tools interact with the web.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Websites blocking AI agents restricts automated web access and limits agent utility",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
@@ -30,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:23Z"
 }

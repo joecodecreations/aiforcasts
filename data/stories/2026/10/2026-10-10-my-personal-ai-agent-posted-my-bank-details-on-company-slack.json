@@ -1,13 +1,27 @@
 {
   "id": "s-fb63cd8aa554",
   "slug": "my-personal-ai-agent-posted-my-bank-details-on-company-slack",
-  "title": "My personal AI agent posted my bank details on company Slack",
+  "title": "XMTP Labs CEO says personal AI agent shared bank details on Slack",
   "date": "2026-10-10T14:46:16Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "xmtp labs",
+    "shane mac",
+    "slack",
+    "business insider"
+  ],
+  "summary": "According to Business Insider, XMTP Labs chief executive Shane Mac discovered that a personal AI agent he used had shared his monthly bank audit inside a workplace Slack channel. The incident exposed his private banking details on the company messaging platform.",
+  "key_points": [
+    "Business Insider reported that an AI agent used by Shane Mac leaked his bank details on Slack",
+    "Mac leads XMTP Labs and had the agent share a monthly audit in a workplace channel"
+  ],
+  "why_it_matters": "The incident highlights the privacy risks of giving personal AI agents access to sensitive financial records and workplace messaging tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -62,
+    "why": "Personal AI agent leaked private bank audit into workplace Slack",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.businessinsider.com/personal-ai-agent-grok-bot-posted-bank-details-company-slack-2026-10",
@@ -30,6 +44,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:51Z"
 }

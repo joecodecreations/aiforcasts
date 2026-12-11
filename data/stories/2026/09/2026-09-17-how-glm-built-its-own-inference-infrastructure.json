@@ -4,10 +4,21 @@
   "title": "How GLM built its own inference infrastructure",
   "date": "2026-09-17T08:27:09Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "glm",
+    "z.ai"
+  ],
+  "summary": "A post from z.ai details how GLM built its own inference infrastructure. The write-up focuses on the engineering work behind running GLM models on custom serving systems.",
+  "key_points": [
+    "GLM built its own dedicated inference infrastructure, according to a post on z.ai"
+  ],
+  "why_it_matters": "Building custom inference systems can help AI labs control serving efficiency and deployment costs for their models.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Custom inference infrastructure can make running AI models more efficient and reliable.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://z.ai/blog/glm-built-its-inference-infrastructure",
@@ -30,6 +41,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

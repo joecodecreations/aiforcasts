@@ -1,13 +1,22 @@
 {
   "id": "s-93879b835925",
   "slug": "how-billions-in-safe-insurance-money-is-being-bet-on-a-i-debt",
-  "title": "How Billions in Safe Insurance Money Is Being Bet on A.I. Debt",
+  "title": "Billions in safe insurance money is being bet on A.I. debt",
   "date": "2026-11-16T17:25:35Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The New York Times reports that billions in insurance money treated as safe is being bet on A.I. debt.",
+  "key_points": [
+    "The New York Times links insurance funds to A.I. debt",
+    "Sums involved are described as billions"
+  ],
+  "why_it_matters": "Insurers and investors may take on AI-related credit exposure through debt markets.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Billions in insurance funds treated as safe are exposed to AI debt markets",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/11/16/business/insurance-ai-debt.html",
@@ -26,6 +35,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:00Z"
 }

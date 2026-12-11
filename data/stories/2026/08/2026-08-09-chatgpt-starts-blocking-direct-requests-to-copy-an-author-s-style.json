@@ -7,9 +7,19 @@
   "tags": [
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ChatGPT has begun refusing direct prompts that ask it to imitate a specific author's writing style, according to Ars Technica. The outlet reports that the chatbot's updated approach, which instead reflects a writer's general traits, could carry legal consequences.",
+  "key_points": [
+    "ChatGPT now blocks direct requests to mimic a specific author's style, Ars Technica reports",
+    "The updated behavior still captures a writer's broad qualities",
+    "Ars Technica notes the change could have legal implications"
+  ],
+  "why_it_matters": "Limits on style imitation reflect growing copyright and legal pressure on AI product makers.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Blocking direct imitation of individual authors' styles is a modest step toward respecting creators' rights.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2026/07/chatgpt-stops-cloning-famous-writers-voices-but-may-capture-a-similar-feeling/",
@@ -32,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:56Z"
 }

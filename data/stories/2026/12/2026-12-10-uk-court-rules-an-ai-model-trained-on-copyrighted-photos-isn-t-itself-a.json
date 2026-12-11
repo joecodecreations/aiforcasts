@@ -1,0 +1,56 @@
+{
+  "id": "s-b276a875d4d0",
+  "slug": "uk-court-rules-an-ai-model-trained-on-copyrighted-photos-isn-t-itself-a",
+  "title": "UK court rules AI model trained on copyrighted photos is not a copyright violation",
+  "date": "2026-12-10T19:01:31Z",
+  "category": "policy",
+  "tags": [
+    "getty images",
+    "stability ai",
+    "uk"
+  ],
+  "summary": "Getty Images lost its UK copyright appeal against Stability AI, according to The Decoder. A UK appeals court unanimously decided that an AI model trained on copyrighted photos does not itself violate copyright because its model weights do not store copies of the training data, meaning there is no infringing copy. Despite the decision, broader legal questions over AI and copyright remain unsettled.",
+  "key_points": [
+    "Getty Images lost its UK copyright appeal against Stability AI",
+    "The appeals court unanimously ruled that model weights contain no copies of training material",
+    "Without a stored copy, the court found the model is not an infringing copy"
+  ],
+  "why_it_matters": "The decision sets a key UK legal precedent for AI developers defending model weights against copyright claims, though wider disputes continue.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "UK appeals court holds model weights trained on photos are not infringing copies",
+    "by": "ai"
+  },
+  "sources": [
+    {
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "publisher": "The Decoder",
+      "date": "2026-12-10T19:01:31Z"
+    }
+  ],
+  "image": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
+    "alt": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+    "credit": "The Decoder"
+  },
+  "signals": {
+    "hn_id": null,
+    "hn_points": null,
+    "hn_comments": null,
+    "feed_ids": [
+      "decoder"
+    ],
+    "description": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright."
+  },
+  "importance": 12,
+  "origin": "rss",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:20Z"
+}

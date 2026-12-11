@@ -1,15 +1,26 @@
 {
   "id": "s-a080ae5ee1c8",
   "slug": "stanford-lecture-dr-don-knuth-claude-and-the-art-of-computer-programming",
-  "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+  "title": "Stanford lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
   "date": "2026-12-04T01:36:36Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "stanford",
+    "don-knuth"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to YouTube, Stanford hosted a lecture by Dr. Don Knuth on Claude and the Art of Computer Programming.",
+  "key_points": [
+    "Stanford lecture features Dr. Don Knuth discussing Claude",
+    "Talk pairs Claude with The Art of Computer Programming"
+  ],
+  "why_it_matters": "A Knuth lecture on Claude puts the model in front of students and practitioners beside classic programming methods.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Stanford lecture by Donald Knuth integrates AI coding models into classic computer science education for students and practitioners",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
@@ -28,6 +39,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:22Z"
 }

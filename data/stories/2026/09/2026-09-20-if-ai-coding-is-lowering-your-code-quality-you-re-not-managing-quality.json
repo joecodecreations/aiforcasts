@@ -1,13 +1,22 @@
 {
   "id": "s-2214a3c68b22",
   "slug": "if-ai-coding-is-lowering-your-code-quality-you-re-not-managing-quality",
-  "title": "If AI coding is lowering your code quality, you're not managing quality right",
+  "title": "Essay argues AI coding quality drops reflect poor quality management",
   "date": "2026-09-20T11:37:10Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on i-kh.net addresses the common concern that coding agents increase code output at the expense of code quality. The piece argues that declining quality during AI-assisted development stems from how teams manage quality rather than from the tools themselves.",
+  "key_points": [
+    "The i-kh.net post examines criticism that coding agents produce lower-quality software",
+    "The author attributes quality declines to inadequate quality management practices"
+  ],
+  "why_it_matters": "Software teams adopting coding agents may need stronger review and quality processes to keep higher output from degrading their codebases.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Focusing on quality management helps software teams use coding agents without degrading code reliability.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.i-kh.net/p/if-ai-coding-is-lowering-your-code",
@@ -30,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

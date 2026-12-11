@@ -4,10 +4,20 @@
   "title": "US President says he will ban the term 'artificial intelligence'",
   "date": "2026-10-27T19:11:31Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "us president"
+  ],
+  "summary": "The US President stated that he plans to ban the term 'artificial intelligence,' according to a report from thehill.com.",
+  "key_points": [
+    "The US President said he will ban the term 'artificial intelligence', according to thehill.com"
+  ],
+  "why_it_matters": "A federal restriction on the phrase could affect how government agencies, policymakers, and companies label AI programs.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Banning the term artificial intelligence could confuse public policy and obscure oversight",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thehill.com/homenews/administration/6175633-trump-bans-artificial-intelligence-term/",
@@ -26,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

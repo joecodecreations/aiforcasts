@@ -1,17 +1,30 @@
 {
   "id": "s-7e896a4b3791",
   "slug": "run-qwen3-8-27b-locally-real-numbers-from-my-mac-studio",
-  "title": "Run Qwen3.8 27B locally: real numbers from my Mac Studio",
+  "title": "TerminalBytes benchmarks Qwen3.8 27B locally on a Mac Studio M3 Ultra",
   "date": "2026-08-28T15:24:44Z",
   "category": "open-source",
   "tags": [
-    "qwen3.8",
+    "qwen3.8 27b",
+    "mac studio",
+    "m3 ultra",
     "ollama",
-    "llama-cpp"
+    "llama.cpp",
+    "terminalbytes"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TerminalBytes published local benchmark results for running Qwen3.8 27B on a Mac Studio M3 Ultra. The report compares performance in Ollama and llama.cpp, tests a 1-bit quantization, and breaks down memory requirements alongside the hardware configurations that can fit the model.",
+  "key_points": [
+    "TerminalBytes tested Qwen3.8 27B on a Mac Studio M3 Ultra",
+    "Benchmarks cover both Ollama and llama.cpp, including a 1-bit quantization",
+    "The report details RAM requirements and compatible hardware setups"
+  ],
+  "why_it_matters": "Real-world local benchmarks help developers choose hardware and quantization settings for running large open models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical local benchmarks help users run capable models on their own hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://terminalbytes.com/run-qwen-3-8-27b-locally/",
@@ -34,6 +47,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-bb3d53942d34",
   "slug": "state-of-ai-2026",
-  "title": "State of AI, 2026",
+  "title": "State of AI 2026 study analyzes 3.1 quadrillion tokens",
   "date": "2026-12-08T17:00:16Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openrouter"
+  ],
+  "summary": "OpenRouter's State of AI, 2026 study covers 3.1 quadrillion tokens. According to ZDNET, one finding is that agents used 24 times more tokens than people in 2026, alongside nine other results from the report.",
+  "key_points": [
+    "OpenRouter's study analyzes 3.1 quadrillion tokens",
+    "Agents used 24 times more tokens than people in 2026",
+    "ZDNET summarized nine other findings from the report"
+  ],
+  "why_it_matters": "Token-use patterns show how agent workloads are reshaping demand on AI platforms.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Large-scale token analysis documents growing AI agent adoption across platforms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
@@ -38,6 +50,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:22Z"
 }

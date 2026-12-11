@@ -1,13 +1,27 @@
 {
   "id": "s-6b75dae75d97",
   "slug": "talorys-a-self-hosted-personal-ai-agent-on-cloudflare-s-free-tier",
-  "title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
+  "title": "Talorys offers a self-hosted personal AI agent on Cloudflare's free tier",
   "date": "2026-10-10T10:52:09Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "talorys",
+    "cloudflare",
+    "github"
+  ],
+  "summary": "Talorys is a single-user, self-hosted personal AI agent designed to run inside a user's own Cloudflare account on the free tier, according to GitHub. It supports chat, memory, tasks, notes, and scheduled reminders, and deploys with the command npx create-talorys@latest.",
+  "key_points": [
+    "Talorys runs in a personal Cloudflare account and supports the free tier",
+    "Features include chat, memory, tasks, notes, and scheduled reminders for a single user",
+    "Users can deploy the agent with one command using npx create-talorys@latest"
+  ],
+  "why_it_matters": "Self-hosted agents on free cloud tiers let individuals run personal assistants without paying for hosted subscriptions or handing data to third parties.",
+  "outlook": {
+    "side": "good",
+    "score": 42,
+    "why": "Self-hosted personal agent runs on Cloudflare free tier without third-party hosting",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/rociiu/talorys",
@@ -30,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:51Z"
 }

@@ -1,15 +1,24 @@
 {
   "id": "s-0d5b414e99a7",
   "slug": "another-researcher-says-openai-trained-on-conversations-then-claimed",
-  "title": "Another researcher says OpenAI trained on conversations, then claimed breakthrou",
+  "title": "Researcher says OpenAI trained on conversations then claimed a breakthrough",
   "date": "2026-09-10T13:07:14Z",
   "category": "companies",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Bluesky Social post says another researcher has accused OpenAI of training on conversations and then presenting the outcome as a breakthrough.",
+  "key_points": [
+    "A researcher alleges OpenAI trained on conversations",
+    "The same claim says OpenAI then presented a breakthrough"
+  ],
+  "why_it_matters": "How labs use chat data shapes trust for researchers and users who share work with AI systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Accusation of training on chats then claiming a breakthrough raises trust concerns.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bsky.app/profile/did:plc:ckaz32jwl6t2cno6fmuw2nhn/post/3mv4mt4ikss2d",
@@ -32,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:50Z"
 }

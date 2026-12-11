@@ -1,15 +1,25 @@
 {
   "id": "s-e8b59ccb0418",
   "slug": "yes-claude-can-do-nine-loops",
-  "title": "Yes, Claude can do nine loops",
+  "title": "Anthropic says Claude computed a 9-loop N=4 super-Yang-Mills amplitude",
   "date": "2026-09-25T18:11:48Z",
-  "category": "products",
+  "category": "science",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, its Claude model computed an amplitude at 9 loops within N=4 super-Yang-Mills. The company published the update to confirm that Claude can handle the 9-loop calculation.",
+  "key_points": [
+    "Anthropic stated that Claude completed a 9-loop calculation for N=4 super-Yang-Mills",
+    "The result demonstrates Claude computing an amplitude at 9 loops"
+  ],
+  "why_it_matters": "The result shows that general AI models from labs like Anthropic can assist researchers with complex mathematical and theoretical calculations.",
+  "outlook": {
+    "side": "good",
+    "score": 65,
+    "why": "Claude completed a complex 9-loop theoretical physics amplitude calculation, showing AI assisting advanced mathematical and scientific research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
@@ -32,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:37Z"
 }

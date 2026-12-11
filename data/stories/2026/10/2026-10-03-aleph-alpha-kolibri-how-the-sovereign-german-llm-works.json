@@ -1,15 +1,26 @@
 {
   "id": "s-9a14422b82b9",
   "slug": "aleph-alpha-kolibri-how-the-sovereign-german-llm-works",
-  "title": "Aleph Alpha Kolibri: How the sovereign German LLM works",
+  "title": "Aleph Alpha's Kolibri open-weight LLM for German and English",
   "date": "2026-10-03T10:43:51Z",
   "category": "models",
   "tags": [
-    "open-weights"
+    "aleph alpha",
+    "kolibri"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Aleph Alpha's Kolibri is a bilingual large language model released with open weights for German and English. It has 78B parameters and uses 3.5B per token. A Tejas Kumar write-up covers strengths, weaknesses, and when the model fits.",
+  "key_points": [
+    "Kolibri ships as an open-weight model from Aleph Alpha",
+    "Scale is listed at 78B parameters with 3.5B per token",
+    "Coverage reviews where the model helps and where it falls short"
+  ],
+  "why_it_matters": "Builders seeking sovereign German-English models get an open-weight option sized for local evaluation and deployment.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Aleph Alpha releases open-weight 78B bilingual German-English model for local deployment",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tej.as/blog/aleph-alpha-kolibri",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:30Z"
 }

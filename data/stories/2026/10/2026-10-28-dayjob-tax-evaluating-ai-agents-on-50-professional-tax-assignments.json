@@ -4,10 +4,21 @@
   "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
   "date": "2026-10-28T15:46:30Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "surgehq.ai"
+  ],
+  "summary": "Surgehq.ai introduced DAYJOB: Tax, an evaluation suite that tests AI agents on 50 realistic tax assignments. According to surgehq.ai, the benchmark measures how well agents handle disorderly records, apply professional judgment, and produce dependable tax work.",
+  "key_points": [
+    "DAYJOB: Tax tests AI agents across 50 realistic professional tax environments",
+    "The evaluation checks how agents handle messy records and apply professional judgment"
+  ],
+  "why_it_matters": "Realistic benchmarks help organizations judge whether AI agents can reliably handle complex accounting and tax work.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Realistic professional tax benchmarks help organizations evaluate whether AI agents are dependable",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://surgehq.ai/blog/dayjob-tax",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

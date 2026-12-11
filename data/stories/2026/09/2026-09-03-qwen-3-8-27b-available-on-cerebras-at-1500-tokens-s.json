@@ -5,13 +5,22 @@
   "date": "2026-09-03T18:32:13Z",
   "category": "hardware",
   "tags": [
-    "qwen3.8",
-    "qwen",
-    "cerebras"
+    "qwen 3.8 27b",
+    "cerebras",
+    "cerebras shared inference"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Cerebras Inference, the Qwen 3.8 27B model is now offered on Cerebras Shared Inference at a speed of 1,500 tokens per second.",
+  "key_points": [
+    "Cerebras Shared Inference now hosts the Qwen 3.8 27B model",
+    "The service delivers inference speeds of 1,500 tokens per second"
+  ],
+  "why_it_matters": "Faster hosted inference makes medium-sized models more practical for real-time applications.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "High-speed inference lowers latency and broadens practical access to capable models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://inference-docs.cerebras.ai/models/overview",
@@ -34,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:39Z"
 }

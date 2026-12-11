@@ -1,13 +1,24 @@
 {
   "id": "s-a603eee034a1",
   "slug": "adversarial-fashion-makes-a-statement-on-ai-panopticon",
-  "title": "Adversarial Fashion Makes a Statement on AI Panopticon",
+  "title": "Adversarial fashion disrupts AI surveillance cameras",
   "date": "2026-09-14T14:04:53Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "According to IEEE Spectrum, adversarial fashion is being used to make a statement against widespread AI surveillance. While specialized clothing cannot completely stop AI-powered cameras, the report says it can disrupt how those systems operate.",
+  "key_points": [
+    "IEEE Spectrum reports that adversarial attire can disrupt AI cameras",
+    "The clothing cannot fully block AI surveillance systems"
+  ],
+  "why_it_matters": "Interest in adversarial clothing highlights growing public concern over automated camera surveillance and the limits of simple countermeasures.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Pervasive AI camera surveillance is difficult to evade even with adversarial clothing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/adversarial-fashion",
@@ -30,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:20Z"
 }

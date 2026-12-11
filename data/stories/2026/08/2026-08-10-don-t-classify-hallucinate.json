@@ -1,13 +1,24 @@
 {
   "id": "s-1231e5275ee3",
   "slug": "don-t-classify-hallucinate",
-  "title": "Don't classify, hallucinate",
+  "title": "Using controlled hallucination as a pattern for LLM classification",
   "date": "2026-08-10T20:50:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "doug turnbull"
+  ],
+  "summary": "According to a post on Doug Turnbull's Blog, teams running large-scale LLM classification can use a two-step pattern. Instead of classifying directly, the approach allows the model to generate plausible fake entities and then maps those outputs to real ones.",
+  "key_points": [
+    "Doug Turnbull's Blog describes a pattern for large-scale LLM classification",
+    "The method lets a model generate plausible fake entities before resolving them to real ones"
+  ],
+  "why_it_matters": "Practical prompting and resolution patterns can help engineers build more reliable classification pipelines with language models at scale.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Sharing practical LLM engineering patterns helps developers improve classification workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://softwaredoug.com/blog/2026/08/10/hypothetical-classifications",
@@ -30,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:54Z"
 }

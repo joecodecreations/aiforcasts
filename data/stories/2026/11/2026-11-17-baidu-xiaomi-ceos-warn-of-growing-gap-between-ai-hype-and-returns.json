@@ -5,11 +5,22 @@
   "date": "2026-11-17T14:19:59Z",
   "category": "companies",
   "tags": [
-    "baidu"
+    "baidu",
+    "xiaomi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the South China Morning Post, the CEOs of Baidu and Xiaomi warn that a gap is widening between AI hype and real returns. They say practical applications will decide AI’s value more than ever more powerful models.",
+  "key_points": [
+    "Baidu and Xiaomi CEOs flag a gap between AI hype and returns",
+    "Leaders say practical applications will decide AI’s value",
+    "South China Morning Post carried the remarks"
+  ],
+  "why_it_matters": "Buyers and builders of AI face sharper pressure to show real returns beyond model power alone.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Major tech CEOs warn of a widening gap between AI hype and measurable economic returns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.scmp.com/tech/big-tech/article/3374774/baidu-xiaomi-ceos-warn-growing-gap-between-ai-hype-and-returns",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:00Z"
 }

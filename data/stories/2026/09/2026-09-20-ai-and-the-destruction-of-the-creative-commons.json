@@ -1,13 +1,23 @@
 {
   "id": "s-3aa4531a9db1",
   "slug": "ai-and-the-destruction-of-the-creative-commons",
-  "title": "AI and the Destruction of the Creative Commons",
+  "title": "AI and the destruction of the Creative Commons",
   "date": "2026-09-20T10:07:51Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "creative commons"
+  ],
+  "summary": "An article published on chesterwisniewski.com examines the impact of artificial intelligence on the Creative Commons, focusing on how AI is affecting open licensing and shared creative works.",
+  "key_points": [
+    "A post on chesterwisniewski.com links artificial intelligence to the decline of the Creative Commons"
+  ],
+  "why_it_matters": "Growing tension between AI systems and openly licensed works could discourage creators from sharing material under Creative Commons licenses.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Erosion of the Creative Commons could shrink the pool of openly shared creative work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.chesterwisniewski.com/post/2026-09-13-ai-is-destroying-the-creative-commons/",
@@ -26,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

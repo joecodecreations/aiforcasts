@@ -3,11 +3,23 @@
   "slug": "making-an-ai-bid-writer-refuse-to-lie",
   "title": "Making an AI bid writer refuse to lie",
   "date": "2026-08-08T10:13:31Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "ai bid writer",
+    "ailucius"
+  ],
+  "summary": "According to ailucius.com, work is under way to make an AI bid writer refuse to lie. Further detail on the method is not in the available coverage.",
+  "key_points": [
+    "An AI bid writer is being tuned to refuse lying",
+    "Coverage comes from ailucius.com"
+  ],
+  "why_it_matters": "Truthful bidding tools lower the risk that AI drafts mislead buyers or regulators.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Stopping an AI writer from lying supports safer commercial use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ailucius.com/blog/making-an-ai-bid-writer-refuse-to-lie",
@@ -30,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:04Z"
 }

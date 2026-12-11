@@ -1,13 +1,23 @@
 {
   "id": "s-c4d12c020c93",
   "slug": "un-cri-de-cur-chiffre-restricting-llm-usage-for-cryptography-research",
-  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "title": "Restricting LLM usage for cryptography research draws criticism",
   "date": "2026-12-08T19:57:30Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "web.eecs.umich.edu"
+  ],
+  "summary": "A post published on web.eecs.umich.edu argues that restricting LLM usage for cryptography research is harmful and pushes back against those limits.",
+  "key_points": [
+    "A web.eecs.umich.edu post opposes limits on LLM use in cryptography research"
+  ],
+  "why_it_matters": "Limits on how researchers can use LLMs could hinder legitimate cryptography work even as providers try to curb misuse.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Critics say LLM crypto-research bans hinder legitimate cryptography work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
@@ -26,6 +36,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:24Z"
 }

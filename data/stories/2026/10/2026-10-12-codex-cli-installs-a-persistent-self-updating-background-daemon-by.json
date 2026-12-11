@@ -1,16 +1,27 @@
 {
   "id": "s-6001ee7ed96b",
   "slug": "codex-cli-installs-a-persistent-self-updating-background-daemon-by",
-  "title": "Codex CLI installs a persistent, self-updating background daemon by default",
+  "title": "Codex CLI installs a self-updating background daemon by default",
   "date": "2026-10-12T18:29:04Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "codex",
-    "openai"
+    "openai",
+    "codex cli",
+    "npm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub issue, Codex CLI 0.157.0 installed globally with npm as @openai/codex on Linux (WSL2) launches a lasting background process that updates itself unless users change settings. The reporter wants daemon_auto_start off by default so the behavior is opt-in.",
+  "key_points": [
+    "Codex CLI 0.157.0 starts a self-updating background daemon automatically",
+    "Reported on Linux WSL2 after a global npm install of @openai/codex",
+    "User requests daemon_auto_start default to false"
+  ],
+  "why_it_matters": "Developers installing Codex CLI may get a lasting background service they did not explicitly enable.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Codex CLI automatically starts a self-updating background daemon without explicit user opt-in",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/issues/48195",
@@ -33,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:07Z"
 }

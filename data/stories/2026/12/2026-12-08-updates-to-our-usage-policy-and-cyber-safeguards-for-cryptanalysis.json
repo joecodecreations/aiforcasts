@@ -1,13 +1,26 @@
 {
   "id": "s-9e5d683e023b",
   "slug": "updates-to-our-usage-policy-and-cyber-safeguards-for-cryptanalysis",
-  "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "title": "Anthropic updates Usage Policy and cyber safeguards for cryptanalysis",
   "date": "2026-12-08T17:19:39Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "anthropic",
+    "usage policy"
+  ],
+  "summary": "Anthropic is expanding cyber safeguards and revising its Usage Policy. The changes aim to stop its systems from being used to invent or strengthen methods that break widely used cryptography.",
+  "key_points": [
+    "Anthropic is expanding cyber safeguards around cryptanalysis",
+    "Its Usage Policy is being updated",
+    "The goal is to block new or stronger cryptography-breaking methods"
+  ],
+  "why_it_matters": "Tighter cryptanalysis limits affect how people use AI for security research and defense.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Expanded cyber safeguards aim to block AI from breaking widely used cryptography",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -30,6 +43,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:22Z"
 }

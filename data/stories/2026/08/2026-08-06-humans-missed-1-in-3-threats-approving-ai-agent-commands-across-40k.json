@@ -3,11 +3,23 @@
   "slug": "humans-missed-1-in-3-threats-approving-ai-agent-commands-across-40k",
   "title": "Humans missed 1 in 3 threats approving AI agent commands across 40k game runs",
   "date": "2026-08-06T11:58:07Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "scale x"
+  ],
+  "summary": "In an AI agent permission game covered by Scale X, people missed 1 in 3 threats while approving commands across 40k runs. The results show which attacks beat reviewers and which safe commands were blocked instead.",
+  "key_points": [
+    "Reviewers missed 1 in 3 threats across 40k game runs",
+    "Some attacks beat human reviewers of agent commands",
+    "Some safe commands were blocked instead"
+  ],
+  "why_it_matters": "Teams that rely on human approval of agent actions face clear miss and false-block rates.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "High miss rates on agent command approval show weak human oversight.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://scalex.dev/blog/ai-agent-permissions-stats/",
@@ -30,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:09Z"
 }

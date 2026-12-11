@@ -1,16 +1,27 @@
 {
   "id": "s-8fdb0296ea11",
   "slug": "gemini-4-hydrogen",
-  "title": "Gemini 4 Hydrogen",
+  "title": "Google introduces Gemini 4 Hydrogen for agentic workflows",
   "date": "2026-11-12T18:01:48Z",
   "category": "models",
   "tags": [
-    "gemini-4",
-    "gemini"
+    "google",
+    "gemini 4 hydrogen",
+    "orchestrator",
+    "antigravity.google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has introduced Gemini 4 Hydrogen, describing the model as its daily driver for agentic workflows. Coverage on antigravity.google also links the release to Orchestrator.",
+  "key_points": [
+    "Google positioned Gemini 4 Hydrogen as its primary model for agentic workflows",
+    "Antigravity.google published coverage pairing Gemini 4 Hydrogen with Orchestrator"
+  ],
+  "why_it_matters": "A dedicated model tuned for agentic workflows signals continued lab focus on multi-step autonomous tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine model launch focused on improving multi-step agentic workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
@@ -39,6 +50,11 @@
   },
   "importance": 68,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:01Z"
 }

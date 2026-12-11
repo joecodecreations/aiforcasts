@@ -1,13 +1,24 @@
 {
   "id": "s-212cb58680f5",
   "slug": "building-an-advanced-agentic-harness",
-  "title": "Building an Advanced Agentic Harness",
+  "title": "Data For Science outlines architecture for production agentic harnesses",
   "date": "2026-08-05T13:54:12Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "data for science"
+  ],
+  "summary": "Data For Science published a guide on building an advanced agentic harness for production-shaped AI agents. The piece covers core system components including planning, parallelism, memory, verification, and observability.",
+  "key_points": [
+    "Data For Science detailed how to build an advanced harness for production-shaped AI agents",
+    "Key topics include planning, parallelism, memory, verification, and observability"
+  ],
+  "why_it_matters": "Structured engineering practices for verification and observability help developers deploy more reliable AI agents in production.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Better verification and observability practices make production AI agents more reliable and easier to monitor.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://data4sci.com/blog/building-an-advanced-agentic-harness",
@@ -30,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:29Z"
 }

@@ -4,10 +4,22 @@
   "title": "Learnings from running an LLM honeypot network",
   "date": "2026-12-06T20:02:17Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "vectoral"
+  ],
+  "summary": "Vectoral put 14 decoy LLM servers on the public internet to supply its fraud engine. In four weeks those honeypots drew 426,832 requests from 11,312 addresses, and the report describes what the probers were doing.",
+  "key_points": [
+    "14 decoy LLM servers ran as public internet honeypots",
+    "Logged 426,832 requests from 11,312 addresses in four weeks",
+    "Traffic fed Vectoral's fraud engine and an analysis of probes"
+  ],
+  "why_it_matters": "Live probes of fake LLM servers show how attackers target AI services in practice.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Decoy LLM servers capture real attacker probes to strengthen fraud defenses",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://vectoral.com/blog/llm-honeypot-network",
@@ -30,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

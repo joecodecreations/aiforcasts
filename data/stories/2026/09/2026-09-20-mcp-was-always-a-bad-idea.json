@@ -1,15 +1,23 @@
 {
   "id": "s-ef6362531a2e",
   "slug": "mcp-was-always-a-bad-idea",
-  "title": "MCP was always a bad idea?",
+  "title": "Essay argues MCP was always a bad idea",
   "date": "2026-09-20T19:44:40Z",
   "category": "products",
   "tags": [
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Maharshi Patel, MCP was always a flawed approach. The author says the community should stop treating the design as sound.",
+  "key_points": [
+    "Maharshi Patel criticizes MCP as a longstanding bad design choice"
+  ],
+  "why_it_matters": "Developers choosing agent protocols may rethink whether MCP fits their stacks.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Public critique may steer builders toward sounder agent protocols",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://maharship.com/blog/why-mcp-was-always-a-bad-idea/",
@@ -32,6 +40,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:45Z"
 }

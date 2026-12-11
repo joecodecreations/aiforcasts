@@ -4,7 +4,7 @@ python -m pipeline.ingest --since-hours 14 [--dry-run] [--limit N] [--floor 20] 
 
 Steps: collect -> normalize -> relevance -> cluster against disk -> enrich new stories ->
 classify -> importance -> drop new stories under the importance floor (a lower floor for up to 2
-stories per run per specialist field: math, biology, science, security, hacking, policy, robotics,
+stories per look-back window per specialist field: math, biology, science, security, hacking, policy, robotics,
 chips) -> write.
 Idempotent: a second run over the same window adds nothing (it may refresh HN numbers or add a
 newly-seen source to an existing story). Prints one JSON line of stats at the end.
@@ -18,13 +18,14 @@ import time
 from datetime import timedelta
 
 from . import cluster, domains, enrich, feeds, hn, relevance, sources_anthropic, stories
-from .common import load_stories, now_utc, url_key
+from .common import iso, load_stories, now_utc, url_key
 from .items import parse_dt
 
 DEFAULT_FLOOR = 20
 # Specialist desks (Quanta, Nature, ScienceDaily, security feeds) rarely get a second source or an HN
 # thread, so a story in one of these fields only needs the specialist floor; at most
-# SPECIALIST_MAX_PER_RUN per category get in that way each run (best first).
+# SPECIALIST_MAX_PER_RUN per category get in that way per look-back window (best first). Stories
+# already on disk from the same window count against it, so re-running adds nothing.
 SPECIALIST_CATEGORIES = ("math", "biology", "science", "security", "hacking", "policy", "robotics", "hardware")
 SPECIALIST_FLOOR = 12
 SPECIALIST_MAX_PER_RUN = 2
@@ -122,6 +123,11 @@ def run(since_hours: float = 14, dry_run: bool = False, limit: int | None = None
         stories.finalize_new(s, entries, generic, fmap)
     keep = [s for s in new if s["importance"] >= floor]
     specialist: dict[str, int] = {}
+    for s in index.stories:   # quota already used in this window by earlier runs
+        if (s.get("_frozen") and s.get("category") in SPECIALIST_CATEGORIES
+                and s.get("importance", 0) < floor and s["date"] >= iso(since)):
+            specialist[s["category"]] = specialist.get(s["category"], 0) + 1
+    used_before = sum(specialist.values())
 
     def specialist_source(s: dict) -> bool:
         sig = s["signals"]
@@ -136,7 +142,7 @@ def run(since_hours: float = 14, dry_run: bool = False, limit: int | None = None
                 and specialist_source(s)):
             specialist[cat] = specialist.get(cat, 0) + 1
             keep.append(s)
-    stats["specialist_kept"] = sum(specialist.values())
+    stats["specialist_kept"] = sum(specialist.values()) - used_before
     stats["below_floor"] = len(new) - len(keep)
     keep.sort(key=lambda s: (-s["importance"], s["date"]))
     if limit is not None:

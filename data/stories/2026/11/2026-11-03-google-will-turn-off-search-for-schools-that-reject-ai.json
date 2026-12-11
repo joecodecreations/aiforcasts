@@ -5,11 +5,20 @@
   "date": "2026-11-03T15:25:47Z",
   "category": "society",
   "tags": [
-    "google"
+    "google",
+    "the new york times"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google plans to disable search access for schools that decline its AI features, according to a report from The New York Times.",
+  "key_points": [
+    "The New York Times reports that Google will cut off search for schools rejecting AI"
+  ],
+  "why_it_matters": "Schools that want to opt out of AI tools could lose access to Google search, limiting how educators control technology in classrooms.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "Threatening to cut off search access forces AI adoption on schools and restricts educator autonomy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html",
@@ -28,6 +37,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:18Z"
 }

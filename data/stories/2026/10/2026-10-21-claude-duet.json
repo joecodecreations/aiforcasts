@@ -1,15 +1,26 @@
 {
   "id": "s-5dbb54a00540",
   "slug": "claude-duet",
-  "title": "Claude Duet",
+  "title": "Claude Duet is a proactive AI agent for professionals",
   "date": "2026-10-21T19:14:01Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude duet"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic describes Claude Duet as a proactive AI agent for professionals. It reaches out first, takes on work before being asked, and keeps tasks moving when the user is away.",
+  "key_points": [
+    "Claude Duet is Anthropic’s proactive agent for professionals",
+    "Starts tasks without waiting for an explicit request",
+    "Continues work while the user is away"
+  ],
+  "why_it_matters": "Professionals get an agent built to start and advance work without constant prompting.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Proactive professional agent starts and advances work without constant prompting",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/product/claude-duet",
@@ -32,6 +43,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:52Z"
 }

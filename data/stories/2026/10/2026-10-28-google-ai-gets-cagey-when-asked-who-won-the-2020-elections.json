@@ -5,11 +5,23 @@
   "date": "2026-10-28T20:10:16Z",
   "category": "society",
   "tags": [
-    "google"
+    "google",
+    "google ai",
+    "ars technica"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ars Technica reports that Google AI gives evasive answers when asked who won the 2020 elections. The same outlet says the system becomes more direct when that question is asked from outside the United States.",
+  "key_points": [
+    "Ars Technica tested Google AI on the 2020 election outcome",
+    "Answers are evasive for queries framed inside the US",
+    "Responses grow more direct when asked from outside the US"
+  ],
+  "why_it_matters": "Users and regulators see how location can change what an AI will say about contested political facts.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Location-dependent evasive answers on established election outcomes undermine factual reliability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections/",
@@ -32,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:53Z"
 }

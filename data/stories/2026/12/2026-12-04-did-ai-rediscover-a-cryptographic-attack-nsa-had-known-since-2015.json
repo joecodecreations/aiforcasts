@@ -1,13 +1,28 @@
 {
   "id": "s-28b623dd60bf",
   "slug": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
-  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "title": "Report examines whether AI rediscovered an NSA cryptographic attack from 2015",
   "date": "2026-12-04T16:00:11Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nsa",
+    "ecc",
+    "rsa",
+    "pqc"
+  ],
+  "summary": "A post on an.dy wa.ng examines whether AI rediscovered a cryptographic attack known to the NSA since 2015. The NSA announced recent findings affecting elliptic curve cryptography, or ECC, that are separate from Monday's galactic quantum attack on module lattice post-quantum cryptography and do not impact RSA.",
+  "key_points": [
+    "The NSA announced findings that affect the security of elliptic curve cryptography",
+    "The ECC discovery does not affect RSA and is separate from a Monday attack on module lattice PQC",
+    "An.dy wa.ng questions whether AI rediscovered an attack the NSA knew about since 2015"
+  ],
+  "why_it_matters": "New vulnerabilities in elliptic curve cryptography could require security teams to reassess widely deployed encryption systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Report examines whether AI rediscovered an NSA cryptographic attack affecting widely deployed elliptic curve encryption systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://an.dywa.ng/ecc.html",
@@ -26,6 +41,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:02Z"
 }

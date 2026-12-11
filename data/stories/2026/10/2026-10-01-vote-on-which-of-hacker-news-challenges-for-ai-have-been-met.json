@@ -1,13 +1,24 @@
 {
   "id": "s-8fe0f43c8e68",
   "slug": "vote-on-which-of-hacker-news-challenges-for-ai-have-been-met",
-  "title": "Vote on which of Hacker News' challenges for AI have been met",
+  "title": "Poll asks readers which Hacker News AI challenges have been met",
   "date": "2026-10-01T17:32:43Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news",
+    "stoppels.ch"
+  ],
+  "summary": "A page hosted on stoppels.ch invites visitors to vote on which challenges proposed by Hacker News for artificial intelligence have been completed. The site tracks community judgment on those benchmarks.",
+  "key_points": [
+    "A poll on stoppels.ch lets users vote on completed Hacker News AI challenges"
+  ],
+  "why_it_matters": "Community polls offer an informal gauge of how technical readers view real-world AI progress against earlier expectations.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Community benchmark poll provides an informal public gauge of real-world AI progress against earlier expectations",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stoppels.ch/goalposts/",
@@ -26,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:33Z"
 }

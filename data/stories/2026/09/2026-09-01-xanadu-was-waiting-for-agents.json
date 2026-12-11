@@ -1,13 +1,26 @@
 {
   "id": "s-62ddaffe0abd",
   "slug": "xanadu-was-waiting-for-agents",
-  "title": "Xanadu was waiting for agents",
+  "title": "Zed blog links Ted Nelson's Xanadu vision to AI agents",
   "date": "2026-09-01T18:50:42Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "zed",
+    "xanadu",
+    "ted nelson"
+  ],
+  "summary": "A post on the Zed Blog connects AI agents to Xanadu, the docuverse concept Ted Nelson outlined 60 years ago. According to Zed, both the underlying technology and its intended native users have now arrived.",
+  "key_points": [
+    "The Zed Blog compares modern AI agents to the native users of Ted Nelson's Xanadu docuverse",
+    "Nelson specified the Xanadu concept 60 years ago"
+  ],
+  "why_it_matters": "Framing AI agents around hypertext architectures highlights how autonomous software could change how people organize and navigate linked information.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Applying agentic software to linked knowledge systems could make navigating complex information more effective.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://zed.dev/blog/agentic-xanadu",
@@ -30,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:03Z"
 }

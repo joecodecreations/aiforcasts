@@ -1,13 +1,25 @@
 {
   "id": "s-2603d008b7ae",
   "slug": "studybolt-every-ai-study-tool-combined-into-one-platform",
-  "title": "StudyBolt – Every AI study tool combined into one platform",
+  "title": "StudyBolt combines AI study and writing tools in one platform",
   "date": "2026-12-06T20:59:31Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "studybolt"
+  ],
+  "summary": "StudyBolt is a single platform that builds notes, flashcards, quizzes, practice tests and podcasts from a user's study material. It also packs writing helpers such as an essay grader, paraphraser, citation generator, summarizer and translator.",
+  "key_points": [
+    "Builds notes, flashcards, quizzes, practice tests and podcasts from study material",
+    "Includes essay grading, paraphrasing, citations, summaries and translation",
+    "Bundles study aids and writing tools in one product"
+  ],
+  "why_it_matters": "Students can generate study materials and writing help from one product instead of many separate apps.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Bundled AI study and writing tools expand student access to learning aids",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://studybolt.ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

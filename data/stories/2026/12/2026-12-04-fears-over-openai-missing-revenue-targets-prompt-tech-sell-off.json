@@ -6,12 +6,21 @@
   "category": "companies",
   "tags": [
     "openai",
-    "chatgpt",
-    "ipo"
+    "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Concerns that OpenAI could miss its revenue targets triggered a broader sell-off in technology stocks, according to The Guardian. The ChatGPT developer has struggled to grow sales since September and faces mounting pressure ahead of a potential IPO.",
+  "key_points": [
+    "Concerns about OpenAI missing revenue goals sparked a tech stock sell-off",
+    "The ChatGPT maker has struggled to grow sales since September, according to The Guardian",
+    "The company faces pressure ahead of a potential initial public offering"
+  ],
+  "why_it_matters": "Revenue challenges at OpenAI can weigh on investor confidence across the broader AI and technology sectors.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Concerns that OpenAI may miss revenue targets triggered a broader tech stock sell-off and raised doubts about AI economics",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
@@ -34,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:02Z"
 }

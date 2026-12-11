@@ -1,13 +1,21 @@
 {
   "id": "s-332c8045d2b1",
   "slug": "corporate-america-is-getting-hooked-on-open-source-ai",
-  "title": "Corporate America is getting hooked on open-source AI",
+  "title": "U.S. companies are embracing open-source AI",
   "date": "2026-09-04T15:33:45Z",
   "category": "open-source",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The New York Times, large U.S. firms are increasingly adopting open-source AI systems.",
+  "key_points": [
+    "The New York Times reports rising corporate use of open-source AI"
+  ],
+  "why_it_matters": "Broader open-weight adoption can lower costs and ease vendor lock-in for businesses.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Corporate shift toward open-source AI widens access beyond closed vendors",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/09/04/technology/open-source-ai-anthropic-openai.html",
@@ -26,6 +34,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:52Z"
 }

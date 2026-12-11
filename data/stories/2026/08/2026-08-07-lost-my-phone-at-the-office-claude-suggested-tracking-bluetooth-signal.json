@@ -1,15 +1,27 @@
 {
   "id": "s-cc50a699d087",
   "slug": "lost-my-phone-at-the-office-claude-suggested-tracking-bluetooth-signal",
-  "title": "Lost my phone at the office. Claude suggested tracking Bluetooth signal strength",
+  "title": "Claude helps recover a lost phone with a Bluetooth signal meter",
   "date": "2026-08-07T20:25:04Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "bluetooth",
+    "mdm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An office worker who could not locate a misplaced phone turned to Claude after roughly 30 minutes of searching, according to a post on X. Mobile device management had blocked the usual locator tool, so the assistant proposed measuring Bluetooth signal strength and produced a simple meter in about a minute. Following that reading around the building led the person to the handset.",
+  "key_points": [
+    "MDM had disabled the usual phone locator before Claude was consulted",
+    "Claude built a Bluetooth strength meter in about a minute",
+    "Rising Bluetooth readings guided the searcher to the missing phone"
+  ],
+  "why_it_matters": "Coding assistants can turn a stuck workplace search into a quick custom tool when standard locators are blocked.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "An assistant turned a practical search problem into a working Bluetooth meter",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/un1c0rnioz/status/2084686552299634805",
@@ -32,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:04Z"
 }

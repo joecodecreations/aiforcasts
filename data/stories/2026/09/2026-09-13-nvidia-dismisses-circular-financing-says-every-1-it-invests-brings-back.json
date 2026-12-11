@@ -1,16 +1,26 @@
 {
   "id": "s-d573bd571337",
   "slug": "nvidia-dismisses-circular-financing-says-every-1-it-invests-brings-back",
-  "title": "Nvidia dismisses \"circular financing\", says every $1 it invests brings back $100",
+  "title": "Nvidia dismisses circular financing, says every $1 it invests brings back $100",
   "date": "2026-09-13T10:29:18Z",
   "category": "funding",
   "tags": [
     "nvidia",
-    "jensen-huang"
+    "jensen huang"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia is dismissing circular-financing criticism of its AI funding push, with Jensen Huang saying every $1 invested can bring $100 back. Coverage from invezz.com notes that investors are still questioning demand.",
+  "key_points": [
+    "Nvidia rejects circular-financing claims about its AI push",
+    "Jensen Huang says each $1 invested can return $100",
+    "Investors continue to question demand"
+  ],
+  "why_it_matters": "How Nvidia funds AI partners affects chip buyers, suppliers, and capital flowing into compute.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Nvidia defends AI investment returns amid demand questions.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://invezz.com/news/2026/09/11/nvidia-says-every-1-it-invests-brings-back-100-so-why-does-the-stock-keep-falling/",
@@ -33,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:02Z"
 }

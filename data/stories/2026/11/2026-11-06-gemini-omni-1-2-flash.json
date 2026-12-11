@@ -1,15 +1,26 @@
 {
   "id": "s-d7e9e3e89ee7",
   "slug": "gemini-omni-1-2-flash",
-  "title": "Gemini Omni 1.2 Flash",
+  "title": "Gemini Omni 1.2 Flash adds 15-second video tools and 30% lower prices",
   "date": "2026-11-06T13:35:27Z",
   "category": "models",
   "tags": [
-    "gemini"
+    "google",
+    "gemini omni 1.2 flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google's Gemini Omni 1.2 Flash adds native tools to generate and edit 15-second video, with stronger consistency. The release also comes with 30% lower pricing.",
+  "key_points": [
+    "Gemini Omni 1.2 Flash supports native 15-second video generation and editing",
+    "The update improves consistency and cuts pricing by 30%",
+    "Google announced the Gemini Omni 1.2 Flash release"
+  ],
+  "why_it_matters": "Cheaper pricing and built-in video tools make multimodal Gemini work more practical for builders and users.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Google's Gemini Omni 1.2 Flash adds native video tools while cutting pricing by 30%",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
@@ -32,6 +43,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:27Z"
 }

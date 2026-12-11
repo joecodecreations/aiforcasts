@@ -1,15 +1,27 @@
 {
   "id": "s-5e0b8e738453",
   "slug": "mistral-vibe-the-coding-agent-for-chonky-codebases",
-  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "title": "Mistral AI introduces Vibe coding agent for large codebases",
   "date": "2026-12-05T15:38:36Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral vibe",
+    "le chat"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI has introduced Mistral Vibe, a coding agent aimed at large codebases, according to the company. Formerly known as Le Chat, Vibe combines AI chat and agent capabilities to help users search, write, code, and automate work tasks.",
+  "key_points": [
+    "Mistral Vibe is Mistral AI's rebranded successor to Le Chat",
+    "The tool functions as an AI chat and coding agent for large codebases",
+    "Users can search, write, code, and automate work tasks within Vibe"
+  ],
+  "why_it_matters": "Rebranding Le Chat into an agentic coding tool shows Mistral AI competing directly in developer workflows and workplace automation.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "New coding agent targets large codebases and workplace automation tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/products/vibe/",
@@ -28,6 +40,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:34:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:07Z"
 }

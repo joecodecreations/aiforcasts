@@ -1,15 +1,25 @@
 {
   "id": "s-c61ee1a62651",
   "slug": "ai-promised-less-work-i-ve-never-worked-more",
-  "title": "AI promised less work. I've never worked more",
+  "title": "Developer reports heavier workload and burnout after adopting AI agents",
   "date": "2026-10-27T11:08:14Z",
-  "category": "open-source",
+  "category": "society",
   "tags": [
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on oioannou.com examines how coding agents increased the author's workload rather than reducing it. Because agents lowered the cost of implementation, the developer ran many tasks at once. Reviewing GitHub activity since 2019, the author points to intense bursts of work, burnout, and the disappearance of slower periods.",
+  "key_points": [
+    "Lower implementation costs led the developer to run far more tasks in parallel",
+    "GitHub records from 2019 onward reflect sustained bursts of activity without seasonal lulls",
+    "The author links the heavier parallel workload to burnout"
+  ],
+  "why_it_matters": "AI coding agents can expand total work volume rather than reduce hours, raising burnout risks for software developers.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Coding agents raised parallel workload and burnout instead of easing hours",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://oioannou.com/blog/ai-promised-less-work/",
@@ -32,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:43Z"
 }

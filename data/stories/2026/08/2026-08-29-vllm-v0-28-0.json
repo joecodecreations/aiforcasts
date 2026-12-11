@@ -7,11 +7,21 @@
   "tags": [
     "vllm",
     "kimi-k3",
-    "kimi"
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, vLLM has published v0.28.0 with 584 commits from 270 contributors, 76 of them new. The drop prioritizes Kimi-K3 speed work, including Decode Context Parallel and related changes through the serving stack.",
+  "key_points": [
+    "vLLM v0.28.0 lands with 584 commits and 270 contributors",
+    "76 contributors are new to the project",
+    "Work targets Kimi-K3 speed, including Decode Context Parallel"
+  ],
+  "why_it_matters": "Teams serving Kimi-K3 on open-source stacks get a faster, more widely maintained release.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open inference tooling improves via broad contributor work and Kimi-K3 speedups",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
@@ -34,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

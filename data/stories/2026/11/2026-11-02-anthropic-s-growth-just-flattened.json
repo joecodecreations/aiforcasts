@@ -7,9 +7,17 @@
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on regenerator1.com claims that Anthropic's growth has recently flattened, pointing to the company's monthly figures to support the assessment.",
+  "key_points": [
+    "A regenerator1.com post says monthly figures show Anthropic's growth has flattened"
+  ],
+  "why_it_matters": "A slowdown in Anthropic's monthly growth would be closely watched by investors and competitors tracking demand for frontier AI labs.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Flattening monthly growth suggests slowing demand or momentum for a major frontier AI lab",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.regenerator1.com/p/anthropics-growth-just-flattened",
@@ -32,6 +40,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:18Z"
 }

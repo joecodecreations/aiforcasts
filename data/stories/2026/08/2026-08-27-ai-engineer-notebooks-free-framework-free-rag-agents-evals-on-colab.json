@@ -1,13 +1,27 @@
 {
   "id": "s-a0b834204cb6",
   "slug": "ai-engineer-notebooks-free-framework-free-rag-agents-evals-on-colab",
-  "title": "AI Engineer Notebooks – free, framework-free RAG/agents/evals on Colab",
+  "title": "Free Colab notebooks cover RAG, agents, and evals without a fixed framework",
   "date": "2026-08-27T21:46:39Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "github",
+    "colab",
+    "rag"
+  ],
+  "summary": "A GitHub project publishes free Colab notebooks for AI Engineer and Forward Deployed Engineer skills without locking users to one framework. Material spans model APIs, structured output, tool calling, RAG, evaluation-centered practice, and agent loops.",
+  "key_points": [
+    "Notebooks run on Colab without requiring a single framework",
+    "Topics include RAG, agents, evals, tool calling, and model APIs",
+    "Aimed at AI Engineer and Forward Deployed Engineer skills"
+  ],
+  "why_it_matters": "Free hands-on materials lower the cost of learning RAG and agent engineering.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Free open notebooks expand access to practical agent and RAG training",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/calmrocks/ai-engineer-notebooks",
@@ -30,6 +44,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

@@ -3,11 +3,26 @@
   "slug": "how-to-build-a-diffusion-language-model",
   "title": "How to build a diffusion language model",
   "date": "2026-08-30T23:41:32Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "kuleshov group",
+    "iclr 2026",
+    "mlss 2026"
+  ],
+  "summary": "The Kuleshov Group has published a guide explaining how diffusion language models work and the research behind current diffusion LLMs. The tutorial breaks down core components used in recent open-source systems, progressing from basic masking diffusion to iterative refinement, post-training methods, and variable-length text generation. Its contents are based on presentations delivered at ICLR 2026 and MLSS 2026.",
+  "key_points": [
+    "Kuleshov Group published an introductory guide covering the research behind current diffusion LLMs",
+    "The tutorial explains core open-source components, starting with basic masking diffusion",
+    "Covered methods include iterative refinement, post-training, and variable-length generation",
+    "The guide adapts workshop and lecture material presented at ICLR 2026 and MLSS 2026"
+  ],
+  "why_it_matters": "Open guides on diffusion language models help researchers and developers understand the techniques needed to build open-source diffusion LLMs.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open educational material on diffusion language models broadens access to new research techniques.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model/",
@@ -26,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:50:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:56Z"
 }

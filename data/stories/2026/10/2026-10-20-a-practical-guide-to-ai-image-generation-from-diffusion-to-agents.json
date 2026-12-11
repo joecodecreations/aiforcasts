@@ -4,10 +4,21 @@
   "title": "A practical guide to AI image generation, from diffusion to agents",
   "date": "2026-10-20T19:22:39Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "daniel ball"
+  ],
+  "summary": "According to danielball.com, Daniel Ball has published a practical guide to AI image generation that covers diffusion methods and agents.",
+  "key_points": [
+    "danielball.com hosts a guide on AI image generation",
+    "The guide spans topics from diffusion through agents"
+  ],
+  "why_it_matters": "Builders and users of image tools get a single walkthrough of diffusion and agent workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical guide covers diffusion and agent workflows for image generation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://danielball.com/notes/ai_image_generation.html",
@@ -26,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:58Z"
 }

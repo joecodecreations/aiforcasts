@@ -3,13 +3,25 @@
   "slug": "copilot-fusion",
   "title": "Copilot Fusion",
   "date": "2026-12-08T17:50:55Z",
-  "category": "science",
+  "category": "products",
   "tags": [
-    "copilot"
+    "github",
+    "copilot fusion",
+    "artificial analysis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub says Copilot Fusion picks the models, workflow, and reasoning effort for each step of an agentic coding job. The company reports that the system led the Artificial Analysis Coding Agent Index.",
+  "key_points": [
+    "Copilot Fusion selects models, workflow, and reasoning effort per step",
+    "It is built for agentic coding tasks",
+    "GitHub says it led the Artificial Analysis Coding Agent Index"
+  ],
+  "why_it_matters": "Automated model routing changes how developers get help from coding agents.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Automated model routing improves agentic coding workflows and developer productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
@@ -32,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:22Z"
 }

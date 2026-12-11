@@ -3,13 +3,26 @@
   "slug": "apple-caught-off-guard-by-ai-demand-for-mac-mini-and-mac-studio",
   "title": "Apple caught off guard by AI demand for Mac Mini and Mac Studio",
   "date": "2026-08-31T12:41:22Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
-    "apple"
+    "apple",
+    "mac mini",
+    "mac studio",
+    "iphone"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple unveiled updated Mac mini and Mac Studio models earlier than its usual autumn schedule in response to unexpectedly strong enterprise demand for AI hardware, MacRumors reported, citing The Information. The company typically introduces new Macs in October or November rather than just ahead of anticipated new iPhone releases.",
+  "key_points": [
+    "Unexpectedly strong enterprise demand for AI hardware prompted the early Mac releases",
+    "Apple normally announces new Mac models closer to October or November",
+    "The announcement arrived just before expected new iPhone models"
+  ],
+  "why_it_matters": "Enterprise buyers are adopting desktop Macs for AI workloads fast enough to shift Apple's usual hardware release calendar.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Strong demand for local desktop AI hardware expands accessible computing options for organizations.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.macrumors.com/2026/08/30/apple-unexpected-mac-mini-and-studio-demand/",
@@ -32,6 +45,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:50:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:56Z"
 }

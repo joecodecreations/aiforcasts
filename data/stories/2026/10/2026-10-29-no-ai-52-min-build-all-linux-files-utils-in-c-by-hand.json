@@ -1,13 +1,27 @@
 {
   "id": "s-e91c0f189ef0",
   "slug": "no-ai-52-min-build-all-linux-files-utils-in-c-by-hand",
-  "title": "No AI, 52 min. Build all Linux Files utils in C by Hand",
+  "title": "Developer builds Linux file utilities in C by hand in 52 minutes without AI",
   "date": "2026-10-29T15:20:04Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "linux",
+    "unix",
+    "c",
+    "youtube"
+  ],
+  "summary": "A YouTube video shows a developer writing standard Linux file management utilities in C by hand in 52 minutes without using AI. The session recreates core UNIX commands including touch, cat, mkdir, mv, rm, and find.",
+  "key_points": [
+    "A YouTube video documents building Linux file utilities in C without AI in 52 minutes",
+    "The project recreates the UNIX commands touch, cat, mkdir, mv, rm, and find"
+  ],
+  "why_it_matters": "Manual coding demonstrations reflect ongoing interest in foundational programming skills alongside widespread AI coding adoption.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Manual C coding demonstrations show foundational human programming skills persisting alongside AI tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=gQRmSlcTq9c",
@@ -30,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:03Z"
 }

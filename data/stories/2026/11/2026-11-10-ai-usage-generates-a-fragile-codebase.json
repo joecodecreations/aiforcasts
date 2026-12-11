@@ -3,11 +3,19 @@
   "slug": "ai-usage-generates-a-fragile-codebase",
   "title": "AI usage generates a fragile codebase",
   "date": "2026-11-10T10:25:58Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report on evanxmerz.com, AI usage generates a fragile codebase that development teams then have to live with.",
+  "key_points": [
+    "evanxmerz.com says AI usage yields a fragile codebase"
+  ],
+  "why_it_matters": "Teams that lean on AI coding tools may inherit software that is harder to maintain.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Report says heavy AI coding use leaves teams with fragile, hard-to-maintain codebases",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
@@ -30,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:59Z"
 }

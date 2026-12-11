@@ -1,13 +1,24 @@
 {
   "id": "s-b1d84ecf9d9e",
   "slug": "changes-to-sourcehut-s-terms-of-service-regarding-llms",
-  "title": "Changes to Sourcehut's terms of service regarding LLMs",
+  "title": "Sourcehut updates terms of service regarding LLMs",
   "date": "2026-08-27T08:44:22Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sourcehut"
+  ],
+  "summary": "Sourcehut has announced changes to its terms of service covering LLMs, according to a post on sourcehut.org. The platform provides open-source tools for software maintainers and collaborators, including git repositories, bug tracking, continuous integration, and mailing lists.",
+  "key_points": [
+    "Sourcehut updated its terms of service to address LLMs",
+    "Sourcehut hosts git repositories, bug tracking, continuous integration, and mailing lists for open-source projects"
+  ],
+  "why_it_matters": "Terms-of-service updates on code-hosting platforms shape how open-source maintainers and LLM developers interact with public repositories.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clear terms of service help open-source platforms set explicit boundaries around LLM usage.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sourcehut.org/blog/2026-08-27-tos-changes-and-llms/",
@@ -26,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

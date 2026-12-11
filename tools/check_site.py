@@ -17,7 +17,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "_site"
+OUT = Path(os.environ["AIF_OUT"]).resolve() if os.environ.get("AIF_OUT") else ROOT / "_site"
 BASE_PATH = os.environ.get("BASE_PATH", "").rstrip("/")
 
 

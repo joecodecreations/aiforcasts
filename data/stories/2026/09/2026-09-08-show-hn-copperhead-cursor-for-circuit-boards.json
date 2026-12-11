@@ -1,15 +1,26 @@
 {
   "id": "s-0c66f27aef2d",
   "slug": "show-hn-copperhead-cursor-for-circuit-boards",
-  "title": "Show HN: Copperhead – Cursor for circuit boards",
+  "title": "Copperhead launches open-source AI agent for KiCad circuit boards",
   "date": "2026-09-08T13:26:45Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
+    "copperhead",
+    "kicad",
     "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Copperhead has introduced an open-source AI agent built for circuit board design, according to the project. Modeled as a Cursor-style assistant for hardware, it directly modifies KiCad files and repeatedly executes ERC and DRC checks until the designs pass.",
+  "key_points": [
+    "Copperhead is an open-source AI agent designed to edit KiCad files directly",
+    "The tool runs ERC and DRC verification loops until circuit boards pass"
+  ],
+  "why_it_matters": "Automated design checks and edits could speed up hardware prototyping for engineers working in open-source PCB tools.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open-source agents that automate hardware design checks can boost engineering productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://copperhead.sh/",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:27Z"
 }

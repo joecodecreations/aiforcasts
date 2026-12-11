@@ -1,15 +1,25 @@
 {
   "id": "s-755eea7f3c8e",
   "slug": "oracle-files-to-sell-20b-in-new-stock-bonds-to-finance-ai-buildout",
-  "title": "Oracle files to sell $20B in new stock, bonds to finance AI buildout",
+  "title": "Oracle files to sell $20B in new stock and bonds for AI buildout",
   "date": "2026-11-02T19:27:37Z",
   "category": "funding",
   "tags": [
     "oracle"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to CNBC, Oracle filed plans on Monday to raise money through new shares and added debt. The company aims to fund its artificial intelligence buildout with about $20 billion from stock and bonds.",
+  "key_points": [
+    "Oracle filed to issue new shares and more debt",
+    "The planned raise is $20 billion",
+    "Proceeds would finance its AI buildout"
+  ],
+  "why_it_matters": "Large public borrowing and equity sales change how much capital AI infrastructure players can deploy.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Major capital raise expands AI infrastructure capacity, though through significant new corporate debt",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html",
@@ -32,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:14Z"
 }

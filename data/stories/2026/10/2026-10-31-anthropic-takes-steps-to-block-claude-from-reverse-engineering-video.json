@@ -8,9 +8,19 @@
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mashable reports that Anthropic is restricting Claude from helping reverse-engineer video games. The outlet says the rules reach so far that they also hinder legitimate game developers and stop ordinary troubleshooting.",
+  "key_points": [
+    "Anthropic is limiting Claude on video-game reverse engineering",
+    "Mashable says legitimate developers are also affected",
+    "Basic troubleshooting tasks are among the blocked uses"
+  ],
+  "why_it_matters": "Game studios that use Claude for debugging may find routine development work newly restricted.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Reverse-engineering limits also block legitimate game developers and basic troubleshooting",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
@@ -33,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

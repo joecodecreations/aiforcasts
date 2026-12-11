@@ -5,11 +5,22 @@
   "date": "2026-09-23T18:06:47Z",
   "category": "biology",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "crispr"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude agents in the company's new life sciences research lab identified an enzyme system that carries CRISPR-like repeats. Early results leave the system's function unknown.",
+  "key_points": [
+    "Anthropic says Claude agents found an enzyme system with CRISPR-like repeats",
+    "Early lab results leave the system's biological function unknown"
+  ],
+  "why_it_matters": "Life-science teams may use AI agents to surface unfamiliar enzyme systems for follow-up study.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "AI-assisted biology finding points toward scientific discovery and medical research progress.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -32,6 +43,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:36Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-de4cf53f9db9",
   "slug": "scaling-git-at-openai",
-  "title": "Scaling Git at OpenAI",
+  "title": "OpenAI builds Pando, a Git-compatible backend for Codex-scale development",
   "date": "2026-11-02T23:47:56Z",
   "category": "companies",
   "tags": [
     "openai",
+    "pando",
+    "git",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has detailed Pando, a Git-compatible backend the company built to handle the development scale enabled by Codex, according to an OpenAI post.",
+  "key_points": [
+    "OpenAI created Pando as a Git-compatible backend",
+    "The system is designed to support the larger scale of software development enabled by Codex"
+  ],
+  "why_it_matters": "AI coding agents like Codex are increasing code output enough to require new version-control infrastructure built for higher development volume.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "New Git-compatible infrastructure supports higher software development throughput enabled by AI coding agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/scaling-git-at-openai/",
@@ -33,6 +44,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:18Z"
 }

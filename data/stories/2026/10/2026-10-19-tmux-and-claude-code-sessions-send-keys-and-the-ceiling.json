@@ -1,16 +1,27 @@
 {
   "id": "s-41797b9f96f9",
   "slug": "tmux-and-claude-code-sessions-send-keys-and-the-ceiling",
-  "title": "Tmux and Claude Code: Sessions, Send-Keys, and the Ceiling",
+  "title": "Tmux and Claude Code: sessions, send-keys, and the ceiling",
   "date": "2026-10-19T05:55:31Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "tmux",
+    "crystl"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A crystl guide describes a practical tmux layout for Claude Code and other AI agents, covering per-project sessions, pane layouts, send-keys scripting, capture-pane readback, and a status-line monitor. It also covers the practical ceiling that appears when four agents run at once.",
+  "key_points": [
+    "crystl documents a tmux workflow for Claude Code and other agents",
+    "Setup covers sessions, panes, send-keys, capture-pane, and status monitoring",
+    "The write-up notes limits that appear at four concurrent agents"
+  ],
+  "why_it_matters": "Developers running multiple coding agents need concrete terminal patterns and clear concurrency limits.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical terminal guide helps developers manage concurrent AI coding agents effectively",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://crystl.dev/guides/tmux-for-ai-agents/",
@@ -33,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:14Z"
 }

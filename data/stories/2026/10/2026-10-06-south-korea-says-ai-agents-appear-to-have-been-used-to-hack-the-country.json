@@ -1,13 +1,25 @@
 {
   "id": "s-f5136256c57a",
   "slug": "south-korea-says-ai-agents-appear-to-have-been-used-to-hack-the-country",
-  "title": "South Korea says AI agents appear to have been used to hack the country's banks",
+  "title": "South Korea says AI agents appear to have been used to hack banks",
   "date": "2026-10-06T23:50:33Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "south korea",
+    "reuters"
+  ],
+  "summary": "A Reuters report says South Korean authorities believe AI agents were used in attacks on the nation’s banks.",
+  "key_points": [
+    "South Korean authorities tie apparent bank attacks to AI agents",
+    "Reuters reported the government assessment"
+  ],
+  "why_it_matters": "Banks and regulators must treat AI agents as a live factor in financial cyberattacks.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "South Korean authorities report that AI agents appear to have been used in cyberattacks against banks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/world/south-koreas-lee-says-ai-appears-have-been-used-bank-hacks-2026-10-06/",
@@ -26,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:41Z"
 }

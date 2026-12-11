@@ -4,10 +4,23 @@
   "title": "Survival LLM: AI assistant and emergency library that runs on your own computer",
   "date": "2026-10-27T19:55:06Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "survival llm",
+    "mac",
+    "windows"
+  ],
+  "summary": "Brangus.io released Survival LLM, a free local AI assistant bundled with an offline emergency library of 1.5 million articles. Available for Mac and Windows, the software operates without an internet connection and cites the source for each answer it provides.",
+  "key_points": [
+    "Survival LLM pairs a free local AI assistant with 1.5 million offline articles",
+    "The software runs on Mac and Windows without internet access and cites every answer"
+  ],
+  "why_it_matters": "Offline AI assistants with built-in reference libraries let users access sourced information when internet connectivity is unavailable.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "A free offline AI assistant with a cited emergency library expands resilient information access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.brangus.io/survival-llm",
@@ -30,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

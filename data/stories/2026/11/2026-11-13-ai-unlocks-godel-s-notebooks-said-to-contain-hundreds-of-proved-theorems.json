@@ -5,9 +5,18 @@
   "date": "2026-11-13T17:30:10Z",
   "category": "math",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AI has been used to decipher notebooks left behind by Kurt Gödel, according to The Guardian. The collection spans 1,009 pages of dense writing, much of it recorded in an outdated shorthand, and is reported to hold hundreds of proved theorems.",
+  "key_points": [
+    "Kurt Gödel left 1,009 pages of notebooks written largely in obsolete shorthand",
+    "AI tools helped decode the text, which reportedly includes hundreds of proved theorems"
+  ],
+  "why_it_matters": "Decoding archival mathematical shorthand with AI gives researchers access to previously unreadable work by Kurt Gödel.",
+  "outlook": {
+    "side": "good",
+    "score": 75,
+    "why": "AI decodes Gödel notebooks, unlocking hundreds of previously unreadable proved theorems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
@@ -30,6 +39,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:33Z"
 }

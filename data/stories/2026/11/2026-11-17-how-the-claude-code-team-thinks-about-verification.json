@@ -5,12 +5,21 @@
   "date": "2026-11-17T10:20:40Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On the claude.dev Blog, the Claude Code team outlines end-to-end, property, and differential tests so coding agents can check results with evidence. The post also covers how the team works to keep those verifiers honest.",
+  "key_points": [
+    "Claude Code uses end-to-end, property, and differential tests",
+    "Coding agents are meant to check work with evidence",
+    "The team discusses keeping its verifiers honest"
+  ],
+  "why_it_matters": "Teams using coding agents need clear ways to confirm agent output before shipping code.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "The team outlines rigorous testing and honest verifiers to confirm coding agent outputs before shipping",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
@@ -33,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:00Z"
 }

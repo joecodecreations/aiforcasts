@@ -6,12 +6,25 @@
   "category": "products",
   "tags": [
     "perplexity",
+    "openai",
+    "gpt-6 astra",
+    "gpt-6 sol",
     "codex",
-    "gpt-6"
+    "daybreak"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to OpenAI, Perplexity leans on GPT-6 Astra and GPT-6 Sol when customers run demanding searches. Its engineers also rely on Codex and Daybreak to develop and harden the search product.",
+  "key_points": [
+    "GPT-6 Astra and GPT-6 Sol power demanding Perplexity search workflows",
+    "Staff develop and harden the stack using Codex and Daybreak",
+    "OpenAI published how Perplexity applies those tools"
+  ],
+  "why_it_matters": "Codex and Daybreak help Perplexity ship search features while GPT-6 models power user workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "AI coding tools help engineers build and harden search infrastructure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -36,6 +49,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

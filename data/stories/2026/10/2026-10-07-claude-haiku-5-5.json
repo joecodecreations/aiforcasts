@@ -1,16 +1,25 @@
 {
   "id": "s-1d78f09c640d",
   "slug": "claude-haiku-5-5",
-  "title": "Claude Haiku 5.5",
+  "title": "Anthropic introduces Claude Haiku 5.5",
   "date": "2026-10-07T18:01:32Z",
   "category": "models",
   "tags": [
-    "claude-haiku-5.5",
-    "claude"
+    "anthropic",
+    "claude haiku 5.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced Claude Haiku 5.5, describing it as the company's fastest and most capable small model. According to Anthropic, the model is designed for high-volume tasks including summarization, subagents, and browser use.",
+  "key_points": [
+    "Anthropic calls Claude Haiku 5.5 its fastest and most capable small model",
+    "The model targets high-volume tasks such as summarization, subagents, and browser use"
+  ],
+  "why_it_matters": "A faster, more capable small model gives developers a lighter option for running high-volume summarization, subagents, and browser workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Anthropic launched a faster, more capable small model for high-volume summarization, subagents, and browser tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/claude-haiku-5-5",
@@ -33,6 +42,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:39Z"
 }

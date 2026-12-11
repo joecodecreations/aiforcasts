@@ -3,11 +3,24 @@
   "slug": "retrofitting-language-models-to-operate-over-bytes",
   "title": "Retrofitting language models to operate over bytes",
   "date": "2026-10-08T02:15:16Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "byteification",
+    "nature"
+  ],
+  "summary": "A paper in Nature describes Byteification, a general technique that converts existing large language models to process raw bytes instead of subword tokens. According to Nature, models adapted this way approach the performance of subword-based systems and may handle scientific data more effectively.",
+  "key_points": [
+    "Byteification adapts large language models to process raw bytes",
+    "Retrofitted models approach the capabilities of subword-based language models",
+    "The Nature paper notes the approach may work better for scientific data"
+  ],
+  "why_it_matters": "Converting existing models to operate on bytes could improve how AI handles scientific data without requiring subword tokenization.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Byteification adapts language models to process raw bytes, potentially improving AI performance on scientific data",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nature.com/articles/s41586-026-11111-4",
@@ -30,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:39Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-f0baae5c666c",
   "slug": "nvidia-projects-673b-in-sales-as-ai-demand-widens",
-  "title": "Nvidia projects $673B in sales as AI demand widens",
+  "title": "Nvidia projects $673 billion in sales as AI demand widens",
   "date": "2026-08-27T15:04:16Z",
   "category": "hardware",
   "tags": [
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia is projecting 70% growth for fiscal 2028, which points to $673 billion in sales, according to for(geeks). The forecast reflects demand spreading beyond major hyperscalers even as supply constraints persist.",
+  "key_points": [
+    "Nvidia projects 70% growth in fiscal 2028",
+    "The forecast implies $673 billion in total sales",
+    "Demand is expanding beyond hyperscalers despite ongoing supply constraints"
+  ],
+  "why_it_matters": "Broadening demand outside hyperscalers signals sustained hardware spending across a wider set of AI buyers.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Wider hardware adoption suggests growing commercial demand, though supply constraints remain.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://forgeeks.net/nvidia-673-billion-ai-growth-forecast/",
@@ -32,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

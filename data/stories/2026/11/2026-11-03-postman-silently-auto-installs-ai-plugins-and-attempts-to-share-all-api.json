@@ -3,11 +3,23 @@
   "slug": "postman-silently-auto-installs-ai-plugins-and-attempts-to-share-all-api",
   "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
   "date": "2026-11-03T17:22:37Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "postman",
+    "github"
+  ],
+  "summary": "A GitHub post alleges that Postman automatically installs AI plugins without user notice and tries to share all API data. Postman is an API platform built to manage the API lifecycle and team collaboration.",
+  "key_points": [
+    "A GitHub listing claims Postman installs AI plugins automatically without warning users",
+    "The report says the API platform attempts to share all API data"
+  ],
+  "why_it_matters": "Developers and organizations using Postman face potential exposure of sensitive API data if AI plugins are installed and granted data access without consent.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Allegedly auto-installing AI plugins and sharing API data without consent exposes sensitive organizational data",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
@@ -30,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:18Z"
 }

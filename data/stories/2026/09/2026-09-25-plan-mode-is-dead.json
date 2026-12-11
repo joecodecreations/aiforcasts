@@ -3,11 +3,22 @@
   "slug": "plan-mode-is-dead",
   "title": "Plan mode is dead",
   "date": "2026-09-25T03:59:11Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "ayman nadeem"
+  ],
+  "summary": "Ayman Nadeem argues that planning is no longer the main step when building software with AI. The author once expected planning to matter most in that process and now rejects that view.",
+  "key_points": [
+    "Ayman Nadeem says plan mode no longer leads AI software work",
+    "The author earlier saw planning as the key step"
+  ],
+  "why_it_matters": "Developers using AI coding tools may drop planning-first workflows that no longer match how they build.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "AI coding workflows reduce reliance on planning-first steps, aiding developer productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.aymannadeem.com/artificial/intelligence,/developer/tools/2026/09/24/plan-mode-is-dead.html",
@@ -30,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:39Z"
 }

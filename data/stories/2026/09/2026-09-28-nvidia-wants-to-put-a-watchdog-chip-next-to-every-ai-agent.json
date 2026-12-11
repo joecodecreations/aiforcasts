@@ -7,11 +7,20 @@
   "tags": [
     "nvidia",
     "openai",
-    "hugging-face"
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to CNBC, Nvidia wants a dedicated watchdog chip sitting beside each AI agent. The firm claims related new software would have blocked an OpenAI incident tied to Hugging Face.",
+  "key_points": [
+    "Nvidia proposes a watchdog chip for every AI agent",
+    "The company links new software to stopping an OpenAI Hugging Face incident"
+  ],
+  "why_it_matters": "Nvidia's plan would place hardware oversight beside agents that run AI tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Proposed watchdog chip and software aim to oversee agents and block incidents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/09/28/nvidia-releases.html",
@@ -34,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:44:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:44:03Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-0a7d6e8e8b6e",
   "slug": "embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
-  "title": "EmbeddingGemma 2: An open, lightweight multimodal embedding model",
+  "title": "Google introduces EmbeddingGemma 2, an open multimodal embedding model",
   "date": "2026-10-06T16:03:49Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "google",
+    "embeddinggemma 2"
+  ],
+  "summary": "Google has introduced EmbeddingGemma 2, a lightweight open model designed to generate multimodal embeddings. According to Google, the release is optimized specifically for privacy-first applications.",
+  "key_points": [
+    "Google released EmbeddingGemma 2 as an open, lightweight multimodal embedding model",
+    "The model is built for privacy-first deployment scenarios"
+  ],
+  "why_it_matters": "Lightweight open embedding models give developers a way to build multimodal search and retrieval systems while keeping sensitive data local.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Open lightweight multimodal embeddings enable private local search without sending sensitive data away",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
@@ -30,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:08Z"
 }

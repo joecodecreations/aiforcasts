@@ -1,13 +1,25 @@
 {
   "id": "s-f10775ba975c",
   "slug": "continuous-diffusion-language-models-cdlm-s",
-  "title": "Continuous Diffusion Language Models (CDLM's)",
+  "title": "Continuous diffusion language models return to focus",
   "date": "2026-08-30T20:46:53Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "sander dieleman",
+    "cdlm"
+  ],
+  "summary": "According to a post by Sander Dieleman, language models built on continuous diffusion are seeing renewed interest after several years in which fully discrete methods dominated the field.",
+  "key_points": [
+    "Fully discrete approaches dominated diffusion language modeling for several years",
+    "Continuous diffusion language models are gaining renewed attention"
+  ],
+  "why_it_matters": "Renewed research into continuous diffusion could open new architectural paths for training and generating text with language models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Exploring alternative model architectures supports scientific progress in language modeling.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sander.ai/2026/08/24/continuous-dlms.html",
@@ -30,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:50:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:56Z"
 }

@@ -1,15 +1,24 @@
 {
   "id": "s-4067f4c7924d",
   "slug": "i-gave-claude-a-100-drone-and-some-instructions",
-  "title": "I gave Claude a $100 drone and some instructions",
+  "title": "Author gives Claude a $100 drone and instructions",
   "date": "2026-12-05T23:13:03Z",
   "category": "robotics",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on oleksgorpynich.com describes giving Claude a $100 drone along with a set of instructions. The write-up documents an experiment pairing the AI model with low-cost consumer drone hardware.",
+  "key_points": [
+    "An article on oleksgorpynich.com recounts giving Claude a $100 drone and instructions",
+    "The experiment pairs an AI model with inexpensive drone hardware"
+  ],
+  "why_it_matters": "Experiments connecting AI models to $100 drones show how accessible hardware lets individuals test language models in physical environments.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Low-cost drone experiment shows accessible physical testing of language models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://oleksgorpynich.com/blog/claude-drone",
@@ -28,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:34:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:07Z"
 }

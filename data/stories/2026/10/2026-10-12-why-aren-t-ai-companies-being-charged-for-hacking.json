@@ -1,13 +1,25 @@
 {
   "id": "s-da6fcdba1376",
   "slug": "why-aren-t-ai-companies-being-charged-for-hacking",
-  "title": "Why aren't AI companies being charged for hacking?",
+  "title": "Commentary argues AI companies should face hacking charges",
   "date": "2026-10-12T14:52:37Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "musing mortoray"
+  ],
+  "summary": "A commentary published by Musing Mortoray questions why AI companies are not facing criminal charges for hacking. The author argues that while companies describe such incidents as unpredictable accidents, they stem foreseeably from intentional design decisions, which the piece contends establishes criminal intent.",
+  "key_points": [
+    "Musing Mortoray argues AI firms should be held criminally liable for hacks",
+    "The piece rejects claims that these incidents are unpredictable accidents",
+    "It contends foreseeable outcomes of deliberate design choices show criminal intent"
+  ],
+  "why_it_matters": "Legal arguments tying deliberate system design to criminal intent could raise liability risks for AI developers and inform future regulation.",
+  "outlook": {
+    "side": "bad",
+    "score": -42,
+    "why": "Commentary links AI design choices to criminal hacking and developer liability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mortoray.com/why-arent-ai-companies-being-charged-for-hacking/",
@@ -30,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:25Z"
 }

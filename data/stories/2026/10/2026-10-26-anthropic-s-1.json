@@ -5,11 +5,20 @@
   "date": "2026-10-26T13:04:50Z",
   "category": "funding",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "sec"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An Anthropic S-1 appears on sec.gov, according to the SEC listing under that title.",
+  "key_points": [
+    "Anthropic has an S-1 posted on sec.gov"
+  ],
+  "why_it_matters": "Investors and regulators can review Anthropic’s S-1 as a formal securities filing.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Formal S-1 filing marks Anthropic’s public securities registration step",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
@@ -28,6 +37,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

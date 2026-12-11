@@ -1,16 +1,25 @@
 {
   "id": "s-dd7301ba918a",
   "slug": "exploring-claude-gpt-knowledge-cutoffs-and-pre-training-timelines",
-  "title": "Exploring Claude/GPT Knowledge Cutoffs and Pre-Training Timelines",
+  "title": "Exploring Claude and GPT knowledge cutoffs and pre-training timelines",
   "date": "2026-08-10T14:20:41Z",
-  "category": "products",
+  "category": "research",
   "tags": [
     "claude",
     "gpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on blog.sshh.io analyzes what Claude and GPT models appear to know and what that suggests about their pre-training timelines. The write-up links knowledge cutoffs to how the models were trained.",
+  "key_points": [
+    "blog.sshh.io probes Claude and GPT knowledge cutoffs",
+    "The analysis ties model knowledge to pre-training timelines"
+  ],
+  "why_it_matters": "Clearer cutoff estimates help users judge when model answers may be outdated.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Transparency about cutoffs helps users calibrate trust in model knowledge",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.sshh.io/p/exploring-claudegpt-knowledge-cutoffs",
@@ -33,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

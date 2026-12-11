@@ -1,13 +1,24 @@
 {
   "id": "s-768304b3cd48",
   "slug": "i-built-a-programming-language-that-llms-can-t-use",
-  "title": "I built a programming language that LLMs can't use",
+  "title": "Developer creates KillSwitch, an esoteric programming language designed to confound LLMs",
   "date": "2026-10-17T22:26:47Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "killswitch"
+  ],
+  "summary": "A developer created KillSwitch, an esoteric programming language built specifically to stump large language models and coding agents, according to a post on blog.picheta.me. The author also benchmarked major AI models on their ability to use the language.",
+  "key_points": [
+    "KillSwitch is an esoteric programming language built to confound LLMs and coding agents",
+    "The creator benchmarked major AI models against the new language"
+  ],
+  "why_it_matters": "Testing coding agents on unfamiliar languages helps developers gauge where models rely on memorized patterns versus general reasoning.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Novel esoteric language benchmark helps evaluate whether models rely on memorization or reasoning",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.picheta.me/post/killswitch-lang/",
@@ -30,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:23Z"
 }

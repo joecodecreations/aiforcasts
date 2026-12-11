@@ -7,9 +7,19 @@
   "tags": [
     "data-centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ars Technica reports that car prices are likely to rise as AI data centers take memory chips that automakers also need. The shortage is reaching vehicle makers, and buyers may absorb the cost.",
+  "key_points": [
+    "AI data centers are competing for chips used by carmakers",
+    "A memory chip shortage is reaching the auto industry",
+    "Ars Technica says buyers may face higher car prices"
+  ],
+  "why_it_matters": "Chip demand from AI infrastructure can raise costs for cars and other hardware.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "AI data-center chip demand may raise car prices via memory shortages",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
@@ -34,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:22Z"
 }

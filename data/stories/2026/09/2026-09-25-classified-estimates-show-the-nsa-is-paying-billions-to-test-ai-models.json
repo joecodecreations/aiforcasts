@@ -3,11 +3,22 @@
   "slug": "classified-estimates-show-the-nsa-is-paying-billions-to-test-ai-models",
   "title": "Classified estimates show the NSA is paying billions to test AI models",
   "date": "2026-09-25T15:27:35Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "nsa"
+  ],
+  "summary": "The NSA is spending billions of dollars to test AI models, according to classified estimates reported by The Washington Sun. The report says the cost of the testing program is substantially higher than previously known.",
+  "key_points": [
+    "Classified estimates indicate the NSA is spending billions to test AI models",
+    "The Washington Sun reported that the total cost is significantly higher than previously known"
+  ],
+  "why_it_matters": "The spending figures show that U.S. intelligence agencies are committing major budgets to evaluating AI systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "NSA commits billions to AI testing, concentrating intelligence power around model evaluation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.washingtonsun.com/technology/classified-estimates-nsa-paying-billions-to-test-ai-models",
@@ -30,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:37Z"
 }

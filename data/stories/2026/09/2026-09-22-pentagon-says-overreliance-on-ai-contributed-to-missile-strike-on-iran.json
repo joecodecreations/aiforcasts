@@ -3,11 +3,24 @@
   "slug": "pentagon-says-overreliance-on-ai-contributed-to-missile-strike-on-iran",
   "title": "Pentagon says overreliance on AI contributed to missile strike on Iran school",
   "date": "2026-09-22T19:03:38Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "pentagon",
+    "iran",
+    "bloomberg"
+  ],
+  "summary": "According to Bloomberg, the Pentagon stated that excessive dependence on artificial intelligence played a role in a missile strike on a school in Iran.",
+  "key_points": [
+    "The Pentagon cited excessive reliance on AI as a factor in the strike",
+    "Bloomberg reported that the missile strike hit a school in Iran"
+  ],
+  "why_it_matters": "The acknowledgment highlights lethal risks when military operations depend too heavily on automated systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -85,
+    "why": "Overreliance on military AI contributed to a lethal missile strike on a school.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bloomberg.com/graphics/2026-iran-school-attack/",
@@ -26,6 +39,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:35Z"
 }

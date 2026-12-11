@@ -1,16 +1,29 @@
 {
   "id": "s-6c4c62438da1",
   "slug": "show-hn-running-104gb-qwen3-8-flash-next-on-48gb-mac-with-at-12-tok-s",
-  "title": "Show HN: Running 104GB Qwen3.8-Flash-Next on 48GB Mac with at ~12 tok/s",
+  "title": "Running 104GB Qwen3.8-Flash-Next on a 48GB Mac at ~12 tok/s",
   "date": "2026-09-01T16:42:46Z",
   "category": "open-source",
   "tags": [
-    "qwen3.8",
-    "apple"
+    "qwen3.8-flash-next",
+    "apple silicon",
+    "mlx",
+    "swift",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project shows how to run Qwen3.8-Flash-Next, a roughly 104GB to 105GB 4-bit model, on Apple Silicon Macs with 16–64 GB of memory by streaming from SSD. On a 48GB Mac it reaches about 12 tokens per second. The stack uses native Swift with MLX and Metal, runs offline, and needs no Python.",
+  "key_points": [
+    "Streams a 104GB–105GB 4-bit Qwen3.8-Flash-Next model from SSD",
+    "Targets 16–64 GB Apple Silicon Macs at about 12 tok/s on 48GB",
+    "Native Swift with MLX and Metal, offline and without Python"
+  ],
+  "why_it_matters": "Developers can run a large open model locally on consumer Macs without cloud access.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Local open-model inference on modest Macs widens affordable access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/carloslfu/slotstream",
@@ -33,6 +46,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:39Z"
 }

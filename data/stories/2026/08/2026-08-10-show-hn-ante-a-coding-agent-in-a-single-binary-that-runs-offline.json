@@ -1,17 +1,29 @@
 {
   "id": "s-a43807efb088",
   "slug": "show-hn-ante-a-coding-agent-in-a-single-binary-that-runs-offline",
-  "title": "Show HN: Ante, a coding agent in a single binary that runs offline",
+  "title": "Ante, a coding agent in a single binary that runs offline",
   "date": "2026-08-10T15:59:23Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
-    "codex"
+    "ante",
+    "antigmalabs",
+    "claude code",
+    "codex",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AntigmaLabs released Ante on GitHub, a self-contained coding agent packaged as one offline binary. The harness aims to match tools like Claude Code or Codex without their dependencies or model limits.",
+  "key_points": [
+    "Ante ships as a single offline binary from AntigmaLabs",
+    "It is a self-contained agent harness with an optimized core",
+    "It targets Claude Code and Codex-style use without those dependencies"
+  ],
+  "why_it_matters": "Developers get a local coding agent they can run without cloud model lock-in.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Offline open agent reduces dependency on closed cloud coding tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/AntigmaLabs/ante",
@@ -34,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

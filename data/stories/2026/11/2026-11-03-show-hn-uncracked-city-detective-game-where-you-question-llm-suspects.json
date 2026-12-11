@@ -1,13 +1,24 @@
 {
   "id": "s-40ed0478e937",
   "slug": "show-hn-uncracked-city-detective-game-where-you-question-llm-suspects",
-  "title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
+  "title": "Uncracked City lets players question LLM suspects that lie",
   "date": "2026-11-03T21:20:03Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "uncracked city"
+  ],
+  "summary": "Uncracked City is a detective game in which players interrogate LLM suspects that lie. Its Show HN pitch centers on cases that remain unsolved.",
+  "key_points": [
+    "Detective game has players interrogate LLM suspects that lie",
+    "Project launched via Show HN as Uncracked City"
+  ],
+  "why_it_matters": "The game shows how deceptive language models can power interactive entertainment and puzzle design.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Detective game uses lying LLM suspects for interactive entertainment and puzzle design",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://uncracked.city",
@@ -30,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:22Z"
 }

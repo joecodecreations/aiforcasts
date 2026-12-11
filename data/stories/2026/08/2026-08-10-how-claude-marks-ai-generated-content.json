@@ -5,11 +5,20 @@
   "date": "2026-08-10T21:36:56Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has published an overview detailing how its Claude model marks AI-generated content, according to a post from the company.",
+  "key_points": [
+    "Anthropic published documentation on how Claude identifies and marks AI-generated content"
+  ],
+  "why_it_matters": "Clear marking of AI-generated output helps users and platforms distinguish synthetic material from human-created work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Marking AI-generated content supports transparency and helps people identify synthetic media.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
@@ -28,6 +37,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:54Z"
 }

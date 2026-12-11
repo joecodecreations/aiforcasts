@@ -1,16 +1,27 @@
 {
   "id": "s-9c03de7cac4a",
   "slug": "research-firm-calls-anthropic-s-ipo-unprecedented-test-of-investor",
-  "title": "Research Firm Calls Anthropic's IPO 'Unprecedented Test of Investor Gullibity'",
+  "title": "Research firm warns investors away from reported Anthropic Nasdaq IPO",
   "date": "2026-10-12T05:03:47Z",
   "category": "funding",
   "tags": [
     "anthropic",
-    "ipo"
+    "nasdaq",
+    "cnbc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic is reportedly preparing to list on the Nasdaq before Thanksgiving, according to CNBC. A bearish research and advisory firm has urged investors to avoid the offering, describing the planned public listing as a major test of investor gullibility.",
+  "key_points": [
+    "Anthropic reportedly plans a Nasdaq listing before Thanksgiving",
+    "A bearish advisory firm recommended that investors skip the IPO",
+    "The research firm criticized the offering as a test of investor gullibility"
+  ],
+  "why_it_matters": "Skepticism from advisory firms highlights valuation and risk debates as major AI labs consider going public.",
+  "outlook": {
+    "side": "bad",
+    "score": -12,
+    "why": "Bearish firm urges investors to avoid reported Anthropic Nasdaq IPO",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/10/07/anthropic-will-be-most-ridiculous-ipo-of-year-analyst-says.html",
@@ -33,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:25Z"
 }

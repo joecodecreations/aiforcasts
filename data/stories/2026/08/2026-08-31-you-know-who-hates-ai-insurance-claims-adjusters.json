@@ -1,13 +1,25 @@
 {
   "id": "s-a62fb3314999",
   "slug": "you-know-who-hates-ai-insurance-claims-adjusters",
-  "title": "You Know Who Hates AI? Insurance Claims Adjusters",
+  "title": "Insurance claims adjusters report overwhelmingly negative views of AI",
   "date": "2026-08-31T11:01:19Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "glassdoor",
+    "wired"
+  ],
+  "summary": "According to WIRED, 98% of Glassdoor reviews from insurance claims adjusters that mentioned AI were negative. One adjuster told the outlet that AI is only a tool and should not be given full control.",
+  "key_points": [
+    "Negative sentiment appeared in 98% of claims adjuster Glassdoor reviews mentioning AI",
+    "One adjuster told WIRED that AI should remain a tool rather than hold control"
+  ],
+  "why_it_matters": "Widespread pushback from frontline workers signals friction when companies deploy AI in sensitive claims decisions.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Overwhelming worker dissatisfaction suggests AI tools are being deployed poorly in insurance claims.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:50:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:56Z"
 }

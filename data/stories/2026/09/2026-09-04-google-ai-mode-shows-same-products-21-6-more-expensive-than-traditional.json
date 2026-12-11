@@ -3,13 +3,25 @@
   "slug": "google-ai-mode-shows-same-products-21-6-more-expensive-than-traditional",
   "title": "Google AI Mode shows same products 21.6% more expensive than traditional search",
   "date": "2026-09-04T11:59:15Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "google"
+    "google",
+    "google ai mode",
+    "productrise"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Productrise study using U.S. and U.K. data compared prices for the same items that appear in both Google AI Mode and traditional search. For those overlapping rankings, AI Mode listed prices roughly 21.6% above ordinary search results.",
+  "key_points": [
+    "Productrise compared Google AI Mode and classic search in the US and UK",
+    "Matching products were about 21.6% costlier in AI Mode",
+    "The gap shows up when the same product ranks on both surfaces"
+  ],
+  "why_it_matters": "Shoppers using AI search may pay more for the same goods than with classic results.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "AI search listings show higher prices for identical consumer products",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://productrise.app/blog/google-ai-mode-prefers-more-expensive-products",
@@ -32,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:52Z"
 }

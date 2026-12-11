@@ -3,11 +3,21 @@
   "slug": "hacker-news-with-reduced-priority-for-ai-driven-content",
   "title": "Hacker News with reduced priority for AI driven content",
   "date": "2026-09-11T15:52:49Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "According to sprinklz.io, a Hacker News experience that lowers the priority of AI-driven content is available.",
+  "key_points": [
+    "sprinklz.io offers Hacker News with lower priority for AI-driven posts"
+  ],
+  "why_it_matters": "Alternative ranking lets readers see more non-AI stories on Hacker News.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Users can dial down AI-heavy posts in a major tech feed",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sprinklz.io/public/pdwt4dve5uai",
@@ -26,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

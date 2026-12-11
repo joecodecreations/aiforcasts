@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block main %}
+<section class="side-hero side-hero-{{ side.key }}">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> {% if c %}<a href="{{ u(side.path) }}">{{ side.label }}</a> <span>/</span> <span>{{ c.name }}</span>{% else %}<span>{{ side.label }}</span>{% endif %}</nav>
+    <div class="side-hero-grid">
+      <div>
+        <p class="kicker side-kicker">{{ m.side_icon(side.key) }} {{ 'Utopia watch' if side.key == 'good' else 'Dystopia watch' }}</p>
+        <h1 class="page-title">{% if c %}{{ side.label }}: {{ c.name }}{% else %}{{ side.long }}{% endif %}</h1>
+        <p class="page-dek">{% if c %}{{ c.name }} stories that point toward {{ 'a better' if side.key == 'good' else 'a worse' }} AI future.{% else %}{{ side.tagline }}.{% endif %}</p>
+        <p class="small muted">{{ '{:,}'.format(count) }} stories · <a href="{{ u(side.path ~ 'feed.xml') }}">{{ side.label }} RSS</a> · <a href="{{ u(other.path) }}">Switch to {{ other.label }} →</a></p>
+      </div>
+      {% if not c %}
+      <div class="side-stats" aria-label="{{ side.label }} share of AI news">
+        {% for w in outlook.windows %}
+        {% set pct = w.good_pct if side.key == 'good' else w.bad_pct %}
+        <div class="side-stat">
+          <span class="side-stat-v">{{ pct if pct is not none else '–' }}{% if pct is not none %}<small>%</small>{% endif %}</span>
+          <span class="side-stat-l">{{ w.label }}</span>
+          <span class="side-stat-bar"><span style="width:{{ pct or 0 }}%"></span></span>
+          <span class="side-stat-n">n = {{ '{:,}'.format(w.total) }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% elif cat_split %}
+      {% set pct = cat_split.good_pct if side.key == 'good' else cat_split.bad_pct %}
+      <div class="side-stats side-stats-one">
+        <div class="side-stat"><span class="side-stat-v">{{ pct }}<small>%</small></span><span class="side-stat-l">of {{ c.name }} stories are {{ side.label }}</span><span class="side-stat-bar"><span style="width:{{ pct }}%"></span></span><span class="side-stat-n">n = {{ '{:,}'.format(cat_split.total) }} · <a href="{{ u('/category/' ~ c.slug ~ '/') }}">all {{ c.name }}</a></span></div>
+      </div>
+      {% endif %}
+    </div>
+    {% if not c %}
+    <nav class="side-fields" aria-label="{{ side.label }} by field">
+      {% for x in outlook.categories %}{% set n = x.good if side.key == 'good' else x.bad %}{% if n %}<a href="{{ x.good_url if side.key == 'good' else x.bad_url }}" style="--c:{{ x.color }}">{{ x.short }} <b>{{ n }}</b></a>{% endif %}{% endfor %}
+      <a class="side-fields-data" href="{{ u('/data/') }}">See the data →</a>
+    </nav>
+    {% endif %}
+  </div>
+</section>
+<div class="wrap">
+  {% if top_week %}
+  <section aria-labelledby="week-h">
+    <h2 id="week-h" class="section-h">Strongest {{ side.label }} signals this week</h2>
+    <div class="grid-3 cat-top">{% for s in top_week[:3] %}{{ m.card(s) }}{% endfor %}</div>
+    {% if top_week|length > 3 %}<div class="grid-4">{% for s in top_week[3:7] %}{{ m.card(s, show_img=False) }}{% endfor %}</div>{% endif %}
+  </section>
+  <h2 class="section-h">Latest {{ side.label }} stories</h2>
+  {% endif %}
+  {% if items %}
+  <div class="stream">{% for s in items %}{{ m.row(s) }}{% endfor %}</div>
+  {{ m.pager(base, page, pages) }}
+  {% else %}
+  <p class="empty">No stories here yet. New stories are added three times a day.</p>
+  {% endif %}
+  {% if page == 1 and not c %}
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h" class="section-h">Questions</h2>
+    <details open><summary>What counts as {{ side.label }}?</summary><p>{% if side.key == 'good' %}Stories that point toward a better AI future: AI that cures or diagnoses disease, speeds up science and math, makes tools cheaper and more open, helps people do more, defends against attacks, or makes AI itself safer.{% else %}Stories that point toward a worse AI future: AI used for weapons, surveillance, scams or hacking, deepfakes and misinformation, job losses, models that deceive or slip out of control, harms to children and vulnerable people, and strain on energy and water.{% endif %}</p></details>
+    <details><summary>How is each story sorted?</summary><p>An AI model reads each story and scores it from −100 (strongly toward a bad future) to +100 (strongly toward a good one), with a one-line reason shown on the story. Until that pass has run, a fixed keyword-and-field rule gives a provisional score. Each story's page shows its score and who set it.</p></details>
+    <details><summary>Is AI news mostly good or bad right now?</summary><p>In the last 30 days, {{ win['30d'].good_pct }}% of {{ '{:,}'.format(win['30d'].total) }} stories leaned good and {{ win['30d'].bad_pct }}% leaned bad. Across all {{ '{:,}'.format(outlook.total.total) }} stories it is {{ outlook.total.good_pct }}% good. The <a href="{{ u('/data/') }}">data page</a> breaks this down by week, field and topic.</p></details>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

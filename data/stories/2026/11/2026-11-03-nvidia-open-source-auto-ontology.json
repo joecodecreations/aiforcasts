@@ -1,15 +1,27 @@
 {
   "id": "s-8ac198972094",
   "slug": "nvidia-open-source-auto-ontology",
-  "title": "Nvidia – open-source auto-ontology",
+  "title": "Nvidia releases open-source Auto Ontology Python framework",
   "date": "2026-11-03T07:04:50Z",
   "category": "open-source",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "auto ontology",
+    "python",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia has published Auto Ontology on GitHub, an open-source Python framework for constructing semantic, graph-based reasoning layers over data. According to the project page, the tool supports deterministic query generation, improved context retrieval, and more explainable AI.",
+  "key_points": [
+    "Nvidia released Auto Ontology as an open-source Python framework on GitHub",
+    "The framework builds semantic graph-based reasoning layers for deterministic queries and better context retrieval"
+  ],
+  "why_it_matters": "Open-source tools for structured, graph-based reasoning give developers a way to make AI data retrieval more predictable and easier to explain.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Open-source framework enables deterministic, graph-based reasoning and more explainable AI data retrieval",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/NVIDIA/auto-ontology",
@@ -32,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:18Z"
 }

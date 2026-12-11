@@ -5,11 +5,22 @@
   "date": "2026-12-04T00:23:05Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has added personal finance support in Claude. Users can ask about their money and get answers based on accounts they connect.",
+  "key_points": [
+    "Claude can handle personal finance questions",
+    "Answers draw on accounts the user connects",
+    "Feature comes from Anthropic"
+  ],
+  "why_it_matters": "Linking finance accounts to Claude changes how people may check balances and money decisions day to day.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Anthropic adds personal finance support to Claude, helping users analyze connected accounts and manage day-to-day money decisions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -32,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:22Z"
 }

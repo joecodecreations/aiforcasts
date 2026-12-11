@@ -3,13 +3,23 @@
   "slug": "using-claude-to-reduce-the-attack-surface-of-code",
   "title": "Using Claude to reduce the attack surface of code",
   "date": "2026-10-21T03:36:43Z",
-  "category": "hacking",
+  "category": "security",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published early data from tests using Claude to shrink the attack surface of large open-source repositories. According to the company, automating both the review and reduction of attack surfaces can make deployed software more secure over the short term.",
+  "key_points": [
+    "Anthropic tested Claude on large open-source codebases to evaluate automated attack surface reduction",
+    "The company says automated analysis and reduction can strengthen deployed software in the short term"
+  ],
+  "why_it_matters": "Software teams and security defenders could use automated AI tools to harden existing codebases before attackers find weaknesses.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "Claude automates attack-surface reduction on large open-source codebases",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/attack-surface-reduction",
@@ -32,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:28Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-aadadfed43e1",
   "slug": "the-waymo-effect-how-ai-is-quietly-making-research-less-collaborative",
-  "title": "The Waymo effect: how AI is quietly making research less collaborative",
+  "title": "The Waymo effect: AI making research less collaborative",
   "date": "2026-09-11T11:17:50Z",
   "category": "research",
   "tags": [
     "waymo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Research Agenda piece argues AI tools create a Waymo-like effect that makes research less collaborative. Frictionless tools, it says, push people toward working alone, giving research leaders cause for concern.",
+  "key_points": [
+    "The piece links AI tools to a Waymo-like drop in collaboration",
+    "Frictionless tech is said to push researchers toward solo work",
+    "Research leaders are urged to treat the shift as a concern"
+  ],
+  "why_it_matters": "If AI tools reduce collaboration, labs may lose the shared work that drives discovery.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "AI convenience may reduce collaboration among researchers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.researchagenda.news/articles/the-waymo-effect.html",
@@ -32,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

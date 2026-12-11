@@ -1,13 +1,24 @@
 {
   "id": "s-9a794a67f5e3",
   "slug": "ai-is-breaking-this-thing-we-call-trust",
-  "title": "AI Is Breaking This Thing We Call Trust",
+  "title": "AI-generated work is eroding trust in team reviews",
   "date": "2026-09-10T14:21:20Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "terrible software"
+  ],
+  "summary": "An essay from Terrible Software argues that AI-generated output can appear complete even when its author does not understand it. According to the post, that uncertainty weakens workplace trust, slows down code and work reviews, and forces colleagues to fill in missing effort.",
+  "key_points": [
+    "Terrible Software says AI-generated work often looks polished without being understood",
+    "The post argues this uncertainty slows reviews and shifts unfinished work onto colleagues"
+  ],
+  "why_it_matters": "Organizations adopting AI tools may face slower review cycles and lower team trust if contributors submit output they cannot explain.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Polished but poorly understood AI output can erode workplace trust and slow collaboration.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://terriblesoftware.org/2026/09/10/ai-is-breaking-this-thing-we-call-trust/",
@@ -30,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

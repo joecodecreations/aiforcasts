@@ -3,13 +3,24 @@
   "slug": "openai-s-super-pac-is-funding-ai-generated-news-site-attacking-industry",
   "title": "OpenAI's super PAC is funding AI-generated news site attacking industry critics",
   "date": "2026-08-03T02:30:30Z",
-  "category": "funding",
+  "category": "policy",
   "tags": [
-    "openai"
+    "openai",
+    "targeted victory"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to modelrepublic.org, a bot posing as a journalist sent an interview request that led to the discovery of an AI-generated news website targeting critics of the AI industry. The report linked the site to Targeted Victory, the firm running OpenAI's $125 million political operation, marking the second such connection identified this month.",
+  "key_points": [
+    "A bot posing as a reporter sent an interview request that exposed the AI-generated site",
+    "Articles on the website attack critics of the artificial intelligence industry",
+    "modelrepublic.org linked the site to Targeted Victory, which runs OpenAI's $125 million political operation"
+  ],
+  "why_it_matters": "Undisclosed AI-generated media backed by political spending could mislead voters and obscure corporate lobbying.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Deceptive bots and funded AI-generated sites attacking critics undermine public trust.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.modelrepublic.org/articles/the-reporters-at-this-news-site-are-ai-bots.-openai%E2%80%99s-super-pac-appears-to-be-using-it-to-advance-its-political-agenda",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

@@ -5,11 +5,21 @@
   "date": "2026-10-26T18:01:17Z",
   "category": "models",
   "tags": [
-    "gpt-6.1"
+    "openai",
+    "gpt-6.1 terra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has introduced GPT-6.1 Terra, a model it frames around fast, capable computer use at scale. The company published the release under that name.",
+  "key_points": [
+    "OpenAI announced a model called GPT-6.1 Terra",
+    "The release is framed around computer use at scale"
+  ],
+  "why_it_matters": "Teams that need computer-use agents gain another OpenAI model aimed at that workload.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New OpenAI model targets scalable computer-use agent workloads",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
@@ -32,6 +42,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

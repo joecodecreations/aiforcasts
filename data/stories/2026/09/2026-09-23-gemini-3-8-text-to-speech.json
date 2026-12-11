@@ -5,12 +5,23 @@
   "date": "2026-09-23T15:29:23Z",
   "category": "models",
   "tags": [
+    "google",
     "gemini-3.8",
-    "gemini"
+    "flash-lite-tts",
+    "flash-tts"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google released two speech synthesis variants in the Gemini 3.8 line, named Flash-Lite TTS and Flash TTS. The company says both rank among its strongest options yet for expressive generated audio.",
+  "key_points": [
+    "Google shipped Flash-Lite TTS and Flash TTS under Gemini 3.8",
+    "The firm presents them as a step up in vocal expressiveness"
+  ],
+  "why_it_matters": "Builders get new Gemini 3.8 options for more expressive synthetic speech in products.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New expressive TTS releases expand useful speech product options",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/",
@@ -33,6 +44,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:36Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-81c8fd74d5e2",
   "slug": "why-is-ai-generated-language-so-hard-to-understand",
-  "title": "Why is AI generated language so hard to understand?",
+  "title": "Study probes why AI-generated language is hard to understand",
   "date": "2026-10-24T18:04:57Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv study examines a common sense that machine-written prose has grown harder to follow, testing psycholinguistic traits linked to human reading strain. Using a new multi-domain corpus of AI-generated text, the authors look at features such as object relative clauses, long syntactic dependencies and low-frequency n-grams.",
+  "key_points": [
+    "arXiv paper studies processing difficulty in AI-generated text",
+    "Traits include object relative clauses and long syntactic dependencies",
+    "Work uses a novel multi-domain corpus of AI writing"
+  ],
+  "why_it_matters": "Harder-to-read model output affects products, classrooms and anyone who depends on AI text.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Research finds AI-generated prose exhibits traits that increase human reading strain across products and classrooms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2610.29162",
@@ -26,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:32Z"
 }

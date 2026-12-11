@@ -1,15 +1,27 @@
 {
   "id": "s-21ab7432dba4",
   "slug": "claude-meetings",
-  "title": "Claude Meetings",
+  "title": "Anthropic introduces Claude Meetings for video calls",
   "date": "2026-11-13T22:39:15Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude meetings"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Claude Meetings, a feature that lets users bring Claude into video calls. According to Anthropic, the tool records notes, responds to questions, and creates documents and whiteboards during live team discussions.",
+  "key_points": [
+    "Users can add Claude directly to team video calls",
+    "The tool takes notes and answers questions in real time",
+    "Claude can create documents and whiteboards while teams talk"
+  ],
+  "why_it_matters": "Teams that use video calls for collaboration can rely on Claude to capture notes and produce shared materials during live meetings.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Claude Meetings joins video calls to take notes and produce shared materials",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/resources/articles/claude-meetings",
@@ -32,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:33Z"
 }

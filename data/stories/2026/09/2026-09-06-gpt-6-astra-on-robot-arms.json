@@ -1,17 +1,30 @@
 {
   "id": "s-ae0c2e3335c6",
   "slug": "gpt-6-astra-on-robot-arms",
-  "title": "GPT-6 Astra on robot arms",
+  "title": "GPT-6 Astra outperforms Claude Fable 5.1 on robot arm task",
   "date": "2026-09-06T01:52:45Z",
   "category": "robotics",
   "tags": [
-    "gpt-6",
     "openai",
-    "claude"
+    "gpt-6 astra",
+    "claude fable 5.1",
+    "yam",
+    "robocurve"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Robocurve compared OpenAI's GPT-6 Astra against Claude Fable 5.1 while both models controlled a pair of YAM robot arms using the same agent policy. In interleaved blinded tests, GPT-6 Astra completed 19 of 20 block-into-bowl trials compared with 8 of 20 for Claude Fable 5.1, while using 80% fewer output tokens. Both models scored 2 of 20 on a puzzle task.",
+  "key_points": [
+    "Robocurve tested GPT-6 Astra and Claude Fable 5.1 on YAM robot arms under one agent policy",
+    "GPT-6 Astra scored 19 of 20 on block-into-bowl versus 8 of 20 for Claude Fable 5.1",
+    "Both models tied at 2 of 20 on the puzzle evaluation",
+    "GPT-6 Astra used 80% fewer output tokens during the blinded comparison"
+  ],
+  "why_it_matters": "Higher task accuracy with far fewer output tokens could make vision-language models more practical and cheaper for robotic control.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "More accurate and token-efficient robot arm control advances practical physical-world automation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.robocurve.org/gpt-6-astra/",
@@ -34,6 +47,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:21Z"
 }

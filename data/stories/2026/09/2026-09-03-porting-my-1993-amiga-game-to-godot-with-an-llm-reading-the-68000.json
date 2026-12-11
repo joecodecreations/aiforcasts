@@ -1,13 +1,29 @@
 {
   "id": "s-351e020d2441",
   "slug": "porting-my-1993-amiga-game-to-godot-with-an-llm-reading-the-68000",
-  "title": "Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly",
+  "title": "Developer uses an LLM to port a 1993 Amiga game to Godot",
   "date": "2026-09-03T14:28:18Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "babylonian twins",
+    "amiga",
+    "godot",
+    "68000",
+    "baghdad"
+  ],
+  "summary": "The creator of Babylonian Twins, an Amiga platformer originally written in 68000 assembly in Baghdad in 1993, used a large language model to port the game to the Godot engine, according to a post by Babylonian Twins. After the model completed the port, the developer reviewed its work and also made the original game disks free to download on itch.io.",
+  "key_points": [
+    "Babylonian Twins was originally written in 68000 assembly for the Amiga in 1993",
+    "An LLM ported the classic platformer to the Godot game engine",
+    "The original game disks are now available for free on itch.io"
+  ],
+  "why_it_matters": "AI coding tools can help developers translate legacy assembly code into modern engines and preserve older software.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Language models can assist developers in modernizing and preserving legacy software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://babyloniantwins.com/blog/porting-a-1993-amiga-game-to-godot/",
@@ -30,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:20Z"
 }

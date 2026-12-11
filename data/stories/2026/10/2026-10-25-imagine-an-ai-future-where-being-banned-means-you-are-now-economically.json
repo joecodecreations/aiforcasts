@@ -1,13 +1,24 @@
 {
   "id": "s-8a99d48c2aa4",
   "slug": "imagine-an-ai-future-where-being-banned-means-you-are-now-economically",
-  "title": "Imagine an AI future where being banned means you are now economically useless",
+  "title": "X post explores economic risks of terms-of-service bans in an AI-integrated future",
   "date": "2026-10-25T12:47:20Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "x"
+  ],
+  "summary": "A post on X describes a scenario where deep AI integration makes losing platform access economically debilitating. In this hypothetical future, people rely on AI tools and smart glasses to function, while anyone cut off for violating terms of service is left unable to compete economically with those who remain connected.",
+  "key_points": [
+    "The post depicts a future where AI tools are deeply integrated into daily economic life",
+    "Violating terms of service could cut users off from smart glasses and essential AI capabilities"
+  ],
+  "why_it_matters": "As AI becomes central to productivity, platform bans and terms-of-service enforcement could carry severe economic consequences for individuals.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Highlights risk that platform terms-of-service bans could economically disable individuals dependent on integrated AI tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/boneGPT/status/2114035719853265264",
@@ -30,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

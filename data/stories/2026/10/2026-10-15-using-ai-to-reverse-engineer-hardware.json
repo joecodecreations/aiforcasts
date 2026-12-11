@@ -3,11 +3,26 @@
   "slug": "using-ai-to-reverse-engineer-hardware",
   "title": "Using AI to reverse engineer hardware",
   "date": "2026-10-15T14:35:15Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "christian f.k. schaller",
+    "plustek",
+    "plustek 8200i",
+    "linux"
+  ],
+  "summary": "According to Christian F.K. Schaller, a personal effort to digitize old family film negatives led to applying artificial intelligence toward reverse engineering scanner hardware. Schaller chose a Plustek 8200i after seeing Linux support listed for the device, then hit a chipset obstacle. The account covers how AI was used to work through that hardware barrier so the negative scanner could run properly.",
+  "key_points": [
+    "Christian F.K. Schaller applied AI to reverse engineer scanner hardware",
+    "A Plustek 8200i was chosen because Linux listed device support",
+    "A chipset obstacle prompted the reverse-engineering work"
+  ],
+  "why_it_matters": "It shows builders how AI can unlock Linux use when a consumer chipset blocks ordinary support.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "AI reverse-engineers scanner chipset so family film negatives work on Linux",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blogs.gnome.org/uraeus/2026/10/15/aiandreverseengineerhardware/",
@@ -30,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:49Z"
 }

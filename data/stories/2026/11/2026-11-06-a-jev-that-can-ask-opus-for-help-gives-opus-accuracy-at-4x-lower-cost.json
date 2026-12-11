@@ -1,17 +1,28 @@
 {
   "id": "s-ef2a83f7f3a4",
   "slug": "a-jev-that-can-ask-opus-for-help-gives-opus-accuracy-at-4x-lower-cost",
-  "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
+  "title": "Hybrid Jev and Claude Opus setup matches Opus accuracy at 4x lower cost",
   "date": "2026-11-06T19:48:51Z",
   "category": "models",
   "tags": [
-    "gpt-6",
-    "claude-opus",
-    "claude"
+    "jev",
+    "claude opus",
+    "gpt-6 luna",
+    "hightouch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hightouch evaluated Jev alongside GPT-6 Luna on identity resolution tasks, according to a report from hightouch.com. Pairing Jev with Claude Opus so Jev can request assistance delivered frontier-level accuracy while reducing costs by more than 4x.",
+  "key_points": [
+    "The evaluation on hightouch.com compared Jev and GPT-6 Luna on identity resolution",
+    "Routing hard cases from Jev to Claude Opus matched frontier accuracy",
+    "The combined Jev and Claude Opus approach cut expenses by over 4x"
+  ],
+  "why_it_matters": "Teams running identity resolution workloads can combine smaller models with frontier escalation to keep accuracy high while lowering inference costs.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Routing hard cases from a smaller model to Claude Opus matches frontier accuracy at over 4x lower cost",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
@@ -34,6 +45,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:32Z"
 }

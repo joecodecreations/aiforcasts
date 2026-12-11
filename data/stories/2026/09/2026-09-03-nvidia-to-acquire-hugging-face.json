@@ -3,15 +3,24 @@
   "slug": "nvidia-to-acquire-hugging-face",
   "title": "Nvidia to acquire Hugging Face",
   "date": "2026-09-03T12:10:33Z",
-  "category": "hardware",
+  "category": "funding",
   "tags": [
     "nvidia",
-    "hugging-face",
-    "jensen-huang"
+    "hugging face",
+    "jensen huang"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia plans to acquire Hugging Face, according to CNBC. Nvidia CEO Jensen Huang said bringing Hugging Face into the company will help the chipmaker broaden access to AI tools for developers and institutions globally.",
+  "key_points": [
+    "Nvidia announced an agreement to acquire Hugging Face",
+    "CEO Jensen Huang said the deal aims to widen global AI access for developers and institutions"
+  ],
+  "why_it_matters": "Combining the leading AI chipmaker with a major open-source AI platform consolidates key infrastructure under one company.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Acquiring a major open-source AI hub concentrates more ecosystem power within a single dominant chipmaker.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/09/03/nvidia-agrees-to-buy-hugging-face-for-almost-13-billion-ai-expansion.html",
@@ -34,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:20Z"
 }

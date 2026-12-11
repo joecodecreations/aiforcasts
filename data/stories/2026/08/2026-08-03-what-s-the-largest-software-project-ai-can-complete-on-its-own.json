@@ -1,15 +1,26 @@
 {
   "id": "s-6a88a16e3c4b",
   "slug": "what-s-the-largest-software-project-ai-can-complete-on-its-own",
-  "title": "What's the largest software project AI can complete on its own?",
+  "title": "Epoch AI launches MirrorCode for long-horizon coding benchmarks",
   "date": "2026-08-03T16:16:40Z",
-  "category": "models",
+  "category": "research",
   "tags": [
-    "epoch-ai"
+    "epoch ai",
+    "mirrorcode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Epoch AI introduced MirrorCode, a benchmark aimed at long-horizon coding tasks. In it, AI systems reimplement full programs from scratch end-to-end and receive no access to the original source code.",
+  "key_points": [
+    "MirrorCode is Epoch AI's long-horizon coding benchmark",
+    "Systems must rebuild whole programs without original source",
+    "The test measures how large a software project AI can finish alone"
+  ],
+  "why_it_matters": "Labs and buyers get a concrete yardstick for how far autonomous coding agents can go on real projects.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clear benchmarks help measure and improve long-horizon coding agents.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://epoch.ai/MirrorCode",
@@ -32,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

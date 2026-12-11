@@ -1,13 +1,25 @@
 {
   "id": "s-7851a298e738",
   "slug": "time-is-serving-ai-bots-a-different-website-with-ads-built-in",
-  "title": "TIME Is Serving AI Bots a Different Website, with Ads Built In",
+  "title": "TIME serves AI crawlers a separate markdown site with built-in ads",
   "date": "2026-08-05T12:41:47Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "time",
+    "vincent schmalbach"
+  ],
+  "summary": "TIME is serving two separate versions of its website depending on the visitor, according to a report by Vincent Schmalbach. While human readers see the standard magazine site, AI crawlers receive a stripped-down markdown version with embedded advertisements that human visitors never see.",
+  "key_points": [
+    "TIME delivers different website versions to human visitors and AI crawlers, Vincent Schmalbach reported",
+    "AI bots receive a stripped-down markdown page containing built-in ads invisible to human readers"
+  ],
+  "why_it_matters": "Publishers are testing new ways to monetize or steer automated AI crawlers separately from human web traffic.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Serving hidden ad-filled pages to AI crawlers risks degrading the quality and trustworthiness of AI-retrieved information.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.vincentschmalbach.com/time-serves-ai-bots-a-different-website/",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:29Z"
 }

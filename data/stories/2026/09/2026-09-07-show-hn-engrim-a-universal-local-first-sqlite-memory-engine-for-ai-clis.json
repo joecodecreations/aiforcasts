@@ -5,16 +5,26 @@
   "date": "2026-09-07T04:49:36Z",
   "category": "open-source",
   "tags": [
-    "google",
-    "claude",
-    "claude-code",
+    "engrim",
+    "sqlite",
+    "claude code",
     "cursor",
-    "codex",
-    "github"
+    "codex cli",
+    "opencode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Engrim is a project-scoped SQLite memory layer for AI coding assistants that stays on the developer's machine. According to a GitHub listing, it targets Claude Code, Cursor, Codex CLI, OpenCode, Google Antigravity, and GitHub Copilot CLI as a shared episodic store across those tools. The design avoids cloud storage for that memory.",
+  "key_points": [
+    "Engrim stores episodic AI CLI memory in local SQLite scoped to each project",
+    "Supported tools include Cursor, Claude Code, Codex CLI, and GitHub Copilot CLI",
+    "Memory stays on-device with no cloud dependency per the GitHub page"
+  ],
+  "why_it_matters": "Developers using several AI coding CLIs can share project memory locally without sending it to a cloud service.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Local-first memory for coding agents cuts cloud lock-in and keeps context private",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/timgordontg/engrim",
@@ -37,6 +47,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:24Z"
 }

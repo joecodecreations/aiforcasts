@@ -7,9 +7,19 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has disbanded its dedicated robotics team and reassigned those researchers to other groups, according to Fortune. The restructuring reflects a shift in how the company approaches general-purpose robotics as its general models begin operating robots.",
+  "key_points": [
+    "OpenAI dissolved its robotics team and moved researchers to other teams",
+    "The company's general models have started running robots",
+    "The reorganization signals a revised strategy for building general-purpose robots"
+  ],
+  "why_it_matters": "Using general models rather than a separate robotics group could change how AI labs organize teams to build physical systems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "OpenAI general models begin running robots as dedicated robotics team is reassigned",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
@@ -32,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:33Z"
 }

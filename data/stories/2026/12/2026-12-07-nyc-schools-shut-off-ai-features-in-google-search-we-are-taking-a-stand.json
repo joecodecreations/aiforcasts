@@ -1,15 +1,27 @@
 {
   "id": "s-e5b760226359",
   "slug": "nyc-schools-shut-off-ai-features-in-google-search-we-are-taking-a-stand",
-  "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+  "title": "NYC schools shut off AI features in Google Search",
   "date": "2026-12-07T18:47:02Z",
   "category": "society",
   "tags": [
-    "google"
+    "nyc",
+    "google",
+    "kamar-samuels"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The City Reporter says New York City schools disabled AI features in Google Search. Chancellor Kamar Samuels says the country’s largest district is hunting for other search engines after Google would not strip AI features from school devices.",
+  "key_points": [
+    "NYC schools turned off AI features in Google Search on school devices",
+    "Chancellor Kamar Samuels says the district is seeking other search engines",
+    "Google declined to remove the AI features from school devices"
+  ],
+  "why_it_matters": "School systems deciding classroom search policy now face a live fight over AI features on managed devices.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Largest US school district disabled Google Search AI after Google refused removal on school devices",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
@@ -32,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

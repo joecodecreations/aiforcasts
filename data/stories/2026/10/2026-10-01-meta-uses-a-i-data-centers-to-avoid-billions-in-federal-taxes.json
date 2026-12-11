@@ -1,16 +1,24 @@
 {
   "id": "s-db1f5c46bcb5",
   "slug": "meta-uses-a-i-data-centers-to-avoid-billions-in-federal-taxes",
-  "title": "Meta Uses A.I. Data Centers to Avoid Billions in Federal Taxes",
+  "title": "Meta uses AI data centers to avoid billions in federal taxes",
   "date": "2026-10-01T13:05:51Z",
   "category": "policy",
   "tags": [
-    "meta",
-    "data-centers"
+    "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The New York Times, Meta is using AI data centers in a way that avoids billions in federal taxes.",
+  "key_points": [
+    "The New York Times reports Meta used AI data centers to cut federal taxes",
+    "The reported tax avoidance reaches into the billions"
+  ],
+  "why_it_matters": "AI data-center structures can change how much large tech firms owe in federal taxes.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Using AI data-center structures to avoid billions in federal taxes concentrates corporate wealth and reduces public revenue",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/09/30/technology/meta-ai-data-centers-taxes.html",
@@ -29,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:24Z"
 }

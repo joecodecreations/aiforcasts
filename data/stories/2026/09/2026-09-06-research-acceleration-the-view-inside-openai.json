@@ -1,15 +1,25 @@
 {
   "id": "s-19672c4832d4",
   "slug": "research-acceleration-the-view-inside-openai",
-  "title": "Research acceleration: The view inside OpenAI",
+  "title": "Research acceleration: the view inside OpenAI",
   "date": "2026-09-06T15:08:44Z",
   "category": "research",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI describes how coding agents are changing work inside its research teams. The post shares early figures on agent use, how fast experiments move, task complexity and overall research speed.",
+  "key_points": [
+    "Coding agents are changing research work at OpenAI",
+    "Post shares early data on agent usage and experiment speed",
+    "Covers task complexity and research acceleration"
+  ],
+  "why_it_matters": "Faster agent-driven research cycles can shorten the path from idea to published model results.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Agents that speed research can raise scientific and product output",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/research-acceleration-view-inside-openai",
@@ -32,6 +42,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:24Z"
 }

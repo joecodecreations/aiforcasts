@@ -1,17 +1,28 @@
 {
   "id": "s-38d74fada354",
   "slug": "paperpilot-zero-cloud-pure-rust-pdf-engine-with-wasm-and-mcp",
-  "title": "PaperPilot – Zero-Cloud, Pure-Rust PDF Engine with WASM and MCP",
+  "title": "PaperPilot offers a local Rust PDF engine with WASM and MCP",
   "date": "2026-10-26T03:29:05Z",
   "category": "open-source",
   "tags": [
+    "paperpilot",
+    "rust",
+    "wasm",
     "mcp",
-    "copilot",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "PaperPilot is a local AI document tool built as a pure-Rust PDF engine, according to its GitHub repository. Developed under the KrushnaVardhanReddy account, the project runs without cloud services and supports WASM and MCP.",
+  "key_points": [
+    "PaperPilot runs locally as an AI document copilot without relying on cloud infrastructure",
+    "The open-source engine is written in Rust and includes support for WASM and MCP"
+  ],
+  "why_it_matters": "Developers and users who want private document processing can run AI PDF workflows locally instead of sending files to external servers.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Local open-source AI PDF tool avoids sending documents to cloud",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
@@ -34,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

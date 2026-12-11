@@ -1,13 +1,26 @@
 {
   "id": "s-9b2727cbce15",
   "slug": "debian-votes-to-allow-responsible-use-of-generative-ai",
-  "title": "Debian votes to allow \"responsible use of generative AI\"",
+  "title": "Debian votes to allow responsible use of generative AI",
   "date": "2026-08-29T14:02:10Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "debian",
+    "lwn"
+  ],
+  "summary": "LWN.net reports that Debian finished a general-resolution vote on large language models. The result allows responsible use of generative AI in the project.",
+  "key_points": [
+    "Debian held a general-resolution vote on LLM use",
+    "The outcome permits responsible generative AI use",
+    "LWN.net covered the vote results"
+  ],
+  "why_it_matters": "Rules from a major free-software project guide how open-source maintainers may adopt generative AI.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "A responsible-use vote sets community norms without a blanket ban.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lwn.net/Articles/1091231/",
@@ -26,6 +39,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

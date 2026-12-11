@@ -1,15 +1,27 @@
 {
   "id": "s-d1a3b4fa5d93",
   "slug": "sebastian-raschka-s-from-scratch-video-course-on-building-reasoning",
-  "title": "Sebastian Raschka's from-scratch video course on building reasoning models",
+  "title": "Sebastian Raschka ships from-scratch course on reasoning models",
   "date": "2026-10-26T15:11:59Z",
   "category": "models",
   "tags": [
-    "pytorch"
+    "sebastian raschka",
+    "pytorch",
+    "python"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Sebastian Raschka has released a from-scratch video course on building reasoning models, hosted on magazine.sebastianraschka.com. The series runs over 11 hours and covers evaluation, inference-time scaling, reinforcement learning, and distillation using Python and PyTorch.",
+  "key_points": [
+    "The course runs over 11 hours of coding videos",
+    "Topics include evaluation, inference-time scaling, RL, and distillation",
+    "Material is taught with Python and PyTorch"
+  ],
+  "why_it_matters": "Builders get a long-form, hands-on path to implement reasoning-model techniques themselves.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "From-scratch course teaches builders to implement reasoning models themselves",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
@@ -32,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

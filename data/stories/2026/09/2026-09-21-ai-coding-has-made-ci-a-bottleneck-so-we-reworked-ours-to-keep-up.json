@@ -1,13 +1,25 @@
 {
   "id": "s-015dbc4f8268",
   "slug": "ai-coding-has-made-ci-a-bottleneck-so-we-reworked-ours-to-keep-up",
-  "title": "AI coding has made CI a bottleneck, so we reworked ours to keep up",
+  "title": "Linear reworks CI after AI coding slows pull requests",
   "date": "2026-09-21T19:23:33Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "linear"
+  ],
+  "summary": "Linear says AI-assisted coding turned continuous integration into a bottleneck, prompting a full CI redesign. The company reports shorter pull-request waits and lower running costs after changing infrastructure, scheduling, and how tests run in parallel.",
+  "key_points": [
+    "Linear says AI coding made continuous integration a bottleneck",
+    "CI changes cover infrastructure, scheduling, and parallel tests",
+    "Linear reports shorter pull-request waits and lower running costs"
+  ],
+  "why_it_matters": "Teams using AI coding agents may need similar CI changes to keep review speed affordable.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Faster, cheaper CI helps teams absorb higher AI-driven code volume",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://linear.app/now/ci-bottleneck-reworked",
@@ -30,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:39Z"
 }

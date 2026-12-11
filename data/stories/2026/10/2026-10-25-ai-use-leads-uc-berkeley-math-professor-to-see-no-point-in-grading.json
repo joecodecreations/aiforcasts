@@ -1,13 +1,25 @@
 {
   "id": "s-33331332d5b9",
   "slug": "ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading",
-  "title": "AI use leads UC Berkeley math professor to see 'no point' in grading homework",
+  "title": "UC Berkeley math professor stops grading homework due to student AI use",
   "date": "2026-10-25T16:28:26Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "uc berkeley",
+    "richard borcherds"
+  ],
+  "summary": "UC Berkeley math professor and Fields medalist Richard Borcherds has stopped grading student homework, according to the Daily Cal. Borcherds made the change after observing widespread AI use among students to regularly earn top scores, leading him to conclude there is no point in grading assignments.",
+  "key_points": [
+    "Fields medalist Richard Borcherds no longer grades homework for his UC Berkeley math classes",
+    "Widespread student use of AI to achieve top scores prompted him to end homework grading"
+  ],
+  "why_it_matters": "Widespread AI adoption is forcing universities and educators to rethink how they assess student learning outside the classroom.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Widespread student AI use to earn top scores forced a UC Berkeley math professor to stop grading homework",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

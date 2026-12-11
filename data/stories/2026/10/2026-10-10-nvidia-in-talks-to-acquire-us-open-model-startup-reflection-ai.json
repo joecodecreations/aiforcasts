@@ -1,15 +1,25 @@
 {
   "id": "s-83b3ab4d460b",
   "slug": "nvidia-in-talks-to-acquire-us-open-model-startup-reflection-ai",
-  "title": "Nvidia in talks to acquire US 'open' model startup Reflection AI",
+  "title": "Nvidia in talks to acquire US open model startup Reflection AI",
   "date": "2026-10-10T18:48:35Z",
-  "category": "models",
+  "category": "funding",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "reflection ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the Financial Times, Nvidia is in talks to acquire Reflection AI, a US startup focused on open models.",
+  "key_points": [
+    "Financial Times reports Nvidia talks to buy Reflection AI",
+    "Reflection AI is framed as a US open-model startup"
+  ],
+  "why_it_matters": "A Nvidia purchase of an open-model startup would pull more model talent under a major chipmaker.",
+  "outlook": {
+    "side": "bad",
+    "score": -28,
+    "why": "Major chipmaker in talks to acquire a US open-model startup",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/052610c5-22b4-4dd4-932e-b7f9f0628b6a",
@@ -28,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:53Z"
 }

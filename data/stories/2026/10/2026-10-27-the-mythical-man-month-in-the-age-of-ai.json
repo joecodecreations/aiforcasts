@@ -1,13 +1,26 @@
 {
   "id": "s-eb967c2830c0",
   "slug": "the-mythical-man-month-in-the-age-of-ai",
-  "title": "The Mythical Man-Month in the Age of AI",
+  "title": "The Mythical Man-Month in the age of AI",
   "date": "2026-10-27T06:25:37Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "jan van den berg",
+    "brooks's law",
+    "the mythical man-month"
+  ],
+  "summary": "An essay by Jan van den Berg revisits The Mythical Man-Month and updates Brooks's Law for the era of artificial intelligence.",
+  "key_points": [
+    "Jan van den Berg published an essay reexamining Brooks's Law alongside modern AI",
+    "The piece draws on the concepts of The Mythical Man-Month"
+  ],
+  "why_it_matters": "Engineering leaders are reconsidering classic software team scaling principles as AI changes how development work is organized.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Essay updates classic team-scaling ideas for AI-era software work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://j11g.com/the-mythical-man-month-in-the-age-of-ai",
@@ -30,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:43Z"
 }

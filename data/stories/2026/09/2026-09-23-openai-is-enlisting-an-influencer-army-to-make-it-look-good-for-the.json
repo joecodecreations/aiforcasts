@@ -1,15 +1,25 @@
 {
   "id": "s-762cf4d7418e",
   "slug": "openai-is-enlisting-an-influencer-army-to-make-it-look-good-for-the",
-  "title": "OpenAI is enlisting an influencer army to make it look 'good for the world'",
+  "title": "OpenAI hires influencers to cast AI as good for the world",
   "date": "2026-09-23T12:32:00Z",
   "category": "companies",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Business Insider reports that OpenAI is hiring influencers to create content that presents AI as cool and helpful rather than frightening. The article offers an inside look at the company's marketing strategy.",
+  "key_points": [
+    "OpenAI is recruiting influencers for favorable AI content",
+    "Messaging aims to present AI as cool and helpful",
+    "Business Insider examines the marketing strategy"
+  ],
+  "why_it_matters": "Influencer campaigns can shape how the public weighs AI benefits against risks.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Paid influencer messaging to soften AI fears risks shaping public judgment by PR.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.businessinsider.com/inside-open-ai-influencer-marketing-strategy-chatgpt-ads-sponsorships-instagram-2026-9",
@@ -32,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:36Z"
 }

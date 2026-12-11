@@ -1,18 +1,28 @@
 {
   "id": "s-a47d4e82f3ab",
   "slug": "fixing-tool-call-accuracy-in-vllm",
-  "title": "Fixing Tool-Call Accuracy in vLLM",
+  "title": "Fixing tool-call accuracy in vLLM",
   "date": "2026-10-26T12:59:48Z",
   "category": "open-source",
   "tags": [
     "vllm",
-    "open-weights",
     "kimi",
-    "deepseek"
+    "deepseek",
+    "ubicloud"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A ubicloud.com post explains how weak tool-call accuracy hurts serving of open-weight models, because bad calls pile nonsense into context. The authors say they maintained a vLLM fork to reach 100% tool-call schema accuracy with Kimi and DeepSeek, and that constrained decoding in vLLM 0.31 can enforce schema adherence.",
+  "key_points": [
+    "Bad tool calls can fill a model’s context with nonsense",
+    "A custom vLLM fork hit 100% schema accuracy for Kimi and DeepSeek",
+    "vLLM 0.31 adds constrained decoding for schema adherence"
+  ],
+  "why_it_matters": "Teams serving tool-using open-weight models can rely on upstream vLLM instead of a private fork.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Upstream vLLM constrained decoding fixes tool-call schema accuracy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ubicloud.com/blog/fixing-tool-call-accuracy-in-vllm",
@@ -35,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

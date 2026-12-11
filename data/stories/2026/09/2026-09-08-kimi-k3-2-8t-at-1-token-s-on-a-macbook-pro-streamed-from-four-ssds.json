@@ -1,17 +1,29 @@
 {
   "id": "s-1f2ecc4c6e8c",
   "slug": "kimi-k3-2-8t-at-1-token-s-on-a-macbook-pro-streamed-from-four-ssds",
-  "title": "Kimi K3 (2.8T) at 1 token/s on a MacBook Pro, streamed from four SSDs",
+  "title": "Kimi K3 runs at 1 token/s on a MacBook Pro from four SSDs",
   "date": "2026-09-08T20:07:55Z",
   "category": "open-source",
   "tags": [
-    "kimi-k3",
-    "kimi",
-    "apple"
+    "kimi k3",
+    "argodrive",
+    "deltafin",
+    "apple silicon",
+    "macbook pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named ARGODRIVE Deltafin reports running Kimi K3, a 2.8T mixture-of-experts model, at 1 token per second on a MacBook Pro by streaming weights from four SSDs on Apple Silicon. The repo forks gavamedia/deltafin and adds ARGODRIVE storage work plus a benchmark package under argonautlabsai/deltafin.",
+  "key_points": [
+    "Kimi K3 (2.8T MoE) reaches 1 token/s on a MacBook Pro",
+    "Model weights stream from four SSDs on Apple Silicon",
+    "ARGODRIVE Deltafin forks gavamedia/deltafin with storage and benchmarks"
+  ],
+  "why_it_matters": "Streaming a multi-trillion-parameter open model from local SSDs shows consumer hardware can run frontier-scale weights.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Large open MoE model runs locally on consumer Mac hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/argonautlabsai/deltafin",
@@ -34,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

@@ -3,11 +3,24 @@
   "slug": "simd-accelerated-computer-vision-on-a-2-microcontroller",
   "title": "SIMD-accelerated computer vision on a $2 microcontroller",
   "date": "2026-10-25T22:29:47Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "esp32-s3",
+    "simd",
+    "fast"
+  ],
+  "summary": "A post from shraiwi details a FAST feature detector built for the ESP32-S3, a $2 microcontroller. By using 128-bit SIMD instructions, the implementation runs at roughly 2 times the speed of the standard reference version.",
+  "key_points": [
+    "The project implements a FAST computer vision feature detector on the $2 ESP32-S3 microcontroller",
+    "Using 128-bit SIMD instructions doubles performance compared to the reference implementation"
+  ],
+  "why_it_matters": "Faster vision processing on low-cost microcontrollers lowers the hardware barrier for embedded AI and edge devices.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Faster vision on a two-dollar chip lowers embedded AI hardware barriers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://shraiwi.com/blog/simd-fast-esp32s3/",
@@ -26,6 +39,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

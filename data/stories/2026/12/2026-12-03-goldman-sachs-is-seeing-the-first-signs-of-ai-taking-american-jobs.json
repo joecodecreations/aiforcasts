@@ -4,10 +4,23 @@
   "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
   "date": "2026-12-03T17:59:50Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "goldman-sachs",
+    "yahoo-finance"
+  ],
+  "summary": "Yahoo Finance reports that Goldman Sachs is detecting early signs of AI displacing American jobs. The bank says AI is beginning to affect the labor market.",
+  "key_points": [
+    "Goldman Sachs cites early AI effects on U.S. jobs",
+    "Bank links AI to emerging labor market impact",
+    "Coverage carried by Yahoo Finance"
+  ],
+  "why_it_matters": "Bank confirmation that AI is touching employment guides how workers, employers, and policymakers plan hiring.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Goldman Sachs reports early evidence that AI is beginning to displace American jobs and affect the labor market",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
@@ -30,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:22Z"
 }

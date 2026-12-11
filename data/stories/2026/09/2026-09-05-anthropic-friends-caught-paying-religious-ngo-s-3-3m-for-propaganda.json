@@ -1,15 +1,25 @@
 {
   "id": "s-18e8f5ee7887",
   "slug": "anthropic-friends-caught-paying-religious-ngo-s-3-3m-for-propaganda",
-  "title": "Anthropic & friends caught paying religious NGO's 3.3M for propaganda",
+  "title": "Anthropic and partners paid religious NGOs $3.3M for propaganda",
   "date": "2026-09-05T06:31:31Z",
   "category": "companies",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Effort, Anthropic and allies paid religious NGOs $3.3 million for propaganda. The report ties that spending to a new-atheism spinoff that tells believers AI will bring the end times.",
+  "key_points": [
+    "Effort says Anthropic and allies spent $3.3 million on religious NGO propaganda",
+    "Spending is linked to end-times messaging about AI for believers",
+    "Coverage connects the campaign to a new-atheism spinoff"
+  ],
+  "why_it_matters": "Lab-funded religious messaging raises transparency and trust issues for users and regulators.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Paid propaganda aims to shape religious beliefs about AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.effort.news/revelation",
@@ -32,6 +42,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:52Z"
 }

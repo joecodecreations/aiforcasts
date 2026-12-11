@@ -1,17 +1,27 @@
 {
   "id": "s-fde640dfb22c",
   "slug": "openai-mcpfs-mcp-filesystem-tools",
-  "title": "OpenAI mcpfs: MCP Filesystem Tools",
+  "title": "OpenAI mcpfs: MCP filesystem tools",
   "date": "2026-12-05T13:06:08Z",
   "category": "open-source",
   "tags": [
     "openai",
+    "mcpfs",
     "mcp",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has published mcpfs on GitHub, a project that provides MCP filesystem tools. Developers can join the openai/mcpfs repository to build on the work.",
+  "key_points": [
+    "OpenAI released mcpfs as MCP filesystem tools on GitHub",
+    "The openai/mcpfs repository is open for outside contributions"
+  ],
+  "why_it_matters": "Builders get an OpenAI-backed MCP option for filesystem access in agent tooling.",
+  "outlook": {
+    "side": "good",
+    "score": 28,
+    "why": "OpenAI open-sources MCP filesystem tools for agent builders on GitHub",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/mcpfs",
@@ -34,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:56Z"
 }

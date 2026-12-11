@@ -3,11 +3,23 @@
   "slug": "the-gap-in-shared-understanding-of-llm-capability-is-widening",
   "title": "The gap in shared understanding of LLM capability is widening",
   "date": "2026-10-11T20:20:52Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "x",
+    "llm"
+  ],
+  "summary": "A post on X argues that shared understanding of LLM capability is pulling further apart. Napkin math in the post puts about 6B people, or roughly 75% of the population, as having barely encountered LLMs.",
+  "key_points": [
+    "An X post says public grasp of LLM capability is diverging further",
+    "About 6B people, ~75% of the population, have barely used LLMs"
+  ],
+  "why_it_matters": "Uneven public grasp of LLM ability shapes adoption, workplace use and policy debates.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Most people have barely used LLMs as public capability understanding diverges",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/karpathy/status/2109361546505966046",
@@ -26,6 +38,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:53Z"
 }

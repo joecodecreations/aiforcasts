@@ -1,16 +1,27 @@
 {
   "id": "s-44a6c9acd9ce",
   "slug": "portal-by-spotify-cut-my-claude-code-token-usage-by-90",
-  "title": "Portal by Spotify cut my Claude Code token usage by 90%",
+  "title": "Portal by Spotify cut Claude Code token usage by 90%",
   "date": "2026-09-04T23:38:50Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "spotify",
+    "portal",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Spotify Engineering reports that Portal reduced Claude Code token consumption by 90%. The author argues that much of a coding agent's work is I/O rather than reasoning.",
+  "key_points": [
+    "Portal cut Claude Code token use by 90%",
+    "Spotify Engineering frames agent work as largely I/O",
+    "The post focuses on coding-agent efficiency, not model smarts"
+  ],
+  "why_it_matters": "Lower token use can cut costs for teams that depend on coding agents.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Tooling that cuts token use makes coding agents cheaper to run",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
@@ -33,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:52Z"
 }

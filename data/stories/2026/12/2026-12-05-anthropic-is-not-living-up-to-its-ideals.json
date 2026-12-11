@@ -1,15 +1,26 @@
 {
   "id": "s-3cf354dfaac5",
   "slug": "anthropic-is-not-living-up-to-its-ideals",
-  "title": "Anthropic is not living up to its ideals",
+  "title": "LessWrong post argues Anthropic is not living up to its ideals",
   "date": "2026-12-05T20:43:01Z",
   "category": "safety",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "lesswrong",
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on LessWrong links to a Substack essay arguing that Anthropic is failing to live up to its stated ideals. The author contends that the company is not acting consistently with the worldview expressed by its leadership.",
+  "key_points": [
+    "A LessWrong post highlights a Substack essay criticizing Anthropic",
+    "The author argues Anthropic's actions conflict with the worldview expressed by its leaders"
+  ],
+  "why_it_matters": "Public scrutiny from the AI safety community puts ongoing pressure on labs like Anthropic to align corporate behavior with their stated principles.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Essay argues Anthropic's actions conflict with its stated safety ideals",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -32,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:34:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:07Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-bd4ec752fcc1",
   "slug": "i-don-t-like-llms",
-  "title": "I Don't Like LLMs",
+  "title": "Short post on martinfowler.com criticizes large language models",
   "date": "2026-09-17T13:57:07Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "llms"
+  ],
+  "summary": "A brief essay on martinfowler.com takes a critical stance toward large language models. The short post sets out objections to how these systems work and are used.",
+  "key_points": [
+    "Martinfowler.com hosts a short critical essay on LLMs",
+    "The author argues against large language models"
+  ],
+  "why_it_matters": "Developers and product teams hear a practitioner case for skepticism toward LLM adoption.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public critique can push builders toward more careful product choices",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://martinfowler.com/articles/2026-dont-like-llms.html",
@@ -26,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

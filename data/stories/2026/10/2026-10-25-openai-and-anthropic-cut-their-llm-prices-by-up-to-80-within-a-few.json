@@ -1,16 +1,26 @@
 {
   "id": "s-c45c68dc9fe2",
   "slug": "openai-and-anthropic-cut-their-llm-prices-by-up-to-80-within-a-few",
-  "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
+  "title": "OpenAI and Anthropic cut LLM prices by up to 80% in a few months",
   "date": "2026-10-25T21:11:31Z",
   "category": "companies",
   "tags": [
     "openai",
-    "anthropic"
+    "anthropic",
+    "max woolf"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI and Anthropic have reduced their large language model pricing by up to 80% over the span of a few months, according to Max Woolf's Blog. The post examines the underlying economics and true cost of generating a token.",
+  "key_points": [
+    "Both OpenAI and Anthropic lowered their LLM prices by as much as 80%",
+    "The price reductions occurred over a period of a few months"
+  ],
+  "why_it_matters": "Steep API price drops make it significantly cheaper for developers and businesses to build and scale applications on frontier models.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "Frontier LLM API prices fell by as much as eighty percent",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://minimaxir.com/2026/10/cheap-llms/",
@@ -33,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

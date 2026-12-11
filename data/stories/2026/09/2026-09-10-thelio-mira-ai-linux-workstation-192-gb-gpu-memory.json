@@ -4,10 +4,23 @@
   "title": "Thelio Mira AI Linux Workstation: 192 GB GPU Memory",
   "date": "2026-09-10T23:10:06Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "system76",
+    "thelio mira ai",
+    "linux"
+  ],
+  "summary": "System76 is offering the Thelio Mira AI, a Linux desktop workstation equipped with 192 GB of GPU memory. According to System76, the system is built for local AI development.",
+  "key_points": [
+    "System76 markets the Thelio Mira AI as a Linux desktop workstation for AI development",
+    "The machine includes 192 GB of GPU memory"
+  ],
+  "why_it_matters": "High-memory desktop workstations let developers train and run larger models locally without relying solely on cloud infrastructure.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Workstations with 192 GB of GPU memory expand local access to high-capacity AI computing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://system76.com/workstations/thelio-mira-ai",
@@ -30,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

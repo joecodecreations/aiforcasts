@@ -1,16 +1,26 @@
 {
   "id": "s-70ebf7f5c0ac",
   "slug": "chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector",
-  "title": "ChatGPT now knows what you do on other websites via ad collector",
+  "title": "OpenAI ad system can tie other-site browsing to ChatGPT accounts",
   "date": "2026-09-20T15:18:44Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "chatgpt",
-    "openai"
+    "openai",
+    "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Buchodi's Threat Intel, OpenAI runs an ad collector that places an account-linked cookie while people use ChatGPT. That cookie is limited to OpenAI's own domain, then later reported back to the company from regular websites users browse. Firms that purchase ads on ChatGPT take part in installing the mechanism, the report says.",
+  "key_points": [
+    "OpenAI ad collector sets an account-tied cookie during ChatGPT sessions",
+    "Cookie scoped to OpenAI domains is later sent from other sites visited",
+    "Advertisers buying ChatGPT ads participate in installing the collector"
+  ],
+  "why_it_matters": "Cross-site reporting of ChatGPT-linked cookies lets browsing on ordinary websites be tied to user accounts.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Account-linked cookies reported from other sites expand cross-site tracking",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/",
@@ -29,6 +39,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:45Z"
 }

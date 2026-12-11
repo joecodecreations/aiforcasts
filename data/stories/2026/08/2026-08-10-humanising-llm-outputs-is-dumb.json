@@ -1,15 +1,29 @@
 {
   "id": "s-c3789a1f16cd",
   "slug": "humanising-llm-outputs-is-dumb",
-  "title": "Humanising LLM Outputs Is Dumb",
+  "title": "Essay argues against humanizing LLM outputs",
   "date": "2026-08-10T13:35:40Z",
-  "category": "hacking",
+  "category": "society",
   "tags": [
-    "github"
+    "llm",
+    "github",
+    "hacker news",
+    "agents.md",
+    "asd-ste100"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A MindDump post argues that making LLM replies sound more human is a poor idea. It points to shifts on X, viral GitHub repos, and Hacker News, including ADHD-themed skills and Agents.md rules that demand ASD-STE100 Simplified Technical English.",
+  "key_points": [
+    "The author rejects efforts to make LLM outputs sound human",
+    "X, GitHub, and Hacker News are cited as culture signals",
+    "Agents.md and ADHD-style skills push ASD-STE100 technical English"
+  ],
+  "why_it_matters": "Output style norms shape how usable and trustworthy AI tools feel day to day.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Push for plain technical English may make AI outputs clearer to use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://kuber.studio/blog/Reflections/Humanising-LLM-Outputs-is-Actually-Dumb",
@@ -32,6 +46,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

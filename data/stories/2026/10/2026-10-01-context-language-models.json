@@ -1,13 +1,27 @@
 {
   "id": "s-83044bac058d",
   "slug": "context-language-models",
-  "title": "Context Language Models",
+  "title": "Context Language Models treat working memory as editable files",
   "date": "2026-10-01T14:51:33Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "context language models",
+    "clms",
+    "arxiv"
+  ],
+  "summary": "An arXiv paper introduces Context Language Models, or CLMs, which manage their own context by treating it as a file the model may update without restriction. The design is meant to help models keep what matters and extends to multi-agent systems where each agent's context exists as a separate file.",
+  "key_points": [
+    "CLMs natively manage context by treating it as a file",
+    "Models may make unrestricted updates to that context file",
+    "Multi-agent setups can keep coexisting contexts as separate files"
+  ],
+  "why_it_matters": "Editable context files could change how long-running agents and multi-agent systems retain working memory.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Research into file-based editable context offers a new mechanism for improving long-running and multi-agent memory",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2609.37725",
@@ -26,6 +40,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:24Z"
 }

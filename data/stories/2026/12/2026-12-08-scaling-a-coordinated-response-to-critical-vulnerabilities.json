@@ -1,16 +1,26 @@
 {
   "id": "s-32a73805d662",
   "slug": "scaling-a-coordinated-response-to-critical-vulnerabilities",
-  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "title": "OpenAI uses Codex to coordinate responses to critical vulnerabilities",
   "date": "2026-12-08T18:00:00Z",
   "category": "security",
   "tags": [
     "openai",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says it uses Codex to coordinate responses to critical software vulnerabilities. The approach helps assess risk across products and test defenses before patches are available.",
+  "key_points": [
+    "OpenAI applies Codex to coordinate vulnerability response",
+    "The system assesses risks across software products",
+    "Defenses can be tested before patches are ready"
+  ],
+  "why_it_matters": "Faster coordinated vulnerability handling can limit harm before patches ship.",
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "OpenAI uses Codex to coordinate vulnerability response and test defenses early",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -35,6 +45,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:22Z"
 }

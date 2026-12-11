@@ -1,13 +1,26 @@
 {
   "id": "s-4dcdb9557827",
   "slug": "openshell-a-safe-private-runtime-for-fleets-of-autonomous-ai-agents",
-  "title": "OpenShell – A safe, private runtime for fleets of autonomous AI agents",
+  "title": "OpenShell provides a private runtime for autonomous AI agent fleets",
   "date": "2026-10-22T17:44:06Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openshell",
+    "github"
+  ],
+  "summary": "According to its GitHub project page, OpenShell is a runtime for fleets of autonomous AI agents, built with safety and privacy in mind. The code is published at ai-openshell/openshell.",
+  "key_points": [
+    "OpenShell targets fleets of autonomous AI agents",
+    "GitHub project stresses safety and privacy",
+    "Repository is ai-openshell/openshell"
+  ],
+  "why_it_matters": "Teams running many autonomous agents need runtimes that keep those agents isolated and private.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open-source OpenShell runtime provides isolation, safety, and privacy for teams running autonomous AI agent fleets",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/NVIDIA/OpenShell",
@@ -30,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:52Z"
 }

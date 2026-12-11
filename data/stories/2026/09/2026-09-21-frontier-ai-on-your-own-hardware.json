@@ -3,11 +3,23 @@
   "slug": "frontier-ai-on-your-own-hardware",
   "title": "Frontier AI on Your Own Hardware",
   "date": "2026-09-21T18:53:01Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tim dettmers"
+  ],
+  "summary": "According to Tim Dettmers, a classroom poll found deep worry about post-graduation employment among students. Roughly 80 percent of the 150 people present raised their hands when asked who feared not finding work after finishing school, about 120 students in total. His essay Frontier AI on Your Own Hardware opens with that show of hands from the class.",
+  "key_points": [
+    "Tim Dettmers asked a class who feared lacking a job after graduating",
+    "About 80 percent of 150 attendees raised their hands in response",
+    "That response equaled roughly 120 students in a single gesture"
+  ],
+  "why_it_matters": "Tim Dettmers links frontier AI on personal hardware with widespread student fear of unemployment.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Classroom poll shows most students fear unemployment after graduating amid frontier AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://timdettmers.com/2026/09/21/dlab-open-source-week/",
@@ -26,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:39Z"
 }

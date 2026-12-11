@@ -4,10 +4,25 @@
   "title": "AI migrated legacy COBOL programs to Java, bugs included",
   "date": "2026-08-03T03:06:12Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cobol",
+    "java",
+    "locksmith loop",
+    "arxiv"
+  ],
+  "summary": "Researchers on arXiv introduced an agentic test-synthesis method called the Locksmith Loop to address software bugs when AI converts legacy COBOL programs into Java. Because migrating older code requires thorough testing and often lacks test data or corner-case coverage, the approach starts by setting up two runtime environments for the original COBOL source and the generated Java code.",
+  "key_points": [
+    "The arXiv paper introduces an agentic test-synthesis method named the Locksmith Loop",
+    "Migrating COBOL to Java often suffers from missing test data and hard-to-validate corner cases",
+    "The method prepares separate runtime environments for the original COBOL source and generated Java"
+  ],
+  "why_it_matters": "Better automated testing could help enterprises modernize legacy COBOL systems with fewer undetected bugs.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Automated test synthesis helps catch bugs when modernizing critical legacy software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2607.28271",
@@ -26,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

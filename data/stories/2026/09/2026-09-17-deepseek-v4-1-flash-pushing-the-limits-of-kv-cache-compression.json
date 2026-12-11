@@ -1,16 +1,25 @@
 {
   "id": "s-57dd0cc73353",
   "slug": "deepseek-v4-1-flash-pushing-the-limits-of-kv-cache-compression",
-  "title": "DeepSeek-v4.1 Flash: Pushing the Limits of KV Cache Compression",
+  "title": "DeepSeek-V4.1 Flash compresses KV cache to 890 bytes per token",
   "date": "2026-09-17T01:39:47Z",
   "category": "models",
   "tags": [
-    "deepseek-v4.1",
-    "deepseek"
+    "deepseek",
+    "deepseek-v4.1 flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An analysis on zartbot.github.io examines the DeepSeek-V4.1 Flash technical report, detailing how the model shrinks its KV cache to 890 bytes per token. The breakdown covers FP4 KV Cache and Engram alongside Single-Pass mHC, HSI, CSA2, and CED.",
+  "key_points": [
+    "DeepSeek-V4.1 Flash reduces its KV cache footprint to 890 bytes per token",
+    "The technical report breakdown on zartbot.github.io reviews Engram, FP4 KV Cache, CED, HSI, CSA2, and Single-Pass mHC"
+  ],
+  "why_it_matters": "Tighter KV cache compression can lower memory requirements for teams running DeepSeek-V4.1 Flash at scale.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Greater KV cache compression improves efficiency and lowers resource costs for running large AI models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://zartbot.github.io/blog/model_arch/dsv41flash_arch/en.html",
@@ -29,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

@@ -5,11 +5,22 @@
   "date": "2026-12-03T14:02:25Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral crash dynamics",
+    "crashtral"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI announced Mistral Crash Dynamics, a system also called Crashtral. According to Mistral AI, the model forecasts full-vehicle crash paths in seconds and reaches millimeter-scale accuracy.",
+  "key_points": [
+    "Mistral AI refers to Mistral Crash Dynamics by the shorter name Crashtral",
+    "The system predicts full-vehicle crash paths in seconds at millimeter-scale accuracy"
+  ],
+  "why_it_matters": "Fast, millimeter-scale crash trajectory predictions could help engineers evaluate vehicle safety more quickly.",
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "Mistral's model predicts full-vehicle crash trajectories in seconds at millimeter accuracy, accelerating automotive safety engineering",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/mistral-crash-dynamics/",
@@ -32,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:19Z"
 }

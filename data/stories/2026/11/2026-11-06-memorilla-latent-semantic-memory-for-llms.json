@@ -1,13 +1,26 @@
 {
   "id": "s-e086e2a5c605",
   "slug": "memorilla-latent-semantic-memory-for-llms",
-  "title": "Memorilla: Latent Semantic Memory for LLMs",
+  "title": "Memorilla introduces latent semantic memory for LLMs",
   "date": "2026-11-06T18:03:33Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "memorilla",
+    "arxiv"
+  ],
+  "summary": "A paper on arXiv introduces Memorilla, a latent semantic memory approach for large language models. Memory systems let frozen LLMs draw on past conversations, long documents, and prior agent actions beyond their weights by placing information into the context window, though selecting and combining relevant details for each query remains a challenge.",
+  "key_points": [
+    "An arXiv paper introduces Memorilla, a latent semantic memory method for large language models",
+    "Frozen LLMs rely on memory systems to place past conversations, documents, or agent actions into their context window",
+    "The paper addresses the challenge of gathering and combining relevant information for each query"
+  ],
+  "why_it_matters": "More effective memory systems allow frozen language models to use long-term context without retraining their weights.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "New arXiv research introduces latent semantic memory so frozen LLMs can better use long-term context",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2610.21375",
@@ -26,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:32Z"
 }

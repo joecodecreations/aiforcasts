@@ -4,10 +4,24 @@
   "title": "The AI sell-off compared to well-known stock market crashes",
   "date": "2026-11-07T02:20:06Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "s&p 500",
+    "nasdaq",
+    "company tracker"
+  ],
+  "summary": "Company Tracker published a daily comparison of the 2026 decline in semiconductor shares, the Nasdaq, and the S&P 500 against major historical market downturns. Updated after each trading close, the chart tracks the current drop alongside 1987, 2008, the Covid slump, and other market slides dating back to 1928.",
+  "key_points": [
+    "Company Tracker updates the drawdown chart after every market close",
+    "The tracker follows 2026 declines across chip stocks, the Nasdaq, and the S&P 500",
+    "Historical comparisons include 1987, 2008, Covid, and other slides since 1928"
+  ],
+  "why_it_matters": "Comparing the 2026 AI equity drawdown with past crashes gives investors historical context for measuring losses across chipmakers and major indexes.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "2026 declines in chip and AI stocks are severe enough to be tracked against major historical market crashes",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.kadoa.com/companies/insights/ai-selloff-perspective",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:32Z"
 }

@@ -4,10 +4,22 @@
   "title": "Fireworks AI security breach impacts Notion and their customers",
   "date": "2026-11-10T07:19:38Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "fireworks ai",
+    "notion"
+  ],
+  "summary": "Notion reported that a security breach at Fireworks AI has impacted Notion and its customers after the vendor incident.",
+  "key_points": [
+    "Fireworks AI had a security breach",
+    "Notion says the breach affects Notion and its customers"
+  ],
+  "why_it_matters": "Notion customers may need to assess exposure tied to the Fireworks AI breach.",
+  "outlook": {
+    "side": "bad",
+    "score": -52,
+    "why": "Fireworks AI breach reported to impact Notion and Notion customers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:59Z"
 }

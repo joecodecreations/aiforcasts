@@ -3,11 +3,22 @@
   "slug": "a-fictional-and-simplified-account-of-an-ai-enabled-attack",
   "title": "A fictional, and simplified, account of an AI-enabled attack",
   "date": "2026-12-03T08:18:38Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "airwars"
+  ],
+  "summary": "A report from ai-killchain.airwars.org presents a simplified, fictional walkthrough of an AI-enabled military attack. The publication examines how armed forces delegate life-and-death decisions to imperfect technologies.",
+  "key_points": [
+    "The report uses a fictional scenario to illustrate how an AI-enabled attack works",
+    "The analysis focuses on militaries delegating life-and-death choices to flawed systems"
+  ],
+  "why_it_matters": "Understanding how military organizations rely on imperfect automated systems informs policy debates over oversight and accountability in warfare.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "Report highlights the dangers of militaries delegating lethal targeting decisions to imperfect automated AI systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ai-killchain.airwars.org",
@@ -30,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:19Z"
 }

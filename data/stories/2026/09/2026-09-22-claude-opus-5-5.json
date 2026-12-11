@@ -5,13 +5,24 @@
   "date": "2026-09-22T16:27:30Z",
   "category": "models",
   "tags": [
-    "claude-opus-5.5",
-    "claude",
-    "claude-opus-5"
+    "anthropic",
+    "claude opus 5.5",
+    "opus 5",
+    "artificialanalysis.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has introduced Claude Opus 5.5, according to the company. Anthropic says the model achieves top results on knowledge work and agentic coding tasks while cutting operating expenses by 40% compared with Opus 5 across standard workloads. A separate evaluation of the model's pricing, intelligence, and performance was published by artificialanalysis.ai.",
+  "key_points": [
+    "Anthropic released Claude Opus 5.5 with top marks for knowledge work and agentic coding",
+    "Running Claude Opus 5.5 reduces costs by 40% relative to Opus 5 on standard workloads",
+    "The site artificialanalysis.ai published an assessment covering pricing, performance, and intelligence for Claude Opus 5.5"
+  ],
+  "why_it_matters": "Lower operating costs paired with stronger coding and knowledge work performance make advanced models more affordable for developers and organizations running everyday workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Stronger coding and knowledge work capabilities at a 40% lower cost expand practical access to AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/claude-opus-5-5",
@@ -40,6 +51,11 @@
   },
   "importance": 75,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:35Z"
 }

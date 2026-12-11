@@ -4,10 +4,23 @@
   "title": "Drawgent: Coding agent on a live Excalidraw canvas",
   "date": "2026-09-26T15:56:34Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "drawgent",
+    "excalidraw",
+    "tangled"
+  ],
+  "summary": "According to Tangled, Drawgent is a coding agent that operates on a live Excalidraw canvas. The drawgent repository is listed there under yanndegat.tngl.sh.",
+  "key_points": [
+    "Drawgent links a coding agent to a live Excalidraw canvas",
+    "The drawgent repo is published on Tangled by yanndegat.tngl.sh"
+  ],
+  "why_it_matters": "Live-canvas coding agents change how developers sketch designs and generate code together.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Drawgent pairs a coding agent with a live Excalidraw canvas, helping developers sketch designs and generate code together",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tangled.org/yanndegat.tngl.sh/drawgent",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:56Z"
 }

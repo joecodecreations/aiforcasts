@@ -1,16 +1,26 @@
 {
   "id": "s-84c8424078f1",
   "slug": "apple-reveals-shocking-evidence-from-ex-employee-s-macbook-in-openai",
-  "title": "Apple reveals 'shocking evidence' from ex-employee's MacBook in OpenAI suit",
+  "title": "Apple files new evidence from former employee's MacBook in OpenAI lawsuit",
   "date": "2026-09-01T20:19:11Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "apple",
-    "openai"
+    "openai",
+    "macbook"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple has submitted a new court filing in its ongoing lawsuit against OpenAI, according to 9to5Mac. The report says the filing cites evidence recovered from a former employee's MacBook as Apple continues to seek expedited discovery in the case.",
+  "key_points": [
+    "Apple submitted a new filing in its ongoing legal dispute with OpenAI",
+    "The filing cites evidence from a former employee's MacBook while requesting expedited discovery"
+  ],
+  "why_it_matters": "Disputes over talent and proprietary information between major technology companies can shape hiring practices and competitive boundaries in AI.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Allegations involving proprietary data on a former employee's device highlight legal and trade-secret risks in AI competition.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://9to5mac.com/2026/08/31/apple-openai-forensic-macbook-evidence/",
@@ -33,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:03Z"
 }

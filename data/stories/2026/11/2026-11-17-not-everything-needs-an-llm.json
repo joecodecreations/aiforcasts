@@ -1,13 +1,24 @@
 {
   "id": "s-b8930a9a56df",
   "slug": "not-everything-needs-an-llm",
-  "title": "Not Everything Needs an LLM",
+  "title": "Not everything needs an LLM",
   "date": "2026-11-17T18:16:18Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "posthog"
+  ],
+  "summary": "An article from newsletter.posthog.com argues that not every problem requires a large language model. According to the post, the team explains how it uses decision models instead.",
+  "key_points": [
+    "The newsletter.posthog.com post argues that not every task requires an LLM",
+    "The article outlines how the team applies decision models in its work"
+  ],
+  "why_it_matters": "Choosing simpler decision models over LLMs can help engineering teams match the right tool to each product requirement.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Using simpler decision models instead of LLMs helps engineering teams avoid unnecessary compute and complexity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://newsletter.posthog.com/p/decision-models",
@@ -30,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:19Z"
 }

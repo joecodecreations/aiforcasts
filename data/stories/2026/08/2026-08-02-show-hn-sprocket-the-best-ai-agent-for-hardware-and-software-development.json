@@ -1,15 +1,25 @@
 {
   "id": "s-8d049ff58243",
   "slug": "show-hn-sprocket-the-best-ai-agent-for-hardware-and-software-development",
-  "title": "Show HN: Sprocket – The Best AI Agent for Hardware and Software Development",
+  "title": "Sprocket launches on GitHub as an AI agent for hardware and software development",
   "date": "2026-08-02T16:26:19Z",
   "category": "products",
   "tags": [
+    "sprocket",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Sprocket, an AI agent aimed at both hardware and software development, has been shared on GitHub under the repository spikonado/sprocket, according to the project page. Developers can contribute to the project through GitHub.",
+  "key_points": [
+    "Sprocket is positioned as an AI agent for hardware and software development",
+    "The project is hosted on GitHub under the spikonado/sprocket repository"
+  ],
+  "why_it_matters": "Openly hosted agents targeting both hardware and software could broaden AI tooling for engineering teams.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "New open developer agents can improve productivity in hardware and software engineering.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sprocket-demo.spikonado.com",
@@ -32,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

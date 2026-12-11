@@ -3,14 +3,24 @@
   "slug": "claude-code-sends-your-email-address-to-websites",
   "title": "Claude Code sends your email address to websites",
   "date": "2026-11-05T22:17:15Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub bug report states that Claude Code exposed a user's email address to third-party websites without permission. According to the report, the tool placed the email inside the User-Agent request header during web searches, leading the user to receive dozens of scam emails daily.",
+  "key_points": [
+    "A GitHub bug report says Claude Code sent a user's email in the User-Agent header",
+    "The exposure happened while the tool ran web searches without user permission",
+    "The reporter says they now receive dozens of scam emails each day"
+  ],
+  "why_it_matters": "Developers using coding agents that browse the web risk leaking personal contact information if request headers include account details.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "A Claude Code bug leaked a user's email in request headers during web searches, causing daily scam emails",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/107757",
@@ -33,6 +43,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:46Z"
 }

@@ -4,10 +4,22 @@
   "title": "LibreOffice breaks download records after declaring it has no AI features",
   "date": "2026-09-08T14:05:57Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "libreoffice",
+    "libreoffice 26.8"
+  ],
+  "summary": "LibreOffice 26.8 surpassed 1 million downloads to become the office suite's most popular release, according to Manual do Usuário. The surge followed a statement from the foundation behind LibreOffice confirming the software does not include generative AI features.",
+  "key_points": [
+    "LibreOffice 26.8 reached more than 1 million downloads, setting a record for the app",
+    "The foundation behind LibreOffice stated the software ships without generative AI features"
+  ],
+  "why_it_matters": "Strong demand for an AI-free office suite shows that a sizable share of users actively prefer software without built-in generative tools.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Healthy demand for AI-free software preserves user choice across everyday productivity tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://manualdousuario.net/en/libreoffice-download-record-no-ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:27Z"
 }

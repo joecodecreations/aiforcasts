@@ -1,15 +1,25 @@
 {
   "id": "s-305f03a4aa6a",
   "slug": "chatgpt-images-2-5",
-  "title": "ChatGPT Images 2.5",
+  "title": "OpenAI releases ChatGPT Images 2.5",
   "date": "2026-09-08T18:37:51Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "openai",
+    "chatgpt images 2.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI launched ChatGPT Images 2.5 to turn concepts, sketches, and reference photos into customized pictures. The company says the update yields more polished results that more closely match what users have in mind.",
+  "key_points": [
+    "OpenAI shipped ChatGPT Images 2.5",
+    "Update builds images from ideas, sketches, and reference photos"
+  ],
+  "why_it_matters": "ChatGPT users get a clearer path from rough visual inputs to finished images.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Product update improves personalized image generation in ChatGPT",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
@@ -32,6 +42,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

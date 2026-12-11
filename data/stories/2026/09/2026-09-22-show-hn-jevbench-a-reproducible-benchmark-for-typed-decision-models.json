@@ -1,15 +1,25 @@
 {
   "id": "s-c609037466df",
   "slug": "show-hn-jevbench-a-reproducible-benchmark-for-typed-decision-models",
-  "title": "Show HN: JevBench, a reproducible benchmark for typed decision models",
+  "title": "JevBench offers a reproducible benchmark for typed decision models",
   "date": "2026-09-22T13:01:03Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "open-weights"
+    "jevbench",
+    "benchmark heaven"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Benchmark Heaven introduced JevBench, a reproducible evaluation suite for typed decision models. The benchmark evaluates open-weights decision models across accuracy, calibration, latency, and cost, ranking them using a metric called the JevBench Capability Score.",
+  "key_points": [
+    "JevBench measures typed decision models on accuracy, calibration, latency, and cost",
+    "The reproducible benchmark ranks open-weights models using the JevBench Capability Score"
+  ],
+  "why_it_matters": "Standardized, reproducible benchmarks help developers compare open-weights decision models on both quality and efficiency.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Reproducible open-weights benchmarks improve transparency and help builders evaluate reliability and cost.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://benchmarkheaven.com/jev-models",
@@ -32,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:35Z"
 }

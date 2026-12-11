@@ -1,13 +1,25 @@
 {
   "id": "s-4d5a1b14f287",
   "slug": "what-mathematicians-should-know-about-the-lean-theorem-prover",
-  "title": "What mathematicians should know about the Lean Theorem Prover: reliability & AI",
+  "title": "Thomas Hales examines Lean Theorem Prover reliability and AI for mathematicians",
   "date": "2026-10-09T17:42:12Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "thomas hales",
+    "lean theorem prover"
+  ],
+  "summary": "Mathematician Thomas Hales wrote a guest post on the blog What's new examining what mathematicians should understand about the Lean Theorem Prover, focusing on reliability and AI. The post notes that it was originally drafted in another format and converted with AI.",
+  "key_points": [
+    "Thomas Hales authored the guest post for the blog What's new",
+    "The piece addresses reliability and AI in the context of the Lean Theorem Prover"
+  ],
+  "why_it_matters": "Evaluating the reliability of formal verification tools like Lean helps mathematicians decide how to trust AI-assisted proofs.",
+  "outlook": {
+    "side": "good",
+    "score": 36,
+    "why": "Mathematician examines Lean prover reliability for AI-assisted formal proofs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/",
@@ -26,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:51Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-5431bd7fa76b",
   "slug": "samsung-running-a-tensorflow-lite-model-on-960x540-image-to-track-you",
-  "title": "Samsung running a TensorFlow lite model on 960x540 image to track you",
+  "title": "Samsung reportedly runs local TensorFlow Lite model to identify games",
   "date": "2026-10-25T10:42:01Z",
-  "category": "models",
+  "category": "security",
   "tags": [
-    "samsung"
+    "samsung",
+    "tensorflow lite",
+    "alexnet"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, Samsung is running a TensorFlow Lite model locally to determine which video game a user is playing. The system processes 960x540 images using INT8 quantization every few seconds. The file is named alex.tflite and appears to be based on the AlexNet architecture.",
+  "key_points": [
+    "A TensorFlow Lite model named alex.tflite runs every few seconds to detect active games",
+    "The model analyzes 960x540 images using INT8 quantization and is based on AlexNet"
+  ],
+  "why_it_matters": "Continuous on-device screen analysis raises privacy questions for consumers about how hardware makers monitor user activity.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Continuous on-device screen analysis every few seconds by a hardware maker raises consumer privacy and monitoring concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/mike64_t/status/2114150399406202896",
@@ -32,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

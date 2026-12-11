@@ -5,11 +5,24 @@
   "date": "2026-10-31T22:46:12Z",
   "category": "open-source",
   "tags": [
-    "qwen3.8"
+    "memdoor",
+    "qwen3.8-27b",
+    "fable-5",
+    "livecodebench"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Memdoor is an open coding agent that runs a team of 5 Qwen3.8-27B models and, according to its GitHub project, beats Fable 5 on LiveCodeBench Hard. The guregodevo/memdoor repo presents the setup as strong coding performance at the expense level of small models.",
+  "key_points": [
+    "Memdoor runs 5 Qwen3.8-27B models as an open coding agent",
+    "It beats Fable 5 on LiveCodeBench Hard per the project",
+    "The code is published at guregodevo/memdoor on GitHub"
+  ],
+  "why_it_matters": "Builders can pursue hard coding benchmarks with coordinated small open-weight models rather than one large system.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Open coding agent of small Qwen models beats a hard coding benchmark on GitHub",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
@@ -32,6 +45,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

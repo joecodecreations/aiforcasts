@@ -3,13 +3,25 @@
   "slug": "claude-reveals-ecdsa-curve-origins",
   "title": "Claude reveals ECDSA curve origins",
   "date": "2026-10-16T18:55:59Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude"
+    "claude",
+    "ecdsa",
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reports that Claude has explained where a widely used ECDSA curve came from. The account addresses a decades-old question about one of cryptography’s most common standards.",
+  "key_points": [
+    "Claude explained the origins of an ECDSA curve",
+    "The question had stood for decades",
+    "Anthropic published the account of the finding"
+  ],
+  "why_it_matters": "Cryptographers and security engineers gain clarity on how a core ECDSA standard was chosen.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Claude clarified the decades-old origins of a widely used ECDSA cryptographic standard",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
@@ -32,6 +44,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:30Z"
 }

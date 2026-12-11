@@ -1,13 +1,26 @@
 {
   "id": "s-5d8b67a67971",
   "slug": "asked-coding-agents-to-record-the-problems-while-working-they-recorded",
-  "title": "Asked coding agents to record the problems while working, they recorded nothing",
+  "title": "Coding agents asked to log problems recorded nothing",
   "date": "2026-12-08T07:52:09Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "deepsense.ai",
+    "rag"
+  ],
+  "summary": "A deepsense.ai article describes asking coding agents to note problems while they worked, after which they recorded nothing. It contrasts AI testing with ordinary software testing and covers golden sets, RAG, agent evaluation, and monitoring for production AI reliability.",
+  "key_points": [
+    "Coding agents told to log issues while working captured no records",
+    "The piece contrasts AI testing with conventional software testing",
+    "Golden sets, RAG, agent evaluation, and monitoring are framed as reliability tools"
+  ],
+  "why_it_matters": "Teams shipping coding agents need evaluation and monitoring that catch silent failures.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Coding agents failed to log issues as instructed, exposing silent reliability failures",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
@@ -30,6 +43,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

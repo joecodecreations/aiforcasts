@@ -1,13 +1,26 @@
 {
   "id": "s-bcd077b20f26",
   "slug": "make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the",
-  "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+  "title": "Make Me a Million-Bench: AIs build companies in the real world",
   "date": "2026-12-05T01:02:50Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mmm-bench",
+    "andon-labs"
+  ],
+  "summary": "Andon Labs introduced MMM-Bench, where AI systems invent business ideas and compete to earn the highest profit in the real world.",
+  "key_points": [
+    "MMM-Bench is a new real-world profit contest for AI systems",
+    "Systems must invent their own business ideas and compete on earnings",
+    "The benchmark comes from andonlabs.com"
+  ],
+  "why_it_matters": "It tests whether AI agents can create and run profitable businesses outside synthetic tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Benchmark has AI systems invent and run real-world businesses for profit",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://andonlabs.com/evals/mmm-bench",
@@ -30,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:56Z"
 }

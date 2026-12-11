@@ -1,16 +1,28 @@
 {
   "id": "s-d8eb5a4b641e",
   "slug": "we-ran-ai-agent-swarms-in-minecraft-and-mindustry",
-  "title": "We ran AI agent swarms in Minecraft and Mindustry",
+  "title": "YC Labs runs Claude and GPT agent swarms in Minecraft and Mindustry",
   "date": "2026-10-29T21:40:28Z",
   "category": "products",
   "tags": [
+    "yc labs",
     "claude",
-    "gpt"
+    "gpt",
+    "minecraft",
+    "mindustry"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "YC Labs published a post stating it operated groups of AI agents powered by Claude and GPT inside Minecraft and Mindustry. According to YC Labs, the experiment involved running agent swarms across both environments.",
+  "key_points": [
+    "The experiment used both Claude and GPT models to power the agent groups",
+    "YC Labs ran the multi-agent tests in two environments, Minecraft and Mindustry"
+  ],
+  "why_it_matters": "Testing multiple Claude and GPT agents together in interactive environments helps developers evaluate how multi-agent systems behave in complex settings.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Testing multi-agent swarms in interactive games helps developers evaluate complex agent behavior",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://labs.ycombinator.com/projects/games/index.html",
@@ -33,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:03Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-6a90b4648e94",
   "slug": "chatgpt-keeps-telling-people-404-media-can-solve-their-tech-support",
-  "title": "ChatGPT Keeps Telling People 404 Media Can Solve Their Tech Support Problems",
+  "title": "ChatGPT keeps sending people to 404 Media for tech support",
   "date": "2026-10-26T17:32:16Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "404 media"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to 404 Media, ChatGPT has been pointing users to the outlet when they ask for tech support help. The site says it is flooded with AI-written emails seeking assistance, which it links to weak customer service from large technology firms.",
+  "key_points": [
+    "404 Media says ChatGPT steers users to it for tech support",
+    "The outlet reports a surge of AI-written help emails",
+    "It ties the load to limited customer service from big tech"
+  ],
+  "why_it_matters": "Chatbot referrals can shift real support work onto third parties that never agreed to handle it.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Chatbot referrals dump unsupported help requests onto an unrelated outlet",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.404media.co/chatgpt-keeps-telling-people-404-media-can-solve-their-tech-support-problems/",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

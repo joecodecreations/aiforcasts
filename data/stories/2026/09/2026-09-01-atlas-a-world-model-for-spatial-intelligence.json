@@ -1,13 +1,25 @@
 {
   "id": "s-4fb7266c2045",
   "slug": "atlas-a-world-model-for-spatial-intelligence",
-  "title": "Atlas: A World Model for Spatial Intelligence",
+  "title": "Atlas: A world model for spatial intelligence",
   "date": "2026-09-01T17:36:02Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "atlas",
+    "worldlabs.ai"
+  ],
+  "summary": "Worldlabs.ai introduced Atlas, an omni world model built for spatial intelligence, according to the company. The launch presents Atlas as a new option for spatial AI work.",
+  "key_points": [
+    "Worldlabs.ai launched Atlas",
+    "Positioned as an omni world model for spatial intelligence"
+  ],
+  "why_it_matters": "Builders working on spatial AI gain a new world-model option from Worldlabs.ai.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New spatial world model expands tools for understanding physical space",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.worldlabs.ai/blog/atlas",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:39Z"
 }

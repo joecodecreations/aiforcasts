@@ -1,17 +1,28 @@
 {
   "id": "s-bfe9406dcdbd",
   "slug": "claude-code-and-codex-reverse-engineered-my-1994-jeep-s-ecu-over-a-3",
-  "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino",
+  "title": "Claude Code and Codex reverse engineer a 1994 Jeep ECU over a $3 Arduino",
   "date": "2026-11-12T05:29:24Z",
   "category": "products",
   "tags": [
-    "claude",
     "claude-code",
-    "codex"
+    "codex",
+    "arduino",
+    "jeep"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A YouTube video shows Claude Code and Codex reverse engineering the engine computer on a 1994 Jeep Cherokee. The SUV has no OBD2 port and no working scan tool, so the owner wired a $3 Arduino to the ECU and let the coding agents map the interface.",
+  "key_points": [
+    "A 1994 Jeep Cherokee lacked a usable OBD2 scan path",
+    "A $3 Arduino was wired to the engine computer",
+    "Claude Code and Codex performed the reverse engineering"
+  ],
+  "why_it_matters": "Coding agents can help owners talk to legacy vehicle electronics that commercial scan tools do not support.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Coding agents help owners reverse engineer and diagnose legacy vehicles without commercial tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
@@ -34,6 +45,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:42Z"
 }

@@ -5,12 +5,24 @@
   "date": "2026-12-08T20:05:39Z",
   "category": "hardware",
   "tags": [
-    "china",
-    "nvidia"
+    "doj",
+    "nvidia",
+    "megaspeed",
+    "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The DoJ has charged 3 people with conspiring to illegally route computer servers containing Nvidia technology to China, according to The Guardian. Among the accusations, a Chinese CEO is alleged to have diverted AI chips to China for Megaspeed.",
+  "key_points": [
+    "DoJ charged 3 individuals with conspiring to illegally divert servers to China",
+    "The targeted computer servers used Nvidia technology",
+    "A Chinese CEO is accused of diverting AI chips for Megaspeed"
+  ],
+  "why_it_matters": "Criminal charges over diverted Nvidia servers underscore ongoing enforcement efforts targeting the illicit flow of AI hardware to China.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "DoJ charges allege illegal diversion of Nvidia AI chips and servers to China",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
@@ -35,6 +47,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:24Z"
 }

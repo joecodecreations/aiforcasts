@@ -5,11 +5,23 @@
   "date": "2026-09-04T18:42:56Z",
   "category": "math",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "lean 4",
+    "fermat's last theorem"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published work on formalizing Fermat's Last Theorem. A related GitHub project presents the theorem formalized in Lean 4.",
+  "key_points": [
+    "Anthropic released work formalizing Fermat's Last Theorem",
+    "GitHub hosts a Lean 4 version of the theorem",
+    "The effort sits at the overlap of AI research and formal math"
+  ],
+  "why_it_matters": "Formal proofs test whether AI can support rigorous mathematical verification.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Formalizing major theorems advances reliable AI-aided mathematics",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
@@ -38,6 +50,11 @@
   },
   "importance": 70,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:52Z"
 }

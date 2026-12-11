@@ -5,12 +5,24 @@
   "date": "2026-11-13T10:18:13Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude",
-    "claude-code"
+    "claude code",
+    "claude.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic's status page says error rates are elevated for claude.ai, Claude Code, and platform.claude.com.",
+  "key_points": [
+    "claude.ai is seeing elevated errors",
+    "Claude Code and platform.claude.com are also affected",
+    "Anthropic posted the issue on its status page"
+  ],
+  "why_it_matters": "Higher error rates disrupt people and tools that depend on Claude's web app, coding product, and platform.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Elevated error rates disrupt users and tools across Claude web, coding, and platform services",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/nn11wk485zfn",
@@ -29,6 +41,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:43Z"
 }

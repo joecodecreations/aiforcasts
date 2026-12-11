@@ -1,13 +1,23 @@
 {
   "id": "s-950ac38f23f2",
   "slug": "understanding-positional-embeddings-in-modern-llms",
-  "title": "Understanding Positional Embeddings in Modern LLMs",
+  "title": "Understanding positional embeddings in modern LLMs",
   "date": "2026-11-15T12:14:06Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "sebastian raschka"
+  ],
+  "summary": "An article published on magazine.sebastianraschka.com examines positional embeddings in modern large language models, explaining the techniques these systems use to represent the positions of tokens.",
+  "key_points": [
+    "The magazine.sebastianraschka.com article explains how modern LLMs encode token positions using positional embeddings"
+  ],
+  "why_it_matters": "Clear explanations of positional embedding methods help engineers and researchers understand how modern language models process sequence order.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Technical article explains positional embeddings used in modern language models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
@@ -30,6 +40,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:23Z"
 }

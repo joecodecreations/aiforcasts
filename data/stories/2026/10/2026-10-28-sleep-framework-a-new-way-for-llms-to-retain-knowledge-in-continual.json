@@ -4,10 +4,22 @@
   "title": "Sleep framework: A new way for LLMs to retain knowledge in continual learning",
   "date": "2026-10-28T12:24:25Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "google research",
+    "sleep framework"
+  ],
+  "summary": "Google Research introduced the Sleep framework, a method designed to help large language models keep previously learned knowledge during continual learning.",
+  "key_points": [
+    "Google Research introduced the Sleep framework for large language models",
+    "The approach targets knowledge retention during continual learning"
+  ],
+  "why_it_matters": "Better knowledge retention in continual learning could let language models absorb new information without losing existing capabilities.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Research improving continual learning helps language models retain knowledge while absorbing new information",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
@@ -26,6 +38,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

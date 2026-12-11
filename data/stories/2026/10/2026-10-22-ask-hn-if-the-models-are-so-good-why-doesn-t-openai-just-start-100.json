@@ -1,16 +1,26 @@
 {
   "id": "s-ce7fed74f496",
   "slug": "ask-hn-if-the-models-are-so-good-why-doesn-t-openai-just-start-100",
-  "title": "Ask HN: If the models are so good, why doesn't OpenAI just start 100 companies?",
+  "title": "Hacker News thread questions OpenAI focus on selling model access",
   "date": "2026-10-22T21:03:55Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Hacker News discussion asks whether OpenAI or Anthropic should keep selling model access as their main business, or instead form companies that use their own models to ship products. The poster argues that building such businesses could earn more as offerings become commodities and prices fall.",
+  "key_points": [
+    "Hacker News poster questions selling tokens as the main lab strategy",
+    "Suggests OpenAI or Anthropic could profit more by running model-powered firms",
+    "Cites commodification and declining prices as pressure on API sales"
+  ],
+  "why_it_matters": "How labs monetize models shapes who captures value as AI capabilities spread into products.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Discussion notes AI model commodification and declining API prices as capabilities spread into products",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=50200997",
@@ -29,6 +39,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:52Z"
 }

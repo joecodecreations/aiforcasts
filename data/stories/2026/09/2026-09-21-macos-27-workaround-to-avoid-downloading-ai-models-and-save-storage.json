@@ -1,13 +1,25 @@
 {
   "id": "s-c0ce65334154",
   "slug": "macos-27-workaround-to-avoid-downloading-ai-models-and-save-storage",
-  "title": "macOS 27: Workaround to avoid downloading AI models and save storage",
+  "title": "Workaround lets macOS 27 users skip AI model downloads to save storage",
   "date": "2026-09-21T14:10:49Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "macos 27",
+    "reddit"
+  ],
+  "summary": "A post on Reddit outlines a workaround for macOS 27 that lets users avoid downloading built-in AI models. Skipping those downloads helps free up local storage space on the device.",
+  "key_points": [
+    "A Reddit post shares a method to prevent macOS 27 from downloading AI models",
+    "The workaround is aimed at saving local disk storage"
+  ],
+  "why_it_matters": "On-device AI models can consume significant disk space, leading some operating system users to look for ways to opt out.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Giving users control over local AI model downloads helps manage device storage.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/",
@@ -26,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:32Z"
 }

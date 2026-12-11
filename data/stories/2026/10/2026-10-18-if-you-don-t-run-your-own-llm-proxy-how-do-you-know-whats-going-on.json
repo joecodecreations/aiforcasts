@@ -1,13 +1,24 @@
 {
   "id": "s-d2e2b582e272",
   "slug": "if-you-don-t-run-your-own-llm-proxy-how-do-you-know-whats-going-on",
-  "title": "If you don't run your own LLM proxy, how do you know whats going on?",
+  "title": "Why running your own LLM proxy reveals what is happening",
   "date": "2026-10-18T21:09:12Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "llm proxy"
+  ],
+  "summary": "A jrdsgl.com essay argues that without a self-run LLM proxy, users lack visibility into what their model traffic is doing. The author ties that gap to everyday coding work and to large SaaS products that depend on model calls.",
+  "key_points": [
+    "jrdsgl.com urges running a personal LLM proxy for visibility",
+    "Argument covers coding workflows and large SaaS model traffic"
+  ],
+  "why_it_matters": "Teams that route model calls through their own proxy can inspect and control request behavior directly.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Self-hosted LLM proxies give teams direct visibility and control over model traffic",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jrdsgl.com/if-you-dont-run-your-own-llm-proxy-how-the-fuck-do-you-even-know-whats-going-on/",
@@ -26,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:14Z"
 }

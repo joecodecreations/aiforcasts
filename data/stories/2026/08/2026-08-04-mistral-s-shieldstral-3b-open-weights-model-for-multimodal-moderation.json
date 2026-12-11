@@ -5,12 +5,22 @@
   "date": "2026-08-04T16:36:05Z",
   "category": "open-source",
   "tags": [
-    "mistral",
-    "open-weights"
+    "mistral ai",
+    "shieldstral"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI introduced Shieldstral, a 3B open-weights multimodal safety classifier for content moderation. The company says it outperforms models up to 7x its size.",
+  "key_points": [
+    "Mistral AI released Shieldstral as a 3B open-weights model",
+    "It is a multimodal safety classifier for moderation",
+    "Mistral says it beats models up to 7x larger"
+  ],
+  "why_it_matters": "Product teams get a compact open-weights option for multimodal safety filtering and moderation.",
+  "outlook": {
+    "side": "good",
+    "score": 28,
+    "why": "Open-weights multimodal moderation that punches above its size aids safer deployments.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/shieldstral/",
@@ -33,6 +43,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

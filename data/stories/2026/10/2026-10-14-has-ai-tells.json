@@ -1,13 +1,25 @@
 {
   "id": "s-be4141aad3c2",
   "slug": "has-ai-tells",
-  "title": "Has AI tells",
+  "title": "The Consensus introduces a detector for AI writing tells",
   "date": "2026-10-14T16:52:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "has ai tells",
+    "the consensus"
+  ],
+  "summary": "The Consensus has shared a small tool designed to spot signs of AI-generated text, called Has AI tells. According to the publisher, the detector is meant to encourage stronger writing.",
+  "key_points": [
+    "The Consensus released a lightweight detector for AI writing patterns",
+    "The tool is intended to help promote better writing"
+  ],
+  "why_it_matters": "Lightweight detection tools reflect ongoing efforts by publishers and editors to identify AI-generated phrasing and maintain writing quality.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Publisher ships detector for AI writing tells to support stronger human prose",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://theconsensus.dev/blog/2026/10/14/has-ai-tells.html?focus=1",
@@ -26,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:06Z"
 }

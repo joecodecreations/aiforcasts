@@ -4,10 +4,21 @@
   "title": "AI is destroying the trust between writers and readers",
   "date": "2026-11-13T11:13:46Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "the atlantic"
+  ],
+  "summary": "According to The Atlantic, artificial intelligence is weakening the confidence that once connected authors with their audiences. The article examines how machine-written text can blur who produced a piece and leave readers unsure what they can rely on.",
+  "key_points": [
+    "The Atlantic says AI is eroding confidence linking writers and readers",
+    "Machine-written text can blur authorship and unsettle audiences"
+  ],
+  "why_it_matters": "Writers and readers face rising doubt about authenticity when machines can produce text that looks human-made.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Machine-written text blurs authorship and erodes trust between writers and readers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
@@ -26,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:43Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-c04126a69788",
   "slug": "perplexity-computer-runs-on-nvidia-accelerated-computing-speeding",
-  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+  "title": "Perplexity Computer uses NVIDIA accelerated computing to boost staff productivity",
   "date": "2026-12-08T16:12:03Z",
   "category": "hardware",
   "tags": [
+    "nvidia",
     "perplexity",
-    "nvidia"
+    "perplexity computer",
+    "nemotron"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to NVIDIA, Perplexity Computer runs on its accelerated computing platform alongside Nemotron open models. The setup supports Perplexity agents across both desktop and cloud environments, allowing NVIDIA staff to work faster while maintaining controlled access for those agents.",
+  "key_points": [
+    "Perplexity agents operate across desktop and cloud systems using Nemotron open models and NVIDIA hardware",
+    "NVIDIA employees use Perplexity Computer to complete tasks faster with controlled agent access"
+  ],
+  "why_it_matters": "Deploying AI agents internally on dedicated hardware and open models shows how enterprises can speed up employee workflows without giving up access controls.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Open models on dedicated hardware boost employee productivity while preserving access controls",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
@@ -31,6 +42,11 @@
   },
   "importance": 28,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:46Z"
 }

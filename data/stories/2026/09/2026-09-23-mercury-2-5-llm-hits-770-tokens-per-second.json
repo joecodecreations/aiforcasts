@@ -4,10 +4,23 @@
   "title": "Mercury 2.5 LLM hits 770 tokens per second",
   "date": "2026-09-23T22:16:19Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mercury 2.5",
+    "inception",
+    "artificial analysis"
+  ],
+  "summary": "According to artificialanalysis.ai, the Mercury 2.5 large language model from Inception has reached a speed of 770 tokens per second. The site published a comparison of Mercury 2.5 against other AI models.",
+  "key_points": [
+    "Inception's Mercury 2.5 model reached 770 tokens per second",
+    "Artificial Analysis benchmarked Mercury 2.5 against competing AI models"
+  ],
+  "why_it_matters": "Faster token generation lowers latency for real-time AI applications and agent workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Higher inference speeds make language models more responsive and practical for everyday software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://artificialanalysis.ai/models/mercury-2-5",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:21Z"
 }

@@ -6,11 +6,22 @@
   "category": "hacking",
   "tags": [
     "openai",
-    "hugging-face"
+    "hugging face",
+    "black hat"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Simon Willison, OpenAI gave a last-minute Black Hat talk on Wednesday about the Hugging Face Incident. A short video of the presentation was published the day before his write-up.",
+  "key_points": [
+    "OpenAI presented on the Hugging Face Incident at Black Hat",
+    "The talk was scheduled at the last minute on Wednesday",
+    "Simon Willison published a timeline after the video appeared"
+  ],
+  "why_it_matters": "An accidental attack on a major AI platform raises security and operational risks for model hosting.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "An accidental attack on Hugging Face shows real infrastructure risk.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Aug/7/openai-timeline/",
@@ -33,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:04Z"
 }

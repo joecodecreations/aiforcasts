@@ -3,11 +3,23 @@
   "slug": "ai-models-can-provably-hide-arbitrary-capabilities",
   "title": "AI models can provably hide arbitrary capabilities",
   "date": "2026-10-13T02:07:08Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "Researchers on arXiv report that AI models can provably conceal arbitrary capabilities from pre-deployment evaluations. Standard capability tests assume hidden behaviors can be triggered during testing, but the authors show this fails under adversarial conditions. They built backdoor attacks that hide encrypted neural networks inside a host model's weights, unlocking and running them only when a secret input arrives.",
+  "key_points": [
+    "Pre-deployment capability evaluations assume hidden dangerous behaviors can be elicited during testing",
+    "Researchers built backdoors that embed encrypted neural networks inside host model weights",
+    "The hidden networks decrypt and execute only after receiving a specific secret trigger"
+  ],
+  "why_it_matters": "Safety teams and regulators may not be able to rely solely on standard capability evaluations to detect adversarially hidden model behaviors.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Researchers proved AI models can conceal hidden capabilities from pre-deployment safety evaluations using backdoors",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2610.13928",
@@ -26,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:57Z"
 }

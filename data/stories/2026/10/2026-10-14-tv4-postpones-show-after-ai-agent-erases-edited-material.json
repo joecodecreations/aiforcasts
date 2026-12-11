@@ -3,11 +3,24 @@
   "slug": "tv4-postpones-show-after-ai-agent-erases-edited-material",
   "title": "TV4 postpones show after AI agent erases edited material",
   "date": "2026-10-14T10:28:26Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tv4",
+    "the challenge",
+    "sweden herald"
+  ],
+  "summary": "TV4 has delayed the new season of its reality series The Challenge because of a technical failure, Sweden Herald reports. Coverage attributes the setback to an AI agent that erased edited material.",
+  "key_points": [
+    "TV4 postponed the new season of The Challenge",
+    "Sweden Herald links the delay to an AI agent erasing edited material"
+  ],
+  "why_it_matters": "Media teams using AI agents can lose finished edits when those tools fail in production.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "AI agent erased edited production footage, forcing TV4 to postpone its show's new season",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:56Z"
 }

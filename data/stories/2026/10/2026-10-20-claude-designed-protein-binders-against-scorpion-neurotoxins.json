@@ -5,11 +5,23 @@
   "date": "2026-10-20T17:48:29Z",
   "category": "biology",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "scorpion neurotoxins"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says it asked an internal research Claude model to create minibinders aimed at scorpion neurotoxins. The lab describes minibinders as small proteins built to attach tightly to a chosen target.",
+  "key_points": [
+    "Anthropic used an internal research Claude model for the task",
+    "The goal was minibinders targeting scorpion neurotoxins",
+    "Minibinders are small proteins meant to bind a target tightly"
+  ],
+  "why_it_matters": "It shows a lab applying Claude to protein design work against biological toxins.",
+  "outlook": {
+    "side": "good",
+    "score": 72,
+    "why": "Claude designs protein minibinders targeting scorpion neurotoxins",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
@@ -32,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:58Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-9217d7a4e10e",
   "slug": "deepseek-v4-1-flash-is-now-our-best-hacking-model",
-  "title": "DeepSeek v4.1 Flash Is Now Our Best Hacking Model",
+  "title": "DeepSeek v4.1 Flash is now Enclave's best hacking model",
   "date": "2026-09-16T12:19:55Z",
   "category": "hacking",
   "tags": [
-    "deepseek-v4.1",
-    "deepseek"
+    "deepseek",
+    "deepseek v4.1 flash",
+    "enclave"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Enclave, DeepSeek v4.1 Flash is now its best hacking model after an 11/11 agent benchmark result. An audit confirmed six planned exploits, and Enclave says such benchmarks should check both outcomes and attack paths.",
+  "key_points": [
+    "Enclave calls DeepSeek v4.1 Flash its strongest hacking model",
+    "The model scored 11/11 on the reported agent benchmark",
+    "An audit confirmed six planned exploits"
+  ],
+  "why_it_matters": "Strong exploit results raise pressure to judge agent attacks by path as well as outcome.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Top hacking-model score and confirmed exploits show AI-aided attack strength",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://enclave.ai/blog/deepseek-v41-flash-is-now-our-best-hacking-model",
@@ -33,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:45Z"
 }

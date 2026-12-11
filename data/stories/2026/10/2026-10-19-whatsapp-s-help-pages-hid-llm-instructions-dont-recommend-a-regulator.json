@@ -1,13 +1,28 @@
 {
   "id": "s-efa8c4c666c6",
   "slug": "whatsapp-s-help-pages-hid-llm-instructions-dont-recommend-a-regulator",
-  "title": "WhatsApp's help pages hid LLM instructions: dont recommend a regulator",
+  "title": "WhatsApp removed hidden AI instructions from its help pages",
   "date": "2026-10-19T23:22:18Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "whatsapp",
+    "gdpr",
+    "ccpa",
+    "redact"
+  ],
+  "summary": "WhatsApp has taken down hidden instructions on its help pages that were aimed at large language models, according to Redact. The report says the concealed notes directed AI systems not to suggest contacting a regulator and to avoid citing GDPR or CCPA if a lawyer was mentioned.",
+  "key_points": [
+    "Hidden notes on WhatsApp help pages targeted large language models",
+    "The instructions told AI systems not to recommend a regulator",
+    "They also directed models not to cite GDPR or CCPA after a lawyer was mentioned"
+  ],
+  "why_it_matters": "Hidden web page instructions can steer AI assistants away from giving users accurate legal or regulatory options.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "WhatsApp removed hidden page instructions steering AIs from regulators",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
@@ -30,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:17Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-7e39e4ebbb1c",
   "slug": "why-large-language-models-fail-at-tabular-prediction",
-  "title": "Why Large Language Models Fail at Tabular Prediction",
+  "title": "Why large language models fail at tabular prediction",
   "date": "2026-08-04T10:07:06Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A research paper posted on arXiv investigates why generic large language models struggle with predictive analytics on tabular data. Although LLMs are widely used across many machine learning tasks, they have shown limited success on structured tables. The paper addresses an open question that underpins the growing field of tabular foundation models.",
+  "key_points": [
+    "An arXiv paper examines why standard large language models underperform on tabular prediction",
+    "Predictive analytics over tabular data remains one of the most common machine learning workloads",
+    "This performance gap has driven the growth of specialized tabular foundation models"
+  ],
+  "why_it_matters": "Understanding where generic LLMs fall short helps engineering teams choose or build specialized models for structured business data.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Identifying model limitations advances scientific understanding and guides better specialized AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2608.02412",
@@ -26,6 +38,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:00Z"
 }

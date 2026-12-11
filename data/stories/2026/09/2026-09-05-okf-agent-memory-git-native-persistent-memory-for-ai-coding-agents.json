@@ -1,16 +1,29 @@
 {
   "id": "s-f31be0c625cb",
   "slug": "okf-agent-memory-git-native-persistent-memory-for-ai-coding-agents",
-  "title": "OKF Agent Memory – Git-native persistent memory for AI coding agents",
+  "title": "OKF Agent Memory adds Git-native persistent memory for coding agents",
   "date": "2026-09-05T22:15:52Z",
   "category": "open-source",
   "tags": [
-    "google",
-    "mcp"
+    "okf agent memory",
+    "google okf",
+    "git",
+    "mcp",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called OKF Agent Memory provides Git-native persistent memory designed for AI coding agents. The tool implements Google OKF v0.3 and includes an embedded MCP server, progressive disclosure, and in-memory BM25 search operating in under 300 microseconds. According to GitHub, the system cuts token bloat by 80%.",
+  "key_points": [
+    "OKF Agent Memory implements Google OKF v0.3 for AI coding agents on GitHub",
+    "It features in-memory BM25 search under 300 microseconds alongside an embedded MCP server",
+    "The project uses progressive disclosure and reports an 80% reduction in token bloat"
+  ],
+  "why_it_matters": "Lower token overhead and faster local memory retrieval can reduce costs and improve reliability for developers running coding agents.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open-source memory tooling reduces token waste and makes coding agents more efficient.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/okf-memory/okf-agent-memory",
@@ -33,6 +46,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:21Z"
 }

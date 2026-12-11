@@ -5,12 +5,20 @@
   "date": "2026-11-12T11:46:41Z",
   "category": "funding",
   "tags": [
-    "anthropic",
-    "ipo"
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has posted an IPO page for investor news, filings, and events, according to the company. It presents itself as an AI safety and research firm building reliable, interpretable, and steerable systems.",
+  "key_points": [
+    "Anthropic published an IPO page for investors",
+    "The page covers investor news, filings, and events"
+  ],
+  "why_it_matters": "Investors and partners can follow Anthropic IPO-related filings and events through the company’s own materials.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Safety-focused AI lab prepares public investor filings and disclosures for an IPO",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ipo.anthropic.com/us/",
@@ -33,6 +41,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:42Z"
 }

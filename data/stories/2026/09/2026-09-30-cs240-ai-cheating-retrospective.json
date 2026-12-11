@@ -3,11 +3,23 @@
   "slug": "cs240-ai-cheating-retrospective",
   "title": "CS240 AI Cheating Retrospective",
   "date": "2026-09-30T19:54:29Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "cs240",
+    "jeff turkstra"
+  ],
+  "summary": "A write-up titled CS240 AI Cheating Retrospective is posted on Jeff Turkstra's personal website, turkeyland.net. That site also features photographs, memoirs, TI-86 and TI-89 calculator programs and games, quotes, MIDI files, SeaQuest images and assorted links.",
+  "key_points": [
+    "turkeyland.net hosts a CS240 AI Cheating Retrospective",
+    "The page appears on Jeff Turkstra's personal website"
+  ],
+  "why_it_matters": "Readers tracking AI misuse in computer science courses can consult this CS240 retrospective on turkeyland.net.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Documents academic dishonesty and AI misuse undermining integrity in university computer science coursework",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://turkeyland.net/thoughts/ai.php",
@@ -26,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:24Z"
 }

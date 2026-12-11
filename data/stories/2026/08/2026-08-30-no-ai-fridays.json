@@ -3,11 +3,21 @@
   "slug": "no-ai-fridays",
   "title": "No AI Fridays",
   "date": "2026-08-30T12:31:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "no ai fridays"
+  ],
+  "summary": "According to noaifridays.com, a campaign called No AI Fridays is being promoted under that name.",
+  "key_points": [
+    "noaifridays.com hosts a No AI Fridays campaign"
+  ],
+  "why_it_matters": "It encourages people who build and use AI to mark one weekday as time without those tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A scheduled break from AI supports human-paced work habits.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://noaifridays.com/",
@@ -26,6 +36,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

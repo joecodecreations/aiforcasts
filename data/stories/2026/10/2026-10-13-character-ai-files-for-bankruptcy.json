@@ -1,15 +1,25 @@
 {
   "id": "s-247e23899cea",
   "slug": "character-ai-files-for-bankruptcy",
-  "title": "Character.ai Files for Bankruptcy",
+  "title": "Character.ai files for bankruptcy",
   "date": "2026-10-13T11:24:08Z",
-  "category": "safety",
+  "category": "companies",
   "tags": [
-    "character-ai"
+    "character.ai",
+    "disney"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Character.ai has filed for bankruptcy, according to a report from The Verge. Following years of legal challenges and safety concerns, the chatbot startup is seeking to sell its assets to Disney.",
+  "key_points": [
+    "Chatbot startup Character.ai has filed for bankruptcy",
+    "The company is pursuing an asset sale to Disney after years of legal and safety issues"
+  ],
+  "why_it_matters": "The bankruptcy and potential Disney asset sale highlight the financial and legal pressures facing consumer AI chatbot companies.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Character.ai filed for bankruptcy after years of legal challenges and safety concerns around its chatbots",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1009802/character-ai-files-for-bankruptcy-disney",
@@ -32,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:57Z"
 }

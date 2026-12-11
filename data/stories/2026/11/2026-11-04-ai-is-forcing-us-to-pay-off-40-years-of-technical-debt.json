@@ -1,13 +1,23 @@
 {
   "id": "s-68c44263a0af",
   "slug": "ai-is-forcing-us-to-pay-off-40-years-of-technical-debt",
-  "title": "AI is forcing us to pay off 40 years of technical debt",
+  "title": "AI is pushing organizations to address 40 years of technical debt",
   "date": "2026-11-04T11:52:17Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "An article from IEEE Spectrum argues that the adoption of AI is forcing organizations to confront and pay off 40 years of accumulated technical debt.",
+  "key_points": [
+    "IEEE Spectrum reports that AI is compelling organizations to address 40 years of technical debt"
+  ],
+  "why_it_matters": "Companies adopting AI may need to resolve decades of legacy software issues before they can deploy new systems effectively.",
+  "outlook": {
+    "side": "good",
+    "score": 28,
+    "why": "AI adoption pressures firms to clear decades of technical debt before new systems work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
@@ -30,6 +40,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:20Z"
 }

@@ -5,12 +5,22 @@
   "date": "2026-10-25T17:15:38Z",
   "category": "biology",
   "tags": [
-    "gpt-6",
-    "claude"
+    "gpt-6 astra",
+    "claude fable 5.1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A dermatologist testing AI diagnostic accuracy reported on lynchlab.net that a 10-year-old convolutional neural network outperformed newer frontier language models at identifying skin cancer. The evaluation examined GPT-6 Astra and Claude Fable 5.1, both of which proved less accurate than anticipated. When measured against the older neural network, the specialized 10-year-old model delivered superior diagnostic results.",
+  "key_points": [
+    "A dermatologist evaluated GPT-6 Astra and Claude Fable 5.1 on skin cancer diagnosis",
+    "Both frontier language models performed with lower accuracy than the clinician expected",
+    "A 10-year-old CNN proved more accurate than the newer models in the comparison"
+  ],
+  "why_it_matters": "Clinicians and health care builders should not assume general-purpose frontier models beat older, specialized architectures on medical tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Specialized medical neural network outperforms frontier language models on skin cancer diagnosis, guiding safer clinical AI choices",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lynchlab.net/llm-skin-cancer",
@@ -29,6 +39,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

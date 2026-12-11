@@ -4,10 +4,22 @@
   "title": "Rust-lang/rust is adopting an LLM policy",
   "date": "2026-08-05T05:52:24Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rust",
+    "rust-lang"
+  ],
+  "summary": "The Rust project is adopting an LLM policy for rust-lang/rust, according to blog.rust-lang.org. The post invites readers to follow Rust development and consider getting involved.",
+  "key_points": [
+    "rust-lang/rust is adopting an LLM policy",
+    "blog.rust-lang.org published the announcement"
+  ],
+  "why_it_matters": "Contributors and tool makers need clear rules for how AI assistance fits Rust’s development process.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "A written LLM policy gives open-source maintainers clearer AI contribution norms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.rust-lang.org/inside-rust/2026/08/05/rust-langrust-is-adopting-an-llm-policy/",
@@ -30,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

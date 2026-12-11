@@ -6,11 +6,23 @@
   "category": "open-source",
   "tags": [
     "apple",
-    "apple-intelligence"
+    "apple intelligence",
+    "macos 27",
+    "removemacai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub hosts RemoveMacAI, which disables Apple Intelligence on macOS 27 and removes its models to free disk space. The omlahore project also offers optional controls for analytics, ads and pop-ups through a native app and CLI, with support for reversing every change.",
+  "key_points": [
+    "RemoveMacAI disables Apple Intelligence on macOS 27 and deletes its models",
+    "The GitHub tool ships as a native app and a CLI",
+    "Optional tweaks cover analytics, ads and pop-ups with reversible changes"
+  ],
+  "why_it_matters": "Mac users can free disk space and limit Apple Intelligence by removing its local models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Tool lets users disable Apple Intelligence, delete local models, and reclaim disk space",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/omlahore/RemoveMacAI",
@@ -33,6 +45,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:59Z"
 }

@@ -1,17 +1,27 @@
 {
   "id": "s-3599c9715bbb",
   "slug": "kimi-k3-1-pro-and-k3-1-pro-highspeed",
-  "title": "Kimi K3.1 Pro and K3.1 Pro Highspeed",
+  "title": "Kimi releases K3.1 Pro and K3.1 Pro Highspeed",
   "date": "2026-10-23T16:59:08Z",
   "category": "models",
   "tags": [
-    "kimi-k3.1",
     "kimi",
-    "open-weights"
+    "kimi k3.1 pro",
+    "k3.1 pro highspeed"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to kimi.ai, the company has introduced Kimi K3.1 Pro along with a variant named K3.1 Pro Highspeed. Built as a 3T-class open-weight release, the model features a 1M-token context window and brings upgrades to financial research, coding, and 3D modeling.",
+  "key_points": [
+    "Kimi K3.1 Pro is a 3T-class open-weight release with a 1M-token context window",
+    "The release targets improvements in financial research, 3D modeling, and software coding",
+    "A companion model named K3.1 Pro Highspeed launched at the same time"
+  ],
+  "why_it_matters": "Open-weight models at the 3T scale with 1M-token context windows give developers more options for long-document analysis, coding, and specialized workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Kimi released 3T-class open-weight models with a 1M-token context window, widening access to capable systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
@@ -34,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:06Z"
 }

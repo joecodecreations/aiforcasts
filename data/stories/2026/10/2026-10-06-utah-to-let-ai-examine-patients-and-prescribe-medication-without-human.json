@@ -1,13 +1,25 @@
 {
   "id": "s-1d36a32f7817",
   "slug": "utah-to-let-ai-examine-patients-and-prescribe-medication-without-human",
-  "title": "Utah to let AI examine patients and prescribe medication without human oversight",
+  "title": "Utah to allow AI to examine patients and prescribe medication",
   "date": "2026-10-06T17:01:52Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "utah",
+    "techspot"
+  ],
+  "summary": "Utah plans to allow artificial intelligence systems to evaluate patients and prescribe medication without human oversight, according to TechSpot. The state program is limited in scope, running for 1 year and covering only patients with mild-to-moderate acne.",
+  "key_points": [
+    "Utah will permit AI systems to diagnose and prescribe without human oversight",
+    "The initiative lasts 1 year and is restricted to mild-to-moderate acne cases"
+  ],
+  "why_it_matters": "State-level approval for autonomous prescribing sets an early regulatory precedent for deploying clinical AI without direct physician review.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Utah's limited one-year pilot tests autonomous AI diagnosis and prescribing for mild-to-moderate acne, expanding care access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.techspot.com/news/114111-utah-become-first-state-ai-examine-patients-prescribe.html",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:08Z"
 }

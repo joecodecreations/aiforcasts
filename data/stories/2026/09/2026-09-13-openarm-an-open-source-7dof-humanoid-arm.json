@@ -4,10 +4,22 @@
   "title": "OpenArm: An open-source 7DOF humanoid arm",
   "date": "2026-09-13T14:17:49Z",
   "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openarm",
+    "enactic"
+  ],
+  "summary": "According to GitHub, OpenArm is a fully open-source 7DOF robotic limb from enactic aimed at contact-rich physical AI experiments. The project targets researchers who need to test and field humanoid manipulation systems.",
+  "key_points": [
+    "OpenArm is an open-source 7DOF humanoid arm from enactic",
+    "It targets contact-heavy physical AI experiments and real-world use"
+  ],
+  "why_it_matters": "Open hardware gives labs a shared platform for testing contact-heavy humanoid control.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open hardware expands access to tools for physical AI experimentation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/enactic/OpenArm",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:02Z"
 }

@@ -3,14 +3,25 @@
   "slug": "lecun-has-zero-concerns-about-ai-wiping-out-humanity-recent-rogue",
   "title": "LeCun has \"zero concerns\" about AI wiping out humanity, recent \"rogue\" incidents",
   "date": "2026-10-03T17:44:29Z",
-  "category": "funding",
+  "category": "safety",
   "tags": [
-    "yann-lecun",
-    "meta"
+    "lecun",
+    "meta",
+    "ami-labs"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Fortune, the former Meta chief AI scientist says he has zero concerns about AI wiping out humanity and about recent rogue incidents. He also weighs in on effective altruism and outlines plans for his new company, AMI Labs.",
+  "key_points": [
+    "Former Meta chief AI scientist says he has zero concerns about AI wiping out humanity",
+    "Comments also address recent rogue incidents and effective altruism",
+    "He discussed plans for his new company, AMI Labs"
+  ],
+  "why_it_matters": "A prominent researcher’s stance on existential risk and AMI Labs plans shapes debate for builders and regulators.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Prominent researcher states zero concern about AI extinction risk or recent rogue incidents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/",
@@ -33,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:30Z"
 }

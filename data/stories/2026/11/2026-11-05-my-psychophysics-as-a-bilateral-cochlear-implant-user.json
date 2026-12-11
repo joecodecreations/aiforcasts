@@ -5,11 +5,22 @@
   "date": "2026-11-05T16:21:12Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "artifacts"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic featured a user-created Claude Artifact exploring the author's psychophysics with bilateral cochlear implants. The project is part of Anthropic's showcase of Artifacts built by Claude users.",
+  "key_points": [
+    "A Claude user built an Artifact examining their psychophysics with bilateral cochlear implants",
+    "Anthropic highlighted the project in its collection of user-made Claude Artifacts"
+  ],
+  "why_it_matters": "User-built Artifacts show how people are using Claude to create and share personal interactive projects.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Claude Artifact explores cochlear-implant psychophysics, showing AI used for accessibility insight",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.ai/artifact/L8qsMc3SorytGW3LA81nYf",
@@ -18,11 +29,7 @@
       "date": "2026-11-05T16:21:12Z"
     }
   ],
-  "image": {
-    "url": "https://claude.ai/images/artifact-icons/cards/artifact.png",
-    "alt": "Claude Artifact",
-    "credit": "Anthropic"
-  },
+  "image": null,
   "signals": {
     "hn_id": "50381033",
     "hn_points": 189,
@@ -32,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:46Z"
 }

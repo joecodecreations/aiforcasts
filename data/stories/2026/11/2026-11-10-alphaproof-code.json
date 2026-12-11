@@ -5,11 +5,24 @@
   "date": "2026-11-10T12:11:12Z",
   "category": "math",
   "tags": [
-    "alphaproof"
+    "google deepmind",
+    "alphaproof code",
+    "signal",
+    "lean"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind said AlphaProof Code agents produced more than 3 million lines of Lean proofs that check Signal's core cryptographic protections through to machine instructions.",
+  "key_points": [
+    "AlphaProof Code agents generated over 3 million lines of Lean proof",
+    "The work verified Signal cryptography down to machine instructions",
+    "Google DeepMind announced the AlphaProof Code result"
+  ],
+  "why_it_matters": "AI-written formal proofs can help verify security-critical software such as Signal's cryptography.",
+  "outlook": {
+    "side": "good",
+    "score": 58,
+    "why": "AI agents write millions of Lean lines verifying Signal cryptography to machine code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
@@ -32,6 +45,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:59Z"
 }

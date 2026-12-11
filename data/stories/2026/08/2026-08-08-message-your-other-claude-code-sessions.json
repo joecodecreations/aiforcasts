@@ -5,12 +5,23 @@
   "date": "2026-08-08T15:34:49Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says Claude can now list and message other Claude Code sessions on the same machine. The feature also reaches sessions running on other machines or in the cloud.",
+  "key_points": [
+    "Claude Code can list and message sessions on the local machine",
+    "Sessions on other machines and in the cloud are reachable",
+    "Announced by Anthropic"
+  ],
+  "why_it_matters": "Developers can coordinate work across multiple Claude Code sessions without leaving their coding setup.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Cross-session messaging makes coding agents more useful for everyday work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/cross-session-messaging",
@@ -33,6 +44,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:04Z"
 }

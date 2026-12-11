@@ -4,10 +4,21 @@
   "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
   "date": "2026-11-11T21:24:35Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "united-airlines"
+  ],
+  "summary": "United Airlines is barring AI agents from booking flights for travelers, CBS News reports. United says those automated reservations create security risks and could violate federal rules.",
+  "key_points": [
+    "United blocks AI agents from making flight bookings",
+    "The airline cites security risks and possible federal rule breaches"
+  ],
+  "why_it_matters": "Travelers and developers face airline limits when automating flight reservations with AI agents.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Airline bans AI booking agents over security risks and potential federal rule violations",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
@@ -30,6 +41,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:42Z"
 }

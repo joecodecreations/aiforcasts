@@ -43,6 +43,7 @@ GOOD = {
     "why_it_matters": "Cheaper, longer-context models change what developers can build on top of ChatGPT.",
     "category": "models",
     "tags": ["OpenAI", "gpt-5.2", "AI", "#chatgpt"],
+    "outlook": {"side": "good", "score": 20, "why": "A cheaper, more accurate model widens access for developers."},
 }
 
 
@@ -118,7 +119,7 @@ def test_spelled_numbers_in_input_allow_digits():
     ("Read more at https://openai.com/blog for the details on GPT-5.2 and pricing today.", "URL"),
     ("**GPT-5.2** is out now from OpenAI for ChatGPT Plus users and API developers today.", "Markdown"),
     ("Is GPT-5.2 the model OpenAI needed to stay ahead of rivals in the API market today?", "'?'"),
-    ("OpenAI announced GPT-5.2. The feed gave no further details about pricing or timing.", "talks about the input"),
+    ("OpenAI announced GPT-5.2. The post gave no further details about pricing or timing.", "talks about the input"),
 ])
 def test_prose_problems(bad, needle):
     reasons = ai.prose_problems(bad, allowed=ai.allowed_numbers([DESC, "GPT-5.2"]), copy_sources=[])
@@ -130,6 +131,15 @@ def test_quoted_first_person_is_fine():
     assert ai.first_person("US regulators opened an inquiry.") is None
     assert ai.first_person("A post on kanyilmaz.me says MCP got cheaper.") is None
     assert ai.first_person("Tell me more.") == "me"
+    assert ai.first_person("GPT-6 Astra solved a World War I radio cipher.") is None
+    assert ai.first_person("A post titled I Don't Like LLMs criticizes chatbots.", ["I Don't Like LLMs"]) is None
+    assert ai.first_person("We think it is good.", ["I Don't Like LLMs"]) == "We"
+
+
+def test_markdown_guard_allows_identifiers():
+    assert not ai.has_markdown("The tracker sets a cookie named __obi under openai.com.")
+    assert ai.has_markdown("This is **bold** text.")
+    assert ai.has_markdown("This is __bold__ text.")
 
 
 def test_summary_length_and_sentences():
@@ -348,3 +358,35 @@ def test_month_fallback_shape():
     assert 1 <= len(f["themes"]) <= 5
     ids = {s["id"] for s in stories}
     assert all(set(t["story_ids"]) <= ids for t in f["themes"])
+
+
+# ---------------------------------------------------------------- outlook
+
+
+@pytest.mark.parametrize("raw,side,score", [
+    ({"side": "good", "score": 20, "why": "Cheaper access for developers."}, "good", 20),
+    ({"side": "good", "score": -40, "why": "The tool enables mass surveillance."}, "bad", -40),  # side follows sign
+    ({"side": "bad", "score": 0, "why": "Neutral launch with no clear harm."}, "good", 0),     # 0 counts as good
+    ({"side": "bad", "score": -250, "why": "Autonomous weapons deployed in combat."}, "bad", -100),  # clamped
+    ({"side": "good", "score": "35", "why": "A new drug candidate found faster."}, "good", 35),
+])
+def test_outlook_side_follows_score(raw, side, score):
+    out, reasons = summarize.check_outlook(raw, ai.allowed_numbers([]), [])
+    assert reasons == [] and out == {"side": side, "score": score, "why": raw["why"], "by": "ai"}
+
+
+def test_outlook_rejections_and_salvage():
+    assert summarize.check_outlook(None, set(), [])[1] == ["outlook is missing"]
+    assert summarize.check_outlook({"side": "good", "score": "lots", "why": "x"}, set(), [])[0] is None
+    long_why = {"side": "good", "score": 5, "why": " ".join(["word"] * 30)}
+    item = dict(GOOD, outlook=long_why)
+    assert summarize.validate(make_story(), item)[0] is None
+    fields, _, notes = summarize.validate(make_story(), item, salvage=True)
+    assert fields is not None and "outlook" not in fields and any("outlook" in n for n in notes)
+
+
+def test_good_entry_has_outlook():
+    fields, reasons, _ = summarize.validate(make_story(), GOOD)
+    assert fields["outlook"] == {"side": "good", "score": 20, "by": "ai",
+                                 "why": "A cheaper, more accurate model widens access for developers."}
+    assert "outlook" in summarize.AI_FIELDS

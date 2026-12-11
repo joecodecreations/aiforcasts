@@ -1,16 +1,25 @@
 {
   "id": "s-222e00e34839",
   "slug": "what-reversing-modernising-old-games-tells-us-about-the-economic-impact",
-  "title": "What reversing, modernising old games tells us about the economic impact of AI",
+  "title": "Blog post uses 1989 game modernization with Qwen-3 to examine AI economics",
   "date": "2026-09-26T23:49:01Z",
-  "category": "models",
+  "category": "society",
   "tags": [
-    "qwen3",
-    "qwen"
+    "qwen-3",
+    "war of the lance"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Georg's Blog explores what reverse-engineering and modernizing old video games suggests about the economic impact of AI. The author shares observations from an in-progress effort to modernize the 1989 game War of the Lance using a code harness and Qwen-3.",
+  "key_points": [
+    "The post on Georg's Blog examines AI's economic impact through legacy game modernization",
+    "The author is modernizing the 1989 game War of the Lance with Qwen-3 and a code harness"
+  ],
+  "why_it_matters": "Hands-on legacy software modernization experiments help developers gauge how much practical economic value current coding models deliver.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Hands-on experiment modernizing a 1989 game with Qwen-3 helps developers gauge the practical economic value of coding models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://this.os.isfine.org/blog/posts/what-reverse-engineering-and-modernising-an-old-war-game-tells-us-about-the-econ/",
@@ -33,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:03Z"
 }

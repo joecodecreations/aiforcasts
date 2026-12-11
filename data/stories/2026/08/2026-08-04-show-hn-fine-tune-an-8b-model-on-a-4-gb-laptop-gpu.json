@@ -1,13 +1,27 @@
 {
   "id": "s-100723b5206a",
   "slug": "show-hn-fine-tune-an-8b-model-on-a-4-gb-laptop-gpu",
-  "title": "Show HN: Fine-tune an 8B model on a 4 GB laptop GPU",
+  "title": "Soup enables 8B language model fine-tuning on 4 GB laptop GPUs",
   "date": "2026-08-04T11:17:57Z",
-  "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "soup",
+    "makazhanalpamys",
+    "github",
+    "yaml"
+  ],
+  "summary": "According to a GitHub repository named Soup by MakazhanAlpamys, developers can fine-tune LLMs using a single YAML file. The project uses layer streaming so laptop GPUs with 4 GB of memory can train 8B models.",
+  "key_points": [
+    "MakazhanAlpamys published the Soup project on GitHub for configuring LLM fine-tuning through a single YAML file",
+    "Layer streaming lets 4 GB laptop GPUs train 8B models"
+  ],
+  "why_it_matters": "Fine-tuning 8B models with 4 GB laptop GPUs lowers hardware requirements for developers working on consumer machines.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source tools that lower GPU memory requirements make model fine-tuning more accessible to individual developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/MakazhanAlpamys/Soup",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:00Z"
 }

@@ -5,12 +5,22 @@
   "date": "2026-09-15T17:38:18Z",
   "category": "models",
   "tags": [
-    "gemini-3.8",
-    "gemini"
+    "google",
+    "gemini 3.8 live",
+    "gemini 3.8 live extended thinking"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google introduced Gemini 3.8 Live, releasing it alongside a separate edition called Gemini 3.8 Live Extended Thinking. According to Google, these represent the company's most capable models so far for live dialogue, engineered to handle natural conversation.",
+  "key_points": [
+    "Google unveiled Gemini 3.8 Live for natural, live conversational interactions",
+    "The release also includes an additional model named Gemini 3.8 Live Extended Thinking"
+  ],
+  "why_it_matters": "More capable live dialogue models from Google give users and developers smoother tools for natural conversational interactions.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Improved conversational models make everyday AI interactions more natural and helpful for users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
@@ -33,6 +43,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:58Z"
 }

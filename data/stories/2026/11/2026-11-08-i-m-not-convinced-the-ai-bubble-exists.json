@@ -1,13 +1,24 @@
 {
   "id": "s-b4717b7762b7",
   "slug": "i-m-not-convinced-the-ai-bubble-exists",
-  "title": "I'm not convinced the AI bubble exists",
+  "title": "Essay questions whether an AI valuation bubble exists",
   "date": "2026-11-08T23:44:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "funding",
+  "tags": [
+    "matteo's website"
+  ],
+  "summary": "A post on Matteo's Website argues against the view that the AI industry is experiencing a valuation bubble. The author notes that bubble claims suggest AI companies, including several valued at well over $1 trillion, are severely overvalued and could trigger broader economic damage if their valuations collapse. Despite frequent online debate over the sector's finances, the writer remains unconvinced that such a bubble exists.",
+  "key_points": [
+    "An essay on Matteo's Website challenges claims of an AI valuation bubble",
+    "Bubble theories warn that trillion-dollar AI companies could collapse and harm the broader economy"
+  ],
+  "why_it_matters": "Debate over whether AI valuations are sustainable shapes investor sentiment and capital allocation across the technology sector.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Essay argues against claims that AI valuations form a damaging bubble",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists",
@@ -30,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:20Z"
 }

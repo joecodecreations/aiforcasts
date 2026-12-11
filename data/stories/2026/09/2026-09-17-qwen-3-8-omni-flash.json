@@ -1,16 +1,26 @@
 {
   "id": "s-3195ca010f5c",
   "slug": "qwen-3-8-omni-flash",
-  "title": "Qwen 3.8 Omni Flash",
+  "title": "Qwen 3.8 Omni Flash launches with audio and video agent capabilities",
   "date": "2026-09-17T23:05:48Z",
   "category": "models",
   "tags": [
-    "qwen3.8",
-    "qwen"
+    "qwen",
+    "qwen3.8-omni-flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen3.8-Omni-Flash, a new native omni-modal model, has officially launched according to qwen.ai. Designed to strengthen agent performance in practical productivity workflows, the model moves beyond multimodal understanding to task planning, tool use, and content creation. Alongside general coding, text knowledge work, and GUI operation, it targets audio and video workflows such as video editing, music video creation, film production and commentary, multimodal summarization, and audiovisual conversation.",
+  "key_points": [
+    "Qwen3.8-Omni-Flash is a native omni-modal model built for real-world agent workflows",
+    "It handles task planning, tool calling, coding, text work, and GUI operations",
+    "Audio and video workflows include editing, music video creation, commentary, and multimodal summaries"
+  ],
+  "why_it_matters": "Combining native audio, video, image, and text processing with tool use lets agents automate complex multimedia production tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New multimodal agent capabilities can assist users with complex creative and productivity workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
@@ -29,6 +39,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "s-c93170838b29",
   "slug": "nobody-is-saying-why-openai-and-anthropic-had-outages",
-  "title": "Nobody is saying why OpenAI and Anthropic had outages",
+  "title": "Simultaneous ChatGPT, Claude and Grok outages still unexplained",
   "date": "2026-09-04T17:29:22Z",
   "category": "companies",
   "tags": [
@@ -11,9 +11,19 @@
     "claude",
     "grok"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "WIRED reports that ChatGPT, Claude, and Grok went offline at almost the same moment. Causes for the OpenAI and Anthropic disruptions remain unclear.",
+  "key_points": [
+    "ChatGPT, Claude, and Grok failed in close succession",
+    "WIRED says OpenAI and Anthropic have not explained the causes",
+    "The shared downtime leaves the root trigger murky"
+  ],
+  "why_it_matters": "Unexplained multi-provider downtime shows how fragile shared AI service dependence can be.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Concurrent major outages with no clear cause hurt reliability trust",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/nobody-is-saying-why-openai-and-anthropic-had-outages-today/",
@@ -36,6 +46,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:52Z"
 }

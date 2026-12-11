@@ -1,13 +1,23 @@
 {
   "id": "s-441ed5a219b2",
   "slug": "can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
-  "title": "Can I opt out of my input or output data being used for training?",
+  "title": "Mistral AI on opting out of training on input and output",
   "date": "2026-09-02T12:30:39Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mistral ai"
+  ],
+  "summary": "According to Mistral AI, the company addresses whether users can opt out of having their input or output data used for training.",
+  "key_points": [
+    "Mistral AI covers opt-out of training on user input and output"
+  ],
+  "why_it_matters": "Mistral users need clear rules on whether prompts and responses are used to train models.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Documented training-data choices give users more control over their data.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
@@ -30,6 +40,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

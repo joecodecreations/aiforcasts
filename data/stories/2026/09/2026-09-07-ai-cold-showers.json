@@ -1,13 +1,22 @@
 {
   "id": "s-6b23b79f6a21",
   "slug": "ai-cold-showers",
-  "title": "AI Cold Showers",
+  "title": "AI cold showers",
   "date": "2026-09-07T19:05:39Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to allan.reyes.sh, a writer gathers pieces meant to cool excitement about AI and sketches a few personal boundaries. The post treats skepticism as a check on unchecked enthusiasm.",
+  "key_points": [
+    "Writer collects articles that cool AI enthusiasm",
+    "Post sets personal boundaries around AI use"
+  ],
+  "why_it_matters": "Clear limits and skepticism help builders and buyers judge AI claims more carefully.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Caution and personal limits encourage more careful AI adoption",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://allan.reyes.sh/posts/ai-cold-showers/",
@@ -30,6 +39,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:24Z"
 }

@@ -3,13 +3,24 @@
   "slug": "openai-s-matrix-multiplication-paper-solved-a-harder-problem-in",
   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
   "date": "2026-12-04T22:01:24Z",
-  "category": "research",
+  "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "new-scientist"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from New Scientist says an AI-generated mathematics paper OpenAI published last week also contains a solution to a much more difficult computer science problem.",
+  "key_points": [
+    "OpenAI published an AI-generated mathematics paper on matrix multiplication",
+    "New Scientist says the paper also solves a harder computer science problem",
+    "The paper appeared the week before the New Scientist report"
+  ],
+  "why_it_matters": "AI-written math work that also cracks harder CS problems raises the bar for research automation.",
+  "outlook": {
+    "side": "good",
+    "score": 70,
+    "why": "AI math paper also solves a harder computer science problem",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:56Z"
 }

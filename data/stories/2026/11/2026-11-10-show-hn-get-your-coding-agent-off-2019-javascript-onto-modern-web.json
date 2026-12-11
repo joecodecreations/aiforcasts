@@ -1,13 +1,26 @@
 {
   "id": "s-5175b6a2b765",
   "slug": "show-hn-get-your-coding-agent-off-2019-javascript-onto-modern-web",
-  "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+  "title": "Google Chrome releases modern web guidance for coding agents",
   "date": "2026-11-10T18:01:15Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "googlechrome",
+    "github",
+    "javascript"
+  ],
+  "summary": "A GitHub repository from GoogleChrome called modern-web-guidance aims to steer coding agents away from older JavaScript patterns and toward modern web primitives. The project provides up-to-date web development best practices for AI coding tools.",
+  "key_points": [
+    "The GoogleChrome/modern-web-guidance repository is hosted on GitHub",
+    "It helps coding agents adopt current web best practices instead of older JavaScript"
+  ],
+  "why_it_matters": "Developers using AI coding agents can produce more current web code by supplying updated platform guidance.",
+  "outlook": {
+    "side": "good",
+    "score": 16,
+    "why": "Open Google Chrome guidance steers coding agents toward modern web best practices",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/GoogleChrome/modern-web-guidance",
@@ -30,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:04Z"
 }

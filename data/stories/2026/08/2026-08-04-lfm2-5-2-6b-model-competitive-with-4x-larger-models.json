@@ -5,11 +5,22 @@
   "date": "2026-08-04T18:47:25Z",
   "category": "open-source",
   "tags": [
+    "lfm2.5",
     "hugging-face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Hugging Face, LFM2.5 2.6B is a text generation model that competes with systems about four times larger. The release carries about 3B parameters, and Hugging Face hosts downloads so people can inspect files and run it.",
+  "key_points": [
+    "LFM2.5 2.6B is said to rival models roughly four times its size",
+    "Hugging Face hosts the text-generation weights for download and runs",
+    "Parameter count is given as about 3B"
+  ],
+  "why_it_matters": "A smaller open model that rivals larger peers can cut hosting costs for builders who need self-hosted text generation.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Smaller open weights rivaling larger models expand accessible self-hosted text generation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/LiquidAI/LFM2.5-2.6B",
@@ -32,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

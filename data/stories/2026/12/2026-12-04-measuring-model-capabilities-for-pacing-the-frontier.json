@@ -5,11 +5,23 @@
   "date": "2026-12-04T19:32:35Z",
   "category": "models",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "jared-kaplan",
+    "pretraining"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post from Anthropic, Jared Kaplan walks through the lab's pretraining loss curve while comparing upsides and downsides of relying on loss to set the pace of frontier AI development. The discussion centers on how to measure model capabilities for that purpose.",
+  "key_points": [
+    "Jared Kaplan discusses Anthropic pretraining loss as a pacing signal",
+    "The piece weighs benefits and limits of loss-based frontier pacing",
+    "Capability measurement is framed as central to setting development speed"
+  ],
+  "why_it_matters": "Labs and evaluators get a concrete look at using training loss when deciding how quickly frontier models should advance.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Anthropic shares methods for measuring model capabilities via training loss to inform safer pacing of frontier AI development",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -32,6 +44,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:56Z"
 }

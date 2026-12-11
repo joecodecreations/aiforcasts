@@ -3,11 +3,24 @@
   "slug": "smartphone-led-detects-hidden-cameras-with-ai",
   "title": "Smartphone LED detects hidden cameras with AI",
   "date": "2026-08-30T06:52:04Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "kaist",
+    "sweepled"
+  ],
+  "summary": "KAIST’s SweepLED pairs a smartphone LED with AI to find hidden cameras, reaching 94% accuracy, The Chosun Daily reports. The setup is described as a 10,000 won LED device.",
+  "key_points": [
+    "KAIST SweepLED uses a phone LED plus AI against hidden cameras",
+    "Reported detection accuracy is 94%",
+    "The LED hardware is priced at 10,000 won"
+  ],
+  "why_it_matters": "A cheap phone-linked detector can help people check spaces for covert recording hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Low-cost detection helps people counter covert camera surveillance.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.chosun.com/english/industry-en/2026/08/30/SBFXUIJQYZEARKP5T4FBAY25HQ/",
@@ -30,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

@@ -1,18 +1,30 @@
 {
   "id": "s-111e01d83a0d",
   "slug": "apple-s-siri-ai-can-be-swapped-out-for-claude-chatgpt-code-shows",
-  "title": "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows",
+  "title": "Apple code shows Siri can swap in third-party models like Claude and ChatGPT",
   "date": "2026-09-14T12:01:32Z",
   "category": "products",
   "tags": [
     "apple",
     "siri",
     "claude",
-    "chatgpt"
+    "chatgpt",
+    "ios 27",
+    "macos golden gate"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Private frameworks discovered in iOS 27 and macOS Golden Gate indicate Apple built its updated Siri architecture to integrate deeply with external AI models, according to MacRumors. A researcher going by pdfu found a feature named Model Delegation that lets Claude function as a Siri extension alongside the built-in ChatGPT option.",
+  "key_points": [
+    "Code researcher pdfu found private frameworks for third-party AI integration in iOS 27 and macOS Golden Gate",
+    "A mechanism named Model Delegation enables Claude to operate as an extension inside Siri",
+    "The setup mirrors Siri's existing built-in integration for ChatGPT"
+  ],
+  "why_it_matters": "Deeper third-party model support in Siri could give Apple users more choice over which AI assistants handle requests across iOS and macOS.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Broader third-party model integration gives users more choice and reduces single-vendor lock-in on major platforms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude/",
@@ -35,6 +47,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:20Z"
 }

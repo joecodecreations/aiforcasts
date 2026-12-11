@@ -4,10 +4,21 @@
   "title": "Tutoring company tells parents to save their money and 'use AI instead'",
   "date": "2026-09-24T15:09:38Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sydney"
+  ],
+  "summary": "According to the Australian Financial Review, a Sydney tutoring firm plans to close this week. The company advised parents to skip tutoring fees and rely on AI, saying the technology has made its offering obsolete.",
+  "key_points": [
+    "Sydney tutoring firm will close this week, Australian Financial Review reports",
+    "Owners urged parents to rely on AI rather than paid tutoring"
+  ],
+  "why_it_matters": "AI tools are displacing traditional tutoring businesses and changing how families spend on education.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Tutoring firm closes and cites AI as making paid tutoring obsolete",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r",
@@ -30,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:39Z"
 }

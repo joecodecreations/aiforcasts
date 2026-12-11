@@ -1,13 +1,26 @@
 {
   "id": "s-0b67abad1121",
   "slug": "jonathan-blow-if-ai-solved-coding-why-is-my-software-still-the-same",
-  "title": "Jonathan Blow – If AI solved coding, why is my software still the same?",
+  "title": "Jonathan Blow and Wolf Tivy discuss software complexity and AI coding limits",
   "date": "2026-11-13T15:08:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "jonathan blow",
+    "wolf tivy",
+    "youtube"
+  ],
+  "summary": "In a YouTube video, Jonathan Blow and Wolf Tivy examine rising complexity in software and argue that current AI systems cannot write better code than human programmers. Their conversation also questions why software has not noticeably changed despite claims about AI coding.",
+  "key_points": [
+    "Jonathan Blow and Wolf Tivy spoke on YouTube about growing software complexity",
+    "The discussion argues current AI cannot outperform humans at writing code"
+  ],
+  "why_it_matters": "Critiques from working developers highlight ongoing skepticism about whether current AI coding tools improve real-world software quality.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Developers argue current AI cannot outperform humans and fails to improve real-world software quality",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
@@ -30,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:33Z"
 }

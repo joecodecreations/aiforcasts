@@ -1,15 +1,28 @@
 {
   "id": "s-8acda1e9f09f",
   "slug": "gpu-unlock-fp-bf16-instruction-issue-rate-on-nvidia-3000-s-cards",
-  "title": "GPU-unlock: FP/BF16 instruction issue rate on Nvidia 3000's cards",
+  "title": "GPU-unlock raises FP16 and BF16 tensor throughput on Nvidia GeForce cards",
   "date": "2026-10-24T09:58:27Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "geforce",
+    "gpu-unlock",
+    "zagitta",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Zagitta/gpu-unlock modifies the FP and BF16 instruction issue rate on Nvidia GeForce 20, 30, and 40 series cards, according to GitHub. The project claims GeForce cards run AI at half speed and that the fix enables up to 2x FP16, BF16, and TF32 tensor throughput.",
+  "key_points": [
+    "Zagitta/gpu-unlock targets Nvidia GeForce 20, 30, and 40 series graphics cards",
+    "The tool aims to deliver up to 2x FP16, BF16, and TF32 tensor throughput"
+  ],
+  "why_it_matters": "Developers running local AI workloads on consumer Nvidia GeForce hardware could see faster tensor performance if the modification works as claimed.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open-source tool claims up to 2x tensor throughput on consumer Nvidia GeForce cards for local AI workloads",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Zagitta/gpu-unlock",
@@ -32,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:06Z"
 }

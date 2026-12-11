@@ -1,15 +1,27 @@
 {
   "id": "s-301544ff1a07",
   "slug": "openai-fires-three-safety-researchers-for-mishandling-research",
-  "title": "OpenAI fires three safety researchers for \"mishandling research information\"",
+  "title": "OpenAI fires three safety researchers for mishandling research information",
   "date": "2026-10-09T10:00:26Z",
-  "category": "research",
+  "category": "safety",
   "tags": [
-    "openai"
+    "openai",
+    "techcrunch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI dismissed three safety researchers over alleged mishandling of sensitive information, TechCrunch reports. The researchers contest those claims and said in an open letter that the firings chill safety culture at the company.",
+  "key_points": [
+    "OpenAI terminated three researchers on its safety team",
+    "Company cited mishandling of sensitive research information",
+    "Researchers disputed the claims in an open letter",
+    "Letter warned dismissals chill the firm's safety culture"
+  ],
+  "why_it_matters": "Staff exits over information-handling disputes can reshape how safety work runs inside major AI labs.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Firing safety researchers over disputed claims risks chilling internal safety culture at a major AI lab",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/",
@@ -32,6 +44,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

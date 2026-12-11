@@ -1,0 +1,32 @@
+{
+  "id": "s-5a29a6a2a66c",
+  "slug": "gradients-without-backpropagation",
+  "title": "Gradients Without Backpropagation",
+  "date": "2022-03-02T08:41:05Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2202.08587",
+      "title": "Gradients Without Backpropagation",
+      "publisher": "arXiv",
+      "date": "2022-03-02T08:41:05Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "30525214",
+    "hn_points": 87,
+    "hn_comments": 35,
+    "feed_ids": [],
+    "description": "Using backpropagation to compute gradients of objective functions for optimization has remained a mainstay of machine learning. Backpropagation, or reverse-mode differentiation, is a special case within the general family of automatic differentiation algorithms that also includes the forward mode. We present a method to compute gradients based solely on the directional derivative that one can…"
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:43:55Z"
+}

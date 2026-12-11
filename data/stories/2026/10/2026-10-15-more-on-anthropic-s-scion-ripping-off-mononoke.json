@@ -5,11 +5,22 @@
   "date": "2026-10-15T17:05:19Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "scion",
+    "mononoke"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to sunshowers, a follow-up post addresses questions and concerns about Anthropic's Scion and claims it copied Mononoke. The piece focuses on clarifying those issues.",
+  "key_points": [
+    "sunshowers revisits claims that Anthropic's Scion copied Mononoke",
+    "The post answers questions and concerns about the dispute"
+  ],
+  "why_it_matters": "Copying claims around AI products raise originality and IP concerns for builders and buyers.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Follow-up centers on claims Anthropic’s Scion copied Mononoke, raising IP concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sunshowers.io/posts/anthropic-mononoke-2/",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:49Z"
 }

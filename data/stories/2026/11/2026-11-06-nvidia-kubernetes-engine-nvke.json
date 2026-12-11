@@ -5,11 +5,23 @@
   "date": "2026-11-06T03:16:26Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "nvke",
+    "kubernetes",
+    "dsx-ai-factory"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, NVIDIA Kubernetes Engine (NVKE) helps operate GPU Kubernetes clusters on bare-metal servers. The project is published under the dsx-ai-factory organization as nvke.",
+  "key_points": [
+    "NVKE targets GPU Kubernetes workloads running on bare-metal hosts",
+    "GitHub hosts the project under the dsx-ai-factory organization"
+  ],
+  "why_it_matters": "Teams running AI jobs on bare-metal GPUs get another option for managing Kubernetes clusters.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "NVIDIA published NVKE on GitHub to help teams manage bare-metal GPU Kubernetes clusters",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/dsx-ai-factory/nvke",
@@ -32,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:27Z"
 }

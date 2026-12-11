@@ -3,14 +3,24 @@
   "slug": "nvidia-nemotron-3-5-transcribe-open-asr-for-40-languages",
   "title": "Nvidia Nemotron 3.5 Transcribe: open ASR for 40 languages",
   "date": "2026-10-28T15:17:53Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "nemotron 3.5 transcribe",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA published a post on Hugging Face introducing Nvidia Nemotron 3.5 Transcribe, an open automatic speech recognition model covering 40 languages.",
+  "key_points": [
+    "NVIDIA announced Nvidia Nemotron 3.5 Transcribe on Hugging Face",
+    "The open ASR model supports 40 languages"
+  ],
+  "why_it_matters": "Open speech recognition models with broad language coverage give developers more options for building multilingual transcription tools.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "An open speech recognition model supporting 40 languages broadens multilingual accessibility",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
@@ -33,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

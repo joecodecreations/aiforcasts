@@ -16,6 +16,12 @@
     "Claims 150 tok/s and 64K context in 22 GB VRAM"
   ],
   "why_it_matters": "Shows how far single-GPU bare-metal stacks can push open-weight models without a full OS.",
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "Bare-metal stack runs open Qwen4 on a single consumer RTX 3090",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",

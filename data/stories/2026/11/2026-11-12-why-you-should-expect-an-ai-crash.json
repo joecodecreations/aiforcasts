@@ -1,13 +1,24 @@
 {
   "id": "s-26a6fb343a8e",
   "slug": "why-you-should-expect-an-ai-crash",
-  "title": "Why You Should Expect an AI Crash",
+  "title": "The Economist says an AI crash should be expected",
   "date": "2026-11-12T23:08:31Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "funding",
+  "tags": [
+    "the economist"
+  ],
+  "summary": "A report from The Economist argues that a sharp downturn in artificial intelligence markets should be anticipated. The piece lays out reasons investors and firms may face a correction ahead.",
+  "key_points": [
+    "The Economist says an AI downturn should be anticipated",
+    "The piece warns investors and firms of a coming correction"
+  ],
+  "why_it_matters": "Builders, buyers and investors in AI need to weigh the risk of a sector downturn.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Warns investors and firms to anticipate a sharp AI market downturn and correction",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.economist.com/leaders/2026/11/12/why-you-should-expect-an-ai-crash",
@@ -26,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:43Z"
 }

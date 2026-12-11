@@ -3,13 +3,25 @@
   "slug": "step-5-preview-a-1m-context-moe-from-stepfun-shows-up-on-openrouter",
   "title": "Step 5 Preview, a 1M-context MoE from StepFun, shows up on OpenRouter",
   "date": "2026-10-08T16:20:20Z",
-  "category": "research",
+  "category": "models",
   "tags": [
+    "step 5 preview",
+    "stepfun",
     "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "StepFun's Step 5 Preview, built for agentic tasks, is now on OpenRouter. The sparse Mixture-of-Experts model runs 27B active parameters of 600B total and offers a 1M-token context window.",
+  "key_points": [
+    "Step 5 Preview listed on OpenRouter with 1M context",
+    "Sparse MoE uses 27B active of 600B total parameters",
+    "StepFun calls it its flagship for agentic work"
+  ],
+  "why_it_matters": "Developers on OpenRouter gain another long-context MoE option for agent-style workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "StepFun released a 1M-context sparse MoE model on OpenRouter, expanding developer access to agentic models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openrouter.ai/stepfun/step-5-preview",
@@ -32,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

@@ -1,15 +1,28 @@
 {
   "id": "s-0f3b76bc480d",
   "slug": "gpt-6-astra",
-  "title": "GPT-6 Astra",
+  "title": "OpenAI begins rolling out GPT-6 Astra",
   "date": "2026-09-03T18:18:22Z",
   "category": "models",
   "tags": [
-    "gpt-6"
+    "openai",
+    "gpt-6 astra",
+    "openrouter",
+    "arc-agi-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has started releasing GPT-6 Astra, which the company describes as its most intelligent and aligned model to date. OpenAI reports leading performance in computer use, coding, cybersecurity, and science. The model has also appeared on OpenRouter and been evaluated on ARC-AGI-3 and in code review.",
+  "key_points": [
+    "OpenAI calls GPT-6 Astra its most intelligent and aligned model so far",
+    "The release targets computer use, coding, cybersecurity, and scientific tasks",
+    "GPT-6 Astra is available on OpenRouter and has been tested on ARC-AGI-3"
+  ],
+  "why_it_matters": "A new flagship release from OpenAI sets a fresh capability benchmark for developers, enterprises, and competing labs.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Stronger alignment and improved capabilities in science, coding, and cybersecurity point to useful progress.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/gpt-6-astra/",
@@ -56,6 +69,11 @@
   },
   "importance": 91,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:39Z"
 }

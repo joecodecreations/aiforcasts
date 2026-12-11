@@ -1,15 +1,26 @@
 {
   "id": "s-d3ef652e011a",
   "slug": "i-turned-jev-into-a-lousy-chatbot",
-  "title": "I turned Jev into a (lousy) chatbot",
+  "title": "Developer turns Jev into a chatbot on GitHub",
   "date": "2026-09-20T17:51:27Z",
   "category": "open-source",
   "tags": [
+    "jev",
+    "jevchat",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named jevchat turns Jev into a chatbot. The kyle-pena-nlp/jevchat repository invites contributions, and its author describes the result as a weak chatbot.",
+  "key_points": [
+    "kyle-pena-nlp/jevchat wraps Jev as a chatbot",
+    "The project is open for contributions on GitHub"
+  ],
+  "why_it_matters": "Open-source builders can inspect and extend a Jev-based chat experiment.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open GitHub experiment expands hands-on chatbot tinkering",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/kyle-pena-nlp/jevchat/",
@@ -32,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:45Z"
 }

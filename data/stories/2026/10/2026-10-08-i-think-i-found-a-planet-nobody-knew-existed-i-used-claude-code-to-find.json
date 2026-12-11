@@ -1,16 +1,25 @@
 {
   "id": "s-410738e99318",
   "slug": "i-think-i-found-a-planet-nobody-knew-existed-i-used-claude-code-to-find",
-  "title": "I think I found a planet nobody knew existed. I used Claude Code to find it",
+  "title": "Reddit user claims to have found a previously unknown planet using Claude Code",
   "date": "2026-10-08T07:07:34Z",
-  "category": "products",
+  "category": "science",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "reddit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on reddit.com claims its author discovered a previously unknown planet with the help of Claude Code. The claim comes from a user-submitted thread on the platform.",
+  "key_points": [
+    "A reddit.com user claims to have identified a previously unknown planet",
+    "The user says Claude Code assisted in the reported discovery"
+  ],
+  "why_it_matters": "The claim illustrates how individual users are applying coding assistants like Claude Code to amateur scientific exploration.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "An individual user applied an AI coding assistant to amateur astronomy, claiming a planet discovery",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reddit.com/r/ClaudeAI/s/mbe5IY2LF9",
@@ -29,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:39Z"
 }

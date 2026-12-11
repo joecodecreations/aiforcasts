@@ -5,12 +5,23 @@
   "date": "2026-10-28T17:01:23Z",
   "category": "models",
   "tags": [
-    "gemini-4",
-    "gemini"
+    "google",
+    "gemini 4 carbon",
+    "artificial analysis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google presents Gemini 4 Carbon as its strongest model, highlighting cybersecurity and long-horizon strengths. artificialanalysis.ai ranks it number 1 on the Artificial Analysis Intelligence Index v5.",
+  "key_points": [
+    "Google calls Gemini 4 Carbon its strongest model",
+    "Company highlights cybersecurity and long-horizon strengths",
+    "Ranks number 1 on Artificial Analysis Intelligence Index v5"
+  ],
+  "why_it_matters": "Teams picking a frontier model get a new Google option scored at the top of one major index.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Frontier model release emphasizing cybersecurity and long-horizon capabilities advances technical performance",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
@@ -39,6 +50,11 @@
   },
   "importance": 73,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:53Z"
 }

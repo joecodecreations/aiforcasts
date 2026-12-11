@@ -1,15 +1,26 @@
 {
   "id": "s-8040da37227a",
   "slug": "a-third-of-perplexity-s-citations-don-t-contain-the-number-they-re",
-  "title": "A third of Perplexity's citations don't contain the number they're cited for",
+  "title": "A third of Perplexity's citations miss the numbers they support",
   "date": "2026-09-02T13:49:23Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "perplexity"
+    "perplexity",
+    "haus research"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Haus Research checked 1,826 Perplexity citations attached to sentences that stated a figure and found 34.7% pointed to pages that would not open or contained none of the figures from that sentence. Scored per claim, 14.4% of 872 claims failed.",
+  "key_points": [
+    "Researchers reviewed 1,826 Perplexity citations tied to numeric claims",
+    "34.7% of citations lacked the cited figure or failed to open",
+    "14.4% of 872 claims failed when scored per claim"
+  ],
+  "why_it_matters": "Readers who trust Perplexity's numbered citations may rely on sources that do not back those figures.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Unsupported numeric citations weaken trust in AI search answers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hausresearch.com/reports/perplexity-citation-audit/",
@@ -32,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

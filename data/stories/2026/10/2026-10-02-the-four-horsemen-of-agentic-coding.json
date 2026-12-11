@@ -1,13 +1,22 @@
 {
   "id": "s-e0bdbfcb3f74",
   "slug": "the-four-horsemen-of-agentic-coding",
-  "title": "The Four Horsemen of Agentic Coding",
+  "title": "The four horsemen of agentic coding",
   "date": "2026-10-02T15:19:56Z",
-  "category": "products",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Substack essay argues that agentic coding brings four main harms: slop, alienation, deskilling, and team fallout.",
+  "key_points": [
+    "The piece names slop, alienation, deskilling, and team fallout",
+    "Focus is workplace downsides of agentic coding"
+  ],
+  "why_it_matters": "Teams adopting coding agents must weigh risks to quality, skills, and collaboration.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Highlights workplace harms from agentic coding, including low-quality output, worker alienation, deskilling, and team friction",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://distantprovince.substack.com/p/the-four-horsemen-of-agentic-coding",
@@ -30,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:30Z"
 }

@@ -11,7 +11,7 @@
 <article class="wrap story" style="--c:{{ s.cat.color }}">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/category/' ~ s.category ~ '/') }}">{{ s.cat.name }}</a> <span>/</span> <a href="{{ u('/archive/' ~ s.day[:4] ~ '/' ~ s.day[5:7] ~ '/' ~ s.day[8:] ~ '/') }}">{{ fmt_date(s.dt) }}</a></nav>
   <header class="story-head">
-    <p class="meta">{{ m.cat_pill(s.cat) }}<time datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt, 'day') }}</time></p>
+    <p class="meta">{{ m.side_tag(s) }}{{ m.cat_pill(s.cat) }}<time datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt, 'day') }}</time></p>
     <h1 class="story-title">{{ s.title }}</h1>
     <p class="story-dek">{{ plain(s.summary_text, 200) if s.summary_text|length > 220 else '' }}</p>
   </header>
@@ -39,6 +39,20 @@
         <p>{{ s.why_it_matters }}</p>
       </section>
       {% endif %}
+      {% set o = s.outlook %}
+      <section class="outlook-box outlook-{{ o.side }}" aria-labelledby="ol-h">
+        <h2 id="ol-h" class="story-h">AI future outlook</h2>
+        <div class="outlook-row">
+          <a class="side-tag side-tag-{{ o.side }} side-tag-lg" href="{{ u('/' ~ o.side ~ '/') }}">{{ m.side_icon(o.side) }}<span>{{ 'Good AI' if o.side == 'good' else 'Bad AI' }}</span></a>
+          <div class="outlook-scale" role="img" aria-label="Outlook score {{ '%+d' % o.score }} on a scale from -100 (bad AI future) to +100 (good AI future)">
+            <span class="outlook-track"></span><span class="outlook-mid"></span>
+            <span class="outlook-mark" style="left:{{ (o.score + 100) / 2 }}%"><b>{{ '%+d' % o.score }}</b></span>
+            <span class="outlook-ends"><span>−100 bad</span><span>good +100</span></span>
+          </div>
+        </div>
+        {% if o.why %}<p class="outlook-why">{{ o.why }}{% if not o.why.endswith('.') %}.{% endif %}</p>{% endif %}
+        <p class="small muted">{% if o.by == 'ai' %}Scored by AI from the story and its sources.{% else %}Provisional score from keyword and field rules; an AI read will replace it.{% endif %} <a href="{{ u('/data/') }}">How Good vs Bad AI is measured</a></p>
+      </section>
       <section aria-labelledby="src-h">
         <h2 id="src-h" class="story-h">Read the original reporting</h2>
         <ol class="sources">

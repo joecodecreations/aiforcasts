@@ -1,15 +1,28 @@
 {
   "id": "s-317971da35b1",
   "slug": "clef-open-weight-decision-models-and-new-rl-fine-tuning-platform",
-  "title": "Clef: Open-weight decision models, and new RL fine-tuning platform",
+  "title": "Cloudflare launches Clef open-weight decision models and RL fine-tuning",
   "date": "2026-10-01T16:18:57Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "cloudflare",
+    "clef",
+    "clef-flash",
+    "workers ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cloudflare is introducing Clef and Clef-flash, open-weight decision models hosted on Workers AI for classification and agent-style workflows. It is also launching a reinforcement learning platform so developers can fine-tune decision models on their own data.",
+  "key_points": [
+    "Cloudflare released Clef and Clef-flash as open-weight decision models",
+    "The models run on Workers AI for classification and agent workflows",
+    "A new RL platform supports fine-tuning with developer-owned data"
+  ],
+  "why_it_matters": "Builders can deploy open decision models on Workers AI and adapt them with private training data.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open-weight decision models and reinforcement learning fine-tuning expand developer access to customizable AI workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.cloudflare.com/clef-decision-models/",
@@ -32,6 +45,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:24Z"
 }

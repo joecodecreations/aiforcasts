@@ -1,16 +1,26 @@
 {
   "id": "s-092c8de02e8b",
   "slug": "our-decision-on-cursor-following-its-acquisition-by-spacex",
-  "title": "Our decision on Cursor following its acquisition by SpaceX",
+  "title": "OpenAI winds down model contract with Cursor after SpaceX acquisition",
   "date": "2026-08-29T01:47:53Z",
-  "category": "funding",
+  "category": "companies",
   "tags": [
+    "openai",
     "cursor",
-    "openai"
+    "spacex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced that it will wind down its contract supplying OpenAI models to Cursor. According to OpenAI, the decision follows SpaceX's acquisition of Cursor.",
+  "key_points": [
+    "OpenAI is ending its agreement to supply models to Cursor",
+    "The move follows the acquisition of Cursor by SpaceX"
+  ],
+  "why_it_matters": "Developers using Cursor could lose access to OpenAI models as ownership shifts to SpaceX.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Platform consolidation and terminated model contracts reduce interoperability and choice for software developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
@@ -33,6 +43,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

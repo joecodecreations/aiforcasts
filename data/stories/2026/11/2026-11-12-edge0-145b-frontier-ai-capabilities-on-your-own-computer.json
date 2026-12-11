@@ -1,15 +1,26 @@
 {
   "id": "s-f980cc1f1e21",
   "slug": "edge0-145b-frontier-ai-capabilities-on-your-own-computer",
-  "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
+  "title": "Edge0-145B brings large AI models to personal computers",
   "date": "2026-11-12T23:06:17Z",
   "category": "models",
   "tags": [
-    "qwen3.8"
+    "edge0-145b",
+    "qwen3.8-flash-next",
+    "edge0.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Edge0-145B is a large AI model designed to run locally on personal computers, according to edge0.ai. Built on Qwen3.8-Flash-Next, the release uses model redesign, post-training, and inference optimization to deliver frontier capabilities on consumer hardware.",
+  "key_points": [
+    "Edge0-145B is built on top of Qwen3.8-Flash-Next",
+    "The release combines model redesign, post-training, and inference optimization for local execution"
+  ],
+  "why_it_matters": "Running large AI models directly on personal computers lowers reliance on cloud infrastructure for developers and end users.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Runs a large frontier-capable model locally on personal computers, reducing cloud dependence",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
@@ -32,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:01Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-7a364f356aab",
   "slug": "advanced-coding-in-low-resource-programming-languages",
-  "title": "Advanced coding in low-resource programming languages",
+  "title": "OpenAI expands ChatGPT coding for low-resource programming languages",
   "date": "2026-10-20T17:43:11Z",
-  "category": "safety",
+  "category": "products",
   "tags": [
     "openai",
-    "chatgpt"
+    "chatgpt",
+    "sqlite",
+    "cobol"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says it is strengthening ChatGPT for programming languages with scarcer training data. The company also introduced new evaluations covering software engineering, SQLite, and COBOL migration.",
+  "key_points": [
+    "OpenAI is improving ChatGPT on low-resource programming languages",
+    "New evaluations cover software engineering, SQLite, and COBOL migration"
+  ],
+  "why_it_matters": "Developers working in less common languages get clearer measures of ChatGPT coding help.",
+  "outlook": {
+    "side": "good",
+    "score": 28,
+    "why": "Stronger ChatGPT coding help and evals for low-resource languages",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/low-resource-programming-languages/",
@@ -33,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:58Z"
 }

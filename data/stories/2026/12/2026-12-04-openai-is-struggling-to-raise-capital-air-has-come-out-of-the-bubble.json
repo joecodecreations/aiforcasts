@@ -1,15 +1,24 @@
 {
   "id": "s-0f95fa92ee4c",
   "slug": "openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble",
-  "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+  "title": "OpenAI struggles to meet lowered fundraising target amid investor skepticism",
   "date": "2026-12-04T04:14:12Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is having difficulty reaching a recent fundraising goal even after reducing the target, according to Futurism. The report notes that investors remain skeptical of the company's spending.",
+  "key_points": [
+    "OpenAI is struggling to meet a recent fundraising goal despite lowering the target",
+    "Futurism reports that investors remain skeptical about the company's spending"
+  ],
+  "why_it_matters": "Tighter investor scrutiny on AI spending could make it harder for frontier labs to finance large capital requirements.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Investor skepticism over high AI spending has made it harder for OpenAI to reach even a lowered fundraising target",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
@@ -32,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:02Z"
 }

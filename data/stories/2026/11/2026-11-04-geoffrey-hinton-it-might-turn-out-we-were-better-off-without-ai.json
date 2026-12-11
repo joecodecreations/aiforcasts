@@ -3,13 +3,24 @@
   "slug": "geoffrey-hinton-it-might-turn-out-we-were-better-off-without-ai",
   "title": "Geoffrey Hinton: it might turn out we were better off without AI",
   "date": "2026-11-04T10:23:34Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
-    "geoffrey-hinton"
+    "geoffrey hinton",
+    "the guardian"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Guardian, Nobel winner Geoffrey Hinton warns that AI could be close to causing a major incident, such as a power or banking shutdown. He suggests people might eventually conclude they were better off without the technology.",
+  "key_points": [
+    "Geoffrey Hinton warns AI could trigger a major incident",
+    "Scenarios cited include power or banking shutdowns",
+    "The Guardian reports he questions whether adopting AI was wise"
+  ],
+  "why_it_matters": "A leading AI figure’s warning raises the stakes for builders, operators and regulators preparing for high-impact failures.",
+  "outlook": {
+    "side": "bad",
+    "score": -68,
+    "why": "Hinton warns AI may cause major power or banking failures and questions adoption wisdom",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai",
@@ -32,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:22Z"
 }

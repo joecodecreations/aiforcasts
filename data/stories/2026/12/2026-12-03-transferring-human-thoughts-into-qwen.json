@@ -1,15 +1,26 @@
 {
   "id": "s-5a4c2b6e8ef8",
   "slug": "transferring-human-thoughts-into-qwen",
-  "title": "Transferring human thoughts into Qwen",
+  "title": "RuxyTrace maps human brain recordings into Qwen",
   "date": "2026-12-03T13:20:42Z",
-  "category": "models",
+  "category": "research",
   "tags": [
+    "ruxytrace",
     "qwen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project published by RuxyTrace trained a small adapter to translate public brain recordings directly into the Qwen model. According to RuxyTrace, Qwen then generated text matching sentences that a person spoke only silently in their head. The method requires implanted electrodes and a cooperative participant, meaning it cannot read thoughts without consent.",
+  "key_points": [
+    "RuxyTrace trained a compact adapter to connect public brain recordings to Qwen",
+    "The setup produced written sentences that a participant thought silently",
+    "The technique requires implanted electrodes and a willing speaker, preventing involuntary use"
+  ],
+  "why_it_matters": "Connecting neural recordings to language models shows a path for brain-computer interfaces while highlighting the hardware and consent limits of current methods.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Research links brain recordings to Qwen to decode silent speech, advancing assistive brain-computer interfaces while noting consent limits",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ruxytrace.com/research/thought-transfer/",
@@ -32,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:19Z"
 }

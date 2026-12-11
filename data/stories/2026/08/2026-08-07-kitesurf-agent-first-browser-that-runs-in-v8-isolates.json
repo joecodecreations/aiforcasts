@@ -1,13 +1,29 @@
 {
   "id": "s-6f79108c376f",
   "slug": "kitesurf-agent-first-browser-that-runs-in-v8-isolates",
-  "title": "Kitesurf: Agent-first browser that runs in V8 isolates",
+  "title": "Cloudflare introduces Kitesurf, an agent-first browser in V8 isolates",
   "date": "2026-08-07T10:42:07Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cloudflare",
+    "kitesurf",
+    "workers",
+    "v8",
+    "agentic cloud"
+  ],
+  "summary": "Cloudflare announced Kitesurf, a stateless web browser built for AI agents that runs in V8 isolates on top of Workers, according to the Cloudflare Blog. The company designed Kitesurf for what it calls the Agentic Cloud, aiming to give agents a scalable and lower-cost way to browse the web.",
+  "key_points": [
+    "Cloudflare launched Kitesurf, a stateless browser built specifically for AI agents",
+    "The browser runs in V8 isolates on top of Cloudflare Workers",
+    "Cloudflare positioned Kitesurf as a scalable, cost-effective tool for the Agentic Cloud"
+  ],
+  "why_it_matters": "Dedicated, lightweight browsers running in isolates could lower the cost and complexity of deploying web-browsing AI agents at scale.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Cheaper, scalable browser infrastructure makes building and running AI agents more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.cloudflare.com/kitesurf/",
@@ -30,6 +46,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:46Z"
 }

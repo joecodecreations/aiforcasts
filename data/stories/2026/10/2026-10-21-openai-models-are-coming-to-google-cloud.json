@@ -3,16 +3,27 @@
   "slug": "openai-models-are-coming-to-google-cloud",
   "title": "OpenAI models are coming to Google Cloud",
   "date": "2026-10-21T12:53:11Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
     "openai",
-    "google",
+    "google cloud",
     "codex",
-    "gemini"
+    "gemini",
+    "model garden",
+    "google cloud marketplace"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI and Google Cloud are making OpenAI frontier models and Codex workflows available on Google Cloud, according to OpenAI. The offerings will appear in Gemini's Model Garden and be accessible via Google Cloud Marketplace.",
+  "key_points": [
+    "OpenAI frontier models and Codex workflows are launching on Google Cloud",
+    "Customers will access the models in Gemini's Model Garden through Google Cloud Marketplace"
+  ],
+  "why_it_matters": "Enterprise teams already running on Google Cloud can adopt OpenAI models and Codex workflows through their existing marketplace.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "OpenAI models and Codex workflows become available via Google Cloud marketplace",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/openai-models-google-cloud/",
@@ -35,6 +46,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:28Z"
 }

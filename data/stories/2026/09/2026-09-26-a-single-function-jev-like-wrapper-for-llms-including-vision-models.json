@@ -1,13 +1,28 @@
 {
   "id": "s-d9992d6332e0",
   "slug": "a-single-function-jev-like-wrapper-for-llms-including-vision-models",
-  "title": "A single function Jev-like wrapper for LLMs, including vision models",
+  "title": "A single-function Jev-like wrapper for LLMs and vision models",
   "date": "2026-09-26T04:20:58Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "jev",
+    "openjev",
+    "semif",
+    "llms"
+  ],
+  "summary": "According to allanrbo.blogspot.com, a single-function wrapper brings Jev-like behavior to LLMs, including vision models. The author points to interest in Jev and self-hostable efforts such as OpenJev and SemIf.",
+  "key_points": [
+    "One function wraps LLMs with Jev-like decision behavior",
+    "Vision models are supported alongside text LLMs",
+    "OpenJev and SemIf are cited as related self-hostable projects"
+  ],
+  "why_it_matters": "Simple Jev-style wrappers make probabilistic decisions easier to add across text and vision models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A lightweight wrapper makes Jev-style probabilistic decisions easier to add across text and vision models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html",
@@ -30,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:56Z"
 }

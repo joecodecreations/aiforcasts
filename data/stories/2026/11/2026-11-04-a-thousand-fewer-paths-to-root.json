@@ -1,15 +1,25 @@
 {
   "id": "s-a4f4c423c542",
   "slug": "a-thousand-fewer-paths-to-root",
-  "title": "A thousand fewer paths to root",
+  "title": "OpenAI autonomous pipeline finds and patches 948 Linux kernel flaws",
   "date": "2026-11-04T23:33:14Z",
   "category": "security",
   "tags": [
-    "openai"
+    "openai",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI developed an autonomous pipeline that discovered, verified, and wrote patches for 948 local privilege-escalation flaws in the Linux kernel, according to the company.",
+  "key_points": [
+    "OpenAI built an autonomous security pipeline targeting the Linux kernel",
+    "The system identified and verified 948 local privilege-escalation flaws and produced patches for them"
+  ],
+  "why_it_matters": "Automated vulnerability discovery and patching at this scale could accelerate security fixes for widely deployed infrastructure like Linux.",
+  "outlook": {
+    "side": "good",
+    "score": 78,
+    "why": "Autonomous pipeline finds and patches 948 Linux privilege-escalation flaws at large scale",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
@@ -32,6 +42,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:46Z"
 }

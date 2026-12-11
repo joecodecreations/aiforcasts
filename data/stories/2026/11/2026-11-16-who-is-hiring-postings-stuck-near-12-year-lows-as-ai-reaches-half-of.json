@@ -1,13 +1,24 @@
 {
   "id": "s-3b862515bade",
   "slug": "who-is-hiring-postings-stuck-near-12-year-lows-as-ai-reaches-half-of",
-  "title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
+  "title": "Hacker News job postings sit near 12-year lows as AI appears in over half",
   "date": "2026-11-16T01:31:30Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "According to Hacker News Hiring Trends, monthly \"Who is Hiring?\" job listings in November 2026 remain close to 12-year lows. At the same time, more than half of all listed roles now reference AI, alongside the tracker's breakdown of top programming languages and technologies.",
+  "key_points": [
+    "Hacker News \"Who is Hiring?\" listings remain close to 12-year lows in November 2026",
+    "Over half of the posted roles on the board now mention AI"
+  ],
+  "why_it_matters": "The data signals a tight software hiring market where AI skills are increasingly central to the roles that remain open.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Hacker News hiring near 12-year lows while over half of roles require AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.hntrends.com/2026/november.html",
@@ -30,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:23Z"
 }

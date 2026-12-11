@@ -4,10 +4,21 @@
   "title": "Detecting and countering misuse of AI: September 2026",
   "date": "2026-09-10T17:23:42Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "anthropic"
+  ],
+  "summary": "Anthropic published a September 2026 report detailing case studies of malicious actors it disrupted from December 2025 through August 2026. The company said the cases spanned 7 categories of harm, including biological misuse and cyber operations.",
+  "key_points": [
+    "Anthropic detailed disruptions of malicious actors carried out from December 2025 through August 2026",
+    "The report covers 7 harm categories, ranging from biological misuse to cyber operations"
+  ],
+  "why_it_matters": "Public misuse reports show how AI labs detect and disrupt harmful activity across cyber and biological domains.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Disrupting malicious actors and publishing misuse case studies supports stronger AI safety practices.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
@@ -30,6 +41,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

@@ -1,15 +1,29 @@
 {
   "id": "s-513f706570e2",
   "slug": "kev-tiny-jev-like-family-of-decision-models-built-on-top-of-qwen3-5",
-  "title": "Kev: Tiny Jev-like family of decision models built on top of Qwen3.5",
+  "title": "Kev offers tiny open-source decision models built on Qwen3.5 and Qwen3.8",
   "date": "2026-09-21T07:11:55Z",
   "category": "open-source",
   "tags": [
-    "qwen3.5"
+    "kev",
+    "qwen3.5",
+    "qwen3.8",
+    "jaredpalmer",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Kev, published under the repository jaredpalmer/kev, introduces a compact family of Jev-like decision models. Built on top of Qwen3.5 and Qwen3.8, the models are designed so users can train and run them independently.",
+  "key_points": [
+    "Kev is a small Jev-like family of decision models hosted on GitHub",
+    "The project builds on Qwen3.5 and Qwen3.8 base models",
+    "Users can train and run the models on their own hardware"
+  ],
+  "why_it_matters": "Compact open-source decision models make it easier for individual developers to train and deploy specialized tools without large budgets.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Small open-source models that anyone can train and run broaden access to AI development.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/jaredpalmer/kev/tree/main",
@@ -32,6 +46,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:32Z"
 }

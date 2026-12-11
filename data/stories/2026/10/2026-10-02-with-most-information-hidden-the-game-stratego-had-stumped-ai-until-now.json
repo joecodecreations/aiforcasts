@@ -1,13 +1,25 @@
 {
   "id": "s-f52e74133e2d",
   "slug": "with-most-information-hidden-the-game-stratego-had-stumped-ai-until-now",
-  "title": "With most information hidden, the game Stratego had stumped AI until now",
+  "title": "AI overcomes hidden information to play Stratego",
   "date": "2026-10-02T14:11:24Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "stratego",
+    "ars technica"
+  ],
+  "summary": "An AI system has addressed the challenge of playing Stratego, a game where most information remains concealed, according to Ars Technica. The approach relies on a second neural network designed to estimate the identities of hidden game pieces.",
+  "key_points": [
+    "Stratego previously posed a major obstacle for AI because most game information stays hidden",
+    "Researchers used a second neural network to predict the identities of concealed pieces"
+  ],
+  "why_it_matters": "Handling imperfect information in complex games helps researchers build AI systems for real-world decisions with incomplete data.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Advancing AI reasoning under hidden information supports research into real-world decision-making with incomplete data",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget/",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:33Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-8ac7ef403b22",
   "slug": "we-must-return-to-the-office-to-use-ai-in-person",
-  "title": "We Must Return to the Office to Use AI in Person",
+  "title": "McSweeney's Internet Tendency publishes piece on in-office schedules for AI",
   "date": "2026-09-08T13:41:25Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "mcsweeney's internet tendency"
+  ],
+  "summary": "McSweeney's Internet Tendency published a piece about returning to physical offices to use AI tools. The article opens with a narrator questioning whether a 6-day, 14-hour daily office schedule is needed simply to click a generate button.",
+  "key_points": [
+    "McSweeney's Internet Tendency published an article focused on in-office work requirements for AI users",
+    "The piece references a 6-day, 14-hour daily schedule centered on clicking a generate button"
+  ],
+  "why_it_matters": "The piece reflects ongoing workplace tension between strict in-office attendance policies and the growing reliance on automated AI tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Highlights workplace strain from demanding in-office schedules tied to routine AI tasks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mcsweeneys.net/articles/why-we-must-return-to-the-office-to-use-ai-in-person",
@@ -30,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:27Z"
 }

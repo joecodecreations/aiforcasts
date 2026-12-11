@@ -7,9 +7,17 @@
   "tags": [
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Economist published an article describing Nvidia as the central bank of AI, highlighting the chipmaker's central financial and infrastructure role in the artificial intelligence industry.",
+  "key_points": [
+    "The Economist compares Nvidia to a central bank for the artificial intelligence sector"
+  ],
+  "why_it_matters": "Nvidia's central position in AI hardware and financing shapes compute supply and costs across the entire industry.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Comparing one chipmaker to a central bank points to heavy concentration of power in AI infrastructure.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.economist.com/interactive/briefing/2026/09/03/nvidia-is-the-central-bank-of-ai",
@@ -28,6 +36,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

@@ -1,17 +1,25 @@
 {
   "id": "s-a51ad146dc6b",
   "slug": "glm-5-3-is-now-open-weight",
-  "title": "GLM-5.3 is now open-weight",
+  "title": "GLM-5.3 launches as a 753B-parameter open-weight model",
   "date": "2026-08-28T15:20:13Z",
   "category": "open-source",
   "tags": [
     "glm-5.3",
-    "open-weights",
-    "hugging-face"
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GLM-5.3 has been released as an open-weight text generation model with 753 billion parameters. According to Hugging Face, users can now download the model, inspect its files, and run it through the platform.",
+  "key_points": [
+    "GLM-5.3 is a 753 billion parameter text generation model",
+    "The model weights are available to download and run on Hugging Face"
+  ],
+  "why_it_matters": "Releasing a 753 billion parameter model as open-weight gives researchers and developers broader access to large-scale text generation.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-weight releases of large models broaden access for independent developers and researchers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/zai-org/GLM-5.3",
@@ -34,6 +42,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

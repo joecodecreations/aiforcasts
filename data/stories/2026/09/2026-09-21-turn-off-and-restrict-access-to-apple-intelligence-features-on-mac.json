@@ -1,16 +1,26 @@
 {
   "id": "s-971e342da5bd",
   "slug": "turn-off-and-restrict-access-to-apple-intelligence-features-on-mac",
-  "title": "Turn off and restrict access to Apple Intelligence features on Mac",
+  "title": "Apple explains how to turn off Apple Intelligence on Mac",
   "date": "2026-09-21T17:30:21Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "apple",
-    "apple-intelligence"
+    "apple intelligence",
+    "mac"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple published guidance on turning off and restricting access to Apple Intelligence features on Mac. According to Apple, Mac users can disable or limit those features.",
+  "key_points": [
+    "Apple issued Mac guidance for disabling Apple Intelligence",
+    "Users can also restrict access to Apple Intelligence features"
+  ],
+  "why_it_matters": "Mac admins and privacy-minded users get official controls for Apple Intelligence.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Official off switches give users and admins control over on-device AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://support.apple.com/guide/mac-help/turn-restrict-access-apple-intelligence-mchlb2e44f94/mac",
@@ -29,6 +39,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:39Z"
 }

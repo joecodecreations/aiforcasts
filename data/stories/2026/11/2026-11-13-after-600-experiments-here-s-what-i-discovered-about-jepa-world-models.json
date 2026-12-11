@@ -1,13 +1,25 @@
 {
   "id": "s-ea0776201252",
   "slug": "after-600-experiments-here-s-what-i-discovered-about-jepa-world-models",
-  "title": "After 600 experiments, here's what I discovered about JEPA world models",
+  "title": "Researcher shares findings on JEPA world models after 600 experiments",
   "date": "2026-11-13T17:55:28Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "haddy alchaer",
+    "jepa"
+  ],
+  "summary": "Haddy Alchaer published findings on JEPA world models based on 600 experiments. According to Alchaer, current debate in the field centers on how world models should work, with most focus placed on generative models that forecast the future by producing pixel-level outputs.",
+  "key_points": [
+    "Haddy Alchaer ran 600 experiments to study JEPA world models",
+    "Generative world models currently draw most attention by predicting future states in pixels"
+  ],
+  "why_it_matters": "Experimental results on JEPA architectures inform researchers evaluating alternatives to pixel-based generative world models.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Hundreds of JEPA experiments inform research beyond pixel-generative world models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://haddyalchaer.com/jepa",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:33Z"
 }

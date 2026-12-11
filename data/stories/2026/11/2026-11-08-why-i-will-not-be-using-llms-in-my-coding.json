@@ -1,13 +1,25 @@
 {
   "id": "s-70c6ac8d89e2",
   "slug": "why-i-will-not-be-using-llms-in-my-coding",
-  "title": "Why I will not be using LLMs in my coding",
+  "title": "Developer says they will not use LLMs for coding",
   "date": "2026-11-08T12:14:10Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "llms",
+    "drupal"
+  ],
+  "summary": "According to polso.info, a developer has written that they will not use LLMs in their coding. The post appears on a site that covers Drupal, tech, and related geek topics.",
+  "key_points": [
+    "A polso.info author rejects LLMs for coding work",
+    "The site focuses on Drupal and related tech topics"
+  ],
+  "why_it_matters": "The post records one developer's choice to keep LLMs out of their coding workflow.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "A developer publicly rejects using LLMs in their coding workflow",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.polso.info/why-i-will-not-be-using-llms-coding",
@@ -26,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:26Z"
 }

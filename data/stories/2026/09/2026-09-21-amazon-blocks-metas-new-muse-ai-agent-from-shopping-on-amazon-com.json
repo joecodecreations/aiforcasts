@@ -1,16 +1,26 @@
 {
   "id": "s-1737e5af7dda",
   "slug": "amazon-blocks-metas-new-muse-ai-agent-from-shopping-on-amazon-com",
-  "title": "Amazon blocks Meta’s new Muse AI agent from shopping on amazon.com",
+  "title": "Amazon blocks Meta's Muse AI agent from shopping on amazon.com",
   "date": "2026-09-21T17:00:23Z",
   "category": "companies",
   "tags": [
     "amazon",
-    "meta"
+    "meta",
+    "muse"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Amazon has blocked Meta's new Muse AI shopping agent from operating on amazon.com, according to Forbes. The move prevents the automated tool from making purchases on the retail platform.",
+  "key_points": [
+    "Amazon restricted Meta's Muse AI agent from accessing amazon.com for shopping",
+    "Forbes reported the block on the newly introduced Meta agent"
+  ],
+  "why_it_matters": "Retailers blocking third-party shopping agents shows how major platforms are controlling automated access to their storefronts.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Platform restrictions on third-party AI agents limit open competition and user choice in automated shopping.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.forbes.com/sites/jonmarkman/2026/09/21/amazon-blocks-metas-new-muse-ai-agent-from-shopping-on-amazoncom/",
@@ -29,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:32Z"
 }

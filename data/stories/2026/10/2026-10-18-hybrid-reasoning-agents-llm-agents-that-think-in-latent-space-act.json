@@ -1,13 +1,26 @@
 {
   "id": "s-a5bb32320853",
   "slug": "hybrid-reasoning-agents-llm-agents-that-think-in-latent-space-act",
-  "title": "Hybrid Reasoning Agents: LLM agents that think in latent space, act through text",
+  "title": "Hybrid Reasoning Agents think in latent space and act in text",
   "date": "2026-10-18T20:48:14Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "hybridagents",
+    "arxiv"
+  ],
+  "summary": "An arXiv paper proposes Hybrid Reasoning Agents, or HybridAgents, that reason in latent space while still taking actions through text. The authors say today's LLM agents stay stuck in text for both thought and interaction, while pure latent reasoning lacks tool use and transparency, and HybridAgents are meant to move between those modes.",
+  "key_points": [
+    "arXiv paper introduces Hybrid Reasoning Agents, also called HybridAgents",
+    "Design thinks in latent space and acts externally through text",
+    "Aims to combine latent efficiency with tool use and clearer reasoning"
+  ],
+  "why_it_matters": "Agent researchers get a concrete design for pairing efficient internal reasoning with text-based tool use.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Research combines efficient latent-space reasoning with transparent text-based tool use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2610.18861",
@@ -26,6 +39,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:14Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-2a70d59635a9",
   "slug": "training-a-4b-model-to-produce-81-faster-query-plans-than-postgres",
-  "title": "Training a 4B model to produce 81% faster query plans than Postgres",
+  "title": "Training a 4B Qwen model to produce 81% faster query plans than Postgres",
   "date": "2026-09-16T18:50:00Z",
   "category": "models",
   "tags": [
-    "qwen"
+    "qwen",
+    "postgres",
+    "rohan bansal"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A write-up by Rohan Bansal describes training a 4B Qwen model to generate database query plans that run 81% faster than Postgres. The project uses agentic reinforcement learning to teach the model query optimization.",
+  "key_points": [
+    "A 4B Qwen model was trained to generate query plans 81% faster than Postgres",
+    "Rohan Bansal used agentic reinforcement learning to train the model for query optimization"
+  ],
+  "why_it_matters": "Small models trained with reinforcement learning could automate database tuning and speed up software infrastructure.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Smaller models optimizing database queries can improve software efficiency with modest compute.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rohanbansal.com/qorl",
@@ -32,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

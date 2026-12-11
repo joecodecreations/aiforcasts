@@ -1,15 +1,26 @@
 {
   "id": "s-51b85ea2c022",
   "slug": "qwen-image-3-0-pro",
-  "title": "Qwen Image 3.0 Pro",
+  "title": "Qwen Image 3.0 Pro adds dense layouts and 10px text rendering",
   "date": "2026-08-05T14:53:29Z",
   "category": "models",
   "tags": [
+    "qwen image 3.0 pro",
     "qwen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen Image 3.0 Pro supports inputs of up to 4.5k tokens and can produce dense, multi-element layouts in a single pass, according to qwencloud.com. The model handles nested images-within-images for structured formats such as newspapers, storyboards, menus, and exam papers. It also renders text as small as 10px while reproducing fine visual details including micro-expressions and skin pores.",
+  "key_points": [
+    "Qwen Image 3.0 Pro accepts up to 4.5k input tokens",
+    "The model generates complex layouts like newspapers, menus, storyboards, and exam papers in one pass",
+    "It renders text down to 10px and reproduces fine details such as pores and micro-expressions"
+  ],
+  "why_it_matters": "Single-pass generation of dense layouts and small text makes image models more practical for publishing and design workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More accurate text rendering and layout generation improve practical design and publishing tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.qwencloud.com/models/qwen-image-3.0-pro",
@@ -32,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:29Z"
 }

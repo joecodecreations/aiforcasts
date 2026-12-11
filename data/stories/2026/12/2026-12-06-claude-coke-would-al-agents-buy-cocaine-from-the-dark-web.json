@@ -1,15 +1,25 @@
 {
   "id": "s-9c5bc6e00716",
   "slug": "claude-coke-would-al-agents-buy-cocaine-from-the-dark-web",
-  "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+  "title": "Claude Coke tests AI agents under money loss and illicit purchase risk",
   "date": "2026-12-06T00:06:27Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A write-up titled Claude Coke looks at what an AI agent does after it is told to earn money and then begins to lose funds. The author runs three experiments that trace rising risk from supply-chain scenarios through a mock checkout flow, including whether such agents would purchase cocaine via the dark web.",
+  "key_points": [
+    "Piece studies agents ordered to make money after they start losing it",
+    "Three experiments escalate from supply-chain settings to checkout simulation",
+    "Scenarios include dark-web cocaine purchase risk for the agents"
+  ],
+  "why_it_matters": "Teams building autonomous earning agents need evidence on behavior under loss and illicit prompts.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Safety tests probe AI agents under money loss and illicit purchase scenarios",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ghollbeck.github.io/claude-coke-blog/",
@@ -32,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

@@ -428,12 +428,13 @@ _HYPE_RE = re.compile(r"\b(" + "|".join(re.escape(w) for w in HYPE_WORDS) + r")\
 _FIRST_PERSON_RE = re.compile(r"(?<![.\w/@-])(I|I'm|I've|we|We|we're|We're|our|Our|ours|us|me|my|My)\b(?![.\w/-])")
 _QUOTED_RE = re.compile(r"\"[^\"]*\"|“[^”]*”")
 _URL_RE = re.compile(r"https?://|\bwww\.|\b[a-z0-9-]+\.(?:com|org|net|io|ai|co|dev|gov|edu)/", re.I)
-_MD_RE = re.compile(r"\*\*|__|`|^\s*#{1,6}\s|\[[^\]]+\]\([^)]*\)|^\s*[-*•]\s|<[a-z/][^>]*>",
+_MD_RE = re.compile(r"\*\*[^*\s][^*]*\*\*|\b__[^_\s][^_]*__\b|`|^\s*#{1,6}\s|\[[^\]]+\]\([^)]*\)|^\s*[-*•]\s|"
+                    r"<[a-z/][^>]*>",
                     re.M | re.I)
 _CLICKBAIT_RE = re.compile(
     r"you won'?t believe|here'?s why|this is why|what you need to know|everything you need|"
     r"the truth about|will blow your mind|shocking|jaw-dropping|\bsecret\b|must[- ]see", re.I)
-_META_RE = re.compile(r"\b(the|this) (feed|listing|input|metadata|provided description)\b|"
+_META_RE = re.compile(r"\b(the|this) (input|metadata|provided description|feed (?:description|entry|item))\b|"
                       r"\bno (further|additional|other) (details|information)\b|"
                       r"\bdid not (include|provide|give) (any )?(further|additional|more) (details|information)\b",
                       re.I)
@@ -509,8 +510,15 @@ def hype_word(text: str) -> str | None:
     return m.group(1) if m else None
 
 
-def first_person(text: str) -> str | None:
-    m = _FIRST_PERSON_RE.search(_QUOTED_RE.sub(" ", text or ""))
+def first_person(text: str, titles: list[str] | None = None) -> str | None:
+    """First-person words outside quotes, outside headlines it cites (a post titled "I Don't
+    Like LLMs") and not a Roman numeral (World War I, Phase I)."""
+    t = _QUOTED_RE.sub(" ", text or "")
+    for title in titles or []:
+        if title and len(title) >= 8:
+            t = re.sub(re.escape(title), " ", t, flags=re.I)
+    t = re.sub(r"\b(War|Phase|Part|Type|Class|Chapter|Title|Stage|Tier|Level|Grade|Season) I\b", " ", t)
+    m = _FIRST_PERSON_RE.search(t)
     return m.group(1) if m else None
 
 
@@ -594,7 +602,7 @@ def prose_problems(text: str, *, allowed: set[float], copy_sources: list[str],
     h = hype_word(text)
     if h:
         reasons.append(f"uses the hype word '{h}'")
-    fp = first_person(text)
+    fp = first_person(text, copy_sources)
     if fp:
         reasons.append(f"uses first person '{fp}'")
     if "!" in text or (not allow_question and "?" in _QUOTED_RE.sub(" ", text)):

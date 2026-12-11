@@ -1,16 +1,26 @@
 {
   "id": "s-8fb31a39b25a",
   "slug": "speculative-decoding-in-vllm-on-amd-gpus",
-  "title": "Speculative Decoding in vLLM on AMD GPUs",
+  "title": "Speculative decoding in vLLM on AMD GPUs",
   "date": "2026-09-07T09:26:41Z",
   "category": "hardware",
   "tags": [
     "vllm",
     "amd"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "vllm.ai walks through how to run speculative decoding with vLLM on AMD GPUs. The guide explains draft-and-verify mechanics plus methods such as MTP, EAGLE-3, DFlash and DSpark. It also covers configuration, tuning and benchmarks.",
+  "key_points": [
+    "Guide covers speculative decoding for vLLM on AMD GPUs",
+    "Includes MTP, EAGLE-3, DFlash and DSpark",
+    "Covers draft-and-verify, configuration and tuning"
+  ],
+  "why_it_matters": "Faster inference on AMD GPUs gives builders more hardware choices for serving models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Broader GPU support can lower serving costs and widen access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://vllm.ai/blog/2026-08-23-speculative-decoding-amd-gpus",
@@ -33,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:24Z"
 }

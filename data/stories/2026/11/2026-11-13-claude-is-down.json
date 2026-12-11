@@ -1,15 +1,25 @@
 {
   "id": "s-22bcd83804c6",
   "slug": "claude-is-down",
-  "title": "Claude Is Down",
+  "title": "Claude is down",
   "date": "2026-11-13T10:20:09Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reports that Claude is down and documents the service's incident and scheduled maintenance history.",
+  "key_points": [
+    "Anthropic reports Claude is down",
+    "Incident and scheduled maintenance history is also documented"
+  ],
+  "why_it_matters": "Outages block users and developers who rely on Claude for daily work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "A service outage disrupts users and developers relying on Claude for daily work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/history",
@@ -28,6 +38,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:43Z"
 }

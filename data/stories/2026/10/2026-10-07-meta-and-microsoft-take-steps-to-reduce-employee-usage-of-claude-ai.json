@@ -7,11 +7,20 @@
   "tags": [
     "meta",
     "microsoft",
-    "claude"
+    "claude ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta and Microsoft are putting new measures in place to curb how much their employees use Claude AI, according to RS Web Solutions (RSWEBSOLS). The report focuses on workplace restrictions targeting the assistant at both companies.",
+  "key_points": [
+    "Meta and Microsoft are introducing measures to limit employee use of Claude AI",
+    "RS Web Solutions (RSWEBSOLS) reported the workplace restrictions at both companies"
+  ],
+  "why_it_matters": "Limits on Claude AI at Meta and Microsoft show major technology firms actively managing which third-party AI tools employees can use at work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Meta and Microsoft are restricting employee access to Claude AI, limiting workplace tool choice",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.rswebsols.com/news/meta-and-microsoft-take-steps-to-reduce-employee-usage-of-claude-ai/",
@@ -34,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:39Z"
 }

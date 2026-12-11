@@ -1,13 +1,26 @@
 {
   "id": "s-635b267ac04d",
   "slug": "show-hn-needle2-14mb-agentic-llm-for-phones-wearables-smart-home-and",
-  "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
+  "title": "Cactus Compute introduces Needle2, a 14MB agentic LLM for edge devices",
   "date": "2026-08-10T17:22:07Z",
-  "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "cactus compute",
+    "needle2"
+  ],
+  "summary": "Cactus Compute introduced Needle2, a 14MB agentic LLM packaged as a single 8-29 MB binary for phones, wearables, smart home gear, cars, robots and microcontrollers. According to Cactus Compute, Needle2 outperforms models 10x larger at mobile tool calling while matching extraction results from models 2-3x its size.",
+  "key_points": [
+    "Needle2 ships as a single 8-29 MB binary targeting phones, wearables, robots, automotive and microcontrollers",
+    "Cactus Compute says the 14MB model outperforms 10x larger systems on mobile tool calling",
+    "Its extraction performance reportedly equals that of models 2-3x larger"
+  ],
+  "why_it_matters": "Compact agentic models that run directly on phones and microcontrollers can bring local tool use to resource-constrained hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Smaller on-device models make capable AI agents more accessible on low-power consumer and embedded hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cactuscompute.com/needle",
@@ -30,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:54Z"
 }

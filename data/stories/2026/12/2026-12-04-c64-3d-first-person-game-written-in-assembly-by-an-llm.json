@@ -5,11 +5,25 @@
   "date": "2026-12-04T19:33:25Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "lest",
+    "commodore-64",
+    "c64",
+    "github",
+    "needlestack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub hosts LEST, a Commodore 64 title that renders 3D scenes from a first-person view and was coded in assembly with help from a large language model. The needlestack/lest-c64 repository invites outside contributions.",
+  "key_points": [
+    "LEST targets the Commodore 64 and is written in assembly",
+    "Coverage credits an LLM with authoring the game code",
+    "Source code is available via the needlestack/lest-c64 GitHub project"
+  ],
+  "why_it_matters": "Builders can study how language models tackle low-level assembly and vintage hardware constraints on a public repo.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source project demonstrates an LLM writing low-level assembly code for vintage hardware, inviting community study and contributions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/needlestack/lest-c64",
@@ -32,6 +46,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:56Z"
 }

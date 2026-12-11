@@ -1,13 +1,22 @@
 {
   "id": "s-a3b06b0aa698",
   "slug": "ai-chatbots-give-wrong-answers-to-financial-queries-most-of-the-time",
-  "title": "AI chatbots give wrong answers to financial queries 'most of the time'",
+  "title": "AI chatbots give wrong answers to financial queries most of the time",
   "date": "2026-09-21T04:28:44Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the Financial Times, AI chatbots answer financial questions incorrectly most of the time. The report focuses on how often these systems miss the mark when users ask about money.",
+  "key_points": [
+    "Financial Times says chatbots err on financial questions most of the time",
+    "Reporting centers on accuracy failures in money-related queries"
+  ],
+  "why_it_matters": "People who use chatbots for money advice may receive unreliable guidance.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Frequent wrong financial answers raise consumer harm and trust risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/c0cd359d-df84-4208-a789-ffa864b43666",
@@ -26,6 +35,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:45Z"
 }

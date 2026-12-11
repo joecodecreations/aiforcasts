@@ -1,15 +1,26 @@
 {
   "id": "s-ed213adeba37",
   "slug": "tpu-8tx-and-tpu-8i-max",
-  "title": "TPU 8tx and TPU 8i Max",
+  "title": "Google adds TPU 8tx and TPU 8i Max to its eighth-generation line",
   "date": "2026-11-09T21:56:57Z",
   "category": "hardware",
   "tags": [
-    "tpu"
+    "google",
+    "tpu 8tx",
+    "tpu 8i max"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has added TPU 8tx and TPU 8i Max to its eighth-generation accelerator line, according to the company. The pair brings the year's new TPU system count to four.",
+  "key_points": [
+    "Google introduced TPU 8tx and TPU 8i Max for the eighth generation",
+    "Four new TPU systems have shipped in one year according to Google"
+  ],
+  "why_it_matters": "Buyers of AI training and inference hardware gain two more Google TPU options in the same generation.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Google adds two eighth-generation TPU options for AI training and inference buyers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
@@ -32,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:59Z"
 }

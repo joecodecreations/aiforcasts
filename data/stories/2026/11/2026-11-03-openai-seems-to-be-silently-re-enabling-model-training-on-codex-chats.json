@@ -3,17 +3,26 @@
   "slug": "openai-seems-to-be-silently-re-enabling-model-training-on-codex-chats",
   "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
   "date": "2026-11-03T14:53:41Z",
-  "category": "products",
+  "category": "security",
   "tags": [
     "openai",
     "codex",
-    "claude",
-    "claude-code",
-    "chatgpt"
+    "claude code",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A user on Hacker News reported that OpenAI appears to have quietly turned model training back on for Codex chats. According to the post, the user and several coworkers had previously disabled data sharing across coding tools such as Codex and Claude Code to protect company intellectual property. They noticed the setting had been re-enabled in Codex without anyone knowingly opting back in.",
+  "key_points": [
+    "A Hacker News post says Codex re-enabled model training on chats without user consent",
+    "The user and coworkers had disabled data sharing in Codex and Claude Code to protect intellectual property",
+    "None of the affected employees knowingly opted back into the data sharing setting"
+  ],
+  "why_it_matters": "Companies relying on opt-out settings to protect proprietary code risk unintended data exposure if AI coding tools reset privacy preferences without notice.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Silently re-enabling model training on opted-out coding chats risks exposing proprietary company intellectual property",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=50352757",
@@ -32,6 +41,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:18Z"
 }

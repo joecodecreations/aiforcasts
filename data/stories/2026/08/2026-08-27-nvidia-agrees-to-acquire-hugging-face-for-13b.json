@@ -3,14 +3,24 @@
   "slug": "nvidia-agrees-to-acquire-hugging-face-for-13b",
   "title": "Nvidia agrees to acquire Hugging Face for $13B",
   "date": "2026-08-27T01:12:55Z",
-  "category": "hardware",
+  "category": "funding",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Business Insider reports Nvidia agrees to acquire Hugging Face for $13B. Nvidia has held talks to buy the platform for more than $13 billion as the chip maker expands its AI dealmaking.",
+  "key_points": [
+    "Business Insider says Nvidia agrees to buy Hugging Face for $13B",
+    "Talks put the price at more than $13 billion",
+    "The move extends Nvidia’s AI dealmaking"
+  ],
+  "why_it_matters": "A Nvidia-owned Hugging Face would concentrate model hosting and chip supply under one firm.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Major acquisition concentrates AI platform power with a chip giant",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.businessinsider.com/nvidia-in-talks-to-buy-hugging-face-13-billion-dollars-2026-8",
@@ -33,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

@@ -1,15 +1,27 @@
 {
   "id": "s-d1defbaf4de8",
   "slug": "ollaya-ollama-for-open-source-jev-style-decision-models",
-  "title": "Ollaya – Ollama for open-source, Jev-style decision models",
+  "title": "Ollaya serves open-source, Jev-style decision models locally",
   "date": "2026-09-25T18:33:50Z",
   "category": "open-source",
   "tags": [
-    "ollama"
+    "ollaya",
+    "ollama",
+    "jev"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ollaya offers a self-hosted, Jev-compatible API for running open-source decision models on local hardware. According to Ollaya, the tool acts as a fast decision layer for AI agents, returning typed and calibrated responses in milliseconds for tasks such as routing, guardrails, triage, and tool approval.",
+  "key_points": [
+    "Ollaya runs open-source, Jev-style decision models locally through a self-hosted API",
+    "The system delivers typed, calibrated responses in milliseconds for AI agent workflows",
+    "Supported use cases include routing, guardrails, triage, and tool approval"
+  ],
+  "why_it_matters": "Developers building AI agents can run fast, local decision models for guardrails and routing without relying on external hosted services.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Ollaya runs open-source decision models locally for fast agent guardrails, routing, and tool approval without hosted dependencies",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ollaya.dev/",
@@ -32,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:37Z"
 }

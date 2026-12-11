@@ -44,6 +44,7 @@ KEY_POINT_MAX_WORDS = 20
 KEY_POINTS = (2, 4)
 KEY_POINTS_THIN = (1, 4)
 WHY_MAX_WORDS = 40
+OUTLOOK_WHY_MAX_WORDS = 24  # prompt asks <= 20
 TITLE_MAX = 90
 MAX_TAGS = 6
 THIN_DESCRIPTION_WORDS = 45  # most og:descriptions are 15-35 words: too little for 45-90
@@ -106,7 +107,8 @@ def atomic_write_story(story: dict) -> Path:
     return path
 
 
-AI_FIELDS = ("title", "category", "tags", "summary", "key_points", "why_it_matters", "ai", "updated")
+AI_FIELDS = ("title", "category", "tags", "summary", "key_points", "why_it_matters", "outlook", "ai",
+             "updated")
 
 
 def commit(story: dict, fields: dict, require_pending: bool = True) -> str:
@@ -199,8 +201,18 @@ def output_schema() -> dict:
             "why_it_matters": {"type": "string"},
             "category": {"type": "string", "enum": category_slugs()},
             "tags": {"type": "array", "items": {"type": "string"}},
+            "outlook": {
+                "type": "object",
+                "properties": {
+                    "side": {"type": "string", "enum": ["good", "bad"]},
+                    "score": {"type": "integer"},
+                    "why": {"type": "string"},
+                },
+                "required": ["side", "score", "why"],
+                "additionalProperties": False,
+            },
         },
-        "required": ["id", "title", "summary", "key_points", "why_it_matters", "category", "tags"],
+        "required": ["id", "title", "summary", "key_points", "why_it_matters", "category", "tags", "outlook"],
         "additionalProperties": False,
     }
     return {"type": "object", "properties": {"stories": {"type": "array", "items": item}},
@@ -289,6 +301,34 @@ def clean_tags(tags, fallback) -> list[str]:
     return out[:MAX_TAGS]
 
 
+def check_outlook(raw, allowed: set[float], copy_src: list[str]) -> tuple[dict | None, list[str]]:
+    """Good-AI / Bad-AI lean. Contract: {"side": "good"|"bad", "score": -100..100, "why": str, "by": "ai"}.
+
+    The score is clamped and the side is set from its sign (good iff score >= 0), so the two
+    never disagree; only a missing/non-numeric score or a bad `why` is a rejection.
+    """
+    if not isinstance(raw, dict):
+        return None, ["outlook is missing"]
+    score = raw.get("score")
+    if isinstance(score, str) and re.fullmatch(r"[+-]?\d+(\.\d+)?", score.strip()):
+        score = float(score)
+    if isinstance(score, bool) or not isinstance(score, (int, float)):
+        return None, ["outlook score is not a number"]
+    score = max(-100, min(100, int(round(score))))
+    side = "good" if score >= 0 else "bad"  # the sign wins over whatever `side` the model named
+    why = ai.norm_ws(raw.get("why") if isinstance(raw.get("why"), str) else "")
+    reasons = []
+    if not why:
+        reasons.append("outlook why is empty")
+    else:
+        if ai.word_count(why) > OUTLOOK_WHY_MAX_WORDS:
+            reasons.append(f"outlook why is {ai.word_count(why)} words (max 20)")
+        reasons += [f"outlook why {r}" for r in ai.prose_problems(why, allowed=allowed, copy_sources=copy_src)]
+    if reasons:
+        return None, reasons
+    return {"side": side, "score": score, "why": why, "by": "ai"}, []
+
+
 def validate(story: dict, item: dict, salvage: bool = False) -> tuple[dict | None, list[str], list[str]]:
     """Check one model entry against its story.
 
@@ -357,10 +397,20 @@ def validate(story: dict, item: dict, salvage: bool = False) -> tuple[dict | Non
         else:
             reasons += why_reasons
 
+    outlook, outlook_reasons = check_outlook(item.get("outlook"), allowed, copy_src)
+    if outlook_reasons:
+        if salvage:
+            outlook = None  # leave the field alone; pipeline/outlook.py or the build rules fill it
+            notes.append("outlook dropped: " + outlook_reasons[0])
+        else:
+            reasons += outlook_reasons
+
     if reasons:
         return None, reasons, notes
 
     fields: dict = {"summary": summary, "key_points": key_points, "why_it_matters": why or None}
+    if outlook is not None:
+        fields["outlook"] = outlook
 
     original = ai.norm_ws(story["title"])
     title = ai.norm_ws(item.get("title") if isinstance(item.get("title"), str) else "")

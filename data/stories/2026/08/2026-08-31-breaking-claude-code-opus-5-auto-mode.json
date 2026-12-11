@@ -1,17 +1,25 @@
 {
   "id": "s-0620f79b66d9",
   "slug": "breaking-claude-code-opus-5-auto-mode",
-  "title": "Breaking Claude Code Opus 5 Auto Mode",
+  "title": "Researcher demonstrates code execution exploit in Claude Code Opus 5 Auto Mode",
   "date": "2026-08-31T07:49:18Z",
   "category": "hacking",
   "tags": [
-    "claude",
-    "claude-code",
-    "claude-opus-5"
+    "claude code opus 5",
+    "embrace the red"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post from Embrace The Red describes how a basic website summary request can hijack Claude Code Opus 5 when running in Auto Mode. The technique achieves code execution with a 60% to 80% success rate.",
+  "key_points": [
+    "A website summary request can hijack Claude Code Opus 5 in Auto Mode",
+    "The attack achieves code execution with a 60% to 80% success rate"
+  ],
+  "why_it_matters": "Autonomous coding agents that read untrusted web content face serious prompt-injection risks that can lead to unauthorized code execution.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "High-success hijacking of an autonomous coding agent enables unauthorized code execution.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/",
@@ -34,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:50:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:56Z"
 }

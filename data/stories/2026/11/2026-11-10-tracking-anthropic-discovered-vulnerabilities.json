@@ -5,11 +5,23 @@
   "date": "2026-11-10T22:17:56Z",
   "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "vulncheck",
+    "project glasswing"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "VulnCheck reports that 7 months into Project Glasswing, it has tracked 442 CVEs linked to Anthropic, accounting for about 0.5% of all CVEs published this year. Only 2 of those vulnerabilities have been observed exploited in the wild. Out of 37,966 findings reported by Anthropic, 7,349, or 19.4%, are public, and 217 are marked fixed.",
+  "key_points": [
+    "Anthropic-linked CVEs total 442 after 7 months of Project Glasswing",
+    "Only 2 of the tracked CVEs have been identified as exploited in the wild",
+    "Of 37,966 reported findings, 7,349 are public and 217 are marked fixed"
+  ],
+  "why_it_matters": "Security teams can gauge the real-world impact and remediation pace of AI-assisted vulnerability discovery programs.",
+  "outlook": {
+    "side": "good",
+    "score": 38,
+    "why": "Tracks Anthropic-assisted CVE discovery with low wild exploitation and some fixes",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
@@ -32,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:04Z"
 }

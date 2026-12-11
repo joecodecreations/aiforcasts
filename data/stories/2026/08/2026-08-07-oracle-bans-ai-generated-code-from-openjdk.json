@@ -5,11 +5,20 @@
   "date": "2026-08-07T17:36:30Z",
   "category": "policy",
   "tags": [
-    "oracle"
+    "oracle",
+    "openjdk"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Oracle has prohibited AI-generated code in OpenJDK, according to app.dealroom.co. The restriction blocks code produced by artificial intelligence from being included in the OpenJDK codebase.",
+  "key_points": [
+    "Oracle has barred AI-generated code from OpenJDK"
+  ],
+  "why_it_matters": "Restricting AI-generated submissions in OpenJDK affects how developers and enterprises use coding assistants when contributing to the project.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Clear contribution rules help maintainers manage code quality and legal risks around AI-generated software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://app.dealroom.co/news/feed/oracle-bans-ai-generated-code-from-openjdk-despite-ellison-s-claim-oracle-isn-t-writing-its-own-code",
@@ -28,6 +37,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:46Z"
 }

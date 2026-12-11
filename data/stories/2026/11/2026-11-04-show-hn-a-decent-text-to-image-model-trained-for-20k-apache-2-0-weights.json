@@ -1,13 +1,27 @@
 {
   "id": "s-0fc0f6ed8400",
   "slug": "show-hn-a-decent-text-to-image-model-trained-for-20k-apache-2-0-weights",
-  "title": "Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
+  "title": "P-JiT text-to-image model trained for about $20K under Apache 2.0",
   "date": "2026-11-04T16:45:11Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "p-jit",
+    "linum.ai",
+    "apache 2.0"
+  ],
+  "summary": "According to linum.ai, a 2B-parameter text-to-image model called P-JiT was trained for about $20K, with weights released under Apache 2.0. The project was posted as a Show HN release.",
+  "key_points": [
+    "P-JiT is a 2B-parameter text-to-image model",
+    "Training cost is listed at about $20K",
+    "Weights are available under Apache 2.0"
+  ],
+  "why_it_matters": "A low-cost open-weight image model gives builders a cheaper path to local generation.",
+  "outlook": {
+    "side": "good",
+    "score": 48,
+    "why": "2B image model trained for about $20K released under Apache 2.0 for local use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.linum.ai/field-notes/pjit-21k",
@@ -30,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:35Z"
 }

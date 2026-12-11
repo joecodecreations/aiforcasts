@@ -1,17 +1,29 @@
 {
   "id": "s-595085953aee",
   "slug": "show-hn-let-your-ai-agents-paint-big-arrows-boxes-and-text-on-your",
-  "title": "Show HN: Let your AI agents paint big arrows, boxes and text on your screen",
+  "title": "CLI lets AI agents draw arrows, boxes and text on a Mac screen",
   "date": "2026-10-09T11:03:48Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
-    "codex"
+    "claude code",
+    "codex",
+    "github",
+    "big-arrow-on-the-screen",
+    "franzenzenhofer"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An MIT-licensed Mac CLI from franzenzenhofer/big-arrow-on-the-screen lets AI agents overlay large arrows, boxes, and text on the display. The marks are click-through and clear on their own. GitHub lists it as a skill for Claude Code and Codex.",
+  "key_points": [
+    "MIT CLI draws temporary click-through overlays on Mac screens",
+    "Packaged as a skill for Claude Code and Codex",
+    "Published as franzenzenhofer/big-arrow-on-the-screen"
+  ],
+  "why_it_matters": "Coding agents can mark up a user's Mac display while they complete tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open-source Mac CLI lets agents overlay arrows, boxes, and text on screen",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
@@ -34,6 +46,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

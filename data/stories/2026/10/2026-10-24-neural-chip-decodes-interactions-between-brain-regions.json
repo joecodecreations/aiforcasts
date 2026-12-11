@@ -3,11 +3,22 @@
   "slug": "neural-chip-decodes-interactions-between-brain-regions",
   "title": "Neural chip decodes interactions between brain regions",
   "date": "2026-10-24T15:57:17Z",
-  "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "biology",
+  "tags": [
+    "epfl"
+  ],
+  "summary": "Researchers at EPFL built an implantable neural chip that follows how brain regions communicate with each other. The device identifies cognitive and emotional states as they occur.",
+  "key_points": [
+    "EPFL developed an implantable chip for cross-region brain signals",
+    "Device reads cognitive and emotional states in real time"
+  ],
+  "why_it_matters": "Real-time brain-region decoding could shape medical devices that sense mood and cognition.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "EPFL implantable neural chip decodes cross-region brain signals in real time, advancing medical devices for mood and cognition",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://actu.epfl.ch/news/neural-chip-decodes-interactions-between-brain-r-2/",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:32Z"
 }

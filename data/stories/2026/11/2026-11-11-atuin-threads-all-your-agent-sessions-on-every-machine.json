@@ -1,17 +1,28 @@
 {
   "id": "s-f3e91f75ed13",
   "slug": "atuin-threads-all-your-agent-sessions-on-every-machine",
-  "title": "Atuin Threads: All your agent sessions on every machine",
+  "title": "Atuin Threads syncs coding agent sessions across machines",
   "date": "2026-11-11T14:10:46Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "atuin",
+    "atuin threads",
+    "claude code",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Atuin Blog, Atuin Threads provides a unified, searchable history that syncs AI agent sessions across multiple machines. Users can begin a task in Claude Code and pick it up later in Codex.",
+  "key_points": [
+    "Atuin Threads creates a single searchable history for agent sessions",
+    "Sessions sync across every machine a developer uses",
+    "Tasks started in Claude Code can be resumed in Codex"
+  ],
+  "why_it_matters": "Developers who switch between devices or coding agents can maintain continuous workflows without losing prior session context.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Product syncs coding-agent sessions across machines to keep developer workflows continuous",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.atuin.sh/threads-agent-sessions/",
@@ -34,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:04Z"
 }

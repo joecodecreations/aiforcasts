@@ -1,15 +1,27 @@
 {
   "id": "s-5ef94984dce4",
   "slug": "genie-4",
-  "title": "Genie 4",
+  "title": "Google DeepMind unveils Genie 4 for real-time world simulation",
   "date": "2026-10-27T16:06:01Z",
   "category": "models",
   "tags": [
+    "google deepmind",
+    "genie 4",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind introduced Genie 4 for real-time interactive world simulation. The system includes native audio, advanced physics, and natural human motion, with steering powered by Gemini models.",
+  "key_points": [
+    "Genie 4 enables real-time interactive world simulation",
+    "It adds native audio, advanced physics, and natural human motion",
+    "Steering is powered by Gemini models"
+  ],
+  "why_it_matters": "Teams building interactive or embodied AI gain a new simulation stack linked to Gemini.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "New real-time world simulator advances embodied AI research and interactive tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
@@ -32,6 +44,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:16Z"
 }

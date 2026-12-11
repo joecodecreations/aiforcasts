@@ -1,16 +1,25 @@
 {
   "id": "s-dacb3424514f",
   "slug": "gemini-3-5-transcribe",
-  "title": "Gemini-3.5-Transcribe",
+  "title": "Google launches Gemini 3.5 Transcribe for speech-to-text",
   "date": "2026-08-27T18:03:42Z",
   "category": "models",
   "tags": [
-    "gemini",
-    "gemini-3.5"
+    "google",
+    "gemini 3.5 transcribe"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google says Gemini 3.5 Transcribe is now available for speech-to-text, with claims of smarter transcription.",
+  "key_points": [
+    "Google introduced Gemini 3.5 Transcribe",
+    "The offering targets speech-to-text transcription"
+  ],
+  "why_it_matters": "A new Google transcription option expands tools for turning audio into text.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine model product launch expands speech-to-text options",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
@@ -33,6 +42,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-c875e80c9abb",
   "slug": "deepseek-v4-1-flash-1017-max",
-  "title": "DeepSeek V4.1 Flash 1017 (Max)",
+  "title": "DeepSeek V4.1 Flash 1017 (Max) reaches 32 on the Intelligence Index",
   "date": "2026-10-19T04:41:46Z",
   "category": "models",
   "tags": [
-    "deepseek-v4.1",
-    "deepseek"
+    "deepseek",
+    "deepseek-v4.1-flash-1017"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek V4.1 Flash 1017 (Max) from DeepSeek records a peak of 32 on the Intelligence Index, artificialanalysis.ai reports. The result is shown alongside figures for other AI systems.",
+  "key_points": [
+    "DeepSeek V4.1 Flash 1017 (Max) posts a peak Intelligence Index score of 32",
+    "DeepSeek released the Flash 1017 model under the Max label",
+    "artificialanalysis.ai places the result next to other AI systems"
+  ],
+  "why_it_matters": "Builders can use the Intelligence Index score to weigh DeepSeek V4.1 Flash 1017 against rival models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Independent benchmark scores help builders compare DeepSeek V4.1 Flash against rival models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
@@ -33,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:14Z"
 }

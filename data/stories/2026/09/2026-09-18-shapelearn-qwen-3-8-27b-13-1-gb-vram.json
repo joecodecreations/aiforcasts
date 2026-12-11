@@ -1,16 +1,28 @@
 {
   "id": "s-cb412b091653",
   "slug": "shapelearn-qwen-3-8-27b-13-1-gb-vram",
-  "title": "Shapelearn Qwen 3.8 27B (13.1 GB VRAM)",
+  "title": "ByteShape releases ShapeLearn Qwen 3.8 27B GGUF models",
   "date": "2026-09-18T02:04:19Z",
   "category": "models",
   "tags": [
-    "qwen3.8",
-    "qwen"
+    "byteshape",
+    "shapelearn",
+    "qwen 3.8 27b",
+    "gguf"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to byteshape.com, ByteShape has published its full ShapeLearn release of Qwen 3.8 27B, comprising 5 GGUF models tuned for quality and speed across 6 GPUs, with a 13.1 GB VRAM configuration. The default GPU-5 variant retains 99.63% of BF16 quality, while GPU-4 offers competitive performance in a smaller file.",
+  "key_points": [
+    "ByteShape released 5 ShapeLearn GGUF variants of Qwen 3.8 27B across 6 GPUs",
+    "The default GPU-5 model preserves 99.63% of BF16 accuracy",
+    "The smaller GPU-4 file maintains strong performance with reduced memory needs"
+  ],
+  "why_it_matters": "High-accuracy quantized GGUF models let developers and local users run capable 27-billion-parameter models on consumer hardware with 13.1 GB of VRAM.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Efficient model quantization lowers hardware barriers and expands local access to capable open models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://byteshape.com/blogs/Qwen3.8-27B/",
@@ -33,6 +45,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

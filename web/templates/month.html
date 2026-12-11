@@ -31,7 +31,7 @@
     {% for d in days %}
     <div class="day-block">
       <h3 class="day-h"><a href="{{ u('/archive/' ~ d[:4] ~ '/' ~ d[5:7] ~ '/' ~ d[8:] ~ '/') }}">{{ fmt_date(by_day[d][0].dt, 'day') }}</a> <span class="muted small">{{ by_day[d]|length }} stories</span></h3>
-      <ul class="compact-list">{% for s in by_day[d][:8] %}<li class="compact">{{ m.cat_pill(s.cat) }} <a href="{{ u(s.url) }}">{{ s.title }}</a></li>{% endfor %}</ul>
+      <ul class="compact-list">{% for s in by_day[d][:8] %}<li class="compact" data-side="{{ s.side }}"><span class="side-dot side-dot-{{ s.side }}" title="{{ s.side }}"></span>{{ m.cat_pill(s.cat) }} <a href="{{ u(s.url) }}">{{ s.title }}</a></li>{% endfor %}</ul>
     </div>
     {% endfor %}
   </section>

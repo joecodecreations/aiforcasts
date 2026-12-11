@@ -1,13 +1,25 @@
 {
   "id": "s-14126f4f976a",
   "slug": "show-hn-a-competition-for-small-neural-networks-that-play-strategy-games",
-  "title": "Show HN: A competition for small neural networks that play strategy games",
+  "title": "TinyBrains ranks small neural nets that play strategy games",
   "date": "2026-09-20T14:59:10Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tinybrains"
+  ],
+  "summary": "TinyBrains runs a ranked ladder where compact neural networks compete at strategy games. Builders submit a trained network and an adapter as two files, then receive a ranking in size brackets that begin at 8 KiB.",
+  "key_points": [
+    "TinyBrains hosts a ranked ladder for tiny strategy-game networks",
+    "Entrants upload two files after training a model and adapter",
+    "Weight classes start at 8 KiB"
+  ],
+  "why_it_matters": "Researchers can benchmark very small game-playing models under shared size limits.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open competition for tiny game models encourages efficient research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tinybrains.dev",
@@ -30,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:45Z"
 }

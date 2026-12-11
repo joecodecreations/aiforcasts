@@ -1,20 +1,29 @@
 {
   "id": "s-b401eeebb1cd",
   "slug": "openarch-pytorch-implementations-of-modern-llm-architectures",
-  "title": "OpenArch – PyTorch implementations of modern LLM architectures",
+  "title": "OpenArch releases from-scratch PyTorch implementations of open LLM architectures",
   "date": "2026-09-14T07:55:19Z",
   "category": "open-source",
   "tags": [
+    "openarch",
     "pytorch",
     "llama",
     "qwen",
     "deepseek",
-    "gemma",
-    "gpt-oss"
+    "gemma"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenArch is a GitHub repository offering from-scratch PyTorch implementations of modern open-source language model architectures, including Llama, Qwen, DeepSeek, Gemma, GPT-OSS, and Kimi. The project is designed for readability and learning.",
+  "key_points": [
+    "OpenArch implements Llama, Qwen, DeepSeek, Gemma, GPT-OSS, and Kimi in PyTorch",
+    "The implementations are written from scratch to prioritize readability and learning"
+  ],
+  "why_it_matters": "Clean, readable reference implementations help researchers and engineers understand and build upon modern open-source language model designs.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Readable open-source implementations make modern AI architectures easier to study and audit.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anuj0456/OpenArch",
@@ -37,6 +46,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:20Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-56aef8f25d59",
   "slug": "gpt-6-astra-solves-a-wwi-german-radio-cipher",
-  "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
+  "title": "GPT-6 Astra solves a WWI German radio cipher",
   "date": "2026-09-19T06:41:44Z",
   "category": "math",
   "tags": [
-    "gpt-6"
+    "gpt-6 astra",
+    "scienceblogs.de",
+    "voynich manuscript"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report on prinzai.com, GPT-6 Astra has solved a WWI German radio cipher. The German science blogging portal Scienceblogs.de maintains a well-known list of 50 unsolved ciphers, spanning items from serial killer cryptograms to the Voynich manuscript.",
+  "key_points": [
+    "GPT-6 Astra decoded a German radio cipher from WWI, according to prinzai.com",
+    "Scienceblogs.de hosts a list of 50 unsolved ciphers, including the Voynich manuscript"
+  ],
+  "why_it_matters": "Solving historical ciphers demonstrates that newer AI models can tackle complex pattern-recognition and decryption puzzles.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "AI models solving historical ciphers show progress in analytical reasoning and research assistance.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio",
@@ -32,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

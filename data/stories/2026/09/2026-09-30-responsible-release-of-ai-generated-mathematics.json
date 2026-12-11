@@ -1,13 +1,22 @@
 {
   "id": "s-65f46b2eb6d1",
   "slug": "responsible-release-of-ai-generated-mathematics",
-  "title": "Responsible Release of AI-Generated Mathematics",
+  "title": "Responsible release of AI-generated mathematics",
   "date": "2026-09-30T02:36:12Z",
   "category": "math",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A document published on agmai.org on September 29, 2026 addresses the responsible release of AI-generated mathematics. According to agmai.org, several frontier AI labs are currently evaluating advanced mathematical problems using proprietary models.",
+  "key_points": [
+    "The paper on agmai.org was published on September 29, 2026",
+    "It notes that frontier AI labs are testing advanced math problems on proprietary models"
+  ],
+  "why_it_matters": "Mathematicians and AI labs face new norms around how to share results produced by proprietary models on advanced math problems.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Sets norms for sharing AI math results from frontier proprietary models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://agmai.org/general-sep29/",
@@ -26,6 +35,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:45Z"
 }

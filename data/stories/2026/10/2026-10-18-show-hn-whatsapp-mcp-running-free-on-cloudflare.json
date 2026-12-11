@@ -5,11 +5,25 @@
   "date": "2026-10-18T21:36:10Z",
   "category": "open-source",
   "tags": [
-    "mcp"
+    "whatsapp",
+    "cloudflare",
+    "mcp",
+    "github",
+    "finereli"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Show HN project offers a read-only MCP server that lets an AI agent search and read the user's own WhatsApp messages. The tool is available as a free hosted service or as a self-hosted copy on Cloudflare, with the code published under finereli/whatsapp-mcp on GitHub.",
+  "key_points": [
+    "Read-only MCP server exposes a user's own WhatsApp messages to agents",
+    "Free hosted option and Cloudflare self-hosting are both offered",
+    "Source is published as finereli/whatsapp-mcp on GitHub"
+  ],
+  "why_it_matters": "Agent builders can wire personal WhatsApp history into tools without paying for a proprietary connector.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Free open-source read-only MCP server lets users connect personal WhatsApp data without proprietary tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/finereli/whatsapp-mcp",
@@ -32,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:14Z"
 }

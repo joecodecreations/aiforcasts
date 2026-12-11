@@ -5,11 +5,24 @@
   "date": "2026-10-14T10:51:37Z",
   "category": "open-source",
   "tags": [
-    "claude"
+    "kicad",
+    "claude",
+    "rust",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A native KiCad 10 plugin, shipped as one Rust binary, opens 217 tools for schematic work, layout, routing, placement, design review, and manufacturing to Claude or another LLM. The project appears on GitHub as AI-assisted PCB design support for KiCad 10.",
+  "key_points": [
+    "Native KiCad 10 plugin is packaged as a single Rust binary",
+    "It exposes 217 tools across schematic, layout, routing, and manufacturing",
+    "The interface is built for Claude or other language models"
+  ],
+  "why_it_matters": "Hardware engineers can wire LLMs into KiCad for assisted board design, review, and manufacturing steps.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open-source plugin integrates LLM assistance into KiCad 10 for hardware engineering and PCB design",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/mixelpixx/Konnect",
@@ -32,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:56Z"
 }

@@ -5,9 +5,18 @@
   "date": "2026-10-15T15:13:21Z",
   "category": "robotics",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A construction-physics.com essay on training robots ties recent AI gains to the spread of large training datasets. It frames data availability as a central reason capabilities have risen over recent years.",
+  "key_points": [
+    "Essay links robot AI progress to abundant training data",
+    "Focus is how to train robots amid rising AI capability"
+  ],
+  "why_it_matters": "Robot builders must plan for data supply as a core constraint on physical AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Essay links robot gains to large datasets, guiding physical AI training practice",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.construction-physics.com/p/how-to-train-your-robot",
@@ -30,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:49Z"
 }

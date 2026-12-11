@@ -1,17 +1,27 @@
 {
   "id": "s-aecfd421f648",
   "slug": "sonnet-5-5",
-  "title": "Sonnet 5.5",
+  "title": "Anthropic introduces Claude Sonnet 5.5",
   "date": "2026-09-28T17:58:11Z",
   "category": "models",
   "tags": [
-    "claude-sonnet-5.5",
-    "claude",
-    "claude-sonnet-5"
+    "anthropic",
+    "claude sonnet 5.5",
+    "claude sonnet 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has released Claude Sonnet 5.5 as an upgrade to Claude Sonnet 5. According to Anthropic, the new model operates more than 30% faster and reduces costs by up to 30% for most workloads.",
+  "key_points": [
+    "Anthropic describes Claude Sonnet 5.5 as an upgrade over Claude Sonnet 5",
+    "The model runs more than 30% faster than its predecessor",
+    "It costs up to 30% less for most work"
+  ],
+  "why_it_matters": "Lower pricing and faster inference speeds reduce operating costs for teams building applications on Anthropic's Claude models.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Model upgrade runs over 30% faster and costs up to 30% less",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/claude-sonnet-5-5",
@@ -34,6 +44,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:00Z"
 }

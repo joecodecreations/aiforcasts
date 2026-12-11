@@ -1,13 +1,24 @@
 {
   "id": "s-3a9d213a3cc2",
   "slug": "too-ai-didn-t-read",
-  "title": "Too AI; Didn't Read",
+  "title": "TAI-DR publishes Too AI; Didn't Read",
   "date": "2026-09-25T20:37:56Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tai-dr"
+  ],
+  "summary": "TAI-DR published a piece titled Too AI; Didn't Read. According to TAI-DR, the stance is not against AI itself, but pushes back on sharing material that the sender did not take the time to read.",
+  "key_points": [
+    "TAI-DR framed its position as caring about attention rather than opposing AI",
+    "The piece questions why readers should engage with material the sender did not read"
+  ],
+  "why_it_matters": "The piece reflects growing frustration over low-effort AI-assisted communication in everyday work and online culture.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Essay reflects growing frustration with low-effort AI-generated communication that senders do not bother to read",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tai-dr.com/",
@@ -30,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:37Z"
 }

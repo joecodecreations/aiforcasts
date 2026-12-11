@@ -7,9 +7,19 @@
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says version control turned into its top development bottleneck after daily merges rose more than tenfold. The company moved to a homegrown version-control system over five months.",
+  "key_points": [
+    "Daily merges at Anthropic rose more than tenfold",
+    "Version control became the top development bottleneck",
+    "The in-house migration took five months"
+  ],
+  "why_it_matters": "Rapidly scaling AI labs may outgrow standard developer tooling and need custom source-control systems.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Anthropic built a custom version-control system to handle tenfold growth in daily code merges",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/engineering/redesigning-source-control",
@@ -32,6 +42,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:56Z"
 }

@@ -1,15 +1,27 @@
 {
   "id": "s-4a65016fd02f",
   "slug": "bonsai-2-27b-near-lossless-compression-in-a-9x-smaller-footprint",
-  "title": "Bonsai 2 27B: Near-Lossless Compression in a 9x Smaller Footprint",
+  "title": "Bonsai 2 27B achieves near-lossless compression in a 9x smaller footprint",
   "date": "2026-09-17T21:13:31Z",
   "category": "models",
   "tags": [
-    "qwen3.8"
+    "bonsai 2 27b",
+    "qwen3.8 27b",
+    "prismml"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to prismml.com, the ternary model Bonsai 2 27B shrinks storage needs by 9x to 5.9GB while preserving 98.2% of Qwen3.8 27B's benchmark scores. The compressed model supports both agentic and multimodal tasks.",
+  "key_points": [
+    "Ternary compression reduces Bonsai 2 27B to a 5.9GB size, 9x smaller than before",
+    "Benchmark scores reach 98.2% of the level achieved by Qwen3.8 27B",
+    "The compressed model retains support for agentic workflows and multimodal inputs"
+  ],
+  "why_it_matters": "High-ratio ternary compression lets developers run capable multimodal and agentic models on far less hardware memory with minimal accuracy loss.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Smaller, efficient models lower hardware costs and make capable AI more accessible to everyday users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://prismml.com/news/bonsai-2-27b",
@@ -28,6 +40,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

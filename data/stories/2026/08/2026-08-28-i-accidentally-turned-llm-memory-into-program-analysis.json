@@ -1,13 +1,29 @@
 {
   "id": "s-6f0715608976",
   "slug": "i-accidentally-turned-llm-memory-into-program-analysis",
-  "title": "I accidentally turned LLM memory into program analysis",
+  "title": "Developer builds Lemmalog to treat LLM agent memory as program analysis",
   "date": "2026-08-28T23:27:45Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "lemmalog",
+    "datalog",
+    "longmemeval",
+    "locomo",
+    "pwning.systems"
+  ],
+  "summary": "A developer at pwning.systems built Lemmalog, a Datalog engine that manages an LLM agent's knowledge as program analysis state rather than conventional memory. The system supports provenance tracking, retractions, and incremental evaluation. According to the post, the author also benchmarked Lemmalog on the LongMemEval and LoCoMo evaluations.",
+  "key_points": [
+    "Lemmalog uses a Datalog engine to track agent knowledge as analysis state",
+    "The system includes provenance, retractions, and incremental evaluation",
+    "The developer evaluated Lemmalog on the LongMemEval and LoCoMo benchmarks"
+  ],
+  "why_it_matters": "Treating agent memory like formal program analysis could make AI agent state easier to track and update reliably.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Structured provenance and retractions can make AI agent memory more transparent and reliable.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pwning.systems/posts/llm-memory-program-analysis/",
@@ -30,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

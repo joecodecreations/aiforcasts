@@ -1,13 +1,25 @@
 {
   "id": "s-cc86cfcee076",
   "slug": "i-posted-to-hn-and-then-my-website-was-flooded-with-ai-bot-traffic",
-  "title": "I posted to HN, and then my website was flooded with AI bot traffic",
+  "title": "Website flooded with AI bot traffic after Hacker News post",
   "date": "2026-10-13T15:25:50Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news",
+    "sammystraus"
+  ],
+  "summary": "According to sammystraus.com, a Hacker News post was followed by a flood of AI bot traffic hitting the author's website.",
+  "key_points": [
+    "A Hacker News post preceded a surge of AI bot visits",
+    "The account was published on sammystraus.com"
+  ],
+  "why_it_matters": "Site operators can see sudden AI crawler load when a page draws attention on developer forums.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI bots flooded an author's website with traffic following a Hacker News post",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.sammystraus.com/#i-posted-to-hn-and-then-my-website-was-flooded-with-ai-bot-traffic",
@@ -26,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:56Z"
 }

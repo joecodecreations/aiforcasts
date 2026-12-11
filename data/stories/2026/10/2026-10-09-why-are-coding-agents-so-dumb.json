@@ -1,13 +1,21 @@
 {
   "id": "s-87dcf9a5de47",
   "slug": "why-are-coding-agents-so-dumb",
-  "title": "Why are coding agents so dumb?",
+  "title": "Developer argues coding agents lag behind improving AI models",
   "date": "2026-10-09T14:21:31Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on mtlynch.io argues that coding agents continue to fall short even as the underlying AI models steadily improve in capability.",
+  "key_points": [
+    "The mtlynch.io essay contrasts steady gains in AI models with sluggish progress in coding agents"
+  ],
+  "why_it_matters": "Stronger foundation models alone do not guarantee useful coding tools if the agent software wrapping them remains poorly designed.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Essay argues coding agent wrappers lag behind improving foundation models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mtlynch.io/why-are-coding-agents-so-dumb/",
@@ -30,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:51Z"
 }

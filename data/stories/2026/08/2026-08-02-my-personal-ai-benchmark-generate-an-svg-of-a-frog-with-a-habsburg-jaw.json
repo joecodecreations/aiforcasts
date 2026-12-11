@@ -1,13 +1,25 @@
 {
   "id": "s-a5105b259009",
   "slug": "my-personal-ai-benchmark-generate-an-svg-of-a-frog-with-a-habsburg-jaw",
-  "title": "My personal AI benchmark: “Generate an SVG of a frog with a Habsburg jaw”",
+  "title": "Personal AI benchmark tests models on drawing an SVG frog with a Habsburg jaw",
   "date": "2026-08-02T19:42:08Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "frogs",
+    "svg"
+  ],
+  "summary": "A post on Frogs details a personal AI benchmark that asks every notable new model to generate an SVG image of a frog with a Habsburg jaw. Each tested model receives 3 attempts using the same prompt.",
+  "key_points": [
+    "The benchmark evaluates notable new AI models with a single SVG drawing prompt",
+    "Each model gets 3 tries to generate a frog with a Habsburg jaw"
+  ],
+  "why_it_matters": "Informal visual prompts offer developers a simple way to compare how different models handle specific creative instructions.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Independent testing helps users compare model capabilities on concrete tasks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://frogs.vaguespac.es/",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

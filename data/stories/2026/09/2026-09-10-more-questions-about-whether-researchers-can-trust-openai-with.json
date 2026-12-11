@@ -5,11 +5,24 @@
   "date": "2026-09-10T06:49:43Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "tristan buckmaster",
+    "mark sellke",
+    "sebastien bubeck"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On Mathstodon, Tristan Buckmaster says an earlier exchange with OpenAI after its non-sofic-group announcement left a serious unanswered question about trusting the lab with unpublished mathematics. He set out those points in mail to Mark Sellke and Sebastien Bubeck.",
+  "key_points": [
+    "Tristan Buckmaster questions trusting OpenAI with unpublished mathematics",
+    "Concern follows OpenAI's non-sofic-group announcement",
+    "He wrote to Mark Sellke and Sebastien Bubeck about the issue"
+  ],
+  "why_it_matters": "Mathematicians need clearer norms before sharing unpublished results with AI labs.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Unresolved trust questions deter sharing unpublished mathematics with AI labs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mathstodon.xyz/@andreasthom/117240535270608201",
@@ -28,6 +41,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:50Z"
 }

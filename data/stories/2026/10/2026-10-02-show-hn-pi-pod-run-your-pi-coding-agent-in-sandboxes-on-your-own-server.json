@@ -1,13 +1,25 @@
 {
   "id": "s-884bedec0123",
   "slug": "show-hn-pi-pod-run-your-pi-coding-agent-in-sandboxes-on-your-own-server",
-  "title": "Show HN: Pi pod – Run your pi coding agent in sandboxes on your own server",
+  "title": "Pi pod runs the pi coding agent in sandboxes on your server",
   "date": "2026-10-02T19:10:38Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pi-pod",
+    "pi"
+  ],
+  "summary": "Pi pod runs a pi coding-agent session inside a cloud pod, with sandboxes on the operator’s own server. The project is available via pipod.dev.",
+  "key_points": [
+    "Pi pod runs pi sessions in cloud pods",
+    "Sandboxes execute on the user’s own server"
+  ],
+  "why_it_matters": "Teams can host coding agents in isolated sandboxes while keeping control of their servers.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Running coding agents in isolated sandboxes on user-controlled servers improves operational security and autonomy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pipod.dev/",
@@ -26,6 +38,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:30Z"
 }

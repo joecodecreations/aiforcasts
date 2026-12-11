@@ -1,16 +1,28 @@
 {
   "id": "s-91f6c042e793",
   "slug": "nvidia-nemotron-3-5-lightning",
-  "title": "Nvidia Nemotron 3.5 Lightning",
+  "title": "Nvidia Nemotron 3.5 Lightning ships as a 33B text model",
   "date": "2026-08-11T13:26:02Z",
-  "category": "open-source",
+  "category": "models",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "nemotron 3.5 lightning",
+    "hugging face",
+    "nemo switchyard"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia Nemotron 3.5 Lightning is a text generation model with 33B parameters. It can be downloaded, explored, and run on Hugging Face. NVIDIA also lists the release with NeMo Switchyard.",
+  "key_points": [
+    "Nemotron 3.5 Lightning is a 33B-parameter text generation model",
+    "The model can be downloaded and run on Hugging Face",
+    "NVIDIA also references NeMo Switchyard with the release"
+  ],
+  "why_it_matters": "A downloadable 33B Nvidia model gives builders another option for text generation.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Downloadable mid-size Nvidia model expands builder access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
@@ -39,6 +51,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

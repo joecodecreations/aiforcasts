@@ -1,13 +1,26 @@
 {
   "id": "s-1dba3a3e5ab0",
   "slug": "foundation-models-framework",
-  "title": "Foundation Models framework",
+  "title": "Apple introduces Foundation Models framework for Swift apps",
   "date": "2026-11-12T21:13:26Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "apple",
+    "foundation models framework",
+    "swift"
+  ],
+  "summary": "Apple has introduced the Foundation Models framework, a native Swift API that lets developers integrate any large language model directly into their applications, according to Apple.",
+  "key_points": [
+    "Foundation Models framework provides a native Swift API from Apple",
+    "Developers can use it to integrate any large language model into apps"
+  ],
+  "why_it_matters": "A native Swift API simplifies adding language models to apps across Apple platforms.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Native Swift API simplifies integrating any language model into apps across Apple platforms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developer.apple.com/foundation-models-framework/",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:01Z"
 }

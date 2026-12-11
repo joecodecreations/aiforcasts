@@ -1,16 +1,25 @@
 {
   "id": "s-2cd9dc78f66d",
   "slug": "chatgpt-work-tool-and-skill-reference",
-  "title": "ChatGPT Work Tool and Skill Reference",
+  "title": "ChatGPT Work tool and skill reference published",
   "date": "2026-08-31T14:07:15Z",
   "category": "products",
   "tags": [
-    "chatgpt",
-    "codex"
+    "chatgpt work",
+    "codex work"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A reference guide published on codex-tool-reference.simonw.chatgpt.site documents the tools and full skill definitions available inside a Codex Work session for ChatGPT Work.",
+  "key_points": [
+    "The guide lists all tools available in a Codex Work session",
+    "It also provides full skill definitions for ChatGPT Work"
+  ],
+  "why_it_matters": "Clear documentation of built-in tools and skills helps developers and users understand what ChatGPT Work sessions can execute.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Transparent documentation of agent tools and skills makes AI products easier to inspect and use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://codex-tool-reference.simonw.chatgpt.site/",
@@ -29,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:50:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:56Z"
 }

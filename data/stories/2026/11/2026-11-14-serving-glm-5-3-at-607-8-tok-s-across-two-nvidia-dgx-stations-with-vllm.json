@@ -1,17 +1,29 @@
 {
   "id": "s-8f2daa11c505",
   "slug": "serving-glm-5-3-at-607-8-tok-s-across-two-nvidia-dgx-stations-with-vllm",
-  "title": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
+  "title": "GLM-5.3 served at 607.8 tok/s on two NVIDIA DGX Stations with vLLM",
   "date": "2026-11-14T14:09:25Z",
   "category": "hardware",
   "tags": [
     "glm-5.3",
     "nvidia",
-    "vllm"
+    "dgx",
+    "vllm",
+    "connectx-8"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to NVIDIA Developer, GLM-5.3 reaches 607.8 tok/s when served with vLLM across two NVIDIA DGX Stations linked over ConnectX-8 RDMA. The write-up says frontier-scale models must keep all weights in GPU memory and no longer fit on one machine.",
+  "key_points": [
+    "GLM-5.3 hits 607.8 tok/s with vLLM on two DGX Stations",
+    "The stations are connected over ConnectX-8 RDMA",
+    "Largest models need multi-machine GPU memory for full weights"
+  ],
+  "why_it_matters": "Teams serving large models locally need multi-node GPU setups once weights exceed a single machine.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Multi-node GPU serving demo shows high throughput for large local models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
@@ -34,6 +46,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:24Z"
 }

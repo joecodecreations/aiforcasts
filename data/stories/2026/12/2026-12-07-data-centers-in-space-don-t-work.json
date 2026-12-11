@@ -7,9 +7,18 @@
   "tags": [
     "data-centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A technical analysis on PostQuantum.com argues that orbital data centers are not viable. The report states that classical computing facilities in space violate thermodynamic constraints and that attempting to run quantum AI in orbit makes the concept even less feasible.",
+  "key_points": [
+    "PostQuantum.com published a technical teardown arguing against orbital data centers",
+    "The analysis says classical space data centers face thermodynamic barriers and quantum AI worsens them"
+  ],
+  "why_it_matters": "The teardown challenges proposals to move AI compute off-planet, underscoring the physical and thermal limits of space-based infrastructure.",
+  "outlook": {
+    "side": "good",
+    "score": 8,
+    "why": "Technical analysis shows orbital AI data centers hit thermodynamic limits and are unviable",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
@@ -32,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:55Z"
 }

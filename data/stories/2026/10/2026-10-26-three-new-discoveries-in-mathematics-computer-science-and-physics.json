@@ -1,15 +1,28 @@
 {
   "id": "s-f16aefe89a6e",
   "slug": "three-new-discoveries-in-mathematics-computer-science-and-physics",
-  "title": "Three new discoveries in mathematics, computer science, and physics",
+  "title": "OpenAI announces AI model results in math, computer science, and physics",
   "date": "2026-10-26T21:35:28Z",
-  "category": "math",
+  "category": "research",
   "tags": [
-    "openai"
+    "openai",
+    "kakeya conjecture",
+    "exponential time hypothesis",
+    "quantum chromodynamics"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced 3 new model-driven results spanning mathematics, computer science, and physics. According to OpenAI, the work addresses the Kakeya conjecture, the Exponential Time Hypothesis, and quantum chromodynamics, and includes guidance for outside researchers to verify and extend the findings.",
+  "key_points": [
+    "OpenAI shared model results on the Kakeya conjecture and Exponential Time Hypothesis",
+    "The announcement also covers findings in quantum chromodynamics",
+    "OpenAI outlined steps for researchers to verify and build on the results"
+  ],
+  "why_it_matters": "Verifiable AI results on major open problems could accelerate scientific and mathematical research if independent checks hold up.",
+  "outlook": {
+    "side": "good",
+    "score": 70,
+    "why": "Model results on major math and physics problems include verification path",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
@@ -32,6 +45,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:43Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-efa336573197",
   "slug": "jeveration-a-frozen-vision-language-model-512-px-image-as-one-decision",
-  "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+  "title": "Jeveration generates 512 px images from a frozen vision-language model",
   "date": "2026-12-08T07:54:20Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jeveration",
+    "janus-pro-7b"
+  ],
+  "summary": "Jeveration keeps vision-language weights fixed and settles each full 512 px picture during one pass. carol-lyh.github.io reports the method runs 122x quicker than Janus-Pro-7B.",
+  "key_points": [
+    "Frozen vision-language weights emit complete 512 px pictures",
+    "Reported speed is 122x that of Janus-Pro-7B",
+    "Findings appear on carol-lyh.github.io"
+  ],
+  "why_it_matters": "Faster single-pass image generation from frozen models can cut latency for builders shipping vision products.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Single-pass image generation from frozen weights cuts latency 122x over prior methods",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://carol-lyh.github.io/Jeveration/",
@@ -30,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

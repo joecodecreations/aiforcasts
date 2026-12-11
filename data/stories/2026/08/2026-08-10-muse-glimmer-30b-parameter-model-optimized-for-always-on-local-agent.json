@@ -4,10 +4,24 @@
   "title": "Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows",
   "date": "2026-08-10T10:10:02Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "muse-glimmer",
+    "meta",
+    "30b"
+  ],
+  "summary": "According to research.meta.ai, Muse Glimmer is a model with 30B parameters designed for agent workflows that stay always on and local. The project comes from Meta's research group.",
+  "key_points": [
+    "Muse Glimmer is a 30B-parameter model",
+    "Aimed at always-on local agent workflows",
+    "Presented on research.meta.ai"
+  ],
+  "why_it_matters": "Builders get a 30B option tuned for continuous local agent workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Local always-on agent model supports continuous on-device productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
@@ -30,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

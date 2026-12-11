@@ -5,12 +5,26 @@
   "date": "2026-10-29T00:25:45Z",
   "category": "models",
   "tags": [
+    "qwenputer",
     "qwen3.5",
-    "qwen"
+    "qwen-3.5-4b",
+    "risc-v",
+    "gated-deltanet",
+    "divyansh-agrawal"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Divyansh Agrawal reports placing a RISC-V processor in Qwen 3.5 4B weights, with Gated DeltaNet layers acting as memory. The Qwenputer build runs C and MicroPython while the network computes, enabling precise math in Qwen.",
+  "key_points": [
+    "Qwenputer embeds a RISC-V CPU in Qwen 3.5 4B weights",
+    "Gated DeltaNet layers serve as the processor's memory",
+    "C and MicroPython execute during inference for precise math"
+  ],
+  "why_it_matters": "Developers can pair a language model with deterministic CPU-style arithmetic in one system.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Embedding a deterministic RISC-V CPU in model weights enables precise mathematical computation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://divagr.com/blog/qwenputer",
@@ -33,6 +47,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:53Z"
 }

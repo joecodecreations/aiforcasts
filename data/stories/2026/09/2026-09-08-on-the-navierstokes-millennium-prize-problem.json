@@ -1,13 +1,27 @@
 {
   "id": "s-fbb79928f7d9",
   "slug": "on-the-navierstokes-millennium-prize-problem",
-  "title": "On the Navier–Stokes Millennium Prize Problem",
+  "title": "OpenAI shares AI solution to the Navier–Stokes Millennium Prize Problem",
   "date": "2026-09-08T17:13:21Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openai",
+    "navier-stokes",
+    "lean",
+    "millennium prize problem"
+  ],
+  "summary": "OpenAI says it is releasing an AI-produced answer to the Navier–Stokes Millennium Prize Problem. The materials include a written explanation and a formal proof in Lean.",
+  "key_points": [
+    "OpenAI released an AI-generated Navier–Stokes Millennium Prize attempt",
+    "Package includes a writeup and a Lean formal proof"
+  ],
+  "why_it_matters": "A Lean-checked claim on a Millennium Prize problem would raise the stakes for AI in pure mathematics.",
+  "outlook": {
+    "side": "good",
+    "score": 65,
+    "why": "AI-generated Lean proof targets a major unsolved math prize problem",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/navier-stokes-solution/",
@@ -30,6 +44,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-2d9c7158e6f8",
   "slug": "feeling-sad-about-ai",
-  "title": "Feeling Sad about AI",
+  "title": "Feeling sad about AI",
   "date": "2026-09-11T16:50:51Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "andy balaam",
+    "rust"
+  ],
+  "summary": "According to Andy Balaam's Blog, the author writes about feeling sad about AI while coding in Rust and making coding videos.",
+  "key_points": [
+    "Andy Balaam posted Feeling Sad about AI",
+    "The author codes in Rust and makes coding videos"
+  ],
+  "why_it_matters": "Developer accounts of unease show how AI is changing the emotional side of programming work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "A working programmer describes sadness about AI's effect on coding",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://artificialworlds.net/blog/2026/09/11/feeling-sad-about-ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

@@ -5,11 +5,21 @@
   "date": "2026-09-02T12:23:20Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic offers a checker where users add a file to look for signs it was made with Claude.",
+  "key_points": [
+    "Anthropic provides a file checker for Claude authorship signs",
+    "Users upload a file to run the check"
+  ],
+  "why_it_matters": "Reviewers can test whether a file shows signs of having been produced with Claude.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Authorship checks help people spot Claude-generated files.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/check-content",
@@ -32,6 +42,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

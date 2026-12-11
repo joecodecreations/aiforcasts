@@ -5,14 +5,24 @@
   "date": "2026-09-16T22:10:13Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "harnesstax",
+    "claude code",
     "codex",
-    "cursor"
+    "pi",
+    "cursor cli"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project published on harnesstax.github.io evaluates how much the agent harness affects coding performance and cost. HarnessTax compares 8 models across Claude Code, Codex, Pi, and Cursor CLI, and releases a trace dataset covering 11,887 coding-agent runs.",
+  "key_points": [
+    "HarnessTax measures success rates and costs for 8 models across Claude Code, Codex, Pi, and Cursor CLI",
+    "The project includes a dataset of 11,887 coding-agent runs complete with execution traces"
+  ],
+  "why_it_matters": "Comparing agent harnesses separately from base models helps developers choose cost-effective coding tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open evaluation datasets help developers measure and improve coding-agent reliability and cost.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://harnesstax.github.io/",
@@ -31,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

@@ -4,10 +4,21 @@
   "title": "NSA weighing restrictions on AI-powered cryptography work",
   "date": "2026-12-06T20:29:13Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nsa"
+  ],
+  "summary": "According to Reuters, the NSA is considering new limits on cryptography projects that use AI. The report says the agency is still evaluating possible controls on that work.",
+  "key_points": [
+    "Reuters reports the NSA may restrict cryptography work that uses AI",
+    "The agency is still evaluating how those controls might apply"
+  ],
+  "why_it_matters": "Cryptography teams using AI may face new federal limits on that work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "NSA may impose federal limits on cryptography projects that use AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
@@ -26,6 +37,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

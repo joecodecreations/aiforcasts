@@ -1,13 +1,24 @@
 {
   "id": "s-5136b4775f01",
   "slug": "microllm-lab-try-7-tiny-llm-s-in-the-browser",
-  "title": "MicroLLM Lab – Try 7 tiny LLM's in the browser",
+  "title": "MicroLLM Lab lets users try 7 tiny LLMs in the browser",
   "date": "2026-09-28T18:58:53Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "microllm lab"
+  ],
+  "summary": "MicroLLM Lab, a web tool published on stateofutopia.com, allows users to try out 7 tiny language models directly inside a browser.",
+  "key_points": [
+    "MicroLLM Lab provides access to 7 tiny language models",
+    "The models run directly in a web browser via stateofutopia.com"
+  ],
+  "why_it_matters": "Browser-based tools make it easier for developers and users to test small language models without local installation.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Browser tool lets anyone try seven tiny language models without install",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stateofutopia.com/experiments/microllmlab/",
@@ -26,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:00Z"
 }

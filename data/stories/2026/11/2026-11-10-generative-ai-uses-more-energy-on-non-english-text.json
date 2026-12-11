@@ -3,11 +3,22 @@
   "slug": "generative-ai-uses-more-energy-on-non-english-text",
   "title": "Generative AI uses more energy on non-English text",
   "date": "2026-11-10T15:07:28Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "umich"
+  ],
+  "summary": "According to a news.umich.edu report, generative AI systems use more energy when working with non-English text than with English.",
+  "key_points": [
+    "news.umich.edu reports higher energy use on non-English text",
+    "Finding concerns generative AI systems"
+  ],
+  "why_it_matters": "Teams running multilingual AI may face higher energy costs on non-English workloads.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Study finds generative AI uses more energy on non-English text than English",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
@@ -26,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:59Z"
 }

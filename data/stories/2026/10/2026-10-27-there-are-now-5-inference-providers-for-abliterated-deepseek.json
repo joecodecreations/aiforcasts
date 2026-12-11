@@ -1,16 +1,27 @@
 {
   "id": "s-4cd4ee44e5c1",
   "slug": "there-are-now-5-inference-providers-for-abliterated-deepseek",
-  "title": "There are now 5 inference providers for abliterated DeepSeek",
+  "title": "Five inference providers now serve abliterated DeepSeek models",
   "date": "2026-10-27T04:53:52Z",
   "category": "models",
   "tags": [
     "deepseek",
+    "allmodels",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to AllModels, 5 inference providers now host abliterated versions of DeepSeek. Developers can access these models online using a single OpenAI-compatible API that includes provider fallbacks, live pricing, and ZDR.",
+  "key_points": [
+    "AllModels lists 5 providers offering inference for abliterated DeepSeek models",
+    "Access is unified through an OpenAI-compatible API with fallback routing",
+    "The service advertises live pricing and ZDR support"
+  ],
+  "why_it_matters": "Unified API access across multiple providers lowers friction for developers deploying abliterated DeepSeek models with fallback options.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Multiple providers now host abliterated DeepSeek models with safety removed",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://allmodels.io/llm/abliterated",
@@ -33,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:43Z"
 }

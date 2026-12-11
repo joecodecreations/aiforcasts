@@ -6,11 +6,22 @@
   "category": "math",
   "tags": [
     "openai",
-    "github"
+    "github",
+    "lean"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI updated its GitHub math repository to withdraw 3 mathematical results, according to a post on X. The update also adds 6 new Lean formalizations and 19 modifications, bringing the share of formalized top-line results in the repository to about 42%. OpenAI says it will keep updating the repository with additional formalizations and any errata it identifies.",
+  "key_points": [
+    "OpenAI withdrew 3 results from its GitHub math repository",
+    "The update adds 6 new Lean formalizations and 19 modifications",
+    "About 42% of top-line results in the repository are now formalized"
+  ],
+  "why_it_matters": "Publicly tracking Lean formalizations and withdrawals lets mathematicians audit AI-generated results and verify which claims hold up.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Publicly tracking withdrawals and Lean formalizations lets mathematicians audit and verify AI-generated mathematical claims",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/danintheory/status/2108065033070789090",
@@ -33,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:39Z"
 }

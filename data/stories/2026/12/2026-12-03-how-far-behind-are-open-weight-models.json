@@ -1,15 +1,25 @@
 {
   "id": "s-e320273d07e8",
   "slug": "how-far-behind-are-open-weight-models",
-  "title": "How far behind are open-weight models?",
+  "title": "Open-weight models' lag behind frontier scores tracked in days",
   "date": "2026-12-03T16:22:57Z",
   "category": "models",
   "tags": [
-    "open-weights"
+    "sebastian raschka"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Sebastian Raschka, PhD, a study tracks how quickly openly released model weights catch up to closed systems. The analysis spans 2024 through 2026 and reports the delay in days until those releases match prior frontier benchmark scores.",
+  "key_points": [
+    "Study times how long open releases need to match prior frontier scores",
+    "Coverage window runs across 2024 and 2026",
+    "Sebastian Raschka compares open releases against closed model systems"
+  ],
+  "why_it_matters": "Builders choosing between open weights and closed APIs get a concrete lag measure for capability catch-up.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Analysis shows open-weight models rapidly closing the gap with closed frontier systems, broadening competitive access to advanced AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
@@ -32,6 +42,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:22Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-586d37dc5945",
   "slug": "show-hn-ste80-humanizer-de-ai-text-by-writing-80-of-the-way-to-asd",
-  "title": "Show HN: STE80 Humanizer – de-AI text by writing 80% of the way to ASD-STE100",
+  "title": "STE80 Humanizer rewrites AI text toward the ASD-STE100 standard",
   "date": "2026-11-09T18:05:44Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ste80 humanizer",
+    "asd-ste100",
+    "github"
+  ],
+  "summary": "A project on GitHub called STE80 Humanizer aims to remove AI writing patterns by shifting text 80% of the way toward the ASD-STE100 standard.",
+  "key_points": [
+    "STE80 Humanizer is hosted on GitHub",
+    "The tool adjusts text 80% of the way toward ASD-STE100"
+  ],
+  "why_it_matters": "Open-source writing tools offer editors and technical writers structured ways to standardize and refine AI-assisted drafts.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Open-source tool rewrites AI text toward the ASD-STE100 controlled-language standard",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Dodaios/ste80-humanizer",
@@ -26,6 +39,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:20Z"
 }

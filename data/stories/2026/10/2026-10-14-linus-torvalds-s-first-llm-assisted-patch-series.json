@@ -3,11 +3,23 @@
   "slug": "linus-torvalds-s-first-llm-assisted-patch-series",
   "title": "Linus Torvalds's first LLM-assisted patch series",
   "date": "2026-10-14T16:55:07Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "linus torvalds",
+    "maintainers summit"
+  ],
+  "summary": "LWN.net reports on Linus Torvalds's first patch series created with assistance from a large language model. Torvalds discussed his use of the tool at the recently concluded Maintainers Summit.",
+  "key_points": [
+    "Linus Torvalds produced his first patch series with LLM assistance",
+    "Torvalds spoke about using the tool at the Maintainers Summit"
+  ],
+  "why_it_matters": "Adoption of LLM-assisted coding by prominent open-source maintainers signals growing acceptance of AI tools in core software development.",
+  "outlook": {
+    "side": "good",
+    "score": 38,
+    "why": "Linus Torvalds ships first LLM-assisted patch series in core open-source work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lwn.net/Articles/1100449/",
@@ -26,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:06Z"
 }

@@ -4,10 +4,23 @@
   "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
   "date": "2026-12-08T12:30:59Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "glioblastoma",
+    "sciencedaily"
+  ],
+  "summary": "ScienceDaily reports that scientists used AI to uncover how glioblastoma cells shift identity and slip past treatment. After researchers adjusted key molecular switches, those aggressive cancer cells became less dangerous, opening a fresh path for brain cancer therapy.",
+  "key_points": [
+    "AI helped expose how glioblastoma cells change identity and dodge therapy",
+    "Adjusting molecular switches made the aggressive cancer cells less dangerous",
+    "ScienceDaily presents the result as a new brain cancer therapy direction"
+  ],
+  "why_it_matters": "Clinicians and drug developers gain a concrete molecular target against glioblastoma’s treatment resistance.",
+  "outlook": {
+    "side": "good",
+    "score": 80,
+    "why": "AI uncovered a molecular weakness in glioblastoma, opening a new brain cancer therapy path",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
@@ -32,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

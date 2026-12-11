@@ -8,9 +8,15 @@
     "qwen3",
     "llama-cpp"
   ],
-  "summary": null,
+  "summary": "37 tok/s from Qwen3-Next-80B (48 GB) on a 32 GB laptop, 24 without drafts vs 2.8 for llama.cpp; reading 62 vs 16 tok/s. Faster than llama.cpp on all 13 models compared in Q4_K_M. LLMs bigger than y...",
   "key_points": [],
   "why_it_matters": null,
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Open-source tool runs large LLMs faster on consumer laptops by streaming experts from SSD",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/prabanta-dev/janas",
@@ -34,5 +40,5 @@
   "importance": 40,
   "origin": "hn",
   "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "updated": "2026-12-11T07:41:07Z"
 }

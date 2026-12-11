@@ -1,18 +1,28 @@
 {
   "id": "s-316b908f991a",
   "slug": "big-ai-sets-out-its-terms-for-regulatory-capture",
-  "title": "Big AI sets out its terms for regulatory capture",
+  "title": "Major AI leaders align on proposed government regulation terms",
   "date": "2026-09-14T10:28:28Z",
   "category": "policy",
   "tags": [
-    "dario-amodei",
-    "sam-altman",
-    "satya-nadella",
-    "elon-musk"
+    "amodei",
+    "altman",
+    "nadella",
+    "musk",
+    "the register"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Register, Amodei, Altman, Nadella, and Musk have aligned on how government should regulate AI. The publication characterizes the leaders' shared position as an effort by major AI companies to set terms for regulatory capture.",
+  "key_points": [
+    "Amodei, Altman, Nadella, and Musk agree on an approach to government AI oversight",
+    "The Register frames their alignment as major AI firms seeking regulatory capture"
+  ],
+  "why_it_matters": "When top AI executives converge on regulatory rules, resulting policies can shape compliance barriers and market concentration across the industry.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Industry-driven regulatory capture could concentrate power among the largest AI companies.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/ai-and-ml/2026/09/14/big-ai-sets-out-its-terms-for-regulatory-capture-and-calls-it-pace-the-frontier/5296067",
@@ -35,6 +45,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:20Z"
 }

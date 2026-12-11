@@ -1,13 +1,24 @@
 {
   "id": "s-af77d9f997c9",
   "slug": "australia-bans-generative-a-i-from-official-music-charts",
-  "title": "Australia Bans Generative A.I. From Official Music Charts",
+  "title": "Australia bans generative AI from official music charts",
   "date": "2026-08-27T10:48:54Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "australia"
+  ],
+  "summary": "Australia has prohibited generative AI from appearing on its official music charts, according to a report published by The New York Times.",
+  "key_points": [
+    "Australia banned generative AI from its official music charts",
+    "The New York Times reported the policy change"
+  ],
+  "why_it_matters": "Chart restrictions limit how AI-generated tracks can compete for official recognition in the music industry.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clear chart rules protect human musicians' eligibility in official industry rankings.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/08/25/world/australia/australia-ai-music-chart-ban.html",
@@ -26,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

@@ -4,10 +4,23 @@
   "title": "PHP2Shell: AI uncovers critical RCE in PHP",
   "date": "2026-10-21T13:43:19Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "php",
+    "php2shell",
+    "heartbleed"
+  ],
+  "summary": "According to a report from wiz.io, an AI system discovered critical vulnerabilities in the core PHP engine, dubbed PHP2Shell. The flaws allow remote code execution and memory disclosure similar to Heartbleed across websites.",
+  "key_points": [
+    "An AI system uncovered critical remote code execution flaws in the core PHP engine",
+    "Wiz.io reported that the PHP2Shell bugs also enable Heartbleed-style memory disclosure across the web"
+  ],
+  "why_it_matters": "Website operators and developers using PHP face remote code execution and memory leak risks from core engine bugs.",
+  "outlook": {
+    "side": "good",
+    "score": 36,
+    "why": "AI security research uncovered critical PHP engine RCE and memory-disclosure flaws",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wiz.io/blog/php2shell-php-rce",
@@ -30,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:28Z"
 }

@@ -1,13 +1,23 @@
 {
   "id": "s-bce0fb95b5bb",
   "slug": "i-refused-to-train-the-ai-that-could-replace-me",
-  "title": "I refused to train the AI that could replace me",
+  "title": "Worker refused to train an AI that could replace them",
   "date": "2026-09-07T04:38:22Z",
   "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Rest of World account describes highly educated workers paid by AI companies to teach machines judgment built over years of practice. The author declined that work, citing the risk that those systems could eventually take their jobs.",
+  "key_points": [
+    "AI firms pay skilled workers to teach model judgment",
+    "Author declined work that could automate their role",
+    "Trainers may help build systems that displace them"
+  ],
+  "why_it_matters": "Who agrees to train models shapes both labor markets and how judgment work gets automated.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Workers train systems that may displace the expertise they provide",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://restofworld.org/2026/ai-training-jobs-expert-replacement/",
@@ -30,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:24Z"
 }

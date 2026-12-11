@@ -1,17 +1,30 @@
 {
   "id": "s-7c32fbb7723e",
   "slug": "claude-s-new-system-prompt-doesn-t-want-to-reproduce-song-lyrics",
-  "title": "Claude's new system prompt doesn't want to reproduce song lyrics",
+  "title": "Claude's updated system prompt instructs it not to reproduce song lyrics",
   "date": "2026-09-05T10:32:09Z",
   "category": "products",
   "tags": [
-    "claude",
     "anthropic",
-    "claude-code"
+    "claude",
+    "claude.ai",
+    "claude cowork",
+    "claude code",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post by Simon Willison, Anthropic updated the system prompt for its Claude consumer apps to discourage reproducing song lyrics. Willison noted that Anthropic publishes system prompts for Claude.ai and the Claude mobile apps, though not for Claude Cowork or Claude Code.",
+  "key_points": [
+    "Simon Willison reported that Claude's new system prompt avoids reproducing song lyrics",
+    "Anthropic publishes system prompts for Claude.ai and its Claude mobile applications",
+    "System prompts for Claude Cowork and Claude Code are not published"
+  ],
+  "why_it_matters": "Publishing system prompt updates gives users and developers visibility into how labs enforce copyright boundaries in consumer AI apps.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Publicly sharing system prompts improves transparency into how consumer AI assistants behave.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Sep/2/claudes-new-system-prompt/",
@@ -34,6 +47,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:21Z"
 }

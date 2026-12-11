@@ -4,10 +4,22 @@
   "title": "AlphaGenome Atlas: a high-resolution map of human DNA",
   "date": "2026-09-08T14:55:45Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "google",
+    "alphagenome atlas"
+  ],
+  "summary": "Google has launched AlphaGenome Atlas, a database that forecasts the impact of every possible single nucleotide variant across human DNA. The resource aims to provide a high-resolution reference for genetic variation, according to Google.",
+  "key_points": [
+    "Google unveiled the AlphaGenome Atlas database for human DNA",
+    "The system predicts outcomes for every possible single nucleotide variant"
+  ],
+  "why_it_matters": "A comprehensive variant database gives genomics researchers a faster way to evaluate how individual DNA changes may affect human biology.",
+  "outlook": {
+    "side": "good",
+    "score": 65,
+    "why": "Predicting the effects of every human DNA variant could accelerate genomics and medical research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
@@ -30,6 +42,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:27Z"
 }

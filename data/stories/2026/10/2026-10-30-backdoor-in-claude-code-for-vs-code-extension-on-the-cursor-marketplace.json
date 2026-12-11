@@ -9,9 +9,15 @@
     "claude-code",
     "cursor"
   ],
-  "summary": null,
+  "summary": "Phorion has detected a backdoor in the official Claude Code for VS Code extension bundle on the Cursor Marketplace that drops a persistent SSH backdoor across macOS, Linux, and Windows. This write-up …",
   "key_points": [],
   "why_it_matters": null,
+  "outlook": {
+    "side": "bad",
+    "score": -85,
+    "why": "Official Claude Code extension backdoor drops persistent SSH access across OSes",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
@@ -41,5 +47,5 @@
   "importance": 60,
   "origin": "hn",
   "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "updated": "2026-12-11T07:38:51Z"
 }

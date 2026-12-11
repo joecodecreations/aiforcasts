@@ -1,13 +1,22 @@
 {
   "id": "s-eea91b74d957",
   "slug": "llms-reward-expertise",
-  "title": "LLMs reward expertise",
+  "title": "LLMs reward technical expertise, essay argues",
   "date": "2026-08-03T21:13:53Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay on seangoedecke.com argues that large language models reward users who already have expertise. The author contrasts current AI tools with the 2010s, when developers with technical gaps such as CSS had to rely on skilled colleagues or search for exact answers.",
+  "key_points": [
+    "An essay on seangoedecke.com argues that large language models provide greater value to experts",
+    "The author contrasts today's AI tools with relying on colleagues for technical gaps in the 2010s"
+  ],
+  "why_it_matters": "If AI tools amplify existing skill, organizations may see the largest productivity gains among experienced staff rather than beginners.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "AI tools help skilled workers close technical gaps and work more productively.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.seangoedecke.com/llms-reward-expertise/",
@@ -26,6 +35,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:00Z"
 }

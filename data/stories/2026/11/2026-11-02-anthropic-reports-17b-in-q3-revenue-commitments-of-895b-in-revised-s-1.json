@@ -5,11 +5,22 @@
   "date": "2026-11-02T14:38:45Z",
   "category": "funding",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "s-1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic disclosed $17 billion in third-quarter revenue and $895 billion in commitments in an updated S-1 filing, according to CNBC. The company originally released its S-1 prospectus the previous week with financial figures covering only the first half of the year.",
+  "key_points": [
+    "Anthropic reported $17 billion in Q3 revenue in a revised S-1 filing",
+    "The updated prospectus lists $895 billion in total commitments",
+    "Anthropic's earlier S-1 filing only covered financials from the first half of the year"
+  ],
+  "why_it_matters": "The updated filing gives investors a clearer view of Anthropic's recent revenue and long-term financial commitments ahead of a potential public listing.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Strong revenue growth and transparent S-1 financial disclosures show rapid commercial adoption of AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
@@ -32,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:16Z"
 }

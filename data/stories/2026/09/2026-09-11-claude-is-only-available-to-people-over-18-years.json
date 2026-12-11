@@ -5,11 +5,20 @@
   "date": "2026-09-11T10:48:00Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic states that its Claude service is restricted to users over 18 years old. The company published the age requirement on September 11, 2026.",
+  "key_points": [
+    "Anthropic restricts access to Claude to people over 18 years old"
+  ],
+  "why_it_matters": "Age restrictions limit who can legally use Claude and shape how AI providers manage youth access.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Setting an 18-plus age limit helps reduce potential AI harms to minors.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
@@ -28,6 +37,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

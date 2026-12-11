@@ -1,15 +1,26 @@
 {
   "id": "s-2a10a176a3e7",
   "slug": "brazilian-court-sanctions-lawyers-for-prompt-injection-in-court-filing",
-  "title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
+  "title": "Brazilian court sanctions lawyers for prompt injection in court filing",
   "date": "2026-11-01T02:19:53Z",
   "category": "policy",
   "tags": [
+    "brazil",
     "prompt-injection"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Jetstream Security reports that two lawyers embedded an invisible white-text instruction in a Brazilian court filing, asking the AI reviewing the matter to treat their case leniently. The court's AI spotted the prompt injection, and the lawyers were fined $16,000.",
+  "key_points": [
+    "Two lawyers inserted a white-on-white prompt into a court filing",
+    "The text told the AI to favor their case",
+    "The court's AI caught it and a $16,000 fine followed"
+  ],
+  "why_it_matters": "Courts that use AI on filings face prompt-injection abuse and new sanction risks for lawyers.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Court AI detected prompt-injection abuse in a filing and lawyers were fined",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/",
@@ -32,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:50Z"
 }

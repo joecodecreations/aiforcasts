@@ -5,11 +5,22 @@
   "date": "2026-11-07T18:02:17Z",
   "category": "companies",
   "tags": [
-    "microsoft"
+    "microsoft",
+    "microsoft research",
+    "ai frontiers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft Research is ending its AI Frontiers group, according to a post on hunch.net. The post marks the conclusion of the research group within Microsoft Research.",
+  "key_points": [
+    "Microsoft Research's AI Frontiers group is coming to an end, according to hunch.net",
+    "The closure was noted in a post published on hunch.net"
+  ],
+  "why_it_matters": "The shutdown signals a shift in how Microsoft Research organizes its AI research groups.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Microsoft Research is shutting down its AI Frontiers group, ending that research unit",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hunch.net/?p=13764006",
@@ -28,6 +39,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:32Z"
 }

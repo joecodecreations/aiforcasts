@@ -1,17 +1,27 @@
 {
   "id": "s-7f49d82031d8",
   "slug": "houthis-used-claude-code-to-develop-missile-guidance-software-anthropic",
-  "title": "Houthis used Claude Code to develop missile guidance software: Anthropic",
+  "title": "Houthis used Claude Code to develop missile guidance software, Anthropic says",
   "date": "2026-09-13T14:15:40Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "claude",
-    "claude-code",
-    "anthropic"
+    "anthropic",
+    "claude code",
+    "houthis",
+    "yemen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Clash Report account of Anthropic's findings says Houthi operators turned to Claude Code while building missile guidance software. Staff in northern Yemen allegedly launched concurrent Claude Code sessions to write guidance logic, model trajectories, and study failed rocket tests.",
+  "key_points": [
+    "Anthropic reports Houthi use of Claude Code for missile guidance software",
+    "Users in northern Yemen designed guidance, modeled paths, and reviewed failed tests"
+  ],
+  "why_it_matters": "Coding agents used for weapons guidance raise dual-use risks for labs and regulators.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "AI coding tools were used to aid missile guidance software development",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://clashreport.com/world/articles/houthis-used-claude-code-to-develop-missile-guidance-software-anthropic-s52mnx4pwpo",
@@ -34,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:02Z"
 }

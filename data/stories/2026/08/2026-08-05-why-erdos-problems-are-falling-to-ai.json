@@ -1,13 +1,24 @@
 {
   "id": "s-da0f9416a1cd",
   "slug": "why-erdos-problems-are-falling-to-ai",
-  "title": "Why Erdős Problems Are Falling to AI",
+  "title": "Why Erdős problems are falling to AI",
   "date": "2026-08-05T11:49:34Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "quanta magazine"
+  ],
+  "summary": "AI systems have achieved their most notable mathematical results by solving Erdős problems, according to Quanta Magazine. Mathematicians are studying the distinctive traits of these problems, posed by a mid-20th-century iconoclast, to gauge how AI could influence the broader field of mathematics.",
+  "key_points": [
+    "AI's biggest mathematical successes have involved solving Erdős problems, Quanta Magazine reported",
+    "Mathematicians are analyzing what makes these problems distinct to assess AI's broader impact on math"
+  ],
+  "why_it_matters": "Understanding where AI excels in mathematics helps researchers see which areas of the discipline may be transformed next.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "AI systems solving open mathematical problems can accelerate discovery across mathematics.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/",
@@ -30,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:29Z"
 }

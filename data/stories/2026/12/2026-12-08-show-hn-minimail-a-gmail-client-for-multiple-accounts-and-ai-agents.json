@@ -1,15 +1,27 @@
 {
   "id": "s-5f2a21e9819a",
   "slug": "show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents",
-  "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+  "title": "Minimail: a Gmail client for multiple accounts and AI agents",
   "date": "2026-12-08T12:47:36Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "minimail",
+    "gmail",
+    "github",
+    "riseandignite"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, Minimail is a Gmail client built for several accounts and for AI agents. The open project is listed as riseandignite/minimail and invites others to contribute.",
+  "key_points": [
+    "Minimail targets multi-account Gmail use alongside AI agents",
+    "The project is published on GitHub as riseandignite/minimail"
+  ],
+  "why_it_matters": "Developers wiring agents to email get an open client built for multi-account Gmail workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source email client helps developers connect AI agents to multi-account Gmail workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/riseandignite/minimail",
@@ -32,6 +44,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

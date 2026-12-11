@@ -3,14 +3,23 @@
   "slug": "ibm-ceo-says-open-weight-models-are-now-good-and-cheap-on-prem",
   "title": "IBM CEO says open weight models are now good and cheap on-prem",
   "date": "2026-10-26T01:47:46Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "ibm",
-    "open-weights"
+    "ibm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "IBM's CEO stated that open-weight AI models have become capable and affordable to run on-premises, according to The Register. The executive noted that organizations can achieve 90% of the performance at 10% of the price using just 2 or 3 server racks.",
+  "key_points": [
+    "IBM's CEO praised open-weight models as both effective and inexpensive for on-premises deployment",
+    "Running these models can deliver 90% of the performance for 10% of the cost",
+    "The setup requires only 2 or 3 racks of hardware"
+  ],
+  "why_it_matters": "Enterprises weighing cloud AI costs may increasingly consider hosting open-weight models on their own hardware to save money.",
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "Open-weight models deliver strong on-prem performance at far lower cost",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/systems/2026/10/22/ibm-ceo-says-open-weight-models-are-now-irresistibly-good-and-cheap-on-prem/5304640",
@@ -33,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:39:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:23Z"
 }

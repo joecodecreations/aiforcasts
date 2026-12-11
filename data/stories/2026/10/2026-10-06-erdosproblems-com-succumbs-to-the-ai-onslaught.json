@@ -1,13 +1,21 @@
 {
   "id": "s-3d1ae007a36a",
   "slug": "erdosproblems-com-succumbs-to-the-ai-onslaught",
-  "title": "Erdosproblems.com Succumbs to the AI Onslaught",
+  "title": "Erdosproblems.com reports impact from AI submissions",
   "date": "2026-10-06T12:53:58Z",
-  "category": "companies",
+  "category": "math",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on erdosproblems.com states that the mathematics problem website has been overwhelmed by a wave of AI-related activity, according to the site.",
+  "key_points": [
+    "Erdosproblems.com published a notice describing an AI onslaught affecting the site"
+  ],
+  "why_it_matters": "High volumes of AI-generated contributions can strain volunteer-run research and mathematics communities that rely on human curation.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "AI submission wave overwhelms volunteer math site that depends on human curation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.erdosproblems.com/forum/thread/blog:9",
@@ -26,6 +34,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:08Z"
 }

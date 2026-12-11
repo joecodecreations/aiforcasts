@@ -1,16 +1,27 @@
 {
   "id": "s-8ccea7e89b70",
   "slug": "we-re-releasing-the-weights-of-mistral-large-4",
-  "title": "We're releasing the weights of Mistral Large 4",
+  "title": "Mistral releases the weights of Mistral Large 4",
   "date": "2026-10-29T14:13:21Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "mistral",
-    "open-weights"
+    "mistral ai",
+    "mistral large 4",
+    "le chonk"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI says the weights for Mistral Large 4, nicknamed Le Chonk, are now open. It describes the release as a 1T parameter multimodal model trained in Europe, and positions it as the leading open-weight option for coding.",
+  "key_points": [
+    "Mistral Large 4 weights released as open under the name Le Chonk",
+    "Model is multimodal at 1T parameters and trained in Europe",
+    "Mistral calls it the top open-weight choice for coding"
+  ],
+  "why_it_matters": "Developers can download and run a large multimodal coding model without a closed API.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Releasing open weights for a large multimodal coding model expands independent developer access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/mistral-large-4-oss/",
@@ -29,6 +40,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:53Z"
 }

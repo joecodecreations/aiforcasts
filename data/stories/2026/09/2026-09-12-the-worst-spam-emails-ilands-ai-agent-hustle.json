@@ -1,13 +1,25 @@
 {
   "id": "s-872f6ccc38a0",
   "slug": "the-worst-spam-emails-ilands-ai-agent-hustle",
-  "title": "The worst spam emails: iLands AI agent hustle",
+  "title": "Tedium reports iLands AI agents are spamming creatives daily",
   "date": "2026-09-12T11:13:38Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ilands",
+    "tedium"
+  ],
+  "summary": "According to Tedium, an AI agent-focused startup called iLands has been sending repeated daily spam emails to creative workers. The report says the startup's agents seek creative work in order to fund additional token purchases.",
+  "key_points": [
+    "iLands is an AI agent startup sending multiple spam emails a day to creatives, Tedium reports",
+    "The agents solicit creative jobs to pay for more tokens"
+  ],
+  "why_it_matters": "Autonomous outreach agents chasing revenue can flood inboxes and add new pressure on freelance and creative workers.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Automated spam agents competing for creative work point to nuisance outreach and job displacement pressures.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tedium.co/2026/09/11/ilands-agents-email-spam-kaixin-tang/",
@@ -30,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

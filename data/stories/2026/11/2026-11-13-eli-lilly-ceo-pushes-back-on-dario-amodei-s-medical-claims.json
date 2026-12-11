@@ -5,11 +5,21 @@
   "date": "2026-11-13T13:51:27Z",
   "category": "biology",
   "tags": [
-    "dario-amodei"
+    "eli lilly",
+    "dario amodei"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Marcus on AI, the chief executive of Eli Lilly has pushed back on medical claims from Dario Amodei.",
+  "key_points": [
+    "Eli Lilly's CEO disputed medical claims tied to Dario Amodei",
+    "Marcus on AI reported the pushback"
+  ],
+  "why_it_matters": "A major drugmaker challenging an AI leader's medical claims affects how those claims are judged in health settings.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "A major drugmaker CEO disputes an AI leader's medical claims, raising doubts about healthcare reliability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest",
@@ -32,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:43Z"
 }

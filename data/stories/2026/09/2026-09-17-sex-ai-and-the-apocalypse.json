@@ -1,13 +1,25 @@
 {
   "id": "s-4e5bd47d62f1",
   "slug": "sex-ai-and-the-apocalypse",
-  "title": "Sex, AI, and the Apocalypse",
+  "title": "Sex, AI, and the apocalypse",
   "date": "2026-09-17T21:15:52Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ian duncan"
+  ],
+  "summary": "An essay by Ian Duncan examines how a community dedicated to clear thinking fostered salvation narratives, abusive experiments, race science, and sympathy for autocracy. The piece argues that this history is relevant today because former members of that community are now seeking public trust on artificial intelligence.",
+  "key_points": [
+    "Ian Duncan traces how a community focused on clear thinking developed extreme ideas",
+    "The essay cites salvation stories, abusive experiments, race science, and sympathy for autocracy",
+    "Alumni from that community are now asking the public to trust them on AI"
+  ],
+  "why_it_matters": "Scrutinizing the ideological history of influential AI figures informs public debate over who should guide AI governance and safety.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Troubling ideological roots among influential AI figures raise concerns about governance and public trust.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse/",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

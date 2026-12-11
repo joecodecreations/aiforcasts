@@ -1,13 +1,27 @@
 {
   "id": "s-e87390b3ad54",
   "slug": "when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
-  "title": "When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+  "title": "When AI benchmarks plateau: a systematic study of benchmark saturation",
   "date": "2026-08-04T16:10:39Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "benchmarks",
+    "language models"
+  ],
+  "summary": "An arXiv study defines benchmark saturation and examines how AI benchmarks lose their ability to separate models over time. The authors analyze 60 language model benchmarks with 14 properties tied to saturation, arguing saturated tests weaken long-term value for measuring progress and guiding deployment.",
+  "key_points": [
+    "The study defines benchmark saturation for AI evaluation",
+    "Authors analyze 60 language model benchmarks",
+    "They use 14 properties related to saturation"
+  ],
+  "why_it_matters": "Labs and buyers relying on saturated scores may misjudge model progress and deployment readiness.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Clearer saturation analysis can improve how the field measures and compares models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2602.16763",
@@ -26,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

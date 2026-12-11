@@ -5,9 +5,18 @@
   "date": "2026-11-04T21:05:19Z",
   "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to davidralphlewis.co.uk, a report titled Everything is an AI scam now looks at how artificial intelligence is being tied to scam activity.",
+  "key_points": [
+    "davidralphlewis.co.uk published a piece titled Everything is an AI scam now",
+    "The article links AI to scam-related activity"
+  ],
+  "why_it_matters": "Buyers and users need clearer ways to spot AI-linked scam claims in products and pitches.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Report ties AI branding and tools to scam activity buyers struggle to spot",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.davidralphlewis.co.uk/posts/everything-is-an-ai-scam-now/",
@@ -26,6 +35,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:35Z"
 }

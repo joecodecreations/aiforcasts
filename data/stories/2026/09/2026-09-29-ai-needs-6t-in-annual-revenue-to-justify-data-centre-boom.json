@@ -3,13 +3,22 @@
   "slug": "ai-needs-6t-in-annual-revenue-to-justify-data-centre-boom",
   "title": "AI needs $6T in annual revenue to justify data centre boom",
   "date": "2026-09-29T19:21:25Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
     "data-centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from The National says AI would need $6T in yearly revenue to support the surge in data centre building. Facility sizes and costs are roughly doubling on a cycle of about 12 to 16 months.",
+  "key_points": [
+    "AI would need $6T in annual revenue to justify the data centre boom",
+    "Facility sizes and costs roughly double every 12 to 16 months"
+  ],
+  "why_it_matters": "Builders and buyers of AI compute face a steep revenue bar if data centre expansion keeps this pace.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Data-centre boom needs $6T yearly revenue as facility costs keep doubling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.thenationalnews.com/future/technology/2026/09/29/ai-industry-needs-to-earn-6-trillion-by-2031-to-justify-data-centres/",
@@ -32,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:37Z"
 }

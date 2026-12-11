@@ -1,18 +1,29 @@
 {
   "id": "s-0342f39befa1",
   "slug": "llama-cpp-on-a-jailbroken-ps5-run-any-gguf-model-natively-on-the-console",
-  "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
+  "title": "Jailbroken PS5 runs llama.cpp with native GGUF support",
   "date": "2026-10-16T18:32:35Z",
   "category": "hacking",
   "tags": [
-    "llama-cpp",
-    "llama",
-    "qwen3.8",
-    "qwen"
+    "llama.cpp",
+    "ps5",
+    "gguf",
+    "qwen-3.8",
+    "ps5lm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On GitHub, cobanov/PS5LM brings llama.cpp to a jailbroken PS5 so GGUF models can run on the console itself. The port begins with support for Qwen 3.8.",
+  "key_points": [
+    "llama.cpp has been ported to jailbroken PS5 consoles",
+    "GGUF models can run natively via cobanov/PS5LM",
+    "Initial support starts with Qwen 3.8"
+  ],
+  "why_it_matters": "Hobbyists can run local open-weight models on modified consoles without separate PC hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Jailbroken console runs open-weight GGUF models locally, widening hobbyist access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/cobanov/PS5LM",
@@ -35,6 +46,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:30Z"
 }

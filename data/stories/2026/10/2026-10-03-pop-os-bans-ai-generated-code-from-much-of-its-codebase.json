@@ -4,10 +4,21 @@
   "title": "Pop!_OS bans AI-generated code from much of its codebase",
   "date": "2026-10-03T17:57:03Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pop os"
+  ],
+  "summary": "According to neowin.net, Pop OS has barred AI-generated code from a large portion of its codebase. The report states that the restriction covers much of the project's software.",
+  "key_points": [
+    "Pop OS has barred AI-generated code from much of its codebase, according to neowin.net",
+    "The ban was reported by neowin.net on October 3, 2026"
+  ],
+  "why_it_matters": "Developers contributing to Pop OS will need to ensure their submissions do not rely on AI generation in restricted parts of the codebase.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Pop!_OS bars AI-generated code from much of its codebase over contribution concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.neowin.net/news/system76-bans-ai-generated-code-across-many-of-its-cosmic-codebases/",
@@ -26,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:28Z"
 }

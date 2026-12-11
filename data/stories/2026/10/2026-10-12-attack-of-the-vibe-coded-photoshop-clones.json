@@ -1,15 +1,27 @@
 {
   "id": "s-51b378b9bb13",
   "slug": "attack-of-the-vibe-coded-photoshop-clones",
-  "title": "Attack of the Vibe Coded Photoshop Clones",
+  "title": "AI builders create about a dozen vibe-coded Photoshop clones",
   "date": "2026-10-12T06:35:05Z",
-  "category": "hacking",
+  "category": "products",
   "tags": [
-    "vibe-coding"
+    "adobe",
+    "photoshop",
+    "shokunin studio"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from SHOKUNIN STUDIO says AI builders have spent recent months creating vibe-coded replicas of widely used software, focusing especially on Adobe products. Roughly a dozen projects now try to replicate Photoshop alongside other Adobe programs. The report notes that Adobe software has ranked among the most pirated applications since the 90s.",
+  "key_points": [
+    "SHOKUNIN STUDIO tracked AI builders making vibe-coded replicas of popular software over several months",
+    "Roughly a dozen vibe-coded projects now attempt to replicate Photoshop and additional Adobe programs",
+    "Adobe applications have been among the most heavily pirated software since the 90s"
+  ],
+  "why_it_matters": "AI-assisted coding is making it easier for independent builders to attempt functional replicas of established commercial creative software like Adobe Photoshop.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "AI coding enables independent builders to replicate commercial creative software",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.shokunin.studio/blog/2026/10/9/attack-of-the-vibe-coded-photoshop-clones",
@@ -28,6 +40,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:25Z"
 }

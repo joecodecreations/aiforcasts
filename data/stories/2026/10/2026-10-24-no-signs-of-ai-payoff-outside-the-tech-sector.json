@@ -4,10 +4,21 @@
   "title": "No signs of AI payoff outside the tech sector",
   "date": "2026-10-24T19:47:19Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "apollo"
+  ],
+  "summary": "According to apollo.com, companies outside tech have yet to see any financial return from AI. The assessment comes as firms keep putting money into the technology.",
+  "key_points": [
+    "apollo.com finds no AI financial return outside tech",
+    "Corporate America beyond tech shows no AI payoff yet"
+  ],
+  "why_it_matters": "Buyers outside tech face pressure to justify AI spend without clear financial returns.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Companies outside the tech sector show no clear financial return despite continued spending on AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector",
@@ -26,6 +37,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:32Z"
 }

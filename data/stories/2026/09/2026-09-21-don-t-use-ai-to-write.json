@@ -1,13 +1,22 @@
 {
   "id": "s-f8a26a5a5b56",
   "slug": "don-t-use-ai-to-write",
-  "title": "Don't Use AI to Write",
+  "title": "Essay argues against using AI to write",
   "date": "2026-09-21T08:54:44Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay published on paulbakker.io advises readers not to rely on AI tools for writing. The author argues that writing is tied to thinking and warns against outsourcing that mental process to software.",
+  "key_points": [
+    "The paulbakker.io post urges people to avoid using AI for writing",
+    "It argues that writing requires active thinking that should not be delegated to AI"
+  ],
+  "why_it_matters": "The argument reflects ongoing concern that relying on automated writing tools could weaken human reasoning and communication skills.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public discussion about preserving human thinking encourages more deliberate use of writing tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://paulbakker.io/writing/no-ai-for-writing/",
@@ -30,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:32Z"
 }

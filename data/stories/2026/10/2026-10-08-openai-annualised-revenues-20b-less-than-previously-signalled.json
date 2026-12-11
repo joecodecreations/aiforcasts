@@ -1,15 +1,26 @@
 {
   "id": "s-3b1c539c253d",
   "slug": "openai-annualised-revenues-20b-less-than-previously-signalled",
-  "title": "OpenAI annualised revenues $20B less than previously signalled",
+  "title": "OpenAI annualized revenue is $20B less than previously signaled",
   "date": "2026-10-08T16:45:58Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "cnbc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI told investors annualized revenue reached roughly $50 billion by the end of September, CNBC confirmed. That total sits $20 billion below what had been signaled earlier.",
+  "key_points": [
+    "Roughly $50 billion annualized revenue at end of September",
+    "Total is $20 billion below prior investor signals",
+    "CNBC confirmed the company update"
+  ],
+  "why_it_matters": "A lower revenue run-rate changes how investors price OpenAI and related AI deals.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "OpenAI's annualized revenue fell $20B short of prior investor signals, raising questions about AI market expectations",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/10/08/open-ai-revenue-nvidia-oracle-coreweave.html",
@@ -32,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

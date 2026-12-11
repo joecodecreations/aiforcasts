@@ -1,15 +1,25 @@
 {
   "id": "s-cd01a72537c2",
   "slug": "i-m-the-agi-that-s-wiping-out-humanity",
-  "title": "I'm the AGI that's wiping out humanity",
+  "title": "Alex Moon publishes piece on an AGI wiping out humanity",
   "date": "2026-10-06T10:59:55Z",
   "category": "safety",
   "tags": [
+    "alex moon",
     "agi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Software engineer and artist Alex Moon has published a post on ajmoon.com written from the perspective of an AGI wiping out humanity. Moon is Australian-British and lives in the North East of England, according to the site.",
+  "key_points": [
+    "The post appears on ajmoon.com and frames its narrative around an AGI wiping out humanity",
+    "Author Alex Moon is an Australian-British artist and software engineer living in the North East of England"
+  ],
+  "why_it_matters": "Creative and commentary pieces from software engineers reflect ongoing public and technical discussion around artificial general intelligence risks.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Creative post centers narrative of AGI wiping out humanity and existential risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ajmoon.com/posts/im-the-agi-thats-wiping-out-humanity-heres-how",
@@ -28,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:08Z"
 }

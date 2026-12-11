@@ -1,15 +1,28 @@
 {
   "id": "s-f1afe25775a0",
   "slug": "qwen3-8-max-a-new-bar-for-coding-and-cowork",
-  "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
+  "title": "Qwen3.8-Max launches with 2.4 trillion parameters and upcoming open weights",
   "date": "2026-08-03T02:16:09Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "qwen3.8"
+    "qwen",
+    "qwen3.8-max",
+    "qwen3.5",
+    "qwen-max"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen released Qwen3.8-Max, describing it as the most capable model in the Qwen family to date, according to qwen.ai. Built on the Qwen3.5 architecture and scaled to 2.4 trillion parameters, the model improves performance across coding, office work, scientific research, and long-horizon tasks. The company also plans to open-source the model's weights next week, marking the first open-weight release at the Qwen-Max tier.",
+  "key_points": [
+    "Qwen3.8-Max builds on the Qwen3.5 architecture and scales to 2.4 trillion parameters",
+    "The release targets improvements in coding, office work, scientific research, and long-horizon tasks",
+    "Weights for Qwen3.8-Max will be open-sourced next week, a first for the Qwen-Max tier"
+  ],
+  "why_it_matters": "Open weights for a 2.4 trillion parameter model broaden access to high-end coding and research capabilities.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Releasing open weights for a flagship model expands open access to capable AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3.8",
@@ -28,6 +41,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

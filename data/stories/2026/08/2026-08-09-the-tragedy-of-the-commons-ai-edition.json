@@ -1,13 +1,23 @@
 {
   "id": "s-67d286074d2c",
   "slug": "the-tragedy-of-the-commons-ai-edition",
-  "title": "The tragedy of the commons, AI edition",
+  "title": "The Economist examines the tragedy of the commons in AI",
   "date": "2026-08-09T19:43:52Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "the economist"
+  ],
+  "summary": "The Economist has published a piece examining the concept of the tragedy of the commons in the context of artificial intelligence, according to the publication's headline.",
+  "key_points": [
+    "The Economist published an article linking artificial intelligence to the tragedy of the commons"
+  ],
+  "why_it_matters": "The framing points to shared-resource tensions as organizations and users compete to deploy AI.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Framing AI as a tragedy of the commons points to collective-action and shared-resource risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.economist.com/britain/2026/08/06/the-tragedy-of-the-commons-ai-edition",
@@ -26,6 +36,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:56Z"
 }

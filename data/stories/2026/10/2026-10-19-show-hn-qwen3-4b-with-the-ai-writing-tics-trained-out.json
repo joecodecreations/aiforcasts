@@ -1,15 +1,26 @@
 {
   "id": "s-bb2f91049337",
   "slug": "show-hn-qwen3-4b-with-the-ai-writing-tics-trained-out",
-  "title": "Show HN: Qwen3-4B with the AI writing tics trained out",
+  "title": "Qwen3-4B fine-tuned on a MacBook Air to remove AI writing tics",
   "date": "2026-10-19T13:00:47Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "qwen3"
+    "qwen3-4b",
+    "macbook air"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A fine-tuned version of the open Qwen3-4B model removes common AI writing habits without needing a system prompt, according to 100toolkit.com. Trained on a MacBook Air, the model avoids em dashes, lists of three, and contrast phrasing. The post covers training rounds, usage instructions, and outputs on 40 held-out prompts.",
+  "key_points": [
+    "The open Qwen3-4B model was fine-tuned on a MacBook Air",
+    "It avoids em dashes, lists of three, and contrast phrasing without a system prompt",
+    "The write-up shares training rounds, setup steps, and answers on 40 held-out prompts"
+  ],
+  "why_it_matters": "Fine-tuning a small open model on consumer hardware shows developers can customize writing style without relying on system prompts.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Fine-tuning an open model on consumer hardware expands accessible customization",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://100toolkit.com/blog/deslop-model/",
@@ -32,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:17Z"
 }

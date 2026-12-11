@@ -5,11 +5,26 @@
   "date": "2026-10-10T18:11:58Z",
   "category": "products",
   "tags": [
-    "vibe-coding"
+    "halo",
+    "gta",
+    "the simpsons hit and run",
+    "skate 3",
+    "call of duty black ops",
+    "grand theft auto vice city"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kotaku reports that vibe coding quickly produced browser-ready builds of several classic games that reportedly run well, including Halo, The Simpsons: Hit And Run, and GTA. Reverse-engineered overnight conversions also cover Skate 3, Halo: CE, Grand Theft Auto: Vice City, and Call of Duty: Black Ops.",
+  "key_points": [
+    "Vibe coding yielded overnight browser builds of decompiled classic games",
+    "Kotaku says Halo, The Simpsons: Hit And Run, and GTA ports run well",
+    "Other ports include Skate 3, Halo: CE, and Grand Theft Auto: Vice City"
+  ],
+  "why_it_matters": "AI-assisted coding is speeding how classic software gets rebuilt for everyday web browsers.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "AI-assisted coding yields working browser ports of classic games",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://kotaku.com/we-might-be-cooked-as-these-vibe-coded-web-browser-ports-of-halo-the-simpsons-hit-and-run-and-gta-vice-city-seem-to-work-perfectly-2000743300",
@@ -32,6 +47,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:53Z"
 }

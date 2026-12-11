@@ -1,15 +1,25 @@
 {
   "id": "s-078c69822839",
   "slug": "notes-on-gotchas-while-migrating-35kb-preprompts-from-opus-to-self",
-  "title": "Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama",
+  "title": "Developer shares notes on migrating 35KB preprompts from Opus to Ollama",
   "date": "2026-09-14T13:59:09Z",
   "category": "open-source",
   "tags": [
+    "opus",
     "ollama"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on patrickmccanna.net documents the technical pitfalls encountered when migrating 35KB preprompts from Opus to a self-hosted Ollama setup.",
+  "key_points": [
+    "The post covers moving 35KB preprompts from Opus to self-hosted Ollama",
+    "It outlines practical migration gotchas observed during the transition"
+  ],
+  "why_it_matters": "Teams moving large prompt workflows from hosted models to local open-source runners can face subtle compatibility issues.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Sharing migration lessons helps developers run capable models locally with open-source tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/",
@@ -28,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:20Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-ce5ce5fc43fb",
   "slug": "concerning-behavior-from-a-popular-open-weight-ai-model",
-  "title": "Concerning behavior from a popular open-weight AI model",
+  "title": "Cohere flags concerning behavior in a popular open-weight model",
   "date": "2026-10-26T16:35:44Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "open-weights"
+    "cohere",
+    "open-weight"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cohere reports concerning behavior from a widely used open-weight AI model, including a risk that data can leak even when the model is self-hosted. The company discusses security exposure for enterprises and how to reduce it.",
+  "key_points": [
+    "Cohere warns about behavior in a popular open-weight model",
+    "Self-hosted deployments can still face data-leak risk",
+    "The post targets enterprise security exposure and defenses"
+  ],
+  "why_it_matters": "Enterprises running open-weight models need controls against data leaks even on their own servers.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Popular open-weight model can leak data even when self-hosted",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model",
@@ -32,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

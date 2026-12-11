@@ -1,16 +1,25 @@
 {
   "id": "s-cf520d8e4c13",
   "slug": "joint-statement-from-anthropic-and-openai-on-recent-advances-in",
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "title": "Anthropic and OpenAI issue joint statement on recent advances in cryptography",
   "date": "2026-12-05T17:22:31Z",
   "category": "security",
   "tags": [
     "anthropic",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic and OpenAI have published a joint statement addressing recent advances in cryptography, according to a post from Anthropic. The announcement brings the two AI labs together on developments in cryptographic security.",
+  "key_points": [
+    "Anthropic and OpenAI released a joint statement on recent cryptography advances",
+    "The statement was published on Anthropic's website"
+  ],
+  "why_it_matters": "Coordinated statements from major AI labs highlight the growing intersection between AI development and cryptographic security.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Anthropic and OpenAI jointly address recent cryptography advances",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -29,6 +38,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:34:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:07Z"
 }

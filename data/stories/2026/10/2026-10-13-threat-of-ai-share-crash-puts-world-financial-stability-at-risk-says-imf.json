@@ -1,13 +1,24 @@
 {
   "id": "s-bd9d9b4f5d97",
   "slug": "threat-of-ai-share-crash-puts-world-financial-stability-at-risk-says-imf",
-  "title": "Threat of AI share crash puts world financial stability at risk, says IMF",
+  "title": "IMF warns AI stock crash could threaten global financial stability",
   "date": "2026-10-13T05:57:32Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "imf"
+  ],
+  "summary": "The IMF has warned that a potential crash in AI stocks poses a risk to global financial stability, according to The Guardian. The fund pointed to elevated valuations and debt levels in the sector, alongside broader warnings about government borrowing and cyber-attacks.",
+  "key_points": [
+    "The IMF warned that a sharp drop in AI shares could threaten global financial stability",
+    "High valuations and debt are key risks for the AI sector, alongside government borrowing and cyber-attacks"
+  ],
+  "why_it_matters": "Investors, lenders, and policymakers face systemic financial risks if heavily leveraged AI valuations correct sharply.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "IMF warns elevated AI valuations and debt could trigger a crash threatening global financial stability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/business/2026/oct/13/ai-share-crash-risk-global-imf-debt-corrowing-cyber-attacks",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:57Z"
 }

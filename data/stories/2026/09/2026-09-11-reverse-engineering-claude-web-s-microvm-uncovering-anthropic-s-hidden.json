@@ -3,14 +3,25 @@
   "slug": "reverse-engineering-claude-web-s-microvm-uncovering-anthropic-s-hidden",
   "title": "Reverse-Engineering Claude Web's MicroVM: Uncovering Anthropic's Hidden Antspace",
   "date": "2026-09-11T03:45:42Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "claude",
-    "anthropic"
+    "anthropic",
+    "claude web",
+    "antspace",
+    "aprilnea"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post from AprilNEA describes reverse-engineering the MicroVM behind Claude Web. According to the report, the analysis uncovered a hidden Anthropic component called Antspace.",
+  "key_points": [
+    "AprilNEA published a reverse-engineering analysis of Claude Web's MicroVM",
+    "The report says the inspection revealed an internal Anthropic system named Antspace"
+  ],
+  "why_it_matters": "Independent reverse-engineering gives developers and security researchers visibility into how hosted AI platforms isolate and run web workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Technical scrutiny of hosted AI infrastructure improves transparency around how cloud sandboxes operate.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aprilnea.me/en/blog/reverse-engineering-claude-code-antspace",
@@ -29,6 +40,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

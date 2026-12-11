@@ -4,10 +4,23 @@
   "title": "Mamdani bans AI in NYC schools",
   "date": "2026-09-02T20:57:04Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mamdani",
+    "nyc",
+    "new york city"
+  ],
+  "summary": "Mamdani has banned the use of AI in New York City schools, according to a report from The New York Times.",
+  "key_points": [
+    "Mamdani issued a ban on AI in New York City schools",
+    "The New York Times reported the policy decision"
+  ],
+  "why_it_matters": "A district-wide ban in New York City directly restricts how students and teachers can use AI tools in public education.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Blanket bans in schools reflect unresolved concerns about AI harms while limiting educational access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/09/01/nyregion/ai-ban-schools-nyc.html",
@@ -26,6 +39,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:20Z"
 }

@@ -1,13 +1,23 @@
 {
   "id": "s-35721eb82dbc",
   "slug": "i-think-you-should-almost-never-use-ai-to-write",
-  "title": "I think you should almost never use AI to write",
+  "title": "Substack essay urges readers to avoid using AI for writing",
   "date": "2026-09-19T16:35:24Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "substack"
+  ],
+  "summary": "A Substack post makes a direct plea against relying on artificial intelligence for writing. The essay argues that people should almost never use AI tools to produce written work.",
+  "key_points": [
+    "A Substack author argues against using AI tools for writing in nearly all cases"
+  ],
+  "why_it_matters": "Pushback from writers reflects ongoing cultural debate over whether AI text tools undermine human authorship and communication.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Concerns over AI writing tools point to tension between automation and human expression.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://erichgrunewald.substack.com/p/why-you-should-almost-never-use-ai",
@@ -30,6 +40,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

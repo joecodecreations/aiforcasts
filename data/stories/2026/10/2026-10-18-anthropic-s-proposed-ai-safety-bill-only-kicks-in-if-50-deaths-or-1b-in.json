@@ -1,15 +1,24 @@
 {
   "id": "s-b9a4c6eaaadf",
   "slug": "anthropic-s-proposed-ai-safety-bill-only-kicks-in-if-50-deaths-or-1b-in",
-  "title": "Anthropic's proposed AI safety bill only kicks in if 50 deaths or $1B in damages",
+  "title": "Anthropic's proposed AI safety bill sets 50 deaths or $1 billion damage threshold",
   "date": "2026-10-18T14:30:27Z",
   "category": "policy",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has proposed an AI safety bill that would only take effect if an incident caused 50 deaths or $1 billion in damages, according to Tom's Hardware. The report questions whether such thresholds are sufficient to prevent an AI model from going out of control.",
+  "key_points": [
+    "Anthropic's proposed legislation triggers at 50 deaths or $1 billion in damages",
+    "Tom's Hardware reports debate over whether those thresholds would stop uncontrolled AI models"
+  ],
+  "why_it_matters": "High legal thresholds could shape how regulators define enforceable AI safety rules and what obligations labs face before severe harm occurs.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "High legal thresholds of 50 deaths or $1 billion may leave severe AI risks unregulated",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-proposed-ai-safety-bill-only-kicks-in-if-50-deaths-or-usd1-billion-in-damages-are-on-the-line-proposal-would-effectively-make-the-commerce-department-the-only-agency-capable-of-stopping-an-ai-model",
@@ -32,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:23Z"
 }

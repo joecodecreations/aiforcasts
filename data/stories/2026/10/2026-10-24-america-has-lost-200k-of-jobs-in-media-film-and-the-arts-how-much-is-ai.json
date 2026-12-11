@@ -1,13 +1,24 @@
 {
   "id": "s-283aef7b5aec",
   "slug": "america-has-lost-200k-of-jobs-in-media-film-and-the-arts-how-much-is-ai",
-  "title": "America has lost 200k of jobs in media, film and the arts. How much is AI?",
+  "title": "America has lost 200k jobs in media, film and the arts",
   "date": "2026-10-24T23:11:54Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "apricitas"
+  ],
+  "summary": "A report from apricitas.io says America has lost 200k jobs in media, film and the arts. The analysis weighs how much of that decline can be blamed on AI.",
+  "key_points": [
+    "US media, film and arts employment is down 200k jobs",
+    "apricitas.io examines how much of the loss ties to AI"
+  ],
+  "why_it_matters": "Creators and policymakers need clearer measures of AI's role in cultural-sector job loss.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Report links part of 200,000 US job losses in media, film, and the arts to AI adoption",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class",
@@ -30,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:32Z"
 }

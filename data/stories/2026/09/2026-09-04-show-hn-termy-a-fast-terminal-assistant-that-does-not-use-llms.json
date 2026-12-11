@@ -1,13 +1,27 @@
 {
   "id": "s-5a4d931021fc",
   "slug": "show-hn-termy-a-fast-terminal-assistant-that-does-not-use-llms",
-  "title": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+  "title": "TERMy launches as a fast terminal assistant without LLMs",
   "date": "2026-09-04T09:03:00Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "termy",
+    "npc-forge",
+    "gioblu",
+    "github"
+  ],
+  "summary": "A GitHub project called TERMy has been introduced as a fast terminal assistant that operates without large language models. It is linked to NPC-Forge, an open-source neuro-symbolic AI agent framework published by gioblu.",
+  "key_points": [
+    "TERMy is a terminal assistant built to run without large language models",
+    "The project is tied to the open-source neuro-symbolic framework NPC-Forge by gioblu"
+  ],
+  "why_it_matters": "Non-LLM terminal tools offer developers a lighter, open-source alternative for local command-line automation.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source, lightweight neuro-symbolic tools expand accessible options for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md",
@@ -30,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:39Z"
 }

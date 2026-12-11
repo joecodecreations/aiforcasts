@@ -1,15 +1,27 @@
 {
   "id": "s-08be31d1d2d2",
   "slug": "show-hn-mini-agi-dynamic-continual-learning-model-trained-on-8gb-vram",
-  "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
+  "title": "Mini-AGI continual learning model trains from scratch on 8GB VRAM",
   "date": "2026-09-21T04:42:37Z",
-  "category": "safety",
+  "category": "open-source",
   "tags": [
-    "agi"
+    "mini-agi",
+    "volotat",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named Mini-AGI, released under volotat/mini-AGI, presents a dynamic continual learning model trained from scratch on a laptop with 8GB of VRAM. The model learns from a batch-1 stream of data.",
+  "key_points": [
+    "Mini-AGI is a dynamic continual learning model published on GitHub by volotat",
+    "It was trained from scratch on a laptop with 8GB of VRAM",
+    "Training uses a batch-1 stream of incoming data"
+  ],
+  "why_it_matters": "Training continual learning models on consumer laptop hardware lowers the barrier for independent researchers experimenting with adaptive systems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open continual learning experiments on modest hardware make AI research more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/volotat/mini-AGI/",
@@ -32,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:32Z"
 }

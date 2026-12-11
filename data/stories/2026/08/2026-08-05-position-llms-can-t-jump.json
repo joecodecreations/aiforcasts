@@ -4,10 +4,22 @@
   "title": "Position: LLMs Can't Jump",
   "date": "2026-08-05T11:01:37Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openreview",
+    "llms"
+  ],
+  "summary": "A position paper titled Position: LLMs Can't Jump appears on openreview.net. According to that listing, the piece argues limits on what large language models can do.",
+  "key_points": [
+    "openreview.net hosts the position paper Position: LLMs Can't Jump",
+    "The work frames limits on large language model abilities"
+  ],
+  "why_it_matters": "Builders and evaluators get a formal challenge to assumptions about LLM physical or spatial capability claims.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Public critique of model limits can sharpen evaluation and deployment honesty.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DklU4737opt",
@@ -26,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:40Z"
 }

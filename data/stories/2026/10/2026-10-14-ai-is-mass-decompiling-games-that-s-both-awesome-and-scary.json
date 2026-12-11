@@ -1,13 +1,24 @@
 {
   "id": "s-7ff3cccd1a70",
   "slug": "ai-is-mass-decompiling-games-that-s-both-awesome-and-scary",
-  "title": "AI is mass decompiling games. That's both awesome and scary",
+  "title": "AI is decompiling games and software within days",
   "date": "2026-10-14T14:47:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "popcar's blog"
+  ],
+  "summary": "Artificial intelligence tools can now break down games and other software in just days, according to Popcar's Blog. The post describes this rapid decompilation at scale as a development that carries both appeal and concern.",
+  "key_points": [
+    "Popcar's Blog reports that AI tools can process games and software for decompilation within days",
+    "The post highlights mixed reactions to large-scale decompilation, noting both positive potential and serious concerns"
+  ],
+  "why_it_matters": "Faster automated decompilation could change how developers protect proprietary games and software while making existing code easier to inspect.",
+  "outlook": {
+    "side": "bad",
+    "score": -42,
+    "why": "AI decompiles games and software in days, raising IP and security concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://popcar.bearblog.dev/ai-is-mass-decompiling-games-thats-both-awesome-and-scary/",
@@ -26,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:06Z"
 }

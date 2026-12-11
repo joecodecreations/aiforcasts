@@ -1,15 +1,26 @@
 {
   "id": "s-69ce74596782",
   "slug": "ax-googles-open-agentic-orchestrator",
-  "title": "AX – Google’s Open Agentic Orchestrator",
+  "title": "AX – Google’s open agentic orchestrator",
   "date": "2026-09-20T22:32:43Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
-    "google"
+    "google",
+    "ax"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has released AX, an open agentic orchestrator described on agentexecutor.io. Users specify agent tasks in YAML; AX isolates each run, prepares a workspace, restricts network access, and aids large-scale execution.",
+  "key_points": [
+    "Google released AX as an open agentic orchestrator",
+    "Agent tasks are declared in YAML and run sandboxed",
+    "Network access is restricted and scale-oriented runs are supported"
+  ],
+  "why_it_matters": "Builders get a Google-backed way to define, isolate, and scale agent workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open sandboxed agent tooling supports safer scaled automation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://agentexecutor.io",
@@ -28,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:45Z"
 }

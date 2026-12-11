@@ -15,6 +15,12 @@
     "The homomorphic encryption setup runs Llama 3.1 8B at a rate of 1.7 tokens per second"
   ],
   "why_it_matters": "Running language models directly on encrypted data could let users interact with AI assistants without exposing their raw prompts to the host.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "Homomorphic encryption preview runs Llama on encrypted inputs without exposing prompts",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bel.belfortlabs.com/",

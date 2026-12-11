@@ -3,14 +3,27 @@
   "slug": "gpt-6-astra-has-gained-the-ability-to-drive-a-car",
   "title": "GPT-6 Astra has gained the ability to drive a car",
   "date": "2026-09-23T15:14:22Z",
-  "category": "models",
+  "category": "robotics",
   "tags": [
-    "gpt-6",
-    "tesla"
+    "gpt-6-astra",
+    "tesla",
+    "drivingbench",
+    "vla",
+    "wam"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to DrivingBench, GPT-6 Astra can operate a vehicle. Broad vision-language systems, along with tuned VLA and WAM variants, steered an actual Tesla on an unfamiliar cone course. Each run produced a complete trace.",
+  "key_points": [
+    "GPT-6 Astra completed real-vehicle cone-course runs per DrivingBench",
+    "Vision-language models plus VLA and WAM variants handled the steering",
+    "DrivingBench says each attempt includes a full trace"
+  ],
+  "why_it_matters": "Evidence that GPT-6 Astra and related models can control a real car on a novel course.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Model-controlled driving on a novel course shows expanding physical capability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://drivingbench.com/",
@@ -33,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:36Z"
 }

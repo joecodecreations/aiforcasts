@@ -1,13 +1,24 @@
 {
   "id": "s-6b0f29268c2f",
   "slug": "pirate-face-rescues-llm-models-from-deletion",
-  "title": "Pirate Face Rescues LLM Models from Deletion",
+  "title": "Pirate Face mirrors LLM models against deletion",
   "date": "2026-09-20T15:16:07Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "pirate face"
+  ],
+  "summary": "Pirate Face offers a mirror meant to keep sovereign AI models available after deletion. According to pirateface.co, copies are checksum-verified and built to resist censorship.",
+  "key_points": [
+    "Pirate Face hosts mirrors for sovereign AI language models",
+    "Mirrors use checksum checks and aim to resist censorship"
+  ],
+  "why_it_matters": "Model users gain a backup path when weights risk disappearing from primary hosts.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Checksum-verified mirrors support open access when models face deletion",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pirateface.co/",
@@ -30,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:45Z"
 }

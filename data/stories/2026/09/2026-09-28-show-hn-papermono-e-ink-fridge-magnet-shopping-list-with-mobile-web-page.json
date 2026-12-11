@@ -1,13 +1,27 @@
 {
   "id": "s-a84c480767b3",
   "slug": "show-hn-papermono-e-ink-fridge-magnet-shopping-list-with-mobile-web-page",
-  "title": "Show HN: PaperMono, e-ink fridge magnet shopping list with mobile web page",
+  "title": "PaperMono e-ink fridge shopping list with a mobile web page",
   "date": "2026-09-28T10:14:41Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "papermono",
+    "m5stack",
+    "fastapi",
+    "github"
+  ],
+  "summary": "A GitHub project runs an e-paper shopping list on the M5Stack PaperMono with a FastAPI server and a phone web UI. The code lives in the seamusc/papermono-shopping-list repository.",
+  "key_points": [
+    "M5Stack PaperMono powers an e-ink fridge-magnet shopping list",
+    "FastAPI and a mobile web page drive the shared list"
+  ],
+  "why_it_matters": "Makers get a concrete open stack for shared household displays without a closed commercial app.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source e-ink shopping list stack for shared household displays",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/seamusc/papermono-shopping-list",
@@ -30,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:44:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:44:03Z"
 }

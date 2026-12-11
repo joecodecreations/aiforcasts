@@ -1,13 +1,25 @@
 {
   "id": "s-699e4199353d",
   "slug": "ai-can-make-you-suck-faster-too",
-  "title": "AI Can Make You Suck Faster Too",
+  "title": "Essay argues AI can make people worse faster too",
   "date": "2026-09-01T05:32:56Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "genai",
+    "hermit-tech"
+  ],
+  "summary": "A piece on hermit-tech.com titled \"AI Can Make You Suck Faster Too\" asks why the only new tech giants are GenAI companies if AI is so powerful. The author frames generative AI as something that can also speed decline.",
+  "key_points": [
+    "hermit-tech.com essay criticizes generative AI industry concentration",
+    "Asks why only GenAI firms emerge as new tech giants"
+  ],
+  "why_it_matters": "Builders and buyers weighing AI tools face a critique that the boom may accelerate skill loss.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Argues generative AI can speed decline and concentrate new giants",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.hermit-tech.com/blog/ai-can-make-you-suck-faster-too",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:39Z"
 }

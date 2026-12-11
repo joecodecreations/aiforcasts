@@ -1,15 +1,26 @@
 {
   "id": "s-49b7aba6891b",
   "slug": "minimax-m3-1-flash",
-  "title": "MiniMax M3.1 Flash",
+  "title": "MiniMax releases M3.1 Flash model",
   "date": "2026-10-19T16:39:09Z",
   "category": "models",
   "tags": [
-    "minimax"
+    "minimax",
+    "minimax m3.1 flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "MiniMax has released MiniMax M3.1 Flash, a new model in its Flash lineup. According to MiniMax, M3.1 Flash improves performance on agentic tasks, coding, Computer Use, and cybersecurity. The company says the release also makes online inference nearly 3 times faster while cutting usage costs by 70%.",
+  "key_points": [
+    "MiniMax rolled out M3.1 Flash for agentic tasks, coding, Computer Use, and cybersecurity",
+    "Online inference is nearly 3 times faster, according to MiniMax",
+    "The company reports a 70% reduction in usage costs"
+  ],
+  "why_it_matters": "Faster inference and a 70% cost cut make it cheaper for developers to run agentic and coding workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Faster cheaper Flash model cuts inference cost for agentic and coding work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.minimax.io/blog/minimax-m31f",
@@ -32,6 +43,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:17Z"
 }

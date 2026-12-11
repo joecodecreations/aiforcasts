@@ -1,16 +1,28 @@
 {
   "id": "s-855a3e699838",
   "slug": "the-copilot-pc-brand-is-dead",
-  "title": "The Copilot+ PC brand is dead",
+  "title": "Microsoft drops Copilot+ PC branding on new Surface PCs",
   "date": "2026-09-26T09:55:38Z",
   "category": "products",
   "tags": [
-    "copilot",
-    "microsoft"
+    "microsoft",
+    "surface",
+    "copilot+",
+    "windows central"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Windows Central reports that a Microsoft Surface CVP said new Surface PCs are no longer sold under the Copilot+ PC name. The devices will continue to support every Copilot+ feature.",
+  "key_points": [
+    "New Surface PCs drop the Copilot+ PC product name",
+    "Copilot+ features remain supported on those machines",
+    "A Microsoft Surface CVP confirmed the change in an interview"
+  ],
+  "why_it_matters": "Buyers still get Copilot+ capabilities even as Microsoft retires that PC brand label.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Microsoft retired the Copilot+ PC brand label on new Surface devices while keeping all Copilot+ features supported",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.windowscentral.com/microsoft/windows-11/the-copilot-pc-brand-is-dead-microsoft-and-pc-makers-quietly-pull-back-on-tarnished-windows-11-ai-pc-branding",
@@ -33,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:56Z"
 }

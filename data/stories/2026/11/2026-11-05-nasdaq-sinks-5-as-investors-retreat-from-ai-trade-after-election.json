@@ -1,13 +1,25 @@
 {
   "id": "s-9404bc0f47e8",
   "slug": "nasdaq-sinks-5-as-investors-retreat-from-ai-trade-after-election",
-  "title": "Nasdaq Sinks 5% as Investors Retreat from AI Trade After Election",
+  "title": "Nasdaq sinks 5% as investors retreat from AI trade after election",
   "date": "2026-11-05T18:00:01Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nasdaq",
+    "the wall street journal"
+  ],
+  "summary": "The Nasdaq dropped 5% as investors pulled back from AI-related stocks following the election, according to a report from The Wall Street Journal.",
+  "key_points": [
+    "The Nasdaq fell 5% after the election",
+    "The Wall Street Journal reports investors stepped back from the AI trade"
+  ],
+  "why_it_matters": "A sharp drop in AI-linked stocks signals shifting investor sentiment around valuations and political outcomes.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Sharp post-election retreat from AI stocks signals fragile valuations and weaker funding support",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-05-2026",
@@ -26,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:46Z"
 }

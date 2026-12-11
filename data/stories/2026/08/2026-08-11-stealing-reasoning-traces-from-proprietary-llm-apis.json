@@ -1,17 +1,28 @@
 {
   "id": "s-393245152404",
   "slug": "stealing-reasoning-traces-from-proprietary-llm-apis",
-  "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
+  "title": "Stealing reasoning traces from proprietary LLM APIs",
   "date": "2026-08-11T13:22:00Z",
-  "category": "companies",
+  "category": "hacking",
   "tags": [
     "anthropic",
     "openai",
-    "google"
+    "google",
+    "chain-of-thought"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report on stolen-thoughts.com says encrypted chain-of-thought blocks from Anthropic, OpenAI and Google APIs can be swapped across sessions, users and models. That property is used to decode hidden reasoning at scale.",
+  "key_points": [
+    "Anthropic, OpenAI and Google APIs return encrypted chain-of-thought blocks",
+    "Those blocks are interchangeable across sessions, users and models",
+    "The method decodes hidden reasoning at scale"
+  ],
+  "why_it_matters": "Exposed reasoning traces can leak proprietary model thinking and weaken API privacy guarantees.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Exploit decodes hidden reasoning from major proprietary LLM APIs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stolen-thoughts.com/",
@@ -30,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

@@ -1,4 +1,5 @@
 <!doctype html>
+{% from "_macros.html" import side_icon as m_side_icon %}
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -27,13 +28,14 @@
 <link rel="alternate" type="application/feed+json" title="{{ site.name }}" href="{{ u('/feed.json') }}">
 {% if feed_path and feed_path != '/feed.xml' %}<link rel="alternate" type="application/rss+xml" title="{{ title }}" href="{{ u(feed_path) }}">{% endif %}
 <link rel="stylesheet" href="{{ u('/static/css/site.css') }}?v={{ css_v }}">
+<script>try{var p=localStorage.getItem("aif-side");if(p==="good"||p==="bad")document.documentElement.setAttribute("data-pick",p)}catch(e){}</script>
 <script type="application/ld+json">{{ jsonld | safe }}</script>
 {% if site.ga_measurement_id %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga_measurement_id }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.ga_measurement_id }}');</script>
 {% endif %}
 </head>
-<body>
+<body{% if body_side %} data-side-page="{{ body_side }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-row">
@@ -43,10 +45,26 @@
     </a>
     <p class="dateline"><time datetime="{{ iso(build_time) }}">{{ fmt_date(build_time, 'day') }}</time><span> · Updated 3× daily</span></p>
     <nav class="tools" aria-label="Site tools">
+      <a href="{{ u('/superintelligence/') }}" class="nav-link nav-si"{% if path.startswith('/superintelligence/') %} aria-current="page"{% endif %}>Superintelligence</a>
+      <a href="{{ u('/data/') }}" class="nav-link"{% if path.startswith('/data/') %} aria-current="page"{% endif %}>Data</a>
       <a href="{{ u('/predictions/') }}" class="pill pill-forecast">Predictions</a>
       <a href="{{ u('/search/') }}" class="icon-link" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
       <a href="{{ u('/feed.xml') }}" class="icon-link" aria-label="RSS feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.4" fill="currentColor"/></svg></a>
     </nav>
+  </div>
+  <div class="sidebar-strip">
+    <div class="wrap side-row">
+      <span class="side-q">Which AI future?</span>
+      <div class="side-switch" role="group" aria-label="Show Good AI or Bad AI stories">
+        <a href="{{ u('/') }}" class="side-opt side-opt-all" data-pick="all"{% if not body_side %} aria-pressed="false"{% endif %}>All</a>
+        <a href="{{ u('/good/') }}" class="side-opt side-opt-good" data-pick="good"{% if body_side == 'good' %} aria-current="page"{% endif %}>{{ m_side_icon('good') }}Good AI <b>{{ outlook.total.good_pct|round|int }}%</b></a>
+        <a href="{{ u('/bad/') }}" class="side-opt side-opt-bad" data-pick="bad"{% if body_side == 'bad' %} aria-current="page"{% endif %}>{{ m_side_icon('bad') }}Bad AI <b>{{ outlook.total.bad_pct|round|int }}%</b></a>
+      </div>
+      <a class="side-meter" href="{{ u('/data/') }}" aria-label="All time: {{ outlook.total.good_pct }}% good, {{ outlook.total.bad_pct }}% bad. See the data.">
+        <span class="side-meter-bar"><span style="width:{{ outlook.total.good_pct }}%"></span></span>
+        <span class="side-meter-txt">7 days: <b>{{ win['7d'].good_pct|round|int if win['7d'].good_pct is not none else '–' }}%</b> good{% if win['7d'].delta is not none %} <span class="delta {{ 'up' if win['7d'].delta >= 0 else 'down' }}">{{ '▲' if win['7d'].delta >= 0 else '▼' }}{{ win['7d'].delta|abs|round(1) }}</span>{% endif %}</span>
+      </a>
+    </div>
   </div>
   <nav class="catnav" aria-label="Categories">
     <div class="wrap catnav-row">
@@ -57,6 +75,7 @@
   </nav>
 </header>
 <main id="main">
+<div class="pick-note wrap" hidden><span class="pick-note-txt"></span> <button type="button" class="pick-clear" data-pick="all">Show all stories</button></div>
 {% block main %}{% endblock %}
 </main>
 <footer class="footer">
@@ -73,6 +92,8 @@
     <div>
       <h2 class="footer-h">More</h2>
       <ul class="footer-list">
+        <li><a href="{{ u('/good/') }}">Good AI</a> · <a href="{{ u('/bad/') }}">Bad AI</a></li>
+        <li><a href="{{ u('/data/') }}">Data</a> · <a href="{{ u('/superintelligence/') }}">Superintelligence</a></li>
         <li><a href="{{ u('/predictions/') }}">Predictions</a></li>
         <li><a href="{{ u('/archive/') }}">Archive</a></li>
         <li><a href="{{ u('/topics/') }}">Topics</a></li>
@@ -85,5 +106,6 @@
   <div class="wrap small muted footer-base">© {{ year }} {{ site.name }} · Headlines and images belong to their publishers; we link to them.</div>
 </footer>
 <script src="{{ u('/static/js/site.js') }}?v={{ js_v }}" defer></script>
+{% block scripts %}{% endblock %}
 </body>
 </html>

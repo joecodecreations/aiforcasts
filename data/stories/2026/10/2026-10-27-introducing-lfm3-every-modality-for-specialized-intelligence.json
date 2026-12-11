@@ -1,15 +1,26 @@
 {
   "id": "s-6dac137a56a1",
   "slug": "introducing-lfm3-every-modality-for-specialized-intelligence",
-  "title": "Introducing LFM3: Every Modality for Specialized Intelligence",
+  "title": "Liquid AI introduces LFM3, an open-weight multimodal model family",
   "date": "2026-10-27T17:04:50Z",
   "category": "models",
   "tags": [
-    "open-weights"
+    "liquid ai",
+    "lfm3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Liquid AI has released LFM3, a new family of open-weight models. The lineup spans about 2 billion parameters and covers text, vision, audio, combined multimodal inputs, and decision-making, with an emphasis on fine-tuning and fast inference across devices. Liquid AI announced the release itself.",
+  "key_points": [
+    "Liquid AI released the LFM3 open-weight model family",
+    "Variants handle language, images, sound, multimodal input, and decisions at roughly 2B scale",
+    "Built for adaptation and quick inference on everyday hardware"
+  ],
+  "why_it_matters": "Builders get compact open-weight models they can adapt and run on everyday devices.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Compact open-weight multimodal models designed for everyday devices expand local, affordable access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.liquid.ai/blog/lfm3",
@@ -32,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:16Z"
 }

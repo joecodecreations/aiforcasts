@@ -5,12 +5,23 @@
   "date": "2026-10-05T22:46:45Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
-    "openai"
+    "new yorker"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nieman Lab reports that ChatGPT produces cartoons in the New Yorker style and puts working cartoonists' names on them. OpenAI's chatbot goes beyond copying the magazine's look by crediting AI-made images to actual artists.",
+  "key_points": [
+    "ChatGPT places working cartoonists' names on AI-made New Yorker-style drawings",
+    "Nieman Lab says credit goes to artists who did not create the images",
+    "OpenAI's chatbot also imitates the magazine's visual style"
+  ],
+  "why_it_matters": "Working cartoonists can have their names attached to AI images they never drew.",
+  "outlook": {
+    "side": "bad",
+    "score": -60,
+    "why": "ChatGPT attaches real cartoonists' names to AI New Yorker-style images they did not draw",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.niemanlab.org/2026/10/chatgpt-is-adding-real-cartoonists-signatures-to-fake-new-yorker-cartoons/",
@@ -33,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:59Z"
 }

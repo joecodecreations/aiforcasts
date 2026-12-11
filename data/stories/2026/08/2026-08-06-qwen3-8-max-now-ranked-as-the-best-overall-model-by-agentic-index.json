@@ -5,11 +5,21 @@
   "date": "2026-08-06T18:44:49Z",
   "category": "models",
   "tags": [
-    "qwen3.8"
+    "qwen3.8 max",
+    "artificialanalysis.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to artificialanalysis.ai, Qwen3.8 Max now leads its agentic index as the top overall model. The site compares models and API hosts on quality, price, time per task, and latency.",
+  "key_points": [
+    "Qwen3.8 Max leads the agentic index for overall ranking",
+    "artificialanalysis.ai benchmarks quality, price, time per task, and latency"
+  ],
+  "why_it_matters": "Teams picking models get a fresh agentic leaderboard signal that weighs quality against cost and speed.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "A strong overall ranking signals useful capability gains for builders.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://artificialanalysis.ai/?intelligence=agentic-index",
@@ -32,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:09Z"
 }

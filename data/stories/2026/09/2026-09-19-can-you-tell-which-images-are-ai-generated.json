@@ -1,13 +1,24 @@
 {
   "id": "s-1bcdc6d0dde0",
   "slug": "can-you-tell-which-images-are-ai-generated",
-  "title": "Can you tell which images are AI-generated?",
+  "title": "Slop Sense launches game testing ability to spot AI-generated images",
   "date": "2026-09-19T23:02:34Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "slop sense"
+  ],
+  "summary": "Slop Sense offers a web game that challenges players to identify which images are AI-generated. Players test their visual judgment to build streaks across two game modes, Sprint and Survival, according to Slop Sense.",
+  "key_points": [
+    "Slop Sense challenges players to distinguish AI-generated images from real ones",
+    "The game includes Sprint and Survival modes focused on building streaks"
+  ],
+  "why_it_matters": "Interactive detection games highlight how difficult it has become for everyday viewers to tell synthetic images apart from authentic ones.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Training people to spot synthetic media can improve public awareness of AI-generated images.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://slop-sense.labtoagi.com/games/is-this-image-ai/",
@@ -30,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

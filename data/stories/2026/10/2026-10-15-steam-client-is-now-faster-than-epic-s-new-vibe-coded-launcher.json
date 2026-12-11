@@ -5,11 +5,23 @@
   "date": "2026-10-15T16:03:19Z",
   "category": "products",
   "tags": [
-    "vibe-coding"
+    "steam",
+    "valve",
+    "epic games"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Epic Games shipped Launcher V2 with a 5.47s boot time after a vibe-coded rebuild meant to outpace Steam. Valve answered with a Steam client update that cut startup to 5.23s, RespawnFirst reports.",
+  "key_points": [
+    "Epic Launcher V2 reaches a 5.47-second boot time",
+    "A Steam client update lowers startup to 5.23 seconds",
+    "RespawnFirst says Steam now starts faster than Epic's launcher"
+  ],
+  "why_it_matters": "Client boot speed shapes daily use for players and competition among game platforms.",
+  "outlook": {
+    "side": "good",
+    "score": 8,
+    "why": "Vibe-coded launcher race yields faster client startups for everyday users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://respawnfirst.com/steam-client-is-now-faster-than-epics-new-vibe-coded-launcher/",
@@ -32,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:49Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-643a84217e15",
   "slug": "ai-generated-posters-dont-have-to-be-horrible",
-  "title": "AI-generated posters don’t have to be horrible",
+  "title": "Naming design styles and eras improves AI-generated event posters",
   "date": "2026-09-19T09:20:58Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "bauhaus",
+    "punk fanzine"
+  ],
+  "summary": "An article examines why event posters made with artificial intelligence tend to look repetitive. The author explains that specifying a particular design movement and historical period, such as Bauhaus or punk fanzine, produces much stronger visual results.",
+  "key_points": [
+    "Event posters created with artificial intelligence often share a repetitive visual look",
+    "Specifying a design movement and era, such as Bauhaus or punk fanzine, improves results"
+  ],
+  "why_it_matters": "Users generating graphics with AI tools can avoid generic output by referencing specific historical design styles in their prompts.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical prompting techniques help people produce better visual designs with AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html",
@@ -30,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:07Z"
 }

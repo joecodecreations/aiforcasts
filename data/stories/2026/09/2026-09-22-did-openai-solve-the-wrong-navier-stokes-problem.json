@@ -1,15 +1,27 @@
 {
   "id": "s-1b02c966ca87",
   "slug": "did-openai-solve-the-wrong-navier-stokes-problem",
-  "title": "Did OpenAI solve the wrong Navier-Stokes problem?",
+  "title": "OpenAI Navier-Stokes proof may rely on a contested prize loophole",
   "date": "2026-09-22T00:24:00Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "navier-stokes",
+    "scientific american"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Scientific American reports that an OpenAI proof looks eligible for a $1 million prize only through a disputed loophole. The article questions whether the work addresses the intended Navier-Stokes problem.",
+  "key_points": [
+    "Scientific American examines OpenAI’s Navier-Stokes proof claim",
+    "A $1 million prize would depend on a disputed loophole",
+    "Coverage questions whether the intended problem was solved"
+  ],
+  "why_it_matters": "Labs and mathematicians must weigh prize rules when claiming progress on open problems.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Controversial loophole claim undermines confidence in a reported math result",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.scientificamerican.com/article/did-openai-solve-the-wrong-navier-stokes-problem/",
@@ -32,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:39Z"
 }

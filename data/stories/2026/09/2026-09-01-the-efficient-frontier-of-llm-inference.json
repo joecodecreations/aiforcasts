@@ -3,11 +3,23 @@
   "slug": "the-efficient-frontier-of-llm-inference",
   "title": "The efficient frontier of LLM inference",
   "date": "2026-09-01T23:48:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "baseten"
+  ],
+  "summary": "Baseten published a technical article examining how engineering choices affect the trade-off between latency and throughput in LLM inference. The piece distinguishes methods that shift a deployment within existing limits from those that expand overall capacity, examining disaggregation, quantization, and speculative decoding alongside kernels, parallelism, and batch sizing.",
+  "key_points": [
+    "Baseten separates inference optimizations into adjustments along current trade-offs and changes that expand total capacity",
+    "The analysis covers speculative decoding, quantization, and disaggregation as part of LLM serving engineering",
+    "Kernels, parallelism, and batch sizing are also mapped against latency and throughput constraints"
+  ],
+  "why_it_matters": "Mapping how serving techniques affect latency and throughput helps engineering teams choose the right optimizations when deploying LLM systems.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clearer inference engineering guidance helps teams run models faster and more efficiently",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.baseten.co/blog/the-efficient-frontier-of-llm-inference/",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:03Z"
 }

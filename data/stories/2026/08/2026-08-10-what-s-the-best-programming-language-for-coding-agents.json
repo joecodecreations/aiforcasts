@@ -1,13 +1,22 @@
 {
   "id": "s-fb8b7556bdfa",
   "slug": "what-s-the-best-programming-language-for-coding-agents",
-  "title": "What's the best programming language for coding agents?",
+  "title": "Best programming languages for coding agents",
   "date": "2026-08-10T16:28:58Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to danluu.com, a post weighs which programming languages suit coding agents best. A related January 2026 piece on token-efficient languages drew 91 comments.",
+  "key_points": [
+    "danluu.com compares languages suited to coding agents",
+    "A related January 2026 token-efficiency post drew 91 comments"
+  ],
+  "why_it_matters": "Language choice affects how cheaply and reliably coding agents can write and run software.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical guidance may help builders pick languages for coding agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "http://danluu.com/pl-tokens/",
@@ -26,6 +35,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

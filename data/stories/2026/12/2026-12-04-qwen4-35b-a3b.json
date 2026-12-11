@@ -1,16 +1,25 @@
 {
   "id": "s-d7c31a933606",
   "slug": "qwen4-35b-a3b",
-  "title": "Qwen4-35B-A3B",
+  "title": "Qwen4-35B-A3B image-text-to-text model released on Hugging Face",
   "date": "2026-12-04T02:12:12Z",
   "category": "open-source",
   "tags": [
-    "qwen4",
-    "hugging-face"
+    "qwen4-35b-a3b",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen4-35B-A3B, an image-text-to-text model with 57 billion parameters, is available on Hugging Face. Users can download the model, inspect its files, and run it through the platform.",
+  "key_points": [
+    "Qwen4-35B-A3B is an image-text-to-text model with 57 billion parameters",
+    "The model can be downloaded, explored, and run on Hugging Face"
+  ],
+  "why_it_matters": "Making multimodal models available on Hugging Face gives developers direct access to test and deploy image-and-text capabilities.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Openly releasing a 57-billion-parameter multimodal model on Hugging Face widens developer access to image-and-text AI capabilities",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -33,6 +42,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:02Z"
 }

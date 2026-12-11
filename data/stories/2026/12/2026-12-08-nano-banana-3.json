@@ -1,15 +1,28 @@
 {
   "id": "s-babec62046a1",
   "slug": "nano-banana-3",
-  "title": "Nano Banana 3",
+  "title": "Google releases Nano Banana 3 image model with transparency support",
   "date": "2026-12-08T17:03:55Z",
   "category": "models",
   "tags": [
-    "nano-banana"
+    "google",
+    "google deepmind",
+    "nano banana 3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google and Google DeepMind released Nano Banana 3, calling it their most precise image model yet. It supports transparent backgrounds, steadier characters across edits, and lasting multi-turn changes, with creation and editing also available in Search. Ars Technica notes transparency and layer support.",
+  "key_points": [
+    "Nano Banana 3 is Google's latest precise image model",
+    "It adds transparent backgrounds and steadier characters",
+    "Multi-turn edits and Search image tools are included",
+    "Ars Technica reports transparency and layer support"
+  ],
+  "why_it_matters": "More precise image controls give creators stronger AI editing tools in Search and apps.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New image model adds transparency support and steadier multi-turn editing for creators",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
@@ -68,6 +81,11 @@
   },
   "importance": 100,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:22Z"
 }

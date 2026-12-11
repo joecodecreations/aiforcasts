@@ -1,15 +1,25 @@
 {
   "id": "s-7d998d11cb8b",
   "slug": "once-claude-can-measure-something-it-can-make-it-faster",
-  "title": "Once Claude can measure something, it can make it faster",
+  "title": "Claude.dev blog details using Claude to ship 3,000 performance changes",
   "date": "2026-09-23T19:23:40Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "slack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on the claude.dev Blog describes a performance sprint in which Claude built benchmarks and ran automated loops inside Slack threads. According to the post, guardrails allowed the team to ship 3,000 changes safely.",
+  "key_points": [
+    "Claude built performance benchmarks and ran optimization loops through Slack threads",
+    "Guardrails enabled the team to ship 3,000 changes safely during the sprint"
+  ],
+  "why_it_matters": "Automated measurement and optimization loops with guardrails show how coding agents can accelerate software performance engineering.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Using benchmarks and guardrails to automate performance improvements increases software engineering productivity safely.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.dev/blog/how-we-made-claude-ai-faster/",
@@ -32,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:21Z"
 }

@@ -3,11 +3,26 @@
   "slug": "the-little-book-of-generative-ai-foundations-an-intuitive-mathematical",
   "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
   "date": "2026-11-03T21:40:53Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "math",
+  "tags": [
+    "arxiv",
+    "pca",
+    "variational autoencoders",
+    "diffusion models"
+  ],
+  "summary": "An arXiv primer walks through the math behind modern generative AI with a focus on derivations. It ties together major model families such as PCA, probabilistic PCA, variational autoencoders and diffusion models rather than cataloging every recent architecture.",
+  "key_points": [
+    "arXiv primer covers math foundations of generative AI",
+    "Topics include PCA, probabilistic PCA, variational autoencoders and diffusion",
+    "Approach favors derivations over surveying every new architecture"
+  ],
+  "why_it_matters": "Practitioners get a coherent math path through core generative model families without chasing every new design.",
+  "outlook": {
+    "side": "good",
+    "score": 38,
+    "why": "arXiv primer derives math linking PCA, VAEs, and diffusion for generative AI foundations",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2605.29713",
@@ -26,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:22Z"
 }

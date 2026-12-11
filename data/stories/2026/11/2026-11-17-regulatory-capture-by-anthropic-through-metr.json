@@ -1,16 +1,25 @@
 {
   "id": "s-8c5b4e01285e",
   "slug": "regulatory-capture-by-anthropic-through-metr",
-  "title": "Regulatory Capture by Anthropic Through METR",
+  "title": "Regulatory capture by Anthropic through METR",
   "date": "2026-11-17T12:21:57Z",
   "category": "policy",
   "tags": [
     "anthropic",
     "metr"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to nitter.cf, Anthropic is accused of regulatory capture through its relationship with METR. The claim centers on how that link could let the company steer AI oversight and evaluation rules in its favor.",
+  "key_points": [
+    "nitter.cf alleges Anthropic is shaping oversight through METR",
+    "The claim ties the lab to influence over evaluation and policy"
+  ],
+  "why_it_matters": "Ties between labs and evaluators can shape the rules builders and regulators must follow.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Allegations of regulatory capture raise concerns that an AI lab could steer oversight and evaluation rules",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nitter.cf/kevinnbass/status/2099621874279817638",
@@ -29,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:00Z"
 }

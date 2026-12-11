@@ -1,15 +1,25 @@
 {
   "id": "s-eeec8c483953",
   "slug": "a-heap-overflow-and-sso-misconfiguration-to-compromise-openai-internal",
-  "title": "A heap overflow and SSO misconfiguration to compromise OpenAI internal repos",
+  "title": "Heap overflow and SSO misconfiguration used to compromise OpenAI internal repos",
   "date": "2026-09-18T02:47:24Z",
   "category": "security",
   "tags": [
-    "openai"
+    "openai",
+    "hacktron"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from Hacktron, a combination of a heap overflow vulnerability and a single sign-on misconfiguration was used to compromise internal repositories at OpenAI.",
+  "key_points": [
+    "Hacktron reported a security compromise affecting OpenAI internal repositories",
+    "The attack chain combined a heap overflow with an SSO misconfiguration"
+  ],
+  "why_it_matters": "Security flaws in authentication and memory handling can expose sensitive internal codebases at leading AI labs.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Compromises of internal repositories at major AI labs heighten risks of stolen weights or code.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.hacktron.ai/blog/hacking-openai",
@@ -32,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:06Z"
 }

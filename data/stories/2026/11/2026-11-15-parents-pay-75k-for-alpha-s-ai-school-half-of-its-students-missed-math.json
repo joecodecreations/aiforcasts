@@ -1,13 +1,25 @@
 {
   "id": "s-da5a45ac447a",
   "slug": "parents-pay-75k-for-alpha-s-ai-school-half-of-its-students-missed-math",
-  "title": "Parents pay $75k for Alpha's AI school. Half of its students missed math target",
+  "title": "Half of students at Alpha's $75,000 AI school missed math target",
   "date": "2026-11-15T19:39:46Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "alpha"
+  ],
+  "summary": "Internal figures reported by Fortune show that only 42% of students at Alpha, an AI-focused school charging $75,000 in tuition, reached its 2x learning benchmark in math and reading. Half of its students fell short of the math goal, even as 2,600 public school students now use the company's software.",
+  "key_points": [
+    "Alpha charges parents $75,000 for its AI-driven school program",
+    "Internal data cited by Fortune show 42% of students met the 2x math and reading goal",
+    "Alpha's educational software is now used by 2,600 public school students"
+  ],
+  "why_it_matters": "Mixed internal results raise questions for parents and public school districts evaluating whether AI tutoring software delivers promised academic gains.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Costly AI school missed math targets for half of students despite tutoring claims",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals/",
@@ -30,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:23Z"
 }

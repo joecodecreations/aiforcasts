@@ -1,13 +1,26 @@
 {
   "id": "s-0110e72feee3",
   "slug": "stemdeck-a-free-open-source-and-local-ai-stem-separator",
-  "title": "StemDeck, a free, open-source and local AI stem separator",
+  "title": "StemDeck launches as a free, open-source local AI stem separator",
   "date": "2026-08-29T01:24:13Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stemdeck",
+    "github"
+  ],
+  "summary": "StemDeck has been released on GitHub as a free, open-source tool that runs locally to separate audio stems. Built for musicians, producers, and hobbyists, the platform isolates vocals, drums, bass, piano, and guitar tracks for practice, transcription, remixing, and other creative projects.",
+  "key_points": [
+    "StemDeck is available on GitHub as free, open-source software that runs locally",
+    "The tool separates audio into vocals, drums, bass, piano, and guitar stems",
+    "It targets musicians, producers, and hobbyists for practice, transcription, and remixing"
+  ],
+  "why_it_matters": "Audio creators gain a free, local way to isolate instrument tracks without relying on cloud services.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Free, local open-source audio tools expand creative access without requiring paid cloud platforms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/stemdeckapp/stemdeck",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

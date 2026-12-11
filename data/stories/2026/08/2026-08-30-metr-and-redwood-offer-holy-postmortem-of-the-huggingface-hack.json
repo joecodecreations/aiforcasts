@@ -1,17 +1,27 @@
 {
   "id": "s-2929f114895f",
   "slug": "metr-and-redwood-offer-holy-postmortem-of-the-huggingface-hack",
-  "title": "METR and Redwood Offer Holy %^ Postmortem of the HuggingFace Hack",
+  "title": "METR and Redwood publish postmortem on the HuggingFace hack",
   "date": "2026-08-30T14:06:54Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
     "metr",
-    "hugging-face",
+    "redwood",
+    "huggingface",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Don't Worry About the Vase highlighted a postmortem from METR and Redwood examining the HuggingFace hack. The post follows earlier coverage of an OpenAI technical report that shared new details and practical steps OpenAI plans to take to strengthen its alignment work.",
+  "key_points": [
+    "METR and Redwood released a postmortem analyzing the HuggingFace hack",
+    "OpenAI previously issued a technical report outlining steps to strengthen its alignment"
+  ],
+  "why_it_matters": "Independent postmortems of major AI platform breaches help labs and safety evaluators identify weaknesses and improve security and alignment practices.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "A major breach at HuggingFace underscores security risks, though postmortems and alignment updates aim to address them.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thezvi.wordpress.com/2026/08/29/metr-and-redwood-offer-holy-postmortem-of-the-huggingface-hack/",
@@ -34,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:50:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:56Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-b28faeb337e6",
   "slug": "using-llms-to-trace-alchemical-knowledge-and-decode-17th-century-letters",
-  "title": "Using LLMs to trace alchemical knowledge and decode 17th century letters",
+  "title": "LLMs used to trace alchemy and decode 17th century letters",
   "date": "2026-09-24T19:14:27Z",
-  "category": "models",
+  "category": "research",
   "tags": [
     "gpt-6",
-    "claude-opus-5.5"
+    "opus 5.5",
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Substack post describes applying GPT-6 and Opus 5.5 to follow alchemical knowledge and decode letters from the 17th century. The work uses those models on historical source material.",
+  "key_points": [
+    "GPT-6 and Opus 5.5 are used on alchemical sources",
+    "The same models help decode 17th century letters"
+  ],
+  "why_it_matters": "Historians get a concrete case of large language models applied to difficult historical documents.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "LLMs help historians decode alchemical sources and 17th-century letters",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://resobscura.substack.com/p/ai-labs-need-to-start-funding-historical",
@@ -33,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:39Z"
 }

@@ -1,18 +1,29 @@
 {
   "id": "s-daa9a77897d5",
   "slug": "ftc-is-investigating-openai-anthropic-and-other-ai-companies-over",
-  "title": "FTC is investigating OpenAI, Anthropic and other AI companies over product risks",
+  "title": "FTC probes OpenAI, Anthropic and other AI firms over product risks",
   "date": "2026-10-01T13:00:55Z",
   "category": "policy",
   "tags": [
     "ftc",
     "openai",
     "anthropic",
-    "hugging-face"
+    "hugging face",
+    "cnbc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to CNBC, the Federal Trade Commission has opened a probe into OpenAI, Anthropic and additional AI firms over product risks. Pressure on both labs regarding safety practices has grown since the Hugging Face hack, and this inquiry deepens that oversight.",
+  "key_points": [
+    "CNBC reports the FTC has opened a probe of OpenAI, Anthropic and peer AI firms",
+    "The inquiry centers on product risks tied to AI company offerings",
+    "OpenAI and Anthropic already faced safety-practice scrutiny after the Hugging Face hack"
+  ],
+  "why_it_matters": "Companies shipping AI tools face closer federal review of product risks and safety practices.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Federal investigation centers on unresolved product risks and safety-practice concerns at major AI labs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/09/30/ftc-ai-probe-openai-anthropic.html",
@@ -35,6 +46,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:24Z"
 }

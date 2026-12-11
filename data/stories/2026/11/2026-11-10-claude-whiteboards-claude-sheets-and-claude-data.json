@@ -5,11 +5,25 @@
   "date": "2026-11-10T17:55:07Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude whiteboards",
+    "claude sheets",
+    "claude data"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has launched Claude Whiteboards, Claude Sheets, and Claude Data for users on paid plans. According to Anthropic, the new tools let teams collaborate on shared whiteboards, create spreadsheets, and distribute dashboards using Claude.",
+  "key_points": [
+    "Anthropic introduced Claude Whiteboards, Claude Sheets, and Claude Data",
+    "Paid subscribers can collaborate on whiteboards, create spreadsheets, and distribute team dashboards with Claude",
+    "Access is included across all paid Claude plans immediately"
+  ],
+  "why_it_matters": "Adding whiteboard, spreadsheet, and dashboard tools expands Claude into collaborative workspace tasks for paying teams.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Anthropic launches collaborative whiteboard, spreadsheet, and dashboard tools for paid teams",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
@@ -32,6 +46,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:04Z"
 }

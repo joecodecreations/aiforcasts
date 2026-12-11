@@ -1,15 +1,28 @@
 {
   "id": "s-afe5d96a9d46",
   "slug": "voxtral-3",
-  "title": "Voxtral 3",
+  "title": "Mistral AI launches Voxtral 3 for multilingual voice agents",
   "date": "2026-10-20T16:02:07Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "mistral"
+    "mistral",
+    "mistral-ai",
+    "voxtral-3",
+    "voxtral"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Mistral AI, Voxtral 3 is the company's SDK for agents that work with live spoken audio. It supports more than 50 languages, with transcription, emotional TTS, and deep tool use among the listed capabilities.",
+  "key_points": [
+    "Mistral AI launched Voxtral 3 as a voice-focused agent SDK",
+    "Support spans more than 50 languages for speech work",
+    "Listed features include transcription, emotional TTS, and deep tool use"
+  ],
+  "why_it_matters": "Developers can build live multilingual voice agents with transcription, emotional speech output, and tool calling.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Multilingual voice-agent SDK adds transcription, emotional TTS, and tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/voxtral-3/",
@@ -32,6 +45,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:58Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-cf1d2b81fef8",
   "slug": "openai-agents-api",
-  "title": "OpenAI Agents API",
+  "title": "OpenAI introduces Agents API with managed Codex harness",
   "date": "2026-09-10T19:43:22Z",
   "category": "products",
   "tags": [
     "openai",
+    "openai agents api",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced the OpenAI Agents API for building durable cloud agents. According to OpenAI, the API runs on a managed Codex harness.",
+  "key_points": [
+    "OpenAI released the Agents API for creating durable cloud agents",
+    "The service uses a managed Codex harness"
+  ],
+  "why_it_matters": "A managed API lowers the operational work required for developers to deploy and maintain long-running cloud agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Managed agent tooling helps developers build more reliable software automation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
@@ -33,6 +43,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

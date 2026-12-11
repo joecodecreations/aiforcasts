@@ -1,16 +1,25 @@
 {
   "id": "s-dd698acc72be",
   "slug": "claude-refuses-to-share-information-on-dario-amodei-s-wife",
-  "title": "Claude refuses to share information on Dario Amodei's wife",
+  "title": "Reddit post reports Claude refuses to share information on Dario Amodei's wife",
   "date": "2026-12-05T14:04:26Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
     "claude",
-    "dario-amodei"
+    "dario amodei",
+    "reddit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on reddit.com reports that Claude declines to provide information about Dario Amodei's wife. The discussion points to a specific refusal behavior when users ask the assistant about that topic.",
+  "key_points": [
+    "A reddit.com post says Claude refuses requests for information about Dario Amodei's wife"
+  ],
+  "why_it_matters": "User reports of selective refusals draw attention to how AI assistants apply privacy and content boundaries around public figures and their families.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Assistant refuses requests for private information about a lab leader's spouse",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
@@ -29,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:34:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:07Z"
 }

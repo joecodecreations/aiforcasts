@@ -3,13 +3,23 @@
   "slug": "yandex-bot-traffic-down-99-after-data-center-attack",
   "title": "Yandex bot traffic down 99% after data center attack",
   "date": "2026-10-12T04:54:12Z",
-  "category": "hacking",
+  "category": "security",
   "tags": [
-    "data-centers"
+    "yandex",
+    "cloudflare"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Bot traffic from Yandex dropped by 99% following an attack on a data center, according to data reported by radar.cloudflare.com.",
+  "key_points": [
+    "Yandex bot traffic fell 99% after a data center attack",
+    "The traffic drop was reported by radar.cloudflare.com"
+  ],
+  "why_it_matters": "Physical or network attacks on data centers can sharply disrupt automated web crawlers and online services.",
+  "outlook": {
+    "side": "bad",
+    "score": -28,
+    "why": "Data center attack cut Yandex bot traffic by ninety-nine percent",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://radar.cloudflare.com/bots/as13238?dateRange=7d#bot-traffic",
@@ -28,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:25Z"
 }

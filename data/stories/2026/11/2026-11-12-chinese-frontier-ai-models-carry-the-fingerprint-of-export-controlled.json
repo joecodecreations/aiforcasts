@@ -5,16 +5,26 @@
   "date": "2026-11-12T21:56:11Z",
   "category": "hardware",
   "tags": [
-    "china",
-    "deepseek",
-    "moonshot-ai",
-    "minimax",
     "nvidia",
-    "blackwell"
+    "blackwell",
+    "deepseek",
+    "moonshot ai",
+    "minimax",
+    "ant group"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Forensic analysis from Unemployment Labs indicates that several Chinese AI developers trained publicly released models using NVIDIA Blackwell GPUs despite export restrictions to China. According to the report, DeepSeek, Moonshot AI, MiniMax, and Ant Group all show evidence of having accessed the restricted hardware to build their frontier AI systems.",
+  "key_points": [
+    "Unemployment Labs analyzed publicly released AI models from four Chinese labs",
+    "Evidence links DeepSeek, Moonshot AI, MiniMax, and Ant Group models to NVIDIA Blackwell GPUs",
+    "The hardware was reportedly used despite restrictions barring exports of those chips to China"
+  ],
+  "why_it_matters": "The findings raise questions for policymakers and chipmakers about how effectively export controls restrict access to advanced AI compute.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Forensic evidence links Chinese frontier models to export-controlled GPUs, undermining hardware restrictions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://unemploymentlabs.com/checkpoint-forensics",
@@ -37,6 +47,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:01Z"
 }

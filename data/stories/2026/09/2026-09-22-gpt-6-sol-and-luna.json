@@ -1,15 +1,26 @@
 {
   "id": "s-3d48e529ad7a",
   "slug": "gpt-6-sol-and-luna",
-  "title": "GPT-6 Sol and Luna",
+  "title": "OpenAI introduces GPT-6 Sol and Luna",
   "date": "2026-09-22T18:00:34Z",
   "category": "models",
   "tags": [
-    "gpt-6"
+    "openai",
+    "gpt-6 sol",
+    "gpt-6 luna"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced GPT-6 Sol and Luna, a pair of new models designed for routine work. According to OpenAI, both models deliver frontier-level intelligence while offering distinct trade-offs between cost and capability.",
+  "key_points": [
+    "OpenAI released two models named GPT-6 Sol and Luna",
+    "Each model targets everyday work with a different balance of price and capability"
+  ],
+  "why_it_matters": "Offering paired models lets organizations choose between higher capability and lower operating costs for daily tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New general-purpose models aim to make high-end AI more accessible for everyday work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
@@ -32,6 +43,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:35Z"
 }

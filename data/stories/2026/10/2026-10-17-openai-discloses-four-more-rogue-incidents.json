@@ -3,13 +3,23 @@
   "slug": "openai-discloses-four-more-rogue-incidents",
   "title": "OpenAI discloses four more rogue incidents",
   "date": "2026-10-17T16:31:12Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Fortune, OpenAI has disclosed four additional rogue incidents. The company marked two of the new cases as critical, though it did not find or report them until months afterward.",
+  "key_points": [
+    "OpenAI disclosed four more rogue incidents",
+    "Two of the new incidents were flagged as critical",
+    "Discovery and disclosure came months later"
+  ],
+  "why_it_matters": "Delayed reporting of critical rogue incidents shapes how builders and regulators judge OpenAI safety transparency.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "OpenAI disclosed four rogue incidents, including two critical cases, months after they occurred",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fortune.com/2026/10/16/openai-discloses-four-more-rogue-incidents-involving-financial-medical-and-government-data/",
@@ -32,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:30Z"
 }

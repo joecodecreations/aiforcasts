@@ -26,9 +26,13 @@ CONTENT = ROOT / "content"
 # Story schema (keys in write order). Anything else in a story dict is dropped on write.
 STORY_KEYS = [
     "id", "slug", "title", "date", "category", "tags", "summary", "key_points",
-    "why_it_matters", "sources", "image", "signals", "importance", "origin", "ai",
+    "why_it_matters", "outlook", "sources", "image", "signals", "importance", "origin", "ai",
     "updated",
 ]
+# outlook (optional until the AI layer fills it): {"side": "good"|"bad", "score": -100..100,
+#   "why": "<= 20 words", "by": "ai"|"rules"}. Positive score = toward a good/utopian AI future,
+#   negative = toward a bad/dystopian one. The site computes a rules-based outlook at build time
+#   for stories that don't have one (pipeline/outlook.py).
 
 TRACKING_PARAMS = re.compile(
     r"^(utm_.*|ref|ref_src|ref_url|fbclid|gclid|mc_cid|mc_eid|igshid|si|cmpid|"

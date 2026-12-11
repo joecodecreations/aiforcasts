@@ -1,18 +1,30 @@
 {
   "id": "s-2b80ed64448b",
   "slug": "docker-sandboxes-disposable-isolated-sandboxes-for-ai-agents",
-  "title": "Docker Sandboxes – Disposable, isolated sandboxes for AI agents",
+  "title": "Docker Sandboxes: disposable isolated environments for AI agents",
   "date": "2026-08-10T06:02:38Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude",
-    "claude-code",
+    "docker",
+    "docker sandboxes",
+    "claude code",
     "gemini",
-    "codex"
+    "codex",
+    "kiro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Docker introduced Sandboxes, disposable isolated environments for AI agents. The product offers microVM-based isolation for coding agents such as Claude Code, Gemini, Codex, and Kiro.",
+  "key_points": [
+    "Docker Sandboxes give AI agents disposable isolated environments",
+    "Isolation uses microVMs for stronger separation",
+    "Supports Claude Code, Gemini, Codex, and Kiro"
+  ],
+  "why_it_matters": "Isolated agent sandboxes reduce the risk of coding agents harming host systems.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "microVM isolation makes coding agents safer to run on real machines",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.docker.com/products/docker-sandboxes/",
@@ -31,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

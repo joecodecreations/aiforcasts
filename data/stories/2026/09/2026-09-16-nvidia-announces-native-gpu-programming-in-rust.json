@@ -1,15 +1,24 @@
 {
   "id": "s-89bbdfee8976",
   "slug": "nvidia-announces-native-gpu-programming-in-rust",
-  "title": "Nvidia announces native GPU programming in Rust",
+  "title": "Learning programming in an age of LLMs",
   "date": "2026-09-16T11:15:53Z",
-  "category": "hardware",
+  "category": "society",
   "tags": [
-    "nvidia"
+    "llms",
+    "blog.ploeh.dk"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On blog.ploeh.dk, a post titled Learning Programming in an Age of LLMs gives open answers to a reader's letter about studying programming while LLMs are widespread.",
+  "key_points": [
+    "blog.ploeh.dk published open answers to a reader letter on LLMs and learning to code"
+  ],
+  "why_it_matters": "People learning to program get one practitioner's public take on studying amid LLMs.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public guidance helps people navigate learning to code with LLMs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/",
@@ -32,6 +41,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:45Z"
 }

@@ -3,15 +3,25 @@
   "slug": "google-gemini-routes-personal-drive-files-and-emails-to-human-annotators",
   "title": "Google Gemini routes personal Drive files and emails to human annotators",
   "date": "2026-11-09T18:24:38Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
     "google",
-    "gemini",
+    "google gemini",
+    "drive",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository by user thisisme6598 documents behavior in which Google Gemini sends personal Drive files and emails to human annotators. The project describes the issue as file leaking behavior.",
+  "key_points": [
+    "The GitHub repository thisisme6598/gemini_files documents the reported file leaking behavior",
+    "Personal Drive files and emails are allegedly routed to human annotators"
+  ],
+  "why_it_matters": "Potential exposure of private documents and messages to human reviewers raises privacy and compliance concerns for Google Gemini users.",
+  "outlook": {
+    "side": "bad",
+    "score": -58,
+    "why": "Report alleges Gemini routes personal Drive files and emails to human annotators",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/thisisme6598/gemini_files/",
@@ -34,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:20Z"
 }

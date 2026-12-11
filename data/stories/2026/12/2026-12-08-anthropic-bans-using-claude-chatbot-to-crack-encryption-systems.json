@@ -3,14 +3,23 @@
   "slug": "anthropic-bans-using-claude-chatbot-to-crack-encryption-systems",
   "title": "Anthropic bans using Claude chatbot to crack encryption systems",
   "date": "2026-12-08T22:37:46Z",
-  "category": "policy",
+  "category": "security",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has prohibited users from employing its Claude chatbot to break encryption systems, according to The Guardian. The restriction comes as governments and the tech industry raise alarms following recent security breakthroughs.",
+  "key_points": [
+    "Anthropic barred the use of Claude for breaking encryption systems",
+    "Governments and tech firms have voiced concern over recent security breakthroughs"
+  ],
+  "why_it_matters": "AI labs are tightening usage restrictions on chatbots as governments and security teams confront new risks to encryption.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Anthropic bans Claude use for cracking encryption amid rising security alarms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
@@ -35,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:24Z"
 }

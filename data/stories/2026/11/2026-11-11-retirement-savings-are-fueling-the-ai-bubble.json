@@ -1,15 +1,24 @@
 {
   "id": "s-4443c3f3c02e",
   "slug": "retirement-savings-are-fueling-the-ai-bubble",
-  "title": "Retirement Savings Are Fueling the AI Bubble",
+  "title": "Retirement savings are fueling the AI bubble",
   "date": "2026-11-11T19:06:43Z",
   "category": "funding",
   "tags": [
-    "data-centers"
+    "lpe-project"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An LPE Project report says Americans overwhelmingly oppose the AI data center buildout, yet retirement accounts are funding it anyway. The piece casts those savings as a backer of what it calls the AI bubble.",
+  "key_points": [
+    "LPE Project says retirement accounts fund AI data centers",
+    "The report says Americans largely oppose that buildout"
+  ],
+  "why_it_matters": "Savers may be financing AI infrastructure even when public support for data centers is low.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Retirement savings finance AI data center buildouts despite widespread public opposition",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lpeproject.org/blog/your-retirement-savings-are-fueling-the-ai-bubble/",
@@ -32,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:42Z"
 }

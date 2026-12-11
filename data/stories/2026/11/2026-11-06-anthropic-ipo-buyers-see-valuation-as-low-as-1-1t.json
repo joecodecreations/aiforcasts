@@ -5,12 +5,19 @@
   "date": "2026-11-06T16:54:36Z",
   "category": "funding",
   "tags": [
-    "anthropic",
-    "ipo"
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Bloomberg, buyers eyeing an Anthropic IPO put the company's valuation as low as $1.1 trillion.",
+  "key_points": [
+    "Bloomberg reports Anthropic IPO buyers marking valuations as low as $1.1T"
+  ],
+  "why_it_matters": "A $1.1 trillion IPO valuation would set a major pricing benchmark for AI companies and their investors.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "IPO buyers value Anthropic at $1.1T, reflecting massive capital concentration and pricing pressure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
@@ -29,6 +36,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:27Z"
 }

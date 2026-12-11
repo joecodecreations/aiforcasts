@@ -1,15 +1,26 @@
 {
   "id": "s-10c60fc60c0f",
   "slug": "unsloth-qwen3-8-27b-quantizations-dynamic-v3-1-update",
-  "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+  "title": "Unsloth Dynamic v3.1 update covers Qwen3.8-27B quantizations",
   "date": "2026-11-14T00:06:04Z",
-  "category": "companies",
+  "category": "open-source",
   "tags": [
+    "unsloth",
+    "qwen3.8-27b",
     "qwen3.8"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to unsloth.ai, a Dynamic v3.1 update covers Unsloth quantizations of Qwen3.8, including Qwen3.8-27B. The material is aimed at running those quants on a local setup.",
+  "key_points": [
+    "Unsloth Dynamic v3.1 update targets Qwen3.8 quantizations",
+    "Coverage includes Qwen3.8-27B for local setups"
+  ],
+  "why_it_matters": "Local users get updated quantization packs to run Qwen3.8-27B on their own hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Updated Unsloth quantizations help run Qwen3.8-27B on local hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://unsloth.ai/docs/models/qwen3.8",
@@ -28,6 +39,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:24Z"
 }

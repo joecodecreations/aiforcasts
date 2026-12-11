@@ -1,16 +1,27 @@
 {
   "id": "s-0a437d67f2ef",
   "slug": "images-2-6",
-  "title": "Images 2.6",
+  "title": "OpenAI releases Images 2.6 with faster generation and GIF support",
   "date": "2026-11-04T23:35:44Z",
   "category": "products",
   "tags": [
+    "openai",
+    "images 2.6",
     "chatgpt",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI released Images 2.6 across ChatGPT, Codex, and its API. According to OpenAI, the update adds faster image generation, GIF creation, finer editing controls, and new API options.",
+  "key_points": [
+    "OpenAI rolled out Images 2.6 across ChatGPT, Codex, and the API",
+    "The update improves generation speed, supports GIF creation, sharpens editing, and adds API controls"
+  ],
+  "why_it_matters": "Users and developers get quicker image workflows, animated GIF output, and tighter editing control across OpenAI's tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine image-generation upgrade adds speed, GIFs, and editing controls across OpenAI products",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-images-2-6/",
@@ -33,6 +44,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:46Z"
 }

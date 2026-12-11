@@ -1,15 +1,27 @@
 {
   "id": "s-8ca2633994ab",
   "slug": "figma-restricts-mcp-access-to-whitelisted-clients-excluding-pi",
-  "title": "Figma restricts MCP access to whitelisted clients, excluding Pi",
+  "title": "Figma limits remote MCP access to whitelisted clients, excluding Pi",
   "date": "2026-10-01T15:10:46Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "figma",
+    "mcp",
+    "pi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a Figma reply shared on X, its remote MCP server accepts only clients on a supported list, and Pi is not on that list yet. Figma pointed to its MCP catalog and invited a form request if Pi should be considered later.",
+  "key_points": [
+    "Figma's remote MCP server accepts only whitelisted clients",
+    "Pi is not on Figma's current supported client list",
+    "Figma offered a form to request future client additions"
+  ],
+  "why_it_matters": "Users relying on Pi cannot reach Figma through the remote MCP server until the client is approved.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Restricting remote MCP access to whitelisted clients limits interoperability and excludes third-party tools like Pi",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/GayaniFigma/status/2105295629941350454",
@@ -32,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:24Z"
 }

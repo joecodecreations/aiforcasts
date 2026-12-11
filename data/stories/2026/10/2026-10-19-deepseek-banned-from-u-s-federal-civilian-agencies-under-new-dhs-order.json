@@ -5,11 +5,20 @@
   "date": "2026-10-19T16:16:46Z",
   "category": "policy",
   "tags": [
-    "deepseek"
+    "deepseek",
+    "dhs"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "U.S. federal civilian agencies are barred from using DeepSeek under a new order from the Department of Homeland Security, according to Reuters.",
+  "key_points": [
+    "A new DHS order bans DeepSeek at U.S. federal civilian agencies, Reuters reports"
+  ],
+  "why_it_matters": "Federal civilian agencies must remove or block DeepSeek tools to comply with the DHS directive.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "DHS order bars DeepSeek from U.S. federal civilian agencies",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/technology/us-banning-chinese-ai-deepseek-government-agency-it-systems-2026-10-19/",
@@ -28,6 +37,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:17Z"
 }

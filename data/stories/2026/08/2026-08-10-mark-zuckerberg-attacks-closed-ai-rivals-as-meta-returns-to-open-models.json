@@ -3,14 +3,24 @@
   "slug": "mark-zuckerberg-attacks-closed-ai-rivals-as-meta-returns-to-open-models",
   "title": "Mark Zuckerberg attacks 'closed' AI rivals as Meta returns to open models",
   "date": "2026-08-10T14:06:22Z",
-  "category": "hacking",
+  "category": "companies",
   "tags": [
-    "mark-zuckerberg",
-    "meta"
+    "mark zuckerberg",
+    "meta",
+    "financial times"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the Financial Times, Mark Zuckerberg criticized closed AI competitors as Meta moves back toward open models. The report frames the shift as a return to Meta’s open-model approach.",
+  "key_points": [
+    "Financial Times reports Zuckerberg criticizing closed AI rivals",
+    "Meta is returning to open models per the report"
+  ],
+  "why_it_matters": "Meta’s open-model stance can widen access to weights for builders and researchers.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Meta’s return to open models expands access versus closed rivals",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/4e3957f8-ea7c-4c46-a3de-cdce8e526878",
@@ -29,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:36Z"
 }

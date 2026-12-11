@@ -1,13 +1,27 @@
 {
   "id": "s-6c41dcbf34a2",
   "slug": "ggml-v1-0-0",
-  "title": "Ggml v1.0.0",
+  "title": "ggml 1.0.0 adds YaRN truncation and FP8 support",
   "date": "2026-11-14T02:28:29Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ggml",
+    "yarn",
+    "fp8"
+  ],
+  "summary": "GitHub release notes for ggml 1.0.0 say the update removes the deprecated public API and legacy DIAG_MASK ops. It adds configurable YaRN truncation and FP8 support, plus performance work across backends, including few-row quantization.",
+  "key_points": [
+    "ggml 1.0.0 drops deprecated public API and legacy DIAG_MASK ops",
+    "Adds configurable YaRN truncation and FP8 support",
+    "Performance work spans backends, including few-row quantization"
+  ],
+  "why_it_matters": "Local inference stacks that depend on ggml gain a cleaned API plus FP8 and YaRN options.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "ggml 1.0.0 adds FP8 and YaRN options for local open inference stacks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
@@ -30,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:24Z"
 }

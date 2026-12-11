@@ -1,15 +1,24 @@
 {
   "id": "s-d04edd1e5e15",
   "slug": "bend-2-and-the-vibe-coding-trap",
-  "title": "Bend 2 and the Vibe-Coding Trap",
+  "title": "Bend 2 and the vibe-coding trap",
   "date": "2026-09-18T12:03:55Z",
   "category": "products",
   "tags": [
-    "vibe-coding"
+    "bend 2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to blog.liampwll.com, a post on Bend 2 and the vibe-coding trap warns about pitfalls in vibe coding tied to Bend 2.",
+  "key_points": [
+    "blog.liampwll.com covers Bend 2 and a vibe-coding trap",
+    "The piece frames vibe coding around Bend 2 as a hazard"
+  ],
+  "why_it_matters": "Developers using Bend 2 may need caution about loose vibe-coding workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Warns that vibe coding with Bend 2 can lead developers into a trap.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.liampwll.com/posts/bend_vibe_coding/",
@@ -28,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:15Z"
 }

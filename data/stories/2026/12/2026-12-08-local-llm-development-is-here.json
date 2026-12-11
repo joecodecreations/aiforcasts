@@ -1,15 +1,25 @@
 {
   "id": "s-1df66038322e",
   "slug": "local-llm-development-is-here",
-  "title": "Local LLM development is here?",
+  "title": "Qwen4 benchmarks put local LLM development in focus",
   "date": "2026-12-08T11:43:29Z",
   "category": "models",
   "tags": [
-    "qwen4"
+    "qwen4",
+    "klabbet"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Klabbet piece examines benchmarking and reasoning around the Qwen4 release, and weighs running local AI rather than depending on frontier models.",
+  "key_points": [
+    "Coverage centers on Qwen4 and local AI benchmarks",
+    "The report compares local runs with frontier-model use"
+  ],
+  "why_it_matters": "Builders choosing on-device stacks get early context on Qwen4 versus frontier APIs.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Benchmarks highlight local LLM capabilities as an alternative to frontier APIs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
@@ -28,6 +38,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:37Z"
 }

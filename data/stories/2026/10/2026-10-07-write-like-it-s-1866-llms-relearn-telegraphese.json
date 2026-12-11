@@ -1,13 +1,27 @@
 {
   "id": "s-313907b2dbd8",
   "slug": "write-like-it-s-1866-llms-relearn-telegraphese",
-  "title": "Write Like It's 1866: LLMs Relearn Telegraphese",
+  "title": "LLMs cut billed tokens by answering in telegraphese",
   "date": "2026-10-07T12:04:36Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "telegraph test",
+    "cablese",
+    "llms"
+  ],
+  "summary": "Five Minutes Forward reports that models told to reply in cablese, the compressed dialect of telegraph operators, use 40–49% fewer billed output tokens on API meters. Models from four families still recovered the material at full fidelity. The Telegraph Test benchmark scores both how well models compress this way and how much they can retrieve afterward.",
+  "key_points": [
+    "Cablese replies cut billed API output tokens by 40–49%",
+    "Four model families recovered the compressed material at full fidelity",
+    "The Telegraph Test scores compression skill and later retrieval"
+  ],
+  "why_it_matters": "Lower billed output tokens without losing recoverable meaning can reduce API costs for teams that meter generation.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Compressed telegraphese replies cut billed API output tokens by 40-49% while preserving full fidelity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fiveminutesforward.com/post/2026-10-04-telegraph-test/",
@@ -26,6 +40,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:41Z"
 }

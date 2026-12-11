@@ -1,15 +1,23 @@
 {
   "id": "s-ff719c72eaa4",
   "slug": "show-hn-the-load-bearing-vocabulary-of-claude",
-  "title": "Show HN: The load-bearing vocabulary of Claude",
+  "title": "The load-bearing vocabulary of Claude",
   "date": "2026-08-27T08:59:49Z",
-  "category": "products",
+  "category": "research",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An analysis shared as a Show HN post on louisabraham.github.io examines what its author describes as the load-bearing vocabulary of Claude.",
+  "key_points": [
+    "A post on louisabraham.github.io explores the load-bearing vocabulary of Claude"
+  ],
+  "why_it_matters": "Studying how language models rely on specific vocabulary can help users and developers understand model behavior.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public analysis of model vocabulary improves transparency into how language models operate.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://louisabraham.github.io/load-bearing/",
@@ -28,6 +36,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:34Z"
 }

@@ -3,14 +3,26 @@
   "slug": "unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090",
   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
   "date": "2026-12-03T20:30:54Z",
-  "category": "models",
+  "category": "hardware",
   "tags": [
-    "deepseek-v4.1",
-    "deepseek"
+    "deepseek-v4.1-flash",
+    "axel-labs",
+    "axel-engine",
+    "rtx-4090"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Axel Labs reports that the full unmodified 748-billion-parameter DeepSeek-v4.1-Flash ran at its release precision on a single machine through the Axel Engine, using one 24 GB RTX 4090 and one CPU socket. The lab filmed the demonstration and published a receipt of the run.",
+  "key_points": [
+    "DeepSeek-v4.1-Flash ran unmodified at 748B parameters",
+    "Setup used one 24 GB RTX 4090 and one CPU socket",
+    "Axel Engine served the model; Axel Labs published a receipt"
+  ],
+  "why_it_matters": "Running a 748B model on one consumer GPU lowers the hardware bar for trying large open models.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Running an unmodified 748B open model on one consumer RTX 4090 drastically lowers hardware barriers to frontier AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
@@ -33,6 +45,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:22Z"
 }

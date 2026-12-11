@@ -3,14 +3,24 @@
   "slug": "gemini-3-8-flash-and-3-8-flash-cyber",
   "title": "Gemini 3.8 Flash and 3.8 Flash Cyber",
   "date": "2026-09-02T15:12:40Z",
-  "category": "security",
+  "category": "models",
   "tags": [
-    "gemini-3.8",
-    "gemini"
+    "google",
+    "gemini 3.8 flash",
+    "gemini 3.8 flash cyber"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has introduced Gemini 3.8 Flash and Gemini 3.8 Flash Cyber. According to Google, the pair is built for agentic workflows and cybersecurity work.",
+  "key_points": [
+    "Google announced Gemini 3.8 Flash and Gemini 3.8 Flash Cyber",
+    "The release targets agentic workflows and cybersecurity uses"
+  ],
+  "why_it_matters": "Teams building agents or security tools get new Gemini variants aimed at those workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "New Gemini models expand options for agents and cybersecurity tasks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
@@ -33,6 +43,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

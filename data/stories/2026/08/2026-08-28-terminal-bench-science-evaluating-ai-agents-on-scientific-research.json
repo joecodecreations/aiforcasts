@@ -1,13 +1,24 @@
 {
   "id": "s-0517b69ab0e3",
   "slug": "terminal-bench-science-evaluating-ai-agents-on-scientific-research",
-  "title": "Terminal-Bench-Science: Evaluating AI agents on scientific research workflows",
+  "title": "Terminal-Bench-Science evaluates AI agents on scientific research workflows",
   "date": "2026-08-28T00:06:51Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "terminal-bench-science"
+  ],
+  "summary": "Terminal-Bench-Science offers a benchmark that scores AI agents on research workflows spanning multiple scientific fields.",
+  "key_points": [
+    "The suite tests AI agents on scientific research workflows",
+    "It covers research workflows across scientific domains"
+  ],
+  "why_it_matters": "Shared science-agent benchmarks help labs compare tools used for research automation.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "New science-agent benchmarks support clearer evaluation of research tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.terminal-bench-science.ai/announcement",
@@ -30,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

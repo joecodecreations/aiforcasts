@@ -1,13 +1,25 @@
 {
   "id": "s-fe87c5b60e22",
   "slug": "ai-safety-is-mostly-a-sex-cult",
-  "title": "AI safety is mostly a sex cult",
+  "title": "Skywriter claims AI safety is mostly a sex cult",
   "date": "2026-09-17T08:36:37Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ai safety",
+    "skywriter"
+  ],
+  "summary": "In a thread on Skywriter, the author argues that AI safety is mostly a sex cult. The writer also says those people should not make policy.",
+  "key_points": [
+    "Skywriter thread calls AI safety mostly a sex cult",
+    "Author says those involved should not make policy"
+  ],
+  "why_it_matters": "Attacks on the AI safety community can affect who the public trusts to shape AI policy.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Delegitimizing safety voices and opposing their policy role weakens alignment oversight.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://skywriter.blue/@segyges.bsky.social/3mvom4b4dn22q",
@@ -26,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

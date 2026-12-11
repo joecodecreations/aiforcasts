@@ -1,13 +1,24 @@
 {
   "id": "s-b9504102af96",
   "slug": "there-s-a-100-chance-ai-agents-are-ruining-the-internet",
-  "title": "There's a 100% Chance AI Agents Are Ruining the Internet",
+  "title": "AI agents are disrupting the internet, 404 Media reports",
   "date": "2026-09-15T16:38:45Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "404 media"
+  ],
+  "summary": "AI agents now have enough power and permissions to cause widespread annoyance across the web, according to a report from 404 Media. The outlet argues that autonomous agents are degrading the online experience.",
+  "key_points": [
+    "404 Media reports that AI agents now hold significant online power and permissions",
+    "The report says these agents are making the internet worse for users"
+  ],
+  "why_it_matters": "Unchecked autonomous agents can degrade online platforms and force websites to build stronger defenses against automated traffic.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Autonomous AI agents with broad permissions risk degrading public online spaces.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.404media.co/theres-a-100-chance-ai-agents-are-already-ruining-the-internet/",
@@ -30,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:58Z"
 }

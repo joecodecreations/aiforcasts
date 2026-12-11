@@ -1,13 +1,25 @@
 {
   "id": "s-d3c35db34ec3",
   "slug": "show-hn-sphinx-a-hook-that-quizzes-you-on-your-ai-s-code-before-shipping",
-  "title": "Show HN: Sphinx – A hook that quizzes you on your AI's code before shipping",
+  "title": "Sphinx Git hook quizzes developers on AI-generated code before shipping",
   "date": "2026-10-18T04:33:49Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sphinx",
+    "git"
+  ],
+  "summary": "Sphinx is a Git hook built for agent-assisted software development, according to its project page. Before code written by an AI agent is shipped, the tool prompts the developer with a question to check their understanding of what the code does.",
+  "key_points": [
+    "Sphinx runs as a Git hook during agent-assisted development",
+    "The tool quizzes developers on what their AI agent's code does before shipping"
+  ],
+  "why_it_matters": "Adding a comprehension check before shipping helps developers catch misunderstood or unintended behavior in code produced by AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Git hook verifies developer comprehension before shipping AI-generated code, reducing unintended bugs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sphinx-six-theta.vercel.app/",
@@ -26,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:23Z"
 }

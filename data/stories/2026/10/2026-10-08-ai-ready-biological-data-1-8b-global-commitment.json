@@ -4,10 +4,24 @@
   "title": "AI-ready biological data: $1.8B global commitment",
   "date": "2026-10-08T20:46:25Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "biohub",
+    "doe",
+    "nih"
+  ],
+  "summary": "Biohub, the DOE, the NIH, and partners have pledged $1.8 billion toward open, standardized biological data. The effort is meant to train models that forecast how cells react to interventions.",
+  "key_points": [
+    "$1.8 billion pledged for AI-ready biological data",
+    "Biohub, DOE, NIH and partners will produce open standardized datasets",
+    "Aim is models that predict cellular responses to interventions"
+  ],
+  "why_it_matters": "Shared cell datasets give biology and drug researchers better material for training predictive AI.",
+  "outlook": {
+    "side": "good",
+    "score": 75,
+    "why": "A $1.8B commitment creates open, standardized biological datasets to train AI models for cell biology and drug research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://biohub.org/news/virtual-biology-initiative-expansion/",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

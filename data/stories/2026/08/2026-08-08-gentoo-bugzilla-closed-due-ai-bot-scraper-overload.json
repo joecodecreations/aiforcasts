@@ -1,13 +1,28 @@
 {
   "id": "s-b0cc69c2019c",
   "slug": "gentoo-bugzilla-closed-due-ai-bot-scraper-overload",
-  "title": "Gentoo bugzilla closed due AI bot scraper overload",
+  "title": "Gentoo Bugzilla taken offline after AI scraper overload",
   "date": "2026-08-08T13:55:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "gentoo",
+    "bugzilla",
+    "llm",
+    "treehouse mastodon"
+  ],
+  "summary": "Gentoo's Bugzilla issue tracker has been shut down after aggressive scraping by language-model crawlers made the service unusable, according to a post on Treehouse Mastodon. The operator said the bots arrived from thousands of distinct IPv4 sources with no clear pattern to block, and that keeping the site running against that load was beyond available time and sysadmin skills. The downtime was framed as a practical response rather than a long-term mitigation plan.",
+  "key_points": [
+    "Gentoo Bugzilla was taken offline after LLM scrapers made it unusable",
+    "Scrapers hit the site from thousands of IPv4 addresses",
+    "The operator lacked time and sysadmin capacity to fight the load"
+  ],
+  "why_it_matters": "Open-source maintainers face real downtime when AI crawlers overwhelm shared bug trackers they lack time to defend.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "AI scrapers forced a major Linux project's bug tracker offline",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://social.treehouse.systems/@mgorny/117058483039362779",
@@ -26,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:04Z"
 }

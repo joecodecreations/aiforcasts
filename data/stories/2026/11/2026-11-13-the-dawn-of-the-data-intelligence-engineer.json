@@ -1,13 +1,26 @@
 {
   "id": "s-7fba2581dcdf",
   "slug": "the-dawn-of-the-data-intelligence-engineer",
-  "title": "The Dawn of the Data Intelligence Engineer",
+  "title": "MotherDuck CEO on the data intelligence engineer",
   "date": "2026-11-13T09:08:18Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "motherduck",
+    "jordan tigani"
+  ],
+  "summary": "MotherDuck CEO Jordan Tigani writes that AI agents can take on traditional data-team work and explores what that means next. His post frames a role he calls the data intelligence engineer and is a 12-minute read.",
+  "key_points": [
+    "MotherDuck CEO Jordan Tigani authored the post",
+    "AI agents can handle traditional data-team tasks",
+    "He discusses a role called the data intelligence engineer"
+  ],
+  "why_it_matters": "Data teams need a clearer map of which tasks agents absorb and which skills stay valuable.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Outlines how data teams can adapt roles and skills alongside AI agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://motherduck.com/blog/the-data-intelligence-engineer/",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:43Z"
 }

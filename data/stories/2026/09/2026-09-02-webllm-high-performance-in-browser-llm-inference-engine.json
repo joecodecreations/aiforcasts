@@ -5,11 +5,22 @@
   "date": "2026-09-02T14:02:35Z",
   "category": "open-source",
   "tags": [
+    "webllm",
+    "mlc-ai",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "WebLLM is an open-source engine for running large language model inference inside the browser, according to its GitHub project at mlc-ai/web-llm.",
+  "key_points": [
+    "WebLLM runs LLM inference inside the browser",
+    "The project is published on GitHub as mlc-ai/web-llm"
+  ],
+  "why_it_matters": "Developers can run language models in the browser without standing up a separate inference server.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Open in-browser inference widens access without cloud servers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/mlc-ai/web-llm",
@@ -32,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:43Z"
 }

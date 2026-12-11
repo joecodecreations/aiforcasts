@@ -3,11 +3,22 @@
   "slug": "the-problem-is-not-ai-code-but-not-knowing-about-system-architecture-or",
   "title": "The problem is not AI code, but not knowing about system architecture or intent",
   "date": "2026-09-28T16:11:42Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "simon spati"
+  ],
+  "summary": "According to Simon Späti's Second Brain, even if models write entire codebases, the larger issue is individuals and full teams losing grasp of how systems work. The piece stresses architecture knowledge and clear intent as the harder gap to close.",
+  "key_points": [
+    "AI-written codebases still leave teams weak on architecture and intent",
+    "Lost system understanding is framed as a bigger risk than generated code"
+  ],
+  "why_it_matters": "Teams adopting AI coding tools still need people who understand architecture and intent to keep systems maintainable.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI coding leaves teams weaker on system architecture and clear intent",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ssp.sh/brain/the-problem-is-not-the-ai-code-but-nobody-knows-anything-anymore/",
@@ -30,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:44:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:44:03Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-a89c1639c81c",
   "slug": "ai-and-the-enclosure-of-the-scientific-commons",
-  "title": "AI and the Enclosure of the Scientific Commons",
+  "title": "AI and the enclosure of the scientific commons",
   "date": "2026-10-22T18:28:16Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv article frames scientific literature as a shared information commons and reviews economic and political ideas developed for agricultural common lands in preindustrial England. The piece serves as a primer on that history and those frameworks in relation to AI.",
+  "key_points": [
+    "arXiv paper applies commons theory to scientific literature and AI",
+    "Draws on history of agricultural common lands in preindustrial England",
+    "Treats the literature as a shared intangible resource"
+  ],
+  "why_it_matters": "Rules around ownership and access to scientific knowledge affect how researchers and AI systems use published work.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Examines risks of enclosing shared scientific literature through ownership and access restrictions driven by AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2610.27251",
@@ -26,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:52Z"
 }

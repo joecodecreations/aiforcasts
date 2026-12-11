@@ -1,15 +1,29 @@
 {
   "id": "s-455499dd8d4c",
   "slug": "penguin-mail-open-source-rust-email-client-for-linux-with-ai",
-  "title": "Penguin Mail – open-source Rust email client for Linux with AI",
+  "title": "Penguin Mail adds an open-source Rust email client with AI on Linux",
   "date": "2026-10-06T21:59:43Z",
   "category": "open-source",
   "tags": [
+    "penguin mail",
+    "rust",
+    "linux",
+    "gmail",
     "microsoft"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Penguin Mail offers a Linux email client written in Rust, released as open source and bundled with AI. It works with Gmail, Microsoft, and IMAP, POP3, or JMAP accounts, and keeps calendar and contacts together in a local app.",
+  "key_points": [
+    "Penguin Mail is a Rust, open-source Linux mail client with AI",
+    "It connects Gmail, Microsoft, IMAP, POP3, and JMAP accounts",
+    "Calendar and contacts stay in the same local desktop app"
+  ],
+  "why_it_matters": "Linux users can run AI-assisted mail, calendar, and contacts in a local open-source client.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Penguin Mail offers an open-source, local Rust email client with AI assistance for Linux users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://penguin-mail.com/",
@@ -32,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:41Z"
 }

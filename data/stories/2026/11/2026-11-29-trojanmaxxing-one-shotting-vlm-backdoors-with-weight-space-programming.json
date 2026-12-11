@@ -15,6 +15,12 @@
     "The method modifies weights from natural-language objectives without gradient-based optimization"
   ],
   "why_it_matters": "Direct weight editing by LLMs creates a new backdoor attack vector that model developers and auditors must defend against.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "TrojanMaxxing demonstrates a new one-shot attack method using LLMs to insert backdoors into vision-language models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2611.27425",

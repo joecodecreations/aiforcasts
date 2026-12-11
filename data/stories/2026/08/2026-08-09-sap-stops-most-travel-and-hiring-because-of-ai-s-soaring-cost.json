@@ -4,10 +4,22 @@
   "title": "SAP stops most travel and hiring because of AI's soaring cost",
   "date": "2026-08-09T08:00:51Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sap"
+  ],
+  "summary": "SAP has halted most employee travel and new hiring as artificial intelligence expenses climb, according to 404 Media. The report says SAP cited a need for spending discipline while continuing to allow travel and hiring tied to AI.",
+  "key_points": [
+    "SAP is freezing most hiring and business travel amid rising AI costs, 404 Media reports",
+    "The company said it needs to stay disciplined in its spending",
+    "Travel and hiring related to AI remain exempt from the freeze"
+  ],
+  "why_it_matters": "Rising AI infrastructure and investment costs are forcing large software companies to cut spending in other areas.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Hiring freezes driven by high AI spending point to workforce strain and budget pressure.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.404media.co/software-giant-sap-stops-most-travel-and-hiring-because-of-ais-soaring-cost/",
@@ -30,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:56Z"
 }

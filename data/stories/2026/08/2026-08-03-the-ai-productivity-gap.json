@@ -1,13 +1,23 @@
 {
   "id": "s-edcf37fe2b12",
   "slug": "the-ai-productivity-gap",
-  "title": "The AI Productivity Gap",
+  "title": "The AI productivity gap",
   "date": "2026-08-03T07:07:20Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "bjorg"
+  ],
+  "summary": "An article published by Bjorg examines why economic productivity gains from artificial intelligence remain small. The piece explores the gap between AI adoption and measurable output.",
+  "key_points": [
+    "Bjorg published an analysis examining why AI productivity improvements remain limited"
+  ],
+  "why_it_matters": "Organizations investing in AI tools may face slower returns if workplace productivity gains stay modest.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Modest productivity gains suggest AI is not yet delivering broad economic benefits.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bjorg.bjornroche.com/management/ai-productivity-gap/",
@@ -30,6 +40,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

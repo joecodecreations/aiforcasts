@@ -1,18 +1,30 @@
 {
   "id": "s-b19b71063ad7",
   "slug": "rtk-reports-token-savings-but-our-cost-benchmarks-disagree",
-  "title": "RTK reports token savings, but our cost benchmarks disagree",
+  "title": "Quesma cost benchmarks dispute RTK token-savings claims",
   "date": "2026-09-11T11:15:13Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "deepseek-v4",
-    "deepseek"
+    "rtk",
+    "rust token killer",
+    "claude code",
+    "opencode",
+    "deepseek v4 pro 0813",
+    "quesma"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Quesma says its cost benchmarks contradict RTK's reported token savings. Testers exercised Rust Token Killer, known as RTK, via Claude Code against the Fable 5.0 suite. A parallel check timed OpenCode while calling DeepSeek V4 Pro 0813 during Terminal-Bench 2.1 runs.",
+  "key_points": [
+    "Quesma cost tests dispute RTK's claimed token savings",
+    "Claude Code plus RTK was measured on Fable 5.0",
+    "Terminal-Bench 2.1 covered OpenCode paired with DeepSeek V4 Pro 0813"
+  ],
+  "why_it_matters": "Independent cost checks help buyers judge whether token-reduction tools truly cut spend.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Independent benchmarks challenge vendor savings claims for buyers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://quesma.com/blog/does-rtk-make-ai-coding-cheaper/",
@@ -35,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

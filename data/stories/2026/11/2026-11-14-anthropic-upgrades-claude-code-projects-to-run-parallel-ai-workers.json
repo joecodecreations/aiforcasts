@@ -3,15 +3,24 @@
   "slug": "anthropic-upgrades-claude-code-projects-to-run-parallel-ai-workers",
   "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
   "date": "2026-11-14T00:28:11Z",
-  "category": "society",
+  "category": "products",
   "tags": [
     "anthropic",
-    "claude",
-    "claude-code"
+    "claude-code",
+    "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says Claude Code Projects now support parallel AI workers. The company describes the change as a new experience for Claude projects, available in beta in Claude Code.",
+  "key_points": [
+    "Claude Code Projects gain parallel AI workers in beta",
+    "Anthropic frames it as a new experience for Claude projects"
+  ],
+  "why_it_matters": "Developers using Claude Code can assign multiple AI workers to projects at the same time.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Claude Code Projects beta lets developers run parallel AI workers on tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/resources/articles/projects-redesigned",
@@ -34,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:35:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:24Z"
 }

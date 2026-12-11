@@ -1,15 +1,24 @@
 {
   "id": "s-4aa8cdc749d3",
   "slug": "there-are-no-rogue-ai-agents",
-  "title": "There are no \"rogue\" AI agents",
+  "title": "Substack essay argues calling AI agents \"rogue\" shields companies like OpenAI",
   "date": "2026-09-27T16:19:46Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay published on Substack argues that there are no \"rogue\" AI agents. The piece contends that labeling agents that way only lets companies such as OpenAI avoid accountability.",
+  "key_points": [
+    "A Substack post rejects the idea of \"rogue\" AI agents",
+    "The author argues the label lets developers like OpenAI avoid responsibility"
+  ],
+  "why_it_matters": "How AI failures are framed shapes whether developers like OpenAI face accountability for agent behavior.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Essay warns that labeling failing AI agents as rogue lets developers like OpenAI avoid accountability for agent behavior",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://eoinhiggins.substack.com/p/there-are-no-rogue-ai-agents",
@@ -32,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:03Z"
 }

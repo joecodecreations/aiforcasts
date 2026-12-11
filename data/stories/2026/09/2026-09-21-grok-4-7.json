@@ -1,16 +1,27 @@
 {
   "id": "s-81104d8861cf",
   "slug": "grok-4-7",
-  "title": "Grok 4.7",
+  "title": "xAI releases Grok 4.7 for coding and knowledge work",
   "date": "2026-09-21T15:50:15Z",
   "category": "models",
   "tags": [
-    "grok-4.7",
-    "grok"
+    "xai",
+    "grok 4.7",
+    "spacexsi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "xAI has introduced Grok 4.7, which SpaceXSI describes as its most capable model for coding and knowledge work. According to xAI, the release runs at twice the speed of comparable models while costing half as much.",
+  "key_points": [
+    "Grok 4.7 targets coding and knowledge work tasks",
+    "xAI says the model runs twice as fast as comparable alternatives",
+    "Pricing is set at half the cost of similar models"
+  ],
+  "why_it_matters": "Faster speeds and lower pricing for coding and knowledge models reduce operating costs for developers and businesses.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Faster and cheaper models for coding and knowledge work lower barriers for developers and everyday users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://x.ai/news/grok-4-7",
@@ -33,6 +44,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:32Z"
 }

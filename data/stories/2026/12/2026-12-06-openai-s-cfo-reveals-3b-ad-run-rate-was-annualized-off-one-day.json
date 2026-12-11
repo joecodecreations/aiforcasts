@@ -5,11 +5,22 @@
   "date": "2026-12-06T14:46:23Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "wsj"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI's CFO said a $3 billion advertising run rate shared with the WSJ was annualized from a single day, Cyber Monday, according to a post on X.",
+  "key_points": [
+    "CFO tied the $3B ad run rate to one day of data",
+    "That day was Cyber Monday",
+    "The figure had been given to the WSJ"
+  ],
+  "why_it_matters": "Investors and the press may read OpenAI's advertising growth differently after the disclosure.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "CFO disclosed $3B ad run rate was annualized from one Cyber Monday",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/ns123abc/status/2128911006709457268",
@@ -32,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

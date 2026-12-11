@@ -1,15 +1,25 @@
 {
   "id": "s-06e38e5369b8",
   "slug": "elevated-errors-for-multiple-models-resolved",
-  "title": "Elevated errors for multiple models – Resolved",
+  "title": "Anthropic resolves elevated errors across multiple Claude models",
   "date": "2026-09-22T01:05:19Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic’s Claude status page reported elevated errors affecting multiple models. The company later marked the incident resolved.",
+  "key_points": [
+    "Claude’s status page flagged elevated errors for multiple models",
+    "Anthropic marked the multi-model error incident as resolved"
+  ],
+  "why_it_matters": "Claude users and integrators can treat the multi-model error spike as cleared.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Resolved outage restores reliable access to affected Claude models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/7g1qpkyz5gxh",
@@ -28,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:39Z"
 }

@@ -1,15 +1,27 @@
 {
   "id": "s-567a67be4150",
   "slug": "show-hn-ai-search-for-every-photo-and-every-frame-of-video-on-macos",
-  "title": "Show HN: AI search for every photo and every frame of video on macOS",
+  "title": "SCM brings multimodal AI photo and video search to macOS",
   "date": "2026-10-04T09:24:52Z",
   "category": "open-source",
   "tags": [
+    "scm",
+    "allenv0",
+    "macos",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called SCM, created by allenv0, brings multimodal visual memory search to macOS. According to its GitHub listing, the tool uses AI to search across every photo and video frame stored on a Mac.",
+  "key_points": [
+    "Developer allenv0 published the SCM project on GitHub",
+    "The macOS tool enables AI search across photos and individual video frames"
+  ],
+  "why_it_matters": "Local multimodal search lets macOS users find specific moments in personal photo and video libraries.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Local macOS tool uses AI to search personal photos and video frames on-device",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/allenv0/SCM",
@@ -32,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:28Z"
 }

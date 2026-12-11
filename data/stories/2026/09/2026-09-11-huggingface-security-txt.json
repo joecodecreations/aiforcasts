@@ -1,15 +1,25 @@
 {
   "id": "s-8a5049d98b35",
   "slug": "huggingface-security-txt",
-  "title": "HuggingFace: Security.txt",
+  "title": "Hugging Face publishes a security.txt page",
   "date": "2026-09-11T14:38:13Z",
   "category": "security",
   "tags": [
-    "hugging-face"
+    "hugging face",
+    "security.txt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hugging Face has published a security.txt page, according to the company. The notice is titled HuggingFace: Security.txt and lists Hugging Face as the publisher of the material.",
+  "key_points": [
+    "Hugging Face published a security.txt page",
+    "The company itself is listed as the publisher"
+  ],
+  "why_it_matters": "An official security.txt page gives researchers a clear place to report Hugging Face issues.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A public security contact file supports responsible vulnerability reporting.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/security.txt",
@@ -28,6 +38,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

@@ -3,11 +3,23 @@
   "slug": "pointing-ai-at-archives-found-a-forgotten-meteorite-lost-rhinos-and-more",
   "title": "Pointing AI at archives found a forgotten meteorite, lost rhinos, and more",
   "date": "2026-10-09T11:36:20Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "jesse waites"
+  ],
+  "summary": "According to Jesse Waites, AI applied across millions of historical records turned up a forgotten meteorite report, three lost rhinos, and volcano eruptions that had gone unrecorded.",
+  "key_points": [
+    "Jesse Waites used AI on millions of historical records",
+    "Finds include a forgotten meteorite report and three lost rhinos",
+    "Unrecorded volcano eruptions also came to light"
+  ],
+  "why_it_matters": "AI archive search can recover scientific and historical facts that stayed buried in old records.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "AI archive search recovered forgotten meteorite, lost rhinos, and eruptions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jessewaites.com/blog/post/i-pointed-ai-at-400-years-of-archives/",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:24Z"
 }

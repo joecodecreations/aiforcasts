@@ -1,13 +1,24 @@
 {
   "id": "s-5046827bcbdd",
   "slug": "university-libraries-are-being-swarmed-by-ai-bots-putting-public-access",
-  "title": "University libraries are being swarmed by AI bots, putting public access at risk",
+  "title": "AI bots swarm university libraries and put public access at risk",
   "date": "2026-11-06T14:13:09Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "cbc"
+  ],
+  "summary": "A report from cbc.ca says AI bots are flooding university libraries and putting public access at risk.",
+  "key_points": [
+    "AI bots are overwhelming university library systems",
+    "cbc.ca says the traffic puts public access at risk"
+  ],
+  "why_it_matters": "Heavy bot traffic can crowd out students and researchers who rely on university library systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "Heavy AI bot traffic is overwhelming university libraries and threatening public access for students and researchers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cbc.ca/news/world/university-libraries-ai-data-scraping-bots-9.7408287",
@@ -26,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:27Z"
 }

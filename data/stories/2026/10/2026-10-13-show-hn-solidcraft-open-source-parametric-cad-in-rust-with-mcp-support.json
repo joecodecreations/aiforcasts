@@ -1,15 +1,28 @@
 {
   "id": "s-68185f838dbf",
   "slug": "show-hn-solidcraft-open-source-parametric-cad-in-rust-with-mcp-support",
-  "title": "Show HN: SolidCraft – Open-Source Parametric CAD in Rust (With MCP Support)",
+  "title": "SolidCraft: open-source parametric CAD in Rust with MCP support",
   "date": "2026-10-13T00:11:04Z",
   "category": "open-source",
   "tags": [
+    "solidcraft",
+    "tangency-labs",
+    "rust",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SolidCraft is a parametric 3D CAD app written entirely in Rust and released as open source by tangency-labs. According to its GitHub project, it runs on the desktop and in the browser, and can be driven through MCP for automation.",
+  "key_points": [
+    "SolidCraft is an open-source parametric 3D CAD app written in Rust",
+    "Supports desktop, web, and MCP-based automation",
+    "Published by tangency-labs on GitHub"
+  ],
+  "why_it_matters": "Builders get an open Rust CAD stack they can run locally, on the web, or automate via MCP.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open-source Rust CAD tool supports desktop, web, and MCP automation for builders",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/bherbruck/solidcraft",
@@ -32,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:07Z"
 }

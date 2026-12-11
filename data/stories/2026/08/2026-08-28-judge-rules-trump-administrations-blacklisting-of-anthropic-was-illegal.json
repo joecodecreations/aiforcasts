@@ -5,12 +5,21 @@
   "date": "2026-08-28T02:03:38Z",
   "category": "policy",
   "tags": [
-    "donald-trump",
-    "anthropic"
+    "anthropic",
+    "trump administration"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The New York Times, a judge ruled that the Trump administration’s blacklisting of Anthropic was illegal.",
+  "key_points": [
+    "A judge found the Anthropic blacklist illegal",
+    "The New York Times reported the ruling"
+  ],
+  "why_it_matters": "The decision limits how the government can shut an AI firm out of official work.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Court rejected an illegal government blacklist of an AI company",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/08/27/technology/anthropic-government-blacklisting-ruling.html",
@@ -29,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

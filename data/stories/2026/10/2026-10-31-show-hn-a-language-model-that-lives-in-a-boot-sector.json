@@ -1,15 +1,26 @@
 {
   "id": "s-14074b4203bb",
   "slug": "show-hn-a-language-model-that-lives-in-a-boot-sector",
-  "title": "Show HN: A language model that lives in a boot sector",
+  "title": "Developer publishes bootgpt, a language model that fits in a boot sector",
   "date": "2026-10-31T12:58:29Z",
   "category": "open-source",
   "tags": [
+    "bootgpt",
+    "kerlenton",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called bootgpt, created by kerlenton, implements a language model designed to reside inside a computer boot sector. The open-source repository invites developers to contribute to the code.",
+  "key_points": [
+    "The kerlenton/bootgpt repository on GitHub hosts a language model built for a boot sector",
+    "Developers can access and contribute to the project on GitHub"
+  ],
+  "why_it_matters": "Fitting a language model into a boot sector shows how far developers can push minimal, low-level AI implementations.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source project fits a language model into a boot sector for minimal AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/kerlenton/bootgpt",
@@ -32,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:45Z"
 }

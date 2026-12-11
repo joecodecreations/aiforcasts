@@ -1,13 +1,25 @@
 {
   "id": "s-acb3a24ef951",
   "slug": "wikipedia-s-cleanup-of-ai-generated-content",
-  "title": "Wikipedia's Cleanup of AI-Generated Content",
+  "title": "Wikipedia's cleanup of AI-generated content",
   "date": "2026-10-27T11:08:15Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "wikipedia"
+  ],
+  "summary": "IEEE Spectrum reports that Wikipedia is cleaning up AI-generated content even as that text grows harder to detect. The effort continues despite those detection challenges.",
+  "key_points": [
+    "Wikipedia is cleaning up AI-generated content",
+    "Machine-written text has become harder to spot",
+    "Harder detection has not stopped the cleanup work"
+  ],
+  "why_it_matters": "Editors and readers of public knowledge bases must manage rising volumes of machine-written text.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Harder-to-detect AI text forces Wikipedia cleanup of polluted knowledge",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup",
@@ -30,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:16Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-71afce8b579b",
   "slug": "show-hn-use-your-openai-subscription-to-create-audiobooks",
-  "title": "Show HN: Use your OpenAI subscription to create audiobooks",
+  "title": "StudyPlayer lets users turn PDFs and textbooks into audiobooks with OpenAI",
   "date": "2026-10-13T10:08:34Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "openai"
+    "openai",
+    "studyplayer",
+    "pdf to mp3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project previously known as PDF to MP3 has relaunched as StudyPlayer, according to pdftomp3.com. The AI audio study player lets people use an OpenAI subscription to convert PDFs, textbooks, and papers into audiobooks.",
+  "key_points": [
+    "PDF to MP3 has transitioned to a new AI audio study player called StudyPlayer",
+    "Users can connect an OpenAI subscription to turn PDFs, textbooks, and papers into audiobooks"
+  ],
+  "why_it_matters": "Tools that plug into existing AI subscriptions give students and researchers another way to listen to written study materials.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "StudyPlayer converts PDFs and textbooks into audiobooks, improving study accessibility for students and researchers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pdftomp3.com/connect-ai/",
@@ -28,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:57Z"
 }

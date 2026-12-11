@@ -1,16 +1,25 @@
 {
   "id": "s-2163b413300d",
   "slug": "apple-is-getting-this-wrong",
-  "title": "Apple is getting this wrong",
+  "title": "OpenAI pushes back against Apple lawsuit and shares employee messages",
   "date": "2026-08-04T05:32:13Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "apple",
-    "openai"
+    "openai",
+    "apple"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has publicly responded to a lawsuit from Apple, calling the legal action baseless in a company post. OpenAI says it is correcting Apple's claims about its employees and has published messages to document its account of events.",
+  "key_points": [
+    "OpenAI called Apple's lawsuit baseless in a public statement",
+    "The company disputed claims about its employees and shared messages documenting what occurred"
+  ],
+  "why_it_matters": "Public legal battles between Apple and OpenAI highlight rising tensions over talent and intellectual property in the AI sector.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Escalating legal disputes between major AI companies reflect growing friction over talent and proprietary data.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/apple-is-getting-this-wrong/",
@@ -33,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:00Z"
 }

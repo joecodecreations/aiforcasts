@@ -7,9 +7,18 @@
   "tags": [
     "agi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on planned-obsolescence.org argues that AI is speeding up AI research at a sharp pace. According to the post, if that acceleration compounds, a naive extrapolation would point to superintelligence arriving within a year.",
+  "key_points": [
+    "A post on planned-obsolescence.org says AI is speeding up the pace of AI research",
+    "The author notes that a naive compounding extrapolation implies superintelligence within a year"
+  ],
+  "why_it_matters": "Faster AI-assisted research could shorten timelines for capability gains and raise urgency around safety and governance.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Rapidly compounding AI-assisted research could shorten timelines to superintelligence and heighten safety and governance risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
@@ -32,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:32Z"
 }

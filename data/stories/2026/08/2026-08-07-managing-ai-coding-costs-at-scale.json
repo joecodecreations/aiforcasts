@@ -1,15 +1,26 @@
 {
   "id": "s-5e6b891f818d",
   "slug": "managing-ai-coding-costs-at-scale",
-  "title": "Managing AI Coding Costs at Scale",
+  "title": "Managing AI coding costs at scale",
   "date": "2026-08-07T18:25:17Z",
   "category": "products",
   "tags": [
-    "databricks"
+    "databricks",
+    "agentic coding"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Databricks reports that agentic coding has improved every velocity metric it tracks, with some teams seeing order-of-magnitude gains in output. The company also says firms that roll out AI coding tools widely are hitting exponentially growing costs.",
+  "key_points": [
+    "Databricks links agentic coding to better velocity metrics",
+    "Some teams saw order-of-magnitude output gains",
+    "Wide AI coding use is driving sharply rising costs"
+  ],
+  "why_it_matters": "Teams must budget and control AI coding spend as usage scales with productivity gains.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Productivity gains are real, but rising costs need active management.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.databricks.com/blog/managing-ai-coding-costs-scale",
@@ -32,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:04Z"
 }

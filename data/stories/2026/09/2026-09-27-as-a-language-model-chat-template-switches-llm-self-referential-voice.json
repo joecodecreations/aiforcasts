@@ -1,13 +1,25 @@
 {
   "id": "s-71ac5a164a1d",
   "slug": "as-a-language-model-chat-template-switches-llm-self-referential-voice",
-  "title": "\"As a Language Model\": Chat Template Switches LLM Self-Referential Voice",
+  "title": "Research shows chat templates shift how LLMs refer to themselves",
   "date": "2026-09-27T10:26:25Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper posted on arXiv examines why large language models frequently include disclaimers such as \"I'm just an AI\" when asked about themselves. Although these self-reports are cited in discussions of AI safety and model self-knowledge, their underlying cause has been unclear. The researchers find that a model's chat template influences this self-referential voice, pointing to deployment formatting rather than purely intrinsic model traits.",
+  "key_points": [
+    "LLMs often add disclaimers like \"I'm just an AI\" in self-referential answers",
+    "Such self-reports are frequently used in AI safety and self-knowledge debates",
+    "An arXiv study finds that the chat template switches this self-referential voice"
+  ],
+  "why_it_matters": "Researchers evaluating AI safety and self-knowledge must account for deployment formatting like chat templates when interpreting model self-reports.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Research clarifies that deployment chat templates shape LLM self-reports, improving how safety evaluators interpret model self-knowledge",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2609.25021",
@@ -26,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:03Z"
 }

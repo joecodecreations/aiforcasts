@@ -4,10 +4,20 @@
   "title": "Jobless tech workers are being left out of San Francisco's AI boom",
   "date": "2026-11-02T14:40:05Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "san francisco"
+  ],
+  "summary": "According to Bloomberg, unemployed tech workers are missing out on San Francisco's AI-driven hiring surge.",
+  "key_points": [
+    "Bloomberg reports jobless tech workers shut out of San Francisco's AI boom"
+  ],
+  "why_it_matters": "Uneven hiring in a major AI hub shapes who benefits from local tech demand.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Unemployed tech workers are excluded from the AI hiring surge, deepening labor market displacement",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bloomberg.com/news/features/2026-09-17/san-francisco-s-ai-wealth-boom-skirts-engineers-as-openai-anthropic-ipos-near",
@@ -26,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:14Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-dc91b08fc5fa",
   "slug": "how-good-are-frontier-models-at-physics",
-  "title": "How good are frontier models at physics?",
+  "title": "Study examines gap between physics benchmarks and expert use of frontier models",
   "date": "2026-09-16T19:19:08Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "artificial analysis intelligence index"
+  ],
+  "summary": "An arXiv paper examines how well frontier language models perform on advanced physics tasks. While low scores on prominent benchmarks, including those in the 2026 Artificial Analysis Intelligence Index, indicate that models struggle with scientific reasoning and quantitative problem-solving, the paper notes that those results do not always match what domain experts experience in practice.",
+  "key_points": [
+    "Frontier models receive low scores on leading physics benchmarks, including in the 2026 Artificial Analysis Intelligence Index",
+    "The arXiv paper notes that benchmark scores do not always reflect domain experts' real-world experiences"
+  ],
+  "why_it_matters": "Understanding where scientific benchmarks diverge from expert use helps researchers better evaluate AI tools for physics.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Better evaluation of scientific reasoning helps researchers assess where AI assists physics work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2609.13009",
@@ -26,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

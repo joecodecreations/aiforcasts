@@ -1,17 +1,30 @@
 {
   "id": "s-14ff7162edc9",
   "slug": "show-hn-janus-go-binary-that-runs-gguf-models-via-vulkan-on-amd-intel",
-  "title": "Show HN: Janus – Go binary that runs GGUF models via Vulkan on AMD/Intel/Nvidia",
+  "title": "Janus Go binary runs GGUF models via Vulkan on AMD, Intel, and Nvidia",
   "date": "2026-10-01T20:36:47Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "amd",
-    "intel",
-    "nvidia"
+    "janus",
+    "vibra-ingenn",
+    "go",
+    "gguf",
+    "vulkan",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Janus is a Go-based API router for AI models that includes a Vulkan runner for GGUF models, according to its GitHub repository under Vibra-Ingenn. The binary supports running models across AMD, Intel, and Nvidia hardware.",
+  "key_points": [
+    "Janus combines an AI model API router with a Vulkan-based GGUF model runner",
+    "Written in Go, the tool runs on AMD, Intel, and Nvidia GPUs",
+    "The project is hosted on GitHub under Vibra-Ingenn/Janus"
+  ],
+  "why_it_matters": "Vulkan support lets developers run local GGUF models across multiple GPU vendors without being locked into a single hardware ecosystem.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Open-source Vulkan runner enables local GGUF model execution across AMD, Intel, and Nvidia GPUs without vendor lock-in",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Vibra-Ingenn/Janus",
@@ -34,6 +47,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:33Z"
 }

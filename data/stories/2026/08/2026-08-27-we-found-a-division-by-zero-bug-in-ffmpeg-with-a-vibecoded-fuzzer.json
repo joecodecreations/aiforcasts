@@ -1,15 +1,26 @@
 {
   "id": "s-1594dec735b1",
   "slug": "we-found-a-division-by-zero-bug-in-ffmpeg-with-a-vibecoded-fuzzer",
-  "title": "We found a division by zero bug in FFmpeg with a vibecoded fuzzer",
+  "title": "Vibecoded fuzzer finds medium-severity division-by-zero bug in FFmpeg",
   "date": "2026-08-27T17:53:40Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "github"
+    "ffmpeg",
+    "vpk"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report on FFmpeg Forgejo says a vibecoded fuzzer found a medium-severity division-by-zero flaw in libavformat/vpk.c at line 89. A malicious 21-byte .vpk file or stream can crash FFmpeg-based apps when opened, with the fault in vpk_read_packet.",
+  "key_points": [
+    "Flaw in libavformat/vpk.c line 89 is rated medium severity",
+    "A 21-byte malicious .vpk input can crash FFmpeg-based apps",
+    "Discovery used a vibecoded fuzzer according to the report"
+  ],
+  "why_it_matters": "Crash bugs in widely used media libraries can disrupt apps that open untrusted files.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Public disclosure of a crash bug helps defend FFmpeg-based software",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/issues/24290",
@@ -32,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:51:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:04Z"
 }

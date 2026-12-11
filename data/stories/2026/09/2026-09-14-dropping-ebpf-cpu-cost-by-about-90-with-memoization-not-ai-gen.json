@@ -1,13 +1,26 @@
 {
   "id": "s-5bd8289ee626",
   "slug": "dropping-ebpf-cpu-cost-by-about-90-with-memoization-not-ai-gen",
-  "title": "Dropping eBPF CPU Cost by About 90% with Memoization (Not AI Gen)",
+  "title": "Memoization cuts eBPF security agent CPU cost by about 90%",
   "date": "2026-09-14T14:29:23Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ebpf",
+    "nathan naveen"
+  ],
+  "summary": "Developer Nathan Naveen and his brother reduced the CPU overhead of their eBPF security agent by roughly 90% through memoization. Profiling the eBPF code revealed that the main performance bottleneck was not enforcing allow or deny rules, but determining which policy applied to each file-open event. The post notes the optimization work was not AI-generated.",
+  "key_points": [
+    "Memoization reduced CPU usage in the eBPF security agent by about 90%",
+    "Profiling showed policy lookup on file opens cost more than policy enforcement",
+    "The author noted the write-up and optimization were not AI-generated"
+  ],
+  "why_it_matters": "Lower CPU overhead makes kernel-level eBPF security monitoring more practical for production systems running heavy workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More efficient security agents lower the cost of protecting systems against threats.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nathannaveen.dev/posts/dropping-ebpf-cpu-cost-by-90/",
@@ -30,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:20Z"
 }

@@ -5,12 +5,25 @@
   "date": "2026-09-08T14:49:19Z",
   "category": "models",
   "tags": [
-    "qwen3.8",
-    "llama-cpp"
+    "qwen3.8 27b",
+    "quesma",
+    "unsloth",
+    "llama.cpp",
+    "rtx 4090"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A benchmark from Quesma evaluated Unsloth GGUF quantizations of Qwen3.8 27B using llama.cpp across GPQA Diamond, IFBench, and Terminal-Bench 2.1. Testing Q4_K_M, UD-Q2_K_XL, and UD-IQ1_S, the author found that the 4-bit Q4_K_M version matches BF16 performance and runs on an RTX 4090, while 1-bit quantization breaks down.",
+  "key_points": [
+    "Quesma tested Q4_K_M, UD-Q2_K_XL, and UD-IQ1_S builds of Qwen3.8 27B with llama.cpp",
+    "The Q4_K_M quantization matched BF16 accuracy on GPQA Diamond, IFBench, and Terminal-Bench 2.1",
+    "The 4-bit model fits on an RTX 4090, whereas 1-bit quantization fails"
+  ],
+  "why_it_matters": "Developers running local models can use 4-bit Qwen3.8 27B on consumer GPUs without losing full-precision accuracy.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Strong 4-bit quantization makes capable models cheaper and easier to run on consumer hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://quesma.com/blog/qwen38-27b-quantizations-benchmarked/",
@@ -33,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:27Z"
 }

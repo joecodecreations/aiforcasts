@@ -6,11 +6,22 @@
   "category": "companies",
   "tags": [
     "google",
-    "deepmind"
+    "google deepmind",
+    "bbc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The BBC reports Google staff resignations tied to backlash over the company’s AI contracts with the military. The outlet spoke with several current and former Google DeepMind employees about concerns involving AI use on the battlefield.",
+  "key_points": [
+    "BBC reports Google resignations over military AI contracts",
+    "Current and former Google DeepMind staff voiced concerns",
+    "Focus includes AI use on the battlefield"
+  ],
+  "why_it_matters": "Worker exits over defense AI deals raise pressure on how large labs choose military customers.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Staff resign over Google military AI contracts and battlefield use concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bbc.com/news/articles/cmreyvepnv0po",
@@ -33,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:52Z"
 }

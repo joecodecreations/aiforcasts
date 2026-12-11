@@ -7,9 +7,17 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has raised less than half of its $30 billion fundraising goal, according to a report from The Wall Street Journal.",
+  "key_points": [
+    "OpenAI fell short of half of its $30 billion funding target, The Wall Street Journal reports"
+  ],
+  "why_it_matters": "Missing a $30 billion target by more than half signals tighter investor appetite for large-scale AI fundraising.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "OpenAI raised under half of a $30B target, signaling tighter AI fundraising appetite",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5",
@@ -28,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:38:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:45Z"
 }

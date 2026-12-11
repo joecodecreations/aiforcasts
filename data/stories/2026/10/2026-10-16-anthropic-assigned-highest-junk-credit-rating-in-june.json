@@ -5,11 +5,20 @@
   "date": "2026-10-16T18:11:42Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "financial times"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic was assigned the highest junk credit rating in June, according to a report from Financial Times. The Financial Times reported on the credit rating assignment for the company.",
+  "key_points": [
+    "Anthropic received the highest junk credit rating in June, according to Financial Times"
+  ],
+  "why_it_matters": "Credit ratings influence how much it costs a company like Anthropic to borrow money from lenders.",
+  "outlook": {
+    "side": "bad",
+    "score": -12,
+    "why": "Top AI lab receives junk credit rating, signaling financing risk around AI firms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/5a310aee-f555-4266-874c-b1b4db20186d",
@@ -28,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:36Z"
 }

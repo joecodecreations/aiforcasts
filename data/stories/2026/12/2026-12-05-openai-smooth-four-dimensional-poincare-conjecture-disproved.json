@@ -5,12 +5,19 @@
   "date": "2026-12-05T01:56:13Z",
   "category": "math",
   "tags": [
-    "openai",
-    "github"
+    "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, OpenAI is tied to a claim that the smooth four-dimensional Poincaré conjecture has been disproved.",
+  "key_points": [
+    "A GitHub entry links OpenAI to disproving the smooth four-dimensional Poincaré conjecture"
+  ],
+  "why_it_matters": "A claimed advance on a major topology problem would reshape what AI can do in formal math.",
+  "outlook": {
+    "side": "good",
+    "score": 75,
+    "why": "Claimed AI-linked disproof of a major four-dimensional topology conjecture",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
@@ -29,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:56Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-48d8b4b4e766",
   "slug": "openai-gpt6-astra-breaks-enigma-message-that-has-resisted-solution",
-  "title": "OpenAI GPT–6 Astra breaks Enigma message that has resisted solution since 2005",
+  "title": "OpenAI GPT-6 Astra breaks Enigma message unsolved since 2005",
   "date": "2026-09-22T13:52:15Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
     "openai",
-    "gpt"
+    "gpt-6 astra",
+    "enigma"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from cryptocellar.org, OpenAI's GPT–6 Astra successfully decrypted an Enigma message that had resisted every attempt at solution since 2005.",
+  "key_points": [
+    "OpenAI's GPT–6 Astra decrypted a long-standing Enigma message",
+    "Cryptocellar.org reported that the message had remained unsolved since 2005"
+  ],
+  "why_it_matters": "Solving a decades-old cryptographic puzzle demonstrates growing analytical capability in frontier models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Solving a long-standing historical cipher points to stronger analytical and problem-solving capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cryptocellar.org/bgac/the-mvueh-break.html",
@@ -29,6 +39,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:35Z"
 }

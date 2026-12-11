@@ -1,13 +1,27 @@
 {
   "id": "s-d7beaa53f3fa",
   "slug": "how-to-scale-intent-quality-and-artistry-with-ai",
-  "title": "How to scale intent, quality, and artistry with AI",
+  "title": "Stripe's Katie Dill discusses scaling quality and artistry with AI",
   "date": "2026-10-04T08:41:58Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "stripe",
+    "katie dill",
+    "lenny and friends summit",
+    "youtube"
+  ],
+  "summary": "In a YouTube talk from the Lenny and Friends Summit, Stripe's Katie Dill addresses how product teams can maintain intent, quality, and artistry while building with AI. She focuses on preventing software from turning into generic \"zombie UI\" as AI lowers the barrier to building.",
+  "key_points": [
+    "Stripe's Katie Dill spoke at the Lenny and Friends Summit on YouTube",
+    "Her talk examines how to preserve product quality and avoid generic \"zombie UI\" when using AI"
+  ],
+  "why_it_matters": "Product and design teams using AI to build faster face growing pressure to avoid generic interfaces.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Talk advises product teams how to keep quality and artistry while building with AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=GLvFTMtw4Jk",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:28Z"
 }

@@ -1,15 +1,30 @@
 {
   "id": "s-5919beed3083",
   "slug": "meta-ran-ads-that-contained-ai-generated-child-sexual-abuse-imagery",
-  "title": "Meta Ran Ads That Contained AI-Generated Child Sexual Abuse Imagery",
+  "title": "Meta ran ads that contained AI-generated child sexual abuse imagery",
   "date": "2026-08-05T19:47:26Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "meta"
+    "meta",
+    "facebook",
+    "instagram",
+    "messenger",
+    "threads",
+    "wired"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "WIRED reports that Meta carried more than 50 image and video ads with AI-generated child sexual abuse imagery. Meta's ad library data showed them on Facebook, Instagram, Messenger, or Threads, and some were still running as recently as this week.",
+  "key_points": [
+    "More than 50 offending image and video ads ran on Meta apps",
+    "Ads appeared on Facebook, Instagram, Messenger, or Threads",
+    "Some ads were still running as recently as this week"
+  ],
+  "why_it_matters": "Failed screening of AI-generated abuse imagery on major ad platforms puts children at direct risk.",
+  "outlook": {
+    "side": "bad",
+    "score": -85,
+    "why": "AI-generated child sexual abuse imagery in live ads is severe platform harm.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/meta-ran-ads-that-contained-ai-generated-child-sexual-abuse-imagery/",
@@ -32,6 +47,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:09Z"
 }

@@ -1,15 +1,28 @@
 {
   "id": "s-98e6a11f87f3",
   "slug": "apple-ml-research-muse-spark-open-with-mlx-on-mac-studio",
-  "title": "Apple ML Research: Muse Spark Open with MLX on Mac Studio",
+  "title": "Apple Machine Learning Research runs Muse Spark Open with MLX on Mac Studio",
   "date": "2026-10-16T13:43:48Z",
   "category": "research",
   "tags": [
-    "apple"
+    "apple machine learning research",
+    "muse spark open",
+    "mlx",
+    "mac studio",
+    "apple silicon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple Machine Learning Research highlighted running Muse Spark Open using MLX on a Mac Studio. According to Apple Machine Learning Research, using MLX on Apple silicon Macs allows researchers and developers to test current models and techniques locally.",
+  "key_points": [
+    "Apple Machine Learning Research featured Muse Spark Open running on Mac Studio via MLX",
+    "MLX enables local testing of current models and methods on Apple silicon Macs"
+  ],
+  "why_it_matters": "Running newer models locally on desktop hardware gives developers and researchers more options for private experimentation.",
+  "outlook": {
+    "side": "good",
+    "score": 32,
+    "why": "Open model runs locally on Mac Studio via MLX for private experimentation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://machinelearning.apple.com/research/mlx-distributed-inference",
@@ -32,6 +45,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:36Z"
 }

@@ -4,10 +4,21 @@
   "title": "How to engineer an AI harness for game development",
   "date": "2026-10-13T14:14:23Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kyle kukshtel"
+  ],
+  "summary": "A post from kyle kukshtel examines methods for designing an AI harness tailored to game development. It focuses on making game environments easier for AI agents to understand and speeding up agent-driven iteration.",
+  "key_points": [
+    "The guide covers building an AI harness specifically for game development workflows",
+    "It outlines techniques to improve game legibility for AI agents and speed up iteration"
+  ],
+  "why_it_matters": "Clearer interfaces and faster feedback loops could help game developers integrate AI agents more effectively into production.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Engineering guide outlines methods to help game developers integrate AI agents for faster iteration",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code",
@@ -30,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:57Z"
 }

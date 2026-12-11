@@ -1,15 +1,25 @@
 {
   "id": "s-5e07bff71778",
   "slug": "codex-outage",
-  "title": "Codex outage",
+  "title": "User reports Codex outage on GitHub",
   "date": "2026-09-03T14:54:31Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "codex"
+    "codex",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub issue report flagged a Codex outage affecting version 26.611.61753 of the Codex App. The report was filed by a Pro x20 subscriber running the application on Darwin 25.3.0 arm64.",
+  "key_points": [
+    "A GitHub report cited an outage in Codex App version 26.611.61753",
+    "The affected user reported a Pro x20 subscription on Darwin 25.3.0 arm64"
+  ],
+  "why_it_matters": "Disruptions in coding apps interrupt software development for paying subscribers.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "App outages reduce reliability for developers relying on AI coding tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/issues/28756",
@@ -32,6 +42,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:49:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:39Z"
 }

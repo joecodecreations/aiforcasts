@@ -4,10 +4,23 @@
   "title": "Stripe's Knowledge AI Platform",
   "date": "2026-09-23T13:38:00Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stripe",
+    "knowledge-ai-platform"
+  ],
+  "summary": "Stripe launched Knowledge AI Platform as an agent system for non-coding knowledge work, covering short questions and longer multi-day projects. It ties employees into more than 1,000 internal tools and skills for secure productivity at enterprise scale.",
+  "key_points": [
+    "Stripe built Knowledge AI Platform for non-coding knowledge work",
+    "Staff can reach over 1,000 internal tools and skills",
+    "Stripe positions it for secure enterprise-scale productivity"
+  ],
+  "why_it_matters": "Companies gain an internal agent stack for knowledge tasks beyond software coding.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Enterprise agent platform aims to raise secure staff productivity on knowledge work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stripe.dev/blog/meet-stripes-knowledge-ai-platform",
@@ -30,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:36Z"
 }

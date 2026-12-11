@@ -1,15 +1,27 @@
 {
   "id": "s-8468cd1c9400",
   "slug": "qwen4-max",
-  "title": "Qwen4-Max",
+  "title": "Qwen4-Max launches with 2.4 trillion parameters and native vision",
   "date": "2026-11-16T02:14:44Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "qwen4"
+    "qwen4-max",
+    "qwen4",
+    "qwen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Qwen team has released Qwen4-Max, an AI model built on a new Qwen4 series architecture with 2.4 trillion backbone parameters. According to qwen.ai, the model includes native vision capabilities and supports a 1 million token context window. It is designed for stronger professional tool use and long-running task execution across fields including 3D modeling, game development, industrial manufacturing, finance, law, healthcare, and scientific research.",
+  "key_points": [
+    "Qwen4-Max uses a new Qwen4 series architecture with 2.4 trillion backbone parameters",
+    "The model supports native vision and a 1 million token context window",
+    "It targets long-running tasks and tool use across creative, industrial, and scientific fields"
+  ],
+  "why_it_matters": "A 2.4 trillion parameter model with native vision and a 1 million token window expands options for teams automating complex, multi-step workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Large open-series model launch adds vision and long-context professional tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen4-max",
@@ -28,6 +40,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:23Z"
 }

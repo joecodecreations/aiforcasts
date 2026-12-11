@@ -1,17 +1,26 @@
 {
   "id": "s-070483894b02",
   "slug": "deepseek-v4-flash-on-a-single-amd-mi300x",
-  "title": "DeepSeek V4 Flash on a Single AMD MI300X",
+  "title": "DeepSeek V4 Flash runs on a single AMD MI300X",
   "date": "2026-08-04T10:00:55Z",
   "category": "open-source",
   "tags": [
-    "deepseek-v4",
-    "deepseek",
-    "amd"
+    "deepseek v4 flash",
+    "amd",
+    "mi300x",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project published on GitHub demonstrates running DeepSeek V4 Flash on a single AMD MI300X, according to the GitHub project.",
+  "key_points": [
+    "A GitHub project shows DeepSeek V4 Flash running on one AMD MI300X"
+  ],
+  "why_it_matters": "Running newer models on a single AMD chip expands hardware options for teams deploying AI outside other ecosystems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Running capable models on single-chip AMD hardware supports cheaper and more diverse AI deployment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/ryanzhou/deepseek-v4-flash-mi300x",
@@ -34,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:00Z"
 }

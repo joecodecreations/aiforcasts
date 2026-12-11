@@ -1,15 +1,26 @@
 {
   "id": "s-5ccdc48dfe6e",
   "slug": "qualcomm-cloud-ai-100-ultra-150w-ai-accelerator-card-with-128gb-at",
-  "title": "Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s",
+  "title": "Qualcomm Cloud AI 100 Ultra packs 128GB in a 150W card",
   "date": "2026-11-04T19:55:14Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
-    "qualcomm"
+    "qualcomm",
+    "cloud ai 100 ultra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qualcomm is promoting the Cloud AI 100 Ultra, an AI accelerator card rated at 150W with 128GB of memory and 548GB/s bandwidth. The company says the card is built to speed generative AI and support cost-focused deployments.",
+  "key_points": [
+    "Cloud AI 100 Ultra is a 150W AI accelerator card",
+    "The card offers 128GB of memory at 548GB/s",
+    "Qualcomm positions it for generative AI workloads"
+  ],
+  "why_it_matters": "Hardware buyers get another accelerator option with clear power, memory, and bandwidth figures.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "150W accelerator with 128GB memory offers denser, cost-focused generative AI hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra",
@@ -32,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:35Z"
 }

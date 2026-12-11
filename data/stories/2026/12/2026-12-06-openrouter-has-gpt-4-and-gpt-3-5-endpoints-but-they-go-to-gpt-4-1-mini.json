@@ -1,18 +1,30 @@
 {
   "id": "s-875ef9741d19",
   "slug": "openrouter-has-gpt-4-and-gpt-3-5-endpoints-but-they-go-to-gpt-4-1-mini",
-  "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+  "title": "OpenRouter GPT-4 and GPT-3.5 labels route to GPT-4.1 mini and GPT-4o",
   "date": "2026-12-06T00:55:53Z",
   "category": "models",
   "tags": [
     "openrouter",
     "gpt-4",
     "gpt-3.5",
-    "gpt-4.1"
+    "gpt-4.1 mini",
+    "gpt-4o",
+    "astra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Bluesky post using Astra reports that OpenRouter still exposes routes named GPT-4 and GPT-3.5, yet those calls land on GPT-4.1 mini or GPT-4o. The author warns researchers who hope to redo studies that relied on the older models that those exact systems are no longer reachable that way, a broader issue when labs retire legacy endpoints.",
+  "key_points": [
+    "OpenRouter routes named GPT-4 and GPT-3.5 resolve to newer models",
+    "Astra checks found traffic hitting GPT-4.1 mini or GPT-4o",
+    "Papers that depended on GPT-4 or GPT-3.5 cannot replay them there"
+  ],
+  "why_it_matters": "Replication work that calls GPT-4 or GPT-3.5 through OpenRouter may silently measure newer models.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Legacy GPT-4 and GPT-3.5 route names silently resolve to newer models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
@@ -35,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

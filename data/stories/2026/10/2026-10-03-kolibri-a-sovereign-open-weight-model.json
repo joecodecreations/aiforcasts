@@ -1,15 +1,28 @@
 {
   "id": "s-a650c74fe354",
   "slug": "kolibri-a-sovereign-open-weight-model",
-  "title": "Kolibri: A Sovereign Open-Weight Model",
+  "title": "Kolibri: a sovereign open-weight model from Aleph Alpha",
   "date": "2026-10-03T09:36:04Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "open-weights"
+    "aleph alpha",
+    "kolibri",
+    "bienenelfe",
+    "apache 2.0"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Aleph Alpha documents Kolibri alongside Bienenelfe, described as a bilingual Mixture-of-Experts system with 78B total parameters and 3B active. Context stretches to 1M tokens, and weights ship under Apache 2.0. The pitch centers on sovereign and mission-critical settings.",
+  "key_points": [
+    "Bienenelfe uses a Mixture-of-Experts design with 78B total and 3B active",
+    "Context window reaches as high as 1M tokens",
+    "Weights are released under the Apache 2.0 license"
+  ],
+  "why_it_matters": "Teams that need open German-English models under permissive licenses gain a sovereign-oriented option for critical deployments.",
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "Sovereign open-weight MoE model ships under Apache 2.0 with long context for critical use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
@@ -32,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:30Z"
 }

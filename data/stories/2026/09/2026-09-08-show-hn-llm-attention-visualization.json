@@ -1,13 +1,22 @@
 {
   "id": "s-87bef0b3c651",
   "slug": "show-hn-llm-attention-visualization",
-  "title": "Show HN: LLM Attention Visualization",
+  "title": "LLM attention visualization tool posted on Show HN",
   "date": "2026-09-08T16:59:41Z",
-  "category": "companies",
+  "category": "open-source",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project on ishamf.dev offers a visualization of the attention mechanism in large language models. It was shared through a Show HN post titled LLM Attention Visualization.",
+  "key_points": [
+    "Tool visualizes attention mechanisms inside LLMs",
+    "Shared on Show HN from ishamf.dev"
+  ],
+  "why_it_matters": "Clearer attention views help developers inspect how language models weigh tokens.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Tool helps people inspect attention inside language models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ishamf.dev/p/llm-attention-visualizer/",
@@ -26,6 +35,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

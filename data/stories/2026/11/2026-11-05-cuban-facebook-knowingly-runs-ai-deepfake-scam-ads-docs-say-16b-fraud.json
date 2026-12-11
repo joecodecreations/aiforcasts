@@ -5,12 +5,22 @@
   "date": "2026-11-05T23:09:57Z",
   "category": "security",
   "tags": [
-    "meta",
-    "deepfakes"
+    "facebook",
+    "cuban"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cuban says his likeness has appeared in fraudulent AI-made ads for diabetes cures that do not exist. A Yahoo Finance report says he alleges Facebook knowingly runs AI deepfake scam ads, with documents citing $16 billion in fraud revenue.",
+  "key_points": [
+    "Cuban reports his face used in AI diabetes-cure scam ads",
+    "He alleges Facebook knowingly runs AI deepfake scam ads",
+    "Coverage cites documents putting fraud revenue at $16 billion"
+  ],
+  "why_it_matters": "AI deepfake scam ads expose users to fraud and raise pressure on platforms over ad enforcement.",
+  "outlook": {
+    "side": "bad",
+    "score": -80,
+    "why": "Allegations and documents tie Facebook to $16B in fraud revenue from knowingly running AI deepfake scam ads",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
@@ -33,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:27Z"
 }

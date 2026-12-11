@@ -1,15 +1,25 @@
 {
   "id": "s-a044912b52ff",
   "slug": "amazon-is-gutting-its-ai-division-after-sustained-failure",
-  "title": "Amazon Is Gutting Its AI Division After Sustained Failure",
+  "title": "Amazon cuts its AI labs and shifts resources to a robotics project",
   "date": "2026-10-27T16:25:30Z",
   "category": "companies",
   "tags": [
     "amazon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Futurism reports that Amazon is sharply cutting its AI labs after sustained failure and moving those resources into a new effort. The project is headed by a noted AI robotics specialist.",
+  "key_points": [
+    "Amazon is cutting its AI labs after sustained failure",
+    "Resources are being redirected into a new project",
+    "A noted AI robotics specialist is leading the effort"
+  ],
+  "why_it_matters": "Amazon's AI budgets and talent may consolidate around robotics rather than prior lab work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Cutting AI labs after sustained failure signals lab instability and potential job disruption",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://futurism.com/artificial-intelligence/amazon-ai-division-failure-nova",
@@ -32,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:16Z"
 }

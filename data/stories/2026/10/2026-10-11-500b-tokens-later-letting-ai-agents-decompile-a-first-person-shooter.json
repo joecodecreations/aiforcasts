@@ -4,10 +4,22 @@
   "title": "500B tokens later: Letting AI agents decompile a first-person shooter",
   "date": "2026-10-11T02:02:38Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "maurice's blog"
+  ],
+  "summary": "Over about 3 months and some 500B tokens, AI agents were used to decompile a popular first-person shooter, according to Maurice's Blog. The project aimed for a faithful, reliable rebuild with the original's full feature set.",
+  "key_points": [
+    "About 500B tokens powered agent-led decompilation of an FPS",
+    "The effort spanned roughly 3 months on Maurice's Blog",
+    "The target was a full, stable remake rather than a thin demo"
+  ],
+  "why_it_matters": "Agent-led decompilation shows how AI can reconstruct complex software at high token cost.",
+  "outlook": {
+    "side": "good",
+    "score": 24,
+    "why": "Agents reconstruct a full first-person shooter after large token spend",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://momo5502.com/posts/2026-10-09-game-decompilation/",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:53Z"
 }

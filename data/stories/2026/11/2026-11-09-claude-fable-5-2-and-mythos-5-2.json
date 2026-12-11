@@ -1,16 +1,26 @@
 {
   "id": "s-ffe8a09e969f",
   "slug": "claude-fable-5-2-and-mythos-5-2",
-  "title": "Claude Fable 5.2 and Mythos 5.2",
+  "title": "Anthropic introduces Claude Fable 5.2 and Mythos 5.2",
   "date": "2026-11-09T18:01:10Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "claude",
-    "claude-mythos-5.2"
+    "anthropic",
+    "claude fable 5.2",
+    "claude mythos 5.2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced new AI models designed for difficult technical work, introducing Claude Mythos 5.2 alongside Claude Fable 5.2. According to Anthropic, Fable 5.2 establishes a higher standard across coding, finance, and scientific disciplines.",
+  "key_points": [
+    "Anthropic released Claude Mythos 5.2 alongside Claude Fable 5.2 for demanding technical work",
+    "Anthropic says Fable 5.2 raises performance benchmarks in coding, finance, and the sciences"
+  ],
+  "why_it_matters": "Developers, financial analysts, and researchers gain new Anthropic models aimed at demanding technical tasks across those fields.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Anthropic launches Fable 5.2 and Mythos 5.2 for demanding coding, finance, and science work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -33,6 +43,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:20Z"
 }

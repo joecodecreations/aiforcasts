@@ -1,13 +1,25 @@
 {
   "id": "s-6130e30c0c4d",
   "slug": "i-am-curious-about-the-anti-ai-motivations",
-  "title": "I am curious about the anti-AI motivations",
+  "title": "Post on X explores motives behind anti-AI attitudes",
   "date": "2026-12-08T18:25:27Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "x"
+  ],
+  "summary": "According to a post on X, the writer wants to understand what drives people who oppose artificial intelligence. The post argues that those who feel economically threatened can fall into motivated reasoning, which makes calm discussion hard. The author still doubts that economic worry alone accounts for most of the anti-AI movement and suggests other motives are involved.",
+  "key_points": [
+    "An X post asks what motivates people who oppose AI",
+    "Economic threat can fuel motivated reasoning that blocks calm debate",
+    "The author says economic fear does not explain most anti-AI sentiment"
+  ],
+  "why_it_matters": "Motivated reasoning around job fears can block productive debate among the public and policymakers.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Post examines motives behind anti-AI attitudes beyond economic threat alone",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
@@ -30,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:22Z"
 }

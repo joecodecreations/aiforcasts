@@ -1,15 +1,25 @@
 {
   "id": "s-61514929f532",
   "slug": "character-ai-has-initiated-voluntary-chapter-11-bankruptcy",
-  "title": "Character.ai has initiated voluntary Chapter 11 bankruptcy",
+  "title": "Character.ai initiates voluntary Chapter 11 bankruptcy",
   "date": "2026-10-13T07:28:34Z",
-  "category": "policy",
+  "category": "companies",
   "tags": [
-    "character-ai"
+    "character.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Character.ai announced on its company blog that it has entered a voluntary Chapter 11 bankruptcy process to support a court-supervised sale of the business. The company said it spent the past year working to sustain and improve operations while facing major legal, regulatory, and operational pressures before making the decision following a comprehensive review.",
+  "key_points": [
+    "Character.ai entered voluntary Chapter 11 bankruptcy to carry out a court-supervised sale",
+    "The company cited major legal, regulatory, and operational pressures over the past year",
+    "The filing followed a comprehensive review of the business"
+  ],
+  "why_it_matters": "A court-supervised Chapter 11 sale will determine who controls Character.ai and its platform moving forward.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Character.ai entered Chapter 11 bankruptcy citing major legal, regulatory, and operational pressures",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.character.ai/an-update-on-character-ai/",
@@ -32,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:57Z"
 }

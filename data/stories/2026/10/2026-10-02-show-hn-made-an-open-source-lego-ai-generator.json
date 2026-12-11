@@ -5,11 +5,24 @@
   "date": "2026-10-02T20:00:15Z",
   "category": "open-source",
   "tags": [
-    "claude-opus-5.5"
+    "ldraw-nova",
+    "astra",
+    "opus-5.5",
+    "jev",
+    "lego"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "anteloc/ldraw-nova is open-source agent tooling for generating LEGO models. It was built with Astra and Opus 5.5 and is powered by Jev, according to GitHub.",
+  "key_points": [
+    "anteloc/ldraw-nova offers agent tooling for generative LEGO models",
+    "The stack uses Astra, Opus 5.5, and Jev"
+  ],
+  "why_it_matters": "Developers get an open codebase for LEGO generation agents they can fork and extend.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source agent tooling lets developers freely fork and extend generative LEGO modeling workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anteloc/ldraw-nova",
@@ -32,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:42:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:30Z"
 }

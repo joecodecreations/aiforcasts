@@ -5,14 +5,25 @@
   "date": "2026-08-07T17:56:20Z",
   "category": "models",
   "tags": [
-    "deepseek-v4",
     "deepseek",
-    "arc-prize",
-    "agi"
+    "deepseek v4 flash 0731",
+    "arc prize",
+    "arc-agi-1",
+    "arc-agi-2",
+    "arc-agi-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to ARC Prize, reasoning variants of DeepSeek V4 Flash 0731 were evaluated on ARC-AGI-1, as well as ARC-AGI-2 alongside ARC-AGI-3. The report tracks those reasoning variants across the benchmark series.",
+  "key_points": [
+    "ARC Prize tracked reasoning variants of DeepSeek V4 Flash 0731",
+    "Evaluations covered ARC-AGI-3, ARC-AGI-2, and ARC-AGI-1"
+  ],
+  "why_it_matters": "Tracking reasoning variants of DeepSeek V4 Flash 0731 on ARC-AGI benchmarks gives developers and researchers another data point for comparing model reasoning performance.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Evaluating reasoning variants of DeepSeek V4 Flash 0731 on ARC-AGI benchmarks adds transparency to model capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arcprize.org/results/deepseek-v4-flash-0731",
@@ -35,6 +46,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:46Z"
 }

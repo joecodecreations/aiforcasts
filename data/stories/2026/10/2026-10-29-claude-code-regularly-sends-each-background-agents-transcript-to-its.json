@@ -1,16 +1,27 @@
 {
   "id": "s-271134257c4a",
   "slug": "claude-code-regularly-sends-each-background-agents-transcript-to-its",
-  "title": "Claude Code regularly sends each background agent’s transcript to its model",
+  "title": "Claude Code sends each background agent’s transcript to its model",
   "date": "2026-10-29T03:33:42Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "flamerix ai",
+    "bun"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report says Claude Code repeatedly forwards every background agent’s transcript to its model. Flamerix AI’s MIT-licensed note adds that about 15-20% of tokens can go to a three-word status line, and describes a Bun preload that turns agent_summary off.",
+  "key_points": [
+    "Background agent transcripts are sent to the Claude Code model",
+    "About 15-20% of tokens may go to a three-word status line",
+    "Flamerix AI offers an MIT Bun preload to disable agent_summary"
+  ],
+  "why_it_matters": "Claude Code users can cut token spend and limit how much agent text reaches the model.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Repeatedly forwarding background agent transcripts wastes tokens and exposes extra text to models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
@@ -29,6 +40,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:53Z"
 }

@@ -1,19 +1,30 @@
 {
   "id": "s-8cfee209e93b",
   "slug": "show-hn-hob-open-source-on-device-alternative-to-claude-cowork-and",
-  "title": "Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT",
+  "title": "Hob is an open-source, on-device alternative to Claude Cowork and ChatGPT",
   "date": "2026-10-26T16:12:29Z",
   "category": "open-source",
   "tags": [
-    "claude",
+    "hob",
+    "claude cowork",
     "chatgpt",
-    "open-weights",
     "gemma",
     "gpt-oss"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hob is a free desktop tool for running AI without sending data to cloud services. According to its GitHub listing, the open-source app works with open-weight models including Gemma and gpt-oss, and supports Mac, Windows, and Linux. It positions itself as a local substitute for Claude Cowork and ChatGPT.",
+  "key_points": [
+    "Hob is free and open source for local AI use on personal computers",
+    "Supported open-weight models include Gemma and gpt-oss",
+    "Available for Mac, Windows, and Linux",
+    "Presented as a private alternative to Claude Cowork and ChatGPT"
+  ],
+  "why_it_matters": "Local open-weight apps give builders and users a private way to run AI without cloud assistants.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Free local open-weight app runs AI privately without cloud services",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/FrigadeHQ/hob",
@@ -36,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:39:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:39:22Z"
 }

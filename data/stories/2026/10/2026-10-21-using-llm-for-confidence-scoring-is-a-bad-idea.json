@@ -5,9 +5,18 @@
   "date": "2026-10-21T04:27:51Z",
   "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Some Random Thoughts.. argues against relying on large language models to produce confidence scores for AI agents. While LLM-based agents can handle tasks such as writing code, summarizing papers, planning trips, and filling out forms, they will also output probabilities or confidence numbers whenever prompted. The author notes that many agent designers adopt this approach even though there is no sound basis for trusting those self-reported scores.",
+  "key_points": [
+    "Many agent builders prompt large language models to output probabilities or confidence scores",
+    "The author argues that self-reported LLM confidence scores lack a reliable basis for trust"
+  ],
+  "why_it_matters": "Developers building AI agents risk making flawed automated decisions if they treat LLM-generated confidence numbers as reliable probabilities.",
+  "outlook": {
+    "side": "bad",
+    "score": -22,
+    "why": "LLM self-reported confidence scores lack sound basis for agent decisions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rumple.github.io/blog/2026/10/20/asking-llm-for-confidence.html",
@@ -26,6 +35,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:28Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-e051d8454776",
   "slug": "ai-has-no-wisdom-and-neither-will-you",
-  "title": "AI Has No Wisdom and Neither Will You",
+  "title": "Developer warns against abandoning manual code reading and writing",
   "date": "2026-09-22T12:11:09Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "alexandru nedelcu"
+  ],
+  "summary": "In an essay titled AI Has No Wisdom and Neither Will You, Alexandru Nedelcu acknowledges that the software industry is changing but warns against stopping manual coding. He argues that individuals and organizations put themselves at risk when they no longer read and write code themselves.",
+  "key_points": [
+    "Alexandru Nedelcu argues that people and companies face risks if they stop reading and writing code",
+    "The essay acknowledges industry transformation while cautioning against full reliance on AI"
+  ],
+  "why_it_matters": "Software teams adopting coding tools face a trade-off between speed and maintaining core engineering skills.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Overreliance on AI coding tools could erode human engineering judgment and skills.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://alexn.org/blog/2026/09/22/ai-has-no-wisdom-and-neither-will-you/",
@@ -26,6 +37,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:46:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:35Z"
 }

@@ -5,12 +5,23 @@
   "date": "2026-08-03T13:34:43Z",
   "category": "open-source",
   "tags": [
-    "minimax",
-    "open-weights"
+    "minimax h3",
+    "comfyui",
+    "3060"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ComfyUI has added day-0 support for MiniMax H3, an open-weights omni-modal video model that produces 2K frames with real stereo sound. blog.comfy.org reports the release is tuned for the tool and will run on a 3060 GPU in a local setup.",
+  "key_points": [
+    "MiniMax H3 arrives with day-0 ComfyUI support",
+    "Open weights cover video plus native stereo audio at 2K",
+    "Local inference works on a 3060 according to blog.comfy.org"
+  ],
+  "why_it_matters": "Creators can generate 2K video with stereo audio locally on mid-range GPUs through ComfyUI.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open weights and local 3060 runs widen access to video generation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.comfy.org/p/minimax-h3-day-0-support-in-comfyui",
@@ -33,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:44Z"
 }

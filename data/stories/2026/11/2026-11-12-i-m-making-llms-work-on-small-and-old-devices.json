@@ -1,15 +1,27 @@
 {
   "id": "s-0667a519c650",
   "slug": "i-m-making-llms-work-on-small-and-old-devices",
-  "title": "I'm making LLMs work on small and old devices",
+  "title": "Smolmaxxing modifies llama.cpp to run LLMs on small and older devices",
   "date": "2026-11-12T15:23:10Z",
   "category": "open-source",
   "tags": [
-    "llama-cpp"
+    "llama.cpp",
+    "smolmaxxing",
+    "hyperionaidev",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called smolmaxxing by hyperionaidev modifies llama.cpp to run various large language models on small and older hardware. According to the repository, the custom build focuses on fitting different models onto the smallest possible devices.",
+  "key_points": [
+    "The hyperionaidev/smolmaxxing repository offers a customized version of llama.cpp",
+    "It targets running multiple large language models on constrained and older devices"
+  ],
+  "why_it_matters": "Optimizing local inference engines expands the range of aging or low-resource hardware capable of running language models.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Open-source llama.cpp modification expands local LLM access to older and constrained hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/hyperionaidev/smolmaxxing/",
@@ -32,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:01Z"
 }

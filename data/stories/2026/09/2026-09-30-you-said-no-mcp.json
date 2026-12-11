@@ -1,15 +1,28 @@
 {
   "id": "s-f9d283d850cc",
   "slug": "you-said-no-mcp",
-  "title": "You said no MCP",
+  "title": "Pi adds MCP support and introduces Codemode",
   "date": "2026-09-30T09:55:23Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "pi",
+    "mcp",
+    "codemode",
+    "earendil"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on Earendil, Pi has added support for MCP after previously holding off on it. The Earendil write-up outlines why the team reconsidered its stance, what evolved in both MCP and Pi, and what Codemode is.",
+  "key_points": [
+    "Pi now includes support for MCP",
+    "Earendil explains the changes in MCP and Pi that led to the decision",
+    "The announcement also covers a feature called Codemode"
+  ],
+  "why_it_matters": "Users of Pi can now connect it with tools and workflows built around MCP.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine product update adding MCP protocol interoperability and new coding features for users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://earendil.com/posts/you-said-no-mcp/",
@@ -32,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:45Z"
 }

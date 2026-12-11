@@ -5,9 +5,17 @@
   "date": "2026-09-07T10:38:32Z",
   "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Economist, early signs point to AI technology having a positive effect on employment so far.",
+  "key_points": [
+    "The Economist finds early AI employment effects look positive"
+  ],
+  "why_it_matters": "Early labor-market signals shape how workers, firms and policymakers plan for AI.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Early employment effects are reported as positive for workers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.economist.com/finance-and-economics/2026/09/04/the-jobs-apocalypse-is-postponed-an-ai-jobs-boom-is-here",
@@ -26,6 +34,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:24Z"
 }

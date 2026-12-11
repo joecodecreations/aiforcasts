@@ -5,12 +5,24 @@
   "date": "2026-09-23T12:15:33Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude-code",
+    "agents.md",
+    "claude.md",
+    "telemetry"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on blog.szypowi.cz reports that Claude Code version 2.1.277 can load AGENTS.md, but only when a remote feature flag allows it. If telemetry or other nonessential traffic is off, the tool silently ignores a local AGENTS.md. The author documented the behavior, shared a one-line CLAUDE.md substitute, and marked the problem fixed.",
+  "key_points": [
+    "Claude Code 2.1.277 loads AGENTS.md only behind a remote feature flag",
+    "With telemetry disabled, local AGENTS.md is skipped without any warning",
+    "Author used a one-line CLAUDE.md workaround and marked the issue fixed"
+  ],
+  "why_it_matters": "Developers who disable telemetry may lose AGENTS.md guidance with no alert.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Useful config gated on telemetry weakens local developer control",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on/",
@@ -29,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:46:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:46:36Z"
 }

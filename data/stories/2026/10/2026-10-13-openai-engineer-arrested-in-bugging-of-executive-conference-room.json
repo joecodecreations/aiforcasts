@@ -3,13 +3,23 @@
   "slug": "openai-engineer-arrested-in-bugging-of-executive-conference-room",
   "title": "OpenAI engineer arrested in bugging of executive conference room",
   "date": "2026-10-13T20:23:55Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "openai"
+    "openai",
+    "saudi arabia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The San Francisco Standard, an OpenAI engineer was arrested over alleged eavesdropping in a company executive meeting space. Prosecutors allege the worker, who is from Saudi Arabia, placed one listening device and left a second unused inside a bag.",
+  "key_points": [
+    "OpenAI engineer arrested over alleged bugging of an executive conference room",
+    "Prosecutors say a Saudi Arabia employee placed one recorder and left another in a bag"
+  ],
+  "why_it_matters": "The arrest raises workplace security questions for AI labs that host sensitive executive discussions.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "OpenAI engineer arrested for allegedly planting a listening device in an executive conference room",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sfstandard.com/2026/10/13/openai-engineer-arrested-alleged-bugging-executive-conference-room/",
@@ -32,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:56Z"
 }

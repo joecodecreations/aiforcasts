@@ -1,15 +1,25 @@
 {
   "id": "s-5f1afeeb96c0",
   "slug": "why-is-google-cutting-off-search-from-ai-free-schools-here-are-some",
-  "title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
+  "title": "Google cuts off Search from AI-free schools",
   "date": "2026-11-13T15:29:10Z",
   "category": "society",
   "tags": [
-    "google"
+    "google",
+    "google search"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google is cutting off access to Search for schools that operate without AI, according to NPR. The report examines possible reasons behind the company's decision.",
+  "key_points": [
+    "Google is removing Search access from AI-free schools, NPR reports",
+    "NPR outlines several theories for why Google made the change"
+  ],
+  "why_it_matters": "Schools choosing to avoid AI tools may face new limits on accessing standard web search products from Google.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Cutting Search access from AI-free schools penalizes institutions opting out of AI tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://text.npr.org/nx-s1-6029408",
@@ -28,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:35:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:35:33Z"
 }

@@ -1,17 +1,29 @@
 {
   "id": "s-123fd05b4f2a",
   "slug": "the-chatgpt-codex-app-bundles-a-full-copy-of-libreoffice",
-  "title": "The ChatGPT/Codex app bundles a full copy of LibreOffice",
+  "title": "ChatGPT desktop app bundles a full copy of LibreOffice",
   "date": "2026-09-01T20:07:57Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
     "codex",
-    "openai"
+    "libreoffice",
+    "simon willison",
+    "omnidisksweeper"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Developer Simon Willison reported that OpenAI's ChatGPT desktop app, previously branded as the Codex app, bundles a complete copy of LibreOffice. According to Willison, inspecting his local cache folder with OmniDiskSweeper revealed 1.7GB of files stored by the application.",
+  "key_points": [
+    "Simon Willison found a full copy of LibreOffice bundled inside OpenAI's ChatGPT desktop app",
+    "The application, formerly called the Codex desktop app, stored 1.7GB in the local cache folder"
+  ],
+  "why_it_matters": "Bundling large third-party suites increases local disk usage and shows how desktop AI apps handle document processing under the hood.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Bundling open-source office software expands local document capabilities, though it adds storage overhead.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Sep/1/codex-libreoffice/",
@@ -30,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:51:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:51:03Z"
 }

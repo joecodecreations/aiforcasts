@@ -1,13 +1,23 @@
 {
   "id": "s-560758e45414",
   "slug": "vibecoding-isn-t-as-fun-as-writing-code-by-hand",
-  "title": "Vibecoding isn't as fun as writing code by hand",
+  "title": "Essay argues vibecoding is less enjoyable than manual programming",
   "date": "2026-10-06T14:45:02Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "the autodidacts"
+  ],
+  "summary": "An essay published by The Autodidacts argues that vibecoding with AI tools is less enjoyable than writing software by hand.",
+  "key_points": [
+    "The Autodidacts published a piece favoring manual coding over AI-assisted vibecoding"
+  ],
+  "why_it_matters": "Developer sentiment toward AI coding workflows affects how software teams adopt automated generation tools versus manual engineering.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Essay says AI vibecoding is less enjoyable than hand-written software for developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.autodidacts.io/vibecoding-isnt-as-fun-as-writing-code-by-hand/",
@@ -30,6 +40,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:08Z"
 }

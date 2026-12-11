@@ -5,13 +5,27 @@
   "date": "2026-08-05T21:11:57Z",
   "category": "products",
   "tags": [
-    "claude-opus-5",
-    "arc-prize",
-    "agi"
+    "prime agent",
+    "rlm",
+    "continual harness",
+    "opus 5",
+    "arc-agi-3",
+    "primeintellect"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to primeintellect.ai, Prime Agent is an open-source coding tool that keeps improving itself. The project centers on two named pieces: an RLM, meaning Recursive Language Model, and Continual Harness. Running with Opus 5, it posted 95.5% on ARC-AGI-3 and topped the human expert baseline cited for that benchmark.",
+  "key_points": [
+    "Prime Agent is open-source and designed to improve its own coding work",
+    "Core building blocks are RLM and Continual Harness",
+    "With Opus 5 it reached 95.5% on ARC-AGI-3",
+    "That score beat the reported human expert baseline"
+  ],
+  "why_it_matters": "Open coding agents that clear hard benchmarks give builders a stronger, inspectable tool for autonomous development.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source coding agent beats human baseline on ARC-AGI-3",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.primeintellect.ai/blog/prime-agent",
@@ -34,6 +48,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:09Z"
 }

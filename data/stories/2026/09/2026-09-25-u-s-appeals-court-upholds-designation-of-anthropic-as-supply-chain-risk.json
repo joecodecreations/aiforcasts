@@ -5,11 +5,21 @@
   "date": "2026-09-25T15:29:25Z",
   "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "department of defense"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A federal appeals court has upheld the Department of Defense's decision to designate Anthropic as a supply chain risk, according to CNBC. The court ruled 2-1 to leave the blacklisting of the AI company in place.",
+  "key_points": [
+    "A federal appeals court issued a 2-1 ruling upholding the Department of Defense's blacklisting of Anthropic",
+    "The decision maintains Anthropic's official designation as a supply chain risk"
+  ],
+  "why_it_matters": "The ruling keeps defense-related restrictions on Anthropic intact, affecting how government agencies and contractors can work with the company.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "A federal appeals court upheld the Defense Department's supply chain risk blacklisting of Anthropic, maintaining government restrictions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html",
@@ -32,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:43:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:37Z"
 }

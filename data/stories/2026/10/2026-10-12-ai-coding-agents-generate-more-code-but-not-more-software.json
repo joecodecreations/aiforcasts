@@ -4,10 +4,21 @@
   "title": "AI coding agents generate more code, but not more software",
   "date": "2026-10-12T17:14:01Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ars technica"
+  ],
+  "summary": "AI coding agents increase the volume of code written without producing more finished software, according to a report from Ars Technica. A study cited in the report found that efficiency gains in code generation are absorbed by a human review bottleneck.",
+  "key_points": [
+    "AI coding tools produce higher code volume without increasing overall software output",
+    "Human code review creates a bottleneck that offsets faster code generation"
+  ],
+  "why_it_matters": "Engineering teams adopting coding agents may need to address review workflows before seeing faster software delivery.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Study finds AI coding agents increase code volume without raising software output due to review bottlenecks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/",
@@ -30,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:25Z"
 }

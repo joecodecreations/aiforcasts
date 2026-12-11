@@ -1,15 +1,27 @@
 {
   "id": "s-f5f908b6ffe4",
   "slug": "deepmind-s-weathernext-model-achieves-breakthrough-forecasting-cyclones",
-  "title": "DeepMind's WeatherNext model achieves breakthrough forecasting cyclones",
+  "title": "DeepMind open-sources WeatherNext for cyclone forecasting",
   "date": "2026-08-08T09:18:50Z",
-  "category": "models",
+  "category": "science",
   "tags": [
+    "google deepmind",
+    "weathernext",
     "deepmind"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind says WeatherNext can produce accurate cyclone forecasts that add an extra day of warning. The company is open sourcing the model.",
+  "key_points": [
+    "WeatherNext aims to add an extra day of cyclone warning time",
+    "Google DeepMind is open sourcing the model",
+    "Focus is accurate cyclone forecasting"
+  ],
+  "why_it_matters": "An extra day of cyclone warning and an open model can help communities and agencies prepare sooner.",
+  "outlook": {
+    "side": "good",
+    "score": 70,
+    "why": "Open cyclone forecasts with more warning time aid disaster readiness.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
@@ -32,6 +44,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:52:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:52:04Z"
 }

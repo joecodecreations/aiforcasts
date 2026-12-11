@@ -5,12 +5,24 @@
   "date": "2026-09-10T13:39:11Z",
   "category": "research",
   "tags": [
-    "claude",
-    "claude-code"
+    "lru",
+    "kv-cache",
+    "claude code",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project from gauravapiscean rechecked agentic KV-cache policy claims on real traffic. The study covered 68k requests from 393 Claude Code sessions. The author finds LRU remains harder to outperform than recent papers imply.",
+  "key_points": [
+    "Reproduction used 68k requests from 393 Claude Code sessions",
+    "Work tests agentic KV-cache policy claims on real traces",
+    "LRU proves harder to beat than the papers imply"
+  ],
+  "why_it_matters": "Cache eviction choices affect cost and latency for teams running agentic AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Independent reproduction clarifies what cache policies actually work in practice.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/gauravapiscean/agentic-kv-cache",
@@ -33,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:50Z"
 }

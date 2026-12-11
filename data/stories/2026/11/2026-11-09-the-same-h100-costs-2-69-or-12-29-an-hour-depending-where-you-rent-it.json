@@ -1,15 +1,25 @@
 {
   "id": "s-c35a9b451747",
   "slug": "the-same-h100-costs-2-69-or-12-29-an-hour-depending-where-you-rent-it",
-  "title": "The same H100 costs $2.69 or $12.29 an hour depending where you rent it",
+  "title": "H100 GPU rental prices range from $2.69 to $12.29 per hour",
   "date": "2026-11-09T15:39:01Z",
   "category": "hardware",
   "tags": [
-    "h100"
+    "h100",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hourly rental rates for an H100 GPU vary widely by provider, ranging from $2.69 to $12.29 for the same hardware, according to a project shared on GitHub.",
+  "key_points": [
+    "Identical H100 hardware can be rented for $2.69 or $12.29 per hour",
+    "Pricing depends on which cloud or compute provider is chosen"
+  ],
+  "why_it_matters": "Wide price gaps for identical GPUs mean teams training or running AI models can cut compute costs by comparing providers.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Wide H100 rental price gaps let teams cut compute cost by comparing providers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/datareceipts/data-receipts/tree/main/109-gpu-pricing",
@@ -32,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:20Z"
 }

@@ -8,9 +8,17 @@
     "microsoft",
     "oracle"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft is winding down an agreement with Oracle to rent AI cloud computing capacity, according to a report from Reuters.",
+  "key_points": [
+    "Microsoft is scaling back its deal to rent AI cloud capacity from Oracle, Reuters reports"
+  ],
+  "why_it_matters": "Ending the rental arrangement signals a shift in how Microsoft sources cloud compute for its AI workloads.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Microsoft is scaling back its Oracle AI cloud capacity rental deal, signaling a shift in compute sourcing",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/",
@@ -29,6 +37,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:32Z"
 }

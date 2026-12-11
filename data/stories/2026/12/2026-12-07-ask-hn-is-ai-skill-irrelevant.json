@@ -1,13 +1,25 @@
 {
   "id": "s-d4327896f5ce",
   "slug": "ask-hn-is-ai-skill-irrelevant",
-  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "title": "Hacker News discussion debates whether AI skill is irrelevant",
   "date": "2026-12-07T15:39:06Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "A post on Hacker News questions whether skill in using AI tools actually exists or matters for output quality. Following workplace sessions where colleagues shared their AI workflows, the author argued that results depend almost entirely on the model's capability and the user's own domain expertise. The post notes one exception, adding that users can still be completely incompetent when operating AI tools.",
+  "key_points": [
+    "The Hacker News thread was prompted by workplace sessions on AI workflows",
+    "The author argues that domain expertise and model capability mostly determine output quality",
+    "The post adds that users can still be completely incompetent with AI tools"
+  ],
+  "why_it_matters": "If output quality hinges on domain knowledge and model strength rather than prompting skill, organizations may rethink how they train workers to use AI.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Workplace discussion suggests domain expertise and model capability matter more than prompting tricks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=50796504",
@@ -26,6 +38,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:55Z"
 }

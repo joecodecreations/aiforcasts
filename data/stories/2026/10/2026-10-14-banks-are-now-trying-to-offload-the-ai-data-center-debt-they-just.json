@@ -1,16 +1,26 @@
 {
   "id": "s-f6cba501345f",
   "slug": "banks-are-now-trying-to-offload-the-ai-data-center-debt-they-just",
-  "title": "Banks are now trying to offload the AI data center debt they just underwrote",
+  "title": "Banks seek to offload recently underwritten AI data center debt",
   "date": "2026-10-14T18:32:52Z",
-  "category": "hardware",
+  "category": "funding",
   "tags": [
-    "data-centers",
+    "jpmorgan",
+    "mufg",
     "oracle"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "JPMorgan, MUFG and other banks are trying to sell AI data center debt linked to Oracle shortly after underwriting it, according to Startup Fortune. The effort comes as credit default swaps rise sharply and demand in bond order books weakens.",
+  "key_points": [
+    "JPMorgan and MUFG are among lenders shopping Oracle-linked AI data center debt",
+    "Credit default swaps have climbed while bond order books have thinned"
+  ],
+  "why_it_matters": "Weaker investor appetite for AI infrastructure debt could raise borrowing costs for companies financing new data centers.",
+  "outlook": {
+    "side": "bad",
+    "score": -34,
+    "why": "Banks dump fresh AI data-center debt as CDS rise and bond demand weakens",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://startupfortune.com/banks-are-now-trying-to-offload-the-ai-data-center-debt-they-just-underwrote/",
@@ -33,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:41:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:06Z"
 }

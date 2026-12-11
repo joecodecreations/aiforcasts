@@ -1,16 +1,28 @@
 {
   "id": "s-150a39b9eb9a",
   "slug": "tell-hn-gemini-trains-on-chat-history-even-for-subscribers-personal",
-  "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)",
+  "title": "Gemini can train on personal subscribers’ chat history",
   "date": "2026-11-04T10:10:27Z",
-  "category": "models",
+  "category": "security",
   "tags": [
+    "google",
     "gemini",
-    "google"
+    "google ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a Hacker News post, saved Gemini chats on personal Google AI subscriptions can be used for model training. Users can only avoid that by turning off chat history or using temporary sessions. Human reviewers may see transcripts, and Google warns against entering confidential information even though it says reviewed chats are disconnected from accounts.",
+  "key_points": [
+    "Personal Gemini chat history can feed training for Google AI subscribers",
+    "Avoiding training means disabling history or using temporary chats",
+    "Human reviewers may read transcripts according to the post",
+    "Google warns users not to enter confidential information"
+  ],
+  "why_it_matters": "Subscribers who keep Gemini history may have private prompts used for training and possibly reviewed by people.",
+  "outlook": {
+    "side": "bad",
+    "score": -42,
+    "why": "Personal Gemini chat history can train models and may be reviewed by humans",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=50363461",
@@ -29,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:22Z"
 }

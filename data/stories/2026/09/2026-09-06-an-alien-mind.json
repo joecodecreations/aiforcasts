@@ -1,13 +1,25 @@
 {
   "id": "s-a8e8f9dc895a",
   "slug": "an-alien-mind",
-  "title": "An Alien Mind",
+  "title": "An alien mind",
   "date": "2026-09-06T16:27:05Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openai",
+    "jakub pachocki"
+  ],
+  "summary": "Jakub Pachocki of OpenAI writes about models that keep gaining capability and the hard problem of alignment. He urges stronger safeguards and coordination among countries.",
+  "key_points": [
+    "Jakub Pachocki discusses alignment as AI grows more capable",
+    "Calls for stronger safeguards and international coordination"
+  ],
+  "why_it_matters": "OpenAI leadership framing of alignment and coordination influences how labs and governments set safety priorities.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Calls for stronger safeguards and cross-border coordination on AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/an-alien-mind/",
@@ -30,6 +42,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:49:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:49:24Z"
 }

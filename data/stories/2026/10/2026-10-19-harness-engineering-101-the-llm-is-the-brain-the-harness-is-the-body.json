@@ -1,13 +1,27 @@
 {
   "id": "s-4f0198409c0e",
   "slug": "harness-engineering-101-the-llm-is-the-brain-the-harness-is-the-body",
-  "title": "Harness Engineering 101: The LLM is the brain, the harness is the body",
+  "title": "Harness Engineering 101 guide covers building AI agents from first principles",
   "date": "2026-10-19T12:07:41Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "github",
+    "isurumaduranga",
+    "harness-engineering-101"
+  ],
+  "summary": "A GitHub repository from IsuruMaduranga titled Harness Engineering 101 introduces how to build AI agents from first principles. The project frames the language model as the brain and the surrounding harness as the body.",
+  "key_points": [
+    "IsuruMaduranga published Harness Engineering 101 on GitHub",
+    "The project teaches building AI agents from first principles",
+    "It compares the language model to a brain and the harness to a body"
+  ],
+  "why_it_matters": "Open guides on agent harnesses help developers design the surrounding software that turns a language model into a working agent.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source educational guide helps developers build AI agents from first principles",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/IsuruMaduranga/harness-engineering-101",
@@ -30,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:40:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:17Z"
 }

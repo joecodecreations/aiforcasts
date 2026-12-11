@@ -1,13 +1,27 @@
 {
   "id": "s-38b05854d8bb",
   "slug": "us-military-had-close-call-after-using-ai-for-hallucinated-intelligence",
-  "title": "US Military had close call after using AI for hallucinated intelligence report",
+  "title": "US military had a close call after using AI for a hallucinated intelligence report",
   "date": "2026-09-18T17:28:01Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "us military",
+    "cnn",
+    "iran"
+  ],
+  "summary": "CNN reports that the US military had a close call after using AI for an intelligence report that included hallucinations. The episode is presented as showing the danger of putting this poorly understood technology into use during the Iran war.",
+  "key_points": [
+    "CNN says the US military faced a close call from AI intel",
+    "The AI report included hallucinated content",
+    "The case is tied to risks during the Iran war"
+  ],
+  "why_it_matters": "Defense and intel teams face concrete danger when AI fabricates material used in wartime decisions.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "Hallucinated wartime intelligence nearly caused serious military harm.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship",
@@ -30,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:15Z"
 }

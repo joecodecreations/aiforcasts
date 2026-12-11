@@ -18,6 +18,12 @@
     "Requesty measured the gap over one month of coding-agent usage"
   ],
   "why_it_matters": "Shorter prompt-cache windows raise idle costs for teams running coding agents on Claude versus GPT.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Short Claude prompt-cache window tied 15.2% of agent spend to idle pauses",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",

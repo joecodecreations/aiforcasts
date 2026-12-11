@@ -5,11 +5,23 @@
   "date": "2026-09-16T16:26:25Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude cowork"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude Cowork and chat are merging into a single Claude experience on Pro, Max, and Ultra plans. Users can hand off a task for Claude to complete while retaining final approval.",
+  "key_points": [
+    "Anthropic is combining Claude Cowork and chat into one product",
+    "The change is rolling out on Pro, Max, and Ultra plans",
+    "Users keep final approval after Claude finishes handed-off work"
+  ],
+  "why_it_matters": "Pro, Max, and Ultra subscribers get one Claude surface for chat and task handoff.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Unified Claude product lets users hand off work while keeping control",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/cowork-is-now-claude",
@@ -32,6 +44,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:45Z"
 }

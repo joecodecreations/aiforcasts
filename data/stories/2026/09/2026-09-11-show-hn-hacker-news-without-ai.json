@@ -3,11 +3,25 @@
   "slug": "show-hn-hacker-news-without-ai",
   "title": "Show HN: Hacker News, without AI",
   "date": "2026-09-11T15:01:19Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "hacker news",
+    "hcker.news",
+    "unslop.news"
+  ],
+  "summary": "hcker.news and unslop.news highlight a Show HN Hacker News reader built to cut AI clutter. It is pitched as a quieter way to track stories and stay with discussions.",
+  "key_points": [
+    "A Show HN project offers a Hacker News reader without AI focus",
+    "hcker.news and unslop.news covered the reader",
+    "It aims to cut clutter while tracking stories and discussions"
+  ],
+  "why_it_matters": "People who want less AI clutter on Hacker News have a dedicated reader option.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A reader helps people filter AI noise from tech discussions",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hcker.news/?ai=exclude",
@@ -36,6 +50,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:48:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:43Z"
 }

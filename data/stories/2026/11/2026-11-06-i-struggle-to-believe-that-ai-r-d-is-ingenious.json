@@ -1,13 +1,23 @@
 {
   "id": "s-cc84fd5cfc3e",
   "slug": "i-struggle-to-believe-that-ai-r-d-is-ingenious",
-  "title": "I struggle to believe that AI R&D is ingenious",
+  "title": "LessWrong essay questions whether AI R&D is ingenious",
   "date": "2026-11-06T05:19:04Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "lesswrong"
+  ],
+  "summary": "A LessWrong essay argues that AI research and development is less ingenious than often assumed.",
+  "key_points": [
+    "LessWrong post challenges claims that AI R&D is ingenious"
+  ],
+  "why_it_matters": "Doubt about AI R&D ingenuity shapes how builders and safety researchers judge progress and risk.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "A safety-focused essay critically examines AI R&D claims to better calibrate progress and risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lesswrong.com/posts/DALNiKBjMGMF8grme/arjun-panickssery-s-shortform?commentId=fJtaHHHfx45tD7BSL",
@@ -26,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:27Z"
 }

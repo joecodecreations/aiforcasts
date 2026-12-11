@@ -1,13 +1,24 @@
 {
   "id": "s-c3530cb12d13",
   "slug": "greg-kroah-hartman-security-in-the-llm-age",
-  "title": "Greg Kroah-Hartman – Security in the LLM Age",
+  "title": "Greg Kroah-Hartman discusses security in the LLM age",
   "date": "2026-10-02T02:51:27Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "greg kroah-hartman",
+    "youtube"
+  ],
+  "summary": "A video posted on YouTube features Greg Kroah-Hartman discussing security in the LLM age. The presentation, listed under the name Greg KH, focuses on security issues linked to large language models.",
+  "key_points": [
+    "Greg Kroah-Hartman appeared in a YouTube video addressing security in the LLM age"
+  ],
+  "why_it_matters": "Security guidance from veteran software maintainers helps engineering teams evaluate risks as large language models enter development workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Security guidance from a veteran software maintainer helps engineering teams evaluate and mitigate LLM workflow risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
@@ -30,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:33Z"
 }

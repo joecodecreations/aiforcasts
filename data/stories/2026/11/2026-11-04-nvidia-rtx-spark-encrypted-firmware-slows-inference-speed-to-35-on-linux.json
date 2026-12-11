@@ -1,15 +1,28 @@
 {
   "id": "s-771d04f9d142",
   "slug": "nvidia-rtx-spark-encrypted-firmware-slows-inference-speed-to-35-on-linux",
-  "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+  "title": "Nvidia RTX Spark encrypted firmware cuts Linux inference to 35%",
   "date": "2026-11-04T08:46:29Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "rtx spark",
+    "linux",
+    "wsl"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "MindStudio tested running Linux alongside Windows on an Nvidia RTX Spark laptop and found encrypted firmware cutting inference speed to 35%. Testers also hit a GPU clock throttling bug and still prefer WSL for performance.",
+  "key_points": [
+    "Encrypted firmware cuts Nvidia RTX Spark Linux inference to 35%",
+    "Testing also found a GPU clock throttling bug",
+    "MindStudio still favors WSL over native Linux for this machine"
+  ],
+  "why_it_matters": "Developers running local inference on the RTX Spark may see sharply lower Linux performance than on WSL.",
+  "outlook": {
+    "side": "bad",
+    "score": -18,
+    "why": "Encrypted firmware cuts Linux local inference to 35% versus stronger WSL performance",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
@@ -32,6 +45,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:38:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:38:22Z"
 }

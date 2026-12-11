@@ -3,11 +3,23 @@
   "slug": "using-ai-for-just-10-minutes-erodes-your-ability-to-persist-at-hard",
   "title": "Using AI for just 10 minutes erodes your ability to persist at hard things",
   "date": "2026-10-11T10:47:21Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "uc berkeley"
+  ],
+  "summary": "A UC Berkeley researcher links as little as 10 minutes of AI use to weaker persistence on difficult tasks, according to vcresearch.berkeley.edu. The work examines how people interact with artificial intelligence in daily life.",
+  "key_points": [
+    "UC Berkeley research ties brief AI use to weaker task persistence",
+    "The claim focuses on about 10 minutes of interaction",
+    "The work concerns everyday habits with artificial intelligence"
+  ],
+  "why_it_matters": "If short AI sessions blunt persistence, schools and workplaces may rethink assistant use.",
+  "outlook": {
+    "side": "bad",
+    "score": -48,
+    "why": "Berkeley research links brief AI use to weaker persistence on hard tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://vcresearch.berkeley.edu/news/using-ai-just-10-minutes-erodes-your-ability-persist-hard-things",
@@ -26,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:41:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:41:53Z"
 }

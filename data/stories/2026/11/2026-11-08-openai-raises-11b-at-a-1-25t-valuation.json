@@ -7,9 +7,19 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI secured $11 billion in new capital at a $1.25 trillion valuation, according to 24/7 Wall St. Funding arrived under terms that fell short of what the company preferred, and two large partners now absorb the resulting strain. One faces an accounting impact, while the other becomes more reliant on that capital stream.",
+  "key_points": [
+    "OpenAI closed an $11 billion raise at a $1.25 trillion valuation",
+    "Terms were less favorable than the company had sought",
+    "Two major partners share the financial aftereffects differently"
+  ],
+  "why_it_matters": "Partners must weigh OpenAI's $1.25 trillion valuation against tighter deal terms and shared exposure.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Massive $1.25T valuation raise on tighter terms creates financial and accounting strain for major partners",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
@@ -32,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:26Z"
 }

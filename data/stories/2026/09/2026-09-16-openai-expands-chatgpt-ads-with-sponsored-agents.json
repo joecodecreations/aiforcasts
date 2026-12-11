@@ -6,11 +6,24 @@
   "category": "products",
   "tags": [
     "openai",
-    "chatgpt"
+    "chatgpt",
+    "sponsored agents",
+    "hubspot",
+    "shopify"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is expanding advertising in ChatGPT with Sponsored Agents and new tools for marketers. According to the company, the effort also includes integrations with HubSpot and Shopify.",
+  "key_points": [
+    "OpenAI is adding Sponsored Agents to ChatGPT ads",
+    "Marketers get new AI-powered advertising tools",
+    "The push includes HubSpot and Shopify integrations"
+  ],
+  "why_it_matters": "ChatGPT users and brands will see agent-style ads tied to HubSpot and Shopify.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Sponsored Agents push more commercial messaging into ChatGPT",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/reimagining-advertising-with-ai/",
@@ -33,6 +46,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:45Z"
 }

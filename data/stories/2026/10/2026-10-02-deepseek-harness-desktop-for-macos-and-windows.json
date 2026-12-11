@@ -3,13 +3,26 @@
   "slug": "deepseek-harness-desktop-for-macos-and-windows",
   "title": "DeepSeek Harness Desktop for macOS and Windows",
   "date": "2026-10-02T03:11:20Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "deepseek"
+    "deepseek",
+    "deepseek harness",
+    "macos",
+    "windows"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek released DeepSeek Harness Desktop for macOS and Windows, according to DeepSeek. The desktop app handles coding, spreadsheet analysis, document handling, and task scheduling, and supports composable plugins to add new features.",
+  "key_points": [
+    "DeepSeek Harness Desktop runs on macOS and Windows",
+    "The software supports coding, task scheduling, spreadsheet analysis, and document work",
+    "Composable plugins let users expand the application with additional functionality"
+  ],
+  "why_it_matters": "Bringing DeepSeek Harness to Windows and macOS desktops gives users a single plugin-extensible tool for coding, spreadsheets, documents, and scheduled tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine desktop product release offering plugin-extensible productivity tools for coding, spreadsheets, and documents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.deepseek.com/en/harness/",
@@ -32,6 +45,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:42:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:42:33Z"
 }

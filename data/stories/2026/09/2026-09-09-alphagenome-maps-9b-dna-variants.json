@@ -1,13 +1,26 @@
 {
   "id": "s-a44874919817",
   "slug": "alphagenome-maps-9b-dna-variants",
-  "title": "AlphaGenome maps 9B DNA variants",
+  "title": "AlphaGenome maps 9 billion DNA variants",
   "date": "2026-09-09T11:30:51Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "alphagenome",
+    "alphagenome atlas",
+    "ieee spectrum"
+  ],
+  "summary": "AlphaGenome has mapped 9 billion DNA variants, according to IEEE Spectrum. Its AlphaGenome Atlas predicts how single-letter genetic changes influence gene behavior.",
+  "key_points": [
+    "AlphaGenome mapped 9 billion DNA variants according to IEEE Spectrum",
+    "AlphaGenome Atlas predicts the effects of single-letter changes on genes"
+  ],
+  "why_it_matters": "Predicting how individual genetic variations affect genes can accelerate genomics research and medical understanding.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "Mapping billions of DNA variants supports advances in genetics and medicine.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/alphagenome-atlas",
@@ -30,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:40Z"
 }

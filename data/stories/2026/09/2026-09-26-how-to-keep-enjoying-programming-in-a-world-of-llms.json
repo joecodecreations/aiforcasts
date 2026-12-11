@@ -1,15 +1,27 @@
 {
   "id": "s-53c6959c1870",
   "slug": "how-to-keep-enjoying-programming-in-a-world-of-llms",
-  "title": "How to keep enjoying programming in a world of LLMs",
+  "title": "Keeping programming enjoyable as LLMs spread",
   "date": "2026-09-26T09:41:58Z",
-  "category": "products",
+  "category": "society",
   "tags": [
-    "claude"
+    "haskell",
+    "claude",
+    "llms"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Haskell Community post offers advice on staying engaged with programming while LLMs are common. It addresses AI burnout, fear of losing work to people with little skill but heavy Claude use, frustration with code quality, and ethical concerns about frontier models run by large tech firms.",
+  "key_points": [
+    "The piece targets AI burnout and job-pressure worries for programmers",
+    "Code quality in LLM-touched projects is a core theme",
+    "Ethical concerns about frontier LLMs from large tech firms are raised"
+  ],
+  "why_it_matters": "Practical guidance helps developers keep craft standards while using LLM coding tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Post highlights programmer burnout, job-pressure fears, code quality frustration, and ethical concerns as frontier LLMs spread",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://discourse.haskell.org/t/how-to-keep-enjoying-programming-in-a-world-of-llms/14705",
@@ -32,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:43:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:43:56Z"
 }

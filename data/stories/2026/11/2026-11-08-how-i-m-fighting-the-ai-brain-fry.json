@@ -1,17 +1,25 @@
 {
   "id": "s-45fb196cb1bb",
   "slug": "how-i-m-fighting-the-ai-brain-fry",
-  "title": "How I'm fighting the AI brain fry",
+  "title": "Developer shares strategies for managing fatigue from terminal AI coding tools",
   "date": "2026-11-08T19:37:42Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "claude code",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on sergeykuhne.com addresses the mental fatigue, described as AI brain fry, that developers experience when working with terminal-based coding tools such as Claude Code and Codex.",
+  "key_points": [
+    "The post focuses on mental fatigue from using terminal AI coding agents",
+    "Claude Code and Codex are cited as examples of these tools"
+  ],
+  "why_it_matters": "As developers rely more heavily on terminal coding agents, managing cognitive load becomes a practical concern for daily engineering workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Developer post addresses mental fatigue from heavy use of terminal AI coding agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry",
@@ -30,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:36:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:20Z"
 }

@@ -5,13 +5,21 @@
   "date": "2026-11-04T15:30:30Z",
   "category": "open-source",
   "tags": [
-    "kimi-k3.1",
-    "kimi",
+    "kimi-k3.1-pro",
     "hugging-face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Weights for Kimi K3.1 Pro are now on Hugging Face for download and local runs. According to Hugging Face, the release is a multimodal system that takes images plus text and returns text, with a scale of 2.8T parameters.",
+  "key_points": [
+    "Kimi K3.1 Pro weights can be downloaded and run on Hugging Face",
+    "The multimodal release accepts images and text and has 2.8T parameters"
+  ],
+  "why_it_matters": "Open weights for a 2.8T-parameter multimodal model let developers run and inspect Kimi K3.1 Pro without a closed API.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Open multimodal weights for 2.8T-parameter Kimi K3.1 Pro enable local inspection and runs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -34,6 +42,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:35Z"
 }

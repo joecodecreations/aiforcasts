@@ -1,16 +1,28 @@
 {
   "id": "s-1fd6dd971a81",
   "slug": "deepseek-deepseek-v4-1-flash-1017",
-  "title": "DeepSeek: DeepSeek v4.1 Flash 1017",
+  "title": "DeepSeek V4.1 Flash 1017 served under deepseek-flash API",
   "date": "2026-10-17T08:37:46Z",
   "category": "models",
   "tags": [
     "deepseek",
-    "deepseek-v4.1"
+    "deepseek-v4.1-flash",
+    "deepseek-flash",
+    "openrouter.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek made DeepSeek V4.1 Flash 1017 available on October 17, 2026. openrouter.ai reports that DeepSeek serves this V4.1 Flash build through the deepseek-flash API model name.",
+  "key_points": [
+    "DeepSeek V4.1 Flash 1017 is dated October 17, 2026",
+    "DeepSeek exposes the build under the deepseek-flash API name",
+    "openrouter.ai covers the DeepSeek V4.1 Flash 1017 release"
+  ],
+  "why_it_matters": "Builders calling deepseek-flash now reach this dated V4.1 Flash build from DeepSeek.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine API release makes DeepSeek V4.1 Flash 1017 accessible to developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
@@ -33,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:25:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:40:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:40:30Z"
 }

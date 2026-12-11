@@ -1,15 +1,26 @@
 {
   "id": "s-13f4910530cc",
   "slug": "ai-for-scientific-discovery-how-researchers-use-claude",
-  "title": "AI for scientific discovery: How researchers use Claude",
+  "title": "Anthropic studies how researchers use Claude for science",
   "date": "2026-11-06T09:13:30Z",
   "category": "science",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reviewed 207,000 research sessions to map how Claude is applied in science. The analysis looks at which tasks draw heavier use and where the model may accelerate discovery.",
+  "key_points": [
+    "Anthropic examined 207,000 research sessions involving Claude",
+    "The study tracks which scientific tasks attract more usage",
+    "The work explores where AI may accelerate discovery"
+  ],
+  "why_it_matters": "Clear usage patterns help scientists and labs aim Claude at research work where it helps most.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Anthropic analyzed 207,000 research sessions to understand how AI assists scientists and accelerates discovery",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/how-researchers-use-claude",
@@ -32,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:22Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:36:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:36:27Z"
 }

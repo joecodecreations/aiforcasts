@@ -1,13 +1,25 @@
 {
   "id": "s-0939869a8e41",
   "slug": "llm-classification-is-feature-engineering",
-  "title": "LLM Classification Is Feature Engineering",
+  "title": "LLM classification is feature engineering",
   "date": "2026-09-17T15:40:17Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "llm",
+    "minimally sufficient"
+  ],
+  "summary": "According to Minimally Sufficient, large language models work well as classifiers and can be even more valuable when used as features.",
+  "key_points": [
+    "LLMs can serve as effective classifiers",
+    "They may work better as feature sources"
+  ],
+  "why_it_matters": "Builders deciding how to use LLMs in classifiers may treat them as features rather than end labels.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Treating LLMs as features can improve practical classification pipelines.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://minimallysufficient.com/posts/llm-classification-is-feature-extraction/",
@@ -26,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:47:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:47:27Z"
 }

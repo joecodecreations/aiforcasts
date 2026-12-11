@@ -1,17 +1,26 @@
 {
   "id": "s-597141b7e5cc",
   "slug": "claude-now-burns-your-own-tokens-preparing-bug-reports-for-anthropic",
-  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "title": "Claude Code reportedly uses user tokens to draft bug reports for Anthropic",
   "date": "2026-12-06T22:53:09Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "claude",
-    "anthropic",
-    "claude-code"
+    "claude code",
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X claims that Claude Code now uses a user's own tokens by default to draft bug reports and feedback for Anthropic without being asked. The post criticizes the behavior as unprompted consumption of paid usage.",
+  "key_points": [
+    "An X post alleges Claude Code drafts feedback for Anthropic by default",
+    "The post says this unprompted process consumes the user's own tokens"
+  ],
+  "why_it_matters": "If coding tools spend paid user tokens on background feedback drafts, developers face unexpected costs and reduced control over their usage budgets.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Tool allegedly spends paid user tokens on unprompted Anthropic feedback drafts",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
@@ -34,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:55Z"
 }

@@ -5,11 +5,22 @@
   "date": "2026-09-14T09:16:39Z",
   "category": "research",
   "tags": [
-    "apple"
+    "arxiv",
+    "apple m4 max"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A paper on arXiv examines the efficiency of local AI as rising demand for cloud-hosted frontier language models outpaces infrastructure scaling. The researchers highlight two shifts enabling local alternatives: small models with 20B or fewer active parameters now match frontier models on many tasks, and local accelerators such as the Apple M4 Max can run them.",
+  "key_points": [
+    "Growing demand for cloud language models is straining centralized infrastructure",
+    "Local models with 20B or fewer active parameters compete with frontier models on many tasks",
+    "Local hardware such as the Apple M4 Max supports on-device model execution"
+  ],
+  "why_it_matters": "More efficient local models could reduce reliance on energy-intensive cloud data centers and lower inference costs for developers.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Efficient local AI reduces cloud energy strain and broadens private, accessible computing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2511.07885",
@@ -28,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:20Z"
 }

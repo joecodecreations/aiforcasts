@@ -3,13 +3,22 @@
   "slug": "llm-ui-smells-and-how-to-avoid-them",
   "title": "LLM UI smells and how to avoid them",
   "date": "2026-12-06T13:36:11Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub gist, builders can spot and avoid common interface anti-patterns that appear when products rely on large language models. The note is published as a shared snippet for developers.",
+  "key_points": [
+    "GitHub gist covers interface anti-patterns in LLM-powered products",
+    "The note offers ways for builders to steer clear of those patterns"
+  ],
+  "why_it_matters": "Teams shipping chat and agent interfaces get a short guide to common design pitfalls.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Guide helps builders avoid common LLM interface anti-patterns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -28,6 +37,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:34:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:34:00Z"
 }

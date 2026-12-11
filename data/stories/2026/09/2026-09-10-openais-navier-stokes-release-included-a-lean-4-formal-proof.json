@@ -5,11 +5,22 @@
   "date": "2026-09-10T21:22:59Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "navier-stokes",
+    "lean 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to John D. Cook, OpenAI published a Lean 4 formalization alongside its Navier-Stokes result. The release covers a proof showing that Navier-Stokes solutions can experience finite-time blow-up.",
+  "key_points": [
+    "OpenAI published a Navier-Stokes proof showing finite-time blow-up for solutions",
+    "The release also contained a formal version written in Lean 4"
+  ],
+  "why_it_matters": "Providing a formal Lean 4 proof lets mathematicians verify AI-assisted mathematical claims mechanically rather than relying only on informal review.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Formal verification of a major mathematical proof points toward reliable AI contributions to mathematics.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.johndcook.com/blog/2026/09/09/formal-method-revolution/",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:29Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:48:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:48:51Z"
 }

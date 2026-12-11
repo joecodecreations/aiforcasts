@@ -1,13 +1,25 @@
 {
   "id": "s-44526c1223b0",
   "slug": "i-trained-a-small-transformer-in-1-5hrs-and-it-beats-many-llms",
-  "title": "I trained a small transformer in 1.5hrs and it beats many LLMs",
+  "title": "Small transformer trained in 1.5 hours claimed to beat many LLMs",
   "date": "2026-09-01T09:52:45Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mithil vakde",
+    "transformer"
+  ],
+  "summary": "According to Mithil Vakde's Homepage, a small transformer trained in 1.5 hours beats many LLMs. The claim appears in a post on the author's site.",
+  "key_points": [
+    "Author reports training a small transformer in 1.5 hours",
+    "Claims the model beats many LLMs"
+  ],
+  "why_it_matters": "Faster, smaller training claims could change how builders weigh model cost and performance.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Claim of fast small-model training that rivals larger LLMs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mvakde.github.io/blog/44-on-arc-1/",
@@ -26,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:50:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:50:39Z"
 }

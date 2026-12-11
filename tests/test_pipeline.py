@@ -309,3 +309,10 @@ def test_save_never_clobbers_ai_fields(tmp_path, monkeypatch):
     assert after["summary"] == "AI wrote this" and after["title"] == "Better title" and after["ai"]
     assert after["signals"]["hn_points"] == 99 and after["importance"] == 40
     assert stories.save(stale) is None   # nothing changed -> no rewrite
+
+
+def test_url_date_conflict_ignores_non_month_paths():
+    from pipeline.import_research import url_date_conflict
+    assert url_date_conflict("https://example.com/2025/31/story", "2025-03") is False  # 31 is not a month
+    assert url_date_conflict("https://example.com/2025/03/story", "2025-03") is False
+    assert url_date_conflict("https://example.com/2023/07/story", "2025-03") is True

@@ -1,0 +1,38 @@
+{
+  "id": "s-6f6d0ff69e28",
+  "slug": "vllm-rce-in-video-processing",
+  "title": "vLLM RCE In Video Processing",
+  "date": "2026-02-02T00:00:00Z",
+  "category": "hacking",
+  "tags": [
+    "vllm"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-4r2x-xpjr-7cvv",
+      "title": "vLLM RCE In Video Processing",
+      "publisher": "GitHub",
+      "date": "2026-02-02T00:00:00Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/00348e947ea81f8c2dc1295a3470aa49f9c28f0eaec4b8ab41170f110fca3689/vllm-project/vllm/security/advisories/GHSA-4r2x-xpjr-7cvv",
+    "alt": "## Summary **A chain of vulnerabilities in vLLM allow Remote Code Execution (RCE):** 1. **Info Leak** - PIL error messages expose memory addresses, bypassing ASLR 2. **Heap Overflow** - JPEG...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": null,
+    "hn_points": null,
+    "hn_comments": null,
+    "feed_ids": [],
+    "description": "## Summary **A chain of vulnerabilities in vLLM allow Remote Code Execution (RCE):** 1. **Info Leak** - PIL error messages expose memory addresses, bypassing ASLR 2. **Heap Overflow** - JPEG..."
+  },
+  "importance": 50,
+  "origin": "agent",
+  "ai": null,
+  "updated": "2026-12-11T08:42:56Z"
+}

@@ -51,7 +51,7 @@ def load_rows(months: set[str] | None) -> list[dict]:
 
 def url_date_conflict(url: str, month: str) -> bool:
     y, m = month.split("-")
-    my = re.search(r"/(20\d\d)/(\d\d)/", url)
+    my = re.search(r"/(20\d\d)/(0[1-9]|1[0-2])/", url)  # /2025/31/ is a day or an id, not a month
     if my:
         when = date(int(my.group(1)), int(my.group(2)), 15)
         lo, hi = month_bounds(month)

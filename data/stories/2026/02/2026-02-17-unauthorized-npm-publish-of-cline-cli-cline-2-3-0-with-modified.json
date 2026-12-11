@@ -1,0 +1,36 @@
+{
+  "id": "s-e5c0f364e761",
+  "slug": "unauthorized-npm-publish-of-cline-cli-cline-2-3-0-with-modified",
+  "title": "Unauthorized npm publish of Cline CLI cline@2.3.0 with modified postinstall script to install openclaw",
+  "date": "2026-02-17T00:00:00Z",
+  "category": "hacking",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/cline/cline/security/advisories/GHSA-9ppg-jx86-fqw7",
+      "title": "Unauthorized npm publish of Cline CLI cline@2.3.0 with modified postinstall script to install openclaw",
+      "publisher": "GitHub",
+      "date": "2026-02-17T00:00:00Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/2f12a452d01f58d499af81677cbb058e7116596c61cb3cc897c8cccfb8cac9c7/cline/cline/security/advisories/GHSA-9ppg-jx86-fqw7",
+    "alt": "### Description On February 17, 2026 at 3:26 AM PT, an unauthorized party used a compromised npm publish token to publish an update to Cline CLI on the NPM registry: cline@2.3.0. The published pac...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": null,
+    "hn_points": null,
+    "hn_comments": null,
+    "feed_ids": [],
+    "description": "### Description On February 17, 2026 at 3:26 AM PT, an unauthorized party used a compromised npm publish token to publish an update to Cline CLI on the NPM registry: cline@2.3.0. The published pac..."
+  },
+  "importance": 50,
+  "origin": "agent",
+  "ai": null,
+  "updated": "2026-12-11T08:42:56Z"
+}

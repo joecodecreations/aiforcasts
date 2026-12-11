@@ -9,7 +9,7 @@
 {% macro thumb(s, size='card', eager=False) -%}
 <a class="thumb thumb-{{ size }}" href="{{ u(s.url) }}" style="--c:{{ s.cat.color }}" tabindex="-1" aria-hidden="true">
   {% if s.image %}<img src="{{ s.image.url }}" alt="" {% if not eager %}loading="lazy" {% endif %}decoding="async" referrerpolicy="no-referrer" data-fallback>{% endif %}
-  <span class="thumb-fallback"><span>{{ s.cat.short }}</span></span>
+  <span class="thumb-fallback"><svg viewBox="0 0 640 360" fill="none" aria-hidden="true"><g stroke="currentColor"><circle cx="480" cy="190" r="190"/><circle cx="480" cy="190" r="145"/><circle cx="480" cy="190" r="100"/><circle cx="480" cy="190" r="55"/><path d="M0 190h640M480 0v360M0 280 640 30"/></g><circle cx="480" cy="190" r="9" fill="currentColor"/><circle cx="345" cy="90" r="6" fill="currentColor"/></svg><span class="fallback-brand">AIForcasts / Intelligence brief</span><span class="fallback-label">{{ s.cat.short }}</span></span>
 </a>
 {%- endmacro %}
 

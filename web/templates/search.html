@@ -1,14 +1,18 @@
 {% extends "base.html" %}
 {% block main %}
-<section class="wrap cat-head">
-  <h1 class="page-title">Search</h1>
+<section class="wrap cat-head search-head">
+  <p class="eyebrow">Connect the dots</p>
+  <h1 class="page-title">Search the AI story.</h1>
+  <p class="page-dek">Explore {{ '{:,}'.format(total_stories) }} stories, from the first breakthrough to the latest development.</p>
   <form class="search-form" role="search" action="{{ u('/search/') }}" method="get">
     <label class="visually-hidden" for="q">Search AI news</label>
-    <input id="q" name="q" type="search" placeholder="Try “AlphaFold”, “prompt injection”, “Nvidia”…" autocomplete="off" autofocus>
+    <input id="q" name="q" type="search" placeholder="A company, a breakthrough, a big question…" autocomplete="off">
     <button type="submit" class="btn">Search</button>
   </form>
-  <p class="small muted" id="search-status" aria-live="polite"></p>
+  <div class="search-suggestions"><span>Try a topic</span><a href="?q=OpenAI">OpenAI</a><a href="?q=robotics">Robotics</a><a href="?q=AlphaFold">AlphaFold</a><a href="?q=AI%20safety">AI safety</a></div>
+  <p class="small muted" id="search-status" role="status" aria-live="polite">Loading the story index…</p>
+  <button class="btn" type="button" id="search-retry" hidden>Try again</button>
+  <noscript><p>Search needs JavaScript. You can also browse <a href="{{ u('/topics/') }}">topics</a> or the <a href="{{ u('/archive/') }}">full archive</a>.</p></noscript>
 </section>
-<div class="wrap"><ol class="search-results" id="search-results" data-index="{{ u('/search-index.json') }}" data-base="{{ u('') }}"
-  data-cats='{{ cats | map(attribute="slug") | list | tojson }}'></ol></div>
+<div class="wrap"><ol class="search-results" id="search-results" data-index="{{ u('/search-index.json') }}" data-base="{{ u('') }}"></ol></div>
 {% endblock %}

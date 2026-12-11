@@ -1,22 +1,19 @@
-// AIForcasts: image fallbacks, outbound-source analytics and the static search page.
+// AIForcasts: image fallbacks, source analytics, latest-story filters and search.
 (function () {
   "use strict";
 
-  // Publisher images are hot-linked; if one fails, show the category-colored fallback.
   function markBroken(img) {
     var box = img.closest(".thumb, .story-figure");
     if (box) box.classList.add("is-broken");
   }
   document.querySelectorAll("img[data-fallback]").forEach(function (img) {
-    if (img.complete && img.naturalWidth === 0) markBroken(img);
+    if (img.complete && img.naturalWidth < 80) markBroken(img);
     img.addEventListener("error", function () { markBroken(img); }, { once: true });
     img.addEventListener("load", function () {
-      // Tiny tracking pixels / logos aren't real photos.
-      if (img.naturalWidth > 0 && img.naturalWidth < 80) markBroken(img);
+      if (img.naturalWidth < 80) markBroken(img);
     }, { once: true });
   });
 
-  // GA4 event for clicks through to the original reporting.
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[data-source]");
     if (a && typeof window.gtag === "function") {
@@ -24,104 +21,180 @@
     }
   });
 
-  // Good AI / Bad AI: the header switch remembers a side; list pages then show only that side.
-  var KEY = "aif-side";
-  var root = document.documentElement;
-  var sidePage = document.body.getAttribute("data-side-page");
-  function getPick() { return root.getAttribute("data-pick"); }
-  function setPick(p) {
-    try { if (p === "good" || p === "bad") localStorage.setItem(KEY, p); else localStorage.removeItem(KEY); } catch (e) {}
-    if (p === "good" || p === "bad") root.setAttribute("data-pick", p); else root.removeAttribute("data-pick");
-    updateNote();
-  }
-  function updateNote() {
-    var note = document.querySelector(".pick-note");
-    if (!note) return;
-    var p = getPick();
-    var items = document.querySelectorAll("main [data-side]");
-    if (!p || sidePage || !items.length) { note.hidden = true; return; }
-    var shown = 0;
-    items.forEach(function (el) { if (el.getAttribute("data-side") === p) shown++; });
-    var label = p === "good" ? "Good AI" : "Bad AI";
-    note.querySelector(".pick-note-txt").textContent =
-      "Showing " + label + " stories only (" + shown + " of " + items.length + " on this page).";
-    note.hidden = false;
-  }
-  if (sidePage) { try { localStorage.setItem(KEY, sidePage); } catch (e) {} root.setAttribute("data-pick", sidePage); }
-  document.addEventListener("click", function (e) {
-    var el = e.target.closest && e.target.closest("[data-pick]");
-    if (!el) return;
-    var p = el.getAttribute("data-pick");
-    if (el.tagName === "BUTTON" || (p === "all" && !sidePage && location.pathname !== el.pathname)) {
-      // "Show all" keeps you on this page.
-      if (el.tagName === "BUTTON") { setPick("all"); return; }
-    }
-    setPick(p);
-    if (typeof window.gtag === "function") window.gtag("event", "pick_side", { side: p });
-    // On a category page, jump to that field's page for the side.
-    var m = location.pathname.match(/\/category\/([a-z0-9-]+)\//);
-    if (m && (p === "good" || p === "bad") && el.tagName === "A") {
-      e.preventDefault();
-      location.href = el.getAttribute("href") + m[1] + "/";
-    }
-  });
-  updateNote();
+  // Outlook links navigate normally. An old preference must not silently hide news.
+  document.documentElement.removeAttribute("data-pick");
+  try { localStorage.removeItem("aif-side"); } catch (e) {}
+  var oldNote = document.querySelector(".pick-note");
+  if (oldNote) oldNote.hidden = true;
 
-  // Search page.
+  // These filters affect only the latest-news list and reset on each visit.
+  var stream = document.getElementById("latest-stream");
+  if (stream) {
+    var stories = stream.querySelectorAll("article[data-side]");
+    var filters = document.querySelectorAll("[data-news-filter]");
+    var count = document.getElementById("latest-count");
+    var empty = document.getElementById("latest-empty");
+    function filterLatest(side) {
+      if (side !== "good" && side !== "bad") side = "all";
+      var shown = 0;
+      stories.forEach(function (story) {
+        var visible = side === "all" || story.getAttribute("data-side") === side;
+        story.hidden = !visible;
+        story.style.display = visible ? "" : "none";
+        if (visible) shown++;
+      });
+      filters.forEach(function (button) {
+        button.setAttribute("aria-pressed", String(button.getAttribute("data-news-filter") === side));
+      });
+      var label = side === "all" ? "" : (side === "good" ? "Good AI " : "Bad AI ");
+      if (count) count.textContent = shown + " " + label + (shown === 1 ? "story" : "stories");
+      if (empty) {
+        empty.hidden = shown !== 0;
+        empty.textContent = "No " + label + "stories in this latest batch. Choose All stories or explore the archive.";
+      }
+    }
+    filters.forEach(function (button) {
+      button.addEventListener("click", function () {
+        var side = button.getAttribute("data-news-filter");
+        filterLatest(side);
+        if (typeof window.gtag === "function") window.gtag("event", "filter_latest", { side: side });
+      });
+    });
+    filterLatest("all");
+  }
+
   var list = document.getElementById("search-results");
   if (!list) return;
   var input = document.getElementById("q");
   var status = document.getElementById("search-status");
+  if (!input || !status) return;
+  var form = input.closest("form");
   var base = list.getAttribute("data-base") || "";
-  var params = new URLSearchParams(location.search);
   var data = null;
+  var phase = "idle";
+  var timer;
+  var limit = 80;
+  var retry = document.getElementById("search-retry");
+  if (!retry) {
+    retry = document.createElement("button");
+    retry.id = "search-retry";
+    retry.type = "button";
+    retry.className = "btn search-retry";
+    retry.textContent = "Try again";
+    retry.hidden = true;
+    status.insertAdjacentElement("afterend", retry);
+  }
+  retry.style.display = "none";
+  input.value = new URLSearchParams(location.search).get("q") || "";
 
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
+  function esc(value) {
+    return String(value == null ? "" : value).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
-  function highlight(text, terms) {
-    var out = esc(text);
-    terms.forEach(function (t) {
-      if (t.length < 2) return;
-      var re = new RegExp("(" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
-      out = out.replace(re, "<mark>$1</mark>");
+  function highlight(value, terms) {
+    var text = String(value == null ? "" : value);
+    var patterns = terms.filter(function (term, index) {
+      return term.length >= 2 && terms.indexOf(term) === index;
+    }).sort(function (a, b) { return b.length - a.length; }).map(function (term) {
+      return term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     });
-    return out;
-  }
-  function run(q) {
-    var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
-    if (!terms.length) { list.innerHTML = ""; status.textContent = data.length + " stories indexed."; return; }
-    var hits = [];
-    for (var i = 0; i < data.length; i++) {
-      var d = data[i];
-      var hay = (d.t + " " + d.s + " " + d.c + " " + (d.g || "")).toLowerCase();
-      var ok = true, score = 0;
-      for (var j = 0; j < terms.length; j++) {
-        var at = hay.indexOf(terms[j]);
-        if (at < 0) { ok = false; break; }
-        score += d.t.toLowerCase().indexOf(terms[j]) >= 0 ? 3 : 1;
-      }
-      if (ok) hits.push([score, d]);
+    if (!patterns.length) return esc(text);
+    var re = new RegExp(patterns.join("|"), "gi");
+    var out = "", cursor = 0, match;
+    // Match the original text once, then escape each fragment independently.
+    while ((match = re.exec(text))) {
+      out += esc(text.slice(cursor, match.index)) + "<mark>" + esc(match[0]) + "</mark>";
+      cursor = match.index + match[0].length;
     }
-    hits.sort(function (a, b) { return b[0] - a[0] || (a[1].d < b[1].d ? 1 : -1); });
-    status.textContent = hits.length + (hits.length === 1 ? " result" : " results") + " for “" + q + "”";
-    list.innerHTML = hits.slice(0, 80).map(function (h) {
-      var d = h[1];
-      return '<li><p class="meta"><span class="cat">' + esc(d.c) + "</span><span>" + esc(d.d) + "</span></p>" +
-        '<h2><a href="' + base + esc(d.u) + '">' + highlight(d.t, terms) + "</a></h2><p>" + highlight(d.s, terms) + "</p></li>";
+    return out + esc(text.slice(cursor));
+  }
+  function rememberQuery() {
+    var params = new URLSearchParams(location.search);
+    var q = input.value.trim();
+    if (q) params.set("q", q); else params.delete("q");
+    var search = params.toString();
+    history.replaceState(null, "", location.pathname + (search ? "?" + search : "") + location.hash);
+  }
+  function run() {
+    if (!data) return;
+    var q = input.value.trim();
+    var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    if (!terms.length) {
+      list.innerHTML = "";
+      status.textContent = "Search " + data.length.toLocaleString() + (data.length === 1 ? " story" : " stories") + " by topic, company or keyword.";
+      return;
+    }
+    var hits = [];
+    data.forEach(function (d) {
+      var title = d.t.toLowerCase();
+      var hay = (d.t + " " + (d.s || "") + " " + (d.c || "") + " " + (d.g || "")).toLowerCase();
+      var score = 0;
+      var matches = terms.every(function (term) {
+        if (hay.indexOf(term) < 0) return false;
+        score += title.indexOf(term) >= 0 ? 3 : 1;
+        return true;
+      });
+      if (matches) hits.push({ score: score, story: d });
+    });
+    hits.sort(function (a, b) {
+      return b.score - a.score || String(b.story.d || "").localeCompare(String(a.story.d || ""));
+    });
+    var total = hits.length;
+    status.textContent = total.toLocaleString() + (total === 1 ? " result" : " results") + " for “" + q + "”." +
+      (total > limit ? " Showing the " + limit + " most relevant. Add another keyword to narrow your search." : "");
+    if (!total) {
+      list.innerHTML = '<li class="search-empty"><h2>No stories found</h2><p>Try a broader topic, a company name, or fewer keywords.</p></li>';
+      return;
+    }
+    list.innerHTML = hits.slice(0, limit).map(function (hit) {
+      var d = hit.story;
+      return '<li><p class="meta"><span class="cat">' + esc(d.c) + '</span><time>' + esc(d.d) + '</time></p>' +
+        '<h2><a href="' + esc(base + d.u) + '">' + highlight(d.t, terms) + '</a></h2><p>' + highlight(d.s, terms) + '</p></li>';
     }).join("");
   }
-  fetch(list.getAttribute("data-index")).then(function (r) { return r.json(); }).then(function (j) {
-    data = j;
-    var q = params.get("q") || "";
-    input.value = q;
-    run(q);
-    input.addEventListener("input", function () {
-      var v = input.value.trim();
-      history.replaceState(null, "", v ? "?q=" + encodeURIComponent(v) : location.pathname);
-      run(v);
+  function loadIndex() {
+    if (phase === "loading") return;
+    phase = "loading";
+    retry.hidden = true;
+    retry.style.display = "none";
+    status.textContent = "Loading the story index… You can start typing.";
+    list.setAttribute("aria-busy", "true");
+    fetch(list.getAttribute("data-index")).then(function (response) {
+      if (!response.ok) throw new Error("Index unavailable");
+      return response.json();
+    }).then(function (index) {
+      if (!Array.isArray(index) || index.some(function (d) {
+        return !d || typeof d.t !== "string" || typeof d.u !== "string" || !d.u.startsWith("/") || d.u.startsWith("//");
+      })) throw new Error("Invalid index");
+      data = index;
+      phase = "ready";
+      list.setAttribute("aria-busy", "false");
+      run(); // Keep any query the reader entered while the download was running.
+    }).catch(function () {
+      phase = "error";
+      list.setAttribute("aria-busy", "false");
+      status.textContent = "We couldn’t load search. Check your connection and try again.";
+      retry.hidden = false;
+      retry.style.display = "";
     });
+  }
+  input.addEventListener("input", function () {
+    clearTimeout(timer);
+    rememberQuery();
+    timer = setTimeout(run, 160);
   });
+  if (form) form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    clearTimeout(timer);
+    rememberQuery();
+    if (phase === "error") loadIndex(); else run();
+  });
+  retry.addEventListener("click", loadIndex);
+  window.addEventListener("popstate", function () {
+    input.value = new URLSearchParams(location.search).get("q") || "";
+    clearTimeout(timer);
+    run();
+  });
+  loadIndex();
 })();

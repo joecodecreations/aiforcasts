@@ -1,106 +1,77 @@
 {% extends "base.html" %}
 {% import "_macros.html" as m %}
 {% block main %}
-<h1 class="visually-hidden">{{ site.name }}: Good AI vs Bad AI news, summarized daily</h1>
-<section class="wrap duel" aria-labelledby="duel-h">
-  <h2 id="duel-h" class="visually-hidden">Good AI vs Bad AI this week</h2>
-  {% for key in ['good', 'bad'] %}{% set sd = sides[key] %}{% set w30 = win['30d'] %}
-  <div class="duel-side duel-{{ key }}">
-    <a class="duel-head" href="{{ u(sd.path) }}">
-      {{ m.side_icon(key) }}
-      <span class="duel-title">{{ sd.label }}</span>
-      <span class="duel-pct">{{ (w30.good_pct if key == 'good' else w30.bad_pct)|round|int if w30.total else '–' }}%<small> of the last 30 days</small></span>
-    </a>
-    <p class="duel-tag">{{ sd.tagline }}</p>
-    <ul class="duel-list">{% for s in side_top[key] %}<li><a href="{{ u(s.url) }}">{{ s.title }}</a><span class="duel-score">{{ '%+d' % s.outlook.score }}</span></li>{% endfor %}</ul>
-    <a class="duel-more" href="{{ u(sd.path) }}">All {{ sd.label }} stories →</a>
+<section class="wrap front-intro" aria-labelledby="front-title">
+  <div class="front-copy">
+    <p class="eyebrow">The intelligence behind the headlines</p>
+    <h1 id="front-title">AI moves fast.<br><span>Stay a step ahead.</span></h1>
+    <p class="front-dek">The breakthroughs, the risks, and what comes next.<br class="desktop-break"> AI news in plain English, with the sources to back it up.</p>
+    <div class="edition"><span class="edition-label">Latest edition</span><time datetime="{{ iso(latest_dt) }}">{{ fmt_date(latest_dt, 'day') }}</time><span class="edition-frequency">Updated 3× daily</span></div>
   </div>
-  {% endfor %}
-</section>
-{% include "_glance.html" ignore missing with context %}
-
-<section class="wrap hero-intro">
-  {% if day_digest %}
-  <div class="briefing">
-    <p class="kicker">Today's briefing · <a href="{{ u('/archive/' ~ latest_day[:4] ~ '/' ~ latest_day[5:7] ~ '/' ~ latest_day[8:] ~ '/') }}">{{ fmt_date(latest_dt) }}</a></p>
-    <p class="briefing-title">{{ day_digest.title }}</p>
-    <p class="briefing-intro">{{ day_digest.intro }}</p>
-  </div>
-  {% endif %}
-  {% if trending %}
-  <nav class="trending" aria-label="Trending topics"><span class="trending-label">Trending</span>{% for tg in trending %}<a href="{{ u('/topic/' ~ tg ~ '/') }}">{{ topic_name(tg) }}</a>{% endfor %}<a class="trending-all" href="{{ u('/topics/') }}">All topics →</a></nav>
-  {% endif %}
+  {% set w = win['30d'] %}
+  <aside class="outlook-card" aria-labelledby="outlook-title">
+    <div class="panel-heading"><h2 id="outlook-title">The AI outlook</h2><span>Last 30 days</span></div>
+    <p class="outlook-caption">Is the news pointing toward a better AI future?</p>
+    <div class="outlook-values">
+      <a href="{{ u('/good/') }}" class="outlook-good"><span>{{ m.side_icon('good') }} Good AI</span><strong>{{ w.good_pct|round|int if w.total else '–' }}<small>%</small></strong></a>
+      <a href="{{ u('/bad/') }}" class="outlook-bad-value"><span>{{ m.side_icon('bad') }} Bad AI</span><strong>{{ w.bad_pct|round|int if w.total else '–' }}<small>%</small></strong></a>
+    </div>
+    <div class="balance-track{% if not w.total %} balance-empty{% endif %}" role="img" aria-label="{% if not w.total %}No stories classified in the last 30 days.{% else %}{{ w.good_pct|round|int if w.total else 0 }} percent of stories classified Good AI and {{ w.bad_pct|round|int if w.total else 0 }} percent Bad AI{% endif %}"><span style="width:{{ w.good_pct if w.total else 0 }}%"></span></div>
+    <div class="outlook-foot"><span>{{ '{:,}'.format(w.total) }} stories classified</span><a href="{{ u('/data/') }}">Explore the data</a></div>
+    <p class="outlook-disclaimer">Share of news coverage, not the odds of an outcome.</p>
+  </aside>
 </section>
 
+{% if day_digest %}
+<section class="wrap daily-wrap" aria-labelledby="daily-title">
+  <div class="daily-brief">
+    <div class="brief-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-13h-8z"/></svg><span>The daily<br>briefing</span></div>
+    <div class="daily-text"><h2 id="daily-title">{{ day_digest.title }}</h2><p>{{ plain(day_digest.intro, 240) }}</p></div>
+    <a class="brief-link" href="{{ u('/archive/' ~ latest_day[:4] ~ '/' ~ latest_day[5:7] ~ '/' ~ latest_day[8:] ~ '/') }}">Read the briefing</a>
+  </div>
+</section>
+{% endif %}
 
 {% if top %}
 <section class="wrap top" aria-labelledby="top-h">
-  <h2 id="top-h" class="section-h">Top stories</h2>
+  <div class="section-heading"><h2 id="top-h">On the radar</h2><span>The stories shaping AI right now</span><a href="#latest-h">View latest</a></div>
   <div class="top-grid">
     {% set lead = top[0] %}
     <article class="lead" data-side="{{ lead.side }}">
       {{ m.thumb(lead, 'lead', eager=True) }}
-      <div class="lead-body">
-        {{ m.meta(lead) }}
-        <h3 class="lead-title"><a href="{{ u(lead.url) }}">{{ lead.title }}</a></h3>
-        <p class="lead-teaser">{{ plain(lead.summary_text, 320) }}</p>
-        {% if lead.why_it_matters %}<p class="why"><b>Why it matters</b> {{ lead.why_it_matters }}</p>{% endif %}
-      </div>
+      <div class="lead-body">{{ m.meta(lead) }}<h3 class="lead-title"><a href="{{ u(lead.url) }}">{{ lead.title }}</a></h3><p class="lead-teaser">{{ plain(lead.summary_text, 230) }}</p></div>
     </article>
-    <div class="top-side">
-      {% for s in top[1:4] %}{{ m.row(s) }}{% endfor %}
-    </div>
+    <div class="top-side">{% for s in top[1:4] %}{{ m.row(s) }}{% endfor %}</div>
   </div>
-  <div class="grid-4">
-    {% for s in top[4:] %}{{ m.card(s) }}{% endfor %}
-  </div>
+  <div class="grid-4">{% for s in top[4:] %}{{ m.card(s) }}{% endfor %}</div>
 </section>
 {% endif %}
 
-<section class="forecast-band">
-  <div class="wrap forecast-inner">
-    <div>
-      <p class="kicker kicker-light">Forecasts</p>
-      <h2 class="forecast-h">Where is AI going next?</h2>
-      <p class="forecast-copy">Dated, specific predictions about AI, scored when they come due.</p>
-      <a class="btn" href="{{ u('/predictions/') }}">Read the predictions</a>
-    </div>
-    <ul class="forecast-list">
-      {% for p in predictions %}
-      <li><a href="{{ u(p.url) }}"><span class="fc-horizon">{{ p.horizon or fmt_date(p.dt) }}</span>{{ p.title }}</a></li>
-      {% else %}
-      <li class="fc-empty">The first forecasts are being written. Subscribe to the <a href="{{ u('/predictions/feed.xml') }}">predictions feed</a> to get them first.</li>
-      {% endfor %}
-    </ul>
+{% if trending %}
+<nav class="wrap trending-wrap" aria-label="Trending topics"><div class="trending"><span class="trending-label">In the conversation</span>{% for tg in trending[:7] %}<a href="{{ u('/topic/' ~ tg ~ '/') }}">{{ topic_name(tg) }}</a>{% endfor %}<a class="trending-all" href="{{ u('/topics/') }}">All topics</a></div></nav>
+{% endif %}
+{% include "_glance.html" ignore missing with context %}
+
+<section class="wrap forecast-section" aria-labelledby="forecast-h">
+  <div class="forecast-feature">
+    <div class="forecast-feature-copy"><p class="eyebrow">Beyond the news cycle</p><h2 id="forecast-h">Tomorrow is taking<br>shape today.</h2><p>Specific predictions. Clear deadlines. A record you can check. Follow our calls on where AI goes next.</p><a class="btn" href="{{ u('/predictions/') }}">Explore our predictions</a></div>
+    <div class="forecast-feature-list">{% for p in predictions %}<a href="{{ u(p.url) }}"><span class="forecast-label">{% if p.stance == 'current' %}Current outlook{% else %}Prediction{% endif %}{% if p.horizon %} · {{ p.horizon }}{% endif %}</span><h3>{{ p.title }}</h3><p>{{ plain(p.teaser, 155) }}</p><span class="forecast-read">Read the forecast</span></a>{% else %}<div class="forecast-coming"><span class="forecast-label">Our next chapter</span><h3>The future, on the record.</h3><p>Our first predictions are being written. Follow the predictions RSS feed to get them when they land.</p><a href="{{ u('/predictions/feed.xml') }}">Follow predictions</a></div>{% endfor %}</div>
   </div>
 </section>
 
-<div class="wrap two-col">
+<div class="wrap two-col home-stream">
   <section aria-labelledby="latest-h">
-    <h2 id="latest-h" class="section-h">Latest</h2>
-    <div class="stream">
-      {% for s in latest %}{{ m.row(s) }}{% endfor %}
-    </div>
-    <p><a class="more" href="{{ u('/archive/') }}">Browse the full archive →</a></p>
+    <div class="section-heading"><h2 id="latest-h">The latest</h2><span id="latest-count" aria-live="polite">{{ latest|length }} stories</span></div>
+    <div class="news-filters" role="group" aria-label="Filter latest stories by AI outlook"><button type="button" data-news-filter="all" aria-pressed="true">All stories</button><button type="button" data-news-filter="good" aria-pressed="false">{{ m.side_icon('good') }} Good AI</button><button type="button" data-news-filter="bad" aria-pressed="false">{{ m.side_icon('bad') }} Bad AI</button></div>
+    <div class="stream" id="latest-stream">{% for s in latest %}{{ m.row(s) }}{% endfor %}</div>
+    <p id="latest-empty" class="empty" hidden>No stories with this outlook in the latest selection. Explore the <a href="{{ u('/good/') }}">Good AI</a> or <a href="{{ u('/bad/') }}">Bad AI</a> archive.</p>
+    <p class="stream-more"><a class="more" href="{{ u('/archive/') }}">Browse the full archive</a></p>
   </section>
-  <aside class="sidebar" aria-label="By field">
-    {% for c, items in cat_rows %}
-    <section class="side-cat" style="--c:{{ c.color }}">
-      <h2 class="side-h"><a href="{{ u('/category/' ~ c.slug ~ '/') }}">{{ c.name }}</a></h2>
-      <ul class="compact-list">{% for s in items[:3] %}{{ m.compact(s) }}{% endfor %}</ul>
-    </section>
-    {% endfor %}
+  <aside class="sidebar field-sidebar" aria-labelledby="fields-h">
+    <h2 class="section-heading" id="fields-h">Find your field</h2><p class="muted">Follow the developments that matter to you.</p>
+    <div class="field-directory">{% for c in cats %}<a href="{{ u('/category/' ~ c.slug ~ '/') }}" style="--c:{{ c.color }}"><span class="field-marker" aria-hidden="true"></span><span>{{ c.name }}</span><small>{{ '{:,}'.format(cat_counts[c.slug]) }}</small></a>{% endfor %}</div>
+    <div class="reader-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.5" fill="currentColor"/></svg><h3>Your daily signal.</h3><p>Get every story in your favorite RSS reader. Free, open, and on your terms.</p><a href="{{ u('/feed.xml') }}">Add AIForcasts to your reader</a></div>
   </aside>
 </div>
-
-{% if months %}
-<section class="wrap months" aria-labelledby="months-h">
-  <h2 id="months-h" class="section-h">A year of AI, month by month</h2>
-  <ul class="month-grid">
-    {% for mo in months %}
-    <li><a href="{{ u('/archive/' ~ mo[:4] ~ '/' ~ mo[5:] ~ '/') }}"><b>{{ fmt_date(by_month[mo][0].dt, 'month') }}</b><span class="muted">{{ by_month[mo]|length }} stories</span></a></li>
-    {% endfor %}
-  </ul>
-</section>
-{% endif %}
+{% if months %}<section class="wrap months" aria-labelledby="months-h"><div class="section-heading"><h2 id="months-h">The bigger picture</h2><a href="{{ u('/archive/') }}">Full archive</a></div><p class="muted">Revisit how AI has changed, month by month.</p><ul class="month-grid">{% for mo in months %}<li><a href="{{ u('/archive/' ~ mo[:4] ~ '/' ~ mo[5:] ~ '/') }}"><b>{{ fmt_date(by_month[mo][0].dt, 'month') }}</b><span class="muted">{{ '{:,}'.format(by_month[mo]|length) }} stories</span></a></li>{% endfor %}</ul></section>{% endif %}
 {% endblock %}

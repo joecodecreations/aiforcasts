@@ -20,62 +20,50 @@
 <meta name="twitter:description" content="{{ description }}">
 <meta name="twitter:image" content="{{ og_image }}">
 {% block meta %}{% endblock %}
-<meta name="theme-color" content="#0f1222" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
 <link rel="icon" href="{{ u('/static/img/favicon.svg') }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ u('/static/img/logo-512.png') }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ u('/feed.xml') }}">
 <link rel="alternate" type="application/feed+json" title="{{ site.name }}" href="{{ u('/feed.json') }}">
 {% if feed_path and feed_path != '/feed.xml' %}<link rel="alternate" type="application/rss+xml" title="{{ title }}" href="{{ u(feed_path) }}">{% endif %}
 <link rel="stylesheet" href="{{ u('/static/css/site.css') }}?v={{ css_v }}">
-<script>try{var p=localStorage.getItem("aif-side");if(p==="good"||p==="bad")document.documentElement.setAttribute("data-pick",p)}catch(e){}</script>
+<link rel="stylesheet" href="{{ u('/static/css/editorial.css') }}?v={{ build_time.strftime('%Y%m%d%H%M%S') }}">
 <script type="application/ld+json">{{ jsonld | safe }}</script>
 {% if site.ga_measurement_id %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga_measurement_id }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.ga_measurement_id }}');</script>
 {% endif %}
 </head>
-<body{% if body_side %} data-side-page="{{ body_side }}"{% endif %}>
+<body class="editorial{% if home %} home-page{% endif %}"{% if body_side %} data-side-page="{{ body_side }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-row">
     <a class="brand" href="{{ u('/') }}" aria-label="{{ site.name }} home">
-      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="currentColor" opacity=".12"/><path d="M5 22a11 11 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M10 22a6 6 0 0 1 12 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".55"/><path d="M16 22 23.5 9.5" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round"/><circle cx="23.5" cy="9.5" r="2.6" fill="var(--accent)"/></svg>
-      <span class="brand-name">AI<b>Forcasts</b></span>
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="currentColor"/><path d="M9 27 17 12l7 15M13 21h11M24 13h8M27 13v14" fill="none" stroke="var(--paper)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-name">AI<b>Forcasts</b><span class="brand-period">.</span></span>
     </a>
-    <p class="dateline"><time datetime="{{ iso(build_time) }}">{{ fmt_date(build_time, 'day') }}</time><span> · Updated 3× daily</span></p>
-    <nav class="tools" aria-label="Site tools">
-      <a href="{{ u('/superintelligence/') }}" class="nav-link nav-si"{% if path.startswith('/superintelligence/') %} aria-current="page"{% endif %}>Superintelligence</a>
-      <a href="{{ u('/data/') }}" class="nav-link"{% if path.startswith('/data/') %} aria-current="page"{% endif %}>Data</a>
-      <a href="{{ u('/predictions/') }}" class="pill pill-forecast">Predictions</a>
-      <a href="{{ u('/search/') }}" class="icon-link" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
-      <a href="{{ u('/feed.xml') }}" class="icon-link" aria-label="RSS feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.4" fill="currentColor"/></svg></a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href="{{ u('/') }}"{% if home %} aria-current="page"{% endif %}>The briefing</a>
+      <a href="{{ u('/data/') }}"{% if path.startswith('/data/') %} aria-current="page"{% endif %}>The data</a>
+      <a href="{{ u('/superintelligence/') }}"{% if path.startswith('/superintelligence/') %} aria-current="page"{% endif %}>Superintelligence</a>
+      <a href="{{ u('/predictions/') }}"{% if path.startswith('/predictions/') %} aria-current="page"{% endif %}>Predictions</a>
     </nav>
-  </div>
-  <div class="sidebar-strip">
-    <div class="wrap side-row">
-      <span class="side-q">Which AI future?</span>
-      <div class="side-switch" role="group" aria-label="Show Good AI or Bad AI stories">
-        <a href="{{ u('/') }}" class="side-opt side-opt-all" data-pick="all"{% if not body_side %} aria-pressed="false"{% endif %}>All</a>
-        <a href="{{ u('/good/') }}" class="side-opt side-opt-good" data-pick="good"{% if body_side == 'good' %} aria-current="page"{% endif %}>{{ m_side_icon('good') }}Good AI <b>{{ outlook.total.good_pct|round|int }}%</b></a>
-        <a href="{{ u('/bad/') }}" class="side-opt side-opt-bad" data-pick="bad"{% if body_side == 'bad' %} aria-current="page"{% endif %}>{{ m_side_icon('bad') }}Bad AI <b>{{ outlook.total.bad_pct|round|int }}%</b></a>
-      </div>
-      <a class="side-meter" href="{{ u('/data/') }}" aria-label="All time: {{ outlook.total.good_pct }}% good, {{ outlook.total.bad_pct }}% bad. See the data.">
-        <span class="side-meter-bar"><span style="width:{{ outlook.total.good_pct }}%"></span></span>
-        <span class="side-meter-txt">7 days: <b>{{ win['7d'].good_pct|round|int if win['7d'].good_pct is not none else '–' }}%</b> good{% if win['7d'].delta is not none %} <span class="delta {{ 'up' if win['7d'].delta >= 0 else 'down' }}">{{ '▲' if win['7d'].delta >= 0 else '▼' }}{{ win['7d'].delta|abs|round(1) }}</span>{% endif %}</span>
-      </a>
+    <div class="tools">
+      <a href="{{ u('/search/') }}" class="icon-link" aria-label="Search AI news"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-5-5"/></svg></a>
+      <a href="{{ u('/feed.xml') }}" class="subscribe-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.5" fill="currentColor"/></svg>Follow via RSS</a>
     </div>
   </div>
   <nav class="catnav" aria-label="Categories">
     <div class="wrap catnav-row">
-      <a href="{{ u('/') }}"{% if home %} aria-current="page"{% endif %}>Top</a>
+      <a href="{{ u('/') }}"{% if home %} aria-current="page"{% endif %}>All stories</a>
       {% for c in cats %}<a href="{{ u('/category/' ~ c.slug ~ '/') }}" style="--c:{{ c.color }}"{% if path.startswith('/category/' ~ c.slug ~ '/') %} aria-current="page"{% endif %}>{{ c.short }}</a>{% endfor %}
       <a href="{{ u('/archive/') }}"{% if path.startswith('/archive/') %} aria-current="page"{% endif %}>Archive</a>
     </div>
   </nav>
 </header>
 <main id="main">
-<div class="pick-note wrap" hidden><span class="pick-note-txt"></span> <button type="button" class="pick-clear" data-pick="all">Show all stories</button></div>
+
 {% block main %}{% endblock %}
 </main>
 <footer class="footer">

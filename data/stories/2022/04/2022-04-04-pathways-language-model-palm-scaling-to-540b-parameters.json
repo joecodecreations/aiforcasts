@@ -1,19 +1,27 @@
 {
   "id": "s-a02bf4012110",
   "slug": "pathways-language-model-palm-scaling-to-540b-parameters",
-  "title": "Pathways Language Model (PaLM): Scaling to 540B parameters",
+  "title": "Pathways Language Model (PaLM) scales to 540B parameters",
   "date": "2022-04-04T16:55:08Z",
   "category": "models",
   "tags": [
-    "google"
+    "palm",
+    "google research",
+    "pathways",
+    "sharan narang",
+    "aakanksha chowdhery"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google Research software engineers Sharan Narang and Aakanksha Chowdhery introduced Pathways Language Model (PaLM), scaled to 540B parameters. Their ai.googleblog.com post presents PaLM as a large neural network trained for language.",
+  "key_points": [
+    "PaLM is Google Research's Pathways Language Model",
+    "The model scales to 540B parameters",
+    "Authors are Sharan Narang and Aakanksha Chowdhery"
+  ],
+  "why_it_matters": "A 540B-parameter Google language model raises the competitive bar for labs building large-scale AI.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Introduces Google's 540B-parameter PaLM language model with broader reasoning capabilities",
+    "why": "A major scaled language model release advances research and capability",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-144e746de432",
   "slug": "alphacode-as-a-dog-speaking-mediocre-english",
-  "title": "AlphaCode as a dog speaking mediocre English",
+  "title": "Shtetl-Optimized reviews DeepMind's AlphaCode paper and contest examples",
   "date": "2022-02-06T09:34:20Z",
   "category": "research",
   "tags": [
-    "deepmind"
+    "deepmind",
+    "alphacode",
+    "shtetl-optimized"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Shtetl-Optimized examines DeepMind's AlphaCode research paper and works through the sample programming contest problems included in it. The author compares how a human would solve those problems with how AlphaCode approaches them.",
+  "key_points": [
+    "The Shtetl-Optimized post analyzes DeepMind's AlphaCode paper",
+    "The author compares human problem-solving strategies against AlphaCode on example contest problems"
+  ],
+  "why_it_matters": "Independent technical reviews help researchers and developers gauge the real-world strengths and limits of code-generation systems.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Discusses AlphaCode coding research; mild capability progress framed critically",
+    "why": "Critical analysis of new AI coding papers helps the field evaluate capabilities more accurately.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

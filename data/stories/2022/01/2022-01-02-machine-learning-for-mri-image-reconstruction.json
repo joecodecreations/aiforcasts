@@ -1,17 +1,21 @@
 {
   "id": "s-fc80eb9046fc",
   "slug": "machine-learning-for-mri-image-reconstruction",
-  "title": "Machine Learning for MRI Image Reconstruction",
+  "title": "Machine learning for MRI image reconstruction",
   "date": "2022-01-02T23:09:46Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mri"
+  ],
+  "summary": "A post on rhotter.github.io examines the use of machine learning for MRI image reconstruction. Published on January 2, 2022, the article focuses on applying machine learning techniques to reconstruct magnetic resonance imaging scans.",
+  "key_points": [
+    "An article on rhotter.github.io addresses machine learning for MRI image reconstruction"
+  ],
+  "why_it_matters": "Applying machine learning to MRI reconstruction is a key area of medical imaging research aimed at improving diagnostic workflows.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "Applies machine learning to improve medical MRI image reconstruction",
+    "score": 20,
+    "why": "Machine learning methods for MRI image reconstruction point toward better medical imaging and diagnostics.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:41Z"
 }

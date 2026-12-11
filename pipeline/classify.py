@@ -25,7 +25,7 @@ from functools import lru_cache
 
 from .common import categories, load_yaml
 
-SPECIFIC = ("math", "biology", "science", "security", "hacking", "robotics", "hardware", "policy", "funding")
+SPECIFIC = ("math", "biology", "science", "security", "hacking", "robotics", "hardware", "legal", "policy", "funding")
 MIDDLE = ("research", "open-source", "safety", "society")
 GENERIC = ("companies", "products", "models")
 FALLBACK = "companies"

@@ -1,17 +1,24 @@
 {
   "id": "s-f68e966852c4",
   "slug": "using-ai-to-bring-childrens-drawings-to-life-2021",
-  "title": "Using AI to bring children’s drawings to life (2021)",
+  "title": "Facebook AI animates characters from children’s drawings",
   "date": "2022-02-25T16:55:47Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "facebook",
+    "ai.facebook"
+  ],
+  "summary": "According to ai.facebook.com, Facebook researchers built automatic animation that makes original characters in children’s drawings move on the page. The 2021 project aims to turn static kid-drawn figures into animated ones with AI.",
+  "key_points": [
+    "Facebook AI work from 2021 animates characters in children’s drawings",
+    "The system uses automatic animation on one-of-a-kind drawn figures",
+    "Coverage comes from ai.facebook.com"
+  ],
+  "why_it_matters": "Parents and creators can see AI used to turn kids’ static sketches into simple motion.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Animating children’s drawings is playful accessibility and creative assistance",
+    "score": 18,
+    "why": "Creative animation for children’s art points to helpful consumer AI uses.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:01Z"
 }

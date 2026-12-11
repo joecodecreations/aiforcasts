@@ -8,10 +8,18 @@
     "deepmind",
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to The New York Times, a co-founder of DeepMind has departed from Google after a turbulent stretch in the role.",
+  "key_points": [
+    "A DeepMind co-founder has left Google",
+    "The New York Times described the tenure as rocky"
+  ],
+  "why_it_matters": "A senior exit at DeepMind and Google can shift research direction and industry partnerships.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Rocky co-founder exit signals strain inside a leading AI lab",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2022/01/20/business/google-deepmind-mustafa-suleyman.html",
@@ -30,6 +38,11 @@
   },
   "importance": 25,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:15Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:34Z"
 }

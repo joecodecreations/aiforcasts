@@ -1,16 +1,27 @@
 {
   "id": "s-3d7af37c8e7d",
   "slug": "why-tesla-cannot-solve-full-self-driving-deep-learning-is-hopelessly",
-  "title": "Why Tesla Cannot Solve Full Self-Driving – Deep Learning Is Hopelessly Flawed",
+  "title": "Medium post argues deep learning flaws block Tesla Full Self-Driving",
   "date": "2022-01-14T03:27:29Z",
   "category": "robotics",
   "tags": [
-    "tesla"
+    "tesla",
+    "full self-driving",
+    "deep learning",
+    "medium"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "An article published on Medium argues that Tesla cannot solve Full Self-Driving. According to the post, the obstacle stems from fundamental flaws in deep learning.",
+  "key_points": [
+    "A Medium post contends that Tesla will not achieve Full Self-Driving",
+    "The author attributes the barrier to core flaws in deep learning"
+  ],
+  "why_it_matters": "Skepticism over deep learning highlights ongoing technical uncertainty for automakers and regulators evaluating autonomous driving systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Unresolved deep learning flaws could delay safe autonomous driving and undermine confidence in self-driving systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://medium.com/@RebelScience/why-tesla-cannot-solve-full-self-driving-378a8214b4ff",
@@ -29,6 +40,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:12Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:20Z"
 }

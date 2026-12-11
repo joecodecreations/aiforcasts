@@ -3,15 +3,20 @@
   "slug": "ai-could-end-foreign-language-subtitles",
   "title": "AI could end foreign-language subtitles",
   "date": "2022-01-19T22:11:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "axios"
+  ],
+  "summary": "According to Axios, artificial intelligence may make foreign-language subtitles unnecessary for viewers. The report says AI could bring an end to relying on that on-screen text when watching material in another language.",
+  "key_points": [
+    "Axios reports AI may remove the need for foreign-language subtitles",
+    "The claim centers on how people follow speech in other languages"
+  ],
+  "why_it_matters": "People who watch foreign-language media could change how they follow dialogue if AI replaces subtitles.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "AI translation ending subtitles widens language access and accessibility",
+    "score": 15,
+    "why": "Easier access to foreign media without relying on subtitle text",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:34Z"
 }

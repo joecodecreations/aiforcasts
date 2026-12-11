@@ -1,17 +1,23 @@
 {
   "id": "s-5a29a6a2a66c",
   "slug": "gradients-without-backpropagation",
-  "title": "Gradients Without Backpropagation",
+  "title": "Gradients without backpropagation",
   "date": "2022-03-02T08:41:05Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper on arXiv introduces a technique for computing gradients without relying on backpropagation, the reverse-mode automatic differentiation method standard in machine learning optimization. Within the broader class of automatic differentiation algorithms that also encompasses forward-mode differentiation, the authors propose calculating gradients using only the directional derivative.",
+  "key_points": [
+    "Backpropagation is a reverse-mode case of automatic differentiation widely used for machine learning optimization",
+    "Automatic differentiation algorithms also include forward-mode methods",
+    "The arXiv paper computes gradients using only the directional derivative instead of backpropagation"
+  ],
+  "why_it_matters": "Alternative ways to compute gradients could broaden how researchers train and optimize machine learning models beyond standard backpropagation.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Gradient research without backpropagation advances core learning algorithms",
+    "score": 20,
+    "why": "New optimization techniques could expand how machine learning models are trained and studied.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:00Z"
 }

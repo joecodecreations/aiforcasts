@@ -1,17 +1,22 @@
 {
   "id": "s-ffb06e923f44",
   "slug": "a-case-of-plagarism-in-machine-learning-research",
-  "title": "A Case of Plagarism in Machine Learning Research",
+  "title": "A case of plagiarism in machine learning research",
   "date": "2022-04-12T18:46:39Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "a roadmap for big model"
+  ],
+  "summary": "According to nicholas.carlini.com, the paper A Roadmap for Big Model reused wording drawn from more than a dozen earlier works. The post treats that copying as a serious failure of research practice in machine learning.",
+  "key_points": [
+    "A Roadmap for Big Model reused text from over a dozen earlier papers",
+    "nicholas.carlini.com documented the plagiarism case"
+  ],
+  "why_it_matters": "Builders and reviewers who trust published ML work need clear signals when papers reuse others' text without credit.",
   "outlook": {
     "side": "bad",
-    "score": -28,
-    "why": "Documented plagiarism case shows deception in ML research",
+    "score": -45,
+    "why": "Documented plagiarism signals deception and weak research integrity",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:49Z"
 }

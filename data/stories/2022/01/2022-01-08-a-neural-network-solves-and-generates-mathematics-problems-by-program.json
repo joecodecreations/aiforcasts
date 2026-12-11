@@ -6,15 +6,21 @@
   "category": "math",
   "tags": [
     "openai",
-    "codex"
+    "codex",
+    "mit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A neural network trained on text and fine-tuned on code can solve course-level math problems, explain answers, and invent new questions, according to an arXiv paper. Using few-shot learning with OpenAI's Codex, the system synthesizes programs that reach 81% automatic accuracy. The authors also curate a dataset drawn from MIT coursework.",
+  "key_points": [
+    "OpenAI Codex synthesizes programs via few-shot learning to solve math problems",
+    "Automatic accuracy reaches 81% on course problems",
+    "The system explains solutions and generates new questions",
+    "Authors curate a dataset from MIT coursework"
+  ],
+  "why_it_matters": "Program synthesis with Codex gives builders a measurable way to apply AI to structured math coursework.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Advances AI capability in solving and generating mathematics problems",
+    "score": 40,
+    "why": "Measurable math solving via program synthesis advances AI for science",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:24Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:24Z"
 }

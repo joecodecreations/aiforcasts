@@ -1,14 +1,24 @@
 {
   "id": "s-966084e53588",
   "slug": "how-to-train-your-decision-making-ais",
-  "title": "How to train your decision-making AIs",
+  "title": "How to train decision-making AI agents",
   "date": "2021-12-11T20:33:50Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "research",
+  "tags": [
+    "the gradient"
+  ],
+  "summary": "An article in The Gradient explores methods for training artificial decision-making agents. The piece focuses on how people can transfer skills and knowledge to these systems more efficiently, as well as which types of knowledge to supply and in what format.",
+  "key_points": [
+    "The Gradient examines efficient ways to transfer human skills to decision-making AI agents",
+    "The article considers what types and formats of human knowledge work best for training"
+  ],
+  "why_it_matters": "More efficient methods for transferring human expertise could improve how developers train autonomous decision-making systems.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Better knowledge transfer makes decision-making AI agents more effective and aligned with human skills.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thegradient.pub/how-to-train-your-decision-making-ais/",
@@ -31,6 +41,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:55Z"
 }

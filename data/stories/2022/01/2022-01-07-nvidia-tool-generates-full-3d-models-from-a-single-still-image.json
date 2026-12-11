@@ -3,17 +3,19 @@
   "slug": "nvidia-tool-generates-full-3d-models-from-a-single-still-image",
   "title": "Nvidia tool generates full 3D models from a single still image",
   "date": "2022-01-07T22:22:38Z",
-  "category": "models",
+  "category": "products",
   "tags": [
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to NVIDIA, a company tool can produce complete 3D models from one still image.",
+  "key_points": [
+    "NVIDIA reports a tool that builds full 3D models from one image"
+  ],
+  "why_it_matters": "Single-image 3D generation can speed asset creation for people who build graphics and simulations.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Lowers barriers to 3D modeling by generating models from one image",
+    "score": 20,
+    "why": "Easier 3D model creation from photos expands practical AI tooling",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +40,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:24Z"
 }

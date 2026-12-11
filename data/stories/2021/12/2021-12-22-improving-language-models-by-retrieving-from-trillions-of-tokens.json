@@ -1,17 +1,22 @@
 {
   "id": "s-e0b4740951e0",
   "slug": "improving-language-models-by-retrieving-from-trillions-of-tokens",
-  "title": "Improving Language Models by Retrieving from Trillions of Tokens",
+  "title": "Improving language models by retrieving from trillions of tokens",
   "date": "2021-12-22T06:21:31Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "google deepmind"
+  ],
+  "summary": "According to Google DeepMind, researchers outlined how language models can fetch material from trillions of tokens. The approach is meant to improve those models through large-scale retrieval.",
+  "key_points": [
+    "Google DeepMind reports language models that retrieve across trillions of tokens",
+    "The method is presented as a path to stronger language models"
+  ],
+  "why_it_matters": "Builders may get language models that consult far larger text stores when answering.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Improves language model capability and efficiency through retrieval augmentation",
+    "score": 15,
+    "why": "Large-scale retrieval may raise language-model quality for builders and users",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

@@ -5,13 +5,16 @@
   "date": "2022-03-17T14:33:35Z",
   "category": "hardware",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Robert Elder's blog, semiconductors involve much more than the processors and GPUs that often dominate discussion of the field.",
+  "key_points": [
+    "Semiconductors extend beyond processors and GPUs",
+    "Robert Elder's blog surveys that wider chip landscape"
+  ],
+  "why_it_matters": "AI hardware buyers get a reminder that the chip stack reaches past GPUs alone.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Hardware overview expands understanding of chips beyond GPUs for broader AI buildout",
+    "score": 5,
+    "why": "Broader chip literacy helps buyers look past GPUs alone",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:52Z"
 }

@@ -1,16 +1,29 @@
 {
   "id": "s-a4f07c023227",
   "slug": "scaling-vision-with-sparse-mixture-of-experts",
-  "title": "Scaling Vision with Sparse Mixture of Experts",
+  "title": "Scaling vision with sparse mixture of experts",
   "date": "2022-01-13T18:54:25Z",
   "category": "research",
   "tags": [
-    "google"
+    "google research",
+    "brain team",
+    "carlos riquelme",
+    "joan puigcerver",
+    "sparse mixture of experts"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Google Research Brain Team members Carlos Riquelme and Joan Puigcerver published a post on ai.googleblog.com examining how to scale computer vision using a sparse mixture of experts approach. Riquelme, a research scientist, and Puigcerver, a software engineer, focus on applying this architecture to deep learning vision tasks.",
+  "key_points": [
+    "Carlos Riquelme and Joan Puigcerver of Google Research Brain Team authored the post",
+    "The work explores scaling computer vision through sparse mixture of experts",
+    "The article appeared on ai.googleblog.com"
+  ],
+  "why_it_matters": "Sparse mixture of experts techniques offer researchers and engineers a path to scale vision models more efficiently.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Research into sparse architectures can make large vision models more capable and efficient to train.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ai.googleblog.com/2022/01/scaling-vision-with-sparse-mixture-of.html",
@@ -33,6 +46,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:12Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:20Z"
 }

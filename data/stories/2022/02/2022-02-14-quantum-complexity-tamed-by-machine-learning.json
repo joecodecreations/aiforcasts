@@ -4,14 +4,19 @@
   "title": "Quantum complexity tamed by machine learning",
   "date": "2022-02-14T07:12:42Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "quanta magazine"
+  ],
+  "summary": "Quanta Magazine reports on using machine learning to address quantum complexity in molecules. According to the report, understanding how electrons behave in molecules would help scientists predict the properties of experimental drugs and high-temperature superconductors.",
+  "key_points": [
+    "Quanta Magazine covers how machine learning is being applied to quantum complexity",
+    "Modeling electron behavior in molecules could help predict experimental drugs and high-temperature superconductors"
+  ],
+  "why_it_matters": "Better predictions of molecular behavior could speed up research in medicine and materials science.",
   "outlook": {
     "side": "good",
-    "score": 50,
-    "why": "Machine learning helps researchers solve complex quantum physics problems",
+    "score": 30,
+    "why": "Machine learning for quantum modeling could advance drug development and superconductor research.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:39Z"
 }

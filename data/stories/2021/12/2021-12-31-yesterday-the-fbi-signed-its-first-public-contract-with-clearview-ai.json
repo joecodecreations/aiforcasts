@@ -1,17 +1,23 @@
 {
   "id": "s-90e9dd834114",
   "slug": "yesterday-the-fbi-signed-its-first-public-contract-with-clearview-ai",
-  "title": "Yesterday the FBI signed its first public contract with Clearview AI",
+  "title": "FBI enters first public contract with Clearview AI",
   "date": "2021-12-31T18:32:16Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "fbi",
+    "clearview ai"
+  ],
+  "summary": "According to a post on X, Clearview AI has entered into an initial publicly disclosed agreement with the FBI. The deal marks the agency's earliest known public contract with the company.",
+  "key_points": [
+    "A post on X states Clearview AI and the FBI entered a publicly disclosed agreement",
+    "The agreement is reported as the earliest public deal between the federal agency and Clearview AI"
+  ],
+  "why_it_matters": "Publicly disclosed federal contracts with AI vendors show how government agencies formally adopt commercial software and draw attention from regulators and oversight groups.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "Expands government surveillance through a federal facial recognition contract",
+    "score": -20,
+    "why": "Law enforcement contracts with commercial AI vendors raise public oversight and surveillance concerns.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:41Z"
 }

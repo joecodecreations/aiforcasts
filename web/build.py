@@ -843,7 +843,8 @@ def main() -> None:
         mod.build(ctx)
     # Until the chart modules exist, keep the nav links working with a simple page.
     for path, name, desc in (("/data/", "Good AI vs Bad AI, by the numbers", "Charts of the Good AI vs Bad AI split are being built."),
-                             ("/superintelligence/", "Superintelligence watch", "Charts of AI growth toward superintelligence are being built.")):
+                             ("/superintelligence/", "Superintelligence watch", "Charts of AI growth toward superintelligence are being built."),
+                             ("/benchmarks/", "AI benchmarks", "Charts of AI benchmark scores, including legal benchmarks, are being built.")):
         if not (OUT / path.strip("/") / "index.html").exists():
             pg = {"title": name, "slug": path.strip("/"), "url": path,
                   "html": f"<p>{desc} Check back later today.</p><p>All time so far: {outlook['total']['good_pct']}% of "

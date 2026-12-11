@@ -3,15 +3,21 @@
   "slug": "clearview-ai-challenges-b-c-privacy-watchdog-order",
   "title": "Clearview AI challenges B.C. privacy watchdog order",
   "date": "2022-01-25T16:50:00Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "clearview ai"
+  ],
+  "summary": "Clearview AI has filed a lawsuit against B.C.'s privacy regulator, according to Pique Newsmagazine. The U.S. company contends that B.C. statutes do not cover its operations, making the directives issued against it unreasonable and unenforceable.",
+  "key_points": [
+    "The U.S. firm has taken legal action against B.C.'s privacy regulator over its directives",
+    "Clearview AI argues that B.C. legislation does not govern the company",
+    "The company claims the regulator's orders cannot be enforced and are unreasonable"
+  ],
+  "why_it_matters": "The dispute tests whether regional privacy regulators can enforce local rules against foreign AI firms operating across borders.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Clearview fights privacy order; centers facial surveillance pushback",
+    "score": -15,
+    "why": "A company challenging privacy oversight could weaken enforcement of regional privacy rules against AI firms.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:16Z"
 }

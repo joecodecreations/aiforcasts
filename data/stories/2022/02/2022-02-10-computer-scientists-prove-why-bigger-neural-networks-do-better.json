@@ -3,15 +3,21 @@
   "slug": "computer-scientists-prove-why-bigger-neural-networks-do-better",
   "title": "Computer scientists prove why bigger neural networks do better",
   "date": "2022-02-10T16:02:56Z",
-  "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "quanta magazine"
+  ],
+  "summary": "Two researchers have shown that neural networks need far more parameters than earlier estimates suggested if they are to remember information reliably, according to Quanta Magazine. Their result helps explain why bigger networks tend to hold onto what they learn more effectively.",
+  "key_points": [
+    "Two researchers studied how neural networks retain information at scale",
+    "Models need far more parameters than earlier estimates assumed to remember well",
+    "Quanta Magazine reported the computer science finding"
+  ],
+  "why_it_matters": "Builders of large models gain a clearer theoretical reason to scale parameters for stronger memory.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Theoretical proof deepens scientific understanding of why larger neural networks perform better",
+    "score": 20,
+    "why": "Theory links larger parameter counts to more reliable model memory",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:44Z"
 }

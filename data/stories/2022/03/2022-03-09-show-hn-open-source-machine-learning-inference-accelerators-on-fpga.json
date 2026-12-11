@@ -1,18 +1,26 @@
 {
   "id": "s-ac79f5286d59",
   "slug": "show-hn-open-source-machine-learning-inference-accelerators-on-fpga",
-  "title": "Show HN: Open source machine learning inference accelerators on FPGA",
+  "title": "Tensil offers open-source ML inference accelerators on FPGA",
   "date": "2022-03-09T15:37:03Z",
-  "category": "open-source",
+  "category": "hardware",
   "tags": [
-    "google",
-    "meta",
-    "tesla"
+    "tensil",
+    "fpga"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Tom of Tensil presented open-source machine learning inference accelerators meant for teams without Google, Facebook, or Tesla-scale resources. The project now targets convolutional neural network inference on edge FPGA platforms and aims to cover more model types and fabrics.",
+  "key_points": [
+    "Tensil open-sources ML inference accelerators for FPGA hardware",
+    "Current focus is CNN inference on edge FPGA platforms",
+    "Roadmap includes more model architectures and fabric types"
+  ],
+  "why_it_matters": "Smaller teams can build custom inference hardware without big-lab budgets.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open FPGA accelerators lower the cost of custom ML inference hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tensil.ai/",
@@ -31,6 +39,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:46Z"
 }

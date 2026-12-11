@@ -1,17 +1,22 @@
 {
   "id": "s-560dad8dfce2",
   "slug": "a-darpa-perspective-on-artificial-intelligence",
-  "title": "A DARPA Perspective on Artificial Intelligence",
+  "title": "A DARPA perspective on artificial intelligence",
   "date": "2022-03-19T17:40:39Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "darpa"
+  ],
+  "summary": "According to DARPA, the agency outlines its perspective on artificial intelligence in a public write-up hosted on its site.",
+  "key_points": [
+    "DARPA published a perspective on artificial intelligence",
+    "The material appears on the agency's own site"
+  ],
+  "why_it_matters": "People who build or regulate AI can see how DARPA frames the technology.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Outlines military research agency priorities and strategic defense perspectives on AI",
+    "side": "good",
+    "score": 5,
+    "why": "Public agency framing of AI informs builders and policymakers",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:52Z"
 }

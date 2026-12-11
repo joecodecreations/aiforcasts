@@ -5,15 +5,19 @@
   "date": "2022-03-21T09:08:15Z",
   "category": "hardware",
   "tags": [
-    "tpu"
+    "google",
+    "coral edge tpu"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google for Developers presents an open-source microcontroller board that includes a camera, a microphone, and a Coral Edge TPU for edge AI accelerator development.",
+  "key_points": [
+    "Board combines a camera, microphone, and Coral Edge TPU",
+    "Offered as an open-source platform for edge AI work"
+  ],
+  "why_it_matters": "Developers get open hardware to try edge AI acceleration with on-device sensors.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Compact edge TPU board enables low-power, accessible on-device AI applications",
+    "score": 18,
+    "why": "Open edge hardware lowers barriers for on-device AI work",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:52Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-063f6e76a43d",
   "slug": "an-ai-designed-keyboard-layout-2021",
-  "title": "An AI designed keyboard layout (2021)",
+  "title": "An AI-designed keyboard layout",
   "date": "2022-03-18T08:32:27Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "halmak",
+    "github"
+  ],
+  "summary": "GitHub hosts the final version of Halmak, a keyboard layout designed with AI and released under the kaievns/halmak project.",
+  "key_points": [
+    "Halmak is a keyboard layout created with AI",
+    "The project is published on GitHub as kaievns/halmak"
+  ],
+  "why_it_matters": "Typists and open-source users can try an AI-made layout shared as a finished project.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Uses AI optimization to design a more ergonomic open-source keyboard layout",
+    "score": 10,
+    "why": "Open AI-designed layout offers a shared productivity tool",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:52Z"
 }

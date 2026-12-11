@@ -1,17 +1,22 @@
 {
   "id": "s-632e71af434b",
   "slug": "researchers-build-ai-that-builds-ai",
-  "title": "Researchers Build AI That Builds AI",
+  "title": "Researchers build AI that builds AI",
   "date": "2022-01-25T17:06:50Z",
-  "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "hypernetworks"
+  ],
+  "summary": "Quanta Magazine reports that researchers using hypernetworks can fine-tune artificial neural networks ahead of time. The approach cuts some of the duration and cost of training.",
+  "key_points": [
+    "Hypernetworks let researchers fine-tune neural nets in advance",
+    "The method can reduce training time and expense"
+  ],
+  "why_it_matters": "Faster, cheaper fine-tuning lowers barriers for teams adapting models to new tasks.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Research on AI that builds AI framed as scientific capability progress",
+    "why": "Hypernetworks that tune other nets cut training time and cost",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:07Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

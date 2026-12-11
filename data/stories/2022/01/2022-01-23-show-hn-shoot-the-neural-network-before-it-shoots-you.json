@@ -1,19 +1,24 @@
 {
   "id": "s-e0e68e6e4be6",
   "slug": "show-hn-shoot-the-neural-network-before-it-shoots-you",
-  "title": "Show HN: Shoot the neural network before it shoots you",
+  "title": "Open-source game BangBang pits players against a neural network",
   "date": "2022-01-23T23:44:11Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "bangbang",
+    "github",
+    "victorqribeiro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called BangBang lets players compete in a shooting game against a neural network, according to the repository. Developed under victorqribeiro/bangBang, the open-source project invites outside contributors on GitHub.",
+  "key_points": [
+    "BangBang is a game where players face a neural network opponent",
+    "The project is hosted as an open-source repository under victorqribeiro/bangBang on GitHub"
+  ],
+  "why_it_matters": "Small open-source games give developers an accessible way to experiment with and demonstrate neural networks.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Game framing pits users against neural nets as shoot-first threats",
+    "side": "good",
+    "score": 10,
+    "why": "Open-source interactive projects make neural network experiments accessible to developers and players.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:16Z"
 }

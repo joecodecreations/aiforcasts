@@ -1,17 +1,23 @@
 {
   "id": "s-ed3518152b4d",
   "slug": "controlling-the-nuclear-fusion-plasma-in-a-tokamak-with-reinforcement",
-  "title": "Controlling the nuclear fusion plasma in a tokamak with reinforcement learning",
+  "title": "Controlling nuclear fusion plasma in a tokamak with reinforcement learning",
   "date": "2022-02-17T23:08:29Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "google deepmind",
+    "tokamak"
+  ],
+  "summary": "Google DeepMind reports it successfully controlled nuclear fusion plasma in a tokamak using deep reinforcement learning.",
+  "key_points": [
+    "Deep reinforcement learning controlled fusion plasma in a tokamak",
+    "Google DeepMind reported the successful result"
+  ],
+  "why_it_matters": "Fusion researchers gain an AI method for stabilizing plasma inside tokamak reactors.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "Reinforcement learning helps control nuclear fusion plasma, advancing clean energy research",
+    "score": 40,
+    "why": "AI control of fusion plasma supports cleaner energy research",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:32Z"
 }

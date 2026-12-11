@@ -1,19 +1,23 @@
 {
   "id": "s-2f84682275e8",
   "slug": "google-says-ai-generated-content-is-against-guidelines",
-  "title": "Google says AI generated content is against guidelines",
+  "title": "Google says AI-generated content is against its guidelines",
   "date": "2022-04-09T16:50:42Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "google"
+    "google",
+    "john mueller"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Search Engine Journal reports that Google Search Advocate John Mueller said content produced automatically with AI writing tools conflicts with Google's Webmaster Guidelines. The stance puts machine-written pages outside what those rules allow.",
+  "key_points": [
+    "John Mueller said AI writing tools conflict with Webmaster Guidelines",
+    "Search Engine Journal reported Google's position"
+  ],
+  "why_it_matters": "Publishers who rely on AI writing tools face clearer risk of clashing with Google's search rules.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Highlights AI-generated web spam prompting Google to classify it against search guidelines",
+    "side": "good",
+    "score": 10,
+    "why": "Limits on auto-written pages may protect search quality for readers",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:49Z"
 }

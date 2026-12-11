@@ -1,17 +1,20 @@
 {
   "id": "s-3e2eb166c76a",
   "slug": "the-rise-of-a-i-fighter-pilots",
-  "title": "The Rise of A.I. Fighter Pilots",
+  "title": "The rise of AI fighter pilots",
   "date": "2022-01-18T13:51:27Z",
-  "category": "companies",
+  "category": "robotics",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The New Yorker reports that artificial intelligence is being trained to pilot combat aircraft. The piece weighs whether that technology can be trusted.",
+  "key_points": [
+    "AI systems are being trained to fly combat aircraft",
+    "The New Yorker examines trust in that technology"
+  ],
+  "why_it_matters": "Combat aircraft guided by AI raise accountability and safety stakes for operators and civilians.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "AI fighter pilots center military targeting and weapons automation",
+    "score": -50,
+    "why": "AI trained for combat aircraft expands autonomous military risk",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:34Z"
 }

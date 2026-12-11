@@ -4,11 +4,21 @@
   "title": "How to record data for reinforcement learning agent from any Linux game (2020)",
   "date": "2022-03-11T02:10:47Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "linux",
+    "reinforcement-learning"
+  ],
+  "summary": "According to Medium, a 2020 guide shows how to capture data from Linux games for training a reinforcement learning agent.",
+  "key_points": [
+    "Medium published a 2020 guide on gathering Linux game data for RL agents"
+  ],
+  "why_it_matters": "Developers can collect gameplay signals from ordinary Linux titles to train reinforcement learning agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical method widens who can gather RL training data from games.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://medium.com/asap-report/how-to-record-data-for-reinforcement-learning-agent-from-any-game-on-linux-5660733a5ee8",
@@ -27,6 +37,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:46Z"
 }

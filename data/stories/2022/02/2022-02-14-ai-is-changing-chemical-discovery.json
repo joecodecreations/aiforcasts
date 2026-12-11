@@ -3,15 +3,20 @@
   "slug": "ai-is-changing-chemical-discovery",
   "title": "AI is changing chemical discovery",
   "date": "2022-02-14T20:03:30Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "the gradient"
+  ],
+  "summary": "An article in The Gradient reviews prominent applications of artificial intelligence in chemistry, which it describes as the parent discipline of the protein folding problem.",
+  "key_points": [
+    "The Gradient surveys major applications of artificial intelligence in chemistry",
+    "The piece notes that chemistry is the parent discipline of protein folding"
+  ],
+  "why_it_matters": "Broader use of AI in chemistry can accelerate how researchers discover and study new compounds.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "AI accelerates chemical discovery, supporting advances in materials and medicine",
+    "score": 25,
+    "why": "AI tools in chemistry can speed up scientific research and chemical discovery.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:39Z"
 }

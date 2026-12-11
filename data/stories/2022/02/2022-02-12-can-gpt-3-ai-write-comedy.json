@@ -1,19 +1,22 @@
 {
   "id": "s-131849de230d",
   "slug": "can-gpt-3-ai-write-comedy",
-  "title": "Can GPT-3 AI write comedy?",
+  "title": "Substack post examines whether GPT-3 can write comedy",
   "date": "2022-02-12T12:10:12Z",
   "category": "models",
   "tags": [
-    "gpt-3"
+    "gpt-3",
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on Substack on February 12, 2022, examines whether the GPT-3 artificial intelligence model is capable of writing comedy.",
+  "key_points": [
+    "A Substack post explores whether GPT-3 can generate comedy"
+  ],
+  "why_it_matters": "Testing language models on creative tasks like comedy helps clarify the limits of current text generation systems.",
   "outlook": {
     "side": "good",
     "score": 5,
-    "why": "Explores creative writing capabilities of GPT-3 in a low-stakes comedy experiment",
+    "why": "Exploring creative uses of language models tests their capabilities in everyday writing tasks.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:39Z"
 }

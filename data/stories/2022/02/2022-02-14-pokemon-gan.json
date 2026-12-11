@@ -1,17 +1,23 @@
 {
   "id": "s-3fa10cb14e59",
   "slug": "pokemon-gan",
-  "title": "Pokemon GAN",
+  "title": "Pokemon GAN app generates new Pokemon images on Hugging Face",
   "date": "2022-02-14T17:02:45Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hugging face",
+    "pokemon"
+  ],
+  "summary": "A Pokemon GAN app hosted on Hugging Face lets users generate new Pokemon pictures from a chosen or random seed number. The interface displays each generated image alongside its seed and lets users keep a history of generated images.",
+  "key_points": [
+    "Users can pick a specific seed number or choose one at random to generate a Pokemon image",
+    "The Hugging Face app displays the seed used and maintains a history of generated images"
+  ],
+  "why_it_matters": "Accessible web demos make generative image models easy for non-specialists to test and explore.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Open-source generative model demonstrates creative image synthesis in an accessible project",
+    "why": "Public web demos make generative models accessible for creative experimentation.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:39Z"
 }

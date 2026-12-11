@@ -1,16 +1,25 @@
 {
   "id": "s-4777b4fe929a",
   "slug": "reshaping-human-body-types-with-ai",
-  "title": "Reshaping Human Body Types with AI",
+  "title": "Reshaping human body types with AI",
   "date": "2022-03-31T11:29:45Z",
   "category": "research",
   "tags": [
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Unite.AI covers a China-based research collaboration that reshapes human body types in photos. The system pairs a twin neural encoder with a parametric body model so an end user can modulate appearance in images.",
+  "key_points": [
+    "China research collaboration reshapes body types in images",
+    "Twin neural encoder works with a parametric body model",
+    "End users can modulate how a body appears"
+  ],
+  "why_it_matters": "Body-reshaping image tools affect creators, privacy, and synthetic depictions of people.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Realistic body-altering image tools enable more synthetic human manipulation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.unite.ai/reshaping-human-body-types-with-ai/",
@@ -33,6 +42,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:57Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

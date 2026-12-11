@@ -1,19 +1,23 @@
 {
   "id": "s-1c1d1a4b0f6d",
   "slug": "choose-your-own-adventure-ai-dungeon-games",
-  "title": "Choose-Your-Own-Adventure AI Dungeon Games",
+  "title": "Choose-Your-Own-Adventure AI dungeon games",
   "date": "2022-01-03T15:49:35Z",
-  "category": "models",
+  "category": "products",
   "tags": [
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay on gwern.net proposes adapting open-ended text adventure games powered by neural networks such as GPT-3 into hypertext Choose Your Own Adventure formats. According to the post, running unconstrained AI dungeon games is too costly, and a branching hypertext structure could make them practical while supporting new forms of gameplay.",
+  "key_points": [
+    "Text adventure games powered by models like GPT-3 are currently too expensive to run",
+    "Converting them into Choose Your Own Adventure hypertext games could make them feasible",
+    "The gwern.net proposal argues the format also enables new types of gameplay"
+  ],
+  "why_it_matters": "Structuring AI-generated games as branching hypertext could lower compute costs for developers building interactive fiction with large language models.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Routine interactive entertainment application using generative AI",
+    "score": 15,
+    "why": "Finding cheaper ways to run language-model games expands creative and interactive applications for users.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:41Z"
 }

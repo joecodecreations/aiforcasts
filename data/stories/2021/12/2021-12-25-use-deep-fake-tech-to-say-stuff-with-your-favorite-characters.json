@@ -1,17 +1,22 @@
 {
   "id": "s-d43414fa750b",
   "slug": "use-deep-fake-tech-to-say-stuff-with-your-favorite-characters",
-  "title": "Use deep fake tech to say stuff with your favorite characters",
+  "title": "FakeYou generates AI voices and videos of popular characters",
   "date": "2021-12-25T23:29:31Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "fakeyou"
+  ],
+  "summary": "According to fakeyou.com, FakeYou uses deepfake technology so users can make favorite characters speak chosen lines. The service generates both voices and videos with AI.",
+  "key_points": [
+    "FakeYou creates AI voices and videos of known characters",
+    "The site markets the feature as deepfake technology"
+  ],
+  "why_it_matters": "Character voice and video cloning lowers the barrier to synthetic media that can mislead audiences.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Makes deepfake tools more accessible for generating synthetic character speech",
+    "score": -40,
+    "why": "Consumer deepfake voices and videos raise misuse and deception risks",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

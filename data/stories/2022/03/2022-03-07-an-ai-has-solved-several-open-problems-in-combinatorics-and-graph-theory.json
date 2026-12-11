@@ -4,11 +4,22 @@
   "title": "An AI has solved several open problems in combinatorics and graph theory",
   "date": "2022-03-07T16:02:47Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "alphago",
+    "quanta magazine"
+  ],
+  "summary": "According to Quanta Magazine, researchers built a computer program modeled on AI systems such as AlphaGo. The system resolved multiple previously unsolved questions in both graph theory and combinatorics.",
+  "key_points": [
+    "The computer program draws on the design of AI systems such as AlphaGo",
+    "It resolved multiple open problems across graph theory and combinatorics"
+  ],
+  "why_it_matters": "AI methods originally developed for games can be adapted to make progress on open mathematical problems.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "AI systems solving open mathematical problems points toward accelerated scientific and mathematical discovery.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.quantamagazine.org/in-new-math-proofs-artificial-intelligence-plays-to-win-20220307/",
@@ -31,6 +42,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:00Z"
 }

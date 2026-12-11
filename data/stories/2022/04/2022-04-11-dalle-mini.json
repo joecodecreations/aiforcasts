@@ -1,14 +1,25 @@
 {
   "id": "s-6668cbb8bcd1",
   "slug": "dalle-mini",
-  "title": "DALL·E Mini",
+  "title": "DALL·E Mini turns short text prompts into image galleries",
   "date": "2022-04-11T21:42:29Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "hugging face"
+  ],
+  "summary": "Hugging Face hosts DALL·E Mini, which builds a batch of pictures from a brief written prompt when users press Run. Matching images show up in a gallery, and people can keep copies of the ones they want.",
+  "key_points": [
+    "DALL·E Mini is available on Hugging Face",
+    "Users type a short prompt and press Run to get images",
+    "Results appear in a gallery and can be saved"
+  ],
+  "why_it_matters": "Anyone can try text-to-image generation through a simple hosted demo without building a model stack.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open hosted image generation widens everyday access to creative AI tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/spaces/dalle-mini/dalle-mini",
@@ -31,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:49Z"
 }

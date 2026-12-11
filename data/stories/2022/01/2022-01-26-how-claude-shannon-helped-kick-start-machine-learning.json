@@ -3,17 +3,20 @@
   "slug": "how-claude-shannon-helped-kick-start-machine-learning",
   "title": "How Claude Shannon helped kick-start machine learning",
   "date": "2022-01-26T11:19:11Z",
-  "category": "products",
+  "category": "research",
   "tags": [
-    "claude"
+    "claude shannon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "IEEE Spectrum recounts how Claude Shannon, known as the father of information theory, also helped lay groundwork for machine learning and AI.",
+  "key_points": [
+    "IEEE Spectrum traces Claude Shannon's role in early machine learning",
+    "Shannon is known as the father of information theory"
+  ],
+  "why_it_matters": "Shannon's information-theory work still frames ideas used across modern AI systems.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Historical ML foundations piece; mild positive scientific context",
+    "score": 5,
+    "why": "Information-theory foundations still underpin today's machine learning",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:07Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

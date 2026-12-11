@@ -1,19 +1,26 @@
 {
   "id": "s-ca134490dba1",
   "slug": "launch-hn-mutableai-yc-w22-automatically-clean-jupyter-notebooks-using",
-  "title": "Launch HN: MutableAI (YC W22) – Automatically clean Jupyter notebooks using AI",
+  "title": "MutableAI launches to clean Jupyter notebooks with AI",
   "date": "2022-02-24T18:39:07Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "openai"
+    "mutableai",
+    "yc w22",
+    "openai codex",
+    "jupyter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Omar, founder and CEO of MutableAI (YC W22), launched the company on Hacker News. MutableAI turns Jupyter notebook code into production-quality Python using OpenAI Codex plus programming-language metaprogramming. He describes a path from a theoretical physics PhD dropout to data scientist and software work.",
+  "key_points": [
+    "MutableAI is a YC W22 startup led by founder and CEO Omar",
+    "It converts Jupyter notebook code into production-quality Python",
+    "The stack combines OpenAI Codex with PL metaprogramming"
+  ],
+  "why_it_matters": "Data scientists can move notebook experiments toward cleaner, production-ready Python with less manual cleanup.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "AI notebook cleanup product launch boosts researcher and developer productivity",
+    "score": 18,
+    "why": "Developer tooling that cleans notebooks mildly aids everyday AI productivity.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +41,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:01Z"
 }

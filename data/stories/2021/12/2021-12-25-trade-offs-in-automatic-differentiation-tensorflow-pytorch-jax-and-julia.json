@@ -1,19 +1,26 @@
 {
   "id": "s-a37e54985280",
   "slug": "trade-offs-in-automatic-differentiation-tensorflow-pytorch-jax-and-julia",
-  "title": "Trade-Offs in Automatic Differentiation: TensorFlow, PyTorch, Jax, and Julia",
+  "title": "Trade-offs in automatic differentiation: TensorFlow, PyTorch, Jax, and Julia",
   "date": "2021-12-25T11:50:37Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
-    "pytorch"
+    "tensorflow",
+    "pytorch",
+    "jax",
+    "julia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Stochastic Lifestyle piece compares automatic differentiation in TensorFlow, PyTorch, Jax, and Julia. It argues each library reflects engineering choices aimed at different domains and use cases rather than a single best option. The author walks through those trade-offs by tracing how the libraries evolved for the workloads they were built to serve.",
+  "key_points": [
+    "Compares autodiff design in TensorFlow, PyTorch, Jax, and Julia",
+    "Frames differences as domain-driven engineering trade-offs",
+    "Published by Stochastic Lifestyle"
+  ],
+  "why_it_matters": "Builders choosing frameworks need clear trade-offs when picking autodiff tools for research or production.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Compares machine learning frameworks to support better engineering choices",
+    "score": 10,
+    "why": "Clearer framework trade-offs help practitioners pick suitable tools",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

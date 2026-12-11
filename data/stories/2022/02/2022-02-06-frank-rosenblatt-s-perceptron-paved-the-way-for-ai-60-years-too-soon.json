@@ -1,17 +1,25 @@
 {
   "id": "s-895c372804c5",
   "slug": "frank-rosenblatt-s-perceptron-paved-the-way-for-ai-60-years-too-soon",
-  "title": "Frank Rosenblatt's perceptron paved the way for AI 60 years too soon (2019)",
+  "title": "Frank Rosenblatt's perceptron paved the way for AI 60 years too soon",
   "date": "2022-02-06T19:36:54Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "frank rosenblatt",
+    "cornell",
+    "perceptron"
+  ],
+  "summary": "The Cornell Chronicle revisits Frank Rosenblatt’s early perceptron research as Cornell’s Faculty of Computing and Information Science marks its 20th year. The piece presents that work as arriving far ahead of its time and as part of Cornell’s computing history.",
+  "key_points": [
+    "Cornell Chronicle profiles Frank Rosenblatt’s early perceptron research",
+    "Piece links the work to Cornell’s computing history and a faculty anniversary",
+    "Perceptron research is framed as arriving about 60 years early"
+  ],
+  "why_it_matters": "Histories of the perceptron remind practitioners how early neural ideas shaped today’s systems.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Historical profile highlights foundational neural network research that enabled modern AI",
+    "why": "Historical perceptron research underpins today’s neural network lineage",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:44Z"
 }

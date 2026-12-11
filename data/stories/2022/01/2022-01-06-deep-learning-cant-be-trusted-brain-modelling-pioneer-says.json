@@ -1,17 +1,24 @@
 {
   "id": "s-3baec25f58f0",
   "slug": "deep-learning-cant-be-trusted-brain-modelling-pioneer-says",
-  "title": "Deep learning can’t be trusted, brain modelling pioneer says",
+  "title": "Deep learning can't be trusted, brain modelling pioneer says",
   "date": "2022-01-06T22:00:45Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "grossberg",
+    "art"
+  ],
+  "summary": "Stephen Grossberg argues that deep learning cannot be trusted and that his ART model is a better approach, according to IEEE Spectrum.",
+  "key_points": [
+    "Stephen Grossberg says deep learning cannot be trusted",
+    "He presents his ART model as a stronger alternative",
+    "IEEE Spectrum covers the critique"
+  ],
+  "why_it_matters": "Challenges to deep learning reliability shape how researchers and regulators weigh model trust.",
   "outlook": {
-    "side": "bad",
-    "score": -30,
-    "why": "Warns that current deep learning systems cannot be trusted",
+    "side": "good",
+    "score": 10,
+    "why": "Public critique of deep learning trust supports safer evaluation of AI",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:24Z"
 }

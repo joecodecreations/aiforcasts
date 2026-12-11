@@ -1,20 +1,26 @@
 {
   "id": "s-6fe5234a7a4e",
   "slug": "pytorch-on-apple-m1-max-gpus-with-shark-faster-than-tensorflow-metal",
-  "title": "PyTorch on Apple M1 MAX GPUs with SHARK – faster than TensorFlow-Metal",
+  "title": "PyTorch on Apple M1 MAX GPUs with SHARK runs faster than TensorFlow-Metal",
   "date": "2022-02-22T22:39:37Z",
   "category": "hardware",
   "tags": [
     "pytorch",
-    "apple"
+    "apple m1 max",
+    "shark",
+    "tensorflow-metal",
+    "nod.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from nod.ai says that running PyTorch on Apple M1 MAX GPUs using SHARK achieves faster performance than TensorFlow-Metal on the same hardware.",
+  "key_points": [
+    "nod.ai reports that SHARK accelerates PyTorch workloads on Apple M1 MAX GPUs",
+    "The setup reportedly outperforms TensorFlow-Metal"
+  ],
+  "why_it_matters": "Faster PyTorch execution on Apple silicon gives developers more viable local hardware options for training and running AI models.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Faster PyTorch execution on consumer Apple GPUs lowers barriers to local ML",
+    "score": 15,
+    "why": "Faster local AI execution on consumer chips lowers hardware barriers for developers.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:21Z"
 }

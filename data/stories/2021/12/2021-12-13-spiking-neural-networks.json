@@ -1,17 +1,23 @@
 {
   "id": "s-46c0fff1e9e0",
   "slug": "spiking-neural-networks",
-  "title": "Spiking Neural Networks",
+  "title": "Spiking neural networks",
   "date": "2021-12-13T20:31:07Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "spiking neural networks",
+    "anil ananthaswamy"
+  ],
+  "summary": "The Simons Institute for the Theory of Computing published a piece on spiking neural networks. It was written by Anil Ananthaswamy, the institute's Science Communicator in Residence.",
+  "key_points": [
+    "Anil Ananthaswamy wrote about spiking neural networks for the Simons Institute",
+    "Ananthaswamy serves as Science Communicator in Residence at the institute"
+  ],
+  "why_it_matters": "Explainers from research institutions help readers and engineers follow developments in neural network architectures.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Spiking neural network coverage is routine research progress on alternative architectures",
+    "score": 10,
+    "why": "Public science communication makes neural network research more accessible.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:55Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-a475da9f2daf",
   "slug": "anatomy-of-an-ai-system-2018",
-  "title": "Anatomy of an AI System (2018)",
+  "title": "Anatomy of an AI System maps Amazon Echo labor and resources",
   "date": "2022-03-10T13:57:26Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
-    "amazon"
+    "amazon-echo",
+    "kate-crawford",
+    "vladan-joler"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In their 2018 project Anatomy of an AI System, Kate Crawford and Vladan Joler chart the Amazon Echo through human labor, data flows, and planetary resource use.",
+  "key_points": [
+    "Kate Crawford and Vladan Joler published the project in 2018",
+    "The Amazon Echo is used to map labor, data, and resources"
+  ],
+  "why_it_matters": "It exposes the human and environmental costs behind everyday consumer AI devices.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "System anatomy maps AI supply chains to labor extraction and ecological strain",
+    "score": -25,
+    "why": "Maps hidden labor and planetary resource costs behind consumer AI hardware.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:46Z"
 }

@@ -1,20 +1,27 @@
 {
   "id": "s-76f5eccf8240",
   "slug": "natspeech-high-quality-text-to-speech-implementation-with-huggingface",
-  "title": "NATSpeech: High Quality Text-to-Speech Implementation with HuggingFace Demo",
+  "title": "NATSpeech: high quality text-to-speech implementation with HuggingFace demo",
   "date": "2022-02-17T05:52:08Z",
   "category": "open-source",
   "tags": [
-    "hugging-face",
+    "natspeech",
+    "huggingface",
+    "portaspeech",
+    "diffspeech",
     "pytorch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NATSpeech is a non-autoregressive text-to-speech framework released on GitHub with a HuggingFace demo. It includes official PyTorch code for PortaSpeech from NeurIPS 2021 and DiffSpeech from AAAI 2022.",
+  "key_points": [
+    "NATSpeech is a non-autoregressive text-to-speech framework",
+    "Official PyTorch code covers PortaSpeech and DiffSpeech",
+    "A HuggingFace demo accompanies the GitHub release"
+  ],
+  "why_it_matters": "Developers can adopt open NAR-TTS models with ready PyTorch code and a public demo.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Open-source text-to-speech implementation widens access to speech synthesis tools",
+    "why": "Open TTS code and demos widen access to speech synthesis tools",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +46,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:32Z"
 }

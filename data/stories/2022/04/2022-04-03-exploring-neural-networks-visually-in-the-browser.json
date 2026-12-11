@@ -1,17 +1,23 @@
 {
   "id": "s-0b2b8660ba7d",
   "slug": "exploring-neural-networks-visually-in-the-browser",
-  "title": "Exploring Neural Networks Visually in the Browser",
+  "title": "Exploring neural networks visually in the browser",
   "date": "2022-04-03T08:46:23Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "casey primozic"
+  ],
+  "summary": "Casey Primozic's Blog describes an in-browser sandbox for creating and training neural nets with live visualization. The post explains the tool's design, how to use it, implementation choices, and lessons from experiments.",
+  "key_points": [
+    "In-browser sandbox supports building and training neural nets",
+    "Write-up covers usage, implementation, and experiment findings",
+    "Published on Casey Primozic's Blog"
+  ],
+  "why_it_matters": "An interactive browser tool makes it easier for learners to see how neural networks behave.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Interactive browser tool makes neural network concepts more accessible and understandable",
+    "score": 15,
+    "why": "Visual hands-on tools improve access to neural network learning",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

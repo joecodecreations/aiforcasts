@@ -4,14 +4,19 @@
   "title": "Dual use of artificial-intelligence-powered drug discovery",
   "date": "2022-03-16T12:49:28Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nature"
+  ],
+  "summary": "According to Nature, an international security conference examined how AI tools built for drug discovery could be repurposed to design biochemical weapons from scratch. What began as a thought experiment progressed into a computational proof.",
+  "key_points": [
+    "An international security conference examined dual-use risks in AI drug discovery tools",
+    "Researchers turned a thought experiment about biochemical weapon design into a computational proof"
+  ],
+  "why_it_matters": "Developers and regulators of biological AI models face concrete dual-use risks that could enable automated biochemical weapon design.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Dual-use drug discovery framing highlights AI toxin and bioweapon misuse risk",
+    "score": -65,
+    "why": "Shows AI drug discovery tools can be misused to design biochemical weapons.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:17Z"
 }

@@ -4,14 +4,19 @@
   "title": "Deepstack: Open-Source AI Server",
   "date": "2022-01-18T08:42:13Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "deepstack"
+  ],
+  "summary": "According to deepstack.cc, Deepstack is an open-source AI server. The site presents Deepstack as open-source software that acts as an AI server for users and developers.",
+  "key_points": [
+    "Deepstack is framed as an open-source AI server",
+    "deepstack.cc published the Deepstack project listing"
+  ],
+  "why_it_matters": "Developers get an open-source AI server option they can run and inspect themselves.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Open-source AI server increases local accessible model deployment",
+    "score": 20,
+    "why": "Open-source AI server widens access beyond closed proprietary tools",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:34Z"
 }

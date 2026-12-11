@@ -1,16 +1,26 @@
 {
   "id": "s-db69dc072cd6",
   "slug": "nvidias-new-ai-instant-neural-graphics",
-  "title": "Nvidia’s New AI: Instant Neural Graphics",
+  "title": "NVIDIA introduces Instant Neural Graphics research",
   "date": "2022-02-20T20:12:46Z",
-  "category": "hardware",
+  "category": "research",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "lambda",
+    "youtube"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A YouTube video covers a new AI research paper from NVIDIA on Instant Neural Graphics Primitives, presenting the company's work on instant neural graphics.",
+  "key_points": [
+    "NVIDIA published a paper on Instant Neural Graphics Primitives",
+    "A YouTube video featured the research alongside a promotion for Lambda's GPU Cloud"
+  ],
+  "why_it_matters": "Advances in neural graphics research can speed up how developers and studios generate and render digital visuals.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New neural graphics research from NVIDIA points to faster and more capable visual computing tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=j8tMk-GE8hY",
@@ -33,6 +43,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:21Z"
 }

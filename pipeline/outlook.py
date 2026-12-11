@@ -38,7 +38,7 @@ VERSION = 1
 CATEGORY_PRIOR = {
     "biology": 14, "math": 12, "science": 12, "research": 6, "open-source": 6, "robotics": 3,
     "models": 4, "products": 4, "hardware": 2, "funding": 2, "companies": 1,
-    "policy": -3, "society": -8, "safety": -12, "security": -12, "hacking": -18,
+    "legal": -2, "policy": -3, "society": -8, "safety": -12, "security": -12, "hacking": -18,
 }
 
 # (pattern, weight). Patterns are regex fragments matched on word boundaries, case-insensitive.

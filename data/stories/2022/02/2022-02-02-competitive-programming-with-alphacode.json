@@ -1,17 +1,23 @@
 {
   "id": "s-054b2c863b88",
   "slug": "competitive-programming-with-alphacode",
-  "title": "Competitive Programming with AlphaCode",
+  "title": "Google DeepMind announces AlphaCode for competitive programming",
   "date": "2022-02-02T16:13:55Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "google deepmind",
+    "alphacode"
+  ],
+  "summary": "Google DeepMind announced AlphaCode, an AI system aimed at solving novel competitive programming problems and reaching a new milestone in the field, according to the company.",
+  "key_points": [
+    "Google DeepMind introduced AlphaCode for competitive programming",
+    "The company says the system solves novel problems and sets a new milestone"
+  ],
+  "why_it_matters": "Systems that solve novel programming problems signal expanding AI capabilities in software engineering and algorithmic problem solving.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "AlphaCode competitive programming shows AI coding productivity gains",
+    "score": 20,
+    "why": "Advancing AI problem-solving in competitive programming can lead to more capable coding assistants for developers.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

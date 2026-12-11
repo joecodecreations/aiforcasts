@@ -47,6 +47,7 @@
       <a href="{{ u('/') }}"{% if home %} aria-current="page"{% endif %}>The briefing</a>
       <a href="{{ u('/data/') }}"{% if path.startswith('/data/') %} aria-current="page"{% endif %}>The data</a>
       <a href="{{ u('/superintelligence/') }}"{% if path.startswith('/superintelligence/') %} aria-current="page"{% endif %}>Superintelligence</a>
+      <a href="{{ u('/benchmarks/') }}"{% if path.startswith('/benchmarks/') %} aria-current="page"{% endif %}>Benchmarks</a>
       <a href="{{ u('/predictions/') }}"{% if path.startswith('/predictions/') %} aria-current="page"{% endif %}>Predictions</a>
     </nav>
     <div class="tools">

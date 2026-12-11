@@ -3,17 +3,20 @@
   "slug": "modeling-uncertainty-with-pytorch",
   "title": "Modeling Uncertainty with PyTorch",
   "date": "2022-01-07T14:58:11Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
     "pytorch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to romainstrock.com, a January 2022 write-up discusses modeling uncertainty with PyTorch. The article was published on that site with the same focus stated in its title.",
+  "key_points": [
+    "romainstrock.com published a piece on modeling uncertainty with PyTorch",
+    "The article appeared in January 2022"
+  ],
+  "why_it_matters": "Builders using PyTorch get a published resource on representing model uncertainty.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Supports model reliability and safety by modeling prediction uncertainty",
+    "score": 10,
+    "why": "Documents ways to handle uncertainty when using PyTorch",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:24Z"
 }

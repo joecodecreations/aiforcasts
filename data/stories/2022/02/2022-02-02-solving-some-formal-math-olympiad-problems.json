@@ -1,17 +1,27 @@
 {
   "id": "s-b875ed75336e",
   "slug": "solving-some-formal-math-olympiad-problems",
-  "title": "Solving some formal math olympiad problems",
+  "title": "OpenAI builds Lean neural theorem prover that solves math olympiad problems",
   "date": "2022-02-02T18:22:24Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openai",
+    "lean",
+    "amc12",
+    "aime",
+    "imo"
+  ],
+  "summary": "OpenAI developed a neural theorem prover for the Lean proof assistant that learned to solve difficult high-school math olympiad problems, according to the company. The system solved problems from the AMC12 and AIME contests along with 2 problems adapted from the IMO.",
+  "key_points": [
+    "OpenAI created a neural theorem prover built for the Lean proof assistant",
+    "The system solved high-school competition problems from AMC12 and AIME",
+    "It also solved 2 problems adapted from the IMO"
+  ],
+  "why_it_matters": "Automated theorem provers that handle olympiad-level math point toward stronger AI tools for formal verification and mathematical research.",
   "outlook": {
     "side": "good",
-    "score": 70,
-    "why": "AI solving formal math olympiad problems accelerates scientific reasoning",
+    "score": 30,
+    "why": "Progress in formal theorem proving supports verifiable mathematics and more reliable software and hardware verification.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +46,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

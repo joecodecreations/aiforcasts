@@ -1,20 +1,23 @@
 {
   "id": "s-71166d36db2f",
   "slug": "chatbots-still-dumb-after-all-these-years",
-  "title": "Chatbots: Still dumb after all these years",
+  "title": "Chatbots still lack understanding for genuine conversation",
   "date": "2022-01-06T16:27:09Z",
   "category": "products",
   "tags": [
     "google",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Mind Matters piece says Google and OpenAI still overstate how human-like their chatbot models are. The algorithms, it argues, do not grasp meaning well enough for genuine dialogue.",
+  "key_points": [
+    "Mind Matters criticizes Google and OpenAI chatbot claims",
+    "Article says current algorithms fall short of genuine dialogue"
+  ],
+  "why_it_matters": "Limits on chatbot understanding affect how businesses and the public should deploy conversational AI.",
   "outlook": {
     "side": "bad",
-    "score": -10,
-    "why": "Highlights persistent limitations and unreliability in chatbot systems",
+    "score": -20,
+    "why": "Persistent lack of understanding points to unreliable conversational AI",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:24Z"
 }

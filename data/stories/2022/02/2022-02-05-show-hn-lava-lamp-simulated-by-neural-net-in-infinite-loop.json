@@ -1,17 +1,24 @@
 {
   "id": "s-39c9691fd4f4",
   "slug": "show-hn-lava-lamp-simulated-by-neural-net-in-infinite-loop",
-  "title": "Show HN: Lava lamp simulated by neural net in infinite loop",
+  "title": "Duralava neural network simulates a lava lamp in an infinite loop",
   "date": "2022-02-05T15:52:57Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "duralava",
+    "muxamilian",
+    "github"
+  ],
+  "summary": "A GitHub project called duralava, published under the account muxamilian, uses a neural network to simulate a lava lamp running in an infinite loop, according to its repository listing.",
+  "key_points": [
+    "The open-source project duralava runs on GitHub under the muxamilian account",
+    "Its neural network generates an endless simulation of a lava lamp"
+  ],
+  "why_it_matters": "Small open-source experiments demonstrate creative ways neural networks can generate continuous visual simulations.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Open creative neural-net demo expands playful accessible AI experimentation",
+    "score": 10,
+    "why": "Open-source neural network projects encourage experimentation and accessible learning in generative modeling.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

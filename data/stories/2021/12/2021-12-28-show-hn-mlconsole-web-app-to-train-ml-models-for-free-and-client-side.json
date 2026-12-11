@@ -1,14 +1,24 @@
 {
   "id": "s-0cd2d3175286",
   "slug": "show-hn-mlconsole-web-app-to-train-ml-models-for-free-and-client-side",
-  "title": "Show HN: MLConsole – web app to train ML models, for free and client-side",
+  "title": "MLConsole lets users train machine learning models for free in the browser",
   "date": "2021-12-28T18:59:38Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "mlconsole"
+  ],
+  "summary": "MLConsole is a free web application that lets users train machine learning models client-side without writing code, according to mlconsole.com. Users select a target column to predict, and the tool handles the rest of the model-building process.",
+  "key_points": [
+    "MLConsole is a free web app for training machine learning models client-side",
+    "Users build models without writing code by selecting a column to predict"
+  ],
+  "why_it_matters": "Free, client-side, no-code tools lower the barrier for non-programmers to train and test machine learning models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Free, browser-based no-code tools broaden access to machine learning for everyday users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mlconsole.com",
@@ -27,6 +37,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:04Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:41Z"
 }

@@ -5,15 +5,19 @@
   "date": "2022-04-04T19:41:10Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "xy-problem"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to nt4tn.net, OpenAI has solved the XY problem. The outlet credits OpenAI with resolving that problem and treats the outcome as a company achievement.",
+  "key_points": [
+    "nt4tn.net says OpenAI solved the XY problem",
+    "The report credits OpenAI with the result"
+  ],
+  "why_it_matters": "Builders tracking OpenAI progress may treat an XY problem fix as a practical capability signal.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Reports AI progress in understanding underlying user intent to solve problems",
+    "score": 10,
+    "why": "Reported problem solution suggests incremental progress on a named technical issue",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

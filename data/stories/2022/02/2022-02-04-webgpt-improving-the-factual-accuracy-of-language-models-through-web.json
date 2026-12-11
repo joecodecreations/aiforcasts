@@ -1,16 +1,26 @@
 {
   "id": "s-17bfa757b269",
   "slug": "webgpt-improving-the-factual-accuracy-of-language-models-through-web",
-  "title": "Webgpt: Improving the factual accuracy of language models through web browsing",
+  "title": "OpenAI fine-tunes GPT-3 as Webgpt to improve factual accuracy via web browsing",
   "date": "2022-02-04T18:44:49Z",
   "category": "models",
   "tags": [
+    "openai",
+    "webgpt",
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "OpenAI introduced Webgpt, a version of GPT-3 fine-tuned to answer open-ended questions with greater factual accuracy by using a text-based web browser, according to the company.",
+  "key_points": [
+    "OpenAI fine-tuned GPT-3 to operate a text-based web browser",
+    "Webgpt is designed to improve factual accuracy on open-ended questions"
+  ],
+  "why_it_matters": "Connecting language models to live web search addresses factual errors and makes AI assistants more reliable for users.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Improving the factual accuracy of language models reduces misinformation and makes AI answers more trustworthy.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/blog/webgpt/",
@@ -33,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

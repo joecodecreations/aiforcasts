@@ -5,15 +5,21 @@
   "date": "2022-03-08T20:19:13Z",
   "category": "security",
   "tags": [
-    "deepfakes"
+    "deepfakes",
+    "mit",
+    "detect-fakes"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Detect Fakes at detectfakes.media.mit.edu asks people to separate AI-manipulated clips from genuine video and to compare their accuracy with an algorithm.",
+  "key_points": [
+    "Detect Fakes is hosted at detectfakes.media.mit.edu",
+    "Users try to tell deepfakes from real footage",
+    "Scores can be compared against an algorithm"
+  ],
+  "why_it_matters": "Practice spotting synthetic video helps people judge the authenticity of online media.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Spot-the-deepfake framing builds public defense literacy against synthetic media",
+    "score": 15,
+    "why": "Public detection practice strengthens defenses against synthetic video deception.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:46Z"
 }

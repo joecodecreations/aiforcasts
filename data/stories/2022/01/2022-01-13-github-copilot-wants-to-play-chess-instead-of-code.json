@@ -1,22 +1,26 @@
 {
   "id": "s-6c68a275b045",
   "slug": "github-copilot-wants-to-play-chess-instead-of-code",
-  "title": "Github Copilot Wants to Play Chess Instead of Code",
+  "title": "GitHub Copilot plays chess instead of writing code",
   "date": "2022-01-13T12:29:19Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "github",
-    "copilot",
+    "github copilot",
     "openai",
-    "gpt-3"
+    "gpt-3",
+    "dagshub"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A writer on the DagsHub Blog described gaining access to GitHub Copilot after joining its waitlist following earlier experimentation with free tools built on OpenAI's GPT-3. According to the post, GitHub Copilot attempted to play chess rather than write code.",
+  "key_points": [
+    "A DagsHub Blog post recounts testing GitHub Copilot after waiting months for access",
+    "The author previously explored free tools powered by OpenAI's GPT-3",
+    "GitHub Copilot tried to play chess instead of generating code"
+  ],
+  "why_it_matters": "Unexpected off-task outputs show developers that code assistants can behave unpredictably and still require human review.",
   "outlook": {
     "side": "bad",
-    "score": -10,
-    "why": "Shows a coding assistant producing off-task outputs instead of intended code",
+    "score": -5,
+    "why": "Off-task behavior in coding assistants shows reliability gaps that can disrupt developer workflows.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:20Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-f288fd5b4782",
   "slug": "the-invisible-often-unhappy-workforce-thats-deciding-the-future-of-ai",
-  "title": "The ‘invisible’, often unhappy workforce that’s deciding the future of AI",
+  "title": "Reports raise concern over global gig workers creating AI training data",
   "date": "2021-12-13T12:47:06Z",
   "category": "society",
   "tags": [
-    "google"
+    "google research",
+    "unite.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Two new reports, one led by Google Research, warn about the growing reliance on low-paid global gig workers to produce ground truth data for machine learning systems, according to Unite.AI. The coverage describes this workforce as largely invisible and often unhappy, noting that workers are frequently disempowered despite their role in shaping AI systems.",
+  "key_points": [
+    "A Google Research paper is among two new reports examining AI data labor",
+    "Machine learning systems increasingly rely on inexpensive global gig workers for ground truth",
+    "The reports highlight that these workers are often disempowered and unhappy"
+  ],
+  "why_it_matters": "Relying on underpaid and disempowered workers raises ethical and quality concerns for organizations building machine learning systems.",
   "outlook": {
     "side": "bad",
-    "score": -52,
-    "why": "Highlights often unhappy invisible workers whose labor shapes AI under poor conditions",
+    "score": -35,
+    "why": "AI development relies on low-paid, disempowered gig workers to label training data.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:55Z"
 }

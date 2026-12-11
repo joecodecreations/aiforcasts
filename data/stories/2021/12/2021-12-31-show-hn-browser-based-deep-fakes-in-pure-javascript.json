@@ -1,17 +1,22 @@
 {
   "id": "s-fcfdda4a93e4",
   "slug": "show-hn-browser-based-deep-fakes-in-pure-javascript",
-  "title": "Show HN: Browser based deep fakes in pure JavaScript",
+  "title": "Browser-based deep fakes in pure JavaScript",
   "date": "2021-12-31T22:17:36Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "javascript",
+    "filter.mot.omg.lol"
+  ],
+  "summary": "A project shared on filter.mot.omg.lol demonstrates browser-based deep fakes built in pure JavaScript. Posted on December 31, 2021, the tool runs deep fake generation directly inside a web browser.",
+  "key_points": [
+    "A project on filter.mot.omg.lol runs browser-based deep fakes in pure JavaScript"
+  ],
+  "why_it_matters": "Running deep fake generation directly in a web browser lowers the technical barrier for creating synthetic media.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Lowers the barrier to creating deepfakes directly in web browsers",
+    "score": -20,
+    "why": "Browser-based deep fake tools make synthetic media easier to produce and harder to control.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:41Z"
 }

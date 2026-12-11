@@ -1,14 +1,26 @@
 {
   "id": "s-760d9b09f286",
   "slug": "ai-generated-faces-are-more-trustworthy-than-real-faces-say-researchers",
-  "title": "AI generated faces are more trustworthy than real faces say researchers",
+  "title": "AI-generated faces rated more trustworthy than real ones, researchers say",
   "date": "2022-02-19T19:48:32Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "security",
+  "tags": [
+    "lancaster university",
+    "stylegan2"
+  ],
+  "summary": "Researchers at Lancaster University report that people cannot tell the difference between real faces and synthetic faces created with StyleGAN2, and even rate the AI-generated faces as more trustworthy. The researchers are calling for safeguards to curb deepfakes.",
+  "key_points": [
+    "Study participants could not distinguish StyleGAN2-generated faces from real human faces",
+    "Researchers found that AI-generated faces were perceived as more trustworthy than real ones",
+    "The Lancaster University team is urging safeguards against deepfakes"
+  ],
+  "why_it_matters": "Highly realistic synthetic faces that people trust more than real ones increase the risk of online deception and raise urgency for deepfake safeguards.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Indistinguishable AI-generated faces that seem more trustworthy increase the risk of deceptive deepfakes.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lancaster.ac.uk/news/ai-generated-faces-are-more-trustworthy-than-real-faces-say-researchers-who-warn-of-deep-fakes",
@@ -31,6 +43,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:21Z"
 }

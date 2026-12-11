@@ -1,14 +1,24 @@
 {
   "id": "s-a2f325e018d6",
   "slug": "ai-research-trends-sort-arxiv-papers-by-its-popularity-on-social-media",
-  "title": "AI Research Trends:Sort ArXiv papers by its popularity on social media sites",
+  "title": "Tool ranks ArXiv AI papers by social media popularity",
   "date": "2021-12-24T08:45:58Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "According to mavenlin.github.io, an AI Research Trends project sorts ArXiv papers by how popular they are on social media sites.",
+  "key_points": [
+    "Ranks ArXiv papers using social media popularity",
+    "Presented as an AI research trends view on mavenlin.github.io"
+  ],
+  "why_it_matters": "Sorting papers by social attention helps researchers spot work drawing wide discussion.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Social ranking helps surface widely discussed AI research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mavenlin.github.io/ai_research_trends/",
@@ -27,6 +37,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:59Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

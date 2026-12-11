@@ -1,14 +1,26 @@
 {
   "id": "s-256b7ea92208",
   "slug": "lattice-gauge-equivariant-convolutional-neural-networks",
-  "title": "Lattice Gauge Equivariant Convolutional Neural Networks",
+  "title": "Researchers propose lattice gauge equivariant convolutional neural networks",
   "date": "2022-02-03T15:44:10Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "science",
+  "tags": [
+    "physical review letters",
+    "l-cnns"
+  ],
+  "summary": "A paper in Physical Review Letters introduces lattice gauge equivariant convolutional neural networks, or L-CNNs, designed for machine learning tasks in lattice gauge theory. The architecture centers on a new convolutional layer that maintains gauge equivariance while constructing arbitrarily shaped Wilson loops across successive bilinear layers.",
+  "key_points": [
+    "Physical Review Letters published a study proposing lattice gauge equivariant convolutional neural networks, or L-CNNs",
+    "A new convolutional layer preserves gauge equivariance while forming Wilson loops in bilinear layers",
+    "The architecture targets general machine learning applications in lattice gauge theory"
+  ],
+  "why_it_matters": "Embedding physical symmetries directly into neural networks expands how machine learning can assist computational physics research.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Specialized neural architectures for physics problems can accelerate scientific discovery in theoretical research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.032003",
@@ -27,6 +39,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

@@ -1,20 +1,24 @@
 {
   "id": "s-7fc28d2e6b9f",
   "slug": "its-like-gpt-3-but-for-code-fun-fast-and-full-of-flaws",
-  "title": "It’s Like GPT-3 but for Code – Fun, Fast, and Full of Flaws",
+  "title": "OpenAI code generation tool speeds up work but introduces bugs",
   "date": "2022-03-16T05:04:02Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "gpt-3",
-    "openai"
+    "openai",
+    "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A WIRED review found that a new code-generation tool from OpenAI accelerated programming work and produced complete software from a basic prompt. However, the reviewer warned that the system has flaws and could spread additional bugs across the internet.",
+  "key_points": [
+    "OpenAI built a new coding tool compared to GPT-3",
+    "WIRED reported that the tool writes full software pieces from a simple prompt",
+    "The reviewer cautioned that the output contains flaws and could add more bugs online"
+  ],
+  "why_it_matters": "Faster AI code generation can boost developer productivity while increasing the risk of buggy software reaching production.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Code model launch aids developer productivity while noting remaining quality flaws",
+    "score": 5,
+    "why": "Speeds up software development, though flawed generated code could introduce more bugs.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:17Z"
 }

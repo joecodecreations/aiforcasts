@@ -4,14 +4,20 @@
   "title": "Papers with Code",
   "date": "2021-12-25T23:51:07Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "paperswithcode",
+    "ak"
+  ],
+  "summary": "According to paperswithcode.com, Papers with Code delivers a daily roundup of AI research curated by AK. The site aggregates research for readers who follow the field.",
+  "key_points": [
+    "Papers with Code offers a daily AI research roundup",
+    "Content is associated with AK on paperswithcode.com"
+  ],
+  "why_it_matters": "A daily research feed helps builders and researchers track new methods and results in one place.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Promotes open science by linking machine learning papers with reproducible code",
+    "score": 15,
+    "why": "Open research aggregation improves access to new AI findings",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

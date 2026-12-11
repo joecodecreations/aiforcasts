@@ -1,19 +1,25 @@
 {
   "id": "s-1b599d640d80",
   "slug": "lagrange-pre-release-a-gemini-client-that-also-supports-gopher-and",
-  "title": "Lagrange Pre-Release – A Gemini client that also supports Gopher and Finger",
+  "title": "Lagrange pre-release supports Gemini, Gopher and Finger",
   "date": "2022-04-12T02:54:16Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "gemini"
+    "lagrange",
+    "gemini",
+    "gopher",
+    "finger"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Lagrange, alpha and beta builds of the Lagrange Smallnet Browser are open for testing. The pre-release client works with Gemini and also supports Gopher and Finger.",
+  "key_points": [
+    "Lagrange Smallnet Browser alpha and beta builds are in testing",
+    "The client supports Gemini, Gopher and Finger"
+  ],
+  "why_it_matters": "People who browse smallnet protocols gain another client option still in early testing.",
   "outlook": {
     "side": "good",
-    "score": 0,
-    "why": "Gemini protocol client is unrelated open software with no AI harm",
+    "score": 10,
+    "why": "Pre-release browser tooling widens access to alternative network protocols",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:49Z"
 }

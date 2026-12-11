@@ -3,15 +3,20 @@
   "slug": "transformers-originally-designed-to-handle-language-are-taking-on-vision",
   "title": "Transformers, originally designed to handle language, are taking on vision",
   "date": "2022-03-10T17:01:01Z",
-  "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "transformers"
+  ],
+  "summary": "Quanta Magazine reports that transformers, first built for language tasks, are now used for image classification. The same design may spread into still more domains.",
+  "key_points": [
+    "Transformers have moved from language work into image classification",
+    "Quanta Magazine discusses possible uses beyond vision"
+  ],
+  "why_it_matters": "Vision systems can reuse the same architecture already proven in language models.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "Transformers expanding into vision marks cross-domain scientific capability growth",
+    "score": 20,
+    "why": "One architecture expanding into vision points to broader useful capability.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:46Z"
 }

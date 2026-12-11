@@ -1,16 +1,27 @@
 {
   "id": "s-3e33018e7831",
   "slug": "gpt-3-implicitly-favor-text-written-by-authors-from-powerful-social",
-  "title": "GPT-3 implicitly favor text written by authors from powerful social positions",
+  "title": "GPT-3 favors text from authors in powerful social positions",
   "date": "2022-01-26T22:25:48Z",
   "category": "research",
   "tags": [
-    "gpt-3"
+    "gpt-3",
+    "arxiv",
+    "wikipedia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "An arXiv paper finds that GPT-3 implicitly favors writing from authors in powerful social positions. Quality filtering often leans on Wikipedia, books, and newswire to pick web text for language modeling. The study uses a new dataset of U.S. high school newspapers.",
+  "key_points": [
+    "arXiv research finds GPT-3 favors text from powerful social positions",
+    "Quality filtering often anchors on Wikipedia, books, and newswire",
+    "The work uses a new U.S. high school newspaper dataset"
+  ],
+  "why_it_matters": "Bias in quality filtering can shape what large language models treat as high-value text.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Favoring powerful voices reinforces unequal representation in model text",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2201.10474",
@@ -29,6 +40,11 @@
   },
   "importance": 25,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:19Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

@@ -8,7 +8,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Reflects quality, maintainability, or legal concerns around unreviewed AI-generated code in software projects",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.netbsd.org/developers/commit-guidelines.html",

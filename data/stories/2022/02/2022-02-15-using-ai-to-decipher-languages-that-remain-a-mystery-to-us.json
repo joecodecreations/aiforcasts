@@ -1,17 +1,22 @@
 {
   "id": "s-244cf92be6dc",
   "slug": "using-ai-to-decipher-languages-that-remain-a-mystery-to-us",
-  "title": "Using AI to decipher languages that remain a mystery to us",
+  "title": "Using AI to decipher undeciphered languages",
   "date": "2022-02-15T05:41:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "rest of world"
+  ],
+  "summary": "Rest of World examines whether machine learning systems, which already translate between known languages, can be used to decipher languages that remain unknown.",
+  "key_points": [
+    "Machine learning already handles translation between pairs of known languages",
+    "Rest of World explores using those methods on undeciphered languages"
+  ],
+  "why_it_matters": "Applying machine learning to undeciphered scripts could help researchers unlock historical and linguistic records.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "AI helps researchers decipher undeciphered historical languages, expanding human knowledge",
+    "score": 15,
+    "why": "Using machine learning to decode unknown languages could expand historical and cultural knowledge.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:39Z"
 }

@@ -3,15 +3,21 @@
   "slug": "dive-into-deep-learning-compilers",
   "title": "Dive into deep learning compilers",
   "date": "2022-02-24T15:44:55Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "tvm",
+    "d2l"
+  ],
+  "summary": "According to tvm.d2l.ai, a resource titled Dive into deep learning compilers is available. The site presents material on deep learning compilers.",
+  "key_points": [
+    "tvm.d2l.ai hosts Dive into deep learning compilers",
+    "The material covers deep learning compilers"
+  ],
+  "why_it_matters": "Engineers studying how models are compiled can use the resource to deepen compiler knowledge.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Deep learning compiler guide improves open tooling literacy for ML systems",
+    "score": 10,
+    "why": "Open educational material on compilers supports broader ML systems literacy.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:01Z"
 }

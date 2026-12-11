@@ -3,15 +3,21 @@
   "slug": "moore-s-law-ai-and-the-pace-of-progress",
   "title": "Moore's Law, AI, and the pace of progress",
   "date": "2021-12-11T23:02:25Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "moore's law",
+    "lesswrong"
+  ],
+  "summary": "A post on LessWrong examines Moore's Law, artificial intelligence, and the pace of technological progress. The author notes that believing in Moore's Law, defined as transistor density routinely doubling about every two years, appears to be a minority view.",
+  "key_points": [
+    "A LessWrong essay discusses Moore's Law alongside the pace of AI progress",
+    "The post observes that few people still expect transistor density to double every two years"
+  ],
+  "why_it_matters": "Debates over hardware scaling trends shape how researchers and companies forecast future AI compute capacity.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Discussion of Moore’s Law and AI progress pace is mild forward-looking analysis",
+    "score": 5,
+    "why": "Analyzing hardware scaling trends helps the field plan for future compute limits.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:55Z"
 }

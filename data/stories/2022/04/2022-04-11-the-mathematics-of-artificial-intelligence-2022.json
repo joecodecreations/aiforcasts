@@ -4,14 +4,21 @@
   "title": "The Mathematics of Artificial Intelligence (2022)",
   "date": "2022-04-11T04:24:08Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "international congress of mathematicians"
+  ],
+  "summary": "A 2022 arXiv survey maps the unfinished mathematical base behind modern AI systems. The piece grew out of a talk given that year at the International Congress of Mathematicians and highlights the main techniques powering today's applications. It frames math as still catching up with AI's rapid practical gains.",
+  "key_points": [
+    "arXiv survey reviews the mathematical foundations of AI as of 2022",
+    "Material stems from a talk at the International Congress of Mathematicians",
+    "Authors stress that rigorous theory still lags practical AI success"
+  ],
+  "why_it_matters": "Stronger theory can help researchers prove when AI systems work and where they fail.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Mathematics of AI survey advances theoretical scientific understanding",
+    "why": "Mathematical foundations can improve reliability and understanding of AI systems",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:49Z"
 }

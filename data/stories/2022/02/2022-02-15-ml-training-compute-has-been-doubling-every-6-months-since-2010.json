@@ -1,17 +1,22 @@
 {
   "id": "s-777c794bbb3a",
   "slug": "ml-training-compute-has-been-doubling-every-6-months-since-2010",
-  "title": "ML training compute has been doubling every 6 months since 2010",
+  "title": "ML training compute has doubled every 6 months since 2010",
   "date": "2022-02-15T16:44:55Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "x"
+  ],
+  "summary": "A preprint titled Compute Trends Across Three Eras of Machine Learning was shared on X, reporting that machine learning training compute has doubled every 6 months since 2010.",
+  "key_points": [
+    "Training compute for machine learning has doubled every 6 months since 2010",
+    "The findings appear in a preprint titled Compute Trends Across Three Eras of Machine Learning"
+  ],
+  "why_it_matters": "Rapid growth in training compute shapes hardware demand and the cost of developing new machine learning models.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Rapidly doubling training compute increases energy demands and concentrates capability among well-funded labs",
+    "side": "good",
+    "score": 10,
+    "why": "Tracking compute growth helps researchers and planners understand the pace of machine learning development.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:39Z"
 }

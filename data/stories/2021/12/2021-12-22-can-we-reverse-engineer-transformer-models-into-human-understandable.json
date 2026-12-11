@@ -1,14 +1,26 @@
 {
   "id": "s-7ff6253fd9fa",
   "slug": "can-we-reverse-engineer-transformer-models-into-human-understandable",
-  "title": "Can we reverse engineer transformer models into human-understandable programs?",
+  "title": "Work explores reverse-engineering transformers into readable programs",
   "date": "2021-12-22T18:32:20Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "safety",
+  "tags": [
+    "transformer-circuits",
+    "transformers"
+  ],
+  "summary": "A post on transformer-circuits.pub asks whether transformer language models can be turned into computer programs people can understand. The piece frames the goal as mapping model internals into a readable, code-like form.",
+  "key_points": [
+    "Focuses on reverse-engineering transformer language models",
+    "Goal is programs humans can understand",
+    "Published on transformer-circuits.pub"
+  ],
+  "why_it_matters": "Readable model internals would help builders and safety teams inspect how transformers behave.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Interpretability progress supports safer, more inspectable language models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://transformer-circuits.pub/",
@@ -31,6 +43,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:59Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

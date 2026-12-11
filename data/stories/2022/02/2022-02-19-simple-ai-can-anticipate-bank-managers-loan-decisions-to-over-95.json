@@ -5,13 +5,17 @@
   "date": "2022-02-19T05:49:34Z",
   "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A research project found machine learning can match the discretionary loan choices of human bank managers with more than 95% accuracy when given the same data those managers use, Unite.AI reports.",
+  "key_points": [
+    "Machine learning matched bank managers’ loan choices at over 95% accuracy",
+    "Systems used the same data available to the managers",
+    "Unite.AI covered the research finding"
+  ],
+  "why_it_matters": "Lenders could automate or audit credit decisions that once depended on human managers’ judgment.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "AI replicating bank loan decisions raises concerns over automated lending and job displacement",
+    "why": "High-accuracy automation of loan choices may shrink human oversight in credit",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:32Z"
 }

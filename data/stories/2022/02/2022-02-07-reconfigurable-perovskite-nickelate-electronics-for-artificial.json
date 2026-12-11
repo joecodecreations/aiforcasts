@@ -3,12 +3,22 @@
   "slug": "reconfigurable-perovskite-nickelate-electronics-for-artificial",
   "title": "Reconfigurable perovskite nickelate electronics for artificial intelligence",
   "date": "2022-02-07T15:31:38Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "hardware",
+  "tags": [
+    "perovskite nickelate"
+  ],
+  "summary": "Coverage describes reconfigurable perovskite nickelate electronics aimed at artificial intelligence. It contrasts how human brains adapt when learning something new with how AI systems often lose prior knowledge as they take in more data.",
+  "key_points": [
+    "Work centers on reconfigurable perovskite nickelate electronics for AI",
+    "Notes AI often forgets prior knowledge when learning new material"
+  ],
+  "why_it_matters": "Hardware that better retains prior learning could ease forgetting in deployed AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "New electronics aim to help AI retain knowledge while learning",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.purdue.edu/newsroom/releases/2022/Q1/the-brains-secret-to-lifelong-learning-can-now-come-as-hardware-for-artificial-intelligence.html",
@@ -31,6 +41,11 @@
   },
   "importance": 25,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:44Z"
 }

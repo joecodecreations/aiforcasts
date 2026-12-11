@@ -1,20 +1,24 @@
 {
   "id": "s-a9537d186f23",
   "slug": "new-capabilities-for-gpt-3-edit-and-insert",
-  "title": "New Capabilities for GPT-3: Edit and Insert",
+  "title": "OpenAI adds edit and insert capabilities to GPT-3 and Codex",
   "date": "2022-03-15T19:16:51Z",
   "category": "models",
   "tags": [
+    "openai",
     "gpt-3",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced updated versions of GPT-3 and Codex that can modify or insert material directly within existing text. Previously, the models only completed text from a given prompt.",
+  "key_points": [
+    "OpenAI released updated versions of GPT-3 and Codex",
+    "The models can now edit or insert content inside existing text instead of only completing it"
+  ],
+  "why_it_matters": "In-place editing and insertion make language and coding models more practical for revising existing documents and codebases.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Routine GPT-3 edit and insert features improve useful text productivity tools",
+    "score": 15,
+    "why": "Adds practical editing and insertion features to GPT-3 and Codex for everyday writing and coding.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:17Z"
 }

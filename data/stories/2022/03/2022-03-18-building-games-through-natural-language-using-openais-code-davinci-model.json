@@ -1,19 +1,24 @@
 {
   "id": "s-bddf9c7caab5",
   "slug": "building-games-through-natural-language-using-openais-code-davinci-model",
-  "title": "Building games through natural language using OpenAI’s code-DaVinci model",
+  "title": "Building games with OpenAI's code-DaVinci model via natural language",
   "date": "2022-03-18T01:33:05Z",
   "category": "models",
   "tags": [
-    "openai"
+    "openai",
+    "code-davinci"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Andrew Mayne's blog, OpenAI released a newer code-generating model that is improved in several respects and accepts almost twice as much text, at 4,000 tokens. Using natural language with the code-DaVinci model, he built several small games and applications.",
+  "key_points": [
+    "OpenAI's code-DaVinci model accepts up to 4,000 tokens",
+    "Text capacity is almost twice the prior limit",
+    "Author built small games from natural language prompts"
+  ],
+  "why_it_matters": "Developers can use a larger-context OpenAI coding model to prototype games and apps from plain language.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Enables creating games using natural language, lowering barriers to software development",
+    "score": 20,
+    "why": "Larger-context coding model aids natural-language software prototyping",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:52Z"
 }

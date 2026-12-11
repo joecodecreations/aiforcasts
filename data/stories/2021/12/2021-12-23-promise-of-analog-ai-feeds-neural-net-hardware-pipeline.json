@@ -1,14 +1,26 @@
 {
   "id": "s-985c72bff0e0",
   "slug": "promise-of-analog-ai-feeds-neural-net-hardware-pipeline",
-  "title": "Promise of Analog AI Feeds Neural Net Hardware Pipeline",
+  "title": "Analog circuits draw growing interest for neural net hardware",
   "date": "2021-12-23T14:02:20Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "hardware",
+  "tags": [
+    "ieee spectrum",
+    "analog ai"
+  ],
+  "summary": "IEEE Spectrum reports that analog circuits, rather than only digital ones, may power future AI systems. Research groups worldwide are building new devices meant to support analog AI.",
+  "key_points": [
+    "Analog hardware is gaining attention for neural network compute",
+    "Teams worldwide are developing devices for analog AI",
+    "Coverage comes from IEEE Spectrum"
+  ],
+  "why_it_matters": "Analog AI chips could change how efficient neural network hardware is built and deployed.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "New analog devices may improve efficiency of neural network hardware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/new-devices-for-analog-ai",
@@ -31,6 +43,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:59Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

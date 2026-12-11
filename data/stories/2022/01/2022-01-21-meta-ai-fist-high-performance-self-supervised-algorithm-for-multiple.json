@@ -1,19 +1,24 @@
 {
   "id": "s-f4ad0bef5785",
   "slug": "meta-ai-fist-high-performance-self-supervised-algorithm-for-multiple",
-  "title": "Meta AI: Fist high-performance self-supervised algorithm for multiple modalities",
+  "title": "Meta AI releases data2vec for speech, vision, and text",
   "date": "2022-01-21T08:39:50Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
-    "meta"
+    "meta",
+    "data2vec"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta AI says it built data2vec as a general self-supervised approach for speech, vision, and text. Across those modalities, the company reports results that equal or beat the strongest prior self-supervised methods.",
+  "key_points": [
+    "Meta AI released data2vec for speech, vision, and text",
+    "The method is self-supervised across multiple modalities",
+    "Meta says it equals or beats top prior approaches"
+  ],
+  "why_it_matters": "One training method for speech, vision, and text can cut duplication in multimodal AI work.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Meta multimodal self-supervised algorithm advances open research methods",
+    "score": 20,
+    "why": "Cross-modal self-supervised learning widens practical training options",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:34Z"
 }

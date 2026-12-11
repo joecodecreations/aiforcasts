@@ -3,12 +3,24 @@
   "slug": "build-your-own-menace-matchbox-powered-machine-learning-computer",
   "title": "Build your own MENACE (matchbox-powered machine learning computer)",
   "date": "2022-02-27T19:55:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "menace",
+    "mscroggs"
+  ],
+  "summary": "A blog post on mscroggs.co.uk explains how readers can assemble their own MENACE, a machine learning computer that runs on matchboxes. The author says people frequently ask for instructions and wrote the guide for anyone who wants a personal copy. The piece walks through recreating the classic matchbox-based learning system.",
+  "key_points": [
+    "mscroggs.co.uk published a guide to assembling MENACE",
+    "MENACE is a matchbox-powered machine learning computer",
+    "The author wrote the post after frequent requests for instructions"
+  ],
+  "why_it_matters": "Hobbyists and learners get a concrete path to recreate a classic physical machine learning system themselves.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open DIY instructions expand access to hands-on machine learning education",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mscroggs.co.uk/blog/94",
@@ -31,6 +43,11 @@
   },
   "importance": 25,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:01Z"
 }

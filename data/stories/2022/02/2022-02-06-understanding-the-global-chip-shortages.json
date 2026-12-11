@@ -4,14 +4,21 @@
   "title": "Understanding the global chip shortages",
   "date": "2022-02-06T01:04:23Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "interface",
+    "stiftung neue verantwortung",
+    "europe"
+  ],
+  "summary": "The European tech policy think tank interface, formerly known as Stiftung Neue Verantwortung, published an analysis focused on understanding the global chip shortages.",
+  "key_points": [
+    "The report examines the causes and dynamics of global chip shortages",
+    "It was published by interface, a European technology policy think tank"
+  ],
+  "why_it_matters": "Policy analysis of semiconductor shortages helps governments and AI hardware buyers understand supply-chain constraints.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Chip shortages constrain AI hardware supply and widen access bottlenecks",
+    "side": "good",
+    "score": 5,
+    "why": "Clearer policy analysis of chip shortages can inform better supply-chain planning for computing hardware.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

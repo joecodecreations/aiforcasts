@@ -1,17 +1,22 @@
 {
   "id": "s-256fe6ebd62d",
   "slug": "chatbots-still-dumb-after-all-these-years",
-  "title": "“Chatbots: Still Dumb After All These Years”",
+  "title": "Chatbots remain limited, Columbia blog argues",
   "date": "2022-01-14T13:45:50Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "chatbots"
+  ],
+  "summary": "A post on statmodeling.stat.columbia.edu argues that chatbots remain limited despite years of development. The article critiques the ongoing shortcomings of conversational software.",
+  "key_points": [
+    "A blog post at statmodeling.stat.columbia.edu questions the progress of chatbots",
+    "The piece argues that conversational systems still perform poorly after years of work"
+  ],
+  "why_it_matters": "Persistent doubts about chatbot reliability remind product teams and buyers that conversational interfaces still face practical limits.",
   "outlook": {
     "side": "bad",
-    "score": -10,
-    "why": "Highlights persistent limitations and unreliability in chatbot systems",
+    "score": -5,
+    "why": "Continued chatbot limitations suggest slow progress in making conversational AI reliably useful.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:20Z"
 }

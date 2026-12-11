@@ -1,17 +1,26 @@
 {
   "id": "s-a7e5ae6a7271",
   "slug": "muzeros-first-step-from-research-into-the-real-world",
-  "title": "MuZero’s first step from research into the real world",
+  "title": "MuZero moves from research into real-world video compression",
   "date": "2022-02-25T15:51:22Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "muzero",
+    "google deepmind",
+    "youtube",
+    "vp9"
+  ],
+  "summary": "Google DeepMind reports MuZero’s first move from research into practical use, working with YouTube to improve video compression in the open-source VP9 codec. The collaboration applies the system to real encoding workloads.",
+  "key_points": [
+    "Google DeepMind applied MuZero beyond the lab with YouTube",
+    "The work targets video compression in open-source VP9",
+    "DeepMind frames it as MuZero’s first real-world step"
+  ],
+  "why_it_matters": "Better compression can cut bandwidth and storage costs for platforms that ship video at scale.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "MuZero moving from research to real applications accelerates applied science",
+    "score": 25,
+    "why": "Research applied to open codec compression improves efficiency for video.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:01Z"
 }

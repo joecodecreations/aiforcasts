@@ -1,20 +1,23 @@
 {
   "id": "s-812c1acf9176",
   "slug": "grok-shan-shui-advent-of-understanding-the-generative-art",
-  "title": "Grok {Shan, Shui}*: Advent of understanding the generative art",
+  "title": "Exploring the code behind the {Shan, Shui}* generative art project",
   "date": "2021-12-28T20:08:47Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
     "grok",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A series on zverok.github.io documents a 24-day deep dive into the source code of {Shan, Shui}*, a Chinese painting generator. Published on December 28, 2021, the write-up walks through how the generative art program works.",
+  "key_points": [
+    "The author spent 24 days analyzing the source code of the {Shan, Shui}* Chinese painting generator",
+    "The breakdown was published on zverok.github.io on December 28, 2021"
+  ],
+  "why_it_matters": "Detailed code breakdowns of generative art systems help developers and artists understand how procedural and algorithmic visuals are built.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Explores technical understanding behind generative art systems",
+    "why": "Openly explaining generative art code encourages learning and creative experimentation.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:41Z"
 }

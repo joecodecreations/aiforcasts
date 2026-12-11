@@ -1,19 +1,25 @@
 {
   "id": "s-0d7031c3fa33",
   "slug": "mocking-bird-realtime-voice-clone-for-chinese",
-  "title": "Mocking Bird – Realtime Voice Clone for Chinese",
+  "title": "MockingBird offers realtime Chinese voice cloning",
   "date": "2021-12-28T06:21:12Z",
   "category": "open-source",
   "tags": [
-    "china"
+    "mockingbird",
+    "babysor",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, babysor's MockingBird project clones a Chinese voice in 5 seconds and produces speech in real time. The open-source tool turns a short sample into arbitrary spoken audio.",
+  "key_points": [
+    "babysor's MockingBird clones voices in 5 seconds",
+    "Targets realtime speech generation for Chinese",
+    "Hosted as an open-source project on GitHub"
+  ],
+  "why_it_matters": "Open realtime voice cloning makes synthetic speech easier to build and harder to trust in Chinese media.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Enables real-time voice cloning, raising impersonation and scam risks",
+    "score": -25,
+    "why": "Realtime voice cloning enables deepfake-style misuse of spoken identity",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:52Z"
 }

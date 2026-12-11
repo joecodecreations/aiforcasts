@@ -1,14 +1,25 @@
 {
   "id": "s-27852e0ab328",
   "slug": "ai-overcomes-stumbling-block-on-brain-inspired-hardware",
-  "title": "AI Overcomes Stumbling Block on Brain-Inspired Hardware",
+  "title": "AI overcomes stumbling block on brain-inspired hardware",
   "date": "2022-02-18T10:30:28Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "hardware",
+  "tags": [
+    "neuromorphic chips"
+  ],
+  "summary": "Quanta Magazine reports that algorithms built around the brain’s communication signals can now run on analog neuromorphic chips that mimic how biological brains save energy.",
+  "key_points": [
+    "Brain-signal-style algorithms now run on analog neuromorphic chips",
+    "The chips aim to mimic energy-efficient biological brains",
+    "Quanta Magazine reported the advance"
+  ],
+  "why_it_matters": "Chip designers gain a path to run brain-inspired algorithms on lower-power neuromorphic hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Energy-efficient neuromorphic chips advance brain-inspired computing",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.quantamagazine.org/ai-overcomes-stumbling-block-on-brain-inspired-hardware-20220217/",
@@ -31,6 +42,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:32Z"
 }

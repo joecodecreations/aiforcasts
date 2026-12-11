@@ -3,12 +3,25 @@
   "slug": "updated-minio-nvme-benchmarks-2-6tpbs-on-get-and-1-6-on-put",
   "title": "Updated MinIO NVMe Benchmarks: 2.6Tpbs on Get and 1.6 on Put",
   "date": "2022-01-04T22:09:59Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "hardware",
+  "tags": [
+    "minio",
+    "nvme"
+  ],
+  "summary": "A report from blog.min.io says MinIO posted new NVMe benchmark figures, with Get throughput at 2.6Tpbs and Put at 1.6. The firm also publishes notes on object stores, lakehouse setups, and related cloud infrastructure for AI workloads.",
+  "key_points": [
+    "MinIO published refreshed NVMe benchmark results on its blog",
+    "Get throughput measured at 2.6Tpbs",
+    "Put throughput measured at 1.6",
+    "Firm covers object storage and lakehouse topics for AI"
+  ],
+  "why_it_matters": "Faster storage numbers help teams size object stores for AI data pipelines.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Higher storage throughput supports AI data pipelines",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.min.io/nvme_benchmark/",
@@ -31,6 +44,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:08Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:24Z"
 }

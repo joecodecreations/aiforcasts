@@ -1,19 +1,23 @@
 {
   "id": "s-3a9b651426f8",
   "slug": "i-asked-gpt-neox-20b-a-hundred-arithmetic-questions",
-  "title": "I asked GPT-NeoX-20B a hundred arithmetic questions",
+  "title": "GPT-NeoX-20B scores 10 out of 100 on arithmetic test",
   "date": "2022-02-11T09:45:56Z",
   "category": "models",
   "tags": [
-    "gpt"
+    "gpt-neox-20b",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A user on X tested GPT-NeoX-20B on 100 arithmetic questions and reported that the model answered 10 correctly. Despite the low exact score, the tester noted that most of the model's answers were approximately right.",
+  "key_points": [
+    "GPT-NeoX-20B answered 10 of 100 arithmetic questions correctly in a test shared on X",
+    "The tester observed that most of the model's other responses were approximately correct"
+  ],
+  "why_it_matters": "Informal math tests highlight where large language models still struggle with exact calculation despite producing plausible-looking answers.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Empirical testing clarifies the arithmetic capabilities and limits of an open language model",
+    "score": 5,
+    "why": "Public testing of model math accuracy helps users understand where language models remain unreliable.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:39Z"
 }

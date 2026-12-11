@@ -3,15 +3,21 @@
   "slug": "using-jax-in-2022",
   "title": "Using JAX in 2022",
   "date": "2022-02-15T17:32:20Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "jax",
+    "assemblyai"
+  ],
+  "summary": "According to assemblyai.com, an article from 2022 looks at using JAX. The publisher presented the topic under the headline Using JAX in 2022.",
+  "key_points": [
+    "assemblyai.com ran a 2022 piece on using JAX",
+    "The article centers on JAX use that year"
+  ],
+  "why_it_matters": "Builders who rely on JAX get a dated reference for that year's tooling.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Developer overview supports wider adoption of the JAX machine learning framework",
+    "why": "Practical coverage of an open ML library aids developer adoption",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:23:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:32Z"
 }

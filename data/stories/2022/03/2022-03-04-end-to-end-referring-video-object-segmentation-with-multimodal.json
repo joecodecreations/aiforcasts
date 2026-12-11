@@ -1,14 +1,24 @@
 {
   "id": "s-7a2502ade15a",
   "slug": "end-to-end-referring-video-object-segmentation-with-multimodal",
-  "title": "End-to-End Referring Video Object Segmentation with Multimodal Transformers",
+  "title": "End-to-end referring video object segmentation with multimodal transformers",
   "date": "2022-03-04T08:30:15Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "open-source",
+  "tags": [
+    "github"
+  ],
+  "summary": "A project published on GitHub presents an end-to-end method for performing referring video object segmentation using multimodal transformer architectures.",
+  "key_points": [
+    "The GitHub project applies multimodal transformers to referring video object segmentation",
+    "The method operates in an end-to-end manner"
+  ],
+  "why_it_matters": "Open code for multimodal video segmentation helps researchers and developers build systems that locate objects in video.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Sharing video segmentation code on GitHub supports open research in multimodal computer vision.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/mttr2021/MTTR",
@@ -31,6 +41,11 @@
   },
   "importance": 25,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:00Z"
 }

@@ -1,19 +1,25 @@
 {
   "id": "s-ce60539d4071",
   "slug": "5-of-666-python-repos-had-comma-typo-bugs-inc-v8-tensorflow-and-pytorch",
-  "title": "5% of 666 Python repos had comma typo bugs (inc V8, TensorFlow and PyTorch)",
+  "title": "5% of 666 Python repos had comma typo bugs, including V8, TensorFlow and PyTorch",
   "date": "2022-01-07T17:00:07Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "pytorch"
+    "tensorflow",
+    "pytorch",
+    "v8",
+    "python"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Medium report says 5% of 666 Python repositories contained comma typo bugs, including projects such as V8, TensorFlow and PyTorch.",
+  "key_points": [
+    "Survey of 666 Python repos found comma typo bugs in 5%",
+    "Affected projects include V8, TensorFlow and PyTorch"
+  ],
+  "why_it_matters": "Silent typo bugs in widely used ML and systems code can undermine reliability for builders and users.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Identifies widespread subtle bugs across major machine learning repositories",
+    "side": "good",
+    "score": 15,
+    "why": "Finding bugs in major repositories improves software reliability",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:24Z"
 }

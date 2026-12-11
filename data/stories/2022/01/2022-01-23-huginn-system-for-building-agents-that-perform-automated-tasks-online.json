@@ -1,17 +1,23 @@
 {
   "id": "s-e4bbcace925d",
   "slug": "huginn-system-for-building-agents-that-perform-automated-tasks-online",
-  "title": "Huginn: System for building agents that perform automated tasks online",
+  "title": "Huginn lets users build agents for automated online tasks",
   "date": "2022-01-23T23:21:50Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "huginn",
+    "github"
+  ],
+  "summary": "Huginn is a system on GitHub for building software agents that carry out automated tasks online, according to the huginn/huginn repository. The tool allows users to create agents that monitor activity and take actions on their behalf.",
+  "key_points": [
+    "Huginn enables users to build agents that perform automated online tasks",
+    "The agents can monitor conditions and act on a user's behalf"
+  ],
+  "why_it_matters": "Open-source automation frameworks let users delegate routine online monitoring and actions to customizable software agents.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open agent tool for automated online tasks boosts user productivity",
+    "score": 20,
+    "why": "Open-source automation tools help people save time by delegating routine online tasks.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:16Z"
 }

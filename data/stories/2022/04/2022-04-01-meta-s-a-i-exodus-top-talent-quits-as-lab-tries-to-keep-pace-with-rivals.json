@@ -1,19 +1,24 @@
 {
   "id": "s-17ff7373ad53",
   "slug": "meta-s-a-i-exodus-top-talent-quits-as-lab-tries-to-keep-pace-with-rivals",
-  "title": "Meta's A.I. exodus: Top talent quits as lab tries to keep pace with rivals",
+  "title": "Meta's A.I. exodus: top talent quits as lab tries to keep pace with rivals",
   "date": "2022-04-01T13:28:22Z",
   "category": "companies",
   "tags": [
-    "meta"
+    "meta",
+    "facebook"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "CNBC reports that Meta, Facebook's parent company, has seen leading AI scientists leave in recent weeks. The exits arrive while Meta presses its metaverse push and works to stay competitive with other AI labs.",
+  "key_points": [
+    "CNBC reports leading AI scientists leaving Meta",
+    "Departures coincide with Meta's metaverse focus",
+    "Lab is racing to match rival AI groups"
+  ],
+  "why_it_matters": "Senior departures can slow Meta's AI work and move expertise to competing labs.",
   "outlook": {
     "side": "bad",
     "score": -25,
-    "why": "Top researchers leaving amid competitive pressure reflects unstable AI lab racing",
+    "why": "Top AI talent leaving Meta weakens its lab amid rival competition",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:33Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

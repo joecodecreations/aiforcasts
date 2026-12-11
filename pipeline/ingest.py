@@ -26,7 +26,7 @@ DEFAULT_FLOOR = 20
 # thread, so a story in one of these fields only needs the specialist floor; at most
 # SPECIALIST_MAX_PER_RUN per category get in that way per look-back window (best first). Stories
 # already on disk from the same window count against it, so re-running adds nothing.
-SPECIALIST_CATEGORIES = ("math", "biology", "science", "security", "hacking", "policy", "robotics", "hardware")
+SPECIALIST_CATEGORIES = ("math", "biology", "science", "security", "hacking", "legal", "policy", "robotics", "hardware")
 SPECIALIST_FLOOR = 12
 SPECIALIST_MAX_PER_RUN = 2
 SPECIALIST_MIN_FEED_WEIGHT = 3   # tutorial/case-study feeds (weight 1-2) don't get the lower floor

@@ -1,19 +1,25 @@
 {
   "id": "s-61f1b872f004",
   "slug": "offpunk-1-0-offline-gemini-gopher-web-browsing",
-  "title": "Offpunk 1.0: Offline Gemini/Gopher/Web Browsing",
+  "title": "Offpunk 1.0 releases offline Gemini, Gopher, and web browsing",
   "date": "2022-03-14T08:31:12Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "gemini"
+    "offpunk",
+    "gemini",
+    "gopher",
+    "tildegit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Offpunk 1.0 was published on tildegit as a tool for offline browsing across Gemini, Gopher, and the web, according to the project repository.",
+  "key_points": [
+    "Offpunk 1.0 supports offline browsing for Gemini, Gopher, and the web",
+    "The project is hosted in a repository on tildegit"
+  ],
+  "why_it_matters": "Offline-capable browsers give users lightweight access to web and alternative protocol content without constant connectivity.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Offline Gemini Gopher web client widens low-connectivity access to information",
+    "score": 5,
+    "why": "Open-source offline browsing tools expand user access to lightweight network protocols.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:17Z"
 }

@@ -3,17 +3,21 @@
   "slug": "open-ai-gets-gpt-3-to-work-by-hiring-an-army-of-humans-to-fix-gpts-bad",
   "title": "Open AI gets GPT-3 to work by hiring an army of humans to fix GPT’s bad answers",
   "date": "2022-03-28T16:44:02Z",
-  "category": "models",
+  "category": "society",
   "tags": [
+    "openai",
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to statmodeling.stat.columbia.edu, Open AI makes GPT-3 usable by hiring large numbers of people to correct the model's bad answers.",
+  "key_points": [
+    "Columbia stats blog says Open AI relies on human reviewers",
+    "Workers are hired to correct GPT-3's bad answers"
+  ],
+  "why_it_matters": "Heavy human correction of GPT-3 answers shapes how reliable the product looks to users and regulators.",
   "outlook": {
     "side": "bad",
     "score": -20,
-    "why": "Highlights reliance on large-scale human labor to correct flawed model outputs",
+    "why": "Mass human patching of bad answers shows weak standalone model quality",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:33Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

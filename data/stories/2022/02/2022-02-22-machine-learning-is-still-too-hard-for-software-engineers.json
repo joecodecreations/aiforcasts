@@ -3,15 +3,20 @@
   "slug": "machine-learning-is-still-too-hard-for-software-engineers",
   "title": "Machine learning is still too hard for software engineers",
   "date": "2022-02-22T20:07:47Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "nyckel"
+  ],
+  "summary": "Despite decades of progress in machine learning, the technology remains out of reach for most software developers, according to a post from Nyckel. The article explores the barriers that keep everyday engineers from adopting machine learning tools.",
+  "key_points": [
+    "Nyckel argues that machine learning remains largely inaccessible to typical software engineers",
+    "The post examines why decades of technical progress have not closed the usability gap"
+  ],
+  "why_it_matters": "High technical barriers slow the adoption of machine learning across ordinary software teams that lack specialized researchers.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Highlights high technical barriers preventing software engineers from adopting machine learning",
+    "side": "good",
+    "score": 5,
+    "why": "Identifying usability barriers can guide better tools that make machine learning accessible to more developers.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:21Z"
 }

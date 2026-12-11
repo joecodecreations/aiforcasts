@@ -1,17 +1,23 @@
 {
   "id": "s-d59ae3550ab9",
   "slug": "analysing-the-ai-of-super-mario-64",
-  "title": "Analysing the AI of Super Mario 64",
+  "title": "Analyzing the AI of Super Mario 64",
   "date": "2022-03-03T14:14:34Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "super mario 64",
+    "scm"
+  ],
+  "summary": "A report from SCM examines the artificial intelligence used in Super Mario 64 by looking into the game's source code more than 25 years after its release.",
+  "key_points": [
+    "SCM analyzed the AI behavior found in the Super Mario 64 source code",
+    "The review looks back at the game more than 25 years later"
+  ],
+  "why_it_matters": "Studying classic game source code shows developers how earlier AI behaviors were engineered under tight hardware limits.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Game AI analysis is educational reverse engineering with no harm-centered claim",
+    "score": 5,
+    "why": "Historical code analysis helps engineers learn from earlier approaches to game AI.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:00Z"
 }

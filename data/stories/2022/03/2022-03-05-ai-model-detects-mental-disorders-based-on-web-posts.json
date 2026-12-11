@@ -1,17 +1,21 @@
 {
   "id": "s-d227e6d250c6",
   "slug": "ai-model-detects-mental-disorders-based-on-web-posts",
-  "title": "AI Model Detects Mental Disorders Based on Web Posts",
+  "title": "AI model detects mental disorders based on web posts",
   "date": "2022-03-05T05:41:55Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "biology",
+  "tags": [
+    "dartmouth"
+  ],
+  "summary": "According to a report from home.dartmouth.edu, an AI model has been developed to identify mental disorders by analyzing posts made on the web.",
+  "key_points": [
+    "An AI model detects signs of mental disorders from online posts, according to home.dartmouth.edu"
+  ],
+  "why_it_matters": "Automated screening of online text could assist mental health research while raising privacy considerations for web users.",
   "outlook": {
-    "side": "bad",
-    "score": -35,
-    "why": "Inferring mental disorders from web posts raises surveillance of vulnerable users",
+    "side": "good",
+    "score": 15,
+    "why": "Earlier detection of mental health conditions could support medical care, though online analysis requires careful oversight.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:00Z"
 }

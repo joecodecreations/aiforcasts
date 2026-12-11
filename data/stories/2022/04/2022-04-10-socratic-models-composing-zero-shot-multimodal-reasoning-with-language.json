@@ -1,17 +1,21 @@
 {
   "id": "s-09beb215aa10",
   "slug": "socratic-models-composing-zero-shot-multimodal-reasoning-with-language",
-  "title": "Socratic Models – Composing Zero-Shot Multimodal Reasoning with Language",
+  "title": "Socratic Models compose zero-shot multimodal reasoning with language",
   "date": "2022-04-10T16:51:52Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "socratic models"
+  ],
+  "summary": "A project page at socraticmodels.github.io presents Socratic Models, described as composing zero-shot multimodal reasoning with language.",
+  "key_points": [
+    "Socratic Models targets zero-shot multimodal reasoning with language"
+  ],
+  "why_it_matters": "Builders exploring multimodal systems get a named approach for zero-shot reasoning tied to language.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Introduces a method composing multimodal models via language for zero-shot reasoning",
+    "score": 15,
+    "why": "Zero-shot multimodal methods can broaden what systems handle without extra training",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:49Z"
 }

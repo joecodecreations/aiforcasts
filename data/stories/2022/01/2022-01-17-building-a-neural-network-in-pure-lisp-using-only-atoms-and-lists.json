@@ -3,15 +3,22 @@
   "slug": "building-a-neural-network-in-pure-lisp-using-only-atoms-and-lists",
   "title": "Building a neural network in pure Lisp using only atoms and lists",
   "date": "2022-01-17T06:51:15Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "sectorlisp",
+    "lisp"
+  ],
+  "summary": "Woodrush's Blog describes a neural network coded in pure Lisp that uses only atoms and lists, with no built-in numbers. It runs on SectorLISP, a 512-byte Lisp interpreter created by the SectorLISP project authors.",
+  "key_points": [
+    "Neural net built in pure Lisp with only atoms and lists",
+    "Runs on SectorLISP, a 512-byte interpreter",
+    "Uses no built-in numbers"
+  ],
+  "why_it_matters": "Minimal Lisp builds show how far basic language primitives can stretch for ML demos.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Educational Lisp neural-net build lowers barriers to understanding AI",
+    "score": 12,
+    "why": "Tiny open Lisp demo advances compact neural net experiments",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:34Z"
 }

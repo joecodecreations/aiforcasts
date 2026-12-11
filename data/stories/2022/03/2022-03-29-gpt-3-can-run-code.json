@@ -7,13 +7,16 @@
   "tags": [
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a Substack post, GPT-3 can run code. Users supply code and inputs, and the model returns the computed output.",
+  "key_points": [
+    "Substack post says GPT-3 can execute code",
+    "Users provide code and inputs to obtain outputs"
+  ],
+  "why_it_matters": "Code execution through GPT-3 lets builders use the model as a programming helper.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Demonstrates language model capability to execute and work with code",
+    "score": 20,
+    "why": "Code-running capability expands practical developer uses of GPT-3",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:33Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "s-34d380514861",
+  "slug": "transfusion-predict-the-next-token-and-diffuse-images-with-one",
+  "title": "Transfusion: Predict the next token and diffuse images with one multimodal model",
+  "date": "2024-09-09T18:51:31Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://www.arxiv.org/abs/2408.11039",
+      "title": "Transfusion: Predict the next token and diffuse images with one multimodal model",
+      "publisher": "arXiv",
+      "date": "2024-09-09T18:51:31Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "41492077",
+    "hn_points": 122,
+    "hn_comments": 10,
+    "feed_ids": [],
+    "description": "We introduce Transfusion, a recipe for training a multi-modal model over discrete and continuous data. Transfusion combines the language modeling loss function (next token prediction) with diffusion to train a single transformer over mixed-modality sequences. We pretrain multiple Transfusion models up to 7B parameters from scratch on a mixture of text and image data, establishing scaling laws…"
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:24:30Z"
+}

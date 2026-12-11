@@ -1,14 +1,25 @@
 {
   "id": "s-d45fa630d309",
   "slug": "deep-learning-behind-document-processing",
-  "title": "Deep learning behind document processing",
+  "title": "LayoutLM powers deep learning for document processing",
   "date": "2022-03-08T07:21:09Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "models",
+  "tags": [
+    "layoutlm",
+    "nanonets"
+  ],
+  "summary": "A Nanonets Blog article covers LayoutLM, a deep learning model for document processing, with architecture detail, a tutorial, and code samples.",
+  "key_points": [
+    "LayoutLM is used for document processing tasks",
+    "Nanonets Blog provides architecture notes, a tutorial, and code"
+  ],
+  "why_it_matters": "Developers can apply LayoutLM to extract structure and text from business documents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical document model guidance helps teams automate paperwork workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nanonets.com/blog/layoutlm-explained/",
@@ -31,6 +42,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:46Z"
 }

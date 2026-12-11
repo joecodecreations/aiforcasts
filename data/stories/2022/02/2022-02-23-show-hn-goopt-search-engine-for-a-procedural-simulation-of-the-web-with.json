@@ -1,19 +1,25 @@
 {
   "id": "s-b6123f5828f6",
   "slug": "show-hn-goopt-search-engine-for-a-procedural-simulation-of-the-web-with",
-  "title": "Show HN: Goopt – Search Engine for a Procedural Simulation of the Web with GPT-3",
+  "title": "Goopt uses GPT-3 to build a search engine for a simulated web",
   "date": "2022-02-23T17:32:01Z",
   "category": "open-source",
   "tags": [
-    "gpt-3"
+    "goopt",
+    "gpt-3",
+    "github",
+    "jokenox"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Goopt, published by jokenox, acts as a search engine for a procedurally simulated version of the web powered by GPT-3, according to its GitHub repository.",
+  "key_points": [
+    "Developer jokenox released Goopt as an open project on GitHub",
+    "The software uses GPT-3 to power search across a procedurally generated web simulation"
+  ],
+  "why_it_matters": "Experimental tools like Goopt show how developers are using large language models to generate interactive, synthetic web environments.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Open-source experiment uses GPT-3 to generate a simulated web search experience",
+    "why": "Open-source experiments with language models expand creative and technical exploration for developers.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:21Z"
 }

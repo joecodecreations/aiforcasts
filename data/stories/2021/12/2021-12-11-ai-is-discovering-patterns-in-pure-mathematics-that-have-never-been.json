@@ -1,17 +1,23 @@
 {
   "id": "s-b1e5666ff525",
   "slug": "ai-is-discovering-patterns-in-pure-mathematics-that-have-never-been",
-  "title": "AI is discovering patterns in pure mathematics that have never been seen before",
+  "title": "AI helps mathematicians discover new patterns in pure mathematics",
   "date": "2021-12-11T15:05:04Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sciencealert"
+  ],
+  "summary": "Mathematicians and AI specialists collaborated to show that machine learning can uncover previously unseen patterns in pure mathematics, according to ScienceAlert. The report notes that artificial intelligence can now assist with suggesting and proving mathematical theorems, opening new directions for mathematical research.",
+  "key_points": [
+    "Mathematicians and AI experts partnered to apply machine learning to pure mathematics",
+    "The collaboration demonstrated AI identifying previously unseen mathematical patterns",
+    "Machine learning can assist with suggesting and proving mathematical theorems"
+  ],
+  "why_it_matters": "AI tools that spot patterns and aid theorem proving can help mathematicians explore new areas of research.",
   "outlook": {
     "side": "good",
-    "score": 62,
-    "why": "AI discovering new pure-mathematics patterns accelerates scientific and math research",
+    "score": 45,
+    "why": "Machine learning is helping mathematicians discover new patterns and prove theorems.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:55Z"
 }

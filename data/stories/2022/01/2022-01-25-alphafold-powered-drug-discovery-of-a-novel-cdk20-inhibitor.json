@@ -5,15 +5,21 @@
   "date": "2022-01-25T08:06:07Z",
   "category": "biology",
   "tags": [
-    "alphafold"
+    "alphafold",
+    "cdk20",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A paper published on arXiv details the use of AlphaFold to discover a novel CDK20 inhibitor. AlphaFold predicted protein structures across the entire human genome, advancing structural biology and AI applications. According to the research, these predicted structures can aid structure-based drug design for new targets even when prediction confidence varies.",
+  "key_points": [
+    "Researchers used AlphaFold to identify a novel CDK20 inhibitor",
+    "AlphaFold generated protein structure predictions for the entire human genome",
+    "Predicted structures support structure-based drug design despite varying confidence levels"
+  ],
+  "why_it_matters": "Using AI-predicted protein structures to find new drug candidates could speed up early-stage pharmaceutical research for understudied targets.",
   "outlook": {
     "side": "good",
-    "score": 85,
-    "why": "AlphaFold-driven CDK20 inhibitor discovery advances AI drug research",
+    "score": 55,
+    "why": "Applying AI protein predictions to discover new drug candidates could accelerate medical treatments.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:16Z"
 }

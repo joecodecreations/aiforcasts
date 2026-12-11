@@ -1,16 +1,27 @@
 {
   "id": "s-2fee987e3356",
   "slug": "aligning-language-models-to-follow-instructions",
-  "title": "Aligning Language Models to Follow Instructions",
+  "title": "OpenAI deploys InstructGPT models that follow instructions",
   "date": "2022-01-27T16:01:12Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
+    "openai",
+    "instructgpt",
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "OpenAI says it trained InstructGPT models that follow user intentions better than GPT-3, while also being more truthful and less toxic. The models use human feedback from alignment research and are now the default language models on OpenAI's API.",
+  "key_points": [
+    "InstructGPT follows user intentions better than GPT-3 per OpenAI",
+    "Alignment training aims for more truthful, less toxic outputs",
+    "InstructGPT is now the default on OpenAI's API"
+  ],
+  "why_it_matters": "Default API models that better match intent and cut toxicity change what developers ship to users.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Alignment work yields more truthful, less toxic default API models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/blog/instruction-following/",
@@ -33,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:19Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

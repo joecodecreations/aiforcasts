@@ -5,13 +5,21 @@
   "date": "2022-03-10T13:39:25Z",
   "category": "open-source",
   "tags": [
-    "google",
-    "deepmind"
+    "google-deepmind",
+    "ithaca"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A GitHub project from google-deepmind named ithaca uses deep neural networks to restore damaged ancient writing and attribute authorship.",
+  "key_points": [
+    "google-deepmind published ithaca on GitHub",
+    "The system restores and attributes ancient texts"
+  ],
+  "why_it_matters": "Scholars get an open tool for repairing and sourcing fragmentary historical documents.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open neural tools aid restoration and attribution of ancient texts.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/deepmind/ithaca",
@@ -34,6 +42,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:46Z"
 }

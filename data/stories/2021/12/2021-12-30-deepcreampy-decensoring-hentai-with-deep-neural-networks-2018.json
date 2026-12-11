@@ -1,19 +1,22 @@
 {
   "id": "s-6928ff40f62f",
   "slug": "deepcreampy-decensoring-hentai-with-deep-neural-networks-2018",
-  "title": "DeepCreamPy- Decensoring Hentai with Deep Neural Networks (2018)",
+  "title": "DeepCreamPy decensors hentai with deep neural networks",
   "date": "2021-12-30T13:46:36Z",
   "category": "open-source",
   "tags": [
+    "deepcreampy",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepCreamPy is a 2018 project hosted on GitHub that uses deep neural networks to decensor hentai images, according to its repository page.",
+  "key_points": [
+    "DeepCreamPy is a 2018 GitHub project that applies deep neural networks to decensor hentai"
+  ],
+  "why_it_matters": "Open-source repositories like DeepCreamPy show how image-restoration neural networks are adapted for niche media editing tasks.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Uses neural networks to remove censorship from explicit imagery",
+    "side": "good",
+    "score": 0,
+    "why": "An open-source image-inpainting project for adult illustrations has limited broader impact on the AI future.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:08Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:41Z"
 }

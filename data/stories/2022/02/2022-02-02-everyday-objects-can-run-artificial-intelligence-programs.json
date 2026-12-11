@@ -3,12 +3,22 @@
   "slug": "everyday-objects-can-run-artificial-intelligence-programs",
   "title": "Everyday objects can run artificial intelligence programs",
   "date": "2022-02-02T09:49:26Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "research",
+  "tags": [
+    "science"
+  ],
+  "summary": "According to Science, ordinary physical items are able to execute AI software. A report from the journal says common objects can carry out artificial intelligence workloads.",
+  "key_points": [
+    "Science reports that ordinary items can execute AI software",
+    "The finding centers on commonplace physical objects hosting AI programs"
+  ],
+  "why_it_matters": "Builders and users may run AI workloads on materials already found in daily settings.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Broader surfaces for running AI beyond specialized chips",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.science.org/content/article/everyday-objects-can-run-artificial-intelligence-programs",
@@ -27,6 +37,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:24Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

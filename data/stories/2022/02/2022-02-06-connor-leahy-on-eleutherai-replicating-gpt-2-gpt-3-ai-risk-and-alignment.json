@@ -1,20 +1,26 @@
 {
   "id": "s-b9abfd8e58dd",
   "slug": "connor-leahy-on-eleutherai-replicating-gpt-2-gpt-3-ai-risk-and-alignment",
-  "title": "Connor Leahy on EleutherAI, Replicating GPT-2/GPT-3, AI Risk and Alignment",
+  "title": "Connor Leahy discusses EleutherAI, GPT-2 and GPT-3 replication, and AI alignment",
   "date": "2022-02-06T18:59:36Z",
   "category": "safety",
   "tags": [
+    "connor leahy",
+    "eleutherai",
     "gpt-2",
-    "gpt-3"
+    "gpt-3",
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An interview published on Substack features Connor Leahy, a co-founder of EleutherAI who researches large AI models and how to align them with human values. In the conversation, Leahy discusses EleutherAI, efforts to replicate GPT-2 and GPT-3, AI risk, and alignment.",
+  "key_points": [
+    "Connor Leahy co-founded EleutherAI and researches large model interpretability and alignment",
+    "The Substack interview covers replicating GPT-2 and GPT-3 alongside AI risk and alignment"
+  ],
+  "why_it_matters": "Public discussions from open-research leaders help clarify how independent groups approach large model replication and alignment challenges.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Discusses open model replication alongside AI risk and alignment research",
+    "score": 15,
+    "why": "Research into understanding large models and aligning them with human values supports safer AI development.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:31Z"
 }

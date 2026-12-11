@@ -3,15 +3,18 @@
   "slug": "deep-physical-neural-networks-trained-with-backpropagation",
   "title": "Deep physical neural networks trained with backpropagation",
   "date": "2022-01-29T15:56:53Z",
-  "category": "companies",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nature reports a hybrid method that applies backpropagation to train stacks of controllable physical systems. The systems perform deep-network-style calculations while dealing with real-world noise and imperfections.",
+  "key_points": [
+    "Nature describes physical systems trained with backpropagation",
+    "The hybrid method handles real-world noise and imperfections"
+  ],
+  "why_it_matters": "Training physical hardware with familiar learning methods could link digital models to real devices.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Physical neural nets with backpropagation advance scientific ML methods",
+    "score": 20,
+    "why": "Physical nets trained like digital models aid efficient hardware AI",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

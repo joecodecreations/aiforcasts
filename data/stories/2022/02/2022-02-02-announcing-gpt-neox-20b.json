@@ -1,20 +1,24 @@
 {
   "id": "s-7269996120de",
   "slug": "announcing-gpt-neox-20b",
-  "title": "Announcing GPT-NeoX-20B",
+  "title": "EleutherAI releases GPT-NeoX-20B",
   "date": "2022-02-02T16:03:32Z",
   "category": "models",
   "tags": [
-    "gpt",
+    "eleutherai",
+    "gpt-neox-20b",
     "coreweave"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "EleutherAI released GPT-NeoX-20B, a language model with 20 billion parameters. According to EleutherAI, the model was trained in collaboration with CoreWeave.",
+  "key_points": [
+    "EleutherAI released GPT-NeoX-20B with 20 billion parameters",
+    "Training was done in collaboration with CoreWeave"
+  ],
+  "why_it_matters": "A large publicly announced model from EleutherAI gives builders another option outside closed labs.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Open GPT-NeoX-20B model release widens public model access",
+    "score": 20,
+    "why": "Public release of a large model widens access beyond closed labs",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

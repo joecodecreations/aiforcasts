@@ -1,19 +1,22 @@
 {
   "id": "s-018922748f00",
   "slug": "pytorch-vs-tensorflow-in-academic-papers",
-  "title": "PyTorch vs. TensorFlow in Academic Papers",
+  "title": "PyTorch vs. TensorFlow in academic papers",
   "date": "2022-03-13T15:28:34Z",
   "category": "research",
   "tags": [
-    "pytorch"
+    "pytorch",
+    "tensorflow"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An analysis published on horace.io compares PyTorch and TensorFlow in academic papers, according to the post published on the site.",
+  "key_points": [
+    "A post on horace.io compares PyTorch and TensorFlow in academic papers"
+  ],
+  "why_it_matters": "Framework adoption in academic research often signals which open-source tools developers and labs will rely on next.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Framework comparison in papers reflects open research tooling and academic progress",
+    "score": 5,
+    "why": "Comparing open-source frameworks in academic papers helps researchers choose effective development tools.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:17Z"
 }

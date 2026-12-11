@@ -3,15 +3,20 @@
   "slug": "reimagining-chess-with-alphazero",
   "title": "Reimagining Chess with AlphaZero",
   "date": "2022-01-31T03:25:37Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "alphazero"
+  ],
+  "summary": "According to cacm.acm.org, a feature examines how AlphaZero reframes chess. The site presents the system as a lens for seeing the game differently.",
+  "key_points": [
+    "cacm.acm.org covers AlphaZero applied to chess",
+    "The piece explores how the system reshapes views of the game"
+  ],
+  "why_it_matters": "Researchers and players can draw new strategic insight from AlphaZero approaches to chess.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "AlphaZero chess research marks measurable AI capability progress",
+    "score": 20,
+    "why": "Strong play systems deepen understanding of complex strategy games",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:24:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:10Z"
 }

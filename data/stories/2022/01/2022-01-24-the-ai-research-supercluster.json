@@ -1,19 +1,23 @@
 {
   "id": "s-d6e6eadd8fe8",
   "slug": "the-ai-research-supercluster",
-  "title": "The AI Research SuperCluster",
+  "title": "Meta introduces the AI Research SuperCluster",
   "date": "2022-01-24T18:34:01Z",
-  "category": "research",
+  "category": "hardware",
   "tags": [
-    "meta"
+    "meta",
+    "ai research supercluster"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta has introduced the AI Research SuperCluster, according to a post on ai.facebook.com. The company describes the system as a supercomputer built specifically to support artificial intelligence research.",
+  "key_points": [
+    "Meta announced the AI Research SuperCluster on ai.facebook.com",
+    "The supercomputer is designed specifically for AI research"
+  ],
+  "why_it_matters": "Large-scale research supercomputers enable labs to run more demanding AI experiments and train complex models.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "AI research supercluster expands compute for scientific model work",
+    "score": 15,
+    "why": "New dedicated compute clusters can accelerate foundational artificial intelligence research.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:43:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:24:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:24:16Z"
 }

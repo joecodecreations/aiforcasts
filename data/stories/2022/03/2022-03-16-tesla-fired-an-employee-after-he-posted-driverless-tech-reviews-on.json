@@ -3,17 +3,24 @@
   "slug": "tesla-fired-an-employee-after-he-posted-driverless-tech-reviews-on",
   "title": "Tesla fired an employee after he posted driverless tech reviews on YouTube",
   "date": "2022-03-16T01:15:08Z",
-  "category": "products",
+  "category": "robotics",
   "tags": [
-    "tesla"
+    "tesla",
+    "john bernal",
+    "fsd beta",
+    "youtube",
+    "ai addict"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Tesla terminated employee John Bernal in February after he published reviews of its driverless technology on YouTube, according to CNBC. Bernal had demonstrated the company's FSD Beta software on his YouTube channel, AI Addict.",
+  "key_points": [
+    "Tesla fired employee John Bernal in February",
+    "Bernal posted FSD Beta demonstrations on his AI Addict YouTube channel"
+  ],
+  "why_it_matters": "The firing highlights tension between automakers and employees who publicly test and share reviews of driver-assistance software.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Firing for public driverless reviews suggests silencing criticism of safety claims",
+    "score": -15,
+    "why": "Firing an employee for public FSD Beta reviews may reduce transparency around autonomous driving safety.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:17Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:23:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:23:17Z"
 }

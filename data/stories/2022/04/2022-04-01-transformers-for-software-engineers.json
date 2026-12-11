@@ -4,14 +4,23 @@
   "title": "Transformers for software engineers",
   "date": "2022-04-01T21:43:47Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "transformers",
+    "attention-is-all-you-need",
+    "made of bugs"
+  ],
+  "summary": "A Made of Bugs piece walks software engineers through the Transformer architecture. The design first appeared in 2017 in Attention Is All You Need and began as a machine-translation method. It later spread across text, audio, video and other fields, and it underpins much of the later growth in model size and ability.",
+  "key_points": [
+    "Made of Bugs explains Transformers for a software-engineering audience",
+    "Architecture arrived in 2017 via Attention Is All You Need",
+    "Started in machine translation then expanded to many modalities",
+    "Helped power later jumps in scale and capability"
+  ],
+  "why_it_matters": "Engineers who grasp Transformers can better build, debug and scale modern deep-learning systems.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Educational guide helping software engineers understand and apply transformer architectures",
+    "score": 15,
+    "why": "Explainer helps engineers adopt the architecture behind modern AI systems",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:33Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:33Z"
 }

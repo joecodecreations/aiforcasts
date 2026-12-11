@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- AIForcasts AI layer on Joey's Mac. Install:
+       cp tools/com.aiforcasts.ai-layer.plist ~/Library/LaunchAgents/
+       launchctl load ~/Library/LaunchAgents/com.aiforcasts.ai-layer.plist
+     Runs ~35 min after each GitHub news-desk run (11:17 / 17:17 / 23:17 UTC = 6:17 / 12:17 / 18:17 ET).
+     A run missed while the Mac sleeps fires once on wake. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.aiforcasts.ai-layer</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/zsh</string><string>-lc</string><string>$HOME/projects/aiforcasts/tools/ai_layer_local.sh</string></array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>6</integer><key>Minute</key><integer>52</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>52</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>52</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/tmp/aiforcasts-ai-layer.out</string>
+  <key>StandardErrorPath</key><string>/tmp/aiforcasts-ai-layer.err</string>
+  <key>Nice</key><integer>5</integer>
+</dict>
+</plist>

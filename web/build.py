@@ -643,6 +643,9 @@ def main() -> None:
         llms.append(f"- [{s['title']}]({abs_url(u(s['url']))}) ({s['day']}, {s['cat']['name']}): {plain(s['summary_text'], 200)}")
     write("/llms.txt", "\n".join(llms) + "\n")
 
+    if SITE.get("indexnow_key"):
+        write(f"/{SITE['indexnow_key']}.txt", SITE["indexnow_key"])
+
     # GitHub Pages: custom domain + no Jekyll processing.
     if not BASE_PATH:
         write("/CNAME", SITE["url"].split("://", 1)[1].rstrip("/") + "\n")

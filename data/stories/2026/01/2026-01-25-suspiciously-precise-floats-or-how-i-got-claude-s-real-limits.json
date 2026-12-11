@@ -1,0 +1,37 @@
+{
+  "id": "s-5ed232f262b4",
+  "slug": "suspiciously-precise-floats-or-how-i-got-claude-s-real-limits",
+  "title": "Suspiciously precise floats, or, how I got Claude's real limits",
+  "date": "2026-01-25T18:34:27Z",
+  "category": "products",
+  "tags": [
+    "claude"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://she-llac.com/claude-limits",
+      "title": "Suspiciously precise floats, or, how I got Claude's real limits",
+      "publisher": "she-llac",
+      "date": "2026-01-25T18:34:27Z"
+    }
+  ],
+  "image": {
+    "url": "https://she-llac.com/claude-limits-card.png",
+    "alt": "Table comparing Claude Pro, Max 5x, and Max 20x credits per 5 hours and per week.",
+    "credit": "she-llac"
+  },
+  "signals": {
+    "hn_id": "46756742",
+    "hn_points": 71,
+    "hn_comments": 6,
+    "feed_ids": [],
+    "description": "I reverse-engineered Claude's hidden subscription usage caps from two unrounded utilization floats, recovered exact denominators via Stern-Brocot, and compared what Pro/Max actually buy you versus API pricing (including caching)."
+  },
+  "importance": 29,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:14:36Z"
+}

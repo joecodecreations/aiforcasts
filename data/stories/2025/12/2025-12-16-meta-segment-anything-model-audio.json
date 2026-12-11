@@ -1,0 +1,48 @@
+{
+  "id": "s-f1f80797cdf5",
+  "slug": "meta-segment-anything-model-audio",
+  "title": "Meta Segment Anything Model Audio",
+  "date": "2025-12-16T18:26:43Z",
+  "category": "models",
+  "tags": [
+    "meta",
+    "meta ai",
+    "sam audio"
+  ],
+  "summary": "Meta AI has introduced Meta Segment Anything Model Audio, also referred to as SAM Audio. According to Meta AI, the model allows users to isolate individual sounds from either audio-only recordings or audio-visual sources. Users direct the model with straightforward text prompts to extract any target sound accurately.",
+  "key_points": [
+    "Meta AI announced Meta Segment Anything Model Audio, shortened to SAM Audio",
+    "The model separates specific sounds from both audio and audio-visual sources",
+    "Users control sound isolation by entering simple text prompts"
+  ],
+  "why_it_matters": "Text-guided sound separation gives developers and creators a direct way to isolate specific audio elements from mixed sound or video sources.",
+  "sources": [
+    {
+      "url": "https://ai.meta.com/samaudio/",
+      "title": "Meta Segment Anything Model Audio",
+      "publisher": "Meta AI",
+      "date": "2025-12-16T18:26:43Z"
+    }
+  ],
+  "image": {
+    "url": "https://scontent-xxc1-1.xx.fbcdn.net/v/t39.2365-6/384127954_1010009116964035_2906046058102555347_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=lpJhFA0Z-1kQ7kNvwFkIL90&_nc_oc=Adq-uFsw-WsoEx-BwnzDIUgPnadXhB4gRSPd8SsmOgNKWU9xb96JAb2nvUYovpURF2eKLrZnyPPdT-8Wnjd8hR53&_nc_zt=14&_nc_ht=scontent-xxc1-1.xx&_nc_gid=VLxDBYMopLq-HdBUBfOwXg&_nc_ss=7b30f&oh=00_AQXcST3GY8uyxZHhq03TbjxBX860uRrxRKROuY-PESzf3w&oe=6B217445",
+    "alt": "",
+    "credit": "Meta AI"
+  },
+  "signals": {
+    "hn_id": "46292266",
+    "hn_points": 223,
+    "hn_comments": 37,
+    "feed_ids": [],
+    "description": "With SAM Audio, you can use simple text prompts to accurately separate any sound from any audio or audio-visual source."
+  },
+  "importance": 51,
+  "origin": "hn",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:19Z"
+}

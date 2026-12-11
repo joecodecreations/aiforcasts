@@ -181,6 +181,9 @@ def prepare_stories() -> list[dict]:
                 "domain": domain_of(src["url"]),
                 "publisher": src.get("publisher") or domain_of(src["url"]),
             })
+        if not summary:
+            pub = sources[0]["publisher"] if sources else "the source"
+            summary = f"{plain(s['title'])}. {pub} has the full story; follow the link below to read it."
         img = s.get("image") or None
         if img and not str(img.get("url", "")).startswith("https://"):
             img = None

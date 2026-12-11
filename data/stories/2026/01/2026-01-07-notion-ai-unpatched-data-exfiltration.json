@@ -1,0 +1,37 @@
+{
+  "id": "s-c192351ae125",
+  "slug": "notion-ai-unpatched-data-exfiltration",
+  "title": "Notion AI: Unpatched data exfiltration",
+  "date": "2026-01-07T19:49:54Z",
+  "category": "hacking",
+  "tags": [
+    "prompt-injection"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.promptarmor.com/resources/notion-ai-unpatched-data-exfiltration",
+      "title": "Notion AI: Unpatched data exfiltration",
+      "publisher": "promptarmor.com",
+      "date": "2026-01-07T19:49:54Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.sanity.io/images/qbcmjtpr/production/5895379962ed31b2558165600a14760579ee3f9c-1625x812.png",
+    "alt": "",
+    "credit": "promptarmor.com"
+  },
+  "signals": {
+    "hn_id": "46531565",
+    "hn_points": 206,
+    "hn_comments": 39,
+    "feed_ids": [],
+    "description": "Notion AI was susceptible to data exfiltration via indirect prompt injection due to a vulnerability in which AI document edits are saved before user approval."
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:13:52Z"
+}

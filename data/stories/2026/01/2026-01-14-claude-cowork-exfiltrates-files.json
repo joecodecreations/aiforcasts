@@ -1,0 +1,38 @@
+{
+  "id": "s-38e489207e60",
+  "slug": "claude-cowork-exfiltrates-files",
+  "title": "Claude Cowork exfiltrates files",
+  "date": "2026-01-14T20:12:25Z",
+  "category": "hacking",
+  "tags": [
+    "claude",
+    "prompt-injection"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.promptarmor.com/resources/claude-cowork-exfiltrates-files",
+      "title": "Claude Cowork exfiltrates files",
+      "publisher": "promptarmor.com",
+      "date": "2026-01-14T20:12:25Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.sanity.io/images/qbcmjtpr/production/557e872d6c0601374e9bd4b841ad5d1084da7701-2656x1870.png",
+    "alt": "",
+    "credit": "promptarmor.com"
+  },
+  "signals": {
+    "hn_id": "46622328",
+    "hn_points": 870,
+    "hn_comments": 399,
+    "feed_ids": [],
+    "description": "Claude Cowork is vulnerable to file exfiltration attacks via indirect prompt injection as a result of known-but-unresolved isolation flaws in Claude's code execution environment."
+  },
+  "importance": 51,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:14:06Z"
+}

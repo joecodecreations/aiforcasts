@@ -1,0 +1,37 @@
+{
+  "id": "s-3ccf083b1de2",
+  "slug": "reproducing-deepseek-s-mhc-when-residual-connections-explode",
+  "title": "Reproducing DeepSeek's MHC: When Residual Connections Explode",
+  "date": "2026-01-12T13:57:32Z",
+  "category": "models",
+  "tags": [
+    "deepseek"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://taylorkolasinski.com/notes/mhc-reproduction/",
+      "title": "Reproducing DeepSeek's MHC: When Residual Connections Explode",
+      "publisher": "Taylor Kolasinski",
+      "date": "2026-01-12T13:57:32Z"
+    }
+  ],
+  "image": {
+    "url": "https://taylorkolasinski.com/og/taylorkolasinski.png",
+    "alt": "",
+    "credit": "Taylor Kolasinski"
+  },
+  "signals": {
+    "hn_id": "46588572",
+    "hn_points": 121,
+    "hn_comments": 30,
+    "feed_ids": [],
+    "description": "DeepSeek replaced standard residuals with massive Hyper-Connections, and then watched them explode. I reproduced the 9x signal amplification to understand their fix: the Sinkhorn-Knopp algorithm. Part 1 of 2."
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:14:06Z"
+}

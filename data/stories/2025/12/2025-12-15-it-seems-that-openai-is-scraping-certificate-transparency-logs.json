@@ -1,0 +1,48 @@
+{
+  "id": "s-a99801213572",
+  "slug": "it-seems-that-openai-is-scraping-certificate-transparency-logs",
+  "title": "OpenAI appears to be scraping certificate transparency logs",
+  "date": "2025-12-15T13:48:03Z",
+  "category": "companies",
+  "tags": [
+    "openai",
+    "benjojo.co.uk",
+    "certificate transparency",
+    "tls"
+  ],
+  "summary": "OpenAI appears to be monitoring certificate transparency logs to discover new domains, according to a report from benjojo.co.uk. The author observed a nearly immediate response after issuing a new TLS certificate, suggesting automated systems were watching the public CT logs. Based on that rapid activity, the author suspects OpenAI is scanning the logs to find new sites to scrape.",
+  "key_points": [
+    "A benjojo.co.uk post reports a nearly instant response from OpenAI after minting a TLS certificate",
+    "The author suspects OpenAI monitors certificate transparency logs to identify new targets for web scraping"
+  ],
+  "why_it_matters": "Site operators who issue new TLS certificates may see automated AI crawlers visit newly registered domains almost immediately after publication.",
+  "sources": [
+    {
+      "url": "https://benjojo.co.uk/u/benjojo/h/Gxy2qrCkn1Y327Y6D3",
+      "title": "It seems that OpenAI is scraping [certificate transparency] logs",
+      "publisher": "benjojo.co.uk",
+      "date": "2025-12-15T13:48:03Z"
+    }
+  ],
+  "image": {
+    "url": "https://benjojo.co.uk/meme/a.jpg",
+    "alt": "",
+    "credit": "benjojo.co.uk"
+  },
+  "signals": {
+    "hn_id": "46274478",
+    "hn_points": 215,
+    "hn_comments": 110,
+    "feed_ids": [],
+    "description": "lol. I minted a new TLS cert and it seems that OpenAI is scraping CT logs for what I assume are things to scrape from, based on the near instant response from ..."
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:21Z"
+}

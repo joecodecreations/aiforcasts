@@ -1,0 +1,50 @@
+{
+  "id": "s-e84299bc9e12",
+  "slug": "i-ported-justhtml-from-python-to-javascript-with-codex-cli-and-gpt-5-2",
+  "title": "Simon Willison ports JustHTML to JavaScript using Codex CLI and GPT-5.2",
+  "date": "2025-12-16T22:48:56Z",
+  "category": "products",
+  "tags": [
+    "simon willison",
+    "justhtml",
+    "codex cli",
+    "gpt-5.2",
+    "html5lib-tests"
+  ],
+  "summary": "Developer Simon Willison reported porting JustHTML from Python to JavaScript in a matter of hours using Codex CLI and GPT-5.2. JustHTML is a standards-compliant HTML5 parser originally created in pure Python by Emil Stenström, who built it with coding agents tested against the html5lib-tests suite.",
+  "key_points": [
+    "Simon Willison ported JustHTML from Python to JavaScript in hours using Codex CLI and GPT-5.2",
+    "Emil Stenström originally built JustHTML as a pure Python HTML5 parser using coding agents",
+    "The original Python project was validated against the html5lib-tests testing library"
+  ],
+  "why_it_matters": "Rapidly porting a standards-compliant parser between languages shows how coding agents and test suites can speed up software rewrites for developers.",
+  "sources": [
+    {
+      "url": "https://simonwillison.net/2025/Dec/15/porting-justhtml/",
+      "title": "I ported JustHTML from Python to JavaScript with Codex CLI and GPT-5.2 in hours",
+      "publisher": "Simon Willison",
+      "date": "2025-12-16T22:48:56Z"
+    }
+  ],
+  "image": {
+    "url": "https://static.simonwillison.net/static/2025/justjshtml-better-card.jpg",
+    "alt": "",
+    "credit": "Simon Willison"
+  },
+  "signals": {
+    "hn_id": "46295771",
+    "hn_points": 278,
+    "hn_comments": 145,
+    "feed_ids": [],
+    "description": "I wrote about JustHTML yesterday—Emil Stenström’s project to build a new standards compliant HTML5 parser in pure Python code using coding agents running against the comprehensive html5lib-tests testing library. Last …"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:19Z"
+}

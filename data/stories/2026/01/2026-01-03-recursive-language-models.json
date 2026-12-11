@@ -1,0 +1,31 @@
+{
+  "id": "s-3987074d6d73",
+  "slug": "recursive-language-models",
+  "title": "Recursive Language Models",
+  "date": "2026-01-03T11:29:33Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2512.24601",
+      "title": "Recursive Language Models",
+      "publisher": "arXiv",
+      "date": "2026-01-03T11:29:33Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "46475395",
+    "hn_points": 161,
+    "hn_comments": 23,
+    "feed_ids": [],
+    "description": "We study allowing large language models (LLMs) to process arbitrarily long prompts through the lens of inference-time scaling. We propose Recursive Language Models (RLMs), a general inference paradigm that treats long prompts as part of an external environment and allows the LLM to programmatically examine, decompose, and recursively call itself over snippets of the prompt. We find that RLMs can…"
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:13:52Z"
+}

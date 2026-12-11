@@ -1,0 +1,47 @@
+{
+  "id": "s-cd8267591965",
+  "slug": "prompt-caching-for-cheaper-llm-tokens",
+  "title": "Prompt caching for cheaper LLM tokens",
+  "date": "2025-12-16T16:32:27Z",
+  "category": "research",
+  "tags": [
+    "ngrok",
+    "prompt caching",
+    "llm"
+  ],
+  "summary": "A technical breakdown published by ngrok examines how prompt caching reduces the cost and latency of large language model tokens. According to the post, reusing cached tokens can make LLM processing 10x cheaper and faster. The explanation walks through the underlying mechanics of tokens, embeddings, and attention to show how caching achieves those gains.",
+  "key_points": [
+    "Prompt caching can make cached LLM tokens 10x cheaper and faster, according to ngrok",
+    "The technical guide covers how tokens, embeddings, and attention interact during caching"
+  ],
+  "why_it_matters": "Understanding how prompt caching works helps engineering teams lower LLM inference bills and speed up responses in production applications.",
+  "sources": [
+    {
+      "url": "https://ngrok.com/blog/prompt-caching/",
+      "title": "Prompt caching for cheaper LLM tokens",
+      "publisher": "ngrok",
+      "date": "2025-12-16T16:32:27Z"
+    }
+  ],
+  "image": {
+    "url": "https://ngrok.com/blog-assets/images/2025-12-16-prompt-caching/og.jpg",
+    "alt": "",
+    "credit": "ngrok"
+  },
+  "signals": {
+    "hn_id": "46290620",
+    "hn_points": 306,
+    "hn_comments": 72,
+    "feed_ids": [],
+    "description": "A far more detailed explanation of prompt caching than anyone asked for: how tokens, embeddings, and attention make cached LLM tokens 10x cheaper and faster."
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:21Z"
+}

@@ -341,7 +341,7 @@ def test_committed_metric_matches_contract(path):
     pts = doc["points"] or [p for s in doc["series"] for p in s["points"]]
     assert pts, "no points"
     for p in pts:
-        assert set(p) == {"d", "v", "label", "org", "frontier"}
+        assert set(p) - {"study"} == {"d", "v", "label", "org", "frontier"}  # study: optional group label
         assert M.point_day(p["d"]) == p["d"]
     if doc["series"]:
         assert doc["points"] == []

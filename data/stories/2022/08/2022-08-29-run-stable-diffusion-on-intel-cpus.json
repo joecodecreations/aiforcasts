@@ -11,7 +11,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Enables running open AI models on standard CPUs, broadening access without expensive GPUs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/bes-dev/stable_diffusion.openvino",

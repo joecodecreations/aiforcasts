@@ -21,12 +21,39 @@
 </ul>
 {%- endmacro %}
 
+{# Ranked horizontal bars (server-rendered, no JS needed): one row per model, grouped by study when there are several. #}
+{% macro hbars(m) -%}{% set b = m._bars %}
+{% if m.axis_label %}<p class="viz-atitle">{{ m.axis_label }}</p>{% endif %}
+<p class="hb-key">{% if b.lower %}<b>Lower is better.</b> Ranked best (lowest) first.{% else %}<b>Higher is better.</b> Ranked best first.{% endif %}{% if b.hl %} <span class="hb-key-hl"><i class="viz-key viz-key-rect"></i>{{ b.hl }} (named in the headline)</span>{% endif %}</p>
+{% if b.multi %}<p class="hb-warn">These come from {{ b.groups|length }} separate studies that asked different questions. Compare bars only within a study, not across studies.</p>{% endif %}
+<div class="hb" style="--hb-n:{{ b.n }}">
+  {% for g in b.groups %}
+  <div class="hb-g">
+    {% if g.label %}<p class="hb-gh">{{ g.label }}{% if g.sub %} <span>{{ g.sub }}</span>{% endif %}</p>{% endif %}
+    <ol class="hb-rows">
+      {% for r in g.rows %}
+      <li class="hb-row{% if r.hl %} hb-hl{% endif %}" tabindex="0" data-tip='{{ {"title": r.label, "rows": [["var(--viz-accent)", r.value, r.org]], "foot": (g.label ~ " · " if g.sub else "") ~ r.date}|tojson }}'>
+        <span class="hb-l">{{ r.label }}{% if r.org %} <small>{{ r.org }}</small>{% endif %}</span>
+        <span class="hb-track"><span class="hb-bar" style="width:{{ r.w }}%"></span>{% for x in b.refs %}<i class="hb-ref" style="left:{{ x.x }}%"></i>{% endfor %}</span>
+        <span class="hb-v">{{ r.value }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+  <div class="hb-axis" aria-hidden="true"><span></span><span class="hb-ticks">{% for t in b.ticks %}<i style="left:{{ t.x }}%">{{ t.label }}</i>{% endfor %}</span><span></span></div>
+  {% for x in b.refs %}<p class="hb-reflab"><i class="viz-key viz-key-ref"></i>{{ x.label }}</p>{% endfor %}
+</div>
+{%- endmacro %}
+
 {# A full chart figure: plot, trend caption, optional ETA cards, notes, source line and data table. #}
 {% macro figure(m, opts=None, etas=True, more=None, cap=None) -%}
 <figure class="viz viz-card">
+  {% if m._kind == 'bars' %}{{ hbars(m) }}{% else %}
   <div class="viz-plot viz-plot-metric" data-metric="{{ m._url }}" data-label="{{ m._label }}"{% if opts %} data-opts='{{ opts|tojson }}'{% endif %}></div>
   <noscript><p class="viz-empty">The interactive chart needs JavaScript. The data table below has the numbers.</p></noscript>
-  {% if m._g.sentence %}<figcaption class="viz-cap">{{ m._g.sentence }}{% if m.trend and m.trend.method %} Method: {{ m.trend.method }}.{% endif %} The dashed line extends the fitted trend past the latest data: an extrapolation, not a prediction.</figcaption>{% endif %}
+  {% endif %}
+  {% if m._g.sentence %}<figcaption class="viz-cap">{{ m._g.sentence }}{% if m.trend and m.trend.method %} Method: {{ m.trend.method }}.{% endif %}{% if m._extrap %} The dashed line extends the fitted trend past the latest data: an extrapolation, not a prediction.{% elif 'extend' not in (m.trend.method or '') %} The trend line covers only the fitted period; it is not extended or forecast.{% endif %}</figcaption>{% endif %}
   {% if cap %}<p class="viz-cap">{{ cap }}</p>{% endif %}
   {% if etas and m._eta %}{{ eta_cards(m) }}{% endif %}
   {% if m.notes %}<p class="si-notes"><b>Notes.</b> {{ m.notes }}</p>{% endif %}

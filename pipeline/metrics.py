@@ -25,7 +25,7 @@ license and the citation are recorded in each file. Rules:
 File contract (the site's chart front end reads these keys):
   id, group ("general"|"legal"), title, question, answer, unit, axis_label, scale ("log"|"linear"),
   format ("sci"|"pct"|"usd"|"hours"|"int"|"float"), source{name, dataset, url, license,
-  license_url, citation}, fetched (YYYY-MM-DD), points[{d, v, label, org, frontier}] (d is YYYY-MM-DD,
+  license_url, citation}, fetched (YYYY-MM-DD), points[{d, v, label, org, frontier, study?}] (d is YYYY-MM-DD,
   or YYYY-MM for monthly counts),
   series[{key, name, points}], trend{method, from, to, per_year, doubling_months, r2, line} | null,
   milestones[{label, v, eta, note}], headline{value, text, latest{label, v, d}}, notes.
@@ -1251,7 +1251,9 @@ def build_legal_bar_exam(ctx: dict) -> dict:
 
 def build_legal_hallucination(ctx: dict) -> dict:
     rows = sorted(HALLUCINATION_RATES, key=lambda r: (r[0], r[3], r[1]))
-    pts = [{"d": d, "v": float(v), "label": label, "org": org, "frontier": False} for d, label, org, v, _ in rows]
+    study_name = {"magesh": "Magesh et al. 2024 · legal research tools", "dahl": "Dahl et al. 2024 · general models"}
+    pts = [{"d": d, "v": float(v), "label": label, "org": org, "frontier": False, "study": study_name[st]}
+           for d, label, org, v, st in rows]
     tools = [p for r, p in zip(rows, pts) if r[4] in LEGAL_TOOLS and r[2] != "OpenAI"]
     chat = [p for r, p in zip(rows, pts) if r[4] not in LEGAL_TOOLS]
     gpt_same = next(p for p in pts if "same legal research questions" in p["label"])

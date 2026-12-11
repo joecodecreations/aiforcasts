@@ -230,13 +230,90 @@ def is_legal(m: dict) -> bool:
     return str(m.get("id", "")).lower().startswith("legal") or str(m.get("_file", "")).lower().startswith("legal-")
 
 
+LOWER_BETTER = re.compile(r"hallucinat|error|wrong|fail|mistake|price|cost", re.I)
+
+
+def lower_is_better(m: dict) -> bool:
+    """A file can say so ("better": "lower"); otherwise error-like measures (hallucination, error, failure, price) are."""
+    b = str(m.get("better") or "").lower()
+    if b in ("lower", "higher"):
+        return b == "lower"
+    return bool(LOWER_BETTER.search(f"{m.get('axis_label') or ''} {m.get('unit') or ''}"))
+
+
+def _nice0(hi: float, n: int = 4) -> list[float]:
+    """0 .. a round number at or above hi, in about n even steps."""
+    import math
+    if hi <= 0:
+        return [0, 1]
+    raw = hi / n
+    mag = 10 ** math.floor(math.log10(raw))
+    step = next(k * mag for k in (1, 2, 2.5, 5, 10) if k * mag >= raw)
+    return [round(i * step, 10) for i in range(int(math.ceil(hi / step - 1e-9)) + 1)]
+
+
+def chart_kind(m: dict) -> str:
+    """'bars' when the points are a comparison rather than a time series: fewer than 3 distinct dates, or one date
+    holding most of the points. Series files stay time charts."""
+    pts = m["points"]
+    if m["series"] or len(pts) < 2:
+        return "time"
+    days: dict[str, int] = {}
+    for p in pts:
+        days[p["d"]] = days.get(p["d"], 0) + 1
+    return "bars" if len(days) < 3 or max(days.values()) > len(pts) / 2 else "time"
+
+
+def bar_chart(m: dict) -> dict:
+    """Server-rendered horizontal bars: ranked best first, grouped by study (point 'study'/'group' field) or, when the
+    points come from several dates, by date. The headline's named model is highlighted. Widths are % of the axis max."""
+    f, pts = m.get("format"), m["points"]
+    lower = lower_is_better(m)
+    hi = max(p["v"] for p in pts)
+    if f == "pct" and hi <= 100:
+        ticks = [0, 25, 50, 75, 100]
+    else:
+        ticks = _nice0(hi)
+    top = ticks[-1] or 1
+    hl = ((m.get("headline") or {}).get("latest") or {}) if isinstance(m.get("headline"), dict) else {}
+    key = "study" if any(p.get("study") for p in pts) else "group" if any(p.get("group") for p in pts) else None
+    dates = sorted({p["d"] for p in pts})
+    groups: dict[str, list] = {}
+    for p in pts:
+        g = str(p.get(key) or "") if key else (p["d"] if len(dates) > 1 else "")
+        groups.setdefault(g, []).append(p)
+    out = []
+    for g, ps in groups.items():
+        ps = sorted(ps, key=lambda p: (p["v"] if lower else -p["v"], str(p.get("label") or "")))
+        rows = [{"label": str(p.get("label") or ""), "org": str(p.get("org") or ""), "v": p["v"],
+                 "value": pd.fmt_num(f, p["v"]), "w": round(max(0.0, min(100.0, 100 * p["v"] / top)), 2),
+                 "hl": bool(hl.get("label")) and p.get("label") == hl.get("label") and (not hl.get("d") or str(hl["d"]) == p["d"]),
+                 "date": pd.src_date(p["d"])} for p in ps]
+        ds = sorted({p["d"] for p in ps})
+        sub = ", ".join(pd.src_date(d) for d in ds)
+        label = g if key else (f"Results published {sub}" if g else "")
+        out.append({"label": label, "sub": sub if key else "", "rows": rows, "d0": ds[0]})
+    out.sort(key=lambda x: x["d0"])   # groups in date order (stable for ties)
+    refs = [{"label": str(x.get("label") or ""), "x": round(100 * float(x["v"]) / top, 2)}
+            for x in (m.get("milestones") or []) if isinstance(x, dict) and x.get("v") is not None and 0 <= float(x["v"]) <= top]
+    return {"groups": out, "lower": lower, "ticks": [{"x": round(100 * t / top, 2), "label": pd.fmt_num(f, t)} for t in ticks],
+            "n": len(ticks) - 1, "refs": refs, "multi": len(out) > 1, "n_rows": len(pts),
+            "hl": next((r["label"] for g in out for r in g["rows"] if r["hl"]), "")}
+
+
 def enrich(ctx, m: dict) -> dict:
     """Adds the server-rendered pieces every metric section uses (growth wording, headline, sparkline, table, source)."""
     m["_g"] = growth(m)
     m["_h"] = _headline(m)
     sts, svs = _spark_points(m)
     m["_spark"] = pd.spark(svs, w=180, h=34, log=m.get("scale") == "log", ts=sts)
-    m["_eta"] = _eta_cards(m)
+    m["_kind"] = chart_kind(m)
+    m["_bars"] = bar_chart(m) if m["_kind"] == "bars" else None
+    # milestones are "if the trend holds" dates only when there is a trend; otherwise they are reference levels
+    m["_eta"] = _eta_cards(m) if m.get("trend") else []
+    tl = (m.get("trend") or {}).get("line") or []
+    ds = [p["d"] for p in m["points"]] + [p["d"] for s in m["series"] for p in s["points"]]
+    m["_extrap"] = bool(tl and ds and str(tl[-1][0])[:10] > max(ds))
     m["_head"], m["_rows"], m["_table_note"] = _table(m)
     m["_src"] = m.get("source") if isinstance(m.get("source"), dict) else {}
     ds = [p["d"] for p in m["points"]] + [p["d"] for s in m["series"] for p in s["points"]]

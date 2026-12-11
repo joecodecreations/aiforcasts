@@ -439,6 +439,7 @@
       if (tr.length < 2) tr = null;
     }
     if (m._milestones !== false) MS = (m.milestones || []).filter(function (x) { return x.eta && +x.v > 0; }).map(function (x) { return { t: pd(x.eta), v: +x.v, x: x }; }).filter(function (x) { return !isNaN(x.t); });
+    var REF = tr ? [] : MS; if (!tr) MS = [];   /* without a trend a milestone is a reference level, not an "if the trend holds" date */
     if (tr && log && m.trend.per_year > 0 && MS.length) {
       var tE = max(MS, function (x) { return x.t; }), L = tr[tr.length - 1];
       if (tE > L.t) tr.push({ t: tE, v: L.v * Math.pow(m.trend.per_year, (tE - L.t) / YEAR) });
@@ -446,7 +447,7 @@
     /* the y range follows the data and milestones; an extrapolated trend may add at most 2 decades (it is clipped beyond) */
     var tv = tr ? tr.map(function (q) { return log ? clamp(q.v, dlo / 100, dhi * 100) : q.v; }) : [];
     var ts = all.map(function (q) { return q.t; }).concat(tr ? tr.map(function (q) { return q.t; }) : [], MS.map(function (q) { return q.t; }));
-    var vs = all.map(function (q) { return q.v; }).concat(tv, MS.map(function (q) { return q.v; }));
+    var vs = all.map(function (q) { return q.v; }).concat(tv, MS.concat(REF).map(function (q) { return q.v; }));
     var t0 = Math.min(min(ts), m._x0 ? pd(m._x0) : Infinity), t1 = max(ts), pad = (t1 - t0 || YEAR) * 0.03; t0 -= pad; t1 += pad;
     var lo = min(vs), hi = max(vs), yt;
     if (log) {
@@ -464,7 +465,10 @@
     /* legend (inside el, so a redraw replaces it) */
     var items = SER.map(function (s) { return { label: s.name, color: s.c, kind: "line" }; });
     if (P.length) items = items.concat(hasF ? [{ label: "Frontier", color: "var(--viz-accent)", kind: "dot" }, { label: "Others", color: "var(--viz-muted)", kind: "dot" }] : SER.length ? [{ label: "Points", color: "var(--viz-accent)", kind: "dot" }] : []);
-    if (tr) items.push({ label: "Fitted trend", color: "var(--viz-ink2)", kind: "line" }, { label: "Extrapolation", color: "transparent", kind: "dash" });
+    var ext = tr && tr[tr.length - 1].t > Math.min(lastT, today) + DAY;
+    if (tr) items.push({ label: ext ? "Fitted trend" : "Fitted trend (fit period only)", color: "var(--viz-ink2)", kind: "line" });
+    if (ext) items.push({ label: "Extrapolation", color: "transparent", kind: "dash" });
+    REF.forEach(function (x) { items.push({ label: x.x.label, color: "transparent", kind: "hdot" }); });
     if (MS.length) items.push({ label: "Milestone, if the trend holds", color: "transparent", kind: "ms" });
     if (m._legend !== false) {
       var ul = H("ul", "viz-legend" + (m._toggle ? " viz-legend-toggle" : ""), el);
@@ -510,6 +514,10 @@
       solid.forEach(function (s) { S("path", { d: linePath(s, xs, ys), class: "viz-trend" }, cg); });
       dash.forEach(function (s) { S("path", { d: linePath(s, xs, ys), class: "viz-trend viz-dash" }, cg); });
     }
+    REF.forEach(function (x) {
+      var y = ys(x.v); S("line", { x1: x0, x2: x1, y1: y, y2: y, class: "viz-refline" }, g);
+      T(g, x0 + 4, y - 5, x.x.label, { class: "viz-tick viz-mslabel" });
+    });
     var lastLab = -1e9;
     MS.slice().sort(function (a, b) { return ys(b.v) - ys(a.v); }).forEach(function (x) {
       var y = ys(x.v);
@@ -553,7 +561,8 @@
       var hl = m.headline && m.headline.latest, top = null;
       if (hl) P.forEach(function (q) { if (q.p.label === hl.label && (!hl.d || String(q.p.d) === String(hl.d))) top = q; });
       top = top || FR.reduce(function (a, b) { return (rising ? b.v >= a.v : b.v <= a.v) ? b : a; });
-      var nm = top.p.label || "", tx = xs(top.t), right = tx > W * 0.55;
+      var same = P.every(function (q) { return q.p.label === P[0].p.label; });
+      var nm = same ? fsrc(top.p.d) : top.p.label || "", tx = xs(top.t), right = tx > W * 0.55;
       var lbl = (nm ? (nm.length > 24 ? nm.slice(0, 23).replace(/[\s(\-–·,]+\S*$/, "") + "…" : nm) + " · " : "") + F(top.v);
       T(g, right ? tx - 9 : tx + 9, ys(top.v) + (rising ? -9 : 16), lbl, { class: "viz-dlabel", "text-anchor": right ? "end" : "start" });
     }

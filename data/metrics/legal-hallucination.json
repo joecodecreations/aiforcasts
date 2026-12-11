@@ -11,14 +11,14 @@
   "source": {"name": "Dahl et al. (2024); Magesh et al. (2024)", "dataset": "Published legal hallucination rates", "url": "https://arxiv.org/abs/2405.20362", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Matthew Dahl, Varun Magesh, Mirac Suzgun and Daniel E. Ho, 'Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models', Journal of Legal Analysis 16(1): 64-93 (2024), arXiv:2401.01301v2, figure 1, CC BY 4.0; Varun Magesh, Faiz Surani, Matthew Dahl, Mirac Suzgun, Christopher D. Manning and Daniel E. Ho, 'Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools', arXiv:2405.20362 (manuscript of 3 June 2024), figure 4, CC BY 4.0. Accessed 2026-12-11."},
   "fetched": "2026-12-11",
   "points": [
-    {"d": "2024-05-30", "v": 17.0, "label": "Ask Practical Law AI", "org": "Thomson Reuters", "frontier": false},
-    {"d": "2024-05-30", "v": 17.0, "label": "Lexis+ AI", "org": "LexisNexis", "frontier": false},
-    {"d": "2024-05-30", "v": 33.0, "label": "Westlaw AI-Assisted Research", "org": "Thomson Reuters", "frontier": false},
-    {"d": "2024-05-30", "v": 43.0, "label": "GPT-4 Turbo (Apr 2024), same legal research questions", "org": "OpenAI", "frontier": false},
-    {"d": "2024-06-21", "v": 58.0, "label": "GPT-4 Turbo (Nov 2023), federal case questions", "org": "OpenAI", "frontier": false},
-    {"d": "2024-06-21", "v": 69.0, "label": "GPT-3.5 Turbo, federal case questions", "org": "OpenAI", "frontier": false},
-    {"d": "2024-06-21", "v": 72.0, "label": "PaLM 2, federal case questions", "org": "Google", "frontier": false},
-    {"d": "2024-06-21", "v": 88.0, "label": "Llama 2 13B Chat, federal case questions", "org": "Meta", "frontier": false}
+    {"d": "2024-05-30", "v": 17.0, "label": "Ask Practical Law AI", "org": "Thomson Reuters", "frontier": false, "study": "Magesh et al. 2024 · legal research tools"},
+    {"d": "2024-05-30", "v": 17.0, "label": "Lexis+ AI", "org": "LexisNexis", "frontier": false, "study": "Magesh et al. 2024 · legal research tools"},
+    {"d": "2024-05-30", "v": 33.0, "label": "Westlaw AI-Assisted Research", "org": "Thomson Reuters", "frontier": false, "study": "Magesh et al. 2024 · legal research tools"},
+    {"d": "2024-05-30", "v": 43.0, "label": "GPT-4 Turbo (Apr 2024), same legal research questions", "org": "OpenAI", "frontier": false, "study": "Magesh et al. 2024 · legal research tools"},
+    {"d": "2024-06-21", "v": 58.0, "label": "GPT-4 Turbo (Nov 2023), federal case questions", "org": "OpenAI", "frontier": false, "study": "Dahl et al. 2024 · general models"},
+    {"d": "2024-06-21", "v": 69.0, "label": "GPT-3.5 Turbo, federal case questions", "org": "OpenAI", "frontier": false, "study": "Dahl et al. 2024 · general models"},
+    {"d": "2024-06-21", "v": 72.0, "label": "PaLM 2, federal case questions", "org": "Google", "frontier": false, "study": "Dahl et al. 2024 · general models"},
+    {"d": "2024-06-21", "v": 88.0, "label": "Llama 2 13B Chat, federal case questions", "org": "Meta", "frontier": false, "study": "Dahl et al. 2024 · general models"}
   ],
   "series": [],
   "trend": null,

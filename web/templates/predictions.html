@@ -7,12 +7,12 @@
 <header class="pt-hero">
   <div class="wrap">
     <nav class="crumbs crumbs-light" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <span>Predictions</span></nav>
-    <p class="pt-kicker"><span class="pt-badge">{{ th.kicker }}</span><span>{{ t.author }} · Updated {{ t.updated.strftime('%B %-d, %Y') }}</span></p>
+    <p class="pt-kicker"><span class="pt-badge">{{ th.kicker }}</span><span>{% if has_about %}<a class="pt-author" href="{{ u(about_url) }}">{{ t.author }}</a>{% else %}{{ t.author }}{% endif %} · Updated {{ t.updated.strftime('%B %-d, %Y') }}</span></p>
     <h1 class="pt-thesis">{{ th.headline }}</h1>
     <p class="pt-lede">{{ th.lede }}</p>
     <div class="pt-body">{% for para in th.paragraphs %}<p>{{ para }}</p>{% endfor %}</div>
-    <blockquote class="pt-pull"><p>{{ th.pull }}</p><cite>{{ t.author }}</cite></blockquote>
-    <nav class="pt-jump" aria-label="On this page"><a href="#glance">The predictions</a><a href="#cascade">How it cascades</a>{% for p in preds %}<a href="#{{ p.id }}">{{ p.short }}</a>{% endfor %}<a href="#terms">Terms</a>{% if has_consc %}<a href="{{ u('/consciousness/') }}">Consciousness</a>{% endif %}</nav>
+    <blockquote class="pt-pull"><p>{{ th.pull }}</p><cite>{% if has_about %}<a href="{{ u(about_url) }}">{{ t.author }}</a>{% else %}{{ t.author }}{% endif %}</cite></blockquote>
+    <nav class="pt-jump" aria-label="On this page">{% if record %}<a href="#track-record">Track record</a>{% endif %}<a href="#glance">The predictions</a><a href="#cascade">How it cascades</a>{% for p in preds %}<a href="#{{ p.id }}">{{ p.short }}</a>{% endfor %}<a href="#terms">Terms</a>{% if has_consc %}<a href="{{ u('/consciousness/') }}">Consciousness</a>{% endif %}</nav>
   </div>
 </header>
 
@@ -22,6 +22,39 @@
   <div><b>{{ scorecard.now }}</b><span>already happening</span></div>
   <div><b>{{ '{:,}'.format(scorecard.news30) }}</b><span>related news stories in the last 30 days</span></div>
 </div></section>
+
+{% if record %}
+<section class="wrap pk-section tr" id="track-record" aria-labelledby="tr-h">
+  <div class="tr-head">
+    <figure class="tr-photo">
+      <picture><source srcset="{{ u('/static/img/joey/stage-fidelity.webp') }}" type="image/webp"><img src="{{ u('/static/img/joey/stage-fidelity.jpg') }}" alt="{{ t.author }} speaking on stage at a {{ record.where }} event" width="1170" height="654" loading="lazy" decoding="async"></picture>
+      <figcaption>On stage at {{ record.where }}</figcaption>
+    </figure>
+    <div class="tr-intro">
+      <p class="tr-kicker"><span class="tr-badge">{{ record.kicker }}</span><span>{{ record.when }} · {{ record.where }}</span></p>
+      <h2 id="tr-h" class="pk-h2">{{ record.title }}</h2>
+      <p class="tr-lede">{{ record.intro }}</p>
+      <p class="tr-tally"><b>{{ record['items']|length }}</b> calls from that talk have come true.{% if has_about %} <a href="{{ u(about_url) }}">Who I am →</a>{% endif %}</p>
+    </div>
+  </div>
+  <ol class="tr-grid">
+    {% for it in record['items'] %}
+    <li class="tr-card" id="called-{{ it.id }}">
+      <p class="tr-stamp"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ it.verdict }}</p>
+      <h3 class="tr-title">{{ it.title }}</h3>
+      <dl class="tr-dl">
+        <div><dt>What I said in {{ record.when }}</dt><dd>{{ it.said }}</dd></div>
+        <div><dt>What happened</dt><dd>{{ it.now }}</dd></div>
+      </dl>
+      <ul class="tr-proof" aria-label="News that shows it">
+        {% for s in it.proof %}<li><a href="{{ u(s.url) }}">{{ s.title }}</a> <span>{{ s.dt.strftime('%b %Y') }}</span></li>{% endfor %}
+      </ul>
+      {% if it.next and by_id.get(it.next) %}<a class="tr-next" href="#{{ it.next }}">Where it goes next: {{ by_id[it.next].short|lower }} →</a>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
 
 <section class="wrap pk-section" id="glance" aria-labelledby="glance-h">
   <div class="pk-section-head">

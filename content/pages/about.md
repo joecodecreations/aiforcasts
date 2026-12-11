@@ -3,7 +3,7 @@ title: About AIForcasts
 description: What AIForcasts is, where the news comes from, how stories are summarized, and how predictions are scored.
 ---
 
-**AIForcasts** tracks artificial intelligence news across every field it touches — math, biology, security, hacking, models, chips, policy, robotics and the companies building it — and summarizes each story in plain English with links to the original reporting. It also publishes **[predictions](/predictions/)**: specific, dated forecasts about where AI is heading.
+**AIForcasts** tracks artificial intelligence news across every field it touches — math, biology, security, hacking, models, chips, policy, robotics and the companies building it — and summarizes each story in plain English with links to the original reporting. It also publishes **[predictions](/predictions/)**: specific, dated forecasts about where AI is heading. AIForcasts is run by [Joey Sanchez](/about/joey-sanchez/), a software engineer and founder who has been forecasting AI's direction since 2023.
 
 ## Where the news comes from
 

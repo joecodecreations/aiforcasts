@@ -142,7 +142,26 @@ def load_tracker(root) -> dict | None:
         for target in p.get("leads_to") or []:
             if target not in ids:
                 raise ValueError(f"tracker.yaml: {p['id']} leads_to unknown id {target!r}")
+    for it in (data.get("track_record") or {}).get("items") or []:
+        if it.get("next") and it["next"] not in ids:
+            raise ValueError(f"tracker.yaml: track_record {it.get('id')} next is unknown id {it['next']!r}")
     return data
+
+
+def track_record(tracker: dict, stories: list[dict]) -> dict | None:
+    """Calls already made that came true, each backed by stories from the archive (ids in `proof`)."""
+    tr = tracker.get("track_record") or {}
+    if not tr.get("items"):
+        return None
+    by_id = {s["id"]: s for s in stories}
+    items = []
+    for it in tr["items"]:
+        missing = [i for i in it.get("proof") or [] if i not in by_id]
+        if missing:
+            raise ValueError(f"tracker.yaml: track_record {it.get('id')} proof ids not in the archive: {missing}")
+        proof = sorted((by_id[i] for i in it.get("proof") or []), key=lambda s: s["dt"], reverse=True)
+        items.append({**it, "proof": proof, "verdict": it.get("verdict") or "Came true"})
+    return {**tr, "items": items}
 
 
 def prepare(tracker: dict, stories: list[dict], posts: list[dict], end) -> dict:
@@ -202,7 +221,9 @@ def prepare(tracker: dict, stories: list[dict], posts: list[dict], end) -> dict:
         "status": status_counts,
         "news30": len({s["id"] for p in preds for s in p["news"] if s["dt"] > end - timedelta(days=30)}),
     }
-    return {"preds": preds, "by_id": by_id, "scorecard": scorecard, "cascade": cascade(preds)}
+    record = track_record(tracker, stories)
+    scorecard["record"] = len(record["items"]) if record else 0
+    return {"preds": preds, "by_id": by_id, "scorecard": scorecard, "cascade": cascade(preds), "record": record}
 
 
 def cascade(preds: list[dict]) -> dict:
@@ -282,8 +303,11 @@ def build(ctx) -> None:
                                 for d in tracker.get("definitions") or []]}
     page = {"@type": "CollectionPage", "name": title, "description": desc,
             "url": ctx.abs_url(ctx.u("/predictions/")), "dateModified": str(tracker.get("updated") or ""),
-            "author": {"@type": "Person", "name": author}}
-    common = dict(t=tracker, posts=posts, pred_css_v=css_v, has_consc=has_consc, status_names=STATUS, **data)
+            "author": {"@type": "Person", "name": author, "url": ctx.abs_url(ctx.u("/about/joey-sanchez/"))}}
+    has_about = (ctx.web / "pages_about.py").exists()
+    about_url = "/about/joey-sanchez/"
+    common = dict(t=tracker, posts=posts, pred_css_v=css_v, has_consc=has_consc, status_names=STATUS,
+                  has_about=has_about, about_url=about_url, **data)
     ctx.render(
         "predictions.html", "/predictions/", title=title, description=desc,
         og_image=ctx.abs_url(ctx.u("/static/img/og-predictions.png")),
@@ -297,7 +321,7 @@ def build(ctx) -> None:
         ptitle = f"{p['title']}: {author}'s AI prediction"
         pdesc = f"{p['claim']} Confidence: {p['conf']['text'] if p['conf'] else 'n/a'}. Tracked against the news on {ctx.site['name']}."
         art = {"@type": "Article", "headline": ptitle, "description": pdesc, "url": ctx.abs_url(ctx.u(p["url"])),
-               "dateModified": str(tracker.get("updated") or ""), "author": {"@type": "Person", "name": author},
+               "dateModified": str(tracker.get("updated") or ""), "author": {"@type": "Person", "name": author, "url": ctx.abs_url(ctx.u("/about/joey-sanchez/"))},
                "publisher": {"@id": f"{ctx.site_url}/#org"}}
         ctx.render("prediction_track.html", p["url"], p=p, title=ptitle, description=pdesc, og_type="article",
                    og_image=ctx.abs_url(ctx.u("/static/img/og-predictions.png")),

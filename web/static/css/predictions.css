@@ -225,6 +225,37 @@
 .pp-detail .pp-body { margin-top: 0; }
 
 /* ---------- responsive */
+/* ---------- track record: calls that came true */
+.tr { --tr: #1f7a4d; --tr-bg: #e9f6ef; }
+@media (prefers-color-scheme: dark) { .tr { --tr: #5fd39a; --tr-bg: rgba(95, 211, 154, .1); } }
+.tr-head { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 30px; align-items: center; margin-bottom: 22px; }
+.tr-photo { margin: 0; border-radius: 16px; overflow: hidden; background: #0d1a14; box-shadow: 0 14px 36px rgba(16, 24, 40, .16); position: relative; }
+.tr-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1170 / 654; object-fit: cover; }
+.tr-photo figcaption { position: absolute; left: 12px; bottom: 12px; font: 700 13px/1 var(--sans); color: #fff; background: rgba(0, 0, 0, .55); padding: 7px 10px; border-radius: 99px; }
+.tr-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 10px; font: 700 13px/1.2 var(--sans); color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.tr-badge { background: var(--tr); color: #fff; padding: 5px 10px; border-radius: 99px; letter-spacing: .08em; }
+@media (prefers-color-scheme: dark) { .tr-badge { color: #06281a; } }
+.tr-lede { font-size: 18px; line-height: 1.6; color: var(--ink-2); margin: 0 0 14px; }
+.tr-tally { font-size: 16px; color: var(--ink-2); margin: 0; }
+.tr-tally b { font: 800 30px/1 var(--sans); color: var(--tr); margin-right: 4px; vertical-align: -3px; }
+.tr-tally a { font-weight: 700; margin-left: 6px; }
+.tr-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.tr-card { display: flex; flex-direction: column; gap: 10px; padding: 18px; background: var(--paper); border: 1px solid var(--rule); border-top: 4px solid var(--tr); border-radius: var(--radius); }
+.tr-stamp { display: inline-flex; align-self: flex-start; align-items: center; gap: 6px; margin: 0; padding: 5px 10px 5px 8px; border-radius: 99px; background: var(--tr-bg); color: var(--tr); font: 800 13px/1 var(--sans); letter-spacing: .02em; }
+.tr-stamp svg { width: 15px; height: 15px; }
+.tr-title { font: 800 21px/1.2 var(--sans); letter-spacing: -.01em; margin: 0; }
+.tr-dl { margin: 0; display: grid; gap: 10px; }
+.tr-dl dt { font: 800 12px/1.2 var(--sans); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.tr-dl dd { margin: 0; font-size: 15.5px; line-height: 1.55; color: var(--ink-2); }
+.tr-proof { list-style: none; margin: 2px 0 0; padding: 10px 0 0; border-top: 1px dashed var(--rule); display: grid; gap: 7px; }
+.tr-proof li { font-size: 14px; line-height: 1.4; }
+.tr-proof a { color: var(--ink); font-weight: 600; text-decoration-color: var(--rule-2); }
+.tr-proof span { color: var(--muted); font-size: 13px; white-space: nowrap; }
+.tr-next { margin-top: auto; padding-top: 4px; font: 700 14px/1.3 var(--sans); }
+.pt-author { color: inherit; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .35); text-underline-offset: 3px; }
+.pt-pull cite a { color: inherit; }
+@media (max-width: 860px) { .tr-head { grid-template-columns: 1fr; gap: 18px; } }
+
 @media (max-width: 980px) {
   .pp-body { grid-template-columns: 1fr; }
   .pp-news { position: static; }

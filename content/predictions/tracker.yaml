@@ -35,6 +35,67 @@ thesis:
       still matters. Holding AI back doesn't help.
   pull: "We've gone too far to stop. The only way out is through."
 
+# Calls Joey made in his June 2023 talk at Fidelity Investments that have since come true.
+# proof: ids of stories in data/stories (the build fails if one is missing). next: a tracked prediction id.
+track_record:
+  kicker: Track record
+  title: Calls I've already got right
+  when: June 2023
+  where: Fidelity Investments
+  intro: >-
+    In June 2023 I stood on stage at Fidelity Investments and laid out where AI was heading. At the time, AI
+    taking over coding, testing and whole jobs sounded far-fetched, and plenty of people in the room thought I
+    was crazy. About three and a half years later, these calls have come true.
+  items:
+    - id: software
+      title: Writing software gets automated
+      said: AI would move from helping programmers to writing the software itself.
+      now: >-
+        Coding agents now write production code at scale. One project used them to write 3 million lines for a
+        chip, and engineers now debate shipping AI-written code they didn't write themselves.
+      proof: [s-3e30621eb1a8, s-a9dc79e6aa5b, s-e7fd8cf2b322]
+    - id: unit-testing
+      title: Unit testing gets automated
+      said: The unit tests engineers spend hours writing by hand would be written by AI.
+      now: >-
+        Meta published results on improving unit tests automatically with large language models, and agents
+        that keep writing code until the tests pass are now everyday tools.
+      proof: [s-b13cf856f1eb, s-fa904f640a2d, s-df863574ddbb]
+    - id: one-person-company
+      title: One CEO, a team of AI agents
+      said: A single person would run a company, with AI agents handling the work a staff used to do.
+      now: >-
+        Developers have released an open-source AI executive backed by eight specialist agents, and AI is
+        ushering in a "tiny team" era. I run my own companies this way: one person, many agents.
+      proof: [s-fa7623ee1ba9, s-723a77988b37]
+    - id: product-design
+      title: Generative AI designs physical products
+      said: >-
+        Generative AI would help design real, physical products, not just text and pictures. I was already
+        using it for product development at the time.
+      now: >-
+        Text-to-CAD tools and AI agents for circuit boards are shipping, and AI-designed chips already work in
+        ways engineers struggle to explain.
+      proof: [s-894460bdca7f, s-0c66f27aef2d, s-b8e1215edd99]
+    - id: jobs
+      title: AI eliminates jobs
+      said: Whole categories of jobs would be eliminated by AI and automation.
+      now: >-
+        Goldman Sachs now sees the first signs of AI taking American jobs, and heavy job losses are showing up
+        in roles exposed to AI.
+      proof: [s-157dc7ef0522, s-cf7f13908c1f, s-1332ce3cfd5d]
+      verdict: Came true, and still growing
+      next: job-loss
+    - id: security
+      title: Generative AI opens new security holes
+      said: Generative AI would create serious new security problems.
+      now: >-
+        AI agents have been linked to bank hacks in South Korea and to a break-in on an Australian government
+        website, and new models can build working exploits.
+      proof: [s-f5136256c57a, s-c92638ec2f58, s-ee711ecd9dde]
+      verdict: Came true, and still growing
+      next: hacking
+
 definitions:
   - term: Artificial general intelligence (AGI)
     text: >-

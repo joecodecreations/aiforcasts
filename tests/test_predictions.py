@@ -77,6 +77,9 @@ def test_real_tracker_prepares():
     posts = [{"slug": "we-are-cooked", "title": "We're cooked", "tracks": ids, "dt": END}]
     stories = [story(1, "Tech layoffs hit 45,000 jobs"), story(2, "AI agents hack banks", cat="hacking"),
                story(3, "Nasdaq sell-off deepens", cat="companies")]
+    proof_ids = [i for it in tracker["track_record"]["items"] for i in it["proof"]]
+    stories += [dict(story(100 + n, f"Proof story {n}", cat="research", days_ago=400 + n), id=i)
+                for n, i in enumerate(proof_ids)]
     data = PP.prepare(tracker, stories, posts, END)
     by = data["by_id"]
     assert by["job-loss"]["signal"]["n30"] >= 1 and by["hacking"]["signal"]["n30"] >= 1
@@ -94,3 +97,24 @@ def test_real_tracker_prepares():
     cz = data["cascade"]
     assert {n["id"] for n in cz["nodes"]} == {"ai", *ids}
     assert any(e["kind"] == "escape" for e in cz["edges"])
+
+
+def test_track_record_resolves_proof_and_validates():
+    tracker = PP.load_tracker(ROOT)
+    proof_ids = [i for it in tracker["track_record"]["items"] for i in it["proof"]]
+    stories = [dict(story(n, f"Proof {n}", days_ago=10 + n), id=i) for n, i in enumerate(proof_ids)]
+    rec = PP.track_record(tracker, stories)
+    assert len(rec["items"]) == len(tracker["track_record"]["items"]) >= 6
+    first = rec["items"][0]
+    assert first["verdict"] == "Came true" and first["proof"][0]["dt"] >= first["proof"][-1]["dt"]
+    assert {it["next"] for it in rec["items"] if it.get("next")} <= {p["id"] for p in tracker["predictions"]}
+    with pytest.raises(ValueError):
+        PP.track_record(tracker, stories[1:])  # a proof story missing from the archive fails the build
+
+
+def test_track_record_proof_ids_exist_in_archive():
+    import json
+    tracker = PP.load_tracker(ROOT)
+    have = {json.loads(f.read_text())["id"] for f in (ROOT / "data" / "stories").glob("*/*/*.json")}
+    missing = [i for it in tracker["track_record"]["items"] for i in it["proof"] if i not in have]
+    assert not missing, missing

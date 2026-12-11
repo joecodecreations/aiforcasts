@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{# /about/joey-sanchez/ — prose in content/about/joey-sanchez.yaml, built by web/pages_about.py. No JS. #}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/about.css') }}?v={{ ab_css_v }}">
+<meta property="profile:first_name" content="Joey">
+<meta property="profile:last_name" content="Sanchez">{% endblock %}
+
+{% macro photo(key, alt, cls, eager=False) -%}
+{% set p = photos[key] %}
+<picture><source srcset="{{ u(p[0]) }}" type="image/webp"><img class="{{ cls }}" src="{{ u(p[1]) }}" alt="{{ alt }}" width="{{ p[2] }}" height="{{ p[3] }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async"></picture>
+{%- endmacro %}
+
+{% block main %}
+<article class="ab">
+  <header class="ab-hero">
+    <div class="wrap ab-hero-in">
+      <nav class="crumbs ab-crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/about/') }}">About</a> <span>/</span> <span>Who I am</span></nav>
+      <div class="ab-hero-text">
+        <p class="ab-kicker">{{ c.hero.kicker }}</p>
+        <h1 class="ab-name">{{ c.name }}</h1>
+        <p class="ab-role">{{ c.role }}</p>
+        <p class="ab-dek">{{ c.hero.dek }}</p>
+        <p class="ab-lede">{{ c.hero.lede }}</p>
+        <p class="ab-ctas"><a class="ab-btn ab-btn-primary" href="{{ u('/predictions/') }}">See my predictions</a><a class="ab-btn" href="{{ u('/predictions/#track-record') }}">Calls that came true</a></p>
+      </div>
+      <figure class="ab-portrait">{{ photo('headshot', 'Portrait of ' ~ c.name, 'ab-portrait-img', eager=True) }}</figure>
+    </div>
+  </header>
+
+  <section class="wrap ab-stats-wrap" aria-label="At a glance"><ul class="ab-stats">
+    {% for s in c.stats %}<li>{% if s.href %}<a href="{{ u(s.href) }}">{% endif %}<b>{{ s.value }}</b><span>{{ s.label }}</span>{% if s.href %}</a>{% endif %}</li>{% endfor %}
+  </ul></section>
+
+  <section class="wrap ab-sec ab-fid" aria-labelledby="ab-fid-h">
+    <figure class="ab-stage">
+      {{ photo('stage', c.name ~ ' speaking on stage at a Fidelity Investments event', 'ab-stage-img') }}
+      <figcaption>{{ c.fidelity.caption }}</figcaption>
+    </figure>
+    <div class="ab-fid-text">
+      <h2 id="ab-fid-h" class="ab-h2">{{ c.fidelity.title }}</h2>
+      {% for para in c.fidelity.paragraphs %}<p>{{ para }}</p>{% endfor %}
+      <a class="ab-more" href="{{ u(c.fidelity.link.href) }}">{{ c.fidelity.link.label }} →</a>
+    </div>
+  </section>
+
+  <section class="wrap ab-sec" aria-labelledby="ab-firsts-h">
+    <h2 id="ab-firsts-h" class="ab-h2">{{ c.firsts.title }}</h2>
+    <p class="ab-sub">{{ c.firsts.intro }}</p>
+    <ol class="ab-firsts">
+      {% for f in c.firsts['items'] %}
+      <li class="ab-first">
+        <p class="ab-first-top"><span class="ab-badge">{{ f.badge }}</span>{% if f.when %}<span class="ab-when">{{ f.when }}</span>{% endif %}</p>
+        <h3 class="ab-first-t">{{ f.title }}</h3>
+        <p class="ab-first-d">{{ f.text }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="wrap ab-sec ab-range" aria-labelledby="ab-range-h">
+    <h2 id="ab-range-h" class="ab-h2">{{ c.range.title }}</h2>
+    <div class="ab-cols">{% for para in c.range.paragraphs %}<p>{{ para }}</p>{% endfor %}</div>
+  </section>
+
+  <section class="wrap ab-sec" aria-labelledby="ab-why-h">
+    <h2 id="ab-why-h" class="ab-h2">{{ c.why.title }}</h2>
+    {% for para in c.why.paragraphs %}<p class="ab-sub">{{ para }}</p>{% endfor %}
+    <div class="ab-cards">
+      {% for k in c.why.cards %}<a class="ab-card" href="{{ u(k.href) }}"><span class="ab-card-k">{{ k.kicker }}</span><span class="ab-card-t">{{ k.title }}</span><span class="ab-card-d">{{ k.text }}</span><span class="ab-card-go">Read it</span></a>{% endfor %}
+    </div>
+  </section>
+</article>
+{% endblock %}

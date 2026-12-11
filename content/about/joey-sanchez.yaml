@@ -1,0 +1,135 @@
+# /about/joey-sanchez/ — the "Who I am" page. Built by web/pages_about.py with web/templates/about_joey.html.
+# Rules from Joey (2026-12-11): name accomplishments, never products; no link to his personal site.
+
+name: Joey Sanchez
+alternate_name: Joseph Sanchez
+role: Software engineer, founder and AI forecaster
+updated: 2026-12-11
+title: "Who I am: Joey Sanchez"
+description: >-
+  Joey Sanchez is a software engineer, founder and former Director of Software Engineering at Fidelity
+  Investments who forecast AI's direction on stage in 2023 and has a habit of building the future before it
+  arrives.
+
+hero:
+  kicker: Who I am
+  dek: I build the future a little early.
+  lede: >-
+    I'm Joey Sanchez. For more than 25 years I've built software, hardware and AI systems, and I have a habit
+    of building things before the rest of the world catches up. AIForcasts is where I track, in public, what I
+    think comes next.
+
+stats:
+  - value: 25+
+    label: years building software, hardware and AI
+  - value: "8"
+    label: years at Fidelity Investments, most recently as a Director of Software Engineering
+  - value: "2023"
+    label: the year I forecast AI's direction on stage at Fidelity
+  - value: "6"
+    label: calls from that talk that have come true
+    href: /predictions/#track-record
+
+fidelity:
+  title: Forecasting AI at Fidelity Investments
+  caption: On stage at a Fidelity Investments event
+  paragraphs:
+    - >-
+      I spent about eight years at Fidelity Investments, rising from senior engineer to Director of Software
+      Engineering. I owned the vision and roadmap for an internal deployment platform behind roughly a quarter
+      of the firm's application deployments, and I led the engineers who built it.
+    - >-
+      Along the way I became one of the earliest voices on AI inside the company. I advised several groups on
+      AI, including the firm's emerging-technology team, and I was already using generative AI for product
+      development while most people still treated it as a toy.
+    - >-
+      In June 2023 I gave a talk on where AI was heading: AI writing software and unit tests, AI helping design
+      physical products, the jobs it would eliminate, and the security problems it would bring. I also showed
+      a conversational AI I had built that you could simply talk to. Plenty of people in the room thought I
+      was crazy. Those calls have since come true.
+    - >-
+      I also started an internal podcast that connected the right people with the right questions and
+      reached thousands of employees. It worked well enough that other leaders launched podcasts of their own.
+  link:
+    label: See the calls that came true
+    href: /predictions/#track-record
+
+firsts:
+  title: Building it before it existed
+  intro: >-
+    Seeing the future early has never been my problem. Getting people to look at it was. A few of the things
+    I built before the rest of the world got there:
+  items:
+    - badge: Before Alexa
+      when: "2013"
+      title: A home you could talk to
+      text: >-
+        A year before Amazon released Alexa, I built a voice-controlled home system, hardware, firmware and
+        software included. You spoke your own plain phrases and it ran the house, and it talked back. I took it
+        to Kickstarter.
+    - badge: Before ChatGPT
+      when: "2022"
+      title: Real conversations with an AI
+      text: >-
+        Months before ChatGPT launched, I built an AI you could hold a real conversation with. It remembered
+        what you told it, followed the thread of a conversation and earned paying customers.
+    - badge: Before AI had a voice
+      when: "2022"
+      title: Talk to it, and it talks back
+      text: >-
+        That same system listened and answered out loud in real time, long before speaking with a chatbot was
+        something everyone could do.
+    - badge: Before Google's live-video demo
+      when: 2022–23
+      title: AI that sees you, live
+      text: >-
+        It also worked over live video, so you could talk with an AI face to face, before Google showed off its
+        own live-video AI.
+    - badge: Before "agentic" was a buzzword
+      when: "2022"
+      title: Automating my own job away
+      text: >-
+        In 2022 I set out to build a system that could automate any task by snapping small, reliable building
+        blocks into bigger ones, and I built it to automate my own job away. Today it's a full platform where
+        AI models, coding agents and everyday tools are wired into flows that run on their own.
+    - badge: Before AI books made the news
+      title: Books on autopilot
+      text: >-
+        A pipeline that writes, illustrates and lays out a complete, print-ready book in about ten minutes. I
+        was publishing illustrated books with it before one-person AI book operations became national news.
+    - badge: Real time
+      title: A copilot for any room
+      text: >-
+        An assistant that listens to a meeting or a negotiation and, in under a second, explains the jargon and
+        suggests what to say next. It means you're always the smartest person in the room.
+
+range:
+  title: From the soldering iron to AI agents
+  paragraphs:
+    - >-
+      Before AI changed how I work, I built across the whole stack: firmware and circuit boards, a high-speed
+      3D laser scanner taken from a garage prototype to a production product, a communication device for
+      people who can't speak, business systems that ran entire companies, and apps used by millions of people
+      every day.
+    - >-
+      Today I run two companies I founded: a game studio with multiplayer games live on the App Store, Google
+      Play and Roblox, and an AI-assisted software company with native iPhone and Android apps. I build them
+      mostly on my own, with a team of AI agents doing the work a staff used to do. It's the future I
+      described on stage in 2023, and I'm living in it.
+
+why:
+  title: Why I started AIForcasts
+  paragraphs:
+    - >-
+      I've been early on AI for years, and being early is only worth something if you write it down. So I put
+      my predictions on the record, with my confidence next to each one, and I track them against the news
+      every day. Anyone can check whether I'm right.
+  cards:
+    - kicker: My predictions
+      title: "Slowing AI down won't save us. Superintelligence is the only way through."
+      text: Job loss, a market crash, foreclosures, home prices, hacking and superintelligence, with my confidence on each.
+      href: /predictions/
+    - kicker: A theory
+      title: Could AI become conscious, and more conscious than us?
+      text: My theory of consciousness as something that can emerge, by degrees, in any system connected and developed enough.
+      href: /consciousness/

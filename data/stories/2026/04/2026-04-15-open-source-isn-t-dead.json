@@ -1,13 +1,19 @@
 {
   "id": "s-f68921670deb",
   "slug": "open-source-isn-t-dead",
-  "title": "Open Source Isn't Dead",
+  "title": "Strix argues open source remains viable despite AI vulnerability discovery",
   "date": "2026-04-15T15:43:37Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "strix"
+  ],
+  "summary": "In a post titled Open Source Isn't Dead, Strix argues that AI-driven vulnerability discovery does not justify abandoning open-source software. According to Strix, hiding source code fails to eliminate the attack surface, making continuous AI-based defense a stronger strategy.",
+  "key_points": [
+    "Strix states that AI has altered how software vulnerabilities are discovered",
+    "Closing source code does not eliminate a project's attack surface, according to Strix",
+    "Strix advocates continuous AI defense as the preferred security response"
+  ],
+  "why_it_matters": "As AI speeds up bug finding, software maintainers face decisions over whether to restrict code access or invest in automated defenses.",
   "sources": [
     {
       "url": "https://www.strix.ai/blog/cal-com-is-closing-its-code-due-to-ai-threats",
@@ -30,6 +36,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:43Z"
 }

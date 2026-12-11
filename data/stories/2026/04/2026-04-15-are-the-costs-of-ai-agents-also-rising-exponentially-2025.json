@@ -1,16 +1,21 @@
 {
   "id": "s-2df0b0ecb099",
   "slug": "are-the-costs-of-ai-agents-also-rising-exponentially-2025",
-  "title": "Are the costs of AI agents also rising exponentially? (2025)",
+  "title": "Toby Ord examines whether AI agent costs are rising exponentially",
   "date": "2026-04-15T13:47:58Z",
-  "category": "products",
+  "category": "research",
   "tags": [
+    "toby ord",
     "metr",
     "gpt-2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a 2025 essay, Toby Ord examines whether the financial costs of running AI agents are growing at an exponential rate. Ord points to METR data showing that the duration of tasks AI agents can complete has increased exponentially over the past 7 years, noting the contrast with early models such as GPT-2 on software engineering work.",
+  "key_points": [
+    "Toby Ord's 2025 post examines if AI agent costs are increasing exponentially",
+    "Ord cites METR graphs showing 7 years of exponential growth in agent task length",
+    "The piece references GPT-2 as an early baseline for software engineering tasks"
+  ],
+  "why_it_matters": "If operating costs scale exponentially alongside task length, deploying autonomous AI agents on longer workflows could become significantly more expensive.",
   "sources": [
     {
       "url": "https://www.tobyord.com/writing/hourly-costs-for-ai-agents",
@@ -33,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:43Z"
 }

@@ -1,13 +1,19 @@
 {
   "id": "s-1f11781b0f1a",
   "slug": "us-v-heppner-s-d-n-y-2026-no-attorney-client-privilege-for-ai-chats",
-  "title": "US v. Heppner (S.D.N.Y. 2026) no attorney-client privilege for AI chats",
+  "title": "US v. Heppner rules no attorney-client privilege for AI chats",
   "date": "2026-04-15T13:47:40Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "us v. heppner",
+    "thomson reuters"
+  ],
+  "summary": "According to a document hosted by Thomson Reuters, the 2026 Southern District of New York case US v. Heppner addresses attorney-client privilege and finds that it does not cover AI chats.",
+  "key_points": [
+    "US v. Heppner is a 2026 case in the Southern District of New York",
+    "The ruling indicates AI chats are not protected by attorney-client privilege, according to Thomson Reuters"
+  ],
+  "why_it_matters": "Lack of attorney-client privilege means legal discussions entered into AI chat tools could be subject to disclosure in court.",
   "sources": [
     {
       "url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/xmvjyjekkpr/Rakoff%20-%20order%20-%20AI.pdf",
@@ -26,6 +32,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:43Z"
 }

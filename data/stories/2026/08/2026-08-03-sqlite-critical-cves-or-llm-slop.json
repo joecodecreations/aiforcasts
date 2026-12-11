@@ -1,0 +1,35 @@
+{
+  "id": "s-6e38ee0db9d6",
+  "slug": "sqlite-critical-cves-or-llm-slop",
+  "title": "SQLite Critical CVEs or LLM Slop?",
+  "date": "2026-08-03T11:28:54Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://research.jfrog.com/post/sqlite-critical-cves-or-llm-slops/",
+      "title": "SQLite Critical CVEs or LLM Slop?",
+      "publisher": "research.jfrog.com",
+      "date": "2026-08-03T11:28:54Z"
+    }
+  ],
+  "image": {
+    "url": "https://research.jfrog.com/img/RealTimePostImage/post/sqlite-critical-cves-or-llm-slops/image1.png",
+    "alt": "SQLite Critical CVEs or LLM Slop?",
+    "credit": "research.jfrog.com"
+  },
+  "signals": {
+    "hn_id": "49154332",
+    "hn_points": 727,
+    "hn_comments": 372,
+    "feed_ids": [],
+    "description": "The JFrog security research team recently identified a supply chain attack targeting the `xinference` package on PyPI. Versions 2.6.0, 2.6.1, and 2.6.2 were compromised and yanked by maintainers after users reported suspicious behavior. If you installed or imported these versions, you must assume your environment is compromised."
+  },
+  "importance": 49,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:23:34Z"
+}

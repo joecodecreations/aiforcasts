@@ -1,15 +1,20 @@
 {
   "id": "s-4d314a0786e8",
   "slug": "gemini-robotics-er-1-6",
-  "title": "Gemini Robotics-ER 1.6",
+  "title": "Google DeepMind releases Gemini Robotics-ER 1.6",
   "date": "2026-04-15T14:02:31Z",
   "category": "robotics",
   "tags": [
-    "gemini"
+    "google deepmind",
+    "gemini robotics-er 1.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind introduced Gemini Robotics-ER 1.6, an updated model for autonomous robots. According to Google DeepMind, the release improves spatial reasoning and multi-view understanding, enabling capabilities such as reading instruments.",
+  "key_points": [
+    "Google DeepMind unveiled Gemini Robotics-ER 1.6 for autonomous robots",
+    "The update improves spatial reasoning and multi-view understanding",
+    "New capabilities include reading instruments"
+  ],
+  "why_it_matters": "Better spatial reasoning and multi-view perception allow autonomous robots to handle more precise physical tasks, including interpreting gauges and instruments.",
   "sources": [
     {
       "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
@@ -32,6 +37,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:43Z"
 }

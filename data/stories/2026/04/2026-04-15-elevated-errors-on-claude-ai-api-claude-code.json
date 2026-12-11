@@ -1,16 +1,21 @@
 {
   "id": "s-03f578471677",
   "slug": "elevated-errors-on-claude-ai-api-claude-code",
-  "title": "Elevated errors on Claude.ai, API, Claude Code",
+  "title": "Elevated errors on Claude.ai, API, and Claude Code",
   "date": "2026-04-15T14:44:00Z",
   "category": "products",
   "tags": [
     "claude",
-    "claude-code"
+    "claude.ai",
+    "claude api",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Claude Status reported elevated error rates affecting Claude.ai, the Claude API, and Claude Code on April 15, 2026. The status service tracks uptime, latency, and ongoing incidents across those Claude products.",
+  "key_points": [
+    "Claude Status flagged elevated errors across Claude.ai, the Claude API, and Claude Code",
+    "The incident was reported on April 15, 2026"
+  ],
+  "why_it_matters": "Service disruptions across the web app, API, and coding tool can interrupt both everyday users and developers building on Claude.",
   "sources": [
     {
       "url": "https://claudestatus.com/",
@@ -33,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:43Z"
 }

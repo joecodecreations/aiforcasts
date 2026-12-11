@@ -1,13 +1,18 @@
 {
   "id": "s-5d1827b415f2",
   "slug": "prove-you-are-a-robot-captchas-for-agents",
-  "title": "Prove you are a robot: CAPTCHAs for agents",
+  "title": "Browser-use builds reverse-CAPTCHA for AI agents",
   "date": "2026-04-15T17:03:39Z",
-  "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "browser-use.com"
+  ],
+  "summary": "According to a post on browser-use.com, the team created a reverse-CAPTCHA designed specifically for AI agents. The write-up details how the verification system was built and outlines lessons from the project.",
+  "key_points": [
+    "Browser-use.com built a reverse-CAPTCHA that verifies AI agents rather than humans",
+    "The post shares engineering details and lessons from creating the agent verification system"
+  ],
+  "why_it_matters": "Reverse-CAPTCHAs could give websites a way to verify automated AI agents as agent-driven web traffic grows.",
   "sources": [
     {
       "url": "https://browser-use.com/posts/prove-you-are-a-robot",
@@ -30,6 +35,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:43Z"
 }

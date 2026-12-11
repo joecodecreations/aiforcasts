@@ -1,13 +1,20 @@
 {
   "id": "s-28baf5ce988d",
   "slug": "show-hn-libretto-making-ai-browser-automations-deterministic",
-  "title": "Show HN: Libretto – Making AI browser automations deterministic",
+  "title": "Libretto aims to make AI browser automations deterministic",
   "date": "2026-04-15T15:57:54Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "libretto",
+    "cashew-labs",
+    "github"
+  ],
+  "summary": "Cashew-labs has published Libretto on GitHub, an AI toolkit designed to make browser automations deterministic. According to the GitHub project page, Libretto helps developers build more reliable automated browser workflows.",
+  "key_points": [
+    "Cashew-labs released Libretto on GitHub under the cashew-labs/libretto repository",
+    "The toolkit focuses on deterministic and reliable AI browser automations"
+  ],
+  "why_it_matters": "More deterministic tooling could make AI-driven browser automation more dependable for developers deploying agents in production.",
   "sources": [
     {
       "url": "https://github.com/saffron-health/libretto",
@@ -30,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:43Z"
 }

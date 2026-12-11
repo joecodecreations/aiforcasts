@@ -1,0 +1,37 @@
+{
+  "id": "s-678fabf3749f",
+  "slug": "codex-logging-bug-may-write-tbs-to-local-ssds",
+  "title": "Codex logging bug may write TBs to local SSDs",
+  "date": "2026-06-22T07:30:17Z",
+  "category": "open-source",
+  "tags": [
+    "codex"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://github.com/openai/codex/issues/28224",
+      "title": "Codex logging bug may write TBs to local SSDs",
+      "publisher": "GitHub",
+      "date": "2026-06-22T07:30:17Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/244612f3ea0797a4dfb9148ea3c932d144589005f0791840549a1bde84560e1c/openai/codex/issues/28224",
+    "alt": "Update at Jun 23, 2026: the following 3 PRs are merged, it could avoid 85% logs(feedback from my codex), so let me close this issue. Thanks @jif-oai for the fix. #29432 (released in 0.142.0) #29457...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "48626930",
+    "hn_points": 510,
+    "hn_comments": 271,
+    "feed_ids": [],
+    "description": "Update at Jun 23, 2026: the following 3 PRs are merged, it could avoid 85% logs(feedback from my codex), so let me close this issue. Thanks @jif-oai for the fix. #29432 (released in 0.142.0) #29457..."
+  },
+  "importance": 47,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:22:20Z"
+}

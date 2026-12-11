@@ -1,13 +1,19 @@
 {
   "id": "s-79042dda4036",
   "slug": "deezer-says-44-of-songs-uploaded-to-its-platform-daily-are-ai-generated",
-  "title": "Deezer says 44% of songs uploaded to its platform daily are AI-generated",
+  "title": "Deezer says 44% of daily song uploads are AI-generated",
   "date": "2026-04-20T15:41:02Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "deezer"
+  ],
+  "summary": "AI-generated tracks make up 44% of daily music uploads on Deezer, according to TechCrunch. Despite the upload volume, Deezer reports that AI-generated music accounts for just 1% to 3% of total streams, and 85% of those streams are flagged as fraudulent and demonetized.",
+  "key_points": [
+    "AI-generated songs represent 44% of daily uploads to Deezer",
+    "AI-generated tracks account for 1% to 3% of total streams on the platform",
+    "Deezer detects 85% of AI-generated music streams as fraudulent and removes their monetization"
+  ],
+  "why_it_matters": "Streaming platforms face a surge in automated uploads and streaming fraud, requiring stricter detection to protect royalty payouts.",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/04/20/deezer-says-44-of-songs-uploaded-to-its-platform-daily-are-ai-generated/",
@@ -30,6 +36,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:18Z"
 }

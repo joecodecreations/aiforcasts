@@ -1,0 +1,37 @@
+{
+  "id": "s-42bd95fbafcd",
+  "slug": "prompt-injection-as-role-confusion",
+  "title": "Prompt Injection as Role Confusion",
+  "date": "2026-06-22T15:48:55Z",
+  "category": "hacking",
+  "tags": [
+    "prompt-injection"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://role-confusion.github.io",
+      "title": "Prompt Injection as Role Confusion",
+      "publisher": "role-confusion.github.io",
+      "date": "2026-06-22T15:48:55Z"
+    }
+  ],
+  "image": {
+    "url": "https://role-confusion.github.io/assets/figures/role-perception.png",
+    "alt": "Prompt Injection as Role Confusion",
+    "credit": "role-confusion.github.io"
+  },
+  "signals": {
+    "hn_id": "48631888",
+    "hn_points": 235,
+    "hn_comments": 116,
+    "feed_ids": [],
+    "description": "LLMs can't tell who's speaking. We show they identify roles by writing style, not tags, and exploit this with CoT Forgery, injecting fake reasoning that models mistake for their own thoughts."
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:22:20Z"
+}

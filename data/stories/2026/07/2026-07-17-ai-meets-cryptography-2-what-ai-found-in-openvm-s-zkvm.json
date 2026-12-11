@@ -1,0 +1,35 @@
+{
+  "id": "s-79e320cfb7d6",
+  "slug": "ai-meets-cryptography-2-what-ai-found-in-openvm-s-zkvm",
+  "title": "AI Meets Cryptography 2: What AI Found in OpenVM's ZkVM",
+  "date": "2026-07-17T14:21:35Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://blog.zksecurity.xyz/posts/openvm-bugs/",
+      "title": "AI Meets Cryptography 2: What AI Found in OpenVM's ZkVM",
+      "publisher": "ZK/SEC Quarterly",
+      "date": "2026-07-17T14:21:35Z"
+    }
+  ],
+  "image": {
+    "url": "https://blog.zksecurity.xyz/posts/openvm-bugs/thumbnail.png",
+    "alt": "AI Meets Cryptography 2: What AI Found in OpenVM's ZkVM",
+    "credit": "ZK/SEC Quarterly"
+  },
+  "signals": {
+    "hn_id": "48947714",
+    "hn_points": 100,
+    "hn_comments": 9,
+    "feed_ids": [],
+    "description": "We turned zkao (our AI auditor) on OpenVM, a state-of-the-art zkVM, and it found a critical soundness bug: the pairing check accepted a prover-supplied witness without proper subfield checking, which lets a malicious prover forge any pairing equality. It is fixed in OpenVM 1.6.0 and tracked as CVE-2026-46669. This is the second post in our series on bugs our agents found across open source…"
+  },
+  "importance": 32,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:23:11Z"
+}

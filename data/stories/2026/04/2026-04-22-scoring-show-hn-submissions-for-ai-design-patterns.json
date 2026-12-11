@@ -3,11 +3,16 @@
   "slug": "scoring-show-hn-submissions-for-ai-design-patterns",
   "title": "Scoring Show HN submissions for AI design patterns",
   "date": "2026-04-22T14:44:32Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "show hn",
+    "adriankrebs.ch"
+  ],
+  "summary": "A post on adriankrebs.ch outlines an effort to score Show HN submissions by detecting AI design patterns on their web pages.",
+  "key_points": [
+    "The project evaluates Show HN web pages to identify AI design patterns"
+  ],
+  "why_it_matters": "Developers and readers are building automated ways to spot AI-generated interfaces as more launched projects rely on AI tools.",
   "sources": [
     {
       "url": "https://www.adriankrebs.ch/blog/design-slop/",
@@ -26,6 +31,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:03Z"
 }

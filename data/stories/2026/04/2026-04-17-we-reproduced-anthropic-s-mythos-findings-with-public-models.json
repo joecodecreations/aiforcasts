@@ -1,18 +1,24 @@
 {
   "id": "s-c715a2162a69",
   "slug": "we-reproduced-anthropic-s-mythos-findings-with-public-models",
-  "title": "We reproduced Anthropic's Mythos findings with public models",
+  "title": "Vidoc Security Lab reproduces Anthropic's Mythos findings with public models",
   "date": "2026-04-17T14:09:32Z",
-  "category": "models",
+  "category": "security",
   "tags": [
     "anthropic",
+    "mythos",
+    "project glasswing",
     "gpt-5.4",
-    "claude-opus-4.6",
-    "claude"
+    "claude opus 4.6",
+    "vidoc security lab"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Vidoc Security Lab tested public, patched vulnerability cases from Anthropic's Mythos and Project Glasswing research using GPT-5.4 and Claude Opus 4.6. Anthropic had presented those projects as evidence that advanced AI vulnerability research requires gated access. Vidoc Security Lab concluded that core capabilities are already available outside Project Glasswing, whereas dependable operationalization remains the main barrier.",
+  "key_points": [
+    "Vidoc Security Lab evaluated public, patched cases using GPT-5.4 and Claude Opus 4.6",
+    "Anthropic had used Mythos and Project Glasswing to argue for gated vulnerability research",
+    "Researchers found key building blocks exist outside Glasswing while reliable operationalization remains harder"
+  ],
+  "why_it_matters": "The findings challenge assumptions that gating frontier models alone prevents broader access to AI-assisted vulnerability discovery.",
   "sources": [
     {
       "url": "https://blog.vidocsecurity.com/blog/we-reproduced-anthropics-mythos-findings-with-public-models",
@@ -35,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:11Z"
 }

@@ -1,15 +1,19 @@
 {
   "id": "s-706a856e1c69",
   "slug": "kimi-vendor-verifier-verify-accuracy-of-inference-providers",
-  "title": "Kimi vendor verifier – verify accuracy of inference providers",
+  "title": "Kimi launches Vendor Verifier to check inference provider accuracy",
   "date": "2026-04-20T18:39:53Z",
   "category": "models",
   "tags": [
-    "kimi"
+    "kimi",
+    "kimi vendor verifier"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kimi has introduced Kimi Vendor Verifier, a tool designed to check the accuracy of inference providers, according to kimi.com. The project is framed around rebuilding a chain of trust for model inference.",
+  "key_points": [
+    "Kimi Vendor Verifier tests the output accuracy of third-party inference providers",
+    "Kimi positions the tool as a way to rebuild a chain of trust"
+  ],
+  "why_it_matters": "Verification tools help developers confirm that third-party inference providers serve accurate model outputs without silent degradation.",
   "sources": [
     {
       "url": "https://www.kimi.com/blog/kimi-vendor-verifier",
@@ -32,6 +36,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:18Z"
 }

@@ -1,0 +1,35 @@
+{
+  "id": "s-269964bab90b",
+  "slug": "ai-meets-cryptography-1-what-ai-found-in-cloudflare-s-circl",
+  "title": "AI Meets Cryptography 1: What AI Found in Cloudflare's Circl",
+  "date": "2026-07-07T18:36:35Z",
+  "category": "open-source",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://blog.zksecurity.xyz/posts/circl-bugs/",
+      "title": "AI Meets Cryptography 1: What AI Found in Cloudflare's Circl",
+      "publisher": "ZK/SEC Quarterly",
+      "date": "2026-07-07T18:36:35Z"
+    }
+  ],
+  "image": {
+    "url": "https://blog.zksecurity.xyz/posts/circl-bugs/thumbnail.jpg",
+    "alt": "AI Meets Cryptography 1: What AI Found in Cloudflare's Circl",
+    "credit": "ZK/SEC Quarterly"
+  },
+  "signals": {
+    "hn_id": "48821749",
+    "hn_points": 112,
+    "hn_comments": 12,
+    "feed_ids": [],
+    "description": "We pointed our AI audit pipeline at Cloudflare's CIRCL experimental cryptography library and confirmed seven real bugs, from a critical float64 precision loss in threshold RSA to a complete access-control break in attribute-based encryption. All seven are now fixed upstream. This is the first post in a series on bugs our agents found across open source cryptography."
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:22:50Z"
+}

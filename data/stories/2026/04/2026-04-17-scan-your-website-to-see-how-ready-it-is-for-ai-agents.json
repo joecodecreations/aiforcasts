@@ -1,16 +1,19 @@
 {
   "id": "s-f0c689358def",
   "slug": "scan-your-website-to-see-how-ready-it-is-for-ai-agents",
-  "title": "Scan your website to see how ready it is for AI agents",
+  "title": "Tool scans websites for AI agent readiness",
   "date": "2026-04-17T13:55:25Z",
   "category": "products",
   "tags": [
-    "mcp",
-    "agent-skills"
+    "llms.txt",
+    "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Is Your Site Agent-Ready offers a web scanner that evaluates how well websites support AI agents. The service inspects sites for compatibility standards including MCP, agent skills, and llms.txt.",
+  "key_points": [
+    "The tool evaluates whether a website is prepared for AI agents",
+    "Checks cover standards such as MCP, agent skills, and llms.txt"
+  ],
+  "why_it_matters": "Site owners can use automated checks to verify that their web pages work with emerging standards for AI agents.",
   "sources": [
     {
       "url": "https://isitagentready.com",
@@ -33,6 +36,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:11Z"
 }

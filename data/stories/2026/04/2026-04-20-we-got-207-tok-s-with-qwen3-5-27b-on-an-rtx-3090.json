@@ -1,15 +1,22 @@
 {
   "id": "s-92cf625efad3",
   "slug": "we-got-207-tok-s-with-qwen3-5-27b-on-an-rtx-3090",
-  "title": "We got 207 tok/s with Qwen3.5-27B on an RTX 3090",
+  "title": "Lucebox reaches 207 tokens per second with Qwen3.5-27B on RTX 3090",
   "date": "2026-04-20T18:46:22Z",
   "category": "open-source",
   "tags": [
-    "qwen3.5"
+    "qwen3.5-27b",
+    "rtx 3090",
+    "lucebox",
+    "luce-org",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Developers behind Luce-Org's Lucebox inference engine report reaching 207 tokens per second running Qwen3.5-27B on an RTX 3090, according to a GitHub listing. Lucebox is built to run models across heterogeneous hardware and consumer GPUs.",
+  "key_points": [
+    "Lucebox achieved 207 tok/s with Qwen3.5-27B on a consumer RTX 3090 GPU",
+    "Luce-Org built Lucebox as an inference engine for heterogeneous hardware and consumer GPUs"
+  ],
+  "why_it_matters": "Faster inference on consumer GPUs lowers the hardware barrier for developers running mid-sized open models locally.",
   "sources": [
     {
       "url": "https://github.com/Luce-Org/lucebox-hub",
@@ -32,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:18Z"
 }

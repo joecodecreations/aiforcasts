@@ -1,0 +1,31 @@
+{
+  "id": "s-eb2e11670630",
+  "slug": "do-transformers-need-three-projections-systematic-study-of-qkv-variants",
+  "title": "Do transformers need three projections? Systematic study of QKV variants",
+  "date": "2026-06-04T23:11:56Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2606.04032",
+      "title": "Do transformers need three projections? Systematic study of QKV variants",
+      "publisher": "arXiv",
+      "date": "2026-06-04T23:11:56Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "48405931",
+    "hn_points": 225,
+    "hn_comments": 47,
+    "feed_ids": [],
+    "description": "Transformers have become the standard solution for various AI tasks, with the query, key, and value (QKV) attention formulation playing a central role. However, the individual contribution of these three projections and the impact of omitting some remain poorly understood. We systematically evaluate three projection sharing constraints: a) Q-K=V (shared key-value), b) Q=K-V (shared query-key)…"
+  },
+  "importance": 39,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:21:58Z"
+}

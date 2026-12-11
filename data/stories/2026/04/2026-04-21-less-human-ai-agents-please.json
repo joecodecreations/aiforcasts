@@ -1,13 +1,17 @@
 {
   "id": "s-faf1095385fb",
   "slug": "less-human-ai-agents-please",
-  "title": "Less human AI agents, please",
+  "title": "Commentary argues for less human-like AI agents",
   "date": "2026-04-21T06:58:08Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nial.se"
+  ],
+  "summary": "An article on nial.se, a site covering knowledge work and artificial intelligence, argues for building AI agents that are less human-like.",
+  "key_points": [
+    "The article on nial.se advocates for less human-like AI agents"
+  ],
+  "why_it_matters": "How human-like AI agents should appear remains an active design question for teams building workplace software.",
   "sources": [
     {
       "url": "https://nial.se/blog/less-human-ai-agents-please/",
@@ -26,6 +30,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:27Z"
 }

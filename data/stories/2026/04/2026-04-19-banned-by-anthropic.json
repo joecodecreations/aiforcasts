@@ -1,16 +1,19 @@
 {
   "id": "s-7f32759557df",
   "slug": "banned-by-anthropic",
-  "title": "Banned by Anthropic?",
+  "title": "Site tracks reported Claude and Anthropic account bans",
   "date": "2026-04-19T22:33:31Z",
   "category": "policy",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A website called Banned by Anthropic catalogs user-reported account suspensions, disabled organizations, usage restrictions, refund issues, and lost access involving Claude and Anthropic. The site also lets affected users record their own incidents and put together appeals.",
+  "key_points": [
+    "Banned by Anthropic collects reports of Claude account bans and disabled organizations",
+    "The site also tracks restrictions, refunds, and access-loss cases while helping users prepare appeals"
+  ],
+  "why_it_matters": "Users and businesses relying on Claude face operational risk when accounts are restricted, making appeal documentation and ban tracking useful.",
   "sources": [
     {
       "url": "https://bannedbyanthropic.com/",
@@ -29,6 +32,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:09Z"
 }

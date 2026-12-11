@@ -1,0 +1,31 @@
+{
+  "id": "s-1ff584407ad8",
+  "slug": "the-log-is-the-agent",
+  "title": "The Log is the Agent",
+  "date": "2026-07-05T02:57:38Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2605.21997",
+      "title": "The Log is the Agent",
+      "publisher": "arXiv",
+      "date": "2026-07-05T02:57:38Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "48790912",
+    "hn_points": 115,
+    "hn_comments": 50,
+    "feed_ids": [],
+    "description": "Most agent frameworks are built around the language model: a conversation loop comes first, then tools, then rules, and finally a logging layer bolted on for observability, with state persisted as retrievable \"memory.\" We describe ActiveGraph, a runtime that inverts this arrangement. The append-only event log is the source of truth; the working graph is a deterministic projection of that log…"
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:22:50Z"
+}

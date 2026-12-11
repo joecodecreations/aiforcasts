@@ -1,0 +1,35 @@
+{
+  "id": "s-6393d09e1ea4",
+  "slug": "running-gemma-4-26b-at-5-tokens-sec-on-a-13-year-old-xeon-with-no-gpu",
+  "title": "Running Gemma 4 26B at 5 tokens/sec on a 13-year-old Xeon with no GPU",
+  "date": "2026-07-15T15:34:05Z",
+  "category": "hardware",
+  "tags": [
+    "gemma-4",
+    "gemma",
+    "google"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.neomindlabs.com/2026/06/08/running-gemma-4-26b-at-5-tokens-sec-on-a-13-year-old-xeon-with-no-gpu/",
+      "title": "Running Gemma 4 26B at 5 tokens/sec on a 13-year-old Xeon with no GPU",
+      "publisher": "neomindlabs.com",
+      "date": "2026-07-15T15:34:05Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "48922434",
+    "hn_points": 329,
+    "hn_comments": 212,
+    "feed_ids": [],
+    "description": "A storage appliance that shipped before AVX2 existed now runs Google's Gemma 4 26B in my basement, no GPU. Here's how we got a modern MoE model onto a CPU older than the instructions its inference engine assumed were there."
+  },
+  "importance": 44,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:23:02Z"
+}

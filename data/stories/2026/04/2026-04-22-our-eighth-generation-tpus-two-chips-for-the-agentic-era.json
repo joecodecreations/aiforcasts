@@ -1,16 +1,19 @@
 {
   "id": "s-e24c3b97e96a",
   "slug": "our-eighth-generation-tpus-two-chips-for-the-agentic-era",
-  "title": "Our eighth generation TPUs: two chips for the agentic era",
+  "title": "Google introduces eighth-generation TPUs with two chips for agentic workloads",
   "date": "2026-04-22T12:15:29Z",
   "category": "hardware",
   "tags": [
-    "tpu",
-    "google"
+    "google",
+    "tpu"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google published an overview of its eighth-generation TPUs, introducing two chips designed for agentic AI workloads, according to the company.",
+  "key_points": [
+    "Google's eighth-generation TPU lineup consists of two chips",
+    "The hardware is designed specifically for agentic AI workloads"
+  ],
+  "why_it_matters": "Custom chips tailored for agentic workloads signal how cloud providers are adapting hardware infrastructure for multi-step AI systems.",
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/",
@@ -33,6 +36,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:03Z"
 }

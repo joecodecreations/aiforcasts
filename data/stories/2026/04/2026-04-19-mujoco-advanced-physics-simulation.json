@@ -1,16 +1,20 @@
 {
   "id": "s-2ed36b56a538",
   "slug": "mujoco-advanced-physics-simulation",
-  "title": "MuJoCo – Advanced Physics Simulation",
+  "title": "Google DeepMind hosts MuJoCo general-purpose physics simulator on GitHub",
   "date": "2026-04-19T00:34:11Z",
   "category": "science",
   "tags": [
-    "google",
-    "deepmind"
+    "mujoco",
+    "google deepmind",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "MuJoCo, which stands for Multi-Joint dynamics with Contact, is a general-purpose physics simulator hosted under the google-deepmind/mujoco repository on GitHub, according to its project page.",
+  "key_points": [
+    "MuJoCo stands for Multi-Joint dynamics with Contact",
+    "Google DeepMind maintains the general-purpose physics simulator on GitHub"
+  ],
+  "why_it_matters": "Accessible physics simulation software helps robotics and AI researchers test control algorithms before deploying them in physical environments.",
   "sources": [
     {
       "url": "https://github.com/google-deepmind/mujoco",
@@ -33,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:09Z"
 }

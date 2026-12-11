@@ -5,12 +5,17 @@
   "date": "2026-04-20T15:28:13Z",
   "category": "open-source",
   "tags": [
-    "kimi-k2.6",
-    "kimi"
+    "kimi",
+    "kimi k2.6",
+    "claw groups"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to kimi.com, Kimi K2.6 is an open-source coding update that introduces long-horizon coding and coding-driven design. The release also adds proactive agents, agent swarms, and a research preview called Claw Groups.",
+  "key_points": [
+    "Kimi K2.6 focuses on open-source coding with support for long-horizon coding tasks",
+    "The update adds coding-driven design alongside proactive agents and agent swarms",
+    "Kimi K2.6 also introduces a research preview named Claw Groups"
+  ],
+  "why_it_matters": "Open-source developers gain new multi-agent and long-horizon coding capabilities in Kimi K2.6.",
   "sources": [
     {
       "url": "https://www.kimi.com/blog/kimi-k2-6",
@@ -33,6 +38,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:57Z"
 }

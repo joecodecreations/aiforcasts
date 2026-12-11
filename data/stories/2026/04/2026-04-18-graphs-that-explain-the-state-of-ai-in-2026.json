@@ -3,11 +3,16 @@
   "slug": "graphs-that-explain-the-state-of-ai-in-2026",
   "title": "Graphs that explain the state of AI in 2026",
   "date": "2026-04-18T17:12:44Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "IEEE Spectrum published a set of charts examining the state of artificial intelligence in 2026. According to the report, investment in AI is rising sharply even as public perception and effects on employment remain mixed.",
+  "key_points": [
+    "IEEE Spectrum compiled charts tracking AI trends in 2026",
+    "AI investment is growing rapidly while job impacts and public views stay mixed"
+  ],
+  "why_it_matters": "The data highlights a gap between surging capital inflows and uneven public or workplace outcomes.",
   "sources": [
     {
       "url": "https://spectrum.ieee.org/state-of-ai-index-2026",
@@ -30,6 +35,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:11Z"
 }

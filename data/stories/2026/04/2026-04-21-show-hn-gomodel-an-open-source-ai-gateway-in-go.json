@@ -1,20 +1,25 @@
 {
   "id": "s-0bc75544fc2c",
   "slug": "show-hn-gomodel-an-open-source-ai-gateway-in-go",
-  "title": "Show HN: GoModel – an open-source AI gateway in Go",
+  "title": "GoModel launches as an open-source AI gateway written in Go",
   "date": "2026-04-21T14:11:53Z",
   "category": "open-source",
   "tags": [
+    "gomodel",
+    "go",
     "openai",
     "anthropic",
     "gemini",
-    "groq",
-    "xai",
-    "ollama"
+    "litellm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GoModel is an open-source AI gateway, proxy, and control plane written in Go, according to its GitHub repository. Described as an alternative to LiteLLM, it provides a unified OpenAI-compatible and Anthropic-compatible API across providers including OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, and vLLM.",
+  "key_points": [
+    "GoModel is an open-source AI gateway and control plane written in Go",
+    "It offers unified OpenAI-compatible and Anthropic-compatible APIs across multiple model providers",
+    "Supported backends include OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, and vLLM",
+    "The project positions itself as an alternative to LiteLLM"
+  ],
+  "why_it_matters": "A Go-based gateway gives developers another open-source option for routing requests across multiple AI model providers through one API.",
   "sources": [
     {
       "url": "https://github.com/ENTERPILOT/GOModel/",
@@ -37,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:27Z"
 }

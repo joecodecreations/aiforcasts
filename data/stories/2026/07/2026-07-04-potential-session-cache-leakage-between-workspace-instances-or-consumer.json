@@ -1,0 +1,35 @@
+{
+  "id": "s-84bc51127f94",
+  "slug": "potential-session-cache-leakage-between-workspace-instances-or-consumer",
+  "title": "Potential session/cache leakage between workspace instances or consumer accounts",
+  "date": "2026-07-04T14:03:40Z",
+  "category": "open-source",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/74066",
+      "title": "Potential session/cache leakage between workspace instances or consumer accounts",
+      "publisher": "GitHub",
+      "date": "2026-07-04T14:03:40Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/735891b06353dec75920e1e4d1dc2c6aab9b8fa04eed186178a418fbdf2264b1/anthropics/claude-code/issues/74066",
+    "alt": "Bug Description Apparent session leakage, despite authenticated to Enterprise ZDR workspace. Agent suddenly started asking me what kind of bricks I wanted for my Minecraft temple and confidently as...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "48785485",
+    "hn_points": 314,
+    "hn_comments": 135,
+    "feed_ids": [],
+    "description": "Bug Description Apparent session leakage, despite authenticated to Enterprise ZDR workspace. Agent suddenly started asking me what kind of bricks I wanted for my Minecraft temple and confidently as..."
+  },
+  "importance": 43,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:22:50Z"
+}

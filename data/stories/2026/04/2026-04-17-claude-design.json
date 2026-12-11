@@ -1,15 +1,20 @@
 {
   "id": "s-cb3d127753ec",
   "slug": "claude-design",
-  "title": "Claude Design",
+  "title": "Anthropic introduces Claude Design for collaborative visual work",
   "date": "2026-04-17T15:04:09Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude design"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Claude Design, a tool for working alongside Claude on visual projects. According to Anthropic, users can collaborate with the assistant to produce designs, prototypes, slide decks, and one-pagers.",
+  "key_points": [
+    "Claude Design supports collaborative creation of visual assets with Claude",
+    "Supported outputs include designs, prototypes, slides, and one-pagers"
+  ],
+  "why_it_matters": "Anthropic is expanding Claude beyond text and code into visual design and presentation workflows.",
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
@@ -34,6 +39,11 @@
   },
   "importance": 74,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:11Z"
 }

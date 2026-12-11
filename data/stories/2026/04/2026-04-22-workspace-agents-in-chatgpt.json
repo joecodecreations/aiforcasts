@@ -1,16 +1,21 @@
 {
   "id": "s-c30ec7b01482",
   "slug": "workspace-agents-in-chatgpt",
-  "title": "Workspace Agents in ChatGPT",
+  "title": "OpenAI introduces Workspace Agents in ChatGPT",
   "date": "2026-04-22T17:47:07Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
-    "codex"
+    "codex",
+    "workspace agents"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI introduced Workspace Agents in ChatGPT, according to the company. Powered by Codex, these cloud-based agents are designed to automate multi-step workflows and help teams securely expand their work across different tools.",
+  "key_points": [
+    "Workspace Agents operate inside ChatGPT and run in the cloud",
+    "The feature uses Codex to automate complex team workflows across multiple tools"
+  ],
+  "why_it_matters": "Teams using ChatGPT gain a cloud-hosted option for automating multi-tool workflows without building custom infrastructure.",
   "sources": [
     {
       "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt/",
@@ -33,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:03Z"
 }

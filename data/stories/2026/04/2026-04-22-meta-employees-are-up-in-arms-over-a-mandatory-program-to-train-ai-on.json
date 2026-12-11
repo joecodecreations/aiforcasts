@@ -1,15 +1,20 @@
 {
   "id": "s-8cf804f26148",
   "slug": "meta-employees-are-up-in-arms-over-a-mandatory-program-to-train-ai-on",
-  "title": "Meta employees are up in arms over a mandatory program to train AI on their",
+  "title": "Meta deploys keystroke-tracking software on US employee computers for AI training",
   "date": "2026-04-22T09:02:46Z",
   "category": "companies",
   "tags": [
-    "meta"
+    "meta",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta has installed keystroke-tracking software on the computers of US employees as part of a mandatory AI training program, according to Business Insider. The rollout has raised privacy concerns and drawn internal pushback from staff.",
+  "key_points": [
+    "Meta deployed keystroke-tracking software on US employees' computers",
+    "The mandatory program is intended to train AI systems",
+    "Internal backlash and privacy concerns followed the rollout"
+  ],
+  "why_it_matters": "Workplace monitoring for AI training data raises privacy and labor questions for technology companies and their employees.",
   "sources": [
     {
       "url": "https://www.businessinsider.com/meta-new-ai-tool-tracks-staff-activity-sparks-concern-2026-4",
@@ -32,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:27Z"
 }

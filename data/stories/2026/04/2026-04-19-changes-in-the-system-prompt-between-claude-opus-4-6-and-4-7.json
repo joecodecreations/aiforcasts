@@ -5,13 +5,19 @@
   "date": "2026-04-19T10:36:29Z",
   "category": "models",
   "tags": [
-    "claude-opus-4.6",
-    "claude",
-    "anthropic"
+    "anthropic",
+    "claude opus 4.6",
+    "claude opus 4.7",
+    "claude 3",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post from Simon Willison examines how Anthropic updated its instructions for Claude Opus 4.7 compared with Claude Opus 4.6. According to the post, Anthropic remains the sole major AI lab that releases system prompts for its consumer chat products, maintaining an archive going back to Claude 3.",
+  "key_points": [
+    "Simon Willison reviewed differences in the system prompt across Claude Opus 4.6 and 4.7",
+    "Anthropic is the only major AI lab that publicly shares system prompts for its chat products",
+    "Anthropic keeps a public record of past system prompts stretching back to Claude 3"
+  ],
+  "why_it_matters": "Public system prompts give developers and users visibility into how Anthropic guides its chat models and changes their behavior across releases.",
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Apr/18/opus-system-prompt/",
@@ -30,6 +36,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:09Z"
 }

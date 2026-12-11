@@ -1,0 +1,31 @@
+{
+  "id": "s-94ef5ae7950f",
+  "slug": "can-llms-beat-classical-hyperparameter-optimization-algorithms",
+  "title": "Can LLMs Beat Classical Hyperparameter Optimization Algorithms?",
+  "date": "2026-06-09T15:01:15Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2603.24647",
+      "title": "Can LLMs Beat Classical Hyperparameter Optimization Algorithms?",
+      "publisher": "arXiv",
+      "date": "2026-06-09T15:01:15Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "48462062",
+    "hn_points": 120,
+    "hn_comments": 20,
+    "feed_ids": [],
+    "description": "The autoresearch repository enables an LLM agent to optimize hyperparameters by editing training code directly. We use it as a testbed to compare classical HPO algorithms against LLM-based methods on tuning the hyperparameters of a small language model under a fixed compute budget. When defining a fixed search space over autoresearch, classical methods such as CMA-ES and TPE consistently…"
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:21:58Z"
+}

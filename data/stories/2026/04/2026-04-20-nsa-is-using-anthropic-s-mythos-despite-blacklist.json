@@ -3,13 +3,17 @@
   "slug": "nsa-is-using-anthropic-s-mythos-despite-blacklist",
   "title": "NSA is using Anthropic's Mythos despite blacklist",
   "date": "2026-04-20T10:00:35Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "nsa",
+    "anthropic",
+    "mythos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from Axios, the NSA is using Anthropic's Mythos even though a blacklist is currently in place.",
+  "key_points": [
+    "Axios reports that the NSA is using Anthropic's Mythos despite a blacklist"
+  ],
+  "why_it_matters": "Intelligence agencies may still adopt restricted AI systems when operational needs outweigh formal vendor blacklists.",
   "sources": [
     {
       "url": "https://www.axios.com/2026/04/19/nsa-anthropic-mythos-pentagon",
@@ -28,6 +32,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:57Z"
 }

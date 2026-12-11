@@ -1,13 +1,19 @@
 {
   "id": "s-3691d0471d9e",
   "slug": "ternary-bonsai-top-intelligence-at-1-58-bits",
-  "title": "Ternary Bonsai: Top Intelligence at 1.58 Bits",
+  "title": "Ternary Bonsai introduces 1.58-bit language models",
   "date": "2026-04-18T02:51:34Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ternary bonsai",
+    "prismml"
+  ],
+  "summary": "Prismml.com announced Ternary Bonsai, a lineup of language models built using 1.58-bit precision. According to the post, these models aim to deliver strong accuracy while operating under tight memory limits.",
+  "key_points": [
+    "Prismml.com unveiled Ternary Bonsai using 1.58-bit precision",
+    "The architecture targets high accuracy alongside tight memory limits"
+  ],
+  "why_it_matters": "Models operating at 1.58-bit precision can help developers deploy capable language systems in environments with limited memory.",
   "sources": [
     {
       "url": "https://prismml.com/news/ternary-bonsai",
@@ -30,6 +36,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:11Z"
 }

@@ -4,10 +4,14 @@
   "title": "Atlassian enables default data collection to train AI",
   "date": "2026-04-20T12:23:39Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "atlassian"
+  ],
+  "summary": "Atlassian has enabled data collection by default to train artificial intelligence models, according to a report published by letsdatascience.com.",
+  "key_points": [
+    "Atlassian has turned on AI training data collection by default, according to letsdatascience.com"
+  ],
+  "why_it_matters": "Organizations using Atlassian products may need to review their privacy and opt-out settings if they do not want their data used for AI training.",
   "sources": [
     {
       "url": "https://letsdatascience.com/news/atlassian-enables-default-data-collection-to-train-ai-f71343d8",
@@ -26,6 +30,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:57Z"
 }

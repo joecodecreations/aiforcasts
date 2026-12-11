@@ -1,7 +1,7 @@
 {
   "id": "s-046c8bb06bbd",
   "slug": "i-prompted-chatgpt-claude-perplexity-and-gemini-and-watched-my-nginx",
-  "title": "I prompted ChatGPT, Claude, Perplexity, and Gemini and watched my Nginx logs",
+  "title": "Nginx logs reveal how ChatGPT, Claude, Perplexity, and Gemini traffic differs",
   "date": "2026-04-20T15:22:01Z",
   "category": "products",
   "tags": [
@@ -9,11 +9,15 @@
     "claude",
     "perplexity",
     "gemini",
-    "google"
+    "google",
+    "nginx"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on SurfacedBy examines Nginx server logs after prompting ChatGPT, Claude, Perplexity, and Gemini. The analysis details what server logs show about traffic from ChatGPT, Claude, and Perplexity, and explains why Google's AI crawlers produce a different signal than the other services.",
+  "key_points": [
+    "SurfacedBy tested ChatGPT, Claude, Perplexity, and Gemini while monitoring Nginx server logs",
+    "Google's AI crawlers leave a different log signal than traffic from ChatGPT, Claude, and Perplexity"
+  ],
+  "why_it_matters": "Website operators and publishers can use server log differences to better identify and track traffic from major AI assistants and crawlers.",
   "sources": [
     {
       "url": "https://surfacedby.com/blog/nginx-logs-ai-traffic-vs-referral-traffic",
@@ -36,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:57Z"
 }

@@ -1,15 +1,19 @@
 {
   "id": "s-32f733468897",
   "slug": "claude-token-counter-now-with-model-comparisons",
-  "title": "Claude Token Counter, now with model comparisons",
+  "title": "Claude Token Counter adds model comparison feature",
   "date": "2026-04-20T00:56:40Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Developer Simon Willison updated his Claude Token Counter utility with support for comparing token counts across multiple models, according to his post. Users can now submit a single input and evaluate how different models tokenize it side by side.",
+  "key_points": [
+    "Simon Willison updated his Claude Token Counter tool",
+    "The tool now compares token counts for the same input across different models"
+  ],
+  "why_it_matters": "Developers building with Anthropic models can check how token counts vary across model versions before estimating usage or costs.",
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Apr/20/claude-token-counts/",
@@ -32,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:09Z"
 }

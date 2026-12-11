@@ -1,15 +1,18 @@
 {
   "id": "s-514b97c7c411",
   "slug": "meta-to-start-capturing-employee-mouse-movements-keystrokes-for-ai",
-  "title": "Meta to start capturing employee mouse movements, keystrokes for AI training",
+  "title": "Meta to capture employee mouse movements and keystrokes for AI training",
   "date": "2026-04-21T17:40:39Z",
   "category": "companies",
   "tags": [
     "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta plans to begin recording employees' mouse movements and keystrokes to use for AI training, according to a report from Reuters.",
+  "key_points": [
+    "Meta intends to collect employee mouse movements and keystrokes",
+    "The captured input data will be used to train AI"
+  ],
+  "why_it_matters": "Recording granular employee computer activity for model training could set a contentious precedent for workplace data collection.",
   "sources": [
     {
       "url": "https://www.reuters.com/sustainability/boards-policy-regulation/meta-start-capturing-employee-mouse-movements-keystrokes-ai-training-data-2026-04-21/",
@@ -28,6 +31,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:27Z"
 }

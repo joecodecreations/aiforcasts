@@ -1,13 +1,18 @@
 {
   "id": "s-7dfb7a5aedc1",
   "slug": "show-hn-faceoff-a-terminal-ui-for-following-nhl-games",
-  "title": "Show HN: Faceoff – A terminal UI for following NHL games",
+  "title": "Faceoff offers a terminal interface for following NHL games",
   "date": "2026-04-19T17:44:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "faceoff",
+    "nhl"
+  ],
+  "summary": "Faceoff is a command-line interface designed for tracking NHL hockey games from a terminal, according to a post on vincentgregoire.com.",
+  "key_points": [
+    "Faceoff provides a terminal user interface for following NHL games"
+  ],
+  "why_it_matters": "Developers and terminal users gain a lightweight way to follow live sports without leaving the command line.",
   "sources": [
     {
       "url": "https://www.vincentgregoire.com/faceoff/",
@@ -26,6 +31,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:09Z"
 }

@@ -1,16 +1,23 @@
 {
   "id": "s-d78b89169d75",
   "slug": "show-hn-prompt-to-excalidraw-demo-with-gemma-4-e2b-in-the-browser-3-1gb",
-  "title": "Show HN: Prompt-to-Excalidraw demo with Gemma 4 E2B in the browser (3.1GB)",
+  "title": "Browser demo runs Gemma 4 E2B locally for Excalidraw prompts",
   "date": "2026-04-19T11:17:27Z",
   "category": "models",
   "tags": [
-    "gemma-4",
-    "gemma"
+    "gemma 4 e2b",
+    "excalidraw",
+    "chrome",
+    "webgpu",
+    "m1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A browser-based demo on teamchong.github.io generates Excalidraw diagrams from prompts using the 3.1GB Gemma 4 E2B model running entirely on-device in desktop Chrome. Using WGSL compute shaders to compress the KV cache by 2.4x, the demo achieves over 30 tokens per second on an M1 chip without a server or API key. It requires desktop Chrome 134 or newer with WebGPU subgroups and shader-f16 support.",
+  "key_points": [
+    "The 3.1GB Gemma 4 E2B model runs locally in desktop Chrome 134 or newer",
+    "WGSL compute shaders compress the KV cache by 2.4x for over 30 tokens per second on M1",
+    "The prompt-to-Excalidraw demo operates without a backend server or API key"
+  ],
+  "why_it_matters": "Running capable models directly in the browser via WebGPU reduces hosting costs and lets developers build private, zero-server AI apps.",
   "sources": [
     {
       "url": "https://teamchong.github.io/turboquant-wasm/draw.html",
@@ -29,6 +36,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:09Z"
 }

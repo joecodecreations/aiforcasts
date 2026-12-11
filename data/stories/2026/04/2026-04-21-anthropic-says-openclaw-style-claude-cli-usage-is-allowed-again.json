@@ -1,16 +1,21 @@
 {
   "id": "s-88fb7c1302bb",
   "slug": "anthropic-says-openclaw-style-claude-cli-usage-is-allowed-again",
-  "title": "Anthropic says OpenClaw-style Claude CLI usage is allowed again",
+  "title": "Anthropic allows OpenClaw-style Claude CLI usage again",
   "date": "2026-04-21T03:43:03Z",
   "category": "products",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "claude cli",
+    "openclaw"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has stated that OpenClaw-style usage of Claude CLI is permitted again, according to OpenClaw. Users can access Anthropic Claude within OpenClaw through either API keys or the Claude CLI.",
+  "key_points": [
+    "Anthropic again permits OpenClaw-style access via Claude CLI",
+    "OpenClaw supports connecting to Anthropic Claude using API keys or Claude CLI"
+  ],
+  "why_it_matters": "Developers using OpenClaw regain flexibility to integrate Claude through command-line workflows alongside standard API keys.",
   "sources": [
     {
       "url": "https://docs.openclaw.ai/providers/anthropic",
@@ -33,6 +38,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:18Z"
 }

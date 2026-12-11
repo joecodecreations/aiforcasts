@@ -1,16 +1,20 @@
 {
   "id": "s-9428f2c32540",
   "slug": "openai-ad-partner-now-selling-chatgpt-ad-placements-based-on-prompt",
-  "title": "OpenAI ad partner now selling ChatGPT ad placements based on “prompt relevance”",
+  "title": "OpenAI ad partner sells ChatGPT ad placements by prompt relevance",
   "date": "2026-04-20T21:20:52Z",
   "category": "products",
   "tags": [
     "openai",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An OpenAI advertising partner is selling ChatGPT ad placements targeted by prompt relevance, according to adweek.com. The demand-side platform offers CPMs between $15 and $60, with a $50,000 minimum spend to join the pilot.",
+  "key_points": [
+    "Ad placements in ChatGPT are being sold based on prompt relevance",
+    "Pricing ranges from $15 to $60 CPM through the partner DSP",
+    "Advertisers must commit a $50,000 minimum spend to enter the pilot"
+  ],
+  "why_it_matters": "Prompt-targeted advertising introduces a new commercial channel inside ChatGPT, though the $50,000 pilot threshold limits early access to larger budgets.",
   "sources": [
     {
       "url": "https://www.adweek.com/media/exclusive-leaked-deck-reveals-stackadapts-playbook-for-chatgpt-ads/",
@@ -33,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:18Z"
 }

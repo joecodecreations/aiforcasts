@@ -1,15 +1,21 @@
 {
   "id": "s-26bac509a21f",
   "slug": "qwen3-6-max-preview-smarter-sharper-still-evolving",
-  "title": "Qwen3.6-Max-Preview: Smarter, Sharper, Still Evolving",
+  "title": "Qwen3.6-Max-Preview launches as early preview of next flagship model",
   "date": "2026-04-20T14:05:34Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "qwen3.6"
+    "qwen",
+    "qwen3.6-max-preview",
+    "qwen3.6-plus"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Following the release of Qwen3.6-Plus, qwen.ai has introduced Qwen3.6-Max-Preview, an early preview of its next-generation flagship model. Compared with Qwen3.6-Plus, the preview offers stronger world knowledge, improved instruction following, and higher agentic coding performance across multiple benchmarks. According to qwen.ai, the model remains under active iteration and will continue to be refined in future versions.",
+  "key_points": [
+    "Qwen3.6-Max-Preview is an early preview of the next-generation flagship model following Qwen3.6-Plus",
+    "It improves world knowledge, instruction following, and benchmarked agentic coding over Qwen3.6-Plus",
+    "The preview remains in active development with further optimizations planned for later versions"
+  ],
+  "why_it_matters": "Developers building coding agents get an early look at a stronger flagship model while its capabilities are still being refined.",
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3.6-max-preview",
@@ -28,6 +34,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:57Z"
 }

@@ -1,16 +1,21 @@
 {
   "id": "s-f7b1a905135d",
   "slug": "anthropic-installed-a-spyware-bridge-on-my-machine",
-  "title": "Anthropic installed a spyware bridge on my machine?",
+  "title": "Report says Claude Desktop installs Native Messaging bridge in 7 Chromium browsers",
   "date": "2026-04-20T02:41:50Z",
   "category": "security",
   "tags": [
     "anthropic",
-    "claude"
+    "claude desktop",
+    "chromium"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from That Privacy Guy, Claude Desktop from Anthropic installs a Native Messaging bridge in 7 Chromium browsers without notifying users. The report states that this happens even for browsers that are not installed on the machine or are listed as unsupported in Anthropic documentation.",
+  "key_points": [
+    "Claude Desktop adds a Native Messaging bridge across 7 Chromium browsers without alerting the user",
+    "The bridge is placed in browsers that Anthropic documentation lists as unsupported",
+    "The report says the bridge is also added for browsers not present on the user machine"
+  ],
+  "why_it_matters": "Silent browser integrations raise security and privacy concerns for people who run desktop AI apps on their machines.",
   "sources": [
     {
       "url": "https://www.thatprivacyguy.com/blog/anthropic-spyware/",
@@ -33,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:57Z"
 }

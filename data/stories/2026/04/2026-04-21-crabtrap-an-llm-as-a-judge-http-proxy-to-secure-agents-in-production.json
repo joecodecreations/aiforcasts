@@ -1,15 +1,20 @@
 {
   "id": "s-05fc8391d3cc",
   "slug": "crabtrap-an-llm-as-a-judge-http-proxy-to-secure-agents-in-production",
-  "title": "CrabTrap: An LLM-as-a-judge HTTP proxy to secure agents in production",
+  "title": "Brex releases CrabTrap HTTP proxy for securing production AI agents",
   "date": "2026-04-21T15:29:16Z",
-  "category": "products",
+  "category": "security",
   "tags": [
+    "brex",
+    "crabtrap",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Brex has published CrabTrap on GitHub, an HTTP proxy designed to protect production AI agents by using a language model as a judge. According to Brex, the tool monitors and reviews agent requests as they happen.",
+  "key_points": [
+    "Brex released CrabTrap on GitHub for teams running AI agents in production",
+    "The HTTP proxy applies an LLM-as-a-judge approach to evaluate live agent traffic"
+  ],
+  "why_it_matters": "Real-time request auditing gives engineering teams a way to catch unsafe or unintended actions from production AI agents.",
   "sources": [
     {
       "url": "https://www.brex.com/crabtrap",
@@ -32,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:27Z"
 }

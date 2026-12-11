@@ -1,0 +1,31 @@
+{
+  "id": "s-a5b4e110faf3",
+  "slug": "is-one-layer-enough-a-single-transformer-layer-matches-full-parameter",
+  "title": "Is One Layer Enough? A Single Transformer Layer Matches Full-Parameter RL Train",
+  "date": "2026-07-02T12:10:24Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2607.01232",
+      "title": "Is One Layer Enough? A Single Transformer Layer Matches Full-Parameter RL Train",
+      "publisher": "arXiv",
+      "date": "2026-07-02T12:10:24Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "48760201",
+    "hn_points": 153,
+    "hn_comments": 43,
+    "feed_ids": [],
+    "description": "Reinforcement learning (RL) has become a central component of post-training large language models (LLMs), yet little is understood about how RL adaptation is distributed across transformer layers. Existing approaches typically update all model parameters uniformly, implicitly assuming that every layer contributes similarly to the gains obtained during RL post-training. In this work, we challenge…"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:22:50Z"
+}

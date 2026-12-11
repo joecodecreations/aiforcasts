@@ -3,13 +3,17 @@
   "slug": "measuring-claude-4-7-s-tokenizer-costs",
   "title": "Measuring Claude 4.7's tokenizer costs",
   "date": "2026-04-17T15:29:36Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "claude"
+    "claude 4.7",
+    "claude code camp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A test published by Claude Code Camp examined token usage for Claude 4.7 on real-world content. While documentation cited an increase of 1.0 to 1.35x more tokens, the author measured 1.47x in practice.",
+  "key_points": [
+    "Documentation listed Claude 4.7 token increases at 1.0 to 1.35x",
+    "Testing on real content by Claude Code Camp measured 1.47x more tokens"
+  ],
+  "why_it_matters": "Higher token counts directly raise API bills and consume context windows faster for teams using Claude 4.7.",
   "sources": [
     {
       "url": "https://www.claudecodecamp.com/p/i-measured-claude-4-7-s-new-tokenizer-here-s-what-it-costs-you",
@@ -32,6 +36,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:11Z"
 }

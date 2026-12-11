@@ -1,13 +1,19 @@
 {
   "id": "s-24be7542686a",
   "slug": "show-hn-mediator-ai-using-nash-bargaining-and-llms-to-systematize",
-  "title": "Show HN: Mediator.ai – Using Nash bargaining and LLMs to systematize fairness",
+  "title": "Mediator.ai combines Nash bargaining and LLMs to systematize fairness",
   "date": "2026-04-20T15:07:04Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "mediator.ai",
+    "john nash"
+  ],
+  "summary": "Mediator.ai is a project that pairs large language models with the Nash bargaining solution to create a more systematic approach to fairness in negotiations, according to a post on mediator.ai. The creator traced the idea back 8 years to hiring a local mediator for a prenuptial agreement and finding no structured method for reaching a final deal. Researching that gap led to John Nash's 1950s negotiation framework and the question of why it was not widely applied.",
+  "key_points": [
+    "Mediator.ai applies John Nash's 1950s bargaining framework alongside large language models",
+    "The project grew out of the creator's prenuptial mediation experience 8 years ago"
+  ],
+  "why_it_matters": "Combining formal game theory with language models could give people and mediators a more structured way to negotiate agreements.",
   "sources": [
     {
       "url": "https://mediator.ai/",
@@ -26,6 +32,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:22:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:22:57Z"
 }

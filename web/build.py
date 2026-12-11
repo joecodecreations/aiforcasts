@@ -718,6 +718,9 @@ def main() -> None:
 
     # Google News sitemap: articles from the last 48 hours only.
     recent = [s for s in stories if s["dt"] >= BUILD_TIME - timedelta(hours=48)]
+    if not recent and stories:   # an empty urlset is invalid for Search Console: use the newest 48 h we have
+        recent = [s for s in stories if s["dt"] >= stories[0]["dt"] - timedelta(hours=48)]
+    recent = recent[:1000]
     nsm = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']

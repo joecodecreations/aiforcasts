@@ -45,6 +45,58 @@ SITE_URL = SITE["url"].rstrip("/") + BASE_PATH
 CATS = categories()
 CAT = {c["slug"]: c for c in CATS}
 PER_PAGE = int(SITE.get("stories_per_page", 30))
+TOPIC_MIN = 4  # a tag gets its own /topic/<tag>/ page once it has this many stories
+
+NAME_OVERRIDES = {
+    "openai": "OpenAI", "xai": "xAI", "deepmind": "DeepMind", "google-deepmind": "Google DeepMind",
+    "nvidia": "Nvidia", "amd": "AMD", "ibm": "IBM", "aws": "AWS", "tsmc": "TSMC", "gpt": "GPT",
+    "chatgpt": "ChatGPT", "github": "GitHub", "huggingface": "Hugging Face", "hugging-face": "Hugging Face",
+    "deepseek": "DeepSeek", "llama": "Llama", "alphafold": "AlphaFold", "eu": "EU", "ftc": "FTC",
+    "fda": "FDA", "nasa": "NASA", "mit": "MIT", "llm": "LLMs", "llms": "LLMs", "agi": "AGI", "imo": "IMO",
+}
+
+
+def load_topic_names() -> dict:
+    """Display names from config/entities.yaml if the pipeline provides them."""
+    names = dict(NAME_OVERRIDES)
+    path = ROOT / "config" / "entities.yaml"
+    if not path.exists():
+        return names
+    try:
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError:
+        return names
+    def visit(node):
+        if isinstance(node, dict):
+            tag = node.get("tag") or node.get("slug")
+            name = node.get("name") or node.get("display")
+            if isinstance(tag, str) and isinstance(name, str):
+                names.setdefault(tag.lower(), name)
+            for v in node.values():
+                visit(v)
+        elif isinstance(node, list):
+            for v in node:
+                visit(v)
+    visit(data)
+    return names
+
+
+TOPIC_NAMES = load_topic_names()
+
+
+def topic_name(tag: str) -> str:
+    if tag in TOPIC_NAMES:
+        return TOPIC_NAMES[tag]
+    upper = {"gpt", "ai", "llm", "api", "gpu", "tpu", "imo", "eu", "us", "uk", "agi", "rl", "o1", "o3", "o4", "v3", "r1", "r2"}
+    parts = tag.split("-")
+    words = [w.upper() if w in upper else (w if re.match(r"^\d", w) else w.capitalize()) for w in parts]
+    if len(parts) == 2 and re.match(r"^\d", parts[1]):      # gpt-5, claude-4: keep the hyphen
+        return "-".join(words)
+    return " ".join(words)
+
+
+def topic_slug(tag: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", tag.lower()).strip("-")
 
 
 # --------------------------------------------------------------------------- helpers
@@ -333,7 +385,20 @@ def main() -> None:
         by_day[s["day"]].append(s)
         by_month[s["day"][:7]].append(s)
 
+    by_tag: dict[str, list[dict]] = defaultdict(list)
+    for s in stories:
+        for tag in dict.fromkeys(s.get("tags") or []):
+            if topic_slug(tag):
+                by_tag[topic_slug(tag)].append(s)
+    topics = {tg: items for tg, items in by_tag.items() if len(items) >= TOPIC_MIN}
     latest_dt = stories[0]["dt"] if stories else BUILD_TIME
+    week = [s for s in stories if s["dt"] >= latest_dt - timedelta(days=7)]
+    trend_counts: dict[str, int] = defaultdict(int)
+    for s in week:
+        for tag in s.get("tags") or []:
+            if topic_slug(tag) in topics:
+                trend_counts[topic_slug(tag)] += 1
+    trending = sorted(trend_counts, key=lambda k: (-trend_counts[k], k))[:14]
     cat_counts = {c["slug"]: len(by_cat[c["slug"]]) for c in CATS}
     nav_cats = CATS
 
@@ -342,6 +407,7 @@ def main() -> None:
         cats=nav_cats, cat_counts=cat_counts, css_v=css_v, js_v=js_v,
         build_time=BUILD_TIME, latest_dt=latest_dt, year=BUILD_TIME.year,
         total_stories=len(stories), has_predictions=bool(predictions),
+        topics=topics, topic_name=topic_name, topic_slug=topic_slug, trending=trending,
     )
 
     def render(tpl: str, out_path: str, **ctx) -> None:
@@ -435,6 +501,49 @@ def main() -> None:
         write(f"/category/{c['slug']}/feed.xml", rss(
             f"{SITE['name']} — {c['name']}", f"/category/{c['slug']}/feed.xml", f"/category/{c['slug']}/",
             c["description"], feed_items))
+
+    # ---- topic pages (entity tags with enough stories)
+    for tg, items in topics.items():
+        name = topic_name(tg)
+        pages_n = max(1, math.ceil(len(items) / PER_PAGE))
+        cat_mix = sorted(((CAT[k], sum(1 for x in items if x["category"] == k)) for k in CAT), key=lambda t: -t[1])
+        for n in range(1, pages_n + 1):
+            chunk = items[(n - 1) * PER_PAGE: n * PER_PAGE]
+            path = f"/topic/{tg}/" if n == 1 else f"/topic/{tg}/page/{n}/"
+            faq = []
+            if n == 1:
+                faq = [{
+                    "q": f"What is the latest news about {name}?",
+                    "a": " ".join(f"{fmt_date(x['dt'])}: {x['title']}." for x in items[:3]),
+                }, {
+                    "q": f"How many {name} stories has {SITE['name']} covered?",
+                    "a": f"{len(items)} stories since {fmt_date(items[-1]['dt'])}, across "
+                         + ", ".join(f"{c['name'].lower()} ({k})" for c, k in cat_mix if k)[:300] + ".",
+                }]
+            nodes = [
+                org_ld(),
+                {"@type": "CollectionPage", "@id": abs_url(u(path)), "name": f"{name} news",
+                 "about": {"@type": "Thing", "name": name},
+                 "mainEntity": {"@type": "ItemList", "itemListElement": [
+                     {"@type": "ListItem", "position": i + 1, "url": abs_url(u(x["url"])), "name": x["title"]}
+                     for i, x in enumerate(chunk[:20])]}},
+                breadcrumbs_ld([("Home", "/"), ("Topics", "/topics/"), (name, f"/topic/{tg}/")]),
+            ]
+            if faq:
+                nodes.append({"@type": "FAQPage", "mainEntity": [
+                    {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
+                    for f in faq]})
+            render(
+                "topic.html", path, tg=tg, name=name, items=chunk, page=n, pages=pages_n, faq=faq,
+                cat_mix=[cm for cm in cat_mix if cm[1]], count=len(items),
+                title=f"{name} news" + (f" (page {n})" if n > 1 else ""),
+                description=f"The latest {name} news in AI, summarized: {len(items)} stories with links to the original reporting, updated three times a day.",
+                og_image=abs_url(u(SITE["og_default"])), jsonld=ld(*nodes),
+            )
+    topic_list = sorted(topics, key=lambda k: (-len(topics[k]), k))
+    render("topics.html", "/topics/", topic_list=topic_list,
+           title="AI news by topic", description="AI news by company, model, product and person.",
+           og_image=abs_url(u(SITE["og_default"])), jsonld=ld(org_ld()))
 
     # ---- archive: days and months
     months_sorted = sorted(by_month, reverse=True)
@@ -571,6 +680,9 @@ def main() -> None:
         urls.append((f"/archive/{m[:4]}/{m[5:]}/", by_month[m][0]["updated_dt"], "weekly"))
     for d, items in by_day.items():
         urls.append((f"/archive/{d[:4]}/{d[5:7]}/{d[8:]}/", max(x["updated_dt"] for x in items), "monthly"))
+    urls.append(("/topics/", BUILD_TIME, "daily"))
+    for tg, items in topics.items():
+        urls.append((f"/topic/{tg}/", items[0]["updated_dt"], "daily"))
     for p in predictions:
         urls.append((p["url"], p["updated_dt"], "monthly"))
     for pg in pages:

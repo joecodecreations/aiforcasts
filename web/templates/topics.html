@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="wrap cat-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <span>Topics</span></nav>
+  <h1 class="page-title">AI news by topic</h1>
+  <p class="page-dek">Companies, labs, models, products and people that show up again and again in AI news.</p>
+</section>
+<div class="wrap">
+  <ul class="topic-cloud">
+    {% for tg in topic_list %}<li><a href="{{ u('/topic/' ~ tg ~ '/') }}">{{ topic_name(tg) }} <span class="muted">{{ topics[tg]|length }}</span></a></li>{% else %}<li class="muted">Topics appear here as stories come in.</li>{% endfor %}
+  </ul>
+</div>
+{% endblock %}

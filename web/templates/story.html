@@ -48,7 +48,7 @@
           {% if s.hn_url %}<li><a href="{{ s.hn_url }}" rel="noopener" target="_blank"><b>Hacker News discussion</b><span>{{ s.signals.hn_points }} points · {{ s.signals.hn_comments }} comments</span></a></li>{% endif %}
         </ol>
       </section>
-      {% if s.tags %}<p class="tags">{% for t in s.tags %}<span class="tag">{{ t }}</span>{% endfor %}</p>{% endif %}
+      {% if s.tags %}<p class="tags">{% for t in s.tags %}{% if topic_slug(t) in topics %}<a class="tag" href="{{ u('/topic/' ~ topic_slug(t) ~ '/') }}">{{ topic_name(t) }}</a>{% else %}<span class="tag">{{ topic_name(t) }}</span>{% endif %}{% endfor %}</p>{% endif %}
       <p class="small muted note">{% if s.ai %}Summary written with AI from the linked reporting and checked by automated rules.{% else %}Summary taken from the source's own description.{% endif %} Last updated <time datetime="{{ iso(s.updated_dt) }}">{{ fmt_date(s.updated_dt) }}</time>.</p>
     </div>
     <aside class="story-aside">

@@ -10,6 +10,9 @@
     <p class="briefing-intro">{{ day_digest.intro }}</p>
   </div>
   {% endif %}
+  {% if trending %}
+  <nav class="trending" aria-label="Trending topics"><span class="trending-label">Trending</span>{% for tg in trending %}<a href="{{ u('/topic/' ~ tg ~ '/') }}">{{ topic_name(tg) }}</a>{% endfor %}<a class="trending-all" href="{{ u('/topics/') }}">All topics →</a></nav>
+  {% endif %}
 </section>
 
 {% if top %}

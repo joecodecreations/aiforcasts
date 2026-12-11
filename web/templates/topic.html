@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block main %}
+<section class="wrap cat-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/topics/') }}">Topics</a> <span>/</span> <span>{{ name }}</span></nav>
+  <h1 class="page-title">{{ name }} news</h1>
+  <p class="page-dek">Every AI story about {{ name }} on {{ site.name }}: {{ count }} stories, newest first.</p>
+  <p class="mix">{% for c, n in cat_mix %}<a class="cat" href="{{ u('/category/' ~ c.slug ~ '/') }}" style="--c:{{ c.color }}">{{ c.short }} {{ n }}</a>{% endfor %}</p>
+</section>
+<div class="wrap">
+  {% if page == 1 %}
+  <div class="grid-3 cat-top">{% for s in items[:3] %}{{ m.card(s) }}{% endfor %}</div>
+  <div class="stream">{% for s in items[3:] %}{{ m.row(s) }}{% endfor %}</div>
+  {% else %}
+  <div class="stream">{% for s in items %}{{ m.row(s) }}{% endfor %}</div>
+  {% endif %}
+  {{ m.pager('/topic/' ~ tg ~ '/', page, pages) }}
+  {% if faq %}
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h" class="section-h">Questions</h2>
+    {% for f in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

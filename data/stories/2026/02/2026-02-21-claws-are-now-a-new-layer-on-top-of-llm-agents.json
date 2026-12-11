@@ -1,15 +1,23 @@
 {
   "id": "s-37ccc8945a4c",
   "slug": "claws-are-now-a-new-layer-on-top-of-llm-agents",
-  "title": "Claws are now a new layer on top of LLM agents",
+  "title": "Claws emerge as a new layer on top of LLM agents",
   "date": "2026-02-21T00:56:29Z",
   "category": "products",
   "tags": [
-    "vibe-coding"
+    "openclaw",
+    "mac mini",
+    "apple",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X describes claws as a new layer built on top of LLM agents, noting strong sales of the Mac mini at an Apple store as users experiment with them. The author expressed hesitation about running OpenClaw, citing concerns over granting private data and keys to a 400,000-line codebase described as vibe coded.",
+  "key_points": [
+    "A post on X calls claws a new layer above LLM agents",
+    "An Apple store employee reportedly said Mac mini units are selling rapidly",
+    "The author raised security concerns about giving private data and keys to OpenClaw",
+    "OpenClaw is described as a 400,000-line vibe-coded codebase"
+  ],
+  "why_it_matters": "Growing interest in agent layers like OpenClaw highlights tension between rapid adoption on local hardware and security risks around private keys.",
   "sources": [
     {
       "url": "https://twitter.com/karpathy/status/2024987174077432126",
@@ -28,6 +36,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:45Z"
 }

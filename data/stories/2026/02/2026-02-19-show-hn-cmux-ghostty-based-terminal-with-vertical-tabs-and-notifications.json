@@ -1,13 +1,23 @@
 {
   "id": "s-d91a0bf6136d",
   "slug": "show-hn-cmux-ghostty-based-terminal-with-vertical-tabs-and-notifications",
-  "title": "Show HN: cmux - Ghostty-based terminal with vertical tabs and notifications",
+  "title": "Open-source macOS terminal cmux targets AI coding agent workflows",
   "date": "2026-02-19T21:30:04Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cmux",
+    "ghostty",
+    "macos",
+    "manaflow-ai",
+    "github"
+  ],
+  "summary": "A new open-source terminal application for macOS called cmux has been published on GitHub under the manaflow-ai repository. Built on top of Ghostty, the tool adds vertical tabs and built-in notifications tailored specifically for running AI coding agents. Its developers designed the terminal to help users stay organized, multitask across sessions, and customize their workflows programmatically.",
+  "key_points": [
+    "cmux is an open-source macOS terminal built on Ghostty and hosted on GitHub",
+    "The app provides vertical tabs and notifications geared toward AI coding agents",
+    "manaflow-ai built the project with a focus on organization, multitasking, and programmability"
+  ],
+  "why_it_matters": "Dedicated terminal interfaces with notifications and tab management make it easier for developers to monitor and coordinate multiple AI coding agents at once.",
   "sources": [
     {
       "url": "https://github.com/manaflow-ai/cmux",
@@ -30,6 +40,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

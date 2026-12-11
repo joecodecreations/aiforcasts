@@ -6,12 +6,14 @@
   "category": "policy",
   "tags": [
     "anthropic",
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has prohibited using its subscription authentication with third-party services, according to the company. The policy update appears in Anthropic's compliance, security, and legal documentation for Claude Code.",
+  "key_points": [
+    "Anthropic bars third-party use of subscription authentication",
+    "The change is tied to Claude Code legal and security documentation"
+  ],
+  "why_it_matters": "Developers and tools relying on Anthropic subscription credentials for third-party access must adjust how they authenticate with Claude Code.",
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/legal-and-compliance",
@@ -34,6 +36,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

@@ -1,0 +1,38 @@
+{
+  "id": "s-306eea9d557c",
+  "slug": "hermes-md-in-commit-messages-causes-requests-to-route-to-extra-usage",
+  "title": "HERMES.md in commit messages causes requests to route to extra usage billing",
+  "date": "2026-04-29T18:54:31Z",
+  "category": "open-source",
+  "tags": [
+    "claude",
+    "claude-code"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/53262",
+      "title": "HERMES.md in commit messages causes requests to route to extra usage billing",
+      "publisher": "GitHub",
+      "date": "2026-04-29T18:54:31Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/635f0f70973b9478febdc589c819bcacf7534de948fcced6e8d60a06b774e1a1/anthropics/claude-code/issues/53262",
+    "alt": "Summary When a git repository's recent commit history contains the case-sensitive string HERMES.md, Claude Code routes API requests to \"extra usage\" billing instead of the included Max plan quota. ...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "47952722",
+    "hn_points": 1251,
+    "hn_comments": 531,
+    "feed_ids": [],
+    "description": "Summary When a git repository's recent commit history contains the case-sensitive string HERMES.md, Claude Code routes API requests to \"extra usage\" billing instead of the included Max plan quota. ..."
+  },
+  "importance": 53,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:20:34Z"
+}

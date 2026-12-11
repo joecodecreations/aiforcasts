@@ -1,19 +1,24 @@
 {
   "id": "s-f2fd4e4ac442",
   "slug": "anthropic-announces-proof-of-distillation-at-scale-by-minimax-deepseek",
-  "title": "Anthropic announces proof of distillation at scale by MiniMax, DeepSeek,Moonshot",
+  "title": "Anthropic accuses DeepSeek, Moonshot AI, and MiniMax of distillation at scale",
   "date": "2026-02-23T18:33:38Z",
-  "category": "math",
+  "category": "security",
   "tags": [
     "anthropic",
-    "minimax",
+    "claude",
     "deepseek",
-    "moonshot-ai",
-    "claude"
+    "moonshot ai",
+    "minimax"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced on X that it identified large-scale distillation attacks on its models by DeepSeek, Moonshot AI, and MiniMax. According to Anthropic, the three labs set up more than 24,000 fraudulent accounts and ran over 16 million exchanges with Claude to extract its capabilities for training and improving their own models.",
+  "key_points": [
+    "Anthropic named DeepSeek, Moonshot AI, and MiniMax in industrial-scale distillation attacks",
+    "The labs allegedly created over 24,000 fraudulent accounts",
+    "Those accounts generated more than 16 million exchanges with Claude",
+    "Anthropic says the activity was used to train and improve rival models"
+  ],
+  "why_it_matters": "Model providers face growing security and commercial risks from competitors using automated queries to copy model capabilities.",
   "sources": [
     {
       "url": "https://twitter.com/anthropicai/status/2025997928242811253",
@@ -36,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:45Z"
 }

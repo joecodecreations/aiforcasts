@@ -1,13 +1,18 @@
 {
   "id": "s-571984ef0693",
   "slug": "don-t-trust-the-salt-ai-summarization-multilingual-safety-and-llm",
-  "title": "Don't Trust the Salt: AI Summarization, Multilingual Safety, and LLM Guardrails",
+  "title": "Substack post examines AI summarization, multilingual safety, and LLM guardrails",
   "date": "2026-02-16T17:57:46Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "substack"
+  ],
+  "summary": "A Substack post examines AI summarization, multilingual safety, and large language model guardrails. The publication focuses on how fine-grained details affect these systems, according to Substack.",
+  "key_points": [
+    "A Substack article addresses AI summarization alongside multilingual safety and LLM guardrails",
+    "The piece emphasizes that small details matter in evaluating these language model safeguards"
+  ],
+  "why_it_matters": "Understanding how guardrails and summarization behave across languages helps developers and safety teams build more reliable AI systems.",
   "sources": [
     {
       "url": "https://royapakzad.substack.com/p/multilingual-llm-evaluation-to-guardrails",
@@ -30,6 +35,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:21:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:21:12Z"
 }

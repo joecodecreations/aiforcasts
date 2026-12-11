@@ -3,11 +3,17 @@
   "slug": "measuring-ai-agent-autonomy-in-practice",
   "title": "Measuring AI agent autonomy in practice",
   "date": "2026-02-19T14:14:14Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "anthropic"
+  ],
+  "summary": "Anthropic published an analysis of millions of interactions between humans and AI agents to measure how autonomously agents operate in practice. The study found that individual agent turns are growing longer over time. Software engineering tasks also accounted for nearly half of all tool calls observed in the data.",
+  "key_points": [
+    "Anthropic analyzed millions of real-world interactions between humans and AI agents",
+    "The findings show that AI agent turns are becoming longer",
+    "Software engineering represents nearly half of all observed agent tool calls"
+  ],
+  "why_it_matters": "Longer autonomous turns and heavy coding usage show where AI agents are gaining traction and where oversight matters most.",
   "sources": [
     {
       "url": "https://www.anthropic.com/research/measuring-agent-autonomy",
@@ -30,6 +36,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

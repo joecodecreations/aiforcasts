@@ -5,11 +5,19 @@
   "date": "2026-02-16T09:32:21Z",
   "category": "models",
   "tags": [
-    "qwen3.5"
+    "qwen",
+    "qwen3.5",
+    "qwen3.5-397b-a17b",
+    "gateddeltanetworks"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen has released Qwen3.5 alongside an open-weight version of its first model in the series, Qwen3.5-397B-A17B, according to qwen.ai. The native vision-language model combines GatedDeltaNetworks linear attention with a sparse mixture-of-experts design to improve inference efficiency and broaden global language support.",
+  "key_points": [
+    "Qwen3.5-397B-A17B launches as an open-weight native vision-language model",
+    "Its hybrid architecture pairs GatedDeltaNetworks linear attention with sparse mixture-of-experts layers",
+    "The model targets reasoning, coding, agent workflows and multimodal understanding benchmarks",
+    "Expanded language and dialect coverage aims to serve a wider global user base"
+  ],
+  "why_it_matters": "Open-weight multimodal models with efficient hybrid architectures give developers and enterprises lower-cost options for building agentic software.",
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3.5",
@@ -28,6 +36,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:21:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:21:12Z"
 }

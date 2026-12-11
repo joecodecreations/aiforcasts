@@ -1,13 +1,20 @@
 {
   "id": "s-c019f6909d77",
   "slug": "what-years-of-production-grade-concurrency-teaches-us-about-building-ai",
-  "title": "What years of production-grade concurrency teaches us about building AI agents",
+  "title": "Lessons from 40 years of production concurrency for building AI agents",
   "date": "2026-02-18T22:37:35Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "summary": "In a post by George Guimarães, the author argues that current Python, JavaScript, and TypeScript AI frameworks are recreating solutions that the telecom industry already developed in 1986. The piece draws on 40 years of production-grade concurrency experience to highlight lessons for developers building AI agents.",
+  "key_points": [
+    "George Guimarães argues that Python and JavaScript/TypeScript AI frameworks are reinventing 1986 telecom solutions",
+    "The post applies 40 years of production-grade concurrency lessons to AI agent design"
+  ],
+  "why_it_matters": "Applying established concurrency patterns could help engineering teams build more reliable AI agent frameworks instead of repeating past mistakes.",
   "sources": [
     {
       "url": "https://georgeguimaraes.com/your-agent-orchestrator-is-just-a-bad-clone-of-elixir/",
@@ -30,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

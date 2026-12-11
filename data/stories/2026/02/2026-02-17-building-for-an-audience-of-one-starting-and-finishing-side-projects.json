@@ -1,13 +1,21 @@
 {
   "id": "s-c3098f4937fa",
   "slug": "building-for-an-audience-of-one-starting-and-finishing-side-projects",
-  "title": "Building for an audience of one: starting and finishing side projects with AI",
+  "title": "Developer uses AI tools to build a custom Plasma task switcher in Zig",
   "date": "2026-02-17T00:00:03Z",
-  "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "codemade.net",
+    "plasma",
+    "zig"
+  ],
+  "summary": "A post on codemade.net describes using AI tools to build and ship a custom Plasma task switcher in Zig to replace one that felt a second too slow. The author notes completing the personal project despite not knowing the Zig programming language.",
+  "key_points": [
+    "The author built a custom Plasma task switcher in Zig using AI tools",
+    "The project aimed to replace an existing switcher that was a second too slow",
+    "The developer shipped the tool without prior knowledge of Zig"
+  ],
+  "why_it_matters": "AI coding tools lower the barrier for individuals to build small, custom software utilities in unfamiliar programming languages.",
   "sources": [
     {
       "url": "https://codemade.net/blog/building-for-one/",
@@ -30,6 +38,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:53Z"
 }

@@ -3,11 +3,17 @@
   "slug": "pope-tells-priests-to-use-their-brains-not-ai-to-write-homilies",
   "title": "Pope tells priests to use their brains, not AI, to write homilies",
   "date": "2026-02-23T07:33:57Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "pope leo",
+    "ewtn news"
+  ],
+  "summary": "Pope Leo told priests to rely on their own minds rather than AI when writing homilies, according to EWTN News. He made the remarks during a private Q-and-A session with clergy.",
+  "key_points": [
+    "Pope Leo advised priests against using AI to draft homilies",
+    "The remarks came during a private Q-and-A with priests, EWTN News reported"
+  ],
+  "why_it_matters": "Religious leaders are setting explicit boundaries on where AI writing tools are acceptable in pastoral work.",
   "sources": [
     {
       "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-tells-priests-to-use-their-brains-not-ai-to-write-homilies",
@@ -30,6 +36,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:11Z"
 }

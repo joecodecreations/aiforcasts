@@ -1,13 +1,21 @@
 {
   "id": "s-e74d8f43ea8d",
   "slug": "the-future-of-ai-software-development",
-  "title": "The Future of AI Software Development",
+  "title": "Thoughtworks AI retreat examines software development practices",
   "date": "2026-02-18T16:08:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "thoughtworks",
+    "martinfowler.com"
+  ],
+  "summary": "A report on martinfowler.com covers discussions from a Thoughtworks retreat focused on AI-enabled software development. Participants examined whether the industry needs a formal manifesto for building software with AI tools and debated whether specification-driven workflows resemble a return to waterfall methods. The write-up also notes that large language models produce better results when operating inside healthy codebases.",
+  "key_points": [
+    "Thoughtworks held a retreat focused on AI-enabled software development",
+    "Attendees debated creating a manifesto for building software with AI",
+    "Discussions weighed whether spec-driven development brings back waterfall practices",
+    "The report observes that LLMs work more effectively in healthy codebases"
+  ],
+  "why_it_matters": "Engineering teams adopting AI coding tools may need to maintain clean codebases and rethink workflow standards to get reliable results.",
   "sources": [
     {
       "url": "https://martinfowler.com/fragments/2026-02-18.html",
@@ -30,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:46Z"
 }

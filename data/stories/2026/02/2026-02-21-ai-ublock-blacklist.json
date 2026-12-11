@@ -1,13 +1,22 @@
 {
   "id": "s-45693059d4ce",
   "slug": "ai-ublock-blacklist",
-  "title": "AI uBlock Blacklist",
+  "title": "Open-source AI uBlock Blacklist filters low-quality AI sites",
   "date": "2026-02-21T08:10:49Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ai ublock blacklist",
+    "ublock origin",
+    "ublacklist",
+    "alvi-se",
+    "github"
+  ],
+  "summary": "Developer alvi-se has published AI uBlock Blacklist on GitHub, a blocklist designed to filter out AI slop websites. The project is built to work with uBlock Origin and uBlacklist, according to the repository description.",
+  "key_points": [
+    "The alvi-se/ai-ublock-blacklist repository is hosted on GitHub",
+    "It blocks AI slop websites using uBlock Origin and uBlacklist"
+  ],
+  "why_it_matters": "Community-maintained blocklists give web users a practical way to filter out low-quality AI-generated websites from their browsing and search results.",
   "sources": [
     {
       "url": "https://github.com/alvi-se/ai-ublock-blacklist",
@@ -30,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:48Z"
 }

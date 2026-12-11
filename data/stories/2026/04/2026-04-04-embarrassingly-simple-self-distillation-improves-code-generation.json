@@ -1,0 +1,31 @@
+{
+  "id": "s-1313c7ba2e34",
+  "slug": "embarrassingly-simple-self-distillation-improves-code-generation",
+  "title": "Embarrassingly simple self-distillation improves code generation",
+  "date": "2026-04-04T10:26:21Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2604.01193",
+      "title": "Embarrassingly simple self-distillation improves code generation",
+      "publisher": "arXiv",
+      "date": "2026-04-04T10:26:21Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "47637757",
+    "hn_points": 658,
+    "hn_comments": 201,
+    "feed_ids": [],
+    "description": "Can a large language model (LLM) improve at code generation using only its own raw outputs, without a verifier, a teacher model, or reinforcement learning? We answer in the affirmative with simple self-distillation (SSD): sample solutions from the model with certain temperature and truncation configurations, then fine-tune on those samples with standard supervised fine-tuning. SSD improves…"
+  },
+  "importance": 48,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:19:40Z"
+}

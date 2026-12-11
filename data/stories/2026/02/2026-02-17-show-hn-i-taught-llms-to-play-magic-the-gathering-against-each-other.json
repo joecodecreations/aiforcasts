@@ -1,13 +1,17 @@
 {
   "id": "s-f3e8d586a641",
   "slug": "show-hn-i-taught-llms-to-play-magic-the-gathering-against-each-other",
-  "title": "Show HN: I taught LLMs to play Magic: The Gathering against each other",
+  "title": "Developer pits LLMs against each other in Magic: The Gathering",
   "date": "2026-02-17T16:22:49Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "mage-bench.com"
+  ],
+  "summary": "A project shared on mage-bench.com demonstrates large language models competing against one another in the card game Magic: The Gathering, according to the creator's post.",
+  "key_points": [
+    "A mage-bench.com project has large language models play Magic: The Gathering against each other"
+  ],
+  "why_it_matters": "Head-to-head card game setups offer an informal way to observe how language models handle complex rules and multi-step strategy.",
   "sources": [
     {
       "url": "https://mage-bench.com/",
@@ -26,6 +30,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:53Z"
 }

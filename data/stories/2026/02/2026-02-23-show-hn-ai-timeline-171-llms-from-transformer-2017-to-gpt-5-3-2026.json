@@ -1,19 +1,24 @@
 {
   "id": "s-44e91b34e1c3",
   "slug": "show-hn-ai-timeline-171-llms-from-transformer-2017-to-gpt-5-3-2026",
-  "title": "Show HN: AI Timeline – 171 LLMs from Transformer (2017) to GPT-5.3 (2026)",
+  "title": "AI Timeline tracks 171 LLMs from Transformer (2017) to GPT-5.3 (2026)",
   "date": "2026-02-23T09:07:44Z",
-  "category": "research",
+  "category": "models",
   "tags": [
-    "gpt-5.3",
+    "llm timeline",
+    "transformer",
+    "gpt",
     "chatgpt",
     "claude",
-    "gemini",
-    "deepseek"
+    "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "LLM Timeline published a project on Show HN that catalogs 171 major LLMs spanning 2017 to 2026. The timeline traces model releases starting with Transformer in 2017 and continuing through GPT, ChatGPT, Claude, Gemini, DeepSeek, and GPT-5.3. According to LLM Timeline, the resource is designed to track major language model milestones across that span.",
+  "key_points": [
+    "The timeline catalogs 171 major LLMs released from 2017 through 2026",
+    "Entries begin with Transformer and run through GPT, ChatGPT, Claude, Gemini, DeepSeek, and GPT-5.3",
+    "The project was published by LLM Timeline and shared as a Show HN post"
+  ],
+  "why_it_matters": "A single chronological reference helps developers, researchers, and observers compare the pace and lineage of major language model releases.",
   "sources": [
     {
       "url": "https://llm-timeline.com/",
@@ -36,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:11Z"
 }

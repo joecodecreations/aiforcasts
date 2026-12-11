@@ -1,16 +1,23 @@
 {
   "id": "s-5a673b7e0d9d",
   "slug": "how-openai-the-us-government-and-persona-built-an-identity-surveillance",
-  "title": "How OpenAI, the US government and Persona built an identity surveillance machine",
+  "title": "Report links OpenAI, US government, and Persona to identity surveillance system",
   "date": "2026-02-18T09:40:08Z",
   "category": "security",
   "tags": [
     "openai",
-    "chatgpt"
+    "persona",
+    "chatgpt",
+    "fincen",
+    "us government"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from vmfunc.re examines an identity surveillance system involving OpenAI, the US government, and verification vendor Persona. The investigation cites a 53MB source code leak originating from a government endpoint. According to the publication, the codebase references 269 verification checks, biometric facial databases, and suspicious activity report filings sent to FinCEN by the firm that verifies ChatGPT accounts.",
+  "key_points": [
+    "Investigators at vmfunc.re analyzed 53MB of exposed source code tied to a government endpoint",
+    "The leaked code describes 269 verification checks alongside biometric facial databases",
+    "Persona handles ChatGPT account verification and appears linked to SAR filings submitted to FinCEN"
+  ],
+  "why_it_matters": "Users verifying consumer AI accounts may be interacting with identity vendors whose infrastructure also supports government biometric checks and financial reporting.",
   "sources": [
     {
       "url": "https://vmfunc.re/blog/persona/",
@@ -33,6 +40,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:46Z"
 }

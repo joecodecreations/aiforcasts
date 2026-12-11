@@ -1,13 +1,18 @@
 {
   "id": "s-7f6228e6a59f",
   "slug": "ai-is-not-a-coworker-it-s-an-exoskeleton",
-  "title": "AI is not a coworker, it's an exoskeleton",
+  "title": "Kasava argues companies should treat AI as an exoskeleton rather than a coworker",
   "date": "2026-02-19T19:55:11Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kasava"
+  ],
+  "summary": "An article published by Kasava argues that organizations get better results when they view AI as a tool that extends human ability rather than as an independent coworker. According to Kasava, businesses that deploy AI expecting it to operate as a fully autonomous agent often end up disappointed. The piece frames AI instead as an exoskeleton designed to amplify what people can already do.",
+  "key_points": [
+    "Kasava says companies treating AI as an autonomous agent are encountering disappointment",
+    "The article recommends viewing AI as an exoskeleton that amplifies human capability"
+  ],
+  "why_it_matters": "How organizations frame AI adoption shapes whether they design workflows around human augmentation or risk disappointment with autonomous tools.",
   "sources": [
     {
       "url": "https://www.kasava.dev/blog/ai-as-exoskeleton",
@@ -30,6 +35,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

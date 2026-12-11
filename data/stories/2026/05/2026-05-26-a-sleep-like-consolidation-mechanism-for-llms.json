@@ -1,0 +1,31 @@
+{
+  "id": "s-d5c3a27d3e17",
+  "slug": "a-sleep-like-consolidation-mechanism-for-llms",
+  "title": "A sleep-like consolidation mechanism for LLMs",
+  "date": "2026-05-26T15:36:24Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2605.26099",
+      "title": "A sleep-like consolidation mechanism for LLMs",
+      "publisher": "arXiv",
+      "date": "2026-05-26T15:36:24Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "48281226",
+    "hn_points": 212,
+    "hn_comments": 140,
+    "feed_ids": [],
+    "description": "Transformer-based large language models are increasingly used for long-horizon tasks; however, their attention mechanism scales poorly with context length. To handle this, we study a sleep-like consolidation mechanism in which a model periodically converts recent context into persistent fast weights before clearing its key-value cache. During the sleep, the model performs N offline recurrent…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:21:18Z"
+}

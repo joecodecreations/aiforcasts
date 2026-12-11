@@ -1,13 +1,20 @@
 {
   "id": "s-278307c0d275",
   "slug": "minions-stripe-s-coding-agents-part-2",
-  "title": "Minions – Stripe's Coding Agents Part 2",
+  "title": "Stripe details its in-house coding agents called Minions",
   "date": "2026-02-20T11:20:02Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stripe",
+    "minions"
+  ],
+  "summary": "Stripe published a second engineering post on stripe.dev detailing Minions, the company's internally built coding agents. According to the post, the agents author code completely on their own while human engineers remain responsible for reviewing the output. Stripe reports that Minions account for over a thousand merged pull requests every week, and the write-up explains how the system operates and how the company constructed it.",
+  "key_points": [
+    "Minions are custom coding agents built internally by Stripe",
+    "The system produces over a thousand merged pull requests weekly",
+    "Human developers review the code after the agents write it end to end"
+  ],
+  "why_it_matters": "Large engineering organizations can use internal coding agents to handle full code generation at scale while keeping human review in the merge workflow.",
   "sources": [
     {
       "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
@@ -30,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

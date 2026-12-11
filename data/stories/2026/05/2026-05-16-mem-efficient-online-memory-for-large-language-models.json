@@ -1,0 +1,31 @@
+{
+  "id": "s-904a18693f0c",
+  "slug": "mem-efficient-online-memory-for-large-language-models",
+  "title": "δ-mem: Efficient Online Memory for Large Language Models",
+  "date": "2026-05-16T09:30:06Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2605.12357",
+      "title": "δ-mem: Efficient Online Memory for Large Language Models",
+      "publisher": "arXiv",
+      "date": "2026-05-16T09:30:06Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "48158506",
+    "hn_points": 240,
+    "hn_comments": 60,
+    "feed_ids": [],
+    "description": "Large language models increasingly need to accumulate and reuse historical information in long-term assistants and agent systems. Simply expanding the context window is costly and often fails to ensure effective context utilization. We propose $δ$-mem, a lightweight memory mechanism that augments a frozen full-attention backbone with a compact online state of associative memory. $δ$-mem…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:21:06Z"
+}

@@ -1,13 +1,20 @@
 {
   "id": "s-90f9ee4d0812",
   "slug": "show-hn-steerling-8b-a-language-model-that-can-explain-any-token-it",
-  "title": "Show HN: Steerling-8B, a language model that can explain any token it generates",
+  "title": "Guide Labs releases Steerling-8B, an interpretable language model",
   "date": "2026-02-24T00:38:02Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "guide labs",
+    "steerling-8b"
+  ],
+  "summary": "Guide Labs has released Steerling-8B, a causal diffusion language model with 8 billion parameters designed for built-in interpretability. Rather than operating as an opaque system, the model routes every prediction through distinct concepts that users can measure, audit, and adjust. According to the release notice, this architecture allows Steerling-8B to explain any individual token it produces.",
+  "key_points": [
+    "Steerling-8B uses a causal diffusion architecture with 8 billion parameters",
+    "Predictions pass through concepts that developers can measure, audit, and control",
+    "The design enables the model to explain any token it outputs"
+  ],
+  "why_it_matters": "Building interpretability directly into a language model gives developers and researchers a way to audit and steer outputs rather than treating predictions as a black box.",
   "sources": [
     {
       "url": "https://www.guidelabs.ai/post/steerling-8b-base-model-release/",
@@ -26,6 +33,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:45Z"
 }

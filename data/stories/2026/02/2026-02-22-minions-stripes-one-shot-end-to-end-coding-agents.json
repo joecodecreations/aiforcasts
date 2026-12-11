@@ -1,13 +1,20 @@
 {
   "id": "s-246753b15065",
   "slug": "minions-stripes-one-shot-end-to-end-coding-agents",
-  "title": "Minions: Stripe’s one-shot, end-to-end coding agents",
+  "title": "Minions: Stripe's one-shot, end-to-end coding agents",
   "date": "2026-02-22T12:34:00Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stripe",
+    "minions"
+  ],
+  "summary": "Stripe has detailed Minions, its internally built coding agents designed to handle software tasks in a single pass from start to finish. According to stripe.dev, the agents generate code that accounts for over a thousand merged pull requests every week. Human engineers still review the resulting changes before they are merged, while the agents write the complete implementation.",
+  "key_points": [
+    "Stripe built Minions internally as one-shot, end-to-end coding agents",
+    "The agents produce over a thousand merged pull requests weekly",
+    "Minions write code from beginning to end while human reviewers inspect the output"
+  ],
+  "why_it_matters": "Stripe's deployment shows that large engineering teams can use autonomous coding agents to ship high volumes of code while keeping human review in place.",
   "sources": [
     {
       "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
@@ -30,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:11Z"
 }

@@ -1,13 +1,22 @@
 {
   "id": "s-8dd8f3972d1b",
   "slug": "zclaw-personal-ai-assistant-in-under-888-kb-running-on-an-esp32",
-  "title": "zclaw: personal AI assistant in under 888 KB, running on an ESP32",
+  "title": "zclaw runs a personal AI assistant on an ESP32 in under 888 KB",
   "date": "2026-02-21T12:37:52Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "zclaw",
+    "esp32",
+    "tnm",
+    "github"
+  ],
+  "summary": "A GitHub project named zclaw from developer tnm provides a personal AI assistant that runs on an ESP32 microcontroller in under 888 KB. The total footprint is 888 KiB, including roughly 35 KB of application code. According to the repository, zclaw supports GPIO, cron scheduling, custom tools, and memory.",
+  "key_points": [
+    "Developer tnm released zclaw on GitHub for the ESP32 microcontroller",
+    "The entire assistant fits in 888 KiB, with about 35 KB of application code",
+    "Supported capabilities include GPIO, cron, custom tools, and memory"
+  ],
+  "why_it_matters": "Fitting an assistant with tools and memory onto an ESP32 shows that lightweight AI agents can operate on low-power embedded hardware.",
   "sources": [
     {
       "url": "https://github.com/tnm/zclaw",
@@ -30,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:48Z"
 }

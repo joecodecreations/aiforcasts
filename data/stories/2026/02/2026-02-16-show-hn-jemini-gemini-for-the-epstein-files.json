@@ -1,15 +1,22 @@
 {
   "id": "s-b9a0c2ea723f",
   "slug": "show-hn-jemini-gemini-for-the-epstein-files",
-  "title": "Show HN: Jemini – Gemini for the Epstein Files",
+  "title": "Jemini brings Gemini search to the Epstein Files",
   "date": "2026-02-16T05:53:03Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "gemini"
+    "jemini",
+    "gemini",
+    "jmail",
+    "jeffrey epstein",
+    "house oversight committee"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project called Jemini, featured on Jmail, applies Gemini to the Epstein Files through an interface that mimics logging into Jeffrey Epstein's jeevacation@gmail.com inbox. The tool draws on records released in November 2025 by the House Oversight Committee, letting users browse and query the public archive with an AI assistant.",
+  "key_points": [
+    "Jemini pairs Gemini with an email-style interface for Jeffrey Epstein's jeevacation@gmail.com account",
+    "Its records come from documents the House Oversight Committee published in November 2025"
+  ],
+  "why_it_matters": "AI interfaces built around public government document releases make large archives faster for researchers and readers to navigate.",
   "sources": [
     {
       "url": "https://jmail.world/jemini",
@@ -32,6 +39,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:21:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:21:12Z"
 }

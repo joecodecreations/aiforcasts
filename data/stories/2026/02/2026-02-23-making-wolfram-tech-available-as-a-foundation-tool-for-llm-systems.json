@@ -1,13 +1,21 @@
 {
   "id": "s-5531652c6342",
   "slug": "making-wolfram-tech-available-as-a-foundation-tool-for-llm-systems",
-  "title": "Making Wolfram tech available as a foundation tool for LLM systems",
+  "title": "Wolfram makes its tech available as a foundation tool for LLM systems",
   "date": "2026-02-23T22:11:34Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wolfram",
+    "foundation tool",
+    "cag"
+  ],
+  "summary": "Wolfram is making its technology available as a Foundation Tool designed to work alongside LLM systems, according to writings.stephenwolfram.com. The offering pairs foundation models with computational capabilities and exact knowledge to extend what language systems can handle on their own. Computation-augmented generation, or CAG, serves as the basis for several different ways to access the tool.",
+  "key_points": [
+    "Wolfram's Foundation Tool adds computation and precise knowledge to LLM systems",
+    "The system relies on computation-augmented generation, known as CAG",
+    "CAG supports multiple access methods for connecting Wolfram capabilities to language models"
+  ],
+  "why_it_matters": "Connecting language models to dedicated computation and knowledge tools helps developers build AI systems that can produce more accurate technical results.",
   "sources": [
     {
       "url": "https://writings.stephenwolfram.com/2026/02/making-wolfram-tech-available-as-a-foundation-tool-for-llm-systems/",
@@ -30,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:45Z"
 }

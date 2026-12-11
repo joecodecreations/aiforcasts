@@ -1,15 +1,21 @@
 {
   "id": "s-e5f505392342",
   "slug": "doge-bro-s-grant-review-process-was-literally-just-asking-chatgpt-is",
-  "title": "DOGE Bro's Grant Review Process Was Literally Just Asking ChatGPT 'Is This DEI?'",
+  "title": "DOGE grant review relied on asking ChatGPT about DEI",
   "date": "2026-02-19T18:01:50Z",
-  "category": "products",
+  "category": "policy",
   "tags": [
-    "chatgpt"
+    "doge",
+    "chatgpt",
+    "techdirt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Techdirt, federal grants that had already cleared a full application and review process were canceled by DOGE personnel using ChatGPT. The review reportedly depended on asking the chatbot whether a grant qualified as DEI and whether it could explain that in under 120 characters.",
+  "key_points": [
+    "Techdirt reports that DOGE staff terminated previously approved federal grants after consulting ChatGPT",
+    "The review asked ChatGPT whether grants were DEI and sought explanations under 120 characters",
+    "Canceled grants had already passed a complete federal application and review process"
+  ],
+  "why_it_matters": "Using a general-purpose chatbot to cancel approved federal grants raises questions about oversight and reliability in government AI use.",
   "sources": [
     {
       "url": "https://www.techdirt.com/2026/02/19/doge-bros-grant-review-process-was-literally-just-asking-chatgpt-is-this-dei/",
@@ -28,6 +34,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "s-24c1748ed104",
+  "slug": "anthropic-downgraded-cache-ttl-on-march-6th",
+  "title": "Anthropic downgraded cache TTL on March 6th",
+  "date": "2026-04-12T05:45:52Z",
+  "category": "open-source",
+  "tags": [
+    "anthropic",
+    "claude",
+    "claude-code"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/46829",
+      "title": "Anthropic downgraded cache TTL on March 6th",
+      "publisher": "GitHub",
+      "date": "2026-04-12T05:45:52Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/d0b4c1a6da07ba2a07563671be4829adcf60e67fdbcb7d0a7104f576ad3cf4c3/anthropics/claude-code/issues/46829",
+    "alt": "Cache TTL appears to have silently regressed from 1h to 5m around early March 2026, causing significant quota and cost inflation Summary Analysis of raw Claude Code session JSONL files spanning Jan...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "47736476",
+    "hn_points": 552,
+    "hn_comments": 420,
+    "feed_ids": [],
+    "description": "Cache TTL appears to have silently regressed from 1h to 5m around early March 2026, causing significant quota and cost inflation Summary Analysis of raw Claude Code session JSONL files spanning Jan..."
+  },
+  "importance": 48,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:20:01Z"
+}

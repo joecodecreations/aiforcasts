@@ -1,13 +1,19 @@
 {
   "id": "s-88946a18fe85",
   "slug": "step-3-5-flash-open-source-foundation-model-supports-deep-reasoning-at",
-  "title": "Step 3.5 Flash – Open-source foundation model, supports deep reasoning at speed",
+  "title": "Step 3.5 Flash open-source foundation model targets fast deep reasoning",
   "date": "2026-02-19T02:32:00Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "step 3.5 flash",
+    "stepfun"
+  ],
+  "summary": "According to static.stepfun.com, Step 3.5 Flash is an open-source foundation model designed to support deep reasoning at high speed.",
+  "key_points": [
+    "Step 3.5 Flash is released as an open-source foundation model",
+    "The model is built to deliver deep reasoning at high speed, according to static.stepfun.com"
+  ],
+  "why_it_matters": "Open-source models that combine fast inference with deep reasoning give developers more options for running capable systems outside proprietary platforms.",
   "sources": [
     {
       "url": "https://static.stepfun.com/blog/step-3.5-flash/",
@@ -26,6 +32,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

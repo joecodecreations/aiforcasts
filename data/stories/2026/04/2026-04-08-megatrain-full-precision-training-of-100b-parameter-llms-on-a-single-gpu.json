@@ -1,0 +1,31 @@
+{
+  "id": "s-d516f988cbac",
+  "slug": "megatrain-full-precision-training-of-100b-parameter-llms-on-a-single-gpu",
+  "title": "MegaTrain: Full Precision Training of 100B+ Parameter LLMs on a Single GPU",
+  "date": "2026-04-08T12:19:00Z",
+  "category": "hardware",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2604.05091",
+      "title": "MegaTrain: Full Precision Training of 100B+ Parameter LLMs on a Single GPU",
+      "publisher": "arXiv",
+      "date": "2026-04-08T12:19:00Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "47689174",
+    "hn_points": 326,
+    "hn_comments": 57,
+    "feed_ids": [],
+    "description": "We present MegaTrain, a memory-centric system that efficiently trains 100B+ parameter large language models at full precision on a single GPU. Unlike traditional GPU-centric systems, MegaTrain stores parameters and optimizer states in host memory (CPU memory) and treats GPUs as transient compute engines. For each layer, we stream parameters in and compute gradients out, minimizing persistent…"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:19:40Z"
+}

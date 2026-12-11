@@ -1,16 +1,22 @@
 {
   "id": "s-5bbd6980d1a2",
   "slug": "google-restricting-google-ai-pro-ultra-subscribers-for-using-openclaw",
-  "title": "Google restricting Google AI Pro/Ultra subscribers for using OpenClaw",
+  "title": "Google restricting Google AI Pro and Ultra subscribers using OpenClaw",
   "date": "2026-02-22T23:07:55Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "google",
+    "google ai pro",
+    "google ai ultra",
+    "openclaw",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Subscribers to Google AI Pro and Google AI Ultra are facing account restrictions after using OpenClaw, according to a post on Google AI for Developers. One Google AI Ultra user reported a 3-day restriction with no prior warning or violation notice after connecting Gemini models through OpenClaw OAuth.",
+  "key_points": [
+    "Restrictions affect Google AI Pro and Google AI Ultra subscribers using OpenClaw",
+    "One user reported a 3-day lockout without prior warning after linking Gemini via OpenClaw OAuth"
+  ],
+  "why_it_matters": "Paying AI subscribers risk sudden account lockouts when connecting third-party tools through OAuth integrations.",
   "sources": [
     {
       "url": "https://discuss.ai.google.dev/t/account-restricted-without-warning-google-ai-ultra-oauth-via-openclaw/122778",
@@ -33,6 +39,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:11Z"
 }

@@ -1,16 +1,23 @@
 {
   "id": "s-bdc4d20b78e9",
   "slug": "ggml-ai-joins-hugging-face-to-ensure-the-long-term-progress-of-local-ai",
-  "title": "Ggml.ai joins Hugging Face to ensure the long-term progress of Local AI",
+  "title": "Ggml.ai joins Hugging Face to support local AI",
   "date": "2026-02-20T13:51:04Z",
   "category": "open-source",
   "tags": [
-    "hugging-face",
-    "llama-cpp"
+    "ggml.ai",
+    "hugging face",
+    "llama.cpp",
+    "georgi",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ggml.ai, the founding team behind llama.cpp led by Georgi, is joining Hugging Face, according to an announcement posted on GitHub. The team said the move is intended to support the long-term progress of local AI and keep future AI open.",
+  "key_points": [
+    "The ggml.ai team, founders of llama.cpp, is joining Hugging Face",
+    "Georgi and the team announced the move on GitHub",
+    "The partnership aims to advance local AI and keep future AI open"
+  ],
+  "why_it_matters": "Bringing the llama.cpp founders into Hugging Face consolidates key open-source local AI development under a major community platform.",
   "sources": [
     {
       "url": "https://github.com/ggml-org/llama.cpp/discussions/19759",
@@ -33,6 +40,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:45Z"
 }

@@ -1,0 +1,38 @@
+{
+  "id": "s-cbaba7a9d850",
+  "slug": "claude-code-runs-git-reset-hard-origin-main-against-project-repo-every",
+  "title": "Claude Code runs Git reset –hard origin/main against project repo every 10 mins",
+  "date": "2026-03-29T22:15:06Z",
+  "category": "open-source",
+  "tags": [
+    "claude",
+    "claude-code"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/40710",
+      "title": "Claude Code runs Git reset –hard origin/main against project repo every 10 mins",
+      "publisher": "GitHub",
+      "date": "2026-03-29T22:15:06Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/5d243a6f6e8b4e25b61cb348bd44a54f6a1728b8a84162b46ba7a98aaa7bf321/anthropics/claude-code/issues/40710",
+    "alt": "Update (2026-03-30): Root cause identified — this was NOT a Claude Code bug. The resets were caused by a separate tool I built that was running locally, which used GitPython to hard-reset the worki...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "47567969",
+    "hn_points": 251,
+    "hn_comments": 192,
+    "feed_ids": [],
+    "description": "Update (2026-03-30): Root cause identified — this was NOT a Claude Code bug. The resets were caused by a separate tool I built that was running locally, which used GitPython to hard-reset the worki..."
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:19:28Z"
+}

@@ -3,14 +3,19 @@
   "slug": "microsoft-says-bug-causes-copilot-to-summarize-confidential-emails",
   "title": "Microsoft says bug causes Copilot to summarize confidential emails",
   "date": "2026-02-18T12:16:12Z",
-  "category": "products",
+  "category": "security",
   "tags": [
     "microsoft",
+    "microsoft 365 copilot",
     "copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft disclosed a software flaw in Microsoft 365 Copilot that began in late January, according to BleepingComputer. Because of the defect, the tool generated summaries of confidential email messages even when enterprise data loss prevention policies were configured to block access. Those DLP controls are meant to keep sensitive corporate records from being exposed.",
+  "key_points": [
+    "The flaw affects Microsoft 365 Copilot and has been active since late January",
+    "Enterprise data loss prevention rules failed to stop the assistant from processing restricted messages",
+    "BleepingComputer reported the disclosure from Microsoft regarding the policy bypass"
+  ],
+  "why_it_matters": "Organizations deploying workplace AI assistants cannot assume existing data loss prevention rules will automatically prevent sensitive records from being processed.",
   "sources": [
     {
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-bug-causes-copilot-to-summarize-confidential-emails/",
@@ -33,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:46Z"
 }

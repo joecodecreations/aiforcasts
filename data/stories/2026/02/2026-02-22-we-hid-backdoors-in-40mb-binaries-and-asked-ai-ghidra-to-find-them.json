@@ -1,13 +1,21 @@
 {
   "id": "s-4a651d2485b6",
   "slug": "we-hid-backdoors-in-40mb-binaries-and-asked-ai-ghidra-to-find-them",
-  "title": "We hid backdoors in ~40MB binaries and asked AI + Ghidra to find them",
+  "title": "BinaryAudit tests AI agents with Ghidra on backdoored 40MB binaries",
   "date": "2026-02-22T14:50:44Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "quesma",
+    "binaryaudit",
+    "ghidra"
+  ],
+  "summary": "Quesma introduced BinaryAudit, a benchmark that evaluates whether AI agents paired with Ghidra can detect hidden backdoors in compiled software. The test embeds backdoors inside binaries around 40MB in size built from network infrastructure, proxies, and real open-source servers. According to Quesma, the setup challenges AI tools to uncover concealed threats in large compiled programs.",
+  "key_points": [
+    "Quesma created BinaryAudit to test AI agents working alongside the Ghidra tool",
+    "The benchmark hides backdoors inside compiled binaries measuring roughly 40MB",
+    "Target binaries come from real open-source network infrastructure, proxies, and servers"
+  ],
+  "why_it_matters": "Benchmarking AI agents with Ghidra on real compiled infrastructure shows whether automated tools can assist security teams in finding hidden backdoors.",
   "sources": [
     {
       "url": "https://quesma.com/blog/introducing-binaryaudit/",
@@ -30,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:11Z"
 }

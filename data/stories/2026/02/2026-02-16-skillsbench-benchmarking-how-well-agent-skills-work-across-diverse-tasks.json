@@ -1,15 +1,20 @@
 {
   "id": "s-146426d97dbe",
   "slug": "skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks",
-  "title": "SkillsBench: Benchmarking how well agent skills work across diverse tasks",
+  "title": "SkillsBench evaluates how well agent skills perform across diverse tasks",
   "date": "2026-02-16T21:15:56Z",
-  "category": "models",
+  "category": "research",
   "tags": [
-    "agent-skills"
+    "skillsbench",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers have introduced SkillsBench in a paper on arXiv to measure whether structured procedural knowledge packages, known as Agent Skills, improve large language model agents at inference time. The authors note that despite growing use of these packages, no standard evaluation method has existed. SkillsBench currently includes 87 tasks spanning 8 domains, each paired with curated skills and deterministic verifiers.",
+  "key_points": [
+    "SkillsBench tests whether Agent Skills improve LLM agents at inference time",
+    "The benchmark currently contains 87 tasks across 8 domains",
+    "Each task pairs curated skills with deterministic verifiers for evaluation"
+  ],
+  "why_it_matters": "A standardized benchmark helps developers verify whether adding procedural skill packages actually improves agent reliability before deploying them.",
   "sources": [
     {
       "url": "https://arxiv.org/abs/2602.12670",
@@ -28,6 +33,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:53Z"
 }

@@ -1,16 +1,24 @@
 {
   "id": "s-2faf89251de0",
   "slug": "show-hn-llama-3-1-70b-on-a-single-rtx-3090-via-nvme-to-gpu-bypassing",
-  "title": "Show HN: Llama 3.1 70B on a single RTX 3090 via NVMe-to-GPU bypassing the CPU",
+  "title": "C++ and CUDA engine runs Llama 3.1 70B on one RTX 3090 via NVMe-to-GPU",
   "date": "2026-02-21T20:57:30Z",
   "category": "hardware",
   "tags": [
-    "llama-3.1",
-    "llama"
+    "llama 3.1",
+    "rtx 3090",
+    "cuda",
+    "nvme",
+    "ntransformer",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Developer xaskasdf published ntransformer on GitHub, an inference engine written in C++ and CUDA for large language models. The project enables a single RTX 3090 graphics card to run Llama 3.1 70B by transferring data directly from NVMe storage to the GPU without going through the CPU.",
+  "key_points": [
+    "The ntransformer project is built with C++ and CUDA for high-efficiency model inference",
+    "It streams data straight from NVMe drives to the GPU while bypassing the CPU",
+    "A single RTX 3090 can execute Llama 3.1 70B using this GitHub repository"
+  ],
+  "why_it_matters": "Direct NVMe-to-GPU transfers let developers execute 70B-parameter models using just one RTX 3090 without routing data through the CPU.",
   "sources": [
     {
       "url": "https://github.com/xaskasdf/ntransformer",
@@ -33,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:48Z"
 }

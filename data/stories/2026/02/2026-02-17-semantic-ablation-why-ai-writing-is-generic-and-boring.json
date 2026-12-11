@@ -1,13 +1,18 @@
 {
   "id": "s-9e240a32c57b",
   "slug": "semantic-ablation-why-ai-writing-is-generic-and-boring",
-  "title": "Semantic ablation: Why AI writing is generic and boring",
+  "title": "Opinion piece links generic AI writing to semantic ablation",
   "date": "2026-02-17T16:12:29Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "the register"
+  ],
+  "summary": "An opinion piece published by The Register examines why AI-generated writing often reads as generic and dull. The column attributes the issue to what it calls semantic ablation and an overlooked subtractive bias.",
+  "key_points": [
+    "The Register published an opinion piece on why AI writing feels generic",
+    "The column points to semantic ablation and an overlooked subtractive bias"
+  ],
+  "why_it_matters": "Understanding why language models produce flat prose matters for writers, editors, and teams relying on AI-assisted drafting.",
   "sources": [
     {
       "url": "https://www.theregister.com/2026/02/16/semantic_ablation_ai_writing/",
@@ -30,6 +35,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:53Z"
 }

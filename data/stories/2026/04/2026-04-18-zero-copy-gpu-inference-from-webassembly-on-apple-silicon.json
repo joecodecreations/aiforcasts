@@ -1,0 +1,37 @@
+{
+  "id": "s-ce45d07ff3e5",
+  "slug": "zero-copy-gpu-inference-from-webassembly-on-apple-silicon",
+  "title": "Zero-Copy GPU Inference from WebAssembly on Apple Silicon",
+  "date": "2026-04-18T22:46:13Z",
+  "category": "hardware",
+  "tags": [
+    "apple"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://abacusnoir.com/2026/04/18/zero-copy-gpu-inference-from-webassembly-on-apple-silicon/",
+      "title": "Zero-Copy GPU Inference from WebAssembly on Apple Silicon",
+      "publisher": "Abacus Noir",
+      "date": "2026-04-18T22:46:13Z"
+    }
+  ],
+  "image": {
+    "url": "https://abacusnoir.com/content/images/2026/04/driftwood-featured-image.png",
+    "alt": "Zero-Copy GPU Inference from WebAssembly on Apple Silicon",
+    "credit": "Abacus Noir"
+  },
+  "signals": {
+    "hn_id": "47820195",
+    "hn_points": 120,
+    "hn_comments": 53,
+    "feed_ids": [],
+    "description": "A WebAssembly module's linear memory can be shared directly with the Apple Silicon GPU: no copies, no serialization, no intermediate buffers. Here's how the zero-copy chain works, what we measured, and what it enables for stateful AI inference."
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:20:13Z"
+}

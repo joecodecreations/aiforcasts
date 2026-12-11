@@ -1,0 +1,31 @@
+{
+  "id": "s-b6d7e74bab52",
+  "slug": "different-language-models-learn-similar-number-representations",
+  "title": "Different language models learn similar number representations",
+  "date": "2026-04-24T14:34:23Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2604.20817",
+      "title": "Different language models learn similar number representations",
+      "publisher": "arXiv",
+      "date": "2026-04-24T14:34:23Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "47890873",
+    "hn_points": 115,
+    "hn_comments": 47,
+    "feed_ids": [],
+    "description": "Language models trained on natural text learn to represent numbers using periodic features with dominant periods at $T=2, 5, 10$. In this paper, we identify a two-tiered hierarchy of these features: while Transformers, Linear RNNs, LSTMs, and classical word embeddings trained in different ways all learn features that have period-$T$ spikes in the Fourier domain, only some learn geometrically…"
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:20:34Z"
+}

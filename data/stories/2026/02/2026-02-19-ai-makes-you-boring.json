@@ -1,15 +1,21 @@
 {
   "id": "s-102597f9e380",
   "slug": "ai-makes-you-boring",
-  "title": "AI makes you boring",
+  "title": "Marginalia.nu essay critiques rising volume of vibe-coded Show HN projects",
   "date": "2026-02-19T18:12:16Z",
-  "category": "hacking",
+  "category": "society",
   "tags": [
-    "vibe-coding"
+    "marginalia.nu",
+    "hacker news",
+    "show hn"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay published on marginalia.nu expands on a Hacker News discussion about rising submission volume and falling quality in Show HN posts. While the author does not object to using AI as a development tool, they argue that vibe-coded Show HN projects tend to be boring because little effort goes into them.",
+  "key_points": [
+    "The marginalia.nu post responds to a blog tracking more frequent but lower-quality Show HN submissions",
+    "The author accepts AI-assisted coding as a valid tool when useful",
+    "The essay characterizes vibe-coded Show HN projects as boring due to limited effort"
+  ],
+  "why_it_matters": "Developer communities and platforms that showcase new software may face growing curation challenges as low-effort AI-generated projects increase in volume.",
   "sources": [
     {
       "url": "https://www.marginalia.nu/log/a_132_ai_bores/",
@@ -28,6 +34,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

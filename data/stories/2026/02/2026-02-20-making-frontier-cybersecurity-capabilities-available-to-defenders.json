@@ -5,12 +5,16 @@
   "date": "2026-02-20T18:03:19Z",
   "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code security"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced Claude Code Security on February 20, 2026, as part of an effort to put frontier cybersecurity capabilities into the hands of defenders. According to Anthropic, the release represents one step toward its broader goal of helping teams maintain more secure codebases. The company also stated that the initiative is aimed at raising the overall security baseline across the industry.",
+  "key_points": [
+    "Anthropic introduced Claude Code Security to expand defender access to frontier cybersecurity tools",
+    "The company positioned the effort around strengthening codebase security",
+    "Anthropic aims to raise the security baseline across the industry"
+  ],
+  "why_it_matters": "Giving defenders access to frontier cybersecurity tools could help organizations protect their codebases and raise baseline security standards across the industry.",
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-code-security",
@@ -29,6 +33,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:45Z"
 }

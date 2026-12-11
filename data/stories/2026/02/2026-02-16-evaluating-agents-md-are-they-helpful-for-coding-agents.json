@@ -1,13 +1,20 @@
 {
   "id": "s-d870e21d1dac",
   "slug": "evaluating-agents-md-are-they-helpful-for-coding-agents",
-  "title": "Evaluating AGENTS.md: are they helpful for coding agents?",
+  "title": "Researchers evaluate whether AGENTS.md context files help coding agents",
   "date": "2026-02-16T12:15:39Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "agents.md"
+  ],
+  "summary": "A new paper on arXiv investigates whether repository context files like AGENTS.md actually improve the performance of AI coding agents. Software teams commonly use these files to customize agents for specific codebases, and toolmakers actively recommend the practice. The researchers note that prior rigorous testing on real-world tasks has been lacking, so their study evaluates how well coding agents complete tasks with these files.",
+  "key_points": [
+    "Developers frequently add context files such as AGENTS.md to tailor coding agents to repositories",
+    "Agent creators strongly recommend using repository context files despite limited prior evidence",
+    "The arXiv study evaluates coding agent task completion to test whether these files work in practice"
+  ],
+  "why_it_matters": "Empirical testing of context files helps engineering teams decide whether maintaining AGENTS.md documentation meaningfully improves coding agent performance.",
   "sources": [
     {
       "url": "https://arxiv.org/abs/2602.11988",
@@ -26,6 +33,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:21:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:21:12Z"
 }

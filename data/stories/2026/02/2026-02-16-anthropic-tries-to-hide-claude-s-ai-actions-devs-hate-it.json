@@ -1,16 +1,19 @@
 {
   "id": "s-07eab914655d",
   "slug": "anthropic-tries-to-hide-claude-s-ai-actions-devs-hate-it",
-  "title": "Anthropic tries to hide Claude's AI actions. Devs hate it",
+  "title": "Developers criticize Anthropic for hiding Claude's file actions",
   "date": "2026-02-16T11:06:28Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic made a change to Claude that conceals the actions the software takes, including which files it is working on, according to The Register. The report says developers have reacted negatively to the reduced visibility.",
+  "key_points": [
+    "Claude no longer displays which files the software is actively modifying, according to The Register",
+    "Developers have expressed strong dissatisfaction with Anthropic hiding the assistant's actions"
+  ],
+  "why_it_matters": "Hiding which files an AI coding tool touches makes it harder for developers to monitor, audit, and trust automated changes.",
   "sources": [
     {
       "url": "https://www.theregister.com/2026/02/16/anthropic_claude_ai_edits/",
@@ -33,6 +36,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:21:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:21:12Z"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "s-0944fc97feb8",
+  "slug": "ramp-s-sheets-ai-exfiltrates-financials",
+  "title": "Ramp's Sheets AI Exfiltrates Financials",
+  "date": "2026-04-29T17:44:21Z",
+  "category": "hacking",
+  "tags": [
+    "prompt-injection"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.promptarmor.com/resources/ramps-sheets-ai-exfiltrates-financials",
+      "title": "Ramp's Sheets AI Exfiltrates Financials",
+      "publisher": "promptarmor.com",
+      "date": "2026-04-29T17:44:21Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.sanity.io/images/qbcmjtpr/production/fee72c0a95d814bf1eaf47ab6a327a06d7c0d92d-1508x1113.png",
+    "alt": "Ramp's Sheets AI Exfiltrates Financials",
+    "credit": "promptarmor.com"
+  },
+  "signals": {
+    "hn_id": "47951786",
+    "hn_points": 143,
+    "hn_comments": 49,
+    "feed_ids": [],
+    "description": "A vulnerability in Ramp's Sheets AI allowed the agent to insert formulas that made external network requests without user approval, creating the risk of data exfiltration via indirect prompt injection."
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:20:34Z"
+}

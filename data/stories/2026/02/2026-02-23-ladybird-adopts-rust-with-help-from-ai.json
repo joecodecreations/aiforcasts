@@ -4,10 +4,17 @@
   "title": "Ladybird adopts Rust, with help from AI",
   "date": "2026-02-23T11:29:22Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ladybird",
+    "rust",
+    "c++"
+  ],
+  "summary": "Ladybird announced on ladybird.org that it is adopting Rust to succeed C++ in its codebase. The project is using AI agents to speed up the language migration.",
+  "key_points": [
+    "Ladybird is transitioning from C++ to Rust",
+    "The project is using AI agents to speed up the move"
+  ],
+  "why_it_matters": "Software projects with large C++ codebases are beginning to rely on AI agents to make language migrations faster.",
   "sources": [
     {
       "url": "https://ladybird.org/posts/adopting-rust/",
@@ -30,6 +37,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:19:11Z"
 }

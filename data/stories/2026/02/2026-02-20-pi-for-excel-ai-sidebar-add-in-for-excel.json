@@ -1,13 +1,22 @@
 {
   "id": "s-7634f175995c",
   "slug": "pi-for-excel-ai-sidebar-add-in-for-excel",
-  "title": "Pi for Excel: AI sidebar add-in for Excel",
+  "title": "Pi for Excel brings an experimental AI sidebar add-in to spreadsheets",
   "date": "2026-02-20T02:20:06Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pi for excel",
+    "pi",
+    "excel",
+    "github",
+    "tmustier"
+  ],
+  "summary": "Developer tmustier has released Pi for Excel on GitHub, an experimental add-in that places an AI agent in a Microsoft Excel sidebar. Powered by Pi, the project supports multiple AI models inside the spreadsheet environment.",
+  "key_points": [
+    "Pi for Excel is an experimental sidebar agent add-in hosted on GitHub",
+    "The tool is powered by Pi and supports multiple models"
+  ],
+  "why_it_matters": "Spreadsheet users and developers get an open-source way to test multi-model AI agents directly inside Excel.",
   "sources": [
     {
       "url": "https://github.com/tmustier/pi-for-excel",
@@ -30,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:02Z"
 }

@@ -1,16 +1,20 @@
 {
   "id": "s-ac14c6622bc1",
   "slug": "claude-sonnet-4-6",
-  "title": "Claude Sonnet 4.6",
+  "title": "Anthropic introduces Claude Sonnet 4.6",
   "date": "2026-02-17T17:48:52Z",
   "category": "models",
   "tags": [
-    "claude-sonnet-4.6",
-    "claude"
+    "anthropic",
+    "claude sonnet 4.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Claude Sonnet 4.6 on February 17, 2026, describing the release as a comprehensive upgrade to the model's capabilities. According to Anthropic, the updated version brings improvements across coding, computer use, and long-reasoning tasks. The company also notes that Claude Sonnet 4.6 strengthens performance in agent planning, design, and knowledge work.",
+  "key_points": [
+    "Anthropic announced Claude Sonnet 4.6 on February 17, 2026 as a full capability upgrade",
+    "The release targets stronger results in coding, computer use, and long-reasoning",
+    "Anthropic also highlights upgrades in agent planning, design, and knowledge work"
+  ],
+  "why_it_matters": "Teams building coding tools, autonomous agents, and design or knowledge workflows gain an upgraded Anthropic model across those tasks.",
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
@@ -33,6 +37,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:20:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:20:53Z"
 }

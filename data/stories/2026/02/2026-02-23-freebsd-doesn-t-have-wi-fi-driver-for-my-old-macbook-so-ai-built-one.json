@@ -1,13 +1,20 @@
 {
   "id": "s-ce7af5e210d4",
   "slug": "freebsd-doesn-t-have-wi-fi-driver-for-my-old-macbook-so-ai-built-one",
-  "title": "FreeBSD doesn't have Wi-Fi driver for my old MacBook, so AI built one for me",
+  "title": "Developer uses AI to build a FreeBSD Wi-Fi driver for a 2016 MacBook Pro",
   "date": "2026-02-23T21:44:28Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "freebsd",
+    "macbook pro",
+    "vladimir varankin"
+  ],
+  "summary": "Vladimir Varankin wrote about using AI to build a FreeBSD Wi-Fi driver for an unused 2016 MacBook Pro. Varankin said he wanted to repurpose the laptop, which has a flexgate issue, to experiment with FreeBSD despite the operating system lacking a Wi-Fi driver for the hardware.",
+  "key_points": [
+    "Vladimir Varankin used AI to create a FreeBSD Wi-Fi driver",
+    "The project targeted an unused 2016 MacBook Pro with a flexgate issue"
+  ],
+  "why_it_matters": "AI coding tools can help individual users write low-level hardware drivers for unsupported operating systems and older devices.",
   "sources": [
     {
       "url": "https://vladimir.varank.in/notes/2026/02/freebsd-brcmfmac/",
@@ -26,6 +33,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:45Z"
 }

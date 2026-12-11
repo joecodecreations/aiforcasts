@@ -1,18 +1,22 @@
 {
   "id": "s-5b39412b48f8",
   "slug": "ibm-plunges-after-anthropic-s-latest-update-takes-on-cobol",
-  "title": "IBM Plunges After Anthropic's Latest Update Takes on COBOL",
+  "title": "IBM shares drop after Anthropic update targets COBOL",
   "date": "2026-02-23T21:11:24Z",
   "category": "companies",
   "tags": [
     "ibm",
     "anthropic",
-    "dario-amodei",
-    "claude"
+    "claude",
+    "dario amodei",
+    "cobol"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "IBM stock fell sharply after Anthropic released an update for Claude aimed at COBOL, according to ZeroHedge. The report links the market reaction to Anthropic's Dario Amodei and the latest Claude update.",
+  "key_points": [
+    "ZeroHedge reports IBM shares plunged following Anthropic's latest update",
+    "The Claude update focuses on COBOL"
+  ],
+  "why_it_matters": "AI tools targeting COBOL put pressure on established enterprise software and services companies tied to older programming languages.",
   "sources": [
     {
       "url": "https://www.zerohedge.com/markets/ibm-plunges-after-anthropics-latest-update-takes-cobol",
@@ -35,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:18:45Z"
 }

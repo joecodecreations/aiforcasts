@@ -1,0 +1,38 @@
+{
+  "id": "s-7c2e55d8aac8",
+  "slug": "tokenization-for-language-modeling-bpe-vs-unigram-language-modeling-2020",
+  "title": "Tokenization for language modeling: BPE vs. Unigram Language Modeling (2020)",
+  "date": "2025-05-30T08:59:02Z",
+  "category": "models",
+  "tags": [
+    "gpt-2"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://ndingwall.github.io/blog/tokenization",
+      "title": "Tokenization for language modeling: BPE vs. Unigram Language Modeling (2020)",
+      "publisher": "Nick Dingwall",
+      "date": "2025-05-30T08:59:02Z"
+    }
+  ],
+  "image": {
+    "url": "https://ndingwall.github.io/blog/images/tokenization-preview.png",
+    "alt": "Tokenization for language modeling: BPE vs. Unigram Language Modeling (2020)",
+    "credit": "Nick Dingwall"
+  },
+  "signals": {
+    "hn_id": "44134290",
+    "hn_points": 80,
+    "hn_comments": 39,
+    "feed_ids": [],
+    "description": "Tokenizers used by the best-performing language models (Bert, GPT-2, etc.) poorly reflect the morphology of English text. I had hoped to use some quarantine time to design one that more closely aligns to relationships between wordforms. But Kaj Bostrom and Greg Durrett beat me to it and so this blog post materialized instead. I add some additional motivation, evaluate both methods against ‘gold…"
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:31:59Z"
+}

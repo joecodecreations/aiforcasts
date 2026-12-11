@@ -15,7 +15,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "Significantly reduces memory and compute needed to finetune open models without losing accuracy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/unslothai/unsloth",

@@ -1,0 +1,32 @@
+{
+  "id": "s-fce4b7bfed84",
+  "slug": "language-models-are-injective-and-hence-invertible",
+  "title": "Language models are injective and hence invertible",
+  "date": "2025-10-30T09:47:24Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2510.15511",
+      "title": "Language models are injective and hence invertible",
+      "publisher": "arXiv",
+      "date": "2025-10-30T09:47:24Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "45758093",
+    "hn_points": 231,
+    "hn_comments": 147,
+    "feed_ids": [],
+    "description": "Transformer components such as non-linear activations and normalization are inherently non-injective, suggesting that different inputs could map to the same output and prevent exact recovery of the input from a model's representations. In this paper, we challenge this view. First, we prove mathematically that transformer language models mapping discrete input sequences to their corresponding…"
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:36:41Z"
+}

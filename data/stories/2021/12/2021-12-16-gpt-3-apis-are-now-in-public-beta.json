@@ -3,17 +3,22 @@
   "slug": "gpt-3-apis-are-now-in-public-beta",
   "title": "GPT-3 APIs are now in public beta",
   "date": "2021-12-16T02:39:49Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "openai",
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has moved GPT-3 APIs into public beta. The company says its API platform provides its latest models and includes guides covering safety best practices.",
+  "key_points": [
+    "GPT-3 APIs entered public beta",
+    "The platform serves OpenAI’s latest models",
+    "Safety best-practice guides ship with the API"
+  ],
+  "why_it_matters": "More developers can build on GPT-3 while following OpenAI’s published safety guidance.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Public GPT-3 API beta is a routine model launch widening developer access",
+    "why": "Public API access plus safety guides widens responsible GPT-3 use.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

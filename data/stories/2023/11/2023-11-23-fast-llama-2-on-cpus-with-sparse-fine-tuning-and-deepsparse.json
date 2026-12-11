@@ -11,7 +11,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Running open models efficiently on CPUs lowers costs and widens access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://neuralmagic.com/blog/fast-llama-2-on-cpus-with-sparse-fine-tuning-and-deepsparse/",

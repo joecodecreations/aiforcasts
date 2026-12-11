@@ -1,0 +1,36 @@
+{
+  "id": "s-41c02ffed4f0",
+  "slug": "promising-results-from-deepseek-r1-for-code",
+  "title": "Promising results from DeepSeek R1 for code",
+  "date": "2025-01-28T14:44:06Z",
+  "category": "models",
+  "tags": [
+    "deepseek-r1",
+    "deepseek",
+    "llama-cpp"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://simonwillison.net/2025/Jan/27/llamacpp-pr/",
+      "title": "Promising results from DeepSeek R1 for code",
+      "publisher": "Simon Willison",
+      "date": "2025-01-28T14:44:06Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "42852866",
+    "hn_points": 979,
+    "hn_comments": 746,
+    "feed_ids": [],
+    "description": "PR by Xuan-Son Nguyen for llama.cpp: This PR provides a big jump in speed for WASM by leveraging SIMD instructions for qX_K_q8_K and qX_0_q8_0 dot product functions. Surprisingly, 99% of …"
+  },
+  "importance": 52,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:28:40Z"
+}

@@ -164,3 +164,64 @@ def test_real_metric_files_load_if_present():
         g = si.growth(m)
         if (m.get("trend") or {}).get("per_year") is not None:
             assert g["rate"], m["id"]
+
+
+# --------------------------------------------------------------------------- /benchmarks/
+
+bm = _load("pages_benchmarks")
+
+
+def _bench_metric() -> dict:
+    return {"id": "benchmarks", "format": "pct", "scale": "linear", "points": [], "series": [
+        {"key": "gpqa-diamond", "name": "GPQA Diamond (PhD-level science)", "points": [
+            {"d": "2025-01-10", "v": 80.0, "label": "A"}, {"d": "2026-03-01", "v": 92.0, "label": "B"},
+            {"d": "2026-06-01", "v": 92.0, "label": "C"}]},
+        {"key": "swe-bench-verified", "name": "SWE-bench Verified (real software bugs)", "points": [
+            {"d": "2026-05-01", "v": 40.0, "label": "D"}]},
+        {"key": "math-level-5", "name": "MATH Level 5 (competition math)", "points": [
+            {"d": "2024-01-01", "v": 98.0, "label": "E"}]},
+    ]}
+
+
+def test_bench_rows_status_change_and_ties():
+    rows = si.bench_rows(_bench_metric(), date(2026, 12, 11))
+    gp, swe, mth = rows
+    assert (gp["value"], gp["label"], gp["status"]) == ("92%", "C", "Nearly solved")   # a tie goes to the newer record
+    assert gp["change"] == 12.0 and gp["change_t"].startswith("+12")
+    assert swe["status"] == "Mostly unsolved" and swe["change"] is None and swe["change_t"].startswith("First tracked")
+    assert mth["change"] == 0.0 and mth["change_t"] == "No new record in 12 months"
+    assert (gp["short"], gp["what"]) == ("GPQA Diamond", "PhD-level science")
+    s = si.bench_summary(rows)
+    assert (s["n"], s["solved"], s["newest"]["label"], s["lowest"]["short"]) == (3, 2, "C", "SWE-bench Verified")
+
+
+def test_bench_rows_without_file():
+    assert si.bench_rows(None, date(2026, 12, 11)) == [] and si.bench_summary([]) is None
+
+
+@pytest.mark.parametrize("title,want", [
+    ("New model tops SWE-bench Verified", True),
+    ("Lab posts record on Humanity's Last Exam", True),
+    ("METR measures a longer time horizon", True),
+    ("AI passes the bar exam", True),
+    ("Company releases benchmarking suite", True),
+    ("New metric for data centers", False),          # 'metr' inside a word
+    ("Startup names its model Aimee", False),        # 'aime' inside a word, wrong case
+])
+def test_benchmark_news_match(title, want):
+    assert bm.news_match({"title": title}) is want
+
+
+def test_glossary_matches_each_series_once():
+    names = [bm._gloss(k, n)[0] for k, n in [("gpqa-diamond", "GPQA Diamond"), ("math-level-5", "MATH Level 5 (competition math)"),
+                                             ("otis-mock-aime", "OTIS Mock AIME 2024–2025 (olympiad qualifier math)"),
+                                             ("swe-bench-verified", "SWE-bench Verified"), ("frontiermath", "FrontierMath Tiers 1–3"),
+                                             ("frontiermath-tier-4", "FrontierMath Tier 4 (hardest research math)"),
+                                             ("capabilities-index", "Epoch Capabilities Index"), ("metr-time-horizon", "Length of tasks")]]
+    assert len(set(names)) == len(names)
+    assert bm._gloss("legal-court-hallucinations", "Court filings with AI-hallucinated citations")[0].startswith("AI-hallucinated")
+
+
+def test_legal_files_are_kept_off_superintelligence():
+    assert si.is_legal({"id": "legal-bar-exam"}) and si.is_legal({"id": "x", "_file": "legal-x.json"})
+    assert not si.is_legal({"id": "benchmarks", "_file": "benchmarks.json"})

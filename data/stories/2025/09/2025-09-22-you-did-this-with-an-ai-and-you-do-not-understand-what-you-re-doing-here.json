@@ -1,0 +1,36 @@
+{
+  "id": "s-c8520fb08cad",
+  "slug": "you-did-this-with-an-ai-and-you-do-not-understand-what-you-re-doing-here",
+  "title": "You did this with an AI and you do not understand what you're doing here",
+  "date": "2025-09-22T07:59:37Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://hackerone.com/reports/3340109",
+      "title": "You did this with an AI and you do not understand what you're doing here",
+      "publisher": "HackerOne",
+      "date": "2025-09-22T07:59:37Z"
+    }
+  ],
+  "image": {
+    "url": "https://profile-photos.hackerone-user-content.com/variants/000/035/663/2faf4c279d437d64bfda6d23d62ce1833813a4d9_original.png/3df5cf22518f23b74e9ef7bd12668ea530bacfa8fb0614ecbcda5d82f61df0da",
+    "alt": "You did this with an AI and you do not understand what you're doing here",
+    "credit": "HackerOne"
+  },
+  "signals": {
+    "hn_id": "45330378",
+    "hn_points": 1178,
+    "hn_comments": 542,
+    "feed_ids": [],
+    "description": "## Summary I discovered a critical stack-based buffer overflow vulnerability in cURL's cookie parsing mechanism that can lead to remote code execution. The vulnerability occurs when processing maliciously crafted HTTP cookies, affecting all applications that use libcurl for HTTP requests. ## Description During security research on cURL's cookie handling implementation, I identified a stack..."
+  },
+  "importance": 53,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:35:38Z"
+}

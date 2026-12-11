@@ -1,0 +1,35 @@
+{
+  "id": "s-08eab94f71f8",
+  "slug": "show-hn-map-of-yc-startups",
+  "title": "Show HN: Map of YC Startups",
+  "date": "2024-12-25T22:37:31Z",
+  "category": "companies",
+  "tags": [
+    "claude",
+    "openai"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://yc-map.vercel.app/",
+      "title": "Show HN: Map of YC Startups",
+      "publisher": "yc-map.vercel.app",
+      "date": "2024-12-25T22:37:31Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "42511663",
+    "hn_points": 104,
+    "hn_comments": 46,
+    "feed_ids": [],
+    "description": "Hey Everybody! Hope you had a merry christmas Today I had a bit of fun with Claude. Started by scraping YC's startups list, then ran them through OpenAI's embedding service, then UMAP'd the embedding to reduce the dimension to just two coordinates and then just forced Claude to write React that would compile to visualize that. I had fun and I think it's interesting, so take a look! Also note…"
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:27:57Z"
+}

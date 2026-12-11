@@ -1,17 +1,24 @@
 {
   "id": "s-ed26026c8616",
   "slug": "the-future-of-artificial-intelligence-is-self-organizing-and-self",
-  "title": "The future of artificial intelligence is self-organizing and self-assembling",
+  "title": "Essay examines self-organizing and self-assembling AI methods",
   "date": "2021-12-15T16:47:00Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "deep learning",
+    "self-organization"
+  ],
+  "summary": "A post on sebastianrisi.com opens a planned series on blending deep learning with concepts from self-organization and collective systems. The author surveys approaches already developed in that intersection and the problem areas where they have been applied. The piece frames self-organizing and self-assembling methods as central themes for how machine intelligence may evolve.",
+  "key_points": [
+    "sebastianrisi.com starts a series on deep learning plus self-organization",
+    "The post reviews existing methods and application domains",
+    "Self-assembling systems are cast as a core research direction"
+  ],
+  "why_it_matters": "Researchers get a map of work that merges neural models with collective, self-organizing designs.",
   "outlook": {
-    "side": "bad",
-    "score": -18,
-    "why": "Self-organizing, self-assembling AI future raises autonomy and loss-of-control concerns",
+    "side": "good",
+    "score": 20,
+    "why": "Open research on new AI design ideas can widen useful methods.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

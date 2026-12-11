@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% import "_metricviz.html" as mv with context %}
 {% block meta %}<link rel="stylesheet" href="{{ u('/static/css/charts.css') }}?v={{ charts_css_v }}">{% endblock %}
 {% block main %}
 <script>document.documentElement.classList.add("viz-js")</script>
@@ -49,25 +50,7 @@
   <p class="kicker">{{ m.title }}</p>
   <h2 class="si-metric-h" id="mh-{{ m.id }}">{{ m.question or m.title }}</h2>
   {% if m.answer %}<p class="si-answer">{{ m.answer }}</p>{% endif %}
-  <figure class="viz viz-card">
-    <div class="viz-plot viz-plot-metric" data-metric="{{ m._url }}" data-label="{{ m._label }}"></div>
-    <noscript><p class="viz-empty">The interactive chart needs JavaScript. The data table below has the numbers.</p></noscript>
-    {% if m._g.sentence %}<figcaption class="viz-cap">{{ m._g.sentence }}{% if m.trend and m.trend.method %} Method: {{ m.trend.method }}.{% endif %} The dashed line extends the fitted trend past the latest data: an extrapolation, not a prediction.</figcaption>{% endif %}
-    {% if m._eta and not (eta_metric and eta_metric.id == m.id) %}
-    <ul class="si-eta si-eta-sm">
-      {% for x in m._eta %}<li class="viz-card"><p class="si-eta-l">{{ x.label }}</p><p class="si-eta-v">{{ x.when }}</p><p class="si-eta-n">{{ x.note }}</p></li>{% endfor %}
-    </ul>
-    {% endif %}
-    {% if m.notes %}<p class="si-notes"><b>Notes.</b> {{ m.notes }}</p>{% endif %}
-    {% if src %}<p class="si-src">Source: {% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.name }}{% if src.dataset %}, {{ src.dataset }}{% endif %}</a>{% else %}{{ src.name }}{% endif %}{% if src.license %} · License: {% if src.license_url %}<a href="{{ src.license_url }}" rel="license noopener">{{ src.license }}</a>{% else %}{{ src.license }}{% endif %}{% endif %}{% if m.fetched %} · Fetched {{ src_date(m.fetched) }}{% endif %} · <a href="{{ m._url }}">Data (JSON)</a>{% if src.citation %}<span class="si-cite">{{ src.citation }}</span>{% endif %}</p>{% endif %}
-    <details class="viz-data"><summary>Data table ({{ m._rows|length }} rows)</summary>
-      {% if m._table_note %}<p class="viz-cap">{{ m._table_note }}</p>{% endif %}
-      <div class="viz-table-wrap"><table class="viz-table">
-        <thead><tr>{% for h in m._head %}<th scope="col"{% if loop.last %} class="num"{% endif %}>{{ h }}</th>{% endfor %}</tr></thead>
-        <tbody>{% for r in m._rows %}<tr>{% for c in r %}{% if loop.first %}<th scope="row">{{ c }}</th>{% else %}<td{% if loop.last %} class="num"{% endif %}>{{ c }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody>
-      </table></div>
-    </details>
-  </figure>
+  {{ mv.figure(m, opts=({'step': true} if m.id == 'benchmarks' else None), etas=not (eta_metric and eta_metric.id == m.id), more=(("Every benchmark, test by test", u('/benchmarks/')) if m.id in ('benchmarks', 'capabilities-index') else None)) }}
 </section>
 {% endfor %}
 
@@ -179,18 +162,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var tot = B.reduce(function (s, b) { return s + b.good + b.bad; }, 0);
   A.trend(document.getElementById("chart-news"), { buckets: B, title1: "Stories per month: Good AI up, Bad AI down", title2: "Good AI share of these stories",
     label: tot + " superintelligence-related stories over the last " + B.length + " months, by month, Good AI vs Bad AI." });
-  function load(box) {
-    if (box._loading) return; box._loading = 1;
-    fetch(box.getAttribute("data-metric")).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (m) {
-      m._today = P.today; m._label = box.getAttribute("data-label");
-      A.metric(box, m);
-    }).catch(function () { box.textContent = ""; var p = document.createElement("p"); p.className = "viz-empty"; p.textContent = "The chart could not load. The data table below has every number."; box.appendChild(p); });
-  }
-  var boxes = document.querySelectorAll("[data-metric]");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); load(e.target); } }); }, { rootMargin: "700px 0px" });
-    boxes.forEach(function (b) { io.observe(b); });
-  } else boxes.forEach(load);
+  A.autoload(document, P.today);
   A.tips(document);
 });
 </script>

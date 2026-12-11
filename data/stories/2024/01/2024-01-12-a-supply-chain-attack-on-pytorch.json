@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -60,
+    "why": "A supply chain attack on PyTorch exposes major AI infrastructure to malware and compromise",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://johnstawinski.com/2024/01/11/playing-with-fire-how-we-executed-a-critical-supply-chain-attack-on-pytorch/",

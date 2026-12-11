@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% import "_metricviz.html" as mv with context %}
 {% block meta %}<link rel="stylesheet" href="{{ u('/static/css/charts.css') }}?v={{ charts_css_v }}">{% endblock %}
 {% block main %}
 <script>document.documentElement.classList.add("viz-js")</script>
@@ -153,6 +154,25 @@
 </section>
 {% endif %}
 
+{# ---------------------------------------------------------------- benchmarks #}
+{% if bench %}
+<section class="wrap" aria-labelledby="bench-h" id="benchmarks">
+  <h2 id="bench-h" class="section-h">Benchmarks: best AI score so far</h2>
+  <p class="viz-lede">How close the best models are to maxing out hard tests of science, math and coding.{% if bench_summ %} <b>{{ bench_summ.solved }} of {{ bench_summ.n }}</b> are at 90% or more; the newest record is {{ bench_summ.newest.label }} with {{ bench_summ.newest.value }} on {{ bench_summ.newest.short }} ({{ bench_summ.newest.date }}).{% endif %}</p>
+  <figure class="viz viz-card">
+    <div class="viz-plot viz-plot-metric" data-metric="{{ bench._url }}" data-label="{{ bench._label }}" data-opts='{{ {"step": true, "ph": 200, "toggle": true}|tojson }}'></div>
+    <noscript><p class="viz-empty">The interactive chart needs JavaScript. The table below has the best scores.</p></noscript>
+    <figcaption class="viz-cap">Each line steps up when a model sets a new best score. Click a name in the legend to hide or show it.</figcaption>
+    {{ mv.src_line(bench) }}
+    <details class="viz-data"><summary>Best score per benchmark ({{ bench_rows|length }})</summary><div class="viz-table-wrap"><table class="viz-table">
+      <thead><tr><th scope="col">Benchmark</th><th scope="col">Model</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col" class="num">Best score</th></tr></thead>
+      <tbody>{% for r in bench_rows %}<tr><th scope="row">{{ r.name }}</th><td>{{ r.label }}</td><td>{{ r.date }}</td><td>{{ r.status }}</td><td class="num">{{ r.value }}</td></tr>{% endfor %}</tbody>
+    </table></div></details>
+  </figure>
+  <p class="dp-dl"><a class="btn" href="{{ u('/benchmarks/') }}">Every benchmark, test by test →</a></p>
+</section>
+{% endif %}
+
 {# ---------------------------------------------------------------- extremes #}
 <section class="wrap" aria-labelledby="ext-h">
   <h2 id="ext-h" class="section-h">Strongest signals this month</h2>
@@ -252,6 +272,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   A.calendar(document.getElementById("chart-cal"), { days: days, bins: P.bins, label: "Calendar of the last " + days.length + " days, colored by average outlook score.",
     href: function (d) { return P.base + "/archive/" + d.slice(0, 4) + "/" + d.slice(5, 7) + "/" + d.slice(8) + "/"; } });
+  A.autoload(document, P.end);
   A.tips(document);
 });
 </script>

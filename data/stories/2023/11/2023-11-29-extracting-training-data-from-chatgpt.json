@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Demonstrates an attack that extracts memorized training data from ChatGPT, exposing privacy risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://not-just-memorization.github.io/extracting-training-data-from-chatgpt.html",

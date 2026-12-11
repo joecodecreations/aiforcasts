@@ -1,0 +1,32 @@
+{
+  "id": "s-4aaddae536d4",
+  "slug": "lora-vs-full-fine-tuning-an-illusion-of-equivalence",
+  "title": "LoRA vs. Full Fine-Tuning: An Illusion of Equivalence",
+  "date": "2024-11-08T09:58:24Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2410.21228",
+      "title": "LoRA vs. Full Fine-Tuning: An Illusion of Equivalence",
+      "publisher": "arXiv",
+      "date": "2024-11-08T09:58:24Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "42085665",
+    "hn_points": 236,
+    "hn_comments": 53,
+    "feed_ids": [],
+    "description": "Fine-tuning is a crucial paradigm for adapting pre-trained large language models to downstream tasks. Recently, methods like Low-Rank Adaptation (LoRA) have been shown to effectively fine-tune LLMs with an extreme reduction in trainable parameters. But, \\emph{are their learned solutions really equivalent?} We study how LoRA and full-finetuning change pre-trained models by analyzing the model's…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:26:11Z"
+}

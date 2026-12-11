@@ -12,7 +12,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Mixture-of-experts model matches 7B performance with a third of active parameters, lowering compute costs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwenlm.github.io/blog/qwen-moe/",

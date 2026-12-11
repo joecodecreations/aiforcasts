@@ -1,17 +1,23 @@
 {
   "id": "s-16563019b783",
   "slug": "france-latest-to-slap-clearview-ai-with-order-to-delete-data",
-  "title": "France latest to slap Clearview AI with order to delete data",
+  "title": "France orders Clearview AI to delete facial recognition data",
   "date": "2021-12-19T19:26:39Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "clearview ai",
+    "france"
+  ],
+  "summary": "France has ordered facial recognition company Clearview AI to delete data, according to TechCrunch. The company built a database of roughly 10 billion images by scraping selfies from the internet.",
+  "key_points": [
+    "French authorities ordered Clearview AI to delete its data",
+    "Clearview AI assembled a database of about 10 billion images by scraping online selfies"
+  ],
+  "why_it_matters": "Regulatory deletion orders increase legal pressure on facial recognition firms that build biometric databases from scraped public images.",
   "outlook": {
     "side": "good",
-    "score": 42,
-    "why": "French order forces Clearview to delete data, remedying facial-recognition surveillance harms",
+    "score": 20,
+    "why": "Enforcement orders to delete scraped biometric data help curb unauthorized facial recognition surveillance.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:25:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:17Z"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "s-76db45e6bd95",
+  "slug": "matrix-vector-multiplication-implemented-in-off-the-shelf-dram-for-low",
+  "title": "Matrix-vector multiplication implemented in off-the-shelf DRAM for Low-Bit LLMs",
+  "date": "2025-05-04T23:35:30Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2503.23817",
+      "title": "Matrix-vector multiplication implemented in off-the-shelf DRAM for Low-Bit LLMs",
+      "publisher": "arXiv",
+      "date": "2025-05-04T23:35:30Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "43890538",
+    "hn_points": 230,
+    "hn_comments": 53,
+    "feed_ids": [],
+    "description": "General matrix-vector multiplication (GeMV) remains a critical latency bottleneck in large language model (LLM) inference, even with quantized low-bit models. Processing-Using-DRAM (PUD), an analog in-DRAM computing technique, has the potential to repurpose on-device DRAM as a GeMV engine, offering additional high-throughput processing capabilities to widespread consumer devices without DRAM…"
+  },
+  "importance": 39,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:31:33Z"
+}

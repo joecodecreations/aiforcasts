@@ -1,19 +1,23 @@
 {
   "id": "s-dbe5e3d6e3c9",
   "slug": "deepminds-new-ai-with-a-memory-outperforms-algorithms-25-times-its-size",
-  "title": "DeepMind’s new AI with a memory outperforms algorithms 25 times its size",
+  "title": "DeepMind's new AI with a memory outperforms algorithms 25 times its size",
   "date": "2021-12-22T05:28:02Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "deepmind"
+    "deepmind",
+    "jurassic-1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepMind has developed an AI model with a memory that outperforms algorithms 25 times its size, according to SingularityHub. Using 7 billion parameters, the system surpassed the 178 billion-parameter Jurassic-1 transformer across multiple language tasks.",
+  "key_points": [
+    "DeepMind built a language model equipped with a memory mechanism",
+    "The 7 billion-parameter model outperformed the 178 billion-parameter Jurassic-1 transformer"
+  ],
+  "why_it_matters": "Smaller models that match or beat much larger transformers could reduce the computing resources needed for capable language systems.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Achieves strong performance with far smaller, more efficient models",
+    "score": 25,
+    "why": "More efficient models that need fewer parameters can lower computing costs and broaden access to capable AI.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:25:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:17Z"
 }

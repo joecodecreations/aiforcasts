@@ -1,0 +1,32 @@
+{
+  "id": "s-eb9a13f011e0",
+  "slug": "tokenformer-rethinking-transformer-scaling-with-tokenized-model",
+  "title": "TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters",
+  "date": "2024-11-01T14:10:07Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2410.23168",
+      "title": "TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters",
+      "publisher": "arXiv",
+      "date": "2024-11-01T14:10:07Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "42017048",
+    "hn_points": 174,
+    "hn_comments": 33,
+    "feed_ids": [],
+    "description": "Transformers have become the predominant architecture in foundation models due to their excellent performance across various domains. However, the substantial cost of scaling these models remains a significant concern. This problem arises primarily from their dependence on a fixed number of parameters within linear projections. When architectural modifications (e.g., channel dimensions) are…"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:26:03Z"
+}

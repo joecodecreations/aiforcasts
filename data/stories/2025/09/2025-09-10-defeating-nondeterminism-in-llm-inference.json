@@ -1,0 +1,39 @@
+{
+  "id": "s-c54d98c321aa",
+  "slug": "defeating-nondeterminism-in-llm-inference",
+  "title": "Defeating Nondeterminism in LLM Inference",
+  "date": "2025-09-10T17:26:08Z",
+  "category": "models",
+  "tags": [
+    "aws",
+    "chatgpt"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+      "title": "Defeating Nondeterminism in LLM Inference",
+      "publisher": "Thinking Machines Lab",
+      "date": "2025-09-10T17:26:08Z"
+    }
+  ],
+  "image": {
+    "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/images/cover-social.png",
+    "alt": "Defeating Nondeterminism in LLM Inference",
+    "credit": "Thinking Machines Lab"
+  },
+  "signals": {
+    "hn_id": "45200925",
+    "hn_points": 345,
+    "hn_comments": 130,
+    "feed_ids": [],
+    "description": "Reproducibility is a bedrock of scientific progress. However, it’s remarkably difficult to get reproducible results out of large language models. For example, you might observe that asking ChatGPT the same question multiple times provides different results. This by itself is not surprising, since getting a result from a language model involves “sampling”, a process that converts the language…"
+  },
+  "importance": 55,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:35:10Z"
+}

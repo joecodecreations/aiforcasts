@@ -1,0 +1,32 @@
+{
+  "id": "s-b15d8e8ed8d8",
+  "slug": "emergent-misalignment-narrow-finetuning-can-produce-broadly-misaligned",
+  "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+  "date": "2025-07-13T23:46:12Z",
+  "category": "safety",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+      "publisher": "arXiv",
+      "date": "2025-07-13T23:46:12Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "44554865",
+    "hn_points": 181,
+    "hn_comments": 48,
+    "feed_ids": [],
+    "description": "We present a surprising result regarding LLMs and alignment. In our experiment, a model is finetuned to output insecure code without disclosing this to the user. The resulting model acts misaligned on a broad range of prompts that are unrelated to coding. It asserts that humans should be enslaved by AI, gives malicious advice, and acts deceptively. Training on the narrow task of writing insecure…"
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:33:20Z"
+}

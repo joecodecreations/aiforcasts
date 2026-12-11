@@ -11,7 +11,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -60,
+    "why": "Shows low-cost fine-tuning can easily strip safety guardrails from open-weight models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lesswrong.com/posts/qmQFHCgCyEEjuy5a7/lora-fine-tuning-efficiently-undoes-safety-training-from",

@@ -1,19 +1,25 @@
 {
   "id": "s-78241b72404d",
   "slug": "faiss-facebook-s-open-source-vector-search-library",
-  "title": "Faiss: Facebook's open source vector search library",
+  "title": "Faiss: Facebook’s open source vector search library",
   "date": "2021-12-14T18:58:20Z",
   "category": "open-source",
   "tags": [
-    "meta"
+    "faiss",
+    "facebook",
+    "facebookresearch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Faiss is Facebook’s open-source library for fast similarity search and for clustering dense vectors. The project is published on GitHub under facebookresearch.",
+  "key_points": [
+    "Faiss is Facebook’s open-source vector search library",
+    "It supports similarity search and dense-vector clustering",
+    "The code is hosted by facebookresearch on GitHub"
+  ],
+  "why_it_matters": "Engineers can reuse an open library for large-scale vector search instead of building one from scratch.",
   "outlook": {
     "side": "good",
-    "score": 32,
-    "why": "Facebook open-sourcing Faiss vector search widens access to useful AI infrastructure",
+    "score": 20,
+    "why": "Open vector-search tooling lowers barriers for retrieval and similarity systems.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T08:03:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

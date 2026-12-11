@@ -1,0 +1,39 @@
+{
+  "id": "s-a2296304a05c",
+  "slug": "supabase-mcp-can-leak-your-entire-sql-database",
+  "title": "Supabase MCP can leak your entire SQL database",
+  "date": "2025-07-08T17:46:55Z",
+  "category": "security",
+  "tags": [
+    "mcp",
+    "prompt-injection"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://www.generalanalysis.com/blog/supabase-mcp-blog",
+      "title": "Supabase MCP can leak your entire SQL database",
+      "publisher": "General Analysis",
+      "date": "2025-07-08T17:46:55Z"
+    }
+  ],
+  "image": {
+    "url": "https://generalanalysis.com/social-preview/blog/supabase-mcp-blog.png",
+    "alt": "A private token table spilling into a customer reply, over a metallic landscape",
+    "credit": "General Analysis"
+  },
+  "signals": {
+    "hn_id": "44502318",
+    "hn_points": 848,
+    "hn_comments": 470,
+    "feed_ids": [],
+    "description": "Indirect prompt injection through support-ticket data lets an MCP-enabled assistant cross trust boundaries and query private tables with Supabase’s privileged service role."
+  },
+  "importance": 51,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:33:10Z"
+}

@@ -13,7 +13,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "Hardware side-channel attack steals sensitive data across major Apple, Intel, Nvidia, and AMD chips",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tomshardware.com/news/hot-pixel-attack-steals-data-from-apple-and-nvidia-chips-using-frequency-power-and-temperature-info",

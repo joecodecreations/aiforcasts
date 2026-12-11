@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Grammar-based sampling adds controllable generation to open Llama models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/ggerganov/llama.cpp/pull/1773",

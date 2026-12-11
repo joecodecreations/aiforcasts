@@ -1,8 +1,10 @@
-{# Home "AI at a glance" strip. Reads `glance` (= ctx.home, filled by web/pages_si.py). Server-rendered; no JS needed. #}
+{# Home "AI at a glance" strip. Reads `glance` (= ctx.home, filled by web/pages_si.py and web/pages_benchmarks.py).
+   Server-rendered; no JS needed. #}
 {% if glance %}
 <link rel="stylesheet" href="{{ glance.css }}">
 <section class="wrap glance" aria-labelledby="glance-h">
-  <h2 id="glance-h" class="glance-h">AI at a glance <a href="{{ glance.data_url }}">All the charts →</a></h2>
+  <div class="glance-top"><h2 id="glance-h" class="glance-h">AI at a glance</h2>
+    <p class="glance-links"><a href="{{ glance.si_url }}">Superintelligence watch</a>{% if glance.bench %}<a href="{{ glance.bench.url }}">Benchmarks</a>{% endif %}<a href="{{ glance.data_url }}">All the charts →</a></p></div>
   <ul class="glance-row">
     {% set s = glance.split %}
     {% if s and s.total %}
@@ -23,7 +25,16 @@
       {% if v.spark %}<svg class="viz-spark" viewBox="0 0 {{ v.spark.w }} {{ v.spark.h }}" preserveAspectRatio="none" aria-hidden="true"><path class="viz-spark-line" d="{{ v.spark.d }}" vector-effect="non-scaling-stroke"/></svg><span class="glance-t muted">Stories per week, last 26 weeks</span>{% endif %}
     </a></li>
     {% endif %}
-    {% for key in ['compute', 'horizon'] %}{% set m = glance[key] %}
+    {% set b = glance.bench %}
+    {% if b %}
+    <li class="glance-card"><a href="{{ b.url }}" aria-label="{{ b.solved }} of {{ b.n }} AI benchmarks have a best score of 90% or more. Newest record: {{ b.newest.label }}, {{ b.newest.value }} on {{ b.newest.short }}.">
+      <span class="glance-l">AI benchmarks</span>
+      <span class="glance-v">{{ b.solved }} of {{ b.n }}<small> at 90%+</small></span>
+      <span class="glance-t">Newest record: {{ b.newest.label }}, {{ b.newest.value }} on {{ b.newest.short }}</span>
+      {% if b.bars %}<svg class="viz-spark glance-bars" viewBox="0 0 {{ b.bars.w }} {{ b.bars.h }}" preserveAspectRatio="none" aria-hidden="true">{% for c in b.bars.cols %}<rect x="{{ c.x }}" y="{{ c.y }}" width="{{ c.w }}" height="{{ c.h }}" rx="2"/>{% endfor %}<line x1="0" x2="{{ b.bars.w }}" y1="{{ b.bars.y90 }}" y2="{{ b.bars.y90 }}" vector-effect="non-scaling-stroke"/></svg><span class="glance-t muted">Best score per benchmark; line = 90%</span>{% endif %}
+    </a></li>
+    {% endif %}
+    {% for key in ['horizon', 'compute'] %}{% set m = glance[key] %}
     {% if m %}
     <li class="glance-card"><a href="{{ m.anchor }}">
       <span class="glance-l">{{ m.title }}</span>
@@ -34,10 +45,12 @@
     </a></li>
     {% endif %}
     {% endfor %}
+    {% if not b %}
     <li class="glance-card glance-go"><a href="{{ glance.si_url }}">
       <b>Superintelligence watch →</b>
       <span>How fast is AI growing? Compute, data, chips, cost and task length, charted from public data with sources.</span>
     </a></li>
+    {% endif %}
   </ul>
 </section>
 {% endif %}

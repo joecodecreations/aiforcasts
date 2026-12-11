@@ -1,0 +1,36 @@
+{
+  "id": "s-6d94e8963502",
+  "slug": "show-hn-why-write-code-if-the-llm-can-just-do-the-thing-web-app",
+  "title": "Show HN: Why write code if the LLM can just do the thing? (web app experiment)",
+  "date": "2025-11-01T17:45:18Z",
+  "category": "open-source",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/samrolken/nokode",
+      "title": "Show HN: Why write code if the LLM can just do the thing? (web app experiment)",
+      "publisher": "GitHub",
+      "date": "2025-11-01T17:45:18Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/e359a14e76a46a70a197011769103743f74a6269c97f428ad693609fbfccb642/samrolken/nokode",
+    "alt": "Show HN: Why write code if the LLM can just do the thing? (web app experiment)",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "45783640",
+    "hn_points": 436,
+    "hn_comments": 324,
+    "feed_ids": [],
+    "description": "I spent a few hours last weekend testing whether AI can replace code by executing directly. Built a contact manager where every HTTP request goes to an LLM with three tools: database (SQLite), webResponse (HTML/JSON/JS), and updateMemory (feedback). No routes, no controllers, no business logic. The AI designs schemas on first request, generates UIs from paths alone, and evolves based on natural…"
+  },
+  "importance": 46,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:37:02Z"
+}

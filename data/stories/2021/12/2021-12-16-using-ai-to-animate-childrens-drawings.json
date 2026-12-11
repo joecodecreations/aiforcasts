@@ -1,17 +1,22 @@
 {
   "id": "s-6c4de60c4e04",
   "slug": "using-ai-to-animate-childrens-drawings",
-  "title": "Using AI to Animate Children’s Drawings",
+  "title": "Meta uses AI to animate children’s drawings",
   "date": "2021-12-16T17:12:06Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "meta"
+  ],
+  "summary": "Meta says it built a method that uses AI to turn children’s drawings of people into animations on its own. The company presents the technique as a new way to bring those drawings to motion.",
+  "key_points": [
+    "Meta created an AI method to animate kids’ drawings of people",
+    "The process runs automatically once drawings are supplied"
+  ],
+  "why_it_matters": "Families and creators get an automated way to bring children’s figure drawings to life.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "AI animating children’s drawings is creative, accessible productivity that helps people",
+    "score": 15,
+    "why": "Creative AI tool helps animate children’s drawings with less manual work.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

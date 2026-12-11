@@ -11,7 +11,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Demonstrates prompt injection vulnerability enabling data exfiltration from a major AI assistant",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://embracethered.com/blog/posts/2023/google-bard-data-exfiltration/",

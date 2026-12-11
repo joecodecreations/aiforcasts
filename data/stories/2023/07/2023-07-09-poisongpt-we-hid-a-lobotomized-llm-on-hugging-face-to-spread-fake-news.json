@@ -11,7 +11,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Demonstrates how poisoned open-source models can be planted on hubs to spread misinformation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",

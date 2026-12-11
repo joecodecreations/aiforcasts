@@ -1,0 +1,39 @@
+{
+  "id": "s-0402c8f868dc",
+  "slug": "speeding-up-pytorch-inference-on-apple-devices-with-ai-generated-metal",
+  "title": "Speeding up PyTorch inference on Apple devices with AI-generated Metal kernels",
+  "date": "2025-09-03T17:03:35Z",
+  "category": "companies",
+  "tags": [
+    "pytorch",
+    "apple"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://gimletlabs.ai/blog/ai-generated-metal-kernels",
+      "title": "Speeding up PyTorch inference on Apple devices with AI-generated Metal kernels",
+      "publisher": "Gimlet Blog",
+      "date": "2025-09-03T17:03:35Z"
+    }
+  ],
+  "image": {
+    "url": "https://gimletlabs.ai/blog/images/ai-metal-kernels/pytorch_to_platforms.png",
+    "alt": "Speeding up PyTorch inference on Apple devices with AI-generated Metal kernels",
+    "credit": "Gimlet Blog"
+  },
+  "signals": {
+    "hn_id": "45118111",
+    "hn_points": 187,
+    "hn_comments": 30,
+    "feed_ids": [],
+    "description": "Our lab investigated whether frontier models can write optimized GPU kernels for Apple devices to speed up inference. We found that they can: our AI-generated Metal kernels were 1.24x faster across KernelBench v0.1 problems, and 1.87x faster across KernelBench v0 problems."
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:35:01Z"
+}

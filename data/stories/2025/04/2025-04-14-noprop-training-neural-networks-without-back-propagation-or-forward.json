@@ -1,0 +1,32 @@
+{
+  "id": "s-85f78586c569",
+  "slug": "noprop-training-neural-networks-without-back-propagation-or-forward",
+  "title": "NoProp: Training neural networks without back-propagation or forward-propagation",
+  "date": "2025-04-14T00:03:51Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2503.24322",
+      "title": "NoProp: Training neural networks without back-propagation or forward-propagation",
+      "publisher": "arXiv",
+      "date": "2025-04-14T00:03:51Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "43676837",
+    "hn_points": 161,
+    "hn_comments": 49,
+    "feed_ids": [],
+    "description": "The canonical deep learning approach for learning requires computing a gradient term at each block by back-propagating the error signal from the output towards each learnable parameter. Given the stacked structure of neural networks, where each block builds on the representation of the block below, this approach leads to hierarchical representations. More abstract features live on the top blocks…"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:31:01Z"
+}

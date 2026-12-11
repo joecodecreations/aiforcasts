@@ -1,0 +1,34 @@
+{
+  "id": "s-288999693049",
+  "slug": "svdquant-4-bit-quantization-powers-12b-flux-on-a-16gb-4090-gpu-with-3x",
+  "title": "SVDQuant: 4-Bit Quantization Powers 12B Flux on a 16GB 4090 GPU with 3x Speedup",
+  "date": "2024-11-09T07:46:22Z",
+  "category": "hardware",
+  "tags": [
+    "github"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://hanlab.mit.edu/blog/svdquant",
+      "title": "SVDQuant: 4-Bit Quantization Powers 12B Flux on a 16GB 4090 GPU with 3x Speedup",
+      "publisher": "hanlab.mit.edu",
+      "date": "2024-11-09T07:46:22Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "42093112",
+    "hn_points": 179,
+    "hn_comments": 65,
+    "feed_ids": [],
+    "description": "A new post-training training quantization paradigm for diffusion models, which quantize both the weights and activations of FLUX.1 to 4 bits, achieving 3.5× memory and 8.7× latency reduction on a 16GB laptop 4090 GPU. Code: https://www.github.com/mit-han-lab/nunchaku"
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:26:27Z"
+}

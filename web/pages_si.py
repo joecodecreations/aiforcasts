@@ -225,6 +225,104 @@ def _table(m: dict) -> tuple[list[str], list[list[str]], str]:
     return ["Date", "Model / system", "Organization", unit], rows, note
 
 
+def is_legal(m: dict) -> bool:
+    """legal-*.json files belong on /benchmarks/, not on this page."""
+    return str(m.get("id", "")).lower().startswith("legal") or str(m.get("_file", "")).lower().startswith("legal-")
+
+
+def enrich(ctx, m: dict) -> dict:
+    """Adds the server-rendered pieces every metric section uses (growth wording, headline, sparkline, table, source)."""
+    m["_g"] = growth(m)
+    m["_h"] = _headline(m)
+    sts, svs = _spark_points(m)
+    m["_spark"] = pd.spark(svs, w=180, h=34, log=m.get("scale") == "log", ts=sts)
+    m["_eta"] = _eta_cards(m)
+    m["_head"], m["_rows"], m["_table_note"] = _table(m)
+    m["_src"] = m.get("source") if isinstance(m.get("source"), dict) else {}
+    ds = [p["d"] for p in m["points"]] + [p["d"] for s in m["series"] for p in s["points"]]
+    m["_n"] = len(ds)
+    m["_label"] = (f"{m.get('title')}: {len(ds)} data points from {pd.src_date(min(ds))} to {pd.src_date(max(ds))}, "
+                   f"{'logarithmic' if m.get('scale') == 'log' else 'linear'} scale. {m['_g']['sentence']}").strip()
+    m["_url"] = ctx.u(f"/data/metrics/{m['_file']}")
+    return m
+
+
+def dataset_ld(ctx, m: dict, page_url: str) -> dict:
+    """schema.org Dataset node for one metric file (CC BY source, citation and the JSON download)."""
+    src = m.get("_src") or {}
+    node = {"@type": "Dataset", "@id": f"{page_url}#m-{m['id']}", "name": str(m.get("title") or m["id"]),
+            "description": str(m.get("answer") or m.get("question") or m.get("title") or m["id"])[:5000],
+            "url": f"{page_url}#m-{m['id']}", "isAccessibleForFree": True,
+            "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json",
+                              "contentUrl": ctx.abs_url(ctx.u(f"/data/metrics/{m['_file']}"))}],
+            "publisher": {"@id": f"{ctx.site_url}/#org"}}
+    if src.get("url"):
+        node["isBasedOn"] = src["url"]
+    if src.get("license_url") or src.get("license"):
+        node["license"] = src.get("license_url") or src.get("license")
+    if src.get("citation"):
+        node["citation"] = src["citation"]
+    if src.get("name"):
+        node["creator"] = {"@type": "Organization", "name": src["name"]}
+    if m.get("fetched"):
+        node["dateModified"] = str(m["fetched"])
+    return node
+
+
+def _pdate(d: str) -> date:
+    d = str(d)
+    return pd.d_parse(d + ("-01-01" if len(d) == 4 else "-01" if len(d) == 7 else ""))
+
+
+SATURATION = ((90, "Nearly solved"), (50, "Partly solved"), (0, "Mostly unsolved"))
+
+
+def bench_rows(m: dict | None, today: date) -> list[dict]:
+    """One row per benchmark series: best score to date, who set it and when, saturation and the 12-month change.
+    Series points are best-to-date records, so the best is the highest value (pct, 0-100)."""
+    if not m:
+        return []
+    cut = today - timedelta(days=365)
+    out = []
+    for i, s in enumerate(m["series"]):
+        pts = sorted(s["points"], key=lambda p: str(p["d"]))
+        try:
+            dated = [(p, _pdate(p["d"])) for p in pts]
+        except ValueError:
+            continue
+        best = max(pts, key=lambda p: (p["v"], str(p["d"])))   # a tie goes to the newest model, as in the file's records
+        before = [p for p, d in dated if d <= cut]
+        prev = max((p["v"] for p in before), default=None)
+        recent = [p for p, d in dated if d > cut]
+        v = best["v"]
+        status = next(lbl for lim, lbl in SATURATION if v >= lim)
+        if prev is None:
+            change, change_t = None, f"First tracked {pd.src_date(pts[0]['d'])}"
+        elif v > prev:
+            change, change_t = round(v - prev, 1), f"{pd.signed(v - prev)} pts in 12 months"
+        else:
+            change, change_t = 0.0, "No new record in 12 months"
+        name = str(s.get("name") or s.get("key") or f"Series {i + 1}")
+        short, _, what = name.partition(" (")
+        out.append({"i": i, "key": s.get("key") or f"s{i}", "name": name, "short": short, "what": what.rstrip(")"),
+                    "v": v, "value": pd.fmt_num(m.get("format"), v), "label": best.get("label") or "",
+                    "org": best.get("org") or "", "d": best["d"], "date": pd.src_date(best["d"]), "status": status,
+                    "solved": v >= 90, "change": change, "change_t": change_t, "records": len(pts),
+                    "records_12m": len(recent), "first": pd.src_date(pts[0]["d"]), "d0": str(pts[0]["d"]),
+                    "spark": pd.spark([p["v"] for p in pts], w=160, h=30, lo=0, hi=100,
+                                      ts=[d.toordinal() for _, d in dated])})
+    return out
+
+
+def bench_summary(rows: list[dict]) -> dict | None:
+    """Headline for the glance card and /data/: newest record and how many benchmarks are above 90%."""
+    if not rows:
+        return None
+    newest = max(rows, key=lambda r: str(r["d"]))
+    return {"n": len(rows), "solved": sum(r["solved"] for r in rows), "newest": newest,
+            "lowest": min(rows, key=lambda r: r["v"])}
+
+
 def _find(metrics: list[dict], *keys: str) -> dict | None:
     for k in keys:
         for m in metrics:
@@ -237,23 +335,9 @@ def _find(metrics: list[dict], *keys: str) -> dict | None:
 
 def build(ctx) -> None:
     metrics, milestones, publish = load_metrics(metrics_dir(ctx))
-    for f in publish:
+    for f in publish:   # every file, legal-*.json included (those are charted on /benchmarks/)
         ctx.write(f"/data/metrics/{f.name}", f.read_bytes())
-
-    for m in metrics:
-        m["_g"] = growth(m)
-        m["_h"] = _headline(m)
-        sts, svs = _spark_points(m)
-        m["_spark"] = pd.spark(svs, w=180, h=34, log=m.get("scale") == "log", ts=sts)
-        m["_eta"] = _eta_cards(m)
-        m["_head"], m["_rows"], m["_table_note"] = _table(m)
-        src = m.get("source") if isinstance(m.get("source"), dict) else {}
-        m["_src"] = src
-        n = len(m["points"]) + sum(len(s["points"]) for s in m["series"])
-        ds = [p["d"] for p in m["points"]] + [p["d"] for s in m["series"] for p in s["points"]]
-        m["_n"] = n
-        m["_label"] = (f"{m.get('title')}: {n} data points from {pd.src_date(min(ds))} to {pd.src_date(max(ds))}, "
-                       f"{'logarithmic' if m.get('scale') == 'log' else 'linear'} scale. {m['_g']['sentence']}").strip()
+    metrics = [enrich(ctx, m) for m in metrics if not is_legal(m)]
 
     horizon = _find(metrics, "horizon", "metr")
     compute = _find(metrics, "training-compute", "compute")
@@ -335,26 +419,7 @@ def build(ctx) -> None:
            f"{news['year_good_pct']}% of them are Good AI." if si_year and news["year_good_pct"] is not None else ".")))
 
     page_url = ctx.abs_url(ctx.u(PATH))
-    datasets = []
-    for m in metrics:
-        src = m["_src"]
-        node = {"@type": "Dataset", "@id": f"{page_url}#m-{m['id']}", "name": str(m.get("title") or m["id"]),
-                "description": str(m.get("answer") or m.get("question") or m.get("title"))[:5000] or str(m["id"]),
-                "url": f"{page_url}#m-{m['id']}", "isAccessibleForFree": True,
-                "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json",
-                                  "contentUrl": ctx.abs_url(ctx.u(f"/data/metrics/{m['_file']}"))}],
-                "publisher": {"@id": f"{ctx.site_url}/#org"}}
-        if src.get("url"):
-            node["isBasedOn"] = src["url"]
-        if src.get("license_url") or src.get("license"):
-            node["license"] = src.get("license_url") or src.get("license")
-        if src.get("citation"):
-            node["citation"] = src["citation"]
-        if src.get("name"):
-            node["creator"] = {"@type": "Organization", "name": src["name"]}
-        if m.get("fetched"):
-            node["dateModified"] = str(m["fetched"])
-        datasets.append(node)
+    datasets = [dataset_ld(ctx, m, page_url) for m in metrics]
     description = ("How fast is AI growing? Charts of training compute, data, model size, cost, hardware, benchmarks and the "
                    "length of tasks AI can do, from public datasets, with trends and clearly labeled extrapolations.")
     if horizon and horizon["_g"]["double"]:
@@ -368,8 +433,6 @@ def build(ctx) -> None:
     jsonld = ctx.ld(ctx.org_ld(), webpage, *datasets, faq_ld,
                     ctx.breadcrumbs_ld([("Home", "/"), ("Data", "/data/"), ("Superintelligence watch", PATH)]))
 
-    for m in metrics:
-        m["_url"] = ctx.u(f"/data/metrics/{m['_file']}")
     payload = {"today": latest_day.isoformat(), "news": [[r["m"], r["good"], r["bad"], r["all"]] for r in news_rows]}
     ctx.render(
         "superintelligence.html", PATH, title=TITLE, description=description,

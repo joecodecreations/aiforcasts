@@ -1,0 +1,36 @@
+{
+  "id": "s-8b9bc0ba53a3",
+  "slug": "top-model-scores-may-be-skewed-by-git-history-leaks-in-swe-bench",
+  "title": "Top model scores may be skewed by Git history leaks in SWE-bench",
+  "date": "2025-09-11T18:32:23Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/SWE-bench/SWE-bench/issues/465",
+      "title": "Top model scores may be skewed by Git history leaks in SWE-bench",
+      "publisher": "GitHub",
+      "date": "2025-09-11T18:32:23Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/05a149b3024209afc7b02fae6e0401048ff0226e176948c31e0f293917bb3b35/SWE-bench/SWE-bench/issues/465",
+    "alt": "We've identified multiple loopholes with SWE Bench Verified where agents may look at future repository state (by querying it directly or through a variety of methods), and cases in which future rep...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "45214670",
+    "hn_points": 466,
+    "hn_comments": 153,
+    "feed_ids": [],
+    "description": "We've identified multiple loopholes with SWE Bench Verified where agents may look at future repository state (by querying it directly or through a variety of methods), and cases in which future rep..."
+  },
+  "importance": 45,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:35:10Z"
+}

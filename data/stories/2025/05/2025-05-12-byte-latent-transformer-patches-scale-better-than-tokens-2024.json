@@ -1,0 +1,32 @@
+{
+  "id": "s-1cb6eec30c84",
+  "slug": "byte-latent-transformer-patches-scale-better-than-tokens-2024",
+  "title": "Byte latent transformer: Patches scale better than tokens (2024)",
+  "date": "2025-05-12T16:55:39Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2412.09871",
+      "title": "Byte latent transformer: Patches scale better than tokens (2024)",
+      "publisher": "arXiv",
+      "date": "2025-05-12T16:55:39Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "43965099",
+    "hn_points": 107,
+    "hn_comments": 22,
+    "feed_ids": [],
+    "description": "We introduce the Byte Latent Transformer (BLT), a new byte-level LLM architecture that, for the first time, matches tokenization-based LLM performance at scale with significant improvements in inference efficiency and robustness. BLT encodes bytes into dynamically sized patches, which serve as the primary units of computation. Patches are segmented based on the entropy of the next byte…"
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:31:41Z"
+}

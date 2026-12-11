@@ -1,0 +1,32 @@
+{
+  "id": "s-766ec869de9a",
+  "slug": "show-hn-a-gpu-accelerated-binary-vector-index",
+  "title": "Show HN: A GPU-accelerated binary vector index",
+  "date": "2025-02-17T00:45:01Z",
+  "category": "hardware",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://rlafuente.com/post?post=2024-6-12-a-binary-vector-store",
+      "title": "Show HN: A GPU-accelerated binary vector index",
+      "publisher": "rlafuente.com",
+      "date": "2025-02-17T00:45:01Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "43073527",
+    "hn_points": 65,
+    "hn_comments": 7,
+    "feed_ids": [],
+    "description": "This is a vector index I built that supports insertion and k-nearest neighbors (k-NN) querying, optimized for GPUs. It operates entirely in CUDA and can process queries on half a billion vectors in under 200 milliseconds. The codebase is structured as a standalone library with an HTTP API for remote access. It’s intended for high-performance search tasks—think similarity search, AI model…"
+  },
+  "importance": 29,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:29:10Z"
+}

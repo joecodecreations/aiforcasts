@@ -1,0 +1,32 @@
+{
+  "id": "s-1e3b79d55ca9",
+  "slug": "self-adapting-language-models",
+  "title": "Self-Adapting Language Models",
+  "date": "2025-06-13T19:03:42Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2506.10943",
+      "title": "Self-Adapting Language Models",
+      "publisher": "arXiv",
+      "date": "2025-06-13T19:03:42Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "44271284",
+    "hn_points": 246,
+    "hn_comments": 73,
+    "feed_ids": [],
+    "description": "Large language models (LLMs) are powerful but static; they lack mechanisms to adapt their weights in response to new tasks, knowledge, or examples. We introduce Self-Adapting LLMs (SEAL), a framework that enables LLMs to self-adapt by generating their own finetuning data and update directives. Given a new input, the model produces a self-edit-a generation that may restructure the information in…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:32:15Z"
+}

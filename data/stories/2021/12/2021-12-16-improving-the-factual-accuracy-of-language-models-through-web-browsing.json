@@ -1,16 +1,26 @@
 {
   "id": "s-f5a93ddae32b",
   "slug": "improving-the-factual-accuracy-of-language-models-through-web-browsing",
-  "title": "Improving the factual accuracy of language models through web browsing",
+  "title": "OpenAI improves GPT-3 factual answers with web browsing",
   "date": "2021-12-16T17:27:33Z",
-  "category": "models",
+  "category": "research",
   "tags": [
+    "openai",
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "OpenAI reports it adapted GPT-3 to reply more accurately to open-ended questions by relying on a text-based web browser. The work targets better factual answers from the language model.",
+  "key_points": [
+    "OpenAI adapted GPT-3 for more accurate open-ended answers",
+    "The approach uses a text-based web browser",
+    "The goal is higher factual accuracy in responses"
+  ],
+  "why_it_matters": "Builders and users of language models gain a path to answers grounded in live web text.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Better factual accuracy reduces wrong answers from language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/blog/improving-factual-accuracy/",
@@ -33,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

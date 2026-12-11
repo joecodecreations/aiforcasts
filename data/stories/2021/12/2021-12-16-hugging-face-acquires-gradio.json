@@ -1,19 +1,23 @@
 {
   "id": "s-de68cd7a0172",
   "slug": "hugging-face-acquires-gradio",
-  "title": "Hugging Face Acquires Gradio",
+  "title": "Hugging Face acquires Gradio",
   "date": "2021-12-16T18:14:01Z",
   "category": "funding",
   "tags": [
-    "hugging-face"
+    "hugging face",
+    "gradio"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to gradio.app, Hugging Face has bought Gradio. The publisher announced the deal in a post stating that Gradio is now part of Hugging Face.",
+  "key_points": [
+    "gradio.app reports Hugging Face bought Gradio",
+    "The deal places Gradio under Hugging Face"
+  ],
+  "why_it_matters": "Builders who rely on Gradio demos now face a single owner tied to Hugging Face tooling.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "Hugging Face acquiring Gradio expands open tooling and easier model interface access",
+    "score": 15,
+    "why": "An open ML demo stack joins a widely used model hub.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

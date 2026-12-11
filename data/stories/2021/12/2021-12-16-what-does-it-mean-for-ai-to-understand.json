@@ -1,17 +1,21 @@
 {
   "id": "s-51307e907197",
   "slug": "what-does-it-mean-for-ai-to-understand",
-  "title": "What Does It Mean for AI to Understand?",
+  "title": "True tests of AI understanding remain hard to design",
   "date": "2021-12-16T14:52:00Z",
-  "category": "science",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Quanta Magazine examines what it would mean for AI to understand. The piece notes that systems can appear to grasp data while a genuine test of machine knowledge is still hard to devise.",
+  "key_points": [
+    "Quanta Magazine probes what AI understanding would require",
+    "Seeming to grasp data is easier than proving real knowledge",
+    "Designing a true machine-knowledge test has proved difficult"
+  ],
+  "why_it_matters": "Researchers and regulators need clearer tests before treating model behavior as real understanding.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Philosophical science piece on AI understanding is mild research framing, not harm",
+    "score": 5,
+    "why": "Clearer tests of understanding help set honest expectations for AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

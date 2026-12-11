@@ -1,0 +1,37 @@
+{# Shared pieces for metric charts (/superintelligence/, /benchmarks/, /data/). Charts load lazily from /data/metrics/*.json
+   through AIFC.autoload(); every figure keeps a server-rendered table, its notes, source, license and citation. #}
+
+{% macro src_line(m) -%}{% set src = m._src %}
+{% if src %}<p class="si-src">Source: {% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.name }}{% if src.dataset %}, {{ src.dataset }}{% endif %}</a>{% else %}{{ src.name }}{% endif %}{% if src.license %} · License: {% if src.license_url %}<a href="{{ src.license_url }}" rel="license noopener">{{ src.license }}</a>{% else %}{{ src.license }}{% endif %}{% endif %}{% if m.fetched %} · Fetched {{ src_date(m.fetched) }}{% endif %} · <a href="{{ m._url }}">Data (JSON)</a>{% if src.citation %}<span class="si-cite">{{ src.citation }}</span>{% endif %}</p>{% endif %}
+{%- endmacro %}
+
+{% macro data_table(m) -%}
+<details class="viz-data"><summary>Data table ({{ m._rows|length }} rows)</summary>
+  {% if m._table_note %}<p class="viz-cap">{{ m._table_note }}</p>{% endif %}
+  <div class="viz-table-wrap"><table class="viz-table">
+    <thead><tr>{% for h in m._head %}<th scope="col"{% if loop.last %} class="num"{% endif %}>{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in m._rows %}<tr>{% for c in r %}{% if loop.first %}<th scope="row">{{ c }}</th>{% else %}<td{% if loop.last %} class="num"{% endif %}>{{ c }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+</details>
+{%- endmacro %}
+
+{% macro eta_cards(m, cls="si-eta si-eta-sm") -%}
+<ul class="{{ cls }}">
+  {% for x in m._eta %}<li class="viz-card"><p class="si-eta-l">{{ x.label }}</p><p class="si-eta-v">{{ x.when }}</p><p class="si-eta-n">{{ x.note }}</p></li>{% endfor %}
+</ul>
+{%- endmacro %}
+
+{# A full chart figure: plot, trend caption, optional ETA cards, notes, source line and data table. #}
+{% macro figure(m, opts=None, etas=True, more=None, cap=None) -%}
+<figure class="viz viz-card">
+  <div class="viz-plot viz-plot-metric" data-metric="{{ m._url }}" data-label="{{ m._label }}"{% if opts %} data-opts='{{ opts|tojson }}'{% endif %}></div>
+  <noscript><p class="viz-empty">The interactive chart needs JavaScript. The data table below has the numbers.</p></noscript>
+  {% if m._g.sentence %}<figcaption class="viz-cap">{{ m._g.sentence }}{% if m.trend and m.trend.method %} Method: {{ m.trend.method }}.{% endif %} The dashed line extends the fitted trend past the latest data: an extrapolation, not a prediction.</figcaption>{% endif %}
+  {% if cap %}<p class="viz-cap">{{ cap }}</p>{% endif %}
+  {% if etas and m._eta %}{{ eta_cards(m) }}{% endif %}
+  {% if m.notes %}<p class="si-notes"><b>Notes.</b> {{ m.notes }}</p>{% endif %}
+  {% if more %}<p class="si-more"><a href="{{ more[1] }}">{{ more[0] }} →</a></p>{% endif %}
+  {{ src_line(m) }}
+  {{ data_table(m) }}
+</figure>
+{%- endmacro %}

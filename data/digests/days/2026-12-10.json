@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "title": "Google introduces Gemini Transcribe 1 and Live 1 as DeepMind ships AlphaFold Kinome",
-  "intro": "Google has introduced Gemini Transcribe 1 and Live 1, two audio models for more accurate streaming for voice agents that cut costs and lower error rates. The models handle batch jobs lasting up to 8 hours and can bias up to 1,000 terms. Google DeepMind also released AlphaFold Kinome, built on AlphaFold 3, to forecast how kinases turn proteins on and off in cellular signaling.",
+  "intro": "Google launched Gemini Transcribe 1 and Live 1, two audio models for more accurate streaming in voice agents, with lower costs and error rates, batch jobs up to 8 hours, and biasing for up to 1,000 terms. Google DeepMind also released AlphaFold Kinome, built on AlphaFold 3 to forecast how kinases switch proteins on and off. GitLab 19.2 now places agent-facing prompts in every issue with no opt-out.",
   "top": [
     "s-943cb21e642c",
     "s-309d0c9ecfc1",
@@ -48,11 +48,13 @@
     "hacking": [
       "s-a11d57f90ec8"
     ],
+    "legal": [
+      "s-b276a875d4d0"
+    ],
     "policy": [
       "s-1eeca6e0621d",
       "s-19f07b3c74b5",
-      "s-4248453aa424",
-      "s-b276a875d4d0"
+      "s-4248453aa424"
     ],
     "hardware": [
       "s-3ac56687aa83",
@@ -89,8 +91,8 @@
   "ai": {
     "provider": "cli:grok",
     "model": "default",
-    "at": "2026-12-11T07:38:18Z",
+    "at": "2026-12-11T08:25:57Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-11T07:38:18Z"
+  "updated": "2026-12-11T08:25:57Z"
 }

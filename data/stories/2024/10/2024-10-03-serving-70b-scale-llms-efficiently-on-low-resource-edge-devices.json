@@ -1,0 +1,32 @@
+{
+  "id": "s-edc380dbb22e",
+  "slug": "serving-70b-scale-llms-efficiently-on-low-resource-edge-devices",
+  "title": "Serving 70B-scale LLMs efficiently on low-resource edge devices",
+  "date": "2024-10-03T14:11:20Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2410.00531",
+      "title": "Serving 70B-scale LLMs efficiently on low-resource edge devices",
+      "publisher": "arXiv",
+      "date": "2024-10-03T14:11:20Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "41730983",
+    "hn_points": 248,
+    "hn_comments": 58,
+    "feed_ids": [],
+    "description": "Large model inference is shifting from cloud to edge due to concerns about the privacy of user interaction data. However, edge devices often struggle with limited computing power, memory, and bandwidth, requiring collaboration across multiple devices to run and speed up LLM inference. Pipeline parallelism, the mainstream solution, is inefficient for single-user scenarios, while tensor…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:25:20Z"
+}

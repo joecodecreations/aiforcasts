@@ -1,0 +1,38 @@
+{
+  "id": "s-f5f46f80d649",
+  "slug": "exposed-deepseek-database-leaking-sensitive-information-including-chat",
+  "title": "Exposed DeepSeek database leaking sensitive information, including chat history",
+  "date": "2025-01-29T21:25:36Z",
+  "category": "models",
+  "tags": [
+    "deepseek"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak",
+      "title": "Exposed DeepSeek database leaking sensitive information, including chat history",
+      "publisher": "wiz.io",
+      "date": "2025-01-29T21:25:36Z"
+    }
+  ],
+  "image": {
+    "url": "https://www.datocms-assets.com/75231/1738180897-ds-2x.png?fm=webp",
+    "alt": "Exposed DeepSeek database leaking sensitive information, including chat history",
+    "credit": "wiz.io"
+  },
+  "signals": {
+    "hn_id": "42871371",
+    "hn_points": 707,
+    "hn_comments": 474,
+    "feed_ids": [],
+    "description": "A publicly accessible database belonging to DeepSeek allowed full control over database operations, including the ability to access internal data. The exposure includes over a million lines of log streams with highly sensitive information."
+  },
+  "importance": 50,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:28:40Z"
+}

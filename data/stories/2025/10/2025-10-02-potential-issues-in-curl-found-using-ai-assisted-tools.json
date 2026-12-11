@@ -1,0 +1,32 @@
+{
+  "id": "s-d8e110814ce8",
+  "slug": "potential-issues-in-curl-found-using-ai-assisted-tools",
+  "title": "Potential issues in curl found using AI assisted tools",
+  "date": "2025-10-02T13:29:55Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://mastodon.social/@bagder/115241241075258997",
+      "title": "Potential issues in curl found using AI assisted tools",
+      "publisher": "Mastodon.social",
+      "date": "2025-10-02T13:29:55Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "45449348",
+    "hn_points": 547,
+    "hn_comments": 189,
+    "feed_ids": [],
+    "description": "Joshua Rogers sent us a *massive* list of potential issues in #curl that he found using his set of AI assisted tools. Code analyzer style nits all over. Mostly smaller bugs, but still bugs and there could be one or two actual security flaws in there. Actually truly awesome findings. I have already landed 22(!) bugfixes thanks to this, and I have over twice that amount of issues left to go…"
+  },
+  "importance": 47,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:35:49Z"
+}

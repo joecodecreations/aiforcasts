@@ -1,17 +1,23 @@
 {
   "id": "s-2e08d0c2d574",
   "slug": "do-large-language-models-understand-us",
-  "title": "Do large language models understand us?",
+  "title": "Medium article examines whether large language models understand people",
   "date": "2021-12-17T07:21:41Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "medium",
+    "large language models"
+  ],
+  "summary": "A December 2021 post on Medium examines whether large language models understand people. The article explores the extent of comprehension achieved by large language models during human interaction.",
+  "key_points": [
+    "Medium published a piece in December 2021 examining whether large language models understand people",
+    "The discussion centers on the level of comprehension achieved by large language models"
+  ],
+  "why_it_matters": "Clarifying whether large language models truly understand people helps developers, users, and regulators set realistic expectations for relying on these systems.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Inquiry into whether language models understand language is mild scientific discussion",
+    "score": 5,
+    "why": "Examining whether language models understand people supports more informed and careful use of AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:25:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:17Z"
 }

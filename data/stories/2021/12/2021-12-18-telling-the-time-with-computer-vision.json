@@ -3,12 +3,20 @@
   "slug": "telling-the-time-with-computer-vision",
   "title": "Telling the time with computer vision",
   "date": "2021-12-18T16:25:20Z",
-  "category": "companies",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A post on blog.jinay.dev details a computer vision project designed to read the time from an analog clock, describing the method as an overengineered approach.",
+  "key_points": [
+    "The project uses computer vision techniques to read an analog clock",
+    "The author on blog.jinay.dev describes the implementation as an overengineered approach"
+  ],
+  "why_it_matters": "Hands-on computer vision projects illustrate practical ways developers apply image recognition to everyday physical objects.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Independent computer vision projects demonstrate accessible experimentation with image recognition.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.jinay.dev/posts/timekeeper/",
@@ -27,6 +35,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:59Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:25:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:17Z"
 }

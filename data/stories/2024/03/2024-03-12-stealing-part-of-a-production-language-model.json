@@ -12,7 +12,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Demonstrates a security attack capable of extracting parameters from production language models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2403.06634",

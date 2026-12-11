@@ -275,6 +275,22 @@ def _faq(o: dict, win: dict, cats: list, dense_from: str | None, strong: float |
     return faq
 
 
+def _bench(ctx) -> tuple[dict | None, list, dict | None]:
+    """Benchmarks block for /data/: (metric, rows, summary) from data/metrics/benchmarks.json, or (None, [], None)."""
+    import importlib.util
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("aif_pages_si_lib_d", Path(__file__).with_name("pages_si.py"))
+    si = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(si)
+    metrics, _, _ = si.load_metrics(si.metrics_dir(ctx))
+    m = next((x for x in metrics if x.get("id") == "benchmarks"), None)
+    if not m:
+        return None, [], None
+    si.enrich(ctx, m)
+    rows = si.bench_rows(m, ctx.build_time.date())
+    return m, rows, si.bench_summary(rows)
+
+
 def build(ctx) -> None:
     o = ctx.outlook
     if not o or not o.get("daily"):
@@ -365,6 +381,7 @@ def build(ctx) -> None:
                "about": {"@id": page_url + "#dataset"}}
     jsonld = ctx.ld(ctx.org_ld(), webpage, dataset, faq_ld, ctx.breadcrumbs_ld([("Home", "/"), ("Data", "/data/")]))
 
+    bench, bench_rows, bench_summ = _bench(ctx)
     ctx.render(
         "data.html", "/data/", title=title, description=description,
         og_image=ctx.abs_url(ctx.u("/static/img/og-default.png")), jsonld=jsonld,
@@ -372,7 +389,8 @@ def build(ctx) -> None:
         range_name=RANGE_NAMES[DEFAULT_RANGE], ranges=RANGES, best_wk=best_wk, worst_wk=worst_wk,
         cal_months=cal_months, cal_n=cal_n, cal_avg=cal_avg, cal_best=cal_best, cal_worst=cal_worst, cal_start=cal_start,
         cats=cats, topics=topics, top_notable=top_notable, cat_short=cat_short, faq=faq, payload=payload,
-        d_fmt=d_fmt, d_parse=d_parse, signed=signed, dense_from=dense_from,
+        d_fmt=d_fmt, d_parse=d_parse, signed=signed, dense_from=dense_from, src_date=src_date,
+        bench=bench, bench_rows=bench_rows, bench_summ=bench_summ,
         charts_css_v=ctx.asset_hash(ctx.web / "static/css/charts.css"),
         charts_js_v=ctx.asset_hash(ctx.web / "static/js/charts.js"),
     )

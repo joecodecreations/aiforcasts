@@ -1,0 +1,44 @@
+{
+  "id": "s-b8fc4b9c4863",
+  "slug": "show-hn-cloud-ready-postgres-mcp-server",
+  "title": "Show HN: Cloud-Ready Postgres MCP Server",
+  "date": "2025-03-30T03:14:36Z",
+  "category": "open-source",
+  "tags": [
+    "mcp"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/stuzero/pg-mcp",
+      "title": "Show HN: Cloud-Ready Postgres MCP Server",
+      "publisher": "GitHub",
+      "date": "2025-03-30T03:14:36Z"
+    },
+    {
+      "url": "https://github.com/lharries/whatsapp-mcp",
+      "title": "Show HN: WhatsApp MCP Server",
+      "publisher": "GitHub",
+      "date": "2025-03-31T09:32:54Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/bd4e9a8a8146c2cd732a57acb7d0d3e8bbdd816879a794cc7c421c7617bc01cb/stuzero/pg-mcp",
+    "alt": "Show HN: Cloud-Ready Postgres MCP Server",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "43532967",
+    "hn_points": 229,
+    "hn_comments": 138,
+    "feed_ids": [],
+    "description": "Hey HN, I built pg-mcp, a Model Context Protocol (MCP) server for PostgreSQL that provides structured schema inspection and query execution for LLMs and agents. It's multi-tenant and runs over HTTP/SSE (not stdio) Features - Supports multiple database connections from multiple agents - Schema Introspection: Returns table structures, types, indexes and constraints; enriched with descriptions from…"
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:30:04Z"
+}

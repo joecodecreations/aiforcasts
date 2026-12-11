@@ -1,0 +1,36 @@
+{
+  "id": "s-182d0e6d05e8",
+  "slug": "complete-silence-is-always-hallucinated-as-in-arabic",
+  "title": "Complete silence is always hallucinated as \"ترجمة نانسي قنقر\" in Arabic",
+  "date": "2025-07-22T05:42:10Z",
+  "category": "open-source",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/openai/whisper/discussions/2608",
+      "title": "Complete silence is always hallucinated as \"ترجمة نانسي قنقر\" in Arabic",
+      "publisher": "GitHub",
+      "date": "2025-07-22T05:42:10Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/7ce7bb1684a8c367e39706a39afa4a610846caba5c06d392e6a3599d964f06f8/openai/whisper/discussions/2608",
+    "alt": "If you generate complete silence in a wav file and run whisper on it, it will always hallucinate the same thing ffmpeg -f lavfi -i anullsrc=r=44100:cl=stereo -t 30 silence.wav whisper ./silence.wav...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "44643564",
+    "hn_points": 568,
+    "hn_comments": 340,
+    "feed_ids": [],
+    "description": "If you generate complete silence in a wav file and run whisper on it, it will always hallucinate the same thing ffmpeg -f lavfi -i anullsrc=r=44100:cl=stereo -t 30 silence.wav whisper ./silence.wav..."
+  },
+  "importance": 48,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:33:30Z"
+}

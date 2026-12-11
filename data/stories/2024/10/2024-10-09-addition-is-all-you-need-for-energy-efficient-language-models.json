@@ -1,0 +1,32 @@
+{
+  "id": "s-b8454ced9336",
+  "slug": "addition-is-all-you-need-for-energy-efficient-language-models",
+  "title": "Addition is all you need for energy-efficient language models",
+  "date": "2024-10-09T04:47:40Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2410.00907",
+      "title": "Addition is all you need for energy-efficient language models",
+      "publisher": "arXiv",
+      "date": "2024-10-09T04:47:40Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "41784591",
+    "hn_points": 334,
+    "hn_comments": 126,
+    "feed_ids": [],
+    "description": "Large neural networks spend most computation on floating point tensor multiplications. In this work, we find that a floating point multiplier can be approximated by one integer adder with high precision. We propose the linear-complexity multiplication L-Mul algorithm that approximates floating point number multiplication with integer addition operations. The new algorithm costs significantly…"
+  },
+  "importance": 43,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:25:29Z"
+}

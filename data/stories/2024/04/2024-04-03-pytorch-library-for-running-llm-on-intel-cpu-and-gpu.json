@@ -15,7 +15,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "PyTorch library runs LLMs on Intel CPUs and GPUs, cheaper access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/intel-analytics/ipex-llm",

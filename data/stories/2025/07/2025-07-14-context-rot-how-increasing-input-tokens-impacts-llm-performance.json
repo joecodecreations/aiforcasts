@@ -1,0 +1,38 @@
+{
+  "id": "s-aaba40cfb015",
+  "slug": "context-rot-how-increasing-input-tokens-impacts-llm-performance",
+  "title": "Context Rot: How increasing input tokens impacts LLM performance",
+  "date": "2025-07-14T19:25:15Z",
+  "category": "models",
+  "tags": [
+    "gpt-4.1"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://research.trychroma.com/context-rot",
+      "title": "Context Rot: How increasing input tokens impacts LLM performance",
+      "publisher": "research.trychroma.com",
+      "date": "2025-07-14T19:25:15Z"
+    }
+  ],
+  "image": {
+    "url": "https://www.trychroma.com/img/context_rot/card.png",
+    "alt": "Context Rot: How increasing input tokens impacts LLM performance",
+    "credit": "research.trychroma.com"
+  },
+  "signals": {
+    "hn_id": "44564248",
+    "hn_points": 260,
+    "hn_comments": 59,
+    "feed_ids": [],
+    "description": "Large Language Models (LLMs) are typically presumed to process context uniformly—that is, the model should handle the 10,000th token just as reliably as the 100th. However, in practice, this assumption does not hold. We observe that model performance varies significantly as input length changes, even on simple tasks. In this report, we evaluate 18 LLMs, including the state-of-the-art GPT-4.1…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:33:20Z"
+}

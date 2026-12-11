@@ -1,19 +1,23 @@
 {
   "id": "s-161713df213d",
   "slug": "customizing-gpt-3-for-your-application",
-  "title": "Customizing GPT-3 for Your Application",
+  "title": "Customizing GPT-3 for your application",
   "date": "2021-12-14T17:08:14Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "openai",
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI describes how developers can customize GPT-3 for their own applications. Fine-tuning, the company says, can be done with a single command.",
+  "key_points": [
+    "OpenAI outlines customizing GPT-3 for applications",
+    "Fine-tuning is available via a single command"
+  ],
+  "why_it_matters": "Product teams can adapt GPT-3 to their tasks with a simpler fine-tuning workflow.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Guide to customizing GPT-3 for apps is routine productivity and access help",
+    "why": "Easier fine-tuning helps teams tailor GPT-3 to specific applications.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:41:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:25:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:26Z"
 }

@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% import "_metricviz.html" as mv with context %}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/charts.css') }}?v={{ charts_css_v }}">{% endblock %}
+{% block main %}
+<script>document.documentElement.classList.add("viz-js")</script>
+<div class="viz-page">
+<section class="wrap si-hero">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/data/') }}">Data</a> <span>/</span> <span>Benchmarks</span></nav>
+  <p class="kicker">Benchmarks</p>
+  <h1 class="page-title">AI benchmarks: how good is AI, test by test</h1>
+  <p class="page-dek">A benchmark is a fixed test, run the same way on every AI model, so scores can be compared over time. These charts follow the best score to date on hard tests of science, math and coding, the overall measures that combine them, and how AI does on legal work. Every number comes from a public dataset, cited under its chart.</p>
+  {% if summ %}
+  <p class="bm-sum"><b>{{ summ.solved }} of {{ summ.n }}</b> general benchmarks have a best score of 90% or more. Newest record: <b>{{ summ.newest.label }}</b>, {{ summ.newest.value }} on {{ summ.newest.short }} ({{ summ.newest.date }}).</p>
+  {% endif %}
+
+  {% if rows %}
+  <h2 class="section-h">Best score so far, by benchmark</h2>
+  {% set n = rows|length %}
+  <ul class="bm-tiles" style="--bm-cols:{{ n if n <= 4 else 3 if n % 3 == 0 else 4 if n % 4 == 0 else 5 if n % 5 == 0 else 4 }}">
+    {% for r in rows %}
+    <li class="viz-card bm-tile">
+      <a href="#b-{{ r.key }}">
+        <span class="bm-name"><i class="viz-key viz-key-line" style="background:var(--viz-s{{ r.i % 8 + 1 }})"></i>{{ r.short }}</span>
+        {% if r.what %}<span class="bm-what">{{ r.what }}</span>{% endif %}
+        <span class="bm-v">{{ r.value }}</span>
+        <span class="bm-by">{{ r.label }}{% if r.org %} · {{ r.org }}{% endif %} · {{ r.date }}</span>
+        <span class="bm-meta"><span class="bm-status{% if r.solved %} bm-solved{% endif %}">{{ r.status }}</span><span class="bm-chg">{{ r.change_t }}</span></span>
+        {% if r.spark %}<svg class="viz-spark" viewBox="0 0 {{ r.spark.w }} {{ r.spark.h }}" width="100%" height="{{ r.spark.h }}" preserveAspectRatio="none" aria-hidden="true"><path class="viz-spark-line" d="{{ r.spark.d }}" vector-effect="non-scaling-stroke"/></svg>{% endif %}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="viz-cap">Status: 90% or more = nearly solved, 50–89% = partly solved, under 50% = mostly unsolved. The change compares today's best score with the best score 12 months ago. Records are dated by the model's release.</p>
+  {% else %}
+  <div class="si-pending viz-card"><p>The benchmark dataset is being refreshed and will appear here after the next update. The news and legal sections below are current.</p></div>
+  {% endif %}
+</section>
+
+{% if bench %}
+<section class="wrap si-metric" id="m-{{ bench.id }}" aria-labelledby="all-h">
+  <p class="kicker">All general benchmarks</p>
+  <h2 class="si-metric-h" id="all-h">{{ bench.question or "How close is AI to maxing out the hardest tests?" }}</h2>
+  {% if bench.answer %}<p class="si-answer">{{ bench.answer }}</p>{% endif %}
+  {{ mv.figure(bench, opts={"step": true, "toggle": true}, etas=False, cap="Each line steps up when a model sets a new best score and stays flat until the next record. Click a name in the legend to hide or show that benchmark; colors stay with their benchmark.") }}
+
+  <h3 class="side-h bm-sm-h">One chart per benchmark</h3>
+  <ul class="bm-grid">
+    {% for r in rows %}
+    <li class="viz-card bm-cell" id="b-{{ r.key }}">
+      <h4 class="bm-cell-h"><i class="viz-key viz-key-line" style="background:var(--viz-s{{ r.i % 8 + 1 }})"></i>{{ r.short }}</h4>
+      <p class="bm-cell-v"><b>{{ r.value }}</b> <span class="muted">{{ r.label }}, {{ r.date }}</span></p>
+      <div class="viz-plot viz-plot-metric bm-plot" data-metric="{{ bench._url }}" data-label="{{ r.name }}: best score to date {{ r.value }} ({{ r.label }}, {{ r.date }}); {{ r.records }} records since {{ r.first }}." data-opts='{{ {"only": r.key, "x0": rows|map(attribute="d0")|min, "ph": 130, "legend": false, "atitle": false, "step": true}|tojson }}'></div>
+      <p class="bm-cell-n"><span class="bm-status{% if r.solved %} bm-solved{% endif %}">{{ r.status }}</span> {{ r.change_t }} · {{ r.records }} record{{ '' if r.records == 1 else 's' }} since {{ r.first }}</p>
+      {% if r.gloss %}<p class="bm-cell-g">{{ r.gloss }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {{ mv.src_line(bench) }}
+</section>
+{% endif %}
+
+{% if eci or metr %}
+<section class="wrap si-metric" id="overall" aria-labelledby="ov-h">
+  <h2 id="ov-h" class="section-h">Overall measures</h2>
+  <p class="viz-lede">Single tests saturate. These two measures keep going: one combines many benchmarks into one score, the other measures how long a task AI can do alone. Compute, data, cost and chips are on <a href="{{ u('/superintelligence/') }}">Superintelligence watch</a>.</p>
+  {% for m in [eci, metr] if m %}
+  <div class="bm-overall" id="m-{{ m.id }}">
+    <p class="kicker">{{ m.title }}</p>
+    <h3 class="si-metric-h">{{ m.question or m.title }}</h3>
+    {% if m.answer %}<p class="si-answer">{{ m.answer }}</p>{% endif %}
+    {{ mv.figure(m, more=("More growth charts on Superintelligence watch", u('/superintelligence/') ~ '#m-' ~ m.id)) }}
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section class="wrap si-metric" id="legal" aria-labelledby="legal-h">
+  <h2 id="legal-h" class="section-h">Legal AI benchmarks</h2>
+  <p class="viz-lede">How AI does on legal reasoning and exams, how often it gets the law wrong, and how often made-up citations reach the courts.</p>
+  {% for m in legal %}
+  <div class="bm-overall" id="m-{{ m.id }}">
+    <p class="kicker">{{ m.title }}</p>
+    <h3 class="si-metric-h">{{ m.question or m.title }}</h3>
+    {% if m.answer %}<p class="si-answer">{{ m.answer }}</p>{% endif %}
+    {{ mv.figure(m, opts=({"step": true} if m.format == 'pct' and m.series else None)) }}
+  </div>
+  {% else %}
+  <div class="si-pending viz-card"><p>No legal datasets are published here yet. Each one will appear in this section with its own chart, source and license as soon as it is added.</p></div>
+  {% endfor %}
+</section>
+
+<section class="wrap si-metric" id="news" aria-labelledby="news-h">
+  <h2 id="news-h" class="section-h">Benchmark news</h2>
+  <p class="viz-lede">The latest stories in our archive that mention a benchmark: SWE-bench, GPQA, FrontierMath, ARC-AGI, Humanity's Last Exam, MMLU, AIME, LegalBench, bar exams, METR or benchmarks in general.</p>
+  <ul class="si-news-stats">
+    <li class="viz-card"><b>{{ '{:,}'.format(news.total) }}</b><span>stories mention a benchmark, all time</span></li>
+    <li class="viz-card"><b>{{ '{:,}'.format(news.year) }}</b><span>in the last 12 months</span></li>
+    <li class="viz-card"><b>{{ news.year_good_pct if news.year_good_pct is not none else '–' }}{% if news.year_good_pct is not none %}%{% endif %}</b><span>of those are Good AI (n = {{ news.year }})</span></li>
+  </ul>
+  {% if news.recent %}
+  <ul class="si-recent">
+    {% for s in news.recent %}
+    <li><span class="si-side si-side-{{ s.side }}"><i class="viz-key viz-key-rect" style="background:var(--viz-{{ s.side }})"></i>{{ sides[s.side].label }} {{ signed(s.outlook.score, 0) }}</span>
+      <a href="{{ u(s.url) }}">{{ s.title }}</a> <time class="muted small" datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt) }}</time></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="viz-empty">No benchmark stories yet.</p>
+  {% endif %}
+</section>
+
+{% if glossary %}
+<section class="wrap si-metric" id="glossary" aria-labelledby="gl-h">
+  <h2 id="gl-h" class="section-h">What each benchmark measures</h2>
+  <dl class="bm-gloss">
+    {% for g in glossary %}<div class="viz-card"><dt><a href="{{ g.href }}">{{ g.name }}</a></dt><dd>{{ g.what }}</dd></div>{% endfor %}
+  </dl>
+</section>
+{% endif %}
+
+<section class="wrap faq dp-faq" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="section-h">Questions</h2>
+  {% for q, a in faq %}<details{% if loop.index <= 2 %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+  {% set files = [bench, eci, metr] + legal %}
+  {% if files|select|list %}
+  <p class="dp-dl small"><span class="muted">Raw data (JSON):</span> {% for m in files if m %}<a href="{{ m._url }}">{{ m.id }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>
+  {% endif %}
+  <p class="dp-dl"><a class="btn" href="{{ u('/superintelligence/') }}">Superintelligence watch →</a> <a href="{{ u('/data/') }}">Good AI vs Bad AI, by the numbers →</a></p>
+</section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ u('/static/js/charts.js') }}?v={{ charts_js_v }}" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var A = window.AIFC;
+  if (!A) return;
+  A.autoload(document, {{ today|tojson }});
+  A.tips(document);
+});
+</script>
+{% endblock %}

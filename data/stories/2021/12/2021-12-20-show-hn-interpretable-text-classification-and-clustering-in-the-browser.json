@@ -1,14 +1,24 @@
 {
   "id": "s-ca6759a2c0db",
   "slug": "show-hn-interpretable-text-classification-and-clustering-in-the-browser",
-  "title": "Show HN: Interpretable Text Classification and Clustering in the Browser",
+  "title": "Interpretable text classification and clustering tool runs in the browser",
   "date": "2021-12-20T00:22:14Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "hugging face"
+  ],
+  "summary": "A community-built machine learning app hosted on Hugging Face provides interpretable text classification and clustering directly in a web browser, according to Hugging Face.",
+  "key_points": [
+    "The community-made machine learning app runs directly inside a web browser",
+    "It supports interpretable text classification and clustering on Hugging Face"
+  ],
+  "why_it_matters": "Browser-based tools for interpretable text analysis make it easier for users to inspect how machine learning models group and label text.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Browser-based, interpretable machine learning tools make AI analysis more transparent and accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/spaces/Hellisotherpeople/Interpretable_Text_Classification_And_Clustering",
@@ -31,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:59Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:25:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:17Z"
 }

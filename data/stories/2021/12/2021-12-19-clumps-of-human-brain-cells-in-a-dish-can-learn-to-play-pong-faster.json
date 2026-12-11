@@ -4,14 +4,19 @@
   "title": "Clumps of human brain cells in a dish can learn to play Pong faster than an AI",
   "date": "2021-12-19T19:54:42Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pong"
+  ],
+  "summary": "Clumps of hundreds of thousands of human brain cells grown in a dish are learning to play Pong by responding to electrical pulses, according to New Scientist. The report states that these cultured cells improve their gameplay performance faster than an AI system.",
+  "key_points": [
+    "Hundreds of thousands of human brain cells in a dish are being trained to play Pong",
+    "The cells learn by responding to electrical pulses and improve faster than an AI"
+  ],
+  "why_it_matters": "Comparing biological neural clusters with artificial systems highlights how differently living cells and current AI algorithms learn from feedback.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Biological computing research advances science by comparing organoid learning with AI systems",
+    "score": 10,
+    "why": "Research comparing biological neurons with AI systems advances scientific understanding of learning.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:42:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:25:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:25:17Z"
 }

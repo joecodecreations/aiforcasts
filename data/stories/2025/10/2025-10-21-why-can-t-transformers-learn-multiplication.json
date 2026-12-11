@@ -1,0 +1,32 @@
+{
+  "id": "s-30d1e15ff00b",
+  "slug": "why-can-t-transformers-learn-multiplication",
+  "title": "Why can't transformers learn multiplication?",
+  "date": "2025-10-21T19:47:12Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2510.00184",
+      "title": "Why can't transformers learn multiplication?",
+      "publisher": "arXiv",
+      "date": "2025-10-21T19:47:12Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "45660753",
+    "hn_points": 161,
+    "hn_comments": 107,
+    "feed_ids": [],
+    "description": "Language models are increasingly capable, yet still fail at a seemingly simple task of multi-digit multiplication. In this work, we study why, by reverse-engineering a model that successfully learns multiplication via \\emph{implicit chain-of-thought}, and report three findings: (1) Evidence of long-range structure: Logit attributions and linear probes indicate that the model encodes the…"
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:36:33Z"
+}

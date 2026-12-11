@@ -1,0 +1,39 @@
+{
+  "id": "s-77ce1ed0f797",
+  "slug": "microsoft-reports-several-bootloader-vulnerabilities",
+  "title": "Microsoft reports several bootloader vulnerabilities",
+  "date": "2025-03-31T18:25:35Z",
+  "category": "security",
+  "tags": [
+    "microsoft",
+    "copilot"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2025/03/31/analyzing-open-source-bootloaders-finding-vulnerabilities-faster-with-ai/",
+      "title": "Microsoft reports several bootloader vulnerabilities",
+      "publisher": "Microsoft",
+      "date": "2025-03-31T18:25:35Z"
+    }
+  ],
+  "image": {
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2025/03/Bootloaders-featured-image-1024x572.png",
+    "alt": "Microsoft reports several bootloader vulnerabilities",
+    "credit": "Microsoft"
+  },
+  "signals": {
+    "hn_id": "43538073",
+    "hn_points": 91,
+    "hn_comments": 59,
+    "feed_ids": [],
+    "description": "Using Microsoft Security Copilot to expedite the discovery process, Microsoft has uncovered several vulnerabilities in multiple open-source bootloaders impacting all operating systems relying on Unified Extensible Firmware Interface (UEFI) Secure Boot. Through a series of prompts, we identified and refined security issues, ultimately uncovering an exploitable integer overflow vulnerability in…"
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:30:04Z"
+}

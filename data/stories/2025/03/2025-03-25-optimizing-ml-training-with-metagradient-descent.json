@@ -1,0 +1,32 @@
+{
+  "id": "s-055b3ba9c12c",
+  "slug": "optimizing-ml-training-with-metagradient-descent",
+  "title": "Optimizing ML training with metagradient descent",
+  "date": "2025-03-25T21:22:35Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2503.13751",
+      "title": "Optimizing ML training with metagradient descent",
+      "publisher": "arXiv",
+      "date": "2025-03-25T21:22:35Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "43476134",
+    "hn_points": 83,
+    "hn_comments": 13,
+    "feed_ids": [],
+    "description": "A major challenge in training large-scale machine learning models is configuring the training process to maximize model performance, i.e., finding the best training setup from a vast design space. In this work, we unlock a gradient-based approach to this problem. We first introduce an algorithm for efficiently calculating metagradients -- gradients through model training -- at scale. We then…"
+  },
+  "importance": 31,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:29:57Z"
+}

@@ -425,8 +425,9 @@
         .filter(function (q) { return !isNaN(q.t) && isFinite(q.v) && (!log || q.v > 0); }).sort(function (a, b) { return a.t - b.t; });
     }
     var P = prep(m.points), hasF = P.some(function (q) { return q.p.frontier; });
-    var SER = (m.series || []).map(function (s, i) { return { name: s.name || s.key, c: "var(--viz-s" + (i % 8 + 1) + ")", P: prep(s.points) }; })
-      .filter(function (s) { return s.P.length; });
+    var hide = m._hide || (m._hide = {});
+    var SER = (m.series || []).map(function (s, i) { return { key: s.key || s.name, name: s.name || s.key, c: "var(--viz-s" + (i % 8 + 1) + ")", P: prep(s.points) }; })
+      .filter(function (s) { return s.P.length && (!m._only || s.key === m._only); });
     var all = P.concat.apply(P, SER.map(function (s) { return s.P; }));
     if (!all.length) { H("p", "viz-empty", el, "No data points yet."); return; }
     var mul = m.format === "pct" && max(all, function (q) { return Math.abs(q.v); }) <= 1.5 ? 100 : 1;
@@ -446,7 +447,7 @@
     var tv = tr ? tr.map(function (q) { return log ? clamp(q.v, dlo / 100, dhi * 100) : q.v; }) : [];
     var ts = all.map(function (q) { return q.t; }).concat(tr ? tr.map(function (q) { return q.t; }) : [], MS.map(function (q) { return q.t; }));
     var vs = all.map(function (q) { return q.v; }).concat(tv, MS.map(function (q) { return q.v; }));
-    var t0 = min(ts), t1 = max(ts), pad = (t1 - t0 || YEAR) * 0.03; t0 -= pad; t1 += pad;
+    var t0 = Math.min(min(ts), m._x0 ? pd(m._x0) : Infinity), t1 = max(ts), pad = (t1 - t0 || YEAR) * 0.03; t0 -= pad; t1 += pad;
     var lo = min(vs), hi = max(vs), yt;
     if (log) {
       lo = Math.pow(10, Math.floor(Math.log10(lo) + 1e-9)); hi = Math.pow(10, Math.ceil(Math.log10(hi) - 1e-9)); if (hi <= lo) hi = lo * 10;
@@ -458,17 +459,32 @@
     } else if (m.format === "pct" && mul === 1 && hi <= 100) { yt = [0, 20, 40, 60, 80, 100]; lo = 0; hi = 100; }
     else { yt = nice(lo, hi, mob ? 4 : 5); lo = yt[0]; hi = yt[yt.length - 1]; }
     var rising = !tr || tr[tr.length - 1].v >= tr[0].v;
+    var VIS = SER.filter(function (s) { return !hide[s.key]; });
     var ends = !mob && SER.length && SER.length <= 4 && SER.every(function (s) { return s.name.length <= 16; });
     /* legend (inside el, so a redraw replaces it) */
     var items = SER.map(function (s) { return { label: s.name, color: s.c, kind: "line" }; });
     if (P.length) items = items.concat(hasF ? [{ label: "Frontier", color: "var(--viz-accent)", kind: "dot" }, { label: "Others", color: "var(--viz-muted)", kind: "dot" }] : SER.length ? [{ label: "Points", color: "var(--viz-accent)", kind: "dot" }] : []);
     if (tr) items.push({ label: "Fitted trend", color: "var(--viz-ink2)", kind: "line" }, { label: "Extrapolation", color: "transparent", kind: "dash" });
     if (MS.length) items.push({ label: "Milestone, if the trend holds", color: "transparent", kind: "ms" });
-    var ul = H("ul", "viz-legend", el);
-    items.forEach(function (it) { var li = H("li", null, ul), k = H("i", "viz-key viz-key-" + it.kind, li); k.style.background = it.color; H("span", null, li, it.label); });
-    if (m.axis_label) H("p", "viz-atitle", el, m.axis_label);
+    if (m._legend !== false) {
+      var ul = H("ul", "viz-legend" + (m._toggle ? " viz-legend-toggle" : ""), el);
+      items.forEach(function (it, i) {
+        var s = m._toggle && SER[i], li = H("li", null, ul), hold = s ? H("button", null, li) : li, k = H("i", "viz-key viz-key-" + it.kind, hold);
+        k.style.background = it.color; H("span", null, hold, it.label);
+        if (s) {
+          hold.type = "button"; hold.setAttribute("aria-pressed", hide[s.key] ? "false" : "true");
+          hold.setAttribute("aria-label", (hide[s.key] ? "Show " : "Hide ") + s.name);
+          hold.addEventListener("click", function () {
+            if (!hide[s.key] && VIS.length < 2) return;
+            hide[s.key] = !hide[s.key]; var f = s.key; el._m.redraw();
+            var b = el.querySelectorAll(".viz-legend-toggle button")[i]; if (b && f) b.focus();
+          });
+        }
+      });
+    }
+    if (m.axis_label && m._atitle !== false) H("p", "viz-atitle", el, m.axis_label);
     var labW = Math.min(mob ? 58 : 80, 10 + max(yt, function (v) { return F(v, true).length; }) * 6.6);
-    var ml = labW, mr = ends ? 120 : 14, mt = 10, mb = 28, ph = mob ? 220 : 300, Ht = mt + ph + mb;
+    var ml = labW, mr = ends ? 120 : 14, mt = 10, mb = 28, ph = m._ph || (mob ? 220 : 300), Ht = mt + ph + mb;
     var x0 = ml, x1 = W - mr, xs = scale(t0, t1, x0, x1), ys = scale(lo, hi, mt + ph, mt, log);
     var svg = svgFor(el, W, Ht, m._label || m.title), g = S("g", null, svg), cid = "viz-clip-" + (++clipN);
     S("rect", { x: x0, y: mt, width: x1 - x0, height: ph }, S("clipPath", { id: cid }, S("defs", null, svg)));
@@ -514,8 +530,13 @@
       pts.push({ x: xs(q.t), y: ys(q.v), t: q.t, tip: { title: p.label || m.title, rows: [[hasF && !p.frontier ? "var(--viz-muted)" : "var(--viz-accent)", F(q.v), org || "", "dot"]], foot: fsrc(p.d) + (hasF && p.frontier ? " · frontier" : "") } });
     });
     var endL = [];
-    SER.forEach(function (s) {
-      S("path", { d: linePath(s.P, xs, ys), class: "viz-sline", style: "stroke:" + s.c }, g);
+    VIS.forEach(function (s) {
+      var LP = s.P;
+      if (m._step && s.P.every(function (q, j) { return !j || q.v >= s.P[j - 1].v; })) { /* records only: each holds until the next (step), drawn on to today */
+        LP = []; s.P.forEach(function (q, j) { if (j) LP.push({ t: q.t, v: s.P[j - 1].v }); LP.push(q); });
+        LP.push({ t: Math.max(lastT, Math.min(today, t1)), v: s.P[s.P.length - 1].v });
+      }
+      S("path", { d: linePath(LP, xs, ys), class: "viz-sline", style: "stroke:" + s.c }, g);
       s.P.forEach(function (q) {
         S("circle", { cx: xs(q.t), cy: ys(q.v), r: 2.6, class: "viz-sdot", style: "fill:" + s.c }, g);
         pts.push({ x: xs(q.t), y: ys(q.v), t: q.t, tip: { title: q.p.label || s.name, rows: [[s.c, F(q.v), s.name, "line"]], foot: fsrc(q.p.d) + (q.p.org ? " · " + q.p.org : "") } });
@@ -528,7 +549,7 @@
       endL.sort(function (a, b) { return a.y - b.y; });
       if (endL.every(function (e, i) { return !i || e.y - endL[i - 1].y >= 13; })) endL.forEach(function (e) { T(g, x1 + 8, e.y + 4, e.name, { class: "viz-dlabel" }); });
     }
-    if (!SER.length && FR.length && !(mob && MS.length)) {
+    if (!SER.length && FR.length && !(mob && MS.length) && m._dlabel !== false) {
       var hl = m.headline && m.headline.latest, top = null;
       if (hl) P.forEach(function (q) { if (q.p.label === hl.label && (!hl.d || String(q.p.d) === String(hl.d))) top = q; });
       top = top || FR.reduce(function (a, b) { return (rising ? b.v >= a.v : b.v <= a.v) ? b : a; });
@@ -561,6 +582,24 @@
     var li = vals.length - 1; while (li > 0 && vals[li] == null) li--;
     S("circle", { cx: xs(li), cy: ys(vals[li]), r: 2.5, class: "viz-spark-dot" }, svg);
     return svg;
+  }
+
+  /* ---------- lazy metric charts: <div data-metric="/data/metrics/x.json" data-opts='{"ph":200}'> */
+  function autoload(root, today) {
+    function load(box) {
+      if (box._loading) return; box._loading = 1;
+      var o = {}; try { o = JSON.parse(box.getAttribute("data-opts") || "{}"); } catch (e) { }
+      fetch(box.getAttribute("data-metric")).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (m) {
+        m._today = today; m._label = box.getAttribute("data-label");
+        Object.keys(o).forEach(function (k) { m["_" + k] = o[k]; });
+        metric(box, m);
+      }).catch(function () { box.textContent = ""; H("p", "viz-empty", box, "The chart could not load. The data table has every number."); });
+    }
+    var boxes = (root || doc).querySelectorAll("[data-metric]");
+    if ("IntersectionObserver" in w) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); load(e.target); } }); }, { rootMargin: "700px 0px" });
+      boxes.forEach(function (b) { io.observe(b); });
+    } else boxes.forEach(load);
   }
 
   /* ---------- 6. tooltips for server-rendered marks: data-tip='{"title":..,"rows":[[color,value,label]]}' or plain text */
@@ -601,7 +640,7 @@
   }
 
   w.AIFC = {
-    trend: trend, swarm: swarm, calendar: calendar, metric: metric, spark: spark, tips: tips, table: table, legend: legend,
+    trend: trend, swarm: swarm, calendar: calendar, metric: metric, spark: spark, tips: tips, table: table, legend: legend, autoload: autoload,
     fmt: fmt, fd: fd, pd: pd, num: num, signed: signed, DAY: DAY, hideTip: hideTip,
   };
 })(window);

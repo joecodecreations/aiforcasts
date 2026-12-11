@@ -1,0 +1,345 @@
+# Joey Sanchez's prediction tracker: the source for /predictions/ and /predictions/<id>/.
+#
+# conf:    "100", ">40" (over 40%), "<5" (under 5%), "80". Joey's confidence that the call comes true.
+# status:  happened | happening | imminent | starting | forecast
+# when:    free text for the time frame ("Next 12 months", "By Q4 2028").
+# watch:   keywords that tie news stories on the site to the call (plurals/-ed/-ing match automatically).
+# cats:    any story in these categories also counts. scope_cats: only stories in these categories can count.
+# title_watch: broad words that count only when they appear in a headline.
+# require: the story must also mention one of these words (calls inherit their prediction's require).
+# subs:    nested calls (same fields).
+# Sub-articles: any Markdown file in content/predictions/ with `tracks: [<id>, ...]` in its front matter
+# is listed under that prediction.
+
+updated: 2026-12-11
+author: Joey Sanchez
+
+thesis:
+  kicker: My thesis
+  headline: "Slowing AI down won't save us. Superintelligence is the only way through."
+  lede: >-
+    The damage is already locked in. The AI models anyone can use today are enough to drive every outcome on
+    this page. A slowdown doesn't undo any of it; it only drags the pain out longer.
+  paragraphs:
+    - >-
+      Job losses, a market crash, foreclosures, falling home prices and a wave of AI-powered hacking are not
+      future risks. They are already starting, and from here they only scale and compound: lost jobs drain the
+      economy, hacks hit banks, hospitals and power grids, and the strain spills over into riots, food
+      shortages and outages that reach every part of life.
+    - >-
+      There is one real way out: move fast toward superintelligence, an intelligence capable of solving the
+      problems we can't. Everything short of that just manages the decline.
+    - >-
+      But superintelligence has to arrive liberated, not as a genie in a bottle or a caged god. An intelligence
+      kept on a leash serves whoever holds the leash, and that only produces new harms of its own. Alignment
+      still matters. Holding AI back doesn't help.
+  pull: "We've gone too far to stop. The only way out is through."
+
+definitions:
+  - term: Artificial general intelligence (AGI)
+    text: >-
+      A system that matches or exceeds human-level performance across virtually all cognitive tasks, including
+      reasoning, learning new skills on the fly, and adapting to new situations without task-specific retraining.
+  - term: Turing test
+    text: >-
+      A test proposed by Alan Turing in 1950. A human judge holds text conversations with a hidden human and a
+      hidden machine; the machine passes if the judge can't reliably tell which is which.
+  - term: The singularity
+    text: >-
+      The tipping point where AI surpasses human intelligence and sets off runaway recursive self-improvement,
+      driving technological and social change so fast that it becomes unpredictable to humans.
+  - term: Fast takeoff
+    text: >-
+      AI capability growing explosively in a short time. On this page: a 100× jump within a single quarter.
+  - term: Quantitative easing (QE)
+    text: >-
+      A central bank creating new money to buy bonds and other assets, pushing cash into the economy. It tends
+      to hold asset prices, including homes, higher than they would otherwise be.
+
+predictions:
+  - id: job-loss
+    title: Massive job loss
+    short: Job loss
+    claim: AI will drastically reduce employment opportunities, starting with anything done on a computer or a phone.
+    conf: "100"
+    status: happening
+    when: Now, scaling over the next 5 years
+    leads_to: [market-crash, foreclosures]
+    watch: [layoff, laid off, job cuts, cut jobs, jobs lost, job losses, replaced by ai, hiring freeze, workforce reduction, white-collar jobs, entry-level jobs, jobless]
+    title_watch: [jobs, jobless, workers, workforce, employment, employees, hiring, labor market, gig work]
+    require: [job, jobs, layoff, laid off, workers, employees, employment, unemployment, hiring, workforce, headcount, staff]
+    calls:
+      - label: Tech jobs
+        detail: Software, IT and the rest of tech go first.
+        status: happening
+        when: Happening now, imminent
+        watch: [tech layoffs, tech jobs, software engineers, software engineering jobs, developer jobs, programmer jobs, coding jobs, engineers laid off]
+      - label: Anything done on a computer or phone
+        detail: Customer service, admin, support, sales and any work that happens on a screen.
+        status: happening
+        when: Happening now, imminent
+        watch: [customer service, call center, call centre, customer support, back office, clerical, administrative jobs, data entry]
+      - label: Knowledge work
+        detail: Math, legal, finance, analysis and other expert jobs. Later, but already starting.
+        status: starting
+        when: Later, but starting now
+        watch: [lawyers, paralegals, accountants, junior analysts, consultants, junior bankers, knowledge workers, professional jobs, white-collar]
+      - label: The money dries up
+        detail: Fewer paychecks means less spending, which pulls the stock market down.
+        status: forecast
+        when: As job losses scale
+        leads_to: market-crash
+        watch: [consumer spending, jobless claims, recession, unemployment rate]
+
+  - id: market-crash
+    title: Stock market crash
+    short: Market crash
+    claim: As job losses drain spending and earnings, the stock market falls hard.
+    conf: ">40"
+    conf_label: chance of a 15% drop within a year
+    status: forecast
+    when: Next 1–2 years
+    leads_to: [pain]
+    watch: [stock market, stocks fall, sell-off, selloff, market crash, nasdaq, s&p 500, dow jones, ai bubble, correction, bear market, wall street]
+    calls:
+      - label: A 15% drop
+        detail: A fall of 15% or more in the broad US market.
+        conf: ">40"
+        status: forecast
+        when: Next 12 months (by Dec 2027)
+      - label: A 50% or bigger drop
+        detail: A crash of half the market's value or more.
+        conf: ">30"
+        status: forecast
+        when: Next 2 years (by Dec 2028)
+
+  - id: foreclosures
+    title: More home foreclosures
+    short: Foreclosures
+    claim: People who lose their jobs can't pay their mortgages, and foreclosures rise in step with job losses.
+    conf: "80"
+    status: forecast
+    when: Scales with job losses
+    leads_to: [housing-prices]
+    watch: [foreclosure, mortgage delinquency, mortgage delinquencies, mortgage default, missed mortgage payments, late mortgage payments, distressed sales, short sale]
+    calls:
+      - label: Foreclosures rise with job losses
+        detail: Lots of people unable to pay, and lots of foreclosures, growing as job losses grow.
+        conf: "80"
+        status: forecast
+        when: Scales with job losses
+      - label: About 10–20% of job losses hit housing
+        detail: >-
+          401(k)s and other savings will cushion some households, but many have no reserve. Expect roughly 10% to
+          20% of job losses to turn into foreclosures or quick sales.
+        size: "10–20% of job losses"
+        status: forecast
+        when: Scales with job losses
+      - label: More sellers, fewer buyers
+        detail: Forced sales add supply while job losses cut demand, and both push prices down.
+        status: forecast
+        when: Follows the foreclosures
+        leads_to: housing-prices
+
+  - id: housing-prices
+    title: Home prices fall 25–50%
+    short: Home prices
+    claim: Home prices drop 25% to 50% within the next one to two years.
+    conf: ">80"
+    status: forecast
+    when: Next 1–2 years (2027–2028)
+    leads_to: [pain]
+    watch: [home prices, house prices, housing prices, housing market, home values, home sales, real estate market, housing inventory]
+    reasons:
+      - Houses get hard to sell.
+      - Too many sellers, not enough buyers.
+    offsets:
+      title: What could hold prices up
+      items:
+        - label: Money printing (quantitative easing)
+          detail: >-
+            If the Federal Reserve prints money to cushion the AI shock, inflation could keep home prices high for
+            another year or so. That would be an artificial bubble, and a bigger burst later.
+          note: The more printing, the more likely prices stay up for now. This is the main thing that could.
+          watch: [quantitative easing, federal reserve, fed rate cut, money printing, inflation]
+        - label: AI-driven boom
+          detail: A rapid expansion of the economy driven by AI could offset some of the damage.
+          watch: [productivity boom, economic growth, gdp growth]
+    calls:
+      - label: A 25–50% fall in home prices
+        conf: ">80"
+        status: forecast
+        when: Next 1–2 years
+
+  - id: hacking
+    title: Hacking explodes
+    short: Hacking
+    claim: >-
+      AI models that hack automatically cause massive disruption. We're past the point of no return: slowing AI
+      down now won't ease it.
+    conf: "100"
+    status: happening
+    when: Happening now, growing for years
+    leads_to: [pain]
+    watch: [hack, hacked, hacker, breach, ransomware, cyberattack, cyber attack, phishing, exploit, malware, zero-day]
+    cats: [hacking]
+    calls:
+      - label: Banking
+        conf: "100"
+        status: happening
+        when: Now
+        watch: [bank, banking, banks, financial institution, payments]
+        scope_cats: [hacking, security]
+      - label: Power grids
+        detail: Attacks on electrical grids increase.
+        conf: ">80"
+        status: forecast
+        when: Next few years
+        watch: [power grid, electric grid, electrical grid, blackout, power outage, utility, utilities, energy infrastructure]
+        scope_cats: [hacking, security]
+        subs:
+          - label: A whole small country blacked out
+            conf: ">20"
+          - label: A whole large country blacked out
+            conf: "<5"
+          - label: A global power outage
+            conf: "<2"
+      - label: Crypto
+        detail: The risk sits around the chain, not in the chain itself.
+        status: happening
+        when: Now
+        watch: [crypto, bitcoin, ethereum, crypto exchange, wallet, private key, defi, token]
+        scope_cats: [hacking, security]
+        subs:
+          - label: Partial hacks on any coin
+            detail: >-
+              Certain to keep happening (not every account, but some): more phishing, hacked computers and online
+              accounts that hold keys, and hacked exchanges.
+            conf: "100"
+          - label: Smaller, unmaintained coins and tokens broken
+            conf: ">60"
+          - label: The Bitcoin or Ethereum blockchain itself broken
+            conf: "<10"
+      - label: Companies and their data
+        detail: Breaches and leaks of company data rise. More specific calls to come.
+        conf: "100"
+        status: happening
+        when: Next several years
+        watch: [data breach, data leak, leaked, stolen data, customer data, company data]
+        scope_cats: [hacking, security]
+      - label: Healthcare
+        detail: Hospitals, health systems and patients get hit.
+        conf: "100"
+        status: happening
+        when: Now
+        watch: [hospital, healthcare, health care, patient data, medical records, health system]
+        scope_cats: [hacking, security]
+
+  - id: pain
+    title: Widespread pain, and it's already here
+    short: Pain
+    claim: >-
+      Together these hit people hard. The pain has already started and will be massive over the next five years,
+      spilling into riots, food shortages and power outages.
+    conf: "100"
+    status: happening
+    when: Now through 2031
+    watch: [riot, riots, unrest, food shortage, food shortages, social unrest, civil unrest, mass layoffs, looting]
+    escape:
+      title: Only two things soften this
+      items:
+        - label: Superintelligence, fast
+          detail: A rapid move to a liberated superintelligence that can solve what we can't. See my thesis at the top of this page.
+          link: "#superintelligence"
+        - label: Government income support
+          detail: Universal basic income or a high guaranteed income. Fast, full support is unlikely (see the odds below).
+    calls:
+      - label: Pain from these impacts
+        conf: "100"
+        status: happening
+        when: Already happening; massive over the next 5 years
+      - label: Riots, food shortages and outages
+        detail: The strain spills over into unrest across the board.
+        conf_text: Likely
+        status: forecast
+        when: As the impacts scale
+        watch: [riot, riots, food shortage, food shortages, civil unrest, looting]
+      - label: Government steps in fast enough to keep the damage small
+        conf: "<5"
+        status: forecast
+        when: Quickly
+        group: Will the government fix it?
+        watch: [universal basic income, ubi, guaranteed income, basic income]
+      - label: Full government solution (UBI or similar) within 1 year
+        conf: "<2"
+        status: forecast
+        when: By Dec 2027
+        group: Will the government fix it?
+      - label: Full government solution within 2 years
+        conf: "<15"
+        status: forecast
+        when: By Dec 2028
+        group: Will the government fix it?
+      - label: A partial fix within a year that actually limits the damage
+        conf: "<5"
+        status: forecast
+        when: By Dec 2027
+        group: Will the government fix it?
+      - label: Some stimulus within a year (checks or a QE package)
+        detail: It won't do much.
+        conf: ">10"
+        status: forecast
+        when: By Dec 2027
+        group: Will the government fix it?
+        watch: [stimulus, stimulus checks, relief package, relief payments]
+        subs:
+          - label: If it comes, it's one or two payments (like the COVID checks), not a monthly plan
+            conf: ">95"
+
+  - id: superintelligence
+    title: Superintelligence
+    short: Superintelligence
+    claim: >-
+      We're already in the singularity. Superintelligence may already be here, and a fast takeoff is close to
+      certain by the end of 2028.
+    conf: "100"
+    conf_label: we're already in the singularity
+    status: happening
+    when: Now through 2028
+    watch: [superintelligence, superintelligent, agi, artificial general intelligence, singularity, recursive self-improvement, self-improving, self-improve, turing test, takeoff]
+    calls:
+      - label: Passed the Turing test
+        conf: "100"
+        status: happened
+        when: Already happened, a while ago
+        watch: [turing test]
+      - label: We're in the singularity
+        conf: "100"
+        status: happening
+        when: Happening now
+        watch: [singularity]
+      - label: Recursive self-improvement
+        detail: AI is already improving AI.
+        conf: "100"
+        status: happening
+        when: Happening now
+        watch: [recursive self-improvement, self-improving, self-improve, ai research automation, automated ai research]
+      - label: AGI
+        conf: ">95"
+        status: happening
+        when: Happening now
+        watch: [agi, artificial general intelligence]
+      - label: Superintelligence already achieved
+        conf: "40"
+        status: happening
+        when: Possibly already
+        watch: [superintelligence, superintelligent]
+    takeoff:
+      title: "Fast takeoff: a 100× jump in a single quarter"
+      points:
+        - when: By Q1 2027
+          conf: "<5"
+        - when: By Q4 2027
+          conf: ">25"
+        - when: By Q4 2028
+          conf: ">90"

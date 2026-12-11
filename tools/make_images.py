@@ -121,6 +121,7 @@ def main():
     og(OUT / "og-bad.png", "Bad AI", "AI news pointing toward a worse future: weapons, scams, surveillance, loss of control.", (214, 69, 61))
     og(OUT / "og-data.png", "By the numbers", "Good AI vs Bad AI: the split across 7 days to 5 years.", (91, 91, 214))
     og(OUT / "og-superintelligence.png", "Superintelligence watch", "How fast is AI growing? Compute, data and capability, charted.", (143, 143, 255))
+    og(OUT / "og-consciousness.png", "A theory by Joey Sanchez", "Consciousness as an emergent and scalable property of intelligence", (92, 158, 214))
     for c in categories():
         og(OUT / f"og-{c['slug']}.png", c["name"], c["description"], hex_rgb(c["color"]))
     print("images written to", OUT)

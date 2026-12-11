@@ -13,7 +13,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Grok 3 highly vulnerable to indirect prompt injection attacks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2025/Feb/23/grok-3-indirect-prompt-injection/",

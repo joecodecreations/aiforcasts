@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% import "_pred.html" as pm with context %}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/predictions.css') }}?v={{ pred_css_v }}">{% endblock %}
+{% block main %}
+<header class="pt-hero pt-hero-detail">
+  <div class="wrap">
+    <nav class="crumbs crumbs-light" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/predictions/') }}">Predictions</a> <span>/</span> <span>{{ p.short }}</span></nav>
+    <p class="pt-kicker"><span class="pt-badge">Prediction</span><span>{{ t.author }} · Updated {{ t.updated.strftime('%B %-d, %Y') }}</span></p>
+    {{ pm.head(p, tag='h1', link=False) }}
+  </div>
+</header>
+
+<section class="wrap pp pp-detail" id="{{ p.id }}" aria-label="The calls and the news">
+  {{ pm.body(p, full=True) }}
+</section>
+
+<section class="wrap pk-section">
+  <a class="pk-thesis-link" href="{{ u('/predictions/') }}">
+    <span class="pk-consc-k">{{ t.thesis.kicker }}</span>
+    <span class="pk-consc-t">{{ t.thesis.headline }}</span>
+    <span class="pk-consc-go">See all {{ preds|length }} predictions and how they cascade</span>
+  </a>
+</section>
+
+<section class="wrap pk-section" aria-labelledby="more-h">
+  <h2 id="more-h" class="pk-h2">My other predictions</h2>
+  <div class="pg-grid">{% for q in preds if q.id != p.id %}{{ pm.glance_card(q, href=u(q.url)) }}{% endfor %}</div>
+</section>
+
+<section class="wrap pk-section">
+  <p class="pk-disclaimer">This is {{ t.author }}'s personal forecast and opinion, not financial, investment, legal or career advice. News counts come from keyword matches against the stories on {{ site.name }} and update three times a day.</p>
+</section>
+{% endblock %}

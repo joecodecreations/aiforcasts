@@ -501,3 +501,5 @@ html[data-pick="bad"] .pick-note { background: var(--bad-bg); color: var(--bad);
   .fx-vs-row { grid-template-columns: 1fr 90px; }
   .fx-vs-bar { grid-column: 1 / -1; grid-row: 2; }
 }
+.fx-tracks { font-size: 14px; color: #e2c6cc; margin: -14px 0 24px; }
+.fx-tracks a { color: #fff; font-weight: 600; }

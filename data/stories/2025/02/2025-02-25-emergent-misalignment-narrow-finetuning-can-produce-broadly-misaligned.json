@@ -8,7 +8,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Research shows narrow finetuning can unexpectedly induce broad misalignment in language models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://martins1612.github.io/emergent_misalignment_betley.pdf",

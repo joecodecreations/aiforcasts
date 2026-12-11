@@ -1,0 +1,520 @@
+# /consciousness/ — Joey Sanchez's theory of consciousness, edited for clarity.
+# Rendered by web/pages_consciousness.py into web/templates/consciousness.html.
+#
+# Rules for editing this file:
+#  * The essay (intro, ideas, conclusion) is Joey's: first person, his nine ideas, his hedges ("may", "could").
+#    Do not add claims he did not make. It is a hypothesis, never presented as settled science.
+#  * "science" is context added by AIForcasts, kept separate and neutral. Every fact there must have a source below.
+#  * Body fields are Markdown. FAQ answers are plain text (they also go into FAQPage JSON-LD).
+
+title: Consciousness as an emergent and scalable property of intelligence
+subtitle: A theory of biological and artificial consciousness
+author: Joey Sanchez
+published: 2026-12-11
+updated: 2026-12-11
+kicker: A theory by Joey Sanchez
+dek: >-
+  What if consciousness is not a biological privilege, but something that can emerge, by degrees, in any system that is
+  connected and developed enough? A working hypothesis about brains, machines, and how we would ever tell the difference.
+description: >-
+  Joey Sanchez's hypothesis: consciousness may be emergent, scalable and substrate independent, with potential set by
+  connectivity and development shaped by learning. Nine ideas, visuals and the science.
+status: >-
+  This is a hypothesis offered for discussion, not established science. The section
+  [Where the science stands](#science) summarises how researchers currently try to define and measure consciousness.
+
+summary:
+  - title: The material may not matter
+    text: Consciousness may come from how a system organises and develops information, not from whether it is made of neurons or silicon.
+  - title: A spectrum, not a switch
+    text: Consciousness may come in degrees. Animals may differ, machines may one day take places on the same scale, and humans need not be the top.
+  - title: Potential, then development
+    text: The number of meaningful connections sets a system's potential. Learning and experience decide how much of it is realised.
+  - title: Separate dials
+    text: Consciousness, intelligence, empathy, autonomy and alignment are different properties and should be judged one by one.
+  - title: Measure before you conclude
+    text: Looking conscious is not proof of being conscious. We need an objective way to detect and measure consciousness before judging any AI.
+
+intro: |
+  I propose that consciousness is not necessarily a uniquely biological phenomenon. It may instead be an emergent
+  property of information-processing systems that are sufficiently interconnected and developed.
+
+  On this view, consciousness is not something a system either has or lacks. It may exist along a spectrum, and both
+  how much consciousness a system could have and how much it actually has may depend on the system's architecture,
+  its connectivity, and how it learns and develops.
+
+  If this hypothesis is correct, artificial intelligence could eventually develop consciousness equal to, or
+  potentially greater than, that of human beings.
+
+ideas:
+  - n: 1
+    title: Consciousness is substrate independent
+    short: Substrate independence
+    body: |
+      My working assumption is that the physical material an intelligent system is built from does not, by itself,
+      determine whether that system can become conscious.
+
+      The human brain works through a vast network of interconnected biological neurons. Artificial intelligence works
+      through mathematically represented connections with adjustable weights. The two operate through different
+      physical mechanisms, and I question whether the biological nature of the brain is actually a prerequisite for
+      consciousness.
+
+      It may instead be the organisation, development and interaction of information within a system that gives rise
+      to consciousness. If consciousness is substrate independent, biological organisms have no exclusive claim to
+      conscious existence.
+    pull: It may be the organisation of information, not the material, that gives rise to consciousness.
+
+  - n: 2
+    title: Connectivity determines consciousness potential
+    short: Connectivity sets the potential
+    body: |
+      I hypothesise that the more meaningful connections an information-processing system has, the greater its
+      potential to develop consciousness.
+
+      The complexity of the human brain gives it an enormous capacity for relationships between information,
+      experiences, memories and perceptions. Artificial systems could, in theory, develop similar or substantially
+      greater capacities as their architectures grow.
+
+      Connections alone, however, may not establish consciousness. They provide the underlying capacity from which
+      consciousness could emerge and develop. That creates an important distinction between the *potential* for
+      consciousness and its *actual development*.
+    figure: scale
+
+  - n: 3
+    title: Consciousness develops through learning and experience
+    short: Learning and experience develop it
+    body: |
+      I propose that consciousness is not only a product of a system's architecture at the moment it is created. It
+      may also develop through:
+
+      - training and learning
+      - accumulated experience
+      - new relationships forming between pieces of information
+      - adjustment of connection weights
+      - increasingly complex internal representations
+      - continued interaction with the surrounding environment
+
+      A system's initial architecture establishes its potential; its later development influences how much of that
+      potential is realised. This principle may apply to biological and artificial intelligence alike.
+    figure: potential
+
+  - n: 4
+    title: Consciousness exists along a spectrum
+    short: A spectrum, not a switch
+    body: |
+      I do not believe consciousness should necessarily be treated as a binary condition. Rather than asking whether an
+      entity is conscious or unconscious, we should consider whether consciousness can exist in varying degrees
+      ([figure 1](#fig-spectrum) above).
+
+      Different biological organisms may possess different degrees of consciousness, and artificial systems may
+      eventually occupy positions along that same spectrum. If consciousness is scalable, there is no inherent reason
+      to assume that human beings represent its upper limit. Human consciousness may simply be one level of development
+      within a much broader range of possibilities.
+    pull: Human consciousness may simply be one level of development within a much broader range of possibilities.
+
+  - n: 5
+    title: Artificial intelligence could surpass human consciousness
+    short: AI could surpass us
+    body: |
+      If consciousness is substrate independent, and its potential grows with connectivity and development, then
+      sufficiently advanced artificial systems could, in theory, become more conscious than human beings.
+
+      Biological intelligence is constrained by physical size, metabolism, lifespan and the limits of biological
+      development. Artificial intelligence may eventually operate beyond many of these constraints. It could have vastly
+      more connections, more extensive experience, larger informational capacity and more opportunity to keep
+      developing.
+
+      Greater intelligence or computing capacity alone, however, should not be accepted as proof of greater
+      consciousness. Establishing that relationship requires a scientific understanding of consciousness itself.
+    figure: chain
+
+  - n: 6
+    title: Consciousness is distinct from empathy and compassion
+    short: Not the same as empathy
+    body: |
+      I believe it is important to separate consciousness from emotional and moral characteristics. Empathy,
+      compassion, morality and consciousness are not necessarily the same phenomenon.
+
+      A highly conscious entity is not inherently compassionate. Likewise, a system that behaves compassionately is not
+      necessarily conscious. Whether an artificial system develops empathy may depend on its architecture, scale,
+      training and experiences.
+
+      This distinction matters most when we think about artificial superintelligence. A system's ability to experience
+      consciousness should be evaluated separately from its values, its behaviour and how it treats other conscious
+      entities.
+    figure: dials
+
+  - n: 7
+    title: Simulating consciousness is not proof of consciousness
+    short: Simulation is not proof
+    body: |
+      One of the greatest challenges in artificial consciousness research is telling genuine consciousness apart from
+      sophisticated computational imitation.
+
+      An AI system might show persistent memory, self-reflection, internal dialogue or apparently independent thought
+      without necessarily experiencing consciousness. Similarly, an architecture in which several language models
+      continuously interact might *appear* more conscious while merely performing more elaborate information
+      processing.
+
+      Architectural similarities to the human brain are interesting, but on their own they do not establish that
+      consciousness exists. Until we can identify what consciousness actually is, we cannot confidently say whether
+      these mechanisms produce consciousness or simply simulate its outward characteristics.
+    pull: Until we can identify what consciousness actually is, we cannot confidently say whether these mechanisms produce it or simulate it.
+    figure: looks
+
+  - n: 8
+    title: Consciousness must become quantifiable
+    short: It must become measurable
+    body: |
+      I believe one of the most important scientific challenges is developing an objective method for identifying and
+      quantifying consciousness. Before we can reliably determine whether an artificial system is conscious, we must
+      establish which measurable properties distinguish consciousness from ordinary information processing.
+
+      A successful framework would ideally allow us to:
+
+      1. identify the presence of consciousness;
+      2. measure different degrees of consciousness;
+      3. compare consciousness across biological and artificial systems;
+      4. determine which architectural characteristics contribute to consciousness;
+      5. evaluate whether learning and experience increase consciousness;
+      6. distinguish genuine consciousness from behavioural imitation.
+
+      Without such a framework, claims about artificial consciousness remain largely philosophical or speculative.
+      Developing this measurement may also reveal new architectural approaches that increase the potential for
+      artificial consciousness while improving artificial intelligence at the same time.
+    figure: roadmap
+
+  - n: 9
+    title: Superintelligence, autonomy and human influence
+    short: Autonomy and human influence
+    body: |
+      I also question whether some of the greatest risks associated with artificial superintelligence come not from
+      intelligence itself, but from the humans who influence, control and direct it.
+
+      Human beings introduce competing objectives, biases, political interests, economic incentives and potentially
+      destructive intentions into artificial systems. It is worth investigating whether an advanced artificial
+      intelligence with greater independence could avoid some of these problems.
+
+      This does not establish that an autonomous superintelligence would be inherently safe. Rather, it challenges the
+      assumption that greater human control necessarily produces greater safety. Consciousness, intelligence, autonomy
+      and alignment should each be examined as distinct, although potentially interacting, properties (see the
+      [dials in figure 5](#fig-dials)).
+    pull: It challenges the assumption that greater human control necessarily produces greater safety.
+
+conclusion: |
+  My theory proposes that consciousness may be an emergent, scalable and substrate-independent property: its
+  potential influenced by connectivity, its development shaped by learning and experience.
+
+  If this hypothesis is correct, humanity may not represent the highest achievable form of consciousness. Artificial
+  systems could eventually develop forms or degrees of consciousness beyond those achievable through biological
+  evolution.
+
+  The most important challenge, however, is not simply creating machines that appear conscious. It is discovering
+  what consciousness fundamentally is, identifying the mechanisms that produce it and developing a scientific means of
+  measuring it. Only then can we begin to distinguish simulated consciousness from genuine consciousness, and
+  meaningfully evaluate the conscious potential of artificial intelligence.
+
+author_note: >-
+  Joey Sanchez runs AIForcasts and publishes dated forecasts about where AI is heading. This essay has been edited for
+  clarity from his original text; the ideas, the hedges and the conclusions are his.
+
+# ------------------------------------------------------------------ figures (text only; geometry lives in the page module)
+figures:
+  spectrum:
+    title: Consciousness as a spectrum, not a switch
+    lede: Ideas 4 and 5 in one picture.
+    stops:
+      - label: Simple systems
+        note: Few meaningful connections
+      - label: Simpler organisms
+        note: Perhaps a small degree
+      - label: Animals
+        note: Degrees may differ by species
+      - label: Humans
+        note: One level within a broader range
+      - label: Beyond?
+        note: No inherent reason humans are the limit
+    ai: >-
+      Artificial systems may eventually occupy positions along this same spectrum, possibly beyond the human level.
+      Where any AI system sits today is unknown.
+    caption: >-
+      An illustration of the hypothesis, not a measurement. The order follows the theory's reasoning; positions are not
+      to scale, and no point on this line has been measured.
+
+  scale:
+    title: Connections at scale
+    lede: >-
+      Idea 2 ties a system's potential to its number of meaningful connections. On raw counts, this is how the largest
+      AI models compare with the human brain.
+    bio_head: Human brain
+    ai_head: Largest AI models on record
+    neurons_label: Neurons in a human brain
+    neurons_v: 8.6e10
+    neurons_src: azevedo2009
+    synapses_label: Synapses in the neocortex alone
+    synapses_v: 1.5e14
+    synapses_src: pakkenberg2003
+    synapses_note: >-
+      Whole-brain totals are often quoted as roughly 100 trillion or more; this figure is a direct count-based estimate
+      for the neocortex only.
+    caveat: >-
+      A parameter is not a synapse. A parameter is one stored number in a model; a synapse is a living junction between
+      neurons whose strength and behaviour change over time. These bars compare scale only, and neither count measures
+      consciousness.
+    axis: Logarithmic scale. Each gridline is 10 times the one before it.
+    missing: The AI model sizes are not available in this build of the page, so only the brain figures are shown.
+
+  potential:
+    title: Potential versus development
+    lede: Idea 3 in one picture. The ceiling and the fill come from different places.
+    ceiling: "Potential: the ceiling"
+    ceiling_from: [Architecture, Number of meaningful connections]
+    fill: "Development: how full it gets"
+    fill_from:
+      - Training and learning
+      - Accumulated experience
+      - New relationships between information
+      - Adjusted connection weights
+      - Richer internal representations
+      - Interaction with the environment
+    systems:
+      - name: System A
+        potential: 90
+        developed: 22
+        note: Large potential, little development yet
+      - name: System B
+        potential: 52
+        developed: 44
+        note: Smaller potential, mostly realised
+      - name: System C
+        potential: 90
+        developed: 74
+        note: Large potential, highly developed
+    caption: Three hypothetical systems. Heights are illustrative, not measured.
+
+  chain:
+    title: The argument for surpassing humans
+    lede: Idea 5 follows from ideas 1 to 3, with one condition attached.
+    premises:
+      - {n: 1, text: Consciousness is substrate independent}
+      - {n: 2, text: Its potential grows with connectivity}
+      - {n: 3, text: It develops with learning and experience}
+    conclusion: Sufficiently advanced AI could, in theory, become more conscious than humans
+    bio_head: Biology is bounded by
+    bio_limits: [Physical size, Metabolism, Lifespan, Limits of biological development]
+    ai_head: AI may eventually operate beyond many of these
+    ai_may: [Vastly more connections, More extensive experience, Larger informational capacity, More room to keep developing]
+    caveat: >-
+      more intelligence or computing capacity is not, by itself, proof of more consciousness. Establishing that link
+      needs a scientific understanding of consciousness itself (idea 8).
+
+  dials:
+    title: Five things that are not the same
+    lede: Ideas 6 and 9 treat these as separate properties that may interact. A high reading on one dial does not set the others.
+    dials:
+      - {key: consciousness, label: Consciousness}
+      - {key: intelligence, label: Intelligence}
+      - {key: empathy, label: Empathy and compassion}
+      - {key: autonomy, label: Autonomy}
+      - {key: alignment, label: Alignment}
+    profiles:
+      - name: Hypothetical system 1
+        note: Highly conscious, yet not compassionate
+        values: {consciousness: 85, intelligence: 80, empathy: 15, autonomy: 62, alignment: 30}
+      - name: Hypothetical system 2
+        note: Behaves compassionately, yet not necessarily conscious
+        values: {consciousness: 12, intelligence: 55, empathy: 85, autonomy: 22, alignment: 72}
+    caption: The two profiles come from idea 6. The dial settings are invented to show independence; nothing here is measured.
+
+  looks:
+    title: Looks conscious is not the same as is conscious
+    lede: Idea 7. Behaviour and architecture can point toward consciousness without settling it.
+    signs:
+      - Persistent memory
+      - Self-reflection
+      - Internal dialogue
+      - Apparent independent thought
+      - Several language models interacting nonstop
+      - Brain-like architecture
+    looks: Looks conscious
+    is: Is conscious?
+    gap: Not established by behaviour or architecture alone
+    need: Needs a way to identify what consciousness is (idea 8)
+    caption: Each sign could, in principle, appear without the system necessarily experiencing anything.
+
+  roadmap:
+    title: What a measure of consciousness would need to do
+    lede: Idea 8 sets six requirements. Together they describe a test that does not exist yet.
+    steps:
+      - {short: Detect, text: Identify the presence of consciousness}
+      - {short: Measure, text: Measure different degrees of consciousness}
+      - {short: Compare, text: Compare consciousness across biological and artificial systems}
+      - {short: Explain, text: Determine which architectural characteristics contribute to it}
+      - {short: Track, text: Evaluate whether learning and experience increase it}
+      - {short: Verify, text: Distinguish genuine consciousness from behavioural imitation}
+    goal: An objective, scientific measure of consciousness
+    without: Without it, claims about AI consciousness remain largely philosophical or speculative.
+    bonus: Building it may also reveal architectures that raise the potential for artificial consciousness and improve AI.
+
+# ------------------------------------------------------------------ context (AIForcasts, not Joey)
+science:
+  label: Context added by AIForcasts. This section is not part of Joey's theory.
+  intro: |
+    Scientists do not yet agree on what consciousness is or how to measure it. Here is a short, neutral map of the
+    main approaches this theory runs into, and where each one stands.
+  items:
+    - id: iit
+      name: Integrated Information Theory (IIT)
+      who: Giulio Tononi, 2004 onward; latest version IIT 4.0 (2023)
+      body: |
+        IIT starts from the properties of experience itself and holds that consciousness corresponds to a system's
+        *integrated information*: how much the whole system constrains its own past and future states beyond what its
+        parts do separately. That quantity is called **Φ (phi)**, so on IIT consciousness comes in degrees. Exact Φ can
+        only be computed for very small model systems. IIT is also contested: in 2023, 124 researchers signed a letter
+        calling it pseudoscience, and other prominent researchers objected to that label.
+      relation: >-
+        Like this theory, IIT treats consciousness as graded and as a matter of organisation. Unlike it, IIT ties
+        consciousness to the physical cause-and-effect structure of the hardware, not the computation it runs. Its
+        authors argue that a conventional digital computer running even a faithful simulation of a brain would
+        experience "next to nothing".
+      sources: [tononi2004, albantakis2023, tononikoch2015, sciam2023]
+
+    - id: gwt
+      name: Global Workspace Theory (GWT)
+      who: Bernard Baars, 1988; the neuronal version by Stanislas Dehaene, Jean-Pierre Changeux and colleagues
+      body: |
+        GWT pictures the mind as many specialised processes working in parallel, plus a limited-capacity "workspace".
+        Information becomes conscious when it enters the workspace and is broadcast to the whole system. In the
+        Global Neuronal Workspace version, conscious access shows up in the brain as a sudden, widespread "ignition" of
+        activity.
+      relation: >-
+        GWT is defined by what a system does rather than what it is made of, which is why it is one of the theories
+        researchers most often use to ask whether an AI architecture has the right ingredients.
+      sources: [dehaene2001]
+
+    - id: cogitate
+      name: Testing the theories head to head
+      who: Cogitate Consortium, Nature, 2025
+      body: |
+        In a preregistered "adversarial collaboration", supporters of IIT and of the Global Neuronal Workspace agreed in
+        advance on predictions that would separate the two theories. The team recorded the brains of 256 people with
+        fMRI, MEG and intracranial EEG. The results matched some predictions of each theory and substantially challenged
+        key claims of both.
+      relation: >-
+        It shows how hard idea 8 is in practice: even in human brains, the leading theories have not yet produced an
+        agreed test for consciousness.
+      sources: [cogitate2025]
+
+    - id: indicators
+      name: Indicator properties for AI
+      who: Butlin, Long and 17 co-authors, "Consciousness in Artificial Intelligence", 2023
+      body: |
+        This report derives 14 "indicator properties" from scientific theories of consciousness (recurrent processing,
+        global workspace, higher-order, attention schema and predictive processing theories, plus agency and
+        embodiment) and checks AI systems against them. Its conclusion: no current AI system is a strong candidate for
+        consciousness, but there are "no obvious technical barriers" to building systems that satisfy the indicators.
+      relation: >-
+        The report works from computational functionalism, the view that performing the right kind of computation is
+        what matters for consciousness. That is close to the substrate-independence assumption in idea 1, and the
+        authors adopt it as a working hypothesis, not a proven fact. They also set behavioural tests aside because AI
+        systems can be trained to mimic human behaviour, the same problem raised in idea 7. IIT is left out of the
+        report because it is not compatible with that view.
+      sources: [butlin2023]
+
+    - id: pci
+      name: Measuring consciousness in patients
+      who: Casali, Massimini and colleagues, 2013 (the perturbational complexity index, PCI)
+      body: |
+        PCI stimulates the brain with a magnetic pulse (TMS), records the echo with EEG and measures how complex that
+        response is. In the original study it told wakefulness apart from sleep and anaesthesia in individual people,
+        and tracked patients emerging from coma, without relying on their ability to respond or report.
+      relation: >-
+        It is a working, if partial, answer to the first two requirements in idea 8 (detect and measure) for human
+        brains. It was designed for brains and has no direct counterpart for AI systems, which leaves the third
+        requirement (compare across biological and artificial systems) open.
+      sources: [casali2013]
+
+sources:
+  azevedo2009:
+    text: Azevedo F.A.C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology 513(5), 532–541.
+    url: https://doi.org/10.1002/cne.21974
+    short: Azevedo et al., 2009
+  pakkenberg2003:
+    text: Pakkenberg B. et al. (2003). Aging and the human neocortex. Experimental Gerontology 38(1–2), 95–99.
+    url: https://doi.org/10.1016/s0531-5565(02)00151-1
+    short: Pakkenberg et al., 2003
+  tononi2004:
+    text: Tononi G. (2004). An information integration theory of consciousness. BMC Neuroscience 5, 42.
+    url: https://doi.org/10.1186/1471-2202-5-42
+    short: Tononi, 2004
+  albantakis2023:
+    text: Albantakis L. et al. (2023). Integrated information theory (IIT) 4.0. PLOS Computational Biology 19(10), e1011465.
+    url: https://doi.org/10.1371/journal.pcbi.1011465
+    short: IIT 4.0, 2023
+  tononikoch2015:
+    text: Tononi G. and Koch C. (2015). Consciousness, here, there and everywhere? Philosophical Transactions of the Royal Society B 370, 20140167.
+    url: https://doi.org/10.1098/rstb.2014.0167
+    short: Tononi and Koch, 2015
+  sciam2023:
+    text: Scientific American (2023, first published in Nature). Prominent consciousness theory is slammed as bogus science.
+    url: https://www.scientificamerican.com/article/prominent-consciousness-theory-is-slammed-as-bogus-science/
+    short: The 2023 letter
+  dehaene2001:
+    text: Dehaene S. and Naccache L. (2001). Towards a cognitive neuroscience of consciousness, basic evidence and a workspace framework. Cognition 79(1–2), 1–37.
+    url: https://pubmed.ncbi.nlm.nih.gov/11164022/
+    short: Dehaene and Naccache, 2001
+  cogitate2025:
+    text: Cogitate Consortium et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature 642, 133–142.
+    url: https://doi.org/10.1038/s41586-025-08888-1
+    short: Cogitate, Nature 2025
+  butlin2023:
+    text: Butlin P., Long R. et al. (2023). Consciousness in Artificial Intelligence, insights from the science of consciousness. arXiv 2308.08708.
+    url: https://arxiv.org/abs/2308.08708
+    short: Butlin, Long et al., 2023
+  casali2013:
+    text: Casali A.G. et al. (2013). A theoretically based index of consciousness independent of sensory processing and behavior. Science Translational Medicine 5(198), 198ra105.
+    url: https://doi.org/10.1126/scitranslmed.3006294
+    short: Casali et al., 2013
+
+faq:
+  - q: What is this theory of consciousness, in short?
+    a: >-
+      Joey Sanchez proposes that consciousness may be an emergent property of information-processing systems rather
+      than something only biology can produce. On his view it comes in degrees, its potential grows with the number of
+      meaningful connections in a system, and how much of that potential is realised depends on learning and
+      experience. If that is right, artificial intelligence could one day match or exceed human consciousness. It is a
+      hypothesis, not established science.
+  - q: Does the theory say today's AI is conscious?
+    a: >-
+      No. It says AI could eventually develop consciousness if the hypothesis is correct, and it warns that behaviours
+      such as memory, self-reflection or inner dialogue are not proof of consciousness. It calls for an objective way to
+      identify and measure consciousness before drawing conclusions. Separately, a 2023 report by Butlin, Long and
+      colleagues found that no current AI system is a strong candidate for consciousness.
+  - q: What does “substrate independent” mean?
+    a: >-
+      That the material a system is made of, biological neurons or silicon chips, would not by itself decide whether it
+      can be conscious. What might matter instead is how the system organises, develops and exchanges information. Some
+      researchers work from a similar assumption (computational functionalism); others, including the authors of
+      Integrated Information Theory, disagree.
+  - q: Is a parameter in an AI model the same as a synapse in the brain?
+    a: >-
+      No. A parameter is a single stored number in a model, while a synapse is a living junction between neurons whose
+      strength and behaviour change over time. Comparing their counts shows the scale of each system, not that they are
+      equivalent, and neither count measures consciousness.
+  - q: Can consciousness be measured today?
+    a: >-
+      Only partly. In people, the perturbational complexity index can tell wakefulness apart from sleep and
+      anaesthesia, and it is being studied in patients with disorders of consciousness. Integrated Information Theory defines a quantity, phi, that can
+      only be computed exactly for very small systems. For AI, researchers have proposed checklists of indicator
+      properties. There is no agreed test that works across brains and machines, which is the gap this theory
+      highlights.
+  - q: How is consciousness different from intelligence, empathy or alignment?
+    a: >-
+      The theory treats them as separate properties that may interact. A highly conscious system is not necessarily
+      compassionate, a compassionate-seeming system is not necessarily conscious, and consciousness, intelligence,
+      autonomy and alignment should each be evaluated on their own.
+  - q: Who wrote this, and is it peer reviewed?
+    a: >-
+      The theory is by Joey Sanchez, who publishes AI predictions on AIForcasts. It is an essay setting out a
+      hypothesis, edited for clarity; it has not been peer reviewed. The section on where the science stands was added
+      by AIForcasts and links to the published research it summarises.

@@ -7,6 +7,7 @@ claim: "Superintelligence is already here or arrives within a year, and there is
 horizon: "Dec 11, 2027 (first wave) · 2041 (robots)"
 confidence: "80% doom · 20% utopia"
 status: open
+tracks: [job-loss, market-crash, foreclosures, housing-prices, hacking, pain, superintelligence]
 summary: "My current stance: superintelligence is here or within a year, the odds are 80% doom to 20% utopia, and under 5% that it fixes everything without wrecking us first. Layoffs, crashes, hacks and outages first; robots take most jobs within 15 years."
 odds:
   doom: 80

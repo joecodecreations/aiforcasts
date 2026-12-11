@@ -12,7 +12,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -38,
+    "why": "Shows how to make frontier models hallucinate, amplifying deception risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bengarcia.dev/making-o1-o3-and-sonnet-3-7-hallucinate-for-everyone",

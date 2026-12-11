@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Highlights widespread security exposure of misconfigured local AI instances",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blogs.cisco.com/security/detecting-exposed-llm-servers-shodan-case-study-on-ollama",

@@ -1,0 +1,296 @@
+{% extends "base.html" %}
+{# /consciousness/ — prose lives in content/essays/consciousness.yaml; geometry comes from web/pages_consciousness.py. No JS. #}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/consciousness.css') }}?v={{ cx_css_v }}">
+<meta property="article:published_time" content="{{ pub.isoformat() }}">
+<meta property="article:modified_time" content="{{ upd.isoformat() }}">
+<meta name="author" content="{{ c.author }}">{% endblock %}
+
+{% macro fig_head(n, key, f) -%}
+<div class="cx-fig-head">
+  <p class="cx-fig-n">Figure {{ n }}</p>
+  <h3 class="cx-fig-t" id="fig-{{ key }}-t">{{ f.title }}</h3>
+  {% if f.lede %}<p class="cx-fig-lede">{{ f.lede }}</p>{% endif %}
+</div>
+{%- endmacro %}
+
+{% macro fig_spectrum(f) -%}
+<figure class="cx-fig cx-fig-wide" id="fig-spectrum" aria-labelledby="fig-spectrum-t">
+  {{ fig_head(1, 'spectrum', f) }}
+  <div class="cx-spec">
+    <ol class="cx-spec-stops" aria-label="The spectrum, from left to right">
+      {% for s in f.stops %}<li class="cx-stop{% if loop.last %} cx-stop-open{% endif %}" style="--i:{{ loop.index0 }}"><span class="cx-stop-dot" aria-hidden="true"></span><b>{{ s.label }}</b><span>{{ s.note }}</span></li>{% endfor %}
+    </ol>
+    <div class="cx-spec-ai">
+      <svg class="cx-spec-ai-mark" viewBox="0 0 24 24" role="img" aria-label="Question mark: position unknown"><title>Position unknown</title><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2.4"/><path d="M9.3 9.4a2.8 2.8 0 1 1 3.9 2.6c-.8.4-1.2.9-1.2 1.8v.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.1" fill="currentColor"/></svg>
+      <p><b>AI systems?</b> {{ f.ai }}</p>
+    </div>
+  </div>
+  <figcaption class="cx-fig-cap"><span class="cx-tag">Illustration</span> {{ f.caption }}</figcaption>
+</figure>
+{%- endmacro %}
+
+{% macro scale_row(r) -%}
+<li class="cx-row cx-row-{{ r.kind }}">
+  <span class="cx-row-name">{{ r.label }}{% if r.kind == 'ai' %} <span class="cx-row-sub">{{ r.org }}{{ ', ' if r.org }}{{ r.when }}</span>{% elif r.src %} <a class="cx-row-sub" href="{{ r.src.url }}" rel="noopener">{{ r.src.short }}</a>{% endif %}</span>
+  <span class="cx-row-track" aria-hidden="true"><span class="cx-row-bar" style="width:{{ r.w }}%"></span></span>
+  <span class="cx-row-val">{{ r.value }}<span class="cx-row-unit">{{ ' parameters' if r.kind == 'ai' else '' }}</span></span>
+</li>
+{%- endmacro %}
+
+{% macro fig_scale(f, s) -%}
+<figure class="cx-fig cx-fig-wide" id="fig-scale" aria-labelledby="fig-scale-t">
+  {{ fig_head(2, 'scale', f) }}
+  <div class="cx-scale" style="--dec:{{ s.decades }}">
+    <div class="cx-scale-group">
+      <p class="cx-scale-gh cx-bio-ink"><i class="cx-key cx-key-bio" aria-hidden="true"></i>{{ f.bio_head }}</p>
+      <ul class="cx-rows">{% for r in s.bio %}{{ scale_row(r) }}{% endfor %}</ul>
+    </div>
+    <div class="cx-scale-group">
+      <p class="cx-scale-gh cx-ai-ink"><i class="cx-key cx-key-ai" aria-hidden="true"></i>{{ f.ai_head }}</p>
+      {% if s.ai %}
+      <ul class="cx-rows">{% for r in s.ai %}{{ scale_row(r) }}{% endfor %}</ul>
+      {% else %}
+      <p class="cx-scale-missing">{{ f.missing }}</p>
+      {% endif %}
+    </div>
+    <div class="cx-axis" aria-hidden="true">
+      <span class="cx-axis-track">{% for t in s.ticks %}<span class="cx-tick{% if loop.index0 % 2 %} cx-tick-odd{% endif %}" style="left:{{ t.x }}%"><span class="cx-tick-l">{{ t.t }}</span></span>{% endfor %}</span>
+    </div>
+    <p class="cx-axis-note">{{ f.axis }}</p>
+  </div>
+  {% if s.ratio %}
+  <p class="cx-scale-callout">The neocortex alone has about <b>{{ s.ratio.x }}×</b> as many synapses as {{ s.ratio.model }}, the largest model on record here, has parameters ({{ s.ratio.value }}).{% if s.trend %} At the same time, model sizes have grown fast: {{ s.trend }} (Epoch AI trend).{% endif %}</p>
+  {% endif %}
+  <div class="cx-caveat" role="note">
+    <svg viewBox="0 0 24 24" role="img" aria-label="Not equal"><title>Not equal</title><path d="M5 9h14M5 15h14M16 4 8 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <p>{{ f.caveat }}</p>
+  </div>
+  <figcaption class="cx-fig-cap">
+    {% if s.bio[1].note %}{{ s.bio[1].note }} {% endif %}
+    {% if s.src %}AI model sizes: <a href="{{ s.src.url }}" rel="noopener">{{ s.src.name }}, {{ s.src.dataset or 'Data on AI models' }}</a>, licensed <a href="{{ s.src.license_url }}" rel="noopener">{{ s.src.license }}</a>. Bars show record-setting model sizes since 2020 (frontier models with a published or estimated size); some sizes are estimates. {% if s.notes %}{{ s.notes }} {% endif %}<a href="{{ u('/data/metrics/parameters.json') }}">Raw data (JSON)</a> · <a href="{{ u('/superintelligence/') }}#m-parameters">Model size over time</a>{% endif %}
+  </figcaption>
+</figure>
+{%- endmacro %}
+
+{% macro fig_potential(f) -%}
+<figure class="cx-fig cx-fig-wide" id="fig-potential" aria-labelledby="fig-potential-t">
+  {{ fig_head(3, 'potential', f) }}
+  <div class="cx-pot">
+    <div class="cx-pot-keys">
+      <div class="cx-pot-key cx-pot-key-cap">
+        <p class="cx-pot-kh"><svg viewBox="0 0 28 10" aria-hidden="true"><path d="M1 5h26" stroke="currentColor" stroke-width="2.2" stroke-dasharray="4 3"/></svg>{{ f.ceiling }}</p>
+        <p class="cx-pot-from">Set by</p>
+        <ul>{% for x in f.ceiling_from %}<li>{{ x }}</li>{% endfor %}</ul>
+      </div>
+      <div class="cx-pot-key cx-pot-key-fill">
+        <p class="cx-pot-kh"><svg viewBox="0 0 28 10" aria-hidden="true"><rect x="1" y="1" width="26" height="8" rx="2" fill="currentColor"/></svg>{{ f.fill }}</p>
+        <p class="cx-pot-from">Filled by</p>
+        <ul>{% for x in f.fill_from %}<li>{{ x }}</li>{% endfor %}</ul>
+      </div>
+    </div>
+    <ul class="cx-pot-sys">
+      {% for sy in f.systems %}
+      {% set cap_y = (200 - 2.0 * sy.potential)|round(1) %}{% set fill_y = (200 - 2.0 * sy.developed)|round(1) %}
+      <li>
+        <svg class="cx-vessel" viewBox="0 0 90 206" role="img" aria-label="{{ sy.name }}: potential {{ sy.potential }} out of 100, developed {{ sy.developed }} out of 100. {{ sy.note }}.">
+          <title>{{ sy.name }}: potential {{ sy.potential }}, developed {{ sy.developed }}</title>
+          <rect class="cx-v-room" x="8" y="{{ cap_y + 2 }}" width="74" height="{{ 202 - cap_y - 2 }}" rx="10"/>
+          <rect class="cx-v-fill" x="8" y="{{ fill_y + 2 }}" width="74" height="{{ 202 - fill_y - 2 }}" rx="10"/>
+          <line class="cx-v-cap" x1="1" x2="89" y1="{{ cap_y + 2 }}" y2="{{ cap_y + 2 }}"/>
+        </svg>
+        <b>{{ sy.name }}</b>
+        <span>{{ sy.note }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <figcaption class="cx-fig-cap"><span class="cx-tag">Illustration</span> {{ f.caption }}</figcaption>
+</figure>
+{%- endmacro %}
+
+{% macro fig_chain(f) -%}
+<figure class="cx-fig cx-fig-wide" id="fig-chain" aria-labelledby="fig-chain-t">
+  {{ fig_head(4, 'chain', f) }}
+  <div class="cx-chain">
+    <ol class="cx-premises">
+      {% for p in f.premises %}<li><a href="#idea-{{ p.n }}" class="cx-prem-n">Idea {{ p.n }}</a><span>{{ p.text }}</span></li>{% endfor %}
+    </ol>
+    <div class="cx-chain-arrow" aria-hidden="true"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12h32M26 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <p class="cx-chain-out"><span class="cx-prem-n">Then, possibly</span>{{ f.conclusion }}</p>
+  </div>
+  <div class="cx-limits">
+    <div class="cx-limit cx-limit-bio"><p>{{ f.bio_head }}</p><ul>{% for x in f.bio_limits %}<li>{{ x }}</li>{% endfor %}</ul></div>
+    <div class="cx-limit cx-limit-ai"><p>{{ f.ai_head }}</p><ul>{% for x in f.ai_may %}<li>{{ x }}</li>{% endfor %}</ul></div>
+  </div>
+  <p class="cx-chain-but"><b>But</b> {{ f.caveat }}</p>
+</figure>
+{%- endmacro %}
+
+{% macro fig_dials(f, profiles) -%}
+<figure class="cx-fig cx-fig-wide" id="fig-dials" aria-labelledby="fig-dials-t">
+  {{ fig_head(5, 'dials', f) }}
+  {% for p in profiles %}
+  <div class="cx-profile">
+    <p class="cx-profile-h"><b>{{ p.name }}</b> <span>{{ p.note }}</span></p>
+    <ul class="cx-dials">
+      {% for d in p.dials %}
+      <li class="cx-dial cx-dial-{{ d.key }}">
+        <svg viewBox="0 0 120 70" role="img" aria-label="{{ d.label }}: {{ d.level }} ({{ d.v }} out of 100)"><title>{{ d.label }}: {{ d.level }}</title>
+          <path class="cx-dial-track" d="M10 62 A50 50 0 0 1 110 62"/>
+          <path class="cx-dial-val" d="{{ d.arc }}"/>
+          <line class="cx-dial-needle" x1="60" y1="62" x2="{{ d.nx }}" y2="{{ d.ny }}"/>
+          <circle class="cx-dial-hub" cx="60" cy="62" r="4.5"/>
+        </svg>
+        <b>{{ d.label }}</b><span>{{ d.level|capitalize }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+  <figcaption class="cx-fig-cap"><span class="cx-tag">Illustration</span> {{ f.caption }}</figcaption>
+</figure>
+{%- endmacro %}
+
+{% macro fig_looks(f) -%}
+<figure class="cx-fig cx-fig-wide" id="fig-looks" aria-labelledby="fig-looks-t">
+  {{ fig_head(6, 'looks', f) }}
+  <div class="cx-looks">
+    <ul class="cx-signs" aria-label="Observable signs">{% for x in f.signs %}<li>{{ x }}</li>{% endfor %}</ul>
+    <div class="cx-looks-arrow" aria-hidden="true"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12h32M26 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <p class="cx-looks-box">{{ f.looks }}</p>
+    <div class="cx-looks-gap">
+      <svg class="cx-gap-h" viewBox="0 0 120 40" role="img" aria-label="A broken link: the step from looks conscious to is conscious is not established"><title>Not established</title><path d="M4 20h38M78 20h34M104 12l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/><circle cx="60" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M55.6 16.4a4.4 4.4 0 1 1 6.2 4c-1.2.6-1.8 1.4-1.8 2.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="60" cy="27" r="1.5" fill="currentColor"/></svg>
+      <svg class="cx-gap-v" viewBox="0 0 40 96" role="img" aria-label="A broken link: the step from looks conscious to is conscious is not established"><title>Not established</title><path d="M20 3v26M20 67v24M12 83l8 8 8-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/><circle cx="20" cy="48" r="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.6 44.4a4.4 4.4 0 1 1 6.2 4c-1.2.6-1.8 1.4-1.8 2.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="20" cy="55" r="1.5" fill="currentColor"/></svg>
+      <span>{{ f.gap }}</span>
+    </div>
+    <p class="cx-looks-box cx-looks-is">{{ f.is }}<span>{{ f.need }}</span></p>
+  </div>
+  <figcaption class="cx-fig-cap">{{ f.caption }}</figcaption>
+</figure>
+{%- endmacro %}
+
+{% macro fig_roadmap(f) -%}
+<figure class="cx-fig cx-fig-wide" id="fig-roadmap" aria-labelledby="fig-roadmap-t">
+  {{ fig_head(7, 'roadmap', f) }}
+  <ol class="cx-road">
+    {% for st in f.steps %}<li><span class="cx-road-n" aria-hidden="true">{{ loop.index }}</span><b>{{ st.short }}</b><span>{{ st.text }}</span></li>{% endfor %}
+  </ol>
+  <div class="cx-road-goal">
+    <svg viewBox="0 0 24 24" role="img" aria-label="Goal"><title>Goal</title><path d="M6 21V4M6 4h11l-2.5 4L17 12H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <p><b>{{ f.goal }}</b> <span>{{ f.without }}</span> <span>{{ f.bonus }}</span></p>
+  </div>
+</figure>
+{%- endmacro %}
+
+{% block main %}
+<article class="cx" aria-labelledby="cx-title">
+<header class="cx-hero">
+  <svg class="cx-net" viewBox="0 0 {{ net.w }} {{ net.h }}" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+    <g class="cx-net-e">{% for e in net.edges %}<path d="{{ e.d }}" stroke-opacity="{{ e.o }}"/>{% endfor %}</g>
+    <g class="cx-net-n">{% for d in net.dots %}<circle cx="{{ d.x }}" cy="{{ d.y }}" r="{{ d.r }}" fill-opacity="{{ d.o }}"/>{% endfor %}</g>
+  </svg>
+  <div class="wrap cx-hero-in">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/predictions/') }}">Predictions</a> <span>/</span> <span>Consciousness</span></nav>
+    <p class="kicker cx-kicker">{{ c.kicker }}</p>
+    <h1 class="cx-title" id="cx-title">{{ c.title }}</h1>
+    <p class="cx-sub">{{ c.subtitle }}</p>
+    <p class="cx-dek">{{ c.dek }}</p>
+    <p class="cx-byline">By <b>{{ c.author }}</b> <span aria-hidden="true">·</span> <time datetime="{{ pub.isoformat() }}">{{ pub_t }}</time>{% if upd != pub %} <span aria-hidden="true">·</span> updated <time datetime="{{ upd.isoformat() }}">{{ upd_t }}</time>{% endif %} <span aria-hidden="true">·</span> {{ read_min }} min read</p>
+    <p class="cx-status"><span class="cx-badge">Hypothesis</span> <span>{{ status_html|safe }}</span></p>
+  </div>
+</header>
+
+<div class="cx-body wrap">
+  <section class="cx-minute" aria-labelledby="cx-minute-h">
+    <h2 class="cx-minute-h" id="cx-minute-h">The theory in one minute</h2>
+    <ol class="cx-claims">
+      {% for s in c.summary %}<li><b>{{ s.title }}</b><span>{{ s.text }}</span></li>{% endfor %}
+    </ol>
+  </section>
+
+  <nav class="cx-toc" aria-labelledby="cx-toc-h">
+    <h2 class="cx-toc-h" id="cx-toc-h">In this essay</h2>
+    <ol>
+      {% for it in ideas %}<li><a href="#{{ it.id }}"><span class="cx-toc-n">{{ it.n }}</span>{{ it.short }}</a></li>{% endfor %}
+    </ol>
+    <p class="cx-toc-more"><a href="#conclusion">Conclusion</a> · <a href="#science">Where the science stands</a> · <a href="#faq">Questions</a> · <a href="#sources">Sources</a></p>
+  </nav>
+
+  <section class="cx-col cx-prose cx-intro" aria-label="Introduction">
+    {{ intro_html|safe }}
+  </section>
+
+  {{ fig_spectrum(figs.spectrum) }}
+
+  {% for it in ideas %}
+  <section class="cx-idea" id="{{ it.id }}" aria-labelledby="{{ it.id }}-h">
+    <div class="cx-col">
+      <p class="cx-idea-n">Idea {{ it.n }} of {{ ideas|length }}</p>
+      <h2 class="cx-h2" id="{{ it.id }}-h">{{ it.title }}</h2>
+      <div class="cx-prose">{{ it.html|safe }}</div>
+      {% if it.pull %}<blockquote class="cx-pull"><p>{{ it.pull }}</p></blockquote>{% endif %}
+    </div>
+    {% if it.figure == 'scale' and scale %}{{ fig_scale(figs.scale, scale) }}
+    {% elif it.figure == 'potential' %}{{ fig_potential(figs.potential) }}
+    {% elif it.figure == 'chain' %}{{ fig_chain(figs.chain) }}
+    {% elif it.figure == 'dials' %}{{ fig_dials(figs.dials, profiles) }}
+    {% elif it.figure == 'looks' %}{{ fig_looks(figs.looks) }}
+    {% elif it.figure == 'roadmap' %}{{ fig_roadmap(figs.roadmap) }}
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <section class="cx-idea cx-conclusion" id="conclusion" aria-labelledby="conclusion-h">
+    <div class="cx-col">
+      <p class="cx-idea-n">Conclusion</p>
+      <h2 class="cx-h2" id="conclusion-h">What would have to be true, and how we would know</h2>
+      <div class="cx-prose">{{ conclusion_html|safe }}</div>
+      <p class="cx-author"><b>About the author.</b> {{ c.author_note }}</p>
+    </div>
+  </section>
+</div>
+
+<section class="cx-science" id="science" aria-labelledby="science-h">
+  <div class="wrap">
+    <p class="cx-science-label"><span class="cx-tag">Context</span> {{ science.label }}</p>
+    <h2 class="cx-h2" id="science-h">Where the science stands</h2>
+    <div class="cx-science-intro">{{ science_intro|safe }}</div>
+    <div class="cx-cards">
+      {% for s in sci_items %}
+      <article class="cx-card" id="sci-{{ s.id }}" aria-labelledby="sci-{{ s.id }}-h">
+        <div class="cx-card-main">
+          <h3 id="sci-{{ s.id }}-h">{{ s.name }}</h3>
+          <p class="cx-card-who">{{ s.who_html|safe }}</p>
+          <div class="cx-card-body">{{ s.html|safe }}</div>
+        </div>
+        <div class="cx-card-side">
+          {% if s.relation %}<p class="cx-card-rel"><b>How it relates to this theory.</b> {{ s.rel_html|safe }}</p>{% endif %}
+          {% if s.srcs %}<p class="cx-card-src">Sources: {% for r in s.srcs %}<a href="{{ r.url }}" rel="noopener">{{ r.short }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<div class="wrap cx-end">
+  <section class="faq cx-faq" id="faq" aria-labelledby="faq-h">
+    <h2 class="cx-h2" id="faq-h">Questions</h2>
+    {% for f in faq %}<details{% if loop.index <= 2 %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </section>
+
+  <section class="cx-sources" id="sources" aria-labelledby="sources-h">
+    <h2 class="cx-h2" id="sources-h">Sources</h2>
+    <ol>
+      {% for key, s in sources.items() %}<li><a href="{{ s.url }}" rel="noopener">{{ s.text }}</a></li>{% endfor %}
+      {% if scale and scale.src %}<li><a href="{{ scale.src.url }}" rel="noopener">{{ scale.src.citation or (scale.src.name ~ ', ' ~ scale.src.dataset) }}</a> Licensed {{ scale.src.license }}.</li>{% endif %}
+    </ol>
+  </section>
+
+  <nav class="cx-next" aria-label="More from AIForcasts">
+    <a class="cx-next-card" href="{{ u('/predictions/') }}"><span>More from Joey</span><b>Joey’s AI predictions →</b><small>Dated, specific forecasts about where AI is heading.</small></a>
+    <a class="cx-next-card" href="{{ u('/superintelligence/') }}"><span>The numbers</span><b>Superintelligence watch →</b><small>Compute, data, model size and capability, charted with sources.</small></a>
+  </nav>
+</div>
+</article>
+{% endblock %}

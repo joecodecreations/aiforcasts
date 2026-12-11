@@ -16,6 +16,7 @@
       <h1 class="fx-title">{{ p.title }}</h1>
       <p class="fx-claim">{{ p.claim }}</p>
       <p class="fx-by">By {{ p.author or 'Joey Sanchez' }}{% if p.horizon %} · Scored {{ p.horizon }}{% endif %} · Status: <span class="status status-{{ p.status or 'open' }}">{{ p.status or 'open' }}</span></p>
+      {% if tracked %}<p class="fx-tracks">Part of my tracked predictions: {% for x in tracked %}<a href="{{ u(x.url) }}">{{ x.short }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="{{ u('/predictions/') }}">See all</a></p>{% endif %}
       {% if p.odds %}
       <div class="fx-odds" role="img" aria-label="Odds: {{ p.odds.doom }}% doom, {{ p.odds.utopia }}% utopia">
         <div class="fx-odds-nums">

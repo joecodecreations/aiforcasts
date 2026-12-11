@@ -255,6 +255,16 @@ def load_predictions() -> list[dict]:
     return posts
 
 
+def tracker_index() -> list[dict]:
+    """[{id, title, short, url}] of the tracked predictions in content/predictions/tracker.yaml."""
+    path = CONTENT / "predictions" / "tracker.yaml"
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return [{"id": x["id"], "title": x["title"], "short": x.get("short") or x["title"], "url": f"/predictions/{x['id']}/"}
+            for x in data.get("predictions") or []]
+
+
 def load_pages() -> list[dict]:
     pages = []
     for p in sorted((CONTENT / "pages").glob("*.md")):
@@ -757,21 +767,15 @@ def main() -> None:
         }
         calls = prediction_signals(p, stories)
         areas = list(dict.fromkeys(c.get("area") or "Other" for c in calls))
+        tracked = [x for x in tracker_index() if x["id"] in (p.get("tracks") or []) or "all" in (p.get("tracks") or [])]
         render(
-            "prediction.html", p["url"], p=p, calls=calls, areas=areas,
+            "prediction.html", p["url"], p=p, calls=calls, areas=areas, tracked=tracked,
             others=[x for x in predictions if x["slug"] != p["slug"]][:4],
             title=p["title"], description=p["teaser"], og_type="article",
             og_image=abs_url(u(p.get("image") or "/static/img/og-predictions.png")),
             jsonld=ld(org_ld(), posting, breadcrumbs_ld([("Home", "/"), ("Predictions", "/predictions/"), (p["title"], p["url"])])),
         )
-    render(
-        "predictions.html", "/predictions/", posts=predictions,
-        title="AI predictions & forecasts",
-        description="Forecasts on where artificial intelligence is heading: dated, specific and scored when they come due.",
-        og_image=abs_url(u("/static/img/og-predictions.png")),
-        jsonld=ld(org_ld(), {"@type": "Blog", "name": f"{SITE['name']} Predictions", "url": abs_url(u("/predictions/"))}),
-        feed_path="/predictions/feed.xml",
-    )
+    # /predictions/ itself (the tracker) and /predictions/<id>/ are built by web/pages_predictions.py
     write("/predictions/feed.xml", rss(
         f"{SITE['name']} — Predictions", "/predictions/feed.xml", "/predictions/",
         "Forecasts on where AI is heading.",
@@ -834,7 +838,7 @@ def main() -> None:
         outlook=outlook, sides=SIDES, site=SITE, site_url=SITE_URL, build_time=BUILD_TIME, root=ROOT,
         out=OUT, web=WEB, data=DATA, u=u, abs_url=abs_url, ld=ld, org_ld=org_ld, breadcrumbs_ld=breadcrumbs_ld,
         fmt_date=fmt_date, iso=iso, plain=plain, rss=rss, story_feed_item=story_feed_item, asset_hash=asset_hash,
-        sitemap=[], llms=[], home={},
+        sitemap=[], llms=[], home={}, predictions=predictions,
     )
     for mod_path in sorted(WEB.glob("pages_*.py")):
         spec = importlib.util.spec_from_file_location(f"aif_{mod_path.stem}", mod_path)
@@ -977,7 +981,7 @@ def main() -> None:
         "## Sections",
         "",
         f"- [Latest AI news]({abs_url(u('/'))}): top stories and the newest summaries",
-        f"- [Predictions]({abs_url(u('/predictions/'))}): dated forecasts about where AI is heading",
+        f"- [Predictions]({abs_url(u('/predictions/'))}): Joey Sanchez's tracked AI predictions (job loss, a market crash, foreclosures, home prices, hacking, superintelligence) with confidence levels and the news behind each",
         f"- [Archive]({abs_url(u('/archive/'))}): every day and month since {months_sorted[-1] if months_sorted else ''}",
         f"- [RSS feed]({abs_url(u('/feed.xml'))}) and [JSON feed]({abs_url(u('/feed.json'))})",
         f"- [Good AI]({abs_url(u('/good/'))}) and [Bad AI]({abs_url(u('/bad/'))}): every story is sorted by whether it "

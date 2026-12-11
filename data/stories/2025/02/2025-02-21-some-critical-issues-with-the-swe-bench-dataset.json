@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Identifies critical flaws in SWE-bench, undermining reliability of coding AI evaluations",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2410.06992",

@@ -267,3 +267,125 @@ def test_milestones_without_trend_are_not_eta_cards():
          "points": _pts(("2022-12-29", 50, "a"), ("2023-03-15", 76, "b"), ("2023-07-11", 77, "c"))}
     si.enrich(ctx, m)
     assert m["_eta"] == [] and m["_kind"] == "time" and m["_extrap"] is False
+
+
+# --------------------------------------------------------------------------- /consciousness/
+
+cx = _load("pages_consciousness")
+
+
+def _cx_ctx(tmp_path):
+    """A minimal stand-in for build.py's ctx: real templates, captured output, no site build."""
+    from datetime import datetime, timezone
+    from types import SimpleNamespace
+
+    from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+    site_url = "https://aiforcasts.com"
+    env = Environment(loader=FileSystemLoader(WEB / "templates"), autoescape=select_autoescape(["html"]),
+                      trim_blocks=True, lstrip_blocks=True)
+    built = datetime(2026, 12, 11, 12, tzinfo=timezone.utc)
+    env.globals.update(site={"name": "AIForcasts", "locale": "en_US", "tagline": "t", "ga_measurement_id": ""},
+                       u=lambda p: p, css_v="x", js_v="x", build_time=built, cats=[], total_stories=0, year=2026)
+    out: dict[str, str] = {}
+
+    def render(tpl, path, **kw):
+        kw.setdefault("canonical", site_url + path)
+        out[path] = env.get_template(tpl).render(path=path, **kw)
+
+    ctx = SimpleNamespace(
+        render=render, out=out, web=WEB, data=tmp_path, site={"og_default": "/static/img/og-default.png"},
+        site_url=site_url, build_time=built, sitemap=[], llms=[], u=lambda p: p,
+        abs_url=lambda p: p if p.startswith("http") else site_url + p,
+        ld=lambda *n: json.dumps({"@context": "https://schema.org", "@graph": list(n)}).replace("</", "<\\/"),
+        org_ld=lambda: {"@type": "Organization", "@id": site_url + "/#org"},
+        breadcrumbs_ld=lambda items: {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": n, "item": site_url + p} for i, (n, p) in enumerate(items)]},
+        asset_hash=lambda p: "h",
+    )
+    return ctx
+
+
+def _cx_jsonld(html: str) -> dict:
+    import re
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+    return {n["@type"]: n for n in json.loads(m.group(1))["@graph"]}
+
+
+def test_consciousness_content_is_complete():
+    c = cx.load_content()
+    assert c["author"] == "Joey Sanchez"
+    assert [i["n"] for i in c["ideas"]] == list(range(1, 10))
+    assert 4 <= len(c["summary"]) <= 5 and c["faq"]
+    for item in c["science"]["items"]:                                   # every context claim carries a real source
+        assert item["sources"] and all(k in c["sources"] for k in item["sources"]), item["id"]
+    for key, s in c["sources"].items():
+        assert s["url"].startswith("https://"), key
+
+
+def test_consciousness_model_records():
+    m = {"points": [
+        {"d": "2019-05-31", "v": 1e11, "label": "Recsys", "frontier": False},
+        {"d": "2020-05-28", "v": 1.75e11, "label": "GPT-3 175B (davinci)", "frontier": True},
+        {"d": "2021-01-11", "v": 1.57e12, "label": "Switch", "frontier": True},
+        {"d": "2021-05-31", "v": 1.75e12, "label": "Wu Dao 2.0", "frontier": True},
+        {"d": "2023-03-15", "v": 1.8e12, "label": "GPT-4 (Mar 2023)", "frontier": True},
+        {"d": "2024-01-01", "v": 1.0e12, "label": "Smaller", "frontier": True},
+        {"d": "2025-02-17", "v": 3e12, "label": "Grok 3", "frontier": True},
+        {"d": "2025-07-09", "v": 3e12, "label": "Grok 4", "frontier": True},
+        {"d": "2025-08-01", "v": "bad", "label": "Broken", "frontier": True},
+    ]}
+    assert [r["label"] for r in cx.model_records(m)] == ["GPT-3 175B (davinci)", "GPT-4 (Mar 2023)", "Grok 3"]
+    assert cx.model_records(None) == [] and cx.model_records({"points": []}) == []
+    assert cx.big_words(8.6e10) == "86 billion" and cx.big_words(1.5e14) == "150 trillion" and cx.big_words(1.75e12) == "1.75 trillion"
+
+
+def test_consciousness_scale_without_parameters_file():
+    c = cx.load_content()
+    s = cx.scale_figure(c["figures"]["scale"], c["sources"], None)
+    assert s["ai"] == [] and s["ratio"] is None and len(s["bio"]) == 2
+    assert all(0 < r["w"] <= 100 for r in s["bio"]) and s["ticks"][0]["x"] == 0 and s["ticks"][-1]["x"] == 100
+
+
+def test_consciousness_dial_geometry():
+    lo, hi = cx.dial(0), cx.dial(100)
+    assert lo["level"] == "low" and hi["level"] == "high" and cx.dial(50)["level"] == "medium"
+    assert lo["arc"].endswith("10.00 62.00") and hi["arc"].endswith("110.00 62.00")
+    assert cx.dial(250)["v"] == 100 and cx.dial(-5)["v"] == 0
+
+
+@pytest.mark.parametrize("with_params", [True, False])
+def test_consciousness_page_renders(tmp_path, monkeypatch, with_params):
+    mdir = tmp_path / "metrics"
+    mdir.mkdir()
+    if with_params:
+        (mdir / "parameters.json").write_text(json.dumps({
+            "id": "parameters", "scale": "log", "format": "sci",
+            "source": {"name": "Epoch AI", "dataset": "Data on AI models", "url": "https://epoch.ai/data/ai-models",
+                       "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI"},
+            "headline": {"value": "3.9×", "text": "more parameters every year"}, "trend": {"from": "2018-01-01"},
+            "points": [{"d": "2020-05-28", "v": 1.75e11, "label": "GPT-3", "org": "OpenAI", "frontier": True},
+                       {"d": "2025-02-17", "v": 3e12, "label": "Grok 3", "org": "xAI", "frontier": True}]}))
+    monkeypatch.setenv("AIF_METRICS_DIR", str(mdir))
+    ctx = _cx_ctx(tmp_path)
+    cx.build(ctx)
+    html = ctx.out[cx.PATH]
+    assert html.count("<h1") == 1 and "Joey Sanchez" in html
+    for fig in ("fig-spectrum", "fig-scale", "fig-potential", "fig-chain", "fig-dials", "fig-looks", "fig-roadmap"):
+        assert f'id="{fig}"' in html, fig
+    assert 'id="science"' in html and 'href="/predictions/"' in html and 'href="/superintelligence/"' in html
+    assert html.count('role="img"') >= 10 and "<script src" not in html.split("<main")[1].split("</main>")[0]
+    if with_params:
+        assert "Grok 3" in html and "CC BY 4.0" in html and "50×" in html
+    else:
+        assert "The AI model sizes are not available" in html and "Grok 3" not in html
+
+    g = _cx_jsonld(html)
+    faq = g["FAQPage"]["mainEntity"]
+    assert len(faq) == len(cx.load_content()["faq"])
+    assert all(q["@type"] == "Question" and q["name"].endswith("?") and q["acceptedAnswer"]["text"] for q in faq)
+    assert g["Article"]["author"] == {"@type": "Person", "name": "Joey Sanchez"}
+    assert g["Article"]["headline"] == "Consciousness as an emergent and scalable property of intelligence"
+    assert [i["name"] for i in g["BreadcrumbList"]["itemListElement"]] == ["Home", "Predictions", "Consciousness"]
+    assert ctx.sitemap and ctx.sitemap[0][0] == cx.PATH
+    assert ctx.llms and "Joey Sanchez" in ctx.llms[0]

@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Remote prompt injection vulnerability in GitLab Duo enables attackers to steal private source code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.legitsecurity.com/blog/remote-prompt-injection-in-gitlab-duo",

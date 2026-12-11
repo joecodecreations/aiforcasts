@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Storing user conversations in plain text exposes private data to local security risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2024/07/chatgpts-much-heralded-mac-app-was-storing-conversations-as-plain-text/",

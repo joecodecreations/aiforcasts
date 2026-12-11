@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "Model inferred a child's personal identity detail, raising privacy and vulnerability risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.nawaz.org/posts/2025/May/gemini-figured-out-my-nephews-name/",

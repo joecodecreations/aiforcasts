@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Warns that MCP server outputs are vulnerable to poisoning attacks, exposing AI agent integrations to compromise",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cyberark.com/resources/threat-research-blog/poison-everywhere-no-output-from-your-mcp-server-is-safe",

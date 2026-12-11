@@ -14,7 +14,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "Auth flaws in MCP tooling enable remote code execution across major AI CLIs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://verialabs.com/blog/from-mcp-to-shell/",

@@ -1,0 +1,121 @@
+{# Prediction tracker macros: /predictions/ and /predictions/<id>/. Import "with context". #}
+
+{% macro status_chip(code, label) -%}
+{% if label %}<span class="st st-{{ code }}">{{ label }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro meter(c, big=False) -%}
+{% if c and c.v is not none -%}
+<span class="pm pm-{{ c.kind }} tier-{{ c.tier }}{% if big %} pm-big{% endif %}" role="img" aria-label="Confidence: {{ c.text }}">
+  <span class="pm-track"><span class="pm-fill" style="width:{{ c.v }}%"></span>{% if c.kind == 'over' and c.v < 100 %}<span class="pm-tail" style="left:{{ c.v }}%"></span>{% endif %}</span>
+  {%- if not big %}<b class="pm-v">{{ c.text }}</b>{% endif %}
+</span>
+{%- elif c %}<span class="pm-word">{{ c.text }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro spark(sig, label='Related stories per month, last 12 months') -%}
+<span class="pk-spark" role="img" aria-label="{{ label }}: {% for b in sig.bars %}{{ b.n }}{% if not loop.last %}, {% endif %}{% endfor %}">{% for b in sig.bars %}<span style="height:{{ [b.h, 5]|max if b.n else 2 }}%" title="{{ b.m }}: {{ b.n }}"></span>{% endfor %}</span>
+{%- endmacro %}
+
+{% macro news_count(sig) -%}
+<b>{{ sig.n30 }}</b> {{ 'story' if sig.n30 == 1 else 'stories' }} in 30 days{% if sig.n30 or sig.p30 %} <span class="pk-delta {{ 'up' if sig.trend > 0 else 'down' if sig.trend < 0 else 'flat' }}">{{ '▲' if sig.trend > 0 else '▼' if sig.trend < 0 else '•' }}{{ sig.trend|abs if sig.trend else '' }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro call_row(c, full=False) -%}
+<li class="pc{% if c.subs %} pc-has-subs{% endif %}">
+  <div class="pc-main">
+    <div class="pc-text">
+      <span class="pc-label">{{ c.label }}</span>
+      {% if c.detail %}<span class="pc-detail">{{ c.detail }}</span>{% endif %}
+      {% if c.status_label or c.when or c.signal %}<span class="pc-meta">{{ status_chip(c.status, c.status_label) }}{% if c.when %}<span class="pc-when">{{ c.when }}</span>{% endif %}{% if c.signal %}<span class="pc-news">{{ news_count(c.signal) }}</span>{% endif %}</span>{% endif %}
+      {% if full and c.signal and c.signal.latest %}<ul class="pc-latest">{% for s in c.signal.latest %}<li><span class="side-dot side-dot-{{ s.side }}"></span><a href="{{ u(s.url) }}">{{ s.title }}</a></li>{% endfor %}</ul>{% endif %}
+    </div>
+    <div class="pc-conf">{% if c.conf %}{{ meter(c.conf) }}{% elif c.size %}<span class="pc-size">{{ c.size }}</span>{% endif %}</div>
+  </div>
+  {% if c.subs %}<ul class="pc-subs">{% for s in c.subs %}{{ call_row(s, full) }}{% endfor %}</ul>{% endif %}
+</li>
+{%- endmacro %}
+
+{% macro head(p, tag='h2', link=True) -%}
+<div class="pp-head">
+  <div class="pp-head-main">
+    <p class="pp-kicker">{{ status_chip(p.status, p.status_label) }}{% if p.when %}<span>{{ p.when }}</span>{% endif %}</p>
+    <{{ tag }} id="{{ p.id }}-h" class="pp-title">{% if link %}<a href="{{ u(p.url) }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</{{ tag }}>
+    <p class="pp-claim">{{ p.claim }}</p>
+    {% if p.fed_by or p.leads_to_items %}<p class="pp-chain">{% if p.fed_by %}<span>Driven by {% for q in p.fed_by %}<a href="{{ u(q.url) if not link else '#' ~ q.id }}">{{ q.short }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}{% if p.leads_to_items %}<span>Leads to {% for q in p.leads_to_items %}<a href="{{ u(q.url) if not link else '#' ~ q.id }}">{{ q.short }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}</p>{% endif %}
+  </div>
+  {% if p.conf %}
+  <div class="pp-conf tier-{{ p.conf.tier }}">
+    <span class="pp-conf-v">{{ p.conf.text }}</span>
+    <span class="pp-conf-l">{{ p.conf_label or 'my confidence' }}</span>
+    {{ meter(p.conf, big=True) }}
+  </div>
+  {% endif %}
+</div>
+{%- endmacro %}
+
+{% macro extras(p) -%}
+{% if p.reasons %}
+<div class="px px-reasons"><h3 class="px-h">Why</h3><ul>{% for r in p.reasons %}<li>{{ r }}</li>{% endfor %}</ul></div>
+{% endif %}
+{% if p.offsets %}
+<div class="px px-offsets"><h3 class="px-h">{{ p.offsets.title }}</h3>
+  <ul>{% for it in p.offsets['items'] %}<li><b>{{ it.label }}</b><span>{{ it.detail }}</span>{% if it.note %}<em>{{ it.note }}</em>{% endif %}{% if it.signal %}<span class="pc-news">{{ news_count(it.signal) }}</span>{% endif %}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+{% if p.takeoff %}
+<div class="px px-takeoff"><h3 class="px-h">{{ p.takeoff.title }}</h3>
+  <ol class="tk" aria-label="Chance of a fast takeoff by date">
+    {% for pt in p.takeoff.points %}
+    <li class="tk-col tier-{{ pt.conf.tier }} pm-{{ pt.conf.kind }}">
+      <span class="tk-v">{{ pt.conf.text }}</span>
+      <span class="tk-bar"><span class="tk-fill" style="height:{{ [pt.conf.v, 3]|max }}%"></span>{% if pt.conf.kind == 'over' %}<span class="tk-tail" style="bottom:{{ pt.conf.v }}%"></span>{% endif %}</span>
+      <span class="tk-when">{{ pt.when }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+</div>
+{% endif %}
+{%- endmacro %}
+
+{% macro body(p, full=False) -%}
+<div class="pp-body">
+  <div class="pp-calls">
+    {% if p.escape %}
+    <div class="px px-escape"><h3 class="px-h">{{ p.escape.title }}</h3>
+      <ol>{% for it in p.escape['items'] %}<li><b>{% if it.link %}<a href="{{ it.link if not full else u('/predictions/') ~ it.link }}">{{ it.label }}</a>{% else %}{{ it.label }}{% endif %}</b><span>{{ it.detail }}</span></li>{% endfor %}</ol>
+    </div>
+    {% endif %}
+    {% for g in p.groups %}
+      {% if g %}<h3 class="pp-group">{{ g }}</h3>{% endif %}
+      <ul class="pc-list">{% for c in p.calls if (c.group or '') == g %}{{ call_row(c, full) }}{% endfor %}</ul>
+    {% endfor %}
+    {{ extras(p) }}
+  </div>
+  <aside class="pp-news" aria-label="News and articles for {{ p.title }}">
+    <p class="pn-h">In the news</p>
+    <p class="pn-n">{{ news_count(p.signal) }}</p>
+    {{ spark(p.signal) }}
+    <p class="pk-spark-axis"><span>{{ p.signal.bars[0].m }}</span><span>{{ p.signal.bars[-1].m }}</span></p>
+    {% set items = p.news[:16] if full else p.signal.latest %}
+    {% if items %}<ul class="pn-list">{% for s in items %}<li><span class="side-dot side-dot-{{ s.side }}" title="{{ 'Good AI' if s.side == 'good' else 'Bad AI' }}"></span><span><a href="{{ u(s.url) }}">{{ s.title }}</a> <time datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt) }}</time></span></li>{% endfor %}</ul>
+    {% else %}<p class="pn-empty">No matching stories yet.</p>{% endif %}
+    {% if not full %}<a class="pn-more" href="{{ u(p.url) }}">{% if p.signal.total %}All {{ '{:,}'.format(p.signal.total) }} related stories and every call{% else %}Every call in detail{% endif %}</a>{% endif %}
+    {% if p.articles %}
+    <p class="pn-h pn-h-art">Articles</p>
+    <ul class="pn-arts">{% for a in p.articles %}<li><a href="{{ u(a.url) }}">{{ a.title }}</a><time datetime="{{ iso(a.dt) }}">{{ fmt_date(a.dt) }}</time></li>{% endfor %}</ul>
+    {% endif %}
+  </aside>
+</div>
+{%- endmacro %}
+
+{% macro glance_card(p, href=None) -%}
+<a class="pg-card tier-{{ p.conf.tier if p.conf else 'text' }}" href="{{ href or '#' ~ p.id }}">
+  <span class="pg-top">{{ status_chip(p.status, p.status_label) }}</span>
+  <span class="pg-title">{{ p.title }}</span>
+  {% if p.conf %}<span class="pg-conf">{{ p.conf.text }}</span><span class="pg-conf-l">{{ p.conf_label or 'my confidence' }}</span>{{ meter(p.conf, big=True) }}{% endif %}
+  <span class="pg-when">{{ p.when }}</span>
+  <span class="pg-news">{{ news_count(p.signal) }}</span>
+  {{ spark(p.signal) }}
+</a>
+{%- endmacro %}

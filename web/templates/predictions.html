@@ -1,29 +1,111 @@
 {% extends "base.html" %}
+{% import "_pred.html" as pm with context %}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/predictions.css') }}?v={{ pred_css_v }}">{% endblock %}
 {% block main %}
-<section class="forecast-band forecast-band-page">
+{% if t %}
+{% set th = t.thesis %}
+<header class="pt-hero">
   <div class="wrap">
     <nav class="crumbs crumbs-light" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <span>Predictions</span></nav>
-    <h1 class="forecast-h">AI predictions &amp; forecasts</h1>
-    <p class="forecast-copy">Specific, dated calls about where artificial intelligence is going: what will ship, what will break, and what it will change. Every prediction gets a confidence level and a check-by date, and gets scored when that date arrives.</p>
-    <p><a class="btn" href="{{ u('/predictions/feed.xml') }}">Subscribe to predictions (RSS)</a></p>
+    <p class="pt-kicker"><span class="pt-badge">{{ th.kicker }}</span><span>{{ t.author }} · Updated {{ t.updated.strftime('%B %-d, %Y') }}</span></p>
+    <h1 class="pt-thesis">{{ th.headline }}</h1>
+    <p class="pt-lede">{{ th.lede }}</p>
+    <div class="pt-body">{% for para in th.paragraphs %}<p>{{ para }}</p>{% endfor %}</div>
+    <blockquote class="pt-pull"><p>{{ th.pull }}</p><cite>{{ t.author }}</cite></blockquote>
+    <nav class="pt-jump" aria-label="On this page"><a href="#glance">The predictions</a><a href="#cascade">How it cascades</a>{% for p in preds %}<a href="#{{ p.id }}">{{ p.short }}</a>{% endfor %}<a href="#terms">Terms</a>{% if has_consc %}<a href="{{ u('/consciousness/') }}">Consciousness</a>{% endif %}</nav>
   </div>
+</header>
+
+<section class="wrap pk-score-wrap" aria-label="Tracker summary"><div class="pk-score">
+  <div><b>{{ scorecard.predictions }}</b><span>predictions</span></div>
+  <div><b>{{ scorecard.calls }}</b><span>specific calls on record</span></div>
+  <div><b>{{ scorecard.now }}</b><span>already happening</span></div>
+  <div><b>{{ '{:,}'.format(scorecard.news30) }}</b><span>related news stories in the last 30 days</span></div>
+</div></section>
+
+<section class="wrap pk-section" id="glance" aria-labelledby="glance-h">
+  <div class="pk-section-head">
+    <h2 id="glance-h" class="pk-h2">The predictions at a glance</h2>
+    <p class="pk-legend"><span class="pm-key pm-key-exact"></span>Exact <span class="pm-key pm-key-over"></span>Over <span class="pm-key pm-key-under"></span>Under: my confidence that each call comes true</p>
+  </div>
+  <div class="pg-grid">{% for p in preds %}{{ pm.glance_card(p) }}{% endfor %}</div>
 </section>
-<div class="wrap">
-  {% if posts %}
-  <div class="pred-list">
-    {% for p in posts %}
-    <article class="pred-card">
-      <p class="meta"><time datetime="{{ iso(p.dt) }}">{{ fmt_date(p.dt) }}</time>{% if p.horizon %}<span class="dot">·</span><span>Check by {{ p.horizon }}</span>{% endif %}{% if p.confidence %}<span class="dot">·</span><span>{{ p.confidence }} confident</span>{% endif %}{% if p.status and p.status != 'open' %}<span class="status status-{{ p.status }}">{{ p.status }}</span>{% endif %}</p>
-      <h2 class="card-title">{% if p.stance == 'current' %}<span class="pred-current">Current stance</span>{% endif %}<a href="{{ u(p.url) }}">{{ p.title }}</a></h2>
-      <p class="card-teaser">{{ p.teaser }}</p>
+
+<section class="wrap pk-section" id="cascade" aria-labelledby="cascade-h">
+  <h2 id="cascade-h" class="pk-h2">How it cascades</h2>
+  <p class="pk-sub">Each outcome feeds the next. The AI already released starts the chain; superintelligence is the one way out of it.</p>
+  <figure class="pk-cascade">
+    <svg viewBox="0 0 {{ cascade.w }} {{ cascade.h }}" role="img" aria-labelledby="cascade-t">
+      <title id="cascade-t">How the predictions cascade: AI already released drives job loss and hacking. Job loss leads to a market crash and foreclosures, foreclosures to falling home prices, and all of it to widespread pain. Superintelligence is the way out.</title>
+      <defs>
+        <marker id="pk-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="pk-ar"/></marker>
+        <marker id="pk-ar-esc" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="pk-ar-esc"/></marker>
+      </defs>
+      {% for e in cascade.edges %}<path d="{{ e.d }}" class="pk-edge pk-edge-{{ e.kind }}" marker-end="url(#pk-ar{% if e.kind == 'escape' %}-esc{% endif %})"/>{% endfor %}
+      {% for n in cascade.nodes %}
+      {% if n.href %}<a href="{{ n.href }}">{% endif %}
+      <g class="pk-node pk-node-{{ n.id }}">
+        <rect x="{{ n.x }}" y="{{ n.y }}" width="{{ n.w }}" height="{{ n.h }}" rx="12"/>
+        <text x="{{ n.x + 14 }}" y="{{ n.y + 26 }}" class="pk-node-t">{{ n.label }}</text>
+        <text x="{{ n.x + 14 }}" y="{{ n.y + 47 }}" class="pk-node-c">{% if n.conf %}{{ n.conf.text }} · {{ status_names[n.status] }}{% else %}Can't be undone{% endif %}</text>
+      </g>
+      {% if n.href %}</a>{% endif %}
+      {% endfor %}
+      {% for n in cascade.nodes if n.id == 'superintelligence' %}<text x="{{ n.x - 12 }}" y="{{ n.y + 36 }}" text-anchor="end" class="pk-esc-l">The way out</text>{% endfor %}
+    </svg>
+    <ol class="pk-chain">
+      <li><b>AI already released</b> drives {% for p in preds if p.id in ('job-loss', 'hacking') %}<a href="#{{ p.id }}">{{ p.short|lower }}</a>{% if not loop.last %} and {% endif %}{% endfor %}.</li>
+      {% for p in preds if p.leads_to_items %}<li><a href="#{{ p.id }}"><b>{{ p.short }}</b></a> leads to {% for q in p.leads_to_items %}<a href="#{{ q.id }}">{{ q.short|lower }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.</li>{% endfor %}
+      <li class="pk-chain-esc"><a href="#superintelligence"><b>Superintelligence</b></a> is the way out.</li>
+    </ol>
+  </figure>
+</section>
+
+{% for p in preds %}
+<section class="wrap pp" id="{{ p.id }}" aria-labelledby="{{ p.id }}-h">
+  {{ pm.head(p) }}
+  {{ pm.body(p) }}
+</section>
+{% endfor %}
+
+<section class="wrap pk-section" id="terms" aria-labelledby="terms-h">
+  <h2 id="terms-h" class="pk-h2">Terms on this page</h2>
+  <dl class="pk-defs">{% for d in t.definitions %}<div><dt>{{ d.term }}</dt><dd>{{ d.text }}</dd></div>{% endfor %}</dl>
+</section>
+
+{% if has_consc %}
+<section class="wrap pk-section">
+  <a class="pk-consc" href="{{ u('/consciousness/') }}">
+    <span class="pk-consc-k">A theory · {{ t.author }}</span>
+    <span class="pk-consc-t">Could AI become conscious, and more conscious than us?</span>
+    <span class="pk-consc-d">My theory: consciousness isn't something only biology can have. It may be an emergent, scalable property of intelligence, with no reason to assume humans are the ceiling.</span>
+    <span class="pk-consc-go">Read the theory</span>
+  </a>
+</section>
+{% endif %}
+
+{% if posts %}
+<section class="wrap pk-section" aria-labelledby="arts-h">
+  <h2 id="arts-h" class="pk-h2">Articles behind these predictions</h2>
+  <div class="pk-arts">
+    {% for a in posts %}
+    <article class="pk-art">
+      <p class="pk-art-meta"><time datetime="{{ iso(a.dt) }}">{{ fmt_date(a.dt) }}</time>{% if a.stance == 'current' %} · <span class="pk-art-cur">Current stance</span>{% endif %}</p>
+      <h3><a href="{{ u(a.url) }}">{{ a.title }}</a></h3>
+      <p>{{ a.teaser }}</p>
     </article>
     {% endfor %}
   </div>
-  {% else %}
-  <div class="empty-pred">
-    <h2 class="section-h">First forecasts coming soon</h2>
-    <p>This is where {{ site.name }}'s predictions will live. While they are being written, the <a href="{{ u('/') }}">news desk</a> is tracking everything that will settle them.</p>
-  </div>
-  {% endif %}
-</div>
+</section>
+{% endif %}
+
+<section class="wrap pk-section">
+  <p class="pk-disclaimer">These are {{ t.author }}'s personal forecasts and opinions, not financial, investment, legal or career advice. Confidence levels are his own estimates. News counts come from keyword matches against the stories on {{ site.name }} and update three times a day. <a href="{{ u('/predictions/feed.xml') }}">Follow new prediction articles (RSS)</a>.</p>
+</section>
+{% else %}
+<section class="wrap pk-section">
+  <h1 class="pk-h2">AI predictions &amp; forecasts</h1>
+  <ul>{% for p in posts %}<li><a href="{{ u(p.url) }}">{{ p.title }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
 {% endblock %}

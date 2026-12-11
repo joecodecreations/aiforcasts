@@ -11,7 +11,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Demonstrates that open-weight models memorize and leak copyrighted book text",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2505.12546",

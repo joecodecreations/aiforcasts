@@ -12,7 +12,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Identifies a universal single-turn jailbreak technique that bypasses LLM safety guardrails",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2511.15304",

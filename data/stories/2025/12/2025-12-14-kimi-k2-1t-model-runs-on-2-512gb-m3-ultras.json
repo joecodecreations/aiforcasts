@@ -5,12 +5,19 @@
   "date": "2025-12-14T13:04:34Z",
   "category": "models",
   "tags": [
-    "kimi-k2",
-    "kimi"
+    "kimi k2",
+    "m3 ultra",
+    "mlx-lm",
+    "mx.distributed",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X demonstrates the 1 trillion parameter Kimi K2 1T model operating across 2 512GB M3 Ultra systems. Using 4-bit quantization alongside the mlx-lm and mx.distributed software tools, the distributed configuration runs the large model at a speed described as usable.",
+  "key_points": [
+    "The Kimi K2 1T model has 1 trillion parameters and uses 4-bit quantization",
+    "Two 512GB M3 Ultra machines run the model together using mlx-lm and mx.distributed",
+    "The distributed setup delivers speeds described in the X post as usable"
+  ],
+  "why_it_matters": "Running 1 trillion parameter models locally on paired desktop hardware lowers the barrier for developers testing frontier-scale AI outside cloud data centers.",
   "sources": [
     {
       "url": "https://twitter.com/awnihannun/status/1943723599971443134",
@@ -33,6 +40,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:51Z"
 }

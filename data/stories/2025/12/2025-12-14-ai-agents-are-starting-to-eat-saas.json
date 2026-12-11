@@ -1,13 +1,19 @@
 {
   "id": "s-2e2913c150aa",
   "slug": "ai-agents-are-starting-to-eat-saas",
-  "title": "AI agents are starting to eat SaaS",
+  "title": "AI agents are beginning to disrupt SaaS",
   "date": "2025-12-14T23:48:37Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "martin alderson",
+    "saas"
+  ],
+  "summary": "An essay by Martin Alderson argues that AI agents are beginning to encroach on the software-as-a-service market, drawing a parallel to how software previously reshaped other industries.",
+  "key_points": [
+    "Martin Alderson argues that AI agents are starting to displace traditional SaaS products",
+    "The essay compares the shift to software's earlier disruption of other sectors"
+  ],
+  "why_it_matters": "Software vendors may face pressure to rethink subscription products if automated agents take over tasks currently handled by standalone apps.",
   "sources": [
     {
       "url": "https://martinalderson.com/posts/ai-agents-are-starting-to-eat-saas/",
@@ -30,6 +36,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:51Z"
 }

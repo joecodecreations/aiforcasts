@@ -87,12 +87,26 @@ TOPIC_NAMES = load_topic_names()
 def topic_name(tag: str) -> str:
     if tag in TOPIC_NAMES:
         return TOPIC_NAMES[tag]
-    upper = {"gpt", "ai", "llm", "api", "gpu", "tpu", "imo", "eu", "us", "uk", "agi", "rl", "o1", "o3", "o4", "v3", "r1", "r2"}
+    upper = {"gpt", "ai", "llm", "api", "gpu", "tpu", "imo", "eu", "us", "uk", "agi", "rl", "glm", "xai", "ibm", "amd"}
+    keep = {"o1", "o3", "o4", "o4-mini", "o3-mini", "o3-pro"}
+    if tag in keep:
+        return tag
     parts = tag.split("-")
+    # trailing version numbers: gpt-5-2 -> GPT-5.2, claude-sonnet-4-6 -> Claude Sonnet 4.6
+    nums = []
+    while parts and re.fullmatch(r"\d+", parts[-1]):
+        nums.insert(0, parts.pop())
     words = [w.upper() if w in upper else (w if re.match(r"^\d", w) else w.capitalize()) for w in parts]
-    if len(parts) == 2 and re.match(r"^\d", parts[1]):      # gpt-5, claude-4: keep the hyphen
-        return "-".join(words)
-    return " ".join(words)
+    name = " ".join(words)
+    if nums:
+        ver = ".".join(nums)
+        if parts and parts[-1] == "gpt":
+            name = f"{name}-{ver}"
+        elif parts and re.search(r"\d$", parts[-1]):      # qwen3-5 -> Qwen3.5, kimi-k2-5 -> Kimi K2.5
+            name = f"{name}.{ver}"
+        else:
+            name = f"{name} {ver}".strip()
+    return name
 
 
 def topic_slug(tag: str) -> str:
@@ -184,6 +198,7 @@ def prepare_stories() -> list[dict]:
         if not summary:
             pub = sources[0]["publisher"] if sources else "the source"
             summary = f"{plain(s['title'])}. {pub} has the full story; follow the link below to read it."
+        thin = not (s.get("summary") or desc)
         img = s.get("image") or None
         if img and not str(img.get("url", "")).startswith("https://"):
             img = None
@@ -194,7 +209,8 @@ def prepare_stories() -> list[dict]:
             "url": story_url(s),
             "cat": CAT[s["category"]],
             "summary_text": summary,
-            "teaser": plain(summary, 190),
+            "teaser": "" if thin else plain(summary, 190),
+            "thin": thin,
             "sources": sources,
             "image": img,
             "hn_url": f"https://news.ycombinator.com/item?id={hn}" if hn else None,

@@ -1,18 +1,23 @@
 {
   "id": "s-18d4fe39182e",
   "slug": "openai-are-quietly-adopting-skills-now-available-in-chatgpt-and-codex",
-  "title": "OpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI",
+  "title": "OpenAI adopts skills in ChatGPT and Codex CLI",
   "date": "2025-12-12T23:30:19Z",
   "category": "products",
   "tags": [
     "openai",
     "chatgpt",
-    "codex",
-    "anthropic"
+    "codex cli",
+    "anthropic",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has quietly rolled out support for skills in both ChatGPT and Codex CLI, according to a post by Simon Willison. The implementation follows Anthropic's introduction of its own Skills mechanism in October, which Willison noted was straightforward for rival platforms to adopt.",
+  "key_points": [
+    "OpenAI has added skills support to ChatGPT and Codex CLI",
+    "Anthropic introduced its own Skills mechanism in October",
+    "Simon Willison noted the format appeared easy for other AI platforms to implement"
+  ],
+  "why_it_matters": "Shared conventions like skills make it easier for developers and users to reuse AI workflows across competing platforms.",
   "sources": [
     {
       "url": "https://simonwillison.net/2025/Dec/12/openai-skills/",
@@ -35,6 +40,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:51Z"
 }

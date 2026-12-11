@@ -1,0 +1,35 @@
+{
+  "id": "s-dff174c0e9f3",
+  "slug": "consistency-diffusion-language-models-up-to-14x-faster-no-quality-loss",
+  "title": "Consistency diffusion language models: Up to 14x faster, no quality loss",
+  "date": "2026-02-20T04:15:58Z",
+  "category": "models",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.together.ai/blog/consistency-diffusion-language-models",
+      "title": "Consistency diffusion language models: Up to 14x faster, no quality loss",
+      "publisher": "together.ai",
+      "date": "2026-02-20T04:15:58Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/699f2aa0993bc3cbb2b0658a_CLOSE_NEW_08_0001%201.jpg",
+    "alt": "",
+    "credit": "together.ai"
+  },
+  "signals": {
+    "hn_id": "47083648",
+    "hn_points": 219,
+    "hn_comments": 96,
+    "feed_ids": [],
+    "description": "Standard diffusion language models can't use KV caching and need too many refinement steps to be practical. CDLM fixes both with a post-training recipe that enables exact block-wise KV caching and trajectory-consistent step reduction — delivering up to 14.5x latency improvements"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:15:46Z"
+}

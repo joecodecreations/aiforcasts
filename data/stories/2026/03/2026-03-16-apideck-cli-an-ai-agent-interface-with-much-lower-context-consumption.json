@@ -1,0 +1,37 @@
+{
+  "id": "s-59b55315031b",
+  "slug": "apideck-cli-an-ai-agent-interface-with-much-lower-context-consumption",
+  "title": "Apideck CLI – An AI-agent interface with much lower context consumption than MCP",
+  "date": "2026-03-16T15:25:36Z",
+  "category": "products",
+  "tags": [
+    "mcp"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.apideck.com/blog/mcp-server-eating-context-window-cli-alternative",
+      "title": "Apideck CLI – An AI-agent interface with much lower context consumption than MCP",
+      "publisher": "Apideck",
+      "date": "2026-03-16T15:25:36Z"
+    }
+  ],
+  "image": {
+    "url": "https://images.ctfassets.net/d6o5ai4eeewt/57kHNdJ8Hmq3TZjExF9oPy/130624913e15827926b4ed32a3071f9d/Gemini_Generated_Image_zi6xqwzi6xqwzi6x.png",
+    "alt": "Your MCP Server Is Eating Your Context Window. There's a Simpler Way",
+    "credit": "Apideck"
+  },
+  "signals": {
+    "hn_id": "47400261",
+    "hn_points": 137,
+    "hn_comments": 123,
+    "feed_ids": [],
+    "description": "TL;DR: MCP tool definitions can burn 55,000+ tokens before an agent processes a single user message. We built the Apideck CLI as an AI-agent interface instead:an ~80-token agent prompt replaces tens of thousands of tokens of schema, with progressive disclosure via `--help` and structural safety baked into the binary. Any agent that can run shell commands can use it. No protocol support required."
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:16:31Z"
+}

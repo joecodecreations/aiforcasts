@@ -1,17 +1,22 @@
 {
   "id": "s-646b28649285",
   "slug": "gpt-5-2",
-  "title": "GPT-5.2",
+  "title": "OpenAI releases GPT-5.2 for ChatGPT and the OpenAI API",
   "date": "2025-12-11T18:04:47Z",
   "category": "models",
   "tags": [
+    "openai",
     "gpt-5.2",
     "chatgpt",
-    "openai"
+    "openai api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has introduced GPT-5.2, describing it as its top frontier model built for daily professional tasks. The model brings leading capabilities in reasoning, coding, vision, and processing long contexts. Developers and users can access GPT-5.2 through ChatGPT and the OpenAI API to run quicker, more dependable agentic workflows.",
+  "key_points": [
+    "GPT-5.2 targets everyday professional work with reasoning, coding, vision, and long-context capabilities",
+    "The model is available in both ChatGPT and the OpenAI API",
+    "OpenAI designed GPT-5.2 to support faster and more reliable agentic workflows"
+  ],
+  "why_it_matters": "Stronger reasoning and long-context handling in a widely available model can improve the speed and reliability of automated business and coding workflows.",
   "sources": [
     {
       "url": "https://openai.com/index/introducing-gpt-5-2/",
@@ -34,6 +39,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:16:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:16:24Z"
 }

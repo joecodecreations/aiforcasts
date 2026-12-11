@@ -3,15 +3,23 @@
   "slug": "the-walt-disney-company-and-openai-partner-on-sora",
   "title": "The Walt Disney Company and OpenAI Partner on Sora",
   "date": "2025-12-11T14:05:16Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
+    "disney",
     "openai",
     "sora",
-    "chatgpt"
+    "chatgpt enterprise",
+    "marvel",
+    "pixar"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Walt Disney Company and OpenAI have formed a partnership centered on Sora, according to OpenAI. The deal will make over 200 characters across Pixar, Star Wars, Marvel, and Disney available on Sora for short, fan-inspired videos. Beyond character licensing, the agreement highlights responsible AI practices in entertainment and covers enterprise-wide adoption of ChatGPT Enterprise and the OpenAI API at Disney.",
+  "key_points": [
+    "Sora will feature over 200 characters drawn from Pixar, Marvel, Star Wars, and Disney",
+    "Users will be able to create short fan-inspired videos with the licensed characters",
+    "Disney plans to deploy ChatGPT Enterprise and the OpenAI API across its organization",
+    "Both companies framed the partnership around responsible AI use in entertainment"
+  ],
+  "why_it_matters": "Combining broad character licensing with enterprise AI deployment shows entertainment companies integrating generative models into both consumer video and internal workflows.",
   "sources": [
     {
       "url": "https://openai.com/index/disney-sora-agreement/",
@@ -34,6 +42,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:16:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:16:24Z"
 }

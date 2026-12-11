@@ -4,10 +4,17 @@
   "title": "New Kindle feature uses AI to answer questions about books",
   "date": "2025-12-12T20:24:04Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kindle",
+    "ask this book",
+    "reactor"
+  ],
+  "summary": "Kindle has introduced a new AI feature called Ask this Book that answers reader questions about books, according to Reactor. The report notes that the tool is already generating controversy and leaving several questions unresolved.",
+  "key_points": [
+    "Kindle launched an AI-powered tool called Ask this Book to answer questions about books",
+    "Reactor reports the new feature is already drawing controversy"
+  ],
+  "why_it_matters": "Integrating AI reading assistants directly into e-readers changes how audiences interact with books while sparking debate among readers and publishers.",
   "sources": [
     {
       "url": "https://reactormag.com/new-kindle-feature-ai-answer-questions-books-authors/",
@@ -30,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:51Z"
 }

@@ -1,15 +1,19 @@
 {
   "id": "s-c22b7dc8c45d",
   "slug": "elevated-errors-across-many-models",
-  "title": "Elevated errors across many models",
+  "title": "Anthropic reports elevated errors across Claude models",
   "date": "2025-12-14T21:53:13Z",
   "category": "models",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported elevated error rates across multiple models in an incident update posted on Claude's Status Page on December 14, 2025.",
+  "key_points": [
+    "Anthropic logged elevated error rates across multiple Claude models",
+    "The issue was reported on Claude's Status Page"
+  ],
+  "why_it_matters": "Service disruptions across multiple models can interrupt developers and businesses relying on hosted AI APIs and apps.",
   "sources": [
     {
       "url": "https://status.claude.com/incidents/9g6qpr72ttbr",
@@ -28,6 +32,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:51Z"
 }

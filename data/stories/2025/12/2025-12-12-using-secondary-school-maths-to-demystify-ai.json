@@ -1,13 +1,19 @@
 {
   "id": "s-e326652a3830",
   "slug": "using-secondary-school-maths-to-demystify-ai",
-  "title": "Using secondary school maths to demystify AI",
+  "title": "Using secondary school math to demystify AI",
   "date": "2025-12-12T16:32:43Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "raspberry pi foundation"
+  ],
+  "summary": "The Raspberry Pi Foundation explains how teachers can use secondary school math lessons to demystify artificial intelligence for students. According to the organization, classroom math exercises can demonstrate that AI systems do not actually think. This approach is intended to make secondary math classes more engaging while introducing students to foundational ideas behind how AI works.",
+  "key_points": [
+    "The Raspberry Pi Foundation outlines ways to teach AI fundamentals in secondary math classes",
+    "Math lessons can illustrate to students that AI systems do not think",
+    "Connecting AI concepts to coursework aims to increase student interest in math"
+  ],
+  "why_it_matters": "Integrating AI literacy into standard math classes helps educators build student understanding of automated systems without requiring a separate curriculum.",
   "sources": [
     {
       "url": "https://www.raspberrypi.org/blog/secondary-school-maths-showing-that-ai-systems-dont-think/",
@@ -30,6 +36,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:16:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:16:24Z"
 }

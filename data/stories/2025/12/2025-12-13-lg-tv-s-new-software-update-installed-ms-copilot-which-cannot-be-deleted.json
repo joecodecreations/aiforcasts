@@ -1,15 +1,20 @@
 {
   "id": "s-7b33f4258924",
   "slug": "lg-tv-s-new-software-update-installed-ms-copilot-which-cannot-be-deleted",
-  "title": "LG TV's new software update installed MS Copilot, which cannot be deleted",
+  "title": "LG TV software update installs MS Copilot without a delete option",
   "date": "2025-12-13T15:41:24Z",
   "category": "products",
   "tags": [
-    "copilot"
+    "lg",
+    "ms copilot",
+    "reddit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A new software update for LG TVs has installed MS Copilot on the devices without allowing users to delete it, according to a post on old.reddit.com.",
+  "key_points": [
+    "A recent LG TV software update added MS Copilot to the devices",
+    "Users report on old.reddit.com that the installed MS Copilot app cannot be deleted"
+  ],
+  "why_it_matters": "Bundling non-removable AI assistants into consumer electronics updates raises friction for owners who want control over software on their devices.",
   "sources": [
     {
       "url": "https://old.reddit.com/r/mildlyinfuriating/comments/1plldqo/my_lg_tvs_new_software_update_installed_microsoft/",
@@ -28,6 +33,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:51Z"
 }

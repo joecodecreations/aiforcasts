@@ -1,0 +1,35 @@
+{
+  "id": "s-127f08b44f8a",
+  "slug": "document-poisoning-in-rag-systems-how-attackers-corrupt-ai-s-sources",
+  "title": "Document poisoning in RAG systems: How attackers corrupt AI's sources",
+  "date": "2026-03-12T13:40:36Z",
+  "category": "hacking",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://aminrj.com/posts/rag-document-poisoning/",
+      "title": "Document poisoning in RAG systems: How attackers corrupt AI's sources",
+      "publisher": "Amine Raji, PhD",
+      "date": "2026-03-12T13:40:36Z"
+    }
+  ],
+  "image": {
+    "url": "https://aminrj.com/assets/media/ai-security/document-poisoning-in-rag-systems.png",
+    "alt": "Poisoned documents corrupting the knowledge base behind a RAG system",
+    "credit": "Amine Raji, PhD"
+  },
+  "signals": {
+    "hn_id": "47350407",
+    "hn_points": 155,
+    "hn_comments": 48,
+    "feed_ids": [],
+    "description": "RAG poisoning attack walkthrough: an attacker injects fabricated documents into a ChromaDB knowledge base and the LLM reports false financials as fact. Fully reproducible, 100% local, no GPU required."
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:16:31Z"
+}

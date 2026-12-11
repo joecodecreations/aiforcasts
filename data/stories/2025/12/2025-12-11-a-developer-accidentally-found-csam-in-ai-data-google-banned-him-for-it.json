@@ -1,15 +1,20 @@
 {
   "id": "s-1f2186e04818",
   "slug": "a-developer-accidentally-found-csam-in-ai-data-google-banned-him-for-it",
-  "title": "A Developer Accidentally Found CSAM in AI Data. Google Banned Him for It",
+  "title": "Google banned developer after he reported CSAM found in AI data",
   "date": "2025-12-11T16:02:32Z",
   "category": "policy",
   "tags": [
-    "google"
+    "google",
+    "mark russo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Developer Mark Russo inadvertently discovered child sexual abuse material in an AI dataset and was subsequently banned by Google, according to 404 Media. Even though Russo reported the dataset to the appropriate organizations, he remained locked out of his Google accounts for months.",
+  "key_points": [
+    "Developer Mark Russo accidentally encountered CSAM while working with AI data",
+    "Google banned Russo and left him locked out of his accounts for months",
+    "The lockout persisted despite Russo reporting the dataset to the proper organizations"
+  ],
+  "why_it_matters": "Automated enforcement bans against people who report illegal training data can discourage researchers and developers from flagging harmful datasets.",
   "sources": [
     {
       "url": "https://www.404media.co/a-developer-accidentally-found-csam-in-ai-data-google-banned-him-for-it/",
@@ -32,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:16:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:16:24Z"
 }

@@ -3,11 +3,18 @@
   "slug": "macos-26-2-enables-fast-ai-clusters-with-rdma-over-thunderbolt",
   "title": "macOS 26.2 enables fast AI clusters with RDMA over Thunderbolt",
   "date": "2025-12-12T20:41:38Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "apple",
+    "macos 26.2",
+    "thunderbolt"
+  ],
+  "summary": "Apple's macOS 26.2 release enables fast AI clusters using RDMA over Thunderbolt, according to Apple. The update also encourages developers to adopt its new features and test applications against API changes.",
+  "key_points": [
+    "macOS 26.2 adds support for building fast AI clusters via RDMA over Thunderbolt",
+    "Apple advises developers to update apps for new features and test against API changes"
+  ],
+  "why_it_matters": "High-speed RDMA networking over Thunderbolt lets developers link multiple Macs together for local AI workloads without specialized data-center interconnects.",
   "sources": [
     {
       "url": "https://developer.apple.com/documentation/macos-release-notes/macos-26_2-release-notes#RDMA-over-Thunderbolt",
@@ -30,6 +37,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:15:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:15:51Z"
 }

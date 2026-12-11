@@ -118,8 +118,8 @@ def _prep_call(c: dict, sig: Signals | None, depth: int = 0, require=None) -> di
     out["conf"] = parse_conf(c.get("conf"), c.get("conf_text"))
     out["status_label"] = STATUS.get(c.get("status") or "", "")
     out["subs"] = [_prep_call(x, None, depth + 1) for x in c.get("subs") or []]
-    if sig is not None and (c.get("watch") or c.get("cats")):
-        out["_hits"] = sig.hits(c)
+    if sig is not None and (out.get("watch") or out.get("cats") or out.get("title_watch")):
+        out["_hits"] = sig.hits(out)  # `out`, not `c`: the call inherits its prediction's `require`
         out["signal"] = sig.summarize(out["_hits"], latest_n=2)
     return out
 

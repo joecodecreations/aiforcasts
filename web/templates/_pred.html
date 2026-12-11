@@ -18,7 +18,7 @@
 {%- endmacro %}
 
 {% macro news_count(sig) -%}
-<b>{{ sig.n30 }}</b> {{ 'story' if sig.n30 == 1 else 'stories' }} in 30 days{% if sig.n30 or sig.p30 %} <span class="pk-delta {{ 'up' if sig.trend > 0 else 'down' if sig.trend < 0 else 'flat' }}">{{ '▲' if sig.trend > 0 else '▼' if sig.trend < 0 else '•' }}{{ sig.trend|abs if sig.trend else '' }}</span>{% endif %}
+{% if not sig.total %}No related stories yet{% elif not sig.n30 %}<b>{{ sig.total }}</b> related {{ 'story' if sig.total == 1 else 'stories' }} so far{% else %}<b>{{ sig.n30 }}</b> {{ 'story' if sig.n30 == 1 else 'stories' }} in 30 days{% endif %}{% if sig.n30 or sig.p30 %} <span class="pk-delta {{ 'up' if sig.trend > 0 else 'down' if sig.trend < 0 else 'flat' }}">{{ '▲' if sig.trend > 0 else '▼' if sig.trend < 0 else '•' }}{{ sig.trend|abs if sig.trend else '' }}</span>{% endif %}
 {%- endmacro %}
 
 {% macro call_row(c, full=False) -%}

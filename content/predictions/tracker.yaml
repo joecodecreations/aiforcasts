@@ -126,9 +126,9 @@ predictions:
     status: happening
     when: Now, scaling over the next 5 years
     leads_to: [market-crash, foreclosures]
-    watch: [layoff, laid off, job cuts, cut jobs, jobs lost, job losses, replaced by ai, hiring freeze, workforce reduction, white-collar jobs, entry-level jobs, jobless]
+    watch: [layoff, laid off, lays off, job cuts, cut jobs, jobs lost, job losses, replaced by ai, hiring freeze, workforce reduction, white-collar jobs, entry-level jobs, jobless]
     title_watch: [jobs, jobless, workers, workforce, employment, employees, hiring, labor market, gig work]
-    require: [job, jobs, layoff, laid off, workers, employees, employment, unemployment, hiring, workforce, headcount, staff]
+    require: [job, jobs, layoff, laid off, lays off, unemployment, unemployed, jobless, employment, job cuts, headcount, hiring freeze, junior hiring, hiring drop, stops hiring, entry-level, replace, replaced, replacing, displace, displaced, displacement, eliminate, eliminated, eliminating, reduce, cut, cuts, cutting, fewer, buyouts, obsolete]
     calls:
       - label: Tech jobs
         detail: Software, IT and the rest of tech go first.
@@ -161,7 +161,8 @@ predictions:
     status: forecast
     when: Next 1–2 years
     leads_to: [pain]
-    watch: [stock market, stocks fall, sell-off, selloff, market crash, nasdaq, s&p 500, dow jones, ai bubble, correction, bear market, wall street]
+    watch: [stock market, stocks fall, sell-off, selloff, market crash, nasdaq, s&p 500, dow jones, ai bubble, correction, bear market, wall street, stock crash, tech stocks, ai stocks, chip stocks, software stocks, wiped off, ai rout, market rout, stock rout, tech rout, deepseek rout, market value, stock prices, shares plunge, shares tumble, stocks tumble, stocks slide, stocks plunge]
+    title_watch: [wipeout]
     calls:
       - label: A 15% drop
         detail: A fall of 15% or more in the broad US market.
@@ -182,7 +183,8 @@ predictions:
     status: forecast
     when: Scales with job losses
     leads_to: [housing-prices]
-    watch: [foreclosure, mortgage delinquency, mortgage delinquencies, mortgage default, missed mortgage payments, late mortgage payments, distressed sales, short sale]
+    watch: [foreclosure, mortgage delinquency, mortgage delinquencies, mortgage default, missed mortgage payments, late mortgage payments, distressed sales, short sale, mortgage payments, mortgages, housing market]
+    require: [job, jobs, layoff, layoffs, laid off, job loss, job losses, unemployment, unemployed, jobless, white-collar, paychecks]
     calls:
       - label: Foreclosures rise with job losses
         detail: Lots of people unable to pay, and lots of foreclosures, growing as job losses grow.
@@ -210,7 +212,8 @@ predictions:
     status: forecast
     when: Next 1–2 years (2027–2028)
     leads_to: [pain]
-    watch: [home prices, house prices, housing prices, housing market, home values, home sales, real estate market, housing inventory]
+    watch: [home prices, house prices, housing prices, housing market, home values, home sales, real estate market, housing inventory, home price, homebuyers, home buyers, homebuying, homeownership, starter homes, housing costs, housing affordability, housing shortage, rent increase, rents]
+    title_watch: [housing, real estate, mortgage rates, zillow, redfin]
     reasons:
       - Houses get hard to sell.
       - Too many sellers, not enough buyers.
@@ -305,7 +308,8 @@ predictions:
     conf: "100"
     status: happening
     when: Now through 2031
-    watch: [riot, riots, unrest, food shortage, food shortages, social unrest, civil unrest, mass layoffs, looting]
+    watch: [riot, riots, unrest, food shortage, food shortages, social unrest, civil unrest, mass layoffs, looting, data center backlash, data centre backlash, backlash against data centers, data center opposition, opposition to data centers, oppose data centers, oppose ai data centers, fighting data centers, data center moratorium, data centre moratorium, moratorium on data centers, moratorium on new data center, moratorium on ai data centers, ban on data centers, bans on data centers, electricity bill, electric bill, power bill, utility bill, energy bill, electricity prices, electricity price rises, electricity costs]
+    title_watch: [anti-ai activist, anti-ai groups, anti-ai resistance]
     escape:
       title: Only two things soften this
       items:
@@ -324,13 +328,13 @@ predictions:
         conf_text: Likely
         status: forecast
         when: As the impacts scale
-        watch: [riot, riots, food shortage, food shortages, civil unrest, looting]
+        watch: [riot, riots, food shortage, food shortages, civil unrest, looting, anti-ai protest, anti-ai protesters, protest against ai, protests against ai, protest outside openai, protest outside anthropic, on strike, power outage, rolling blackout, blackouts]
       - label: Government steps in fast enough to keep the damage small
         conf: "<5"
         status: forecast
         when: Quickly
         group: Will the government fix it?
-        watch: [universal basic income, ubi, guaranteed income, basic income]
+        watch: [universal basic income, ubi, guaranteed income, basic income, basic-income, universal payments, ai dividend, job dislocation]
       - label: Full government solution (UBI or similar) within 1 year
         conf: "<2"
         status: forecast
@@ -367,7 +371,7 @@ predictions:
     conf_label: we're already in the singularity
     status: happening
     when: Now through 2028
-    watch: [superintelligence, superintelligent, agi, artificial general intelligence, singularity, recursive self-improvement, self-improving, self-improve, turing test, takeoff]
+    watch: [superintelligence, superintelligent, agi, artificial general intelligence, singularity, recursive self-improvement, recursive self improvement, recursively self-improving, self-improving, self-improve, turing test, takeoff, human-level intelligence, human-level ai, country of geniuses, intelligence explosion, smarter than humans, outsmart]
     calls:
       - label: Passed the Turing test
         conf: "100"
@@ -384,7 +388,7 @@ predictions:
         conf: "100"
         status: happening
         when: Happening now
-        watch: [recursive self-improvement, self-improving, self-improve, ai research automation, automated ai research]
+        watch: [recursive self-improvement, recursive self improvement, recursively self-improving, self-improving, self-improve, ai research automation, automated ai research]
       - label: AGI
         conf: ">95"
         status: happening

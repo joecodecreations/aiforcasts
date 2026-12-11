@@ -1,15 +1,21 @@
 {
   "id": "s-346e5b02f427",
   "slug": "show-hn-moonshine-open-weights-stt-models-higher-accuracy-than",
-  "title": "Show HN: Moonshine Open-Weights STT models – higher accuracy than WhisperLargev3",
+  "title": "Moonshine open-weights speech-to-text models beat WhisperLargev3 accuracy",
   "date": "2026-02-24T21:54:07Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "moonshine",
+    "whisperlargev3",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Moonshine has released open-weights speech-to-text models on GitHub through the moonshine-ai/moonshine repository, reporting higher accuracy than WhisperLargev3. Built for developers creating voice agents and spoken interfaces, the project emphasizes minimal delay across audio transcription, voice synthesis, and intent detection. By combining these capabilities in an open-weights package, the release gives builders a unified toolkit for voice-driven applications.",
+  "key_points": [
+    "The moonshine-ai/moonshine GitHub repository provides open-weights speech-to-text models",
+    "The developers report that the models outperform WhisperLargev3 in accuracy",
+    "The software pairs fast transcription with voice synthesis and intent detection for voice agents"
+  ],
+  "why_it_matters": "Developers building voice agents gain an open-weights alternative for low-delay transcription, intent detection, and speech synthesis that claims stronger accuracy than WhisperLargev3.",
   "sources": [
     {
       "url": "https://github.com/moonshine-ai/moonshine",
@@ -32,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

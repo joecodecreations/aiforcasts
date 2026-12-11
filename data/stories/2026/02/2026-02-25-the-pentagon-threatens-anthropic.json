@@ -3,13 +3,17 @@
   "slug": "the-pentagon-threatens-anthropic",
   "title": "The Pentagon threatens Anthropic",
   "date": "2026-02-25T17:49:27Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "pentagon",
+    "anthropic",
+    "astralcodexten"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on astralcodexten.com, the Pentagon has threatened Anthropic. The piece examines the conflict between the Pentagon and the AI company.",
+  "key_points": [
+    "Astralcodexten.com reports that the Pentagon has threatened Anthropic"
+  ],
+  "why_it_matters": "Tensions between the Pentagon and a major AI lab could affect how defense agencies procure and govern commercial AI systems.",
   "sources": [
     {
       "url": "https://www.astralcodexten.com/p/the-pentagon-threatens-anthropic",
@@ -32,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:49Z"
 }

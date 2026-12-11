@@ -1,13 +1,18 @@
 {
   "id": "s-ef23ca04b03f",
   "slug": "llm-true",
-  "title": "LLM=True",
+  "title": "CodeMine examines noise challenges facing AI coding agents",
   "date": "2026-02-25T09:05:40Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "codemine"
+  ],
+  "summary": "A post published by CodeMine under the title LLM=True argues that AI coding agents are struggling with excessive noise during software development.",
+  "key_points": [
+    "CodeMine published a piece titled LLM=True focusing on AI coding agents",
+    "The post highlights that coding agents are overwhelmed by noise"
+  ],
+  "why_it_matters": "Reducing irrelevant context and output noise could help developers get more reliable results from AI coding tools.",
   "sources": [
     {
       "url": "https://blog.codemine.be/posts/2026/20260222-be-quiet/",
@@ -30,6 +35,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

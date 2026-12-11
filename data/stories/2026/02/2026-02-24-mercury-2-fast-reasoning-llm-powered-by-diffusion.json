@@ -1,13 +1,20 @@
 {
   "id": "s-a61c1802cae7",
   "slug": "mercury-2-fast-reasoning-llm-powered-by-diffusion",
-  "title": "Mercury 2: Fast reasoning LLM powered by diffusion",
+  "title": "Inception Labs introduces Mercury 2 diffusion-based reasoning model",
   "date": "2026-02-24T22:46:23Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mercury 2",
+    "inception labs"
+  ],
+  "summary": "Inception Labs has announced Mercury 2, a new reasoning large language model powered by diffusion technology. According to inceptionlabs.ai, the company positions Mercury 2 as the fastest reasoning language model in the world, built to make production AI systems feel instant.",
+  "key_points": [
+    "Mercury 2 is a reasoning language model powered by diffusion",
+    "Inception Labs describes it as the fastest reasoning language model available",
+    "The model is designed to deliver near-instant responses in production AI"
+  ],
+  "why_it_matters": "Faster reasoning models could let developers deploy complex AI workflows in latency-sensitive production software without long wait times.",
   "sources": [
     {
       "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-2",
@@ -30,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

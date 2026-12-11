@@ -5,11 +5,14 @@
   "date": "2026-02-25T01:08:46Z",
   "category": "safety",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "time"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has moved away from its flagship AI safety pledge, according to a report published by TIME. The report states that the company has dropped the commitment.",
+  "key_points": [
+    "TIME reports that Anthropic has dropped its flagship safety pledge"
+  ],
+  "why_it_matters": "Changes to safety commitments from major AI labs directly affect how regulators, enterprise customers, and the public assess AI governance.",
   "sources": [
     {
       "url": "https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/",
@@ -28,6 +31,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

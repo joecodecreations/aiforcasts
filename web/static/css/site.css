@@ -290,3 +290,10 @@ a.tag:hover { border-color: var(--accent); color: var(--accent-ink); }
   .story-summary { font-size: 19px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (max-width: 760px) {
+  .trending { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .trending::-webkit-scrollbar { display: none; }
+  .trending a { flex: none; }
+  .tools .icon-link[href$="feed.xml"] { display: none; }
+  .pill { padding: 7px 12px; }
+}

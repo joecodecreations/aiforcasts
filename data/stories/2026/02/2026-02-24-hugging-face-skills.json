@@ -1,15 +1,20 @@
 {
   "id": "s-4e27fe4f18da",
   "slug": "hugging-face-skills",
-  "title": "Hugging Face Skills",
+  "title": "Hugging Face releases Skills repository for AI agents",
   "date": "2026-02-24T17:30:19Z",
   "category": "open-source",
   "tags": [
-    "hugging-face"
+    "hugging face",
+    "hugging face skills",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hugging Face has published a GitHub repository called huggingface/skills, according to GitHub. The project, titled Hugging Face Skills, is intended to connect AI agents with tools and capabilities from the Hugging Face ecosystem.",
+  "key_points": [
+    "Hugging Face published the huggingface/skills repository on GitHub",
+    "The project connects AI agents to the Hugging Face ecosystem"
+  ],
+  "why_it_matters": "Direct integration with the Hugging Face ecosystem can expand what open-source AI agents are able to access and run.",
   "sources": [
     {
       "url": "https://github.com/huggingface/skills",
@@ -32,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

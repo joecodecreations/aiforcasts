@@ -1,13 +1,19 @@
 {
   "id": "s-3bdea5c9d332",
   "slug": "the-eternal-promise-a-history-of-attempts-to-eliminate-programmers",
-  "title": "The Eternal Promise: A History of Attempts to Eliminate Programmers",
+  "title": "Essay traces decades of efforts to replace programmers",
   "date": "2026-02-25T05:14:09Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "cobol",
+    "signal through the noise"
+  ],
+  "summary": "A piece from Signal Through the Noise examines the history of technologies marketed as ways to eliminate the need for software programmers. Tracing a line from COBOL in the 1960s to AI tools in the 2020s, the essay looks at how each era repeats similar promises about simplifying software development.",
+  "key_points": [
+    "The essay compares 1960s COBOL claims with 2020s AI coding promises",
+    "It argues that cycles of software simplification hype recur every generation"
+  ],
+  "why_it_matters": "Historical context helps engineering teams and executives evaluate current claims that AI will soon replace software developers.",
   "sources": [
     {
       "url": "https://www.ivanturkovic.com/2026/01/22/history-software-simplification-cobol-ai-hype/",
@@ -30,6 +36,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

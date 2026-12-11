@@ -1,13 +1,18 @@
 {
   "id": "s-03903ef956b9",
   "slug": "can-you-reverse-engineer-our-neural-network",
-  "title": "Can you reverse engineer our neural network?",
+  "title": "Jane Street publishes neural network reverse-engineering puzzle",
   "date": "2026-02-25T02:20:13Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jane street"
+  ],
+  "summary": "The Jane Street Blog has published a machine learning challenge that asks readers to reverse engineer a neural network. The post notes that capture-the-flag style machine learning puzzles typically present a black-box neural network and task participants with determining how it operates.",
+  "key_points": [
+    "Jane Street released a puzzle focused on reverse engineering a neural network",
+    "The post compares the challenge to capture-the-flag machine learning puzzles"
+  ],
+  "why_it_matters": "Reverse-engineering challenges encourage researchers and engineers to build practical skills in inspecting and understanding opaque neural networks.",
   "sources": [
     {
       "url": "https://blog.janestreet.com/can-you-reverse-engineer-our-neural-network/",
@@ -30,6 +35,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

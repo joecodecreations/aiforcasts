@@ -6,11 +6,17 @@
   "category": "safety",
   "tags": [
     "anthropic",
-    "dario-amodei"
+    "pete hegseth",
+    "dario amodei",
+    "pentagon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Defense Secretary Pete Hegseth has set a Friday deadline for Anthropic CEO Dario Amodei to reduce safeguards on the company's AI model, according to CNN. The report says Anthropic risks losing a Pentagon contract if it does not comply with those demands by Friday.",
+  "key_points": [
+    "Defense Secretary Pete Hegseth issued a Friday deadline to Anthropic CEO Dario Amodei",
+    "The demand calls on Anthropic to weaken safeguards on its AI model",
+    "Anthropic risks losing a Pentagon contract if it refuses to comply"
+  ],
+  "why_it_matters": "The dispute highlights growing tension between government defense requirements and the safety policies AI labs place on their models.",
   "sources": [
     {
       "url": "https://www.cnn.com/2026/02/24/tech/hegseth-anthropic-ai-military-amodei",
@@ -33,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

@@ -1,15 +1,18 @@
 {
   "id": "s-fb6294a393cd",
   "slug": "openai-resets-spending-expectations-from-1-4t-to-600b",
-  "title": "OpenAI resets spending expectations, from $1.4T to $600B",
+  "title": "OpenAI resets compute spending expectations from $1.4T to $600B",
   "date": "2026-02-24T18:22:31Z",
   "category": "companies",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has informed investors that it is targeting about $600 billion in total compute spending by the year 2030, according to a report from CNBC. The revised expectation is meant to clarify the company's spending plans after OpenAI previously touted a $1.4 trillion figure.",
+  "key_points": [
+    "OpenAI told investors it plans roughly $600 billion in total compute spending by 2030",
+    "The new target resets expectations after the company previously touted a $1.4 trillion figure"
+  ],
+  "why_it_matters": "A lower compute spending target gives investors and hardware suppliers a more concrete baseline for OpenAI's long-term capital plans.",
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html",
@@ -32,6 +35,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

@@ -1,16 +1,20 @@
 {
   "id": "s-abdb2b9708a5",
   "slug": "implementing-a-z80-zx-spectrum-emulator-with-claude-code",
-  "title": "Implementing a Z80 / ZX Spectrum emulator with Claude Code",
+  "title": "Implementing a Z80 and ZX Spectrum emulator with Claude Code",
   "date": "2026-02-25T10:36:43Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "z80",
+    "zx spectrum",
+    "antirez"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on antirez.com covers the implementation of a Z80 and ZX Spectrum emulator using Claude Code. The article focuses on using Claude Code to build the emulator.",
+  "key_points": [
+    "Antirez.com published a post about implementing a Z80 and ZX Spectrum emulator with Claude Code"
+  ],
+  "why_it_matters": "Building a retro hardware emulator demonstrates how developers are applying coding agents like Claude Code to low-level software projects.",
   "sources": [
     {
       "url": "https://antirez.com/news/160",
@@ -29,6 +33,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:49Z"
 }

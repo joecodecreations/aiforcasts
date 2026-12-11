@@ -1,13 +1,18 @@
 {
   "id": "s-5b416cf1c3a4",
   "slug": "large-scale-online-deanonymization-with-llms",
-  "title": "Large-Scale Online Deanonymization with LLMs",
+  "title": "Study measures large-scale online deanonymization with LLMs",
   "date": "2026-02-24T17:18:17Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "substack"
+  ],
+  "summary": "A post published on Substack examines large-scale online deanonymization using large language models. According to the Substack post, the work measures how capable LLMs are at identifying anonymous users online.",
+  "key_points": [
+    "A Substack post investigates large-scale online deanonymization using LLMs",
+    "The work measures the ability of LLMs to deanonymize online users"
+  ],
+  "why_it_matters": "Automated deanonymization with language models could weaken online privacy for users who rely on pseudonymous accounts.",
   "sources": [
     {
       "url": "https://simonlermen.substack.com/p/large-scale-online-deanonymization",
@@ -30,6 +35,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

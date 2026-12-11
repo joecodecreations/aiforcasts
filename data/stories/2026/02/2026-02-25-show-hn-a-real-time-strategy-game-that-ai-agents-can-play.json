@@ -1,13 +1,20 @@
 {
   "id": "s-973aaf8485da",
   "slug": "show-hn-a-real-time-strategy-game-that-ai-agents-can-play",
-  "title": "Show HN: A real-time strategy game that AI agents can play",
+  "title": "LLM Skirmish tests AI agents with code-driven strategy games",
   "date": "2026-02-25T10:02:45Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "llm skirmish",
+    "starskirmish",
+    "starcraft"
+  ],
+  "summary": "LLM Skirmish has introduced a benchmark in which large language models write code to compete in real-time strategy games. The project now includes StarSkirmish, a mode that pits language models against StarCraft, according to LLM Skirmish.",
+  "key_points": [
+    "Large language models generate code to play real-time strategy games on the platform",
+    "The benchmark now includes StarSkirmish to test models against StarCraft"
+  ],
+  "why_it_matters": "Strategy game benchmarks give developers a structured way to test how well language models plan and write functional code in complex environments.",
   "sources": [
     {
       "url": "https://llmskirmish.com/",
@@ -30,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

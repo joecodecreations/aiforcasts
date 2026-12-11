@@ -1,17 +1,21 @@
 {
   "id": "s-5b76975ccfb3",
   "slug": "i-m-helping-my-dog-vibe-code-games",
-  "title": "I'm helping my dog vibe code games",
+  "title": "Developer uses Claude Code to let a dog vibe code Godot games",
   "date": "2026-02-24T17:15:17Z",
   "category": "products",
   "tags": [
-    "vibe-coding",
-    "claude",
-    "claude-code"
+    "claude code",
+    "godot",
+    "momo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer writing on calebleak.com described how a cavapoo named Momo created playable games in Godot through vibe coding. According to the post, the author taught the dog to type, sent her input into Claude Code, and built custom tools to make the workflow function.",
+  "key_points": [
+    "A cavapoo named Momo produced playable Godot games, according to calebleak.com",
+    "The author taught the dog to type and routed her input to Claude Code",
+    "Custom tools were built to turn the dog's input into working games"
+  ],
+  "why_it_matters": "The experiment illustrates how coding agents like Claude Code can turn minimal or unconventional input into playable software when paired with custom tooling.",
   "sources": [
     {
       "url": "https://www.calebleak.com/posts/dog-game/",
@@ -34,6 +38,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

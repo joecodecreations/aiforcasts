@@ -1,13 +1,23 @@
 {
   "id": "s-c6fbb74d1d80",
   "slug": "show-hn-emdash-open-source-agentic-development-environment",
-  "title": "Show HN: Emdash – Open-source agentic development environment",
+  "title": "Emdash launches open-source desktop environment for running coding agents",
   "date": "2026-02-24T18:00:37Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "emdash",
+    "emdash classic",
+    "git",
+    "github",
+    "generalaction"
+  ],
+  "summary": "Emdash Classic has been released on GitHub under the generalaction/emdash repository as an open-source desktop application for running multiple coding agents at the same time. The agentic development environment lets developers run their preferred coding agents inside separate Git worktrees, either on a local machine or over SSH.",
+  "key_points": [
+    "Emdash Classic is an open-source desktop app hosted at generalaction/emdash on GitHub",
+    "The tool runs multiple coding agents in parallel",
+    "Agents operate in isolated Git worktrees locally or over SSH"
+  ],
+  "why_it_matters": "Isolated Git worktrees let developers run several coding agents concurrently without those agents interfering with each other's changes.",
   "sources": [
     {
       "url": "https://github.com/generalaction/emdash",
@@ -30,6 +40,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

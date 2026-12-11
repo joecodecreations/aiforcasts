@@ -1,13 +1,19 @@
 {
   "id": "s-2150e3e4d506",
   "slug": "an-autopsy-of-ai-generated-3d-slop",
-  "title": "An autopsy of AI-generated 3D slop",
+  "title": "Analysis compares AI-generated 3D models with handcrafted assets for Shopify",
   "date": "2026-02-25T21:05:15Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "shopify",
+    "aircada"
+  ],
+  "summary": "A report from aircada.com compares AI-generated 3D assets against handcrafted models for merchants using Shopify. The comparison examines the shortcomings of automated 3D outputs, which the publisher refers to as slop, and argues that human involvement remains necessary for businesses to achieve a positive return on investment.",
+  "key_points": [
+    "Aircada.com compared AI-generated 3D models with handcrafted versions for Shopify stores",
+    "The report argues human craftsmanship is still required to reach a positive return on investment"
+  ],
+  "why_it_matters": "E-commerce teams considering automated 3D asset tools may still need human artists to produce models that deliver commercial returns.",
   "sources": [
     {
       "url": "https://aircada.com/blog/ai-vs-human-3d-ecommerce",
@@ -30,6 +36,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:49Z"
 }

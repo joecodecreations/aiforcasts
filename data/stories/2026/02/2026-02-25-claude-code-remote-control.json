@@ -1,16 +1,21 @@
 {
   "id": "s-e15d03a8de29",
   "slug": "claude-code-remote-control",
-  "title": "Claude Code Remote Control",
+  "title": "Anthropic launches Remote Control for Claude Code",
   "date": "2026-02-25T07:22:56Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code",
+    "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has introduced Remote Control for Claude Code, allowing developers to resume local coding sessions from another device. Users can connect to an active local session from a phone, tablet, or web browser. The feature is supported through the Claude mobile app and the Claude web code interface.",
+  "key_points": [
+    "Remote Control lets developers pick up a local Claude Code session remotely",
+    "Sessions can be accessed from phones, tablets, or standard web browsers",
+    "The feature integrates with the Claude mobile app and web interface"
+  ],
+  "why_it_matters": "Remote access gives software engineers more flexibility to monitor or continue AI-assisted coding tasks away from their primary workstation.",
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/remote-control",
@@ -33,6 +38,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

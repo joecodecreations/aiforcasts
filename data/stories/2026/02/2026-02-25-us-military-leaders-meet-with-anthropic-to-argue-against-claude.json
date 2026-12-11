@@ -1,16 +1,22 @@
 {
   "id": "s-06f99f2e23ce",
   "slug": "us-military-leaders-meet-with-anthropic-to-argue-against-claude",
-  "title": "US Military leaders meet with Anthropic to argue against Claude safeguards",
+  "title": "US military leaders meet with Anthropic to challenge Claude safeguards",
   "date": "2026-02-25T00:20:50Z",
   "category": "safety",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "pentagon",
+    "us military"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "US military leaders met with Anthropic to push back against the safety restrictions built into its Claude models, according to The Guardian. The report says the Pentagon has threatened penalties if the company, which positions itself as the most safety-focused AI firm, refuses to yield.",
+  "key_points": [
+    "US military officials met with Anthropic to argue against Claude safeguards",
+    "The Pentagon has threatened penalties if Anthropic does not give in",
+    "Anthropic markets itself as the most safety-forward AI company"
+  ],
+  "why_it_matters": "Disputes between defense officials and AI labs highlight growing tension over how commercial safety rules apply to military deployments.",
   "sources": [
     {
       "url": "https://www.theguardian.com/us-news/2026/feb/24/anthropic-claude-military-ai",
@@ -33,6 +39,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:32Z"
 }

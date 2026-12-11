@@ -5,11 +5,15 @@
   "date": "2026-02-25T20:29:37Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "mcp",
+    "cli"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer published a post detailing a way to cut MCP costs by 94% through a command-line interface. According to the author, achieving the 94% reduction required only a single command. The post presents the CLI method as a direct way to make MCP usage significantly less expensive.",
+  "key_points": [
+    "A published post outlines a command-line method to reduce MCP costs by 94%",
+    "The author reports that implementing the cost reduction requires only a single command"
+  ],
+  "why_it_matters": "Cutting MCP costs by 94% with a single CLI command could substantially lower expenses for developers and teams running MCP workflows.",
   "sources": [
     {
       "url": "https://kanyilmaz.me/2026/02/23/cli-vs-mcp.html",
@@ -32,6 +36,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:49Z"
 }

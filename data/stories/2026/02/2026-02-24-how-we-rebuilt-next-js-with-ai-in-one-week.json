@@ -1,13 +1,24 @@
 {
   "id": "s-0ab77baa3647",
   "slug": "how-we-rebuilt-next-js-with-ai-in-one-week",
-  "title": "How we rebuilt Next.js with AI in one week",
+  "title": "Cloudflare engineer uses AI to rebuild Next.js on Vite in one week",
   "date": "2026-02-24T20:07:00Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "cloudflare",
+    "cloudflare workers",
+    "next.js",
+    "vite",
+    "vinext"
+  ],
+  "summary": "A single engineer used AI to recreate Next.js on top of Vite over the course of 1 week, according to the Cloudflare Blog. The resulting project, called vinext, reportedly delivers build times up to 4x faster and cuts bundle sizes by 57%. Users can also deploy vinext applications to Cloudflare Workers using 1 command.",
+  "key_points": [
+    "One engineer rebuilt Next.js on Vite using AI in 1 week",
+    "The new project, vinext, builds up to 4x faster than before",
+    "Bundles produced by vinext are 57% smaller",
+    "Deployments to Cloudflare Workers require only 1 command"
+  ],
+  "why_it_matters": "Rapid AI-assisted rewrites of major web frameworks could lower the effort needed to build faster, lighter developer tooling.",
   "sources": [
     {
       "url": "https://blog.cloudflare.com/vinext/",
@@ -30,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:17:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:17:52Z"
 }

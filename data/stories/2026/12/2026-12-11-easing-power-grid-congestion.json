@@ -1,17 +1,24 @@
 {
   "id": "s-dd771960aa9c",
   "slug": "easing-power-grid-congestion",
-  "title": "Easing power grid congestion",
+  "title": "Google DeepMind introduces machine learning models to ease power grid congestion",
   "date": "2026-12-11T14:59:34Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "google deepmind",
+    "canos-pst",
+    "canos-switch"
+  ],
+  "summary": "Google DeepMind introduced CANOS-PST and CANOS-Switch, two physics-constrained machine learning models designed to help operators relieve power grid congestion in milliseconds, according to the lab.",
+  "key_points": [
+    "Google DeepMind built CANOS-PST and CANOS-Switch for power grid management",
+    "The physics-constrained models help operators relieve grid congestion in milliseconds"
+  ],
+  "why_it_matters": "Faster automated tools for managing grid congestion can help electricity operators keep power networks stable and efficient.",
   "outlook": {
     "side": "good",
     "score": 40,
-    "why": "Efforts to ease power grid congestion support more reliable energy distribution",
+    "why": "Machine learning models that relieve power grid congestion improve infrastructure efficiency and stability",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T17:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T23:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T23:52:41Z"
 }

@@ -1,17 +1,26 @@
 {
   "id": "s-9a4edaca56c9",
   "slug": "openface-a-permanent-archive-for-open-source-ai-models",
-  "title": "OpenFace – A permanent archive for open-source AI models",
+  "title": "OpenFace – a permanent archive for open-source AI models",
   "date": "2026-12-11T08:57:01Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openface",
+    "bittorrent",
+    "hf",
+    "bep-19"
+  ],
+  "summary": "OpenFace presents a lasting archive for open-source AI models and datasets built to resist censorship. The project cites deterministic BitTorrent v2 swarms and BEP-19 HTTP WebSeeds, plus zero-copy seeding from HF caches and drop-in HF_ENDPOINT compatibility.",
+  "key_points": [
+    "OpenFace archives open-source AI models and datasets for lasting access",
+    "The design aims to resist censorship of hosted model and dataset copies",
+    "It supports BitTorrent v2 swarms and HF_ENDPOINT drop-in use"
+  ],
+  "why_it_matters": "Builders get a durable path to keep open weights and datasets reachable if hosts remove them.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "A permanent archive preserves open-source AI models for continued public access",
+    "score": 35,
+    "why": "Censorship-resistant archives widen lasting access to open models and datasets",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T17:25:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T23:52:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T23:52:28Z"
 }

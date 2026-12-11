@@ -1,31 +1,36 @@
 {
   "date": "2026-12-11",
-  "title": "Open LLMs and the TRACE Act lead as Anthropic links pretraining data to misalignment",
-  "intro": "Policy discussion around Dario Amodei, open LLMs, and the TRACE Act tops the briefing. Elsewhere, Anthropic reported multiple lines of evidence that pretraining data plays a significant role in causing AI model misalignment and argued that developers should mitigate risks from pretraining datasets. In open-source news, OpenFace offers a censorship-resistant permanent archive for open-source AI models and datasets.",
+  "title": "GPT-6.3 Astra debuts as Anthropic links pretraining data to misalignment",
+  "intro": "GPT-6.3 Astra arrives as a new flagship model built for the hardest work. Meanwhile, Anthropic reports multiple lines of evidence showing that pretraining data plays a significant role in causing AI model misalignment and urges developers to mitigate those risks. In a separate safety update, Anthropic also raised its AI risk evaluation from Low to Uncertain, citing security as the primary reason.",
   "top": [
+    "s-a0beaac744c1",
     "s-c1f065810919",
     "s-8b15b12db47f",
     "s-f41254cd83eb",
-    "s-eccf946fc529",
-    "s-9a4edaca56c9"
+    "s-1c6e78050188"
   ],
   "by_category": {
+    "models": [
+      "s-a0beaac744c1"
+    ],
+    "companies": [
+      "s-afde3fb64b89"
+    ],
     "research": [
-      "s-c789f31e04e2",
-      "s-6bfe8dfb4e39"
+      "s-33cb3a08de18",
+      "s-c789f31e04e2"
     ],
     "math": [
       "s-4f5ad7e7b0e1"
     ],
     "biology": [
-      "s-fd1350157aec",
+      "s-6bfe8dfb4e39",
       "s-9139f16a08fc",
-      "s-9287e7b74968",
-      "s-e89d913e2910"
+      "s-9287e7b74968"
     ],
     "security": [
       "s-a10399d12c89",
-      "s-edb1963bcf11"
+      "s-890cda0046bc"
     ],
     "hacking": [
       "s-315b1944e606",
@@ -36,24 +41,29 @@
       "s-703283178650",
       "s-4f4bac182df7",
       "s-06709e64f546",
+      "s-fd1350157aec",
+      "s-e89d913e2910",
+      "s-edb1963bcf11",
       "s-1f5bcb676d04"
     ],
     "hardware": [
       "s-dd771960aa9c",
-      "s-f4ef1a0555bf"
+      "s-f4ef1a0555bf",
+      "s-3e6302f57c08"
     ],
     "open-source": [
       "s-eccf946fc529",
       "s-9a4edaca56c9",
-      "s-abb26cd63179",
       "s-347d71f1c41d"
     ],
     "safety": [
       "s-8b15b12db47f",
+      "s-1c6e78050188",
       "s-a88e0d0936ae"
     ],
     "products": [
-      "s-ecd947f27e2c"
+      "s-ecd947f27e2c",
+      "s-abb26cd63179"
     ],
     "society": [
       "s-f41254cd83eb"
@@ -62,8 +72,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-11T17:56:30Z",
+    "at": "2026-12-11T23:55:03Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-11T17:56:30Z"
+  "updated": "2026-12-11T23:55:03Z"
 }

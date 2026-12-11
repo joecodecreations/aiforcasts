@@ -1,19 +1,24 @@
 {
   "id": "s-1f5bcb676d04",
   "slug": "why-taxing-ai-energy-use-could-gain-steam",
-  "title": "Why taxing AI energy use could gain steam",
+  "title": "Proposal to tax AI data center energy use could gain traction in Congress",
   "date": "2026-12-11T13:44:33Z",
   "category": "policy",
   "tags": [
-    "data-centers"
+    "elizabeth warren",
+    "congress"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A proposed tax on the energy consumption of large data centers could gain momentum in the next Congress, according to Axios. Sen. Elizabeth Warren promoted the idea during a speech focused on AI safety. Although new taxes are typically difficult to pass, Axios notes that data centers lack broad popularity in either political party and that the tech industry has substantial financial resources.",
+  "key_points": [
+    "Sen. Elizabeth Warren promoted taxing large data centers on their energy use",
+    "The proposal could enter upcoming AI legislative debates in Congress",
+    "Data centers have limited political popularity across both parties"
+  ],
+  "why_it_matters": "An energy tax on large data centers would raise operating costs for AI companies and could shape where and how compute infrastructure is built.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Rising AI energy consumption is driving policy discussions around taxing AI power use",
+    "side": "good",
+    "score": 10,
+    "why": "Taxing data center energy use could help address power strain from large AI facilities",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T17:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T23:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T23:52:41Z"
 }

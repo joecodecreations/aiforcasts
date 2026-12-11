@@ -1,17 +1,23 @@
 {
   "id": "s-abb26cd63179",
   "slug": "how-to-make-real-pixel-art-games-with-ai",
-  "title": "How to Make Real Pixel Art Games with AI",
+  "title": "How to make real pixel art games with AI",
   "date": "2026-12-11T06:19:26Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "mopan"
+  ],
+  "summary": "According to Mopan, AI-assisted pixel art games often look off when makers miss core craft ideas behind the style. A guide introduces the grid, color, light, depth and motion, shows how studios handle them, and points to open-source libraries worth studying.",
+  "key_points": [
+    "AI pixel art often looks wrong when core craft rules are skipped",
+    "The guide covers grid, color, light, depth and motion",
+    "It also points to open-source libraries used in the craft"
+  ],
+  "why_it_matters": "Creators using AI for game art get craft rules that keep pixel work looking intentional.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Tutorial shows developers how to use AI tools for creative pixel art game production",
+    "why": "Craft guidance helps people use AI tools to make cleaner pixel game art",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T17:25:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T23:52:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T23:52:28Z"
 }

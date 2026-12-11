@@ -1,20 +1,24 @@
 {
   "id": "s-f4ef1a0555bf",
   "slug": "elon-musks-tennessee-datacenter-producing-plume-of-air-pollution",
-  "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+  "title": "Elon Musk's Tennessee data center produces air pollution visible from space",
   "date": "2026-12-11T16:07:57Z",
   "category": "hardware",
   "tags": [
-    "elon-musk",
-    "data-centers"
+    "elon musk",
+    "spacexsi",
+    "tennessee"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Tennessee data center linked to Elon Musk is generating a plume of air pollution that can be detected from space, according to The Guardian. The report says SpaceXSI avoided regulations by classifying its gas turbines as mobile sources.",
+  "key_points": [
+    "Air pollution from the Tennessee facility is detectable from space",
+    "SpaceXSI classified its gas turbines as mobile sources to avoid regulations"
+  ],
+  "why_it_matters": "Heavy power demand from AI data centers can create local air pollution and spark regulatory scrutiny over how facilities generate electricity.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "An AI datacenter is generating air pollution large enough to be detected from space",
+    "score": -45,
+    "why": "AI data center gas turbines are generating space-detectable air pollution while sidestepping regulations",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T17:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T23:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T23:52:41Z"
 }

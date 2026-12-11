@@ -3,15 +3,21 @@
   "slug": "state-medical-boards-push-for-ai-oversight",
   "title": "State medical boards push for AI oversight",
   "date": "2026-12-11T10:30:03Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "axios"
+  ],
+  "summary": "According to Axios, state medical boards are seeking fresh rules for medical AI as autonomous agents spread in health settings without a settled regulatory framework. The effort aims to update how clinical care is governed amid debate over whether such tools can replace doctors.",
+  "key_points": [
+    "State medical boards are seeking new rules for medical AI",
+    "Autonomous agents are spreading in health settings without clear regulation",
+    "Debate continues over whether these tools can replace doctors"
+  ],
+  "why_it_matters": "Regulators are trying to set clinical AI rules as autonomous tools enter care without a shared baseline.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "State medical boards are pushing for formal oversight to ensure safe clinical AI use",
+    "score": 25,
+    "why": "New clinical AI guardrails aim to keep patient care safer as agents spread",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T17:25:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T23:52:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T23:52:28Z"
 }

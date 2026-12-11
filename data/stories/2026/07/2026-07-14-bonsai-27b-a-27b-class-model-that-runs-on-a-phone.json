@@ -1,13 +1,26 @@
 {
   "id": "s-449874491314",
   "slug": "bonsai-27b-a-27b-class-model-that-runs-on-a-phone",
-  "title": "Bonsai 27B: A 27B-Class model that runs on a phone",
+  "title": "PrismML announces Bonsai 27B multimodal model that runs on a phone",
   "date": "2026-07-14T17:50:48Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "bonsai 27b",
+    "prismml",
+    "iphone 17 pro"
+  ],
+  "summary": "According to prismml.com, Bonsai 27B is a new multimodal flagship model with a 262K-token context window designed to run on consumer hardware. It is offered as a 5.9GB ternary version for laptops and a 3.9GB 1-bit version capable of running on an iPhone 17 Pro.",
+  "key_points": [
+    "Bonsai 27B is a multimodal flagship model featuring a 262K-token context window",
+    "A 5.9GB ternary version targets laptops while a 3.9GB 1-bit version runs on an iPhone 17 Pro"
+  ],
+  "why_it_matters": "Running 27B-class multimodal models locally on phones and laptops lowers reliance on cloud servers and expands on-device AI capabilities.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Running capable multimodal models locally on phones increases user privacy and accessible compute.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://prismml.com/news/bonsai-27b",
@@ -26,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:16Z"
 }

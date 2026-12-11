@@ -1,15 +1,26 @@
 {
   "id": "s-44ffd015e573",
   "slug": "has-ai-already-killed-self-help-nonfiction-books",
-  "title": "Has AI already killed self-help nonfiction books?",
+  "title": "Tim Ferriss examines AI's effect on self-help nonfiction",
   "date": "2026-06-16T17:11:05Z",
-  "category": "products",
+  "category": "society",
   "tags": [
+    "tim ferriss",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On his blog, author Tim Ferriss considers whether AI has already undercut self-help nonfiction books. He notes that large language models make quick answers easy and says his team uses Claude and other tools daily, after a spreadsheet prompted the piece.",
+  "key_points": [
+    "Tim Ferriss weighs AI's impact on self-help nonfiction",
+    "He says his team uses Claude and other tools daily",
+    "A spreadsheet he received helped spur the post"
+  ],
+  "why_it_matters": "Writers and publishers of advice books face shifting demand as readers turn to chat tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "AI answer tools may reduce demand for self-help nonfiction",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tim.blog/2026/06/12/has-ai-already-killed-nonfiction/",
@@ -32,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:32Z"
 }

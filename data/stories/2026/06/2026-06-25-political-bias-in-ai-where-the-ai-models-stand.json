@@ -1,13 +1,24 @@
 {
   "id": "s-f537a45d94dc",
   "slug": "political-bias-in-ai-where-the-ai-models-stand",
-  "title": "Political bias in AI: Where the AI models stand",
+  "title": "Trakkr measures political bias across major AI models",
   "date": "2026-06-25T13:08:31Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "trakkr"
+  ],
+  "summary": "Trakkr published an evaluation measuring how major AI models respond to charged political and ethical topics. According to Trakkr, the testing runs each model repeatedly without web search access to determine where it stands.",
+  "key_points": [
+    "Trakkr evaluated major AI models on political and ethical questions",
+    "Tests were repeated multiple times without web search enabled"
+  ],
+  "why_it_matters": "Repeated benchmark testing helps users and developers see how different models handle sensitive political and ethical subjects.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Measuring model bias without web search improves transparency around AI behavior on sensitive topics.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://trakkr.ai/bias",
@@ -30,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:37Z"
 }

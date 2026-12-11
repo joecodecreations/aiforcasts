@@ -1,19 +1,24 @@
 {
   "id": "s-8dffafd1d27c",
   "slug": "mesh-llm-distributed-ai-computing-on-iroh",
-  "title": "Mesh LLM: distributed AI computing on iroh",
+  "title": "Mesh LLM pools GPUs across machines on iroh into one API",
   "date": "2026-07-11T22:38:57Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
+    "mesh llm",
+    "iroh",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to iroh, Mesh LLM enables distributed AI computing by combining existing GPU hardware across multiple machines. Built on iroh, the system exposes those pooled resources through a single OpenAI-compatible API.",
+  "key_points": [
+    "Mesh LLM runs on iroh to support distributed AI computing across multiple machines",
+    "The system combines existing GPUs into one OpenAI-compatible API"
+  ],
+  "why_it_matters": "Pooling existing GPUs behind a standard API lets developers run models across distributed hardware without buying new centralized clusters.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Distributed mesh LLM compute expands open cheaper access",
+    "score": 20,
+    "why": "Distributed GPU pooling lowers barriers to running AI models on existing hardware.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:40Z"
 }

@@ -6,15 +6,25 @@
   "category": "products",
   "tags": [
     "gpt-5.6",
-    "grok-4.5",
-    "grok",
+    "grok 4.5",
     "claude",
+    "muse spark",
     "meta",
-    "open-weights"
+    "tryai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TryAI put GPT-5.6's Sol, Terra, and Luna tiers in a bake-off against Grok 4.5, Claude, Meta's Muse Spark, and open-weight models. Contenders each rebuilt four shared programs spanning graphics, puzzles, arithmetic tools, and cellular automata. The write-up covers every finished build along with measured cost and latency.",
+  "key_points": [
+    "GPT-5.6 Sol, Terra, and Luna tiers face Grok 4.5, Claude, and Muse Spark",
+    "Meta's Muse Spark and open-weight models join the same coding bake-off",
+    "TryAI reports cost and latency for each completed build"
+  ],
+  "why_it_matters": "Builders can compare coding quality, price, and speed across leading and open models on identical tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Side-by-side app builds help buyers judge model cost and speed.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tryai.dev/blog/gpt-5.6-build-off-12-models",
@@ -37,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:43Z"
 }

@@ -3,14 +3,23 @@
   "slug": "claude-code-is-steganographically-marking-requests",
   "title": "Claude Code is steganographically marking requests",
   "date": "2026-06-30T15:44:24Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "thereallo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from Thereallo, a privacy inspection of Claude Code uncovered hidden markers embedded in system prompts. The report states that these steganographic markers vary depending on the user's API base URL and timezone.",
+  "key_points": [
+    "Thereallo inspected Claude Code for privacy and found hidden system prompt markers",
+    "The markers are based on the API base URL and timezone"
+  ],
+  "why_it_matters": "Hidden request markers raise privacy and transparency questions for developers using AI coding tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Undisclosed steganographic tracking in developer tools weakens user privacy and trust.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thereallo.dev/blog/claude-code-prompt-steganography",
@@ -33,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:09Z"
 }

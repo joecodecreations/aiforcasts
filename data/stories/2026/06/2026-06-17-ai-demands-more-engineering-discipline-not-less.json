@@ -1,13 +1,24 @@
 {
   "id": "s-f9c0eee9a3bd",
   "slug": "ai-demands-more-engineering-discipline-not-less",
-  "title": "AI demands more engineering discipline. Not less",
+  "title": "AI demands more engineering discipline, not less",
   "date": "2026-06-17T14:20:44Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "substack"
+  ],
+  "summary": "A Substack essay argues that working with AI requires stronger engineering discipline rather than less. The piece compares the current transition to the earlier industry shift from manually maintained servers to immutable infrastructure.",
+  "key_points": [
+    "The Substack post contends AI adoption increases the need for engineering rigor",
+    "It draws a parallel to the shift from handcrafted servers to immutable infrastructure"
+  ],
+  "why_it_matters": "Software teams adopting AI tools may need stricter engineering practices to keep systems reliable.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Emphasizing engineering rigor encourages safer and more reliable AI software systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://charitydotwtf.substack.com/p/ai-demands-more-engineering-discipline",
@@ -30,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:46Z"
 }

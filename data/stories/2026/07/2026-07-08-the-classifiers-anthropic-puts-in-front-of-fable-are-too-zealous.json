@@ -1,16 +1,28 @@
 {
   "id": "s-7747c24ca7fa",
   "slug": "the-classifiers-anthropic-puts-in-front-of-fable-are-too-zealous",
-  "title": "The classifiers Anthropic puts in front of Fable are too zealous",
+  "title": "COMBINE-lab says Anthropic’s Fable classifiers are too zealous",
   "date": "2026-07-08T20:41:33Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
     "anthropic",
-    "export-controls"
+    "fable",
+    "mythos",
+    "combine-lab"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "COMBINE-lab argues that the classifiers Anthropic runs in front of Fable are overly strict. Fable, described as the safety-conscious version of Mythos, shipped on June 9th, and the US government placed export controls around the release, the post says.",
+  "key_points": [
+    "Fable is Anthropic’s safety-conscious version of Mythos",
+    "COMBINE-lab calls Fable’s front-end classifiers overly strict",
+    "Fable shipped June 9th amid US export controls"
+  ],
+  "why_it_matters": "Strict safety classifiers and export controls can limit who can use frontier models.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Over-strict classifiers and export controls tighten access to Fable.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://combine-lab.github.io/blog/2026/07/07/fable-is-not-a-useful-model.html",
@@ -33,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:04Z"
 }

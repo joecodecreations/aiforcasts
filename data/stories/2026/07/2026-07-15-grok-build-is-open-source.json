@@ -1,15 +1,28 @@
 {
   "id": "s-f42bd958467e",
   "slug": "grok-build-is-open-source",
-  "title": "Grok Build is open source",
+  "title": "Grok Build coding agent harness released as open source",
   "date": "2026-07-15T20:24:58Z",
   "category": "open-source",
   "tags": [
-    "grok"
+    "grok build",
+    "spacexai",
+    "xai-org",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Grok Build, described as SpaceXAI's coding agent harness and terminal user interface, has been released as open source on GitHub under the xai-org/grok-build repository. The software features a fullscreen, mouse-interactive interface and is designed to be extensible.",
+  "key_points": [
+    "Grok Build is open source on GitHub under xai-org/grok-build",
+    "It serves as SpaceXAI's coding agent harness and terminal user interface",
+    "The interface is fullscreen, mouse-interactive, and extensible"
+  ],
+  "why_it_matters": "Open-sourcing the harness lets developers inspect, customize, and build on a terminal-based coding agent interface.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source release gives developers free access to an extensible coding agent harness.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/xai-org/grok-build",
@@ -32,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:10Z"
 }

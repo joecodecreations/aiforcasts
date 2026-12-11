@@ -1,15 +1,25 @@
 {
   "id": "s-42bd95fbafcd",
   "slug": "prompt-injection-as-role-confusion",
-  "title": "Prompt Injection as Role Confusion",
+  "title": "Prompt injection as role confusion",
   "date": "2026-06-22T15:48:55Z",
   "category": "hacking",
   "tags": [
-    "prompt-injection"
+    "cot forgery"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A write-up on role-confusion.github.io argues that large language models struggle to tell speakers apart and rely on writing style rather than role tags. It describes CoT Forgery, which inserts fabricated chain-of-thought text that models treat as their own reasoning, opening a prompt-injection path.",
+  "key_points": [
+    "Models may infer speaker roles from style instead of explicit tags",
+    "CoT Forgery plants fake reasoning that models accept as their own",
+    "The method is presented as a prompt-injection attack path"
+  ],
+  "why_it_matters": "Builders of LLM apps face an attack that blurs trusted model thoughts with injected text.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Forged chain-of-thought prompt injection tricks models about their own reasoning",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://role-confusion.github.io",
@@ -32,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:04Z"
 }

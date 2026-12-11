@@ -3,11 +3,23 @@
   "slug": "building-a-real-time-ai-tutor-for-5-year-olds",
   "title": "Building a real-time AI tutor for 5-year-olds",
   "date": "2026-07-09T20:51:06Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "ello"
+  ],
+  "summary": "Ello detailed the engineering lessons behind its real-time AI tutor for teaching math and reading to children ages 4 to 9. The company said instructional design had to be built directly into the system architecture to work for 5-year-olds. Because young children cannot tolerate slow responses, use text-based chat interfaces, or ignore spoken errors, those constraints guided Ello's technical choices.",
+  "key_points": [
+    "Ello designed its real-time AI tutor to teach math and reading to children ages 4 to 9",
+    "The system avoids text chat interfaces and slow response times to suit 5-year-old learners",
+    "Minimizing spoken model mistakes was a core architectural requirement because young children retain errors"
+  ],
+  "why_it_matters": "Building AI tools for young children requires strict latency, interface, and accuracy standards beyond standard text chatbots.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Real-time AI tutoring tailored to young learners could expand access to early math and reading instruction.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ello.com/blog/teaching-a-child-in-1000-ms",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:08Z"
 }

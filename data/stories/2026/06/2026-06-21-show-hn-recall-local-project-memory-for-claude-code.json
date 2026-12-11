@@ -1,16 +1,29 @@
 {
   "id": "s-8f30dfad7969",
   "slug": "show-hn-recall-local-project-memory-for-claude-code",
-  "title": "Show HN: Recall – Local project memory for Claude Code",
+  "title": "Recall adds offline local project memory for Claude Code and Opencode",
   "date": "2026-06-21T21:05:37Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "recall",
+    "claude code",
+    "opencode",
+    "github",
+    "raiyanyahya"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Recall, published by raiyanyahya, adds offline project memory for Claude Code and Opencode. According to the repository, the tool stores persistent context locally so users do not have to re-explain their project or spend extra tokens in every new session.",
+  "key_points": [
+    "Recall provides local, offline memory for Claude Code and Opencode",
+    "The project is hosted on GitHub under raiyanyahya/recall",
+    "It aims to reduce token usage and repeated project explanations across sessions"
+  ],
+  "why_it_matters": "Developers using coding agents can keep persistent project context locally without relying on external services or spending extra tokens each session.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Offline open-source memory tools make coding assistants more efficient and private for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/raiyanyahya/recall",
@@ -33,6 +46,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

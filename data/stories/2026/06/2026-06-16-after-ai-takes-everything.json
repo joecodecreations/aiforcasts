@@ -1,13 +1,25 @@
 {
   "id": "s-b9f79b71a6e0",
   "slug": "after-ai-takes-everything",
-  "title": "After AI takes everything",
+  "title": "Essay weighs what humans keep after AI takes over execution",
   "date": "2026-06-16T15:20:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "airing"
+  ],
+  "summary": "An essay on Airing's Blog, prompted by letters from three engineers, considers what humans retain as AI takes over execution. The author names judgment, taste, and derivation as lasting human strengths and warns that subjecthood could erode.",
+  "key_points": [
+    "Three engineers' letters prompted the essay",
+    "Judgment, taste, and derivation are cast as lasting human roles",
+    "The author warns that human subjecthood could erode"
+  ],
+  "why_it_matters": "Workers and educators must decide which human skills to protect as AI handles more execution.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Warns AI-led execution could erode human roles and subjecthood",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ursb.me/en/posts/after-ai-takes-everything/",
@@ -30,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:32Z"
 }

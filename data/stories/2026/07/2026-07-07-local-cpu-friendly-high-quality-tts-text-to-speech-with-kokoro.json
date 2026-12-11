@@ -1,13 +1,24 @@
 {
   "id": "s-93844a305390",
   "slug": "local-cpu-friendly-high-quality-tts-text-to-speech-with-kokoro",
-  "title": "Local, CPU-Friendly, High-Quality TTS (Text-to-Speech) with Kokoro",
+  "title": "Kokoro brings high-quality local text-to-speech that runs on CPU",
   "date": "2026-07-07T18:24:10Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "kokoro"
+  ],
+  "summary": "A report from ariya.io covers Kokoro, a local text-to-speech system that runs on CPU. The write-up says on-device speech quality is now strong and that keeping generation local avoids sending audio data off the machine.",
+  "key_points": [
+    "Kokoro offers local, CPU-friendly text-to-speech",
+    "ariya.io stresses privacy gains from on-device speech generation"
+  ],
+  "why_it_matters": "Builders and users can add realistic speech without shipping voice data to a remote service.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Local TTS improves access while keeping speech data on-device",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ariya.io/2026/03/local-cpu-friendly-high-quality-tts-text-to-speech-with-kokoro/",
@@ -30,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:01Z"
 }

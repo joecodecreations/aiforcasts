@@ -5,12 +5,21 @@
   "date": "2026-06-24T14:10:11Z",
   "category": "hardware",
   "tags": [
-    "data-centers",
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to NVIDIA, its newest AI servers work with coolant above typical hot-tub temperatures. The 45°C approach nearly eliminates water demand at data centers, which NVIDIA frames as a major efficiency gain.",
+  "key_points": [
+    "NVIDIA AI servers operate with 45°C coolant",
+    "Facility water consumption drops close to nothing under the scheme",
+    "NVIDIA calls the warmer-coolant approach a notable efficiency advance"
+  ],
+  "why_it_matters": "Lower water demand at AI facilities eases pressure on local supplies as compute capacity grows.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Warmer cooling nearly ends facility water demand, easing resource strain",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blogs.nvidia.com/blog/liquid-cooling-ai-factories/",
@@ -33,6 +42,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:46Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-31fa110f6818",
   "slug": "ai-learns-the-dark-art-of-rfic-design",
-  "title": "AI learns the “dark art” of RFIC design",
+  "title": "AI learns the dark art of RFIC design",
   "date": "2026-06-24T14:02:16Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "ieee spectrum",
+    "rfic"
+  ],
+  "summary": "IEEE Spectrum reports that AI is taking on RFIC design, a field long treated as a specialized craft. Freed from needs for human-readable layout and visual polish, the systems design faster, the report says.",
+  "key_points": [
+    "IEEE Spectrum covers AI applied to RFIC design",
+    "Designs move faster without human readability or aesthetic constraints"
+  ],
+  "why_it_matters": "Faster RFIC design could speed how specialized chips for wireless and sensing get built.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "AI speeding chip design supports faster hardware innovation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/ai-radio-chip-design",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:46Z"
 }

@@ -1,17 +1,26 @@
 {
   "id": "s-5081ee235b4a",
   "slug": "anthropic-says-alibaba-illicitly-extracted-claude-ai-model-capabilities",
-  "title": "Anthropic says Alibaba illicitly extracted Claude AI model capabilities",
+  "title": "Anthropic accuses Alibaba of illicitly extracting Claude capabilities",
   "date": "2026-06-24T19:48:01Z",
-  "category": "models",
+  "category": "policy",
   "tags": [
     "anthropic",
     "alibaba",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has alleged that Alibaba illicitly extracted capabilities from its Claude AI models, according to a report from Reuters.",
+  "key_points": [
+    "Anthropic claims Alibaba illicitly extracted capabilities from Claude",
+    "Reuters reported the allegation from Anthropic"
+  ],
+  "why_it_matters": "Accusations of model capability extraction highlight growing competition and intellectual property tensions among major AI developers.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Alleged illicit extraction of model capabilities intensifies conflict and distrust between major AI labs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/world/china/anthropic-says-alibaba-illicitly-extracted-claude-ai-model-capabilities-2026-06-24/",
@@ -30,6 +39,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:37Z"
 }

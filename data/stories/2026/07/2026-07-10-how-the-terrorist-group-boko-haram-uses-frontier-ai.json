@@ -1,13 +1,26 @@
 {
   "id": "s-04c3e5477225",
   "slug": "how-the-terrorist-group-boko-haram-uses-frontier-ai",
-  "title": "How the terrorist group Boko Haram uses frontier AI",
+  "title": "Cambridge programme examines Boko Haram's use of frontier AI",
   "date": "2026-07-10T18:49:26Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "boko haram",
+    "casp",
+    "university of cambridge"
+  ],
+  "summary": "CASP, based at the University of Cambridge, published work on Boko Haram turning to frontier AI tools. The programme calls itself interdisciplinary and focused on frontier AI research.",
+  "key_points": [
+    "CASP links Boko Haram to frontier AI tool use",
+    "The Cambridge programme studies frontier AI across disciplines"
+  ],
+  "why_it_matters": "Documented extremist use of frontier AI informs how governments and labs weigh misuse risks.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Extremist use of frontier AI points to serious misuse and security risk.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://casp.ac/reports/ai-enabled-terrorism",
@@ -26,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:43Z"
 }

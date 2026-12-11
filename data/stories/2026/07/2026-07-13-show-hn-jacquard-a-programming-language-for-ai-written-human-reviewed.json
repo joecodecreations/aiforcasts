@@ -1,17 +1,24 @@
 {
   "id": "s-86dc4b5041ce",
   "slug": "show-hn-jacquard-a-programming-language-for-ai-written-human-reviewed",
-  "title": "Show HN: Jacquard, a programming language for AI-written, human-reviewed code",
+  "title": "Jacquard programming language targets AI-written, human-reviewed code",
   "date": "2026-07-13T15:56:02Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jacquard",
+    "friendmachine",
+    "github"
+  ],
+  "summary": "FriendMachine released Jacquard on GitHub under the repository FriendMachine/jacquard-lang, according to GitHub. The compact programming language is built for workflows where machine-learning models generate most of the code and human engineers review it.",
+  "key_points": [
+    "Jacquard is hosted on GitHub under FriendMachine/jacquard-lang",
+    "The small language is built for model-generated code that people audit"
+  ],
+  "why_it_matters": "Languages tailored for human review could make it easier to audit software produced by coding models.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Language for AI-written code with human review improves safety",
+    "score": 15,
+    "why": "Tools designed for human oversight can improve the safety and quality of model-written code.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

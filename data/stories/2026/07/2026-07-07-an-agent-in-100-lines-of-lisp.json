@@ -1,15 +1,27 @@
 {
   "id": "s-dfe87bfc97aa",
   "slug": "an-agent-in-100-lines-of-lisp",
-  "title": "An agent in 100 lines of Lisp",
+  "title": "Developer builds an AI agent in 100 lines of Lisp",
   "date": "2026-07-07T21:21:09Z",
   "category": "products",
   "tags": [
+    "lisp",
+    "university of guelph",
+    "cuda",
     "pytorch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on thebeach.dev presents an AI agent written in 100 lines of Lisp. The author contrasts today's tools such as transformers, CUDA, and PyTorch with a University of Guelph AI course taken around 2000, where students wrote Lisp and built pathfinding projects without neural networks.",
+  "key_points": [
+    "The author built an AI agent using 100 lines of Lisp",
+    "The post recalls a 2000 University of Guelph AI course focused on Lisp and pathfinding"
+  ],
+  "why_it_matters": "Compact implementations show that core AI agent loops can be built with minimal code in older languages like Lisp.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Minimalist open examples help developers understand how AI agents work under the hood.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thebeach.dev/posts/lisp-agent/",
@@ -32,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:02Z"
 }

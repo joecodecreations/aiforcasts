@@ -6,11 +6,21 @@
   "category": "products",
   "tags": [
     "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on jola.dev describes a hack that changes Claude Code text output so the assistant stops using the phrase load-bearing. The author presents the tweak as a playful way to make Claude Code feel a bit sillier.",
+  "key_points": [
+    "jola.dev post alters Claude Code text output",
+    "Target phrase to suppress is load-bearing",
+    "Framed as a lighthearted output hack"
+  ],
+  "why_it_matters": "Users who customize Claude Code can reshape everyday assistant phrasing to fit their taste.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Simple user tweak adds control over Claude Code wording",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jola.dev/posts/how-to-stop-claude-from-saying-load-bearing",
@@ -33,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:06Z"
 }

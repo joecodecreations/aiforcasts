@@ -5,9 +5,18 @@
   "date": "2026-07-06T19:43:36Z",
   "category": "models",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In an essay by Jan Iłowski, the author argues that comparing AI models by their price per 1 million tokens is a flawed metric. As companies receive larger API bills, many are finding that deploying AI can be expensive, and Iłowski suggests that relying on token-rate comparisons can actually increase overall spending.",
+  "key_points": [
+    "Jan Iłowski argues that comparing models by cost per 1 million tokens is misleading",
+    "Companies are encountering higher API bills as they adopt AI tools"
+  ],
+  "why_it_matters": "Engineering and finance teams evaluating AI vendors may miscalculate real deployment costs if they rely solely on per-token list prices.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Better cost metrics help companies evaluate AI spending more accurately and avoid unexpected API bills.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://janilowski.pl/en/blog/2026/price-per-m-tokens/",
@@ -26,6 +35,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:38Z"
 }

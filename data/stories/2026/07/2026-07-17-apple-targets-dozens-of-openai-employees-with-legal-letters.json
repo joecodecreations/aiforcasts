@@ -6,15 +6,18 @@
   "category": "companies",
   "tags": [
     "apple",
-    "openai"
+    "openai",
+    "financial times"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple has sent legal letters to dozens of employees working at OpenAI, according to a report published by the Financial Times.",
+  "key_points": [
+    "Apple sent legal letters to dozens of OpenAI staff, the Financial Times reports"
+  ],
+  "why_it_matters": "Legal action aimed at rival staff signals heightened competition and talent disputes between major technology companies building AI.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Legal pressure on rival employees signals talent fights and power concentration",
+    "score": -10,
+    "why": "Legal disputes over staff between major AI firms point to rising friction in the industry.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:43Z"
 }

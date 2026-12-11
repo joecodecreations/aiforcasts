@@ -1,17 +1,27 @@
 {
   "id": "s-6c80d7901ac0",
   "slug": "glm-5-2-beats-claude-in-our-benchmarks",
-  "title": "GLM 5.2 beats Claude in our benchmarks",
+  "title": "GLM 5.2 beats Claude Opus 4.8 in Semgrep benchmarks",
   "date": "2026-06-28T17:50:47Z",
   "category": "models",
   "tags": [
+    "glm 5.2",
+    "claude opus 4.8",
     "claude",
-    "open-weights",
-    "claude-opus-4.8"
+    "semgrep"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GLM 5.2 outperformed Claude Opus 4.8 in benchmark testing conducted by Semgrep. According to Semgrep, when models were evaluated using only a prompt, the top open-weight model surpassed Claude Opus 4.8.",
+  "key_points": [
+    "Semgrep reported that GLM 5.2 outperformed Claude Opus 4.8 in its benchmarks",
+    "The open-weight model took the lead in tests where models received only a prompt"
+  ],
+  "why_it_matters": "Stronger open-weight models give developers competitive alternatives to proprietary systems for prompt-based tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "An open-weight model outperforming a leading proprietary model expands affordable, open access to capable AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://semgrep.dev/blog/2026/we-have-mythos-at-home-glm-52-beats-claude-in-our-cyber-benchmarks/",
@@ -34,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

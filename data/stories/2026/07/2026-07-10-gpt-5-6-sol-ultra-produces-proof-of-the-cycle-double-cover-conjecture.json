@@ -5,12 +5,21 @@
   "date": "2026-07-10T18:29:19Z",
   "category": "math",
   "tags": [
-    "gpt-5.6",
-    "openai"
+    "gpt-5.6 sol ultra",
+    "openai",
+    "cycle double cover conjecture"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to OpenAI, GPT-5.6 Sol Ultra produced a proof of the Cycle Double Cover Conjecture.",
+  "key_points": [
+    "OpenAI says GPT-5.6 Sol Ultra produced a Cycle Double Cover Conjecture proof"
+  ],
+  "why_it_matters": "An AI-produced proof would put a major math conjecture within machine-assisted reach.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Model claimed to prove a major long-standing math conjecture",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
@@ -29,6 +38,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:43Z"
 }

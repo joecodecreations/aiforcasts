@@ -5,12 +5,21 @@
   "date": "2026-07-05T17:05:35Z",
   "category": "products",
   "tags": [
-    "mark-zuckerberg",
-    "meta"
+    "meta",
+    "mark zuckerberg"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to TechCrunch, Meta chief Mark Zuckerberg told employees in a closed-door meeting that work on AI agents still falls short of expectations. He reportedly voiced concern that the company's progress on these systems has lagged behind what leadership had hoped for.",
+  "key_points": [
+    "Zuckerberg briefed Meta staff that AI agents remain behind expectations",
+    "TechCrunch reports the remarks came during an internal meeting"
+  ],
+  "why_it_matters": "Builders and buyers of agent products face a signal that Meta sees current systems as still immature.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Meta's CEO says AI agents still lag the pace leadership expected",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/07/02/mark-zuckerberg-tells-staff-that-ai-agents-havent-progressed-as-quickly-as-hed-hoped/",
@@ -33,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:36Z"
 }

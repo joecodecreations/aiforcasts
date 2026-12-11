@@ -1,15 +1,25 @@
 {
   "id": "s-e7ded44b3279",
   "slug": "nvidia-halos",
-  "title": "Nvidia Halos",
+  "title": "Nvidia Halos offers full-stack safety for robotaxis and AVs",
   "date": "2026-06-22T13:57:49Z",
   "category": "robotics",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "nvidia halos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA describes Nvidia Halos as full-stack safety for robotaxis and autonomous vehicles. The company presents the offering as safety coverage across that stack.",
+  "key_points": [
+    "Nvidia Halos targets safety for robotaxis and autonomous vehicles",
+    "NVIDIA frames it as a full-stack safety approach"
+  ],
+  "why_it_matters": "AV builders get a named NVIDIA safety stack aimed at robotaxi and self-driving systems.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Safety-focused stack for autonomous vehicles reduces physical AI risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nvidia.com/en-us/ai-trust-center/halos/autonomous-vehicles/",
@@ -32,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:04Z"
 }

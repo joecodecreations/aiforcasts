@@ -3,17 +3,23 @@
   "slug": "i-love-llms-i-hate-hype",
   "title": "I love LLMs, I hate hype",
   "date": "2026-07-12T18:31:56Z",
-  "category": "models",
+  "category": "society",
   "tags": [
-    "glm-5.2"
+    "glm-5.2",
+    "opencode",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on the singularity is nearer from a practitioner who worked in hacking from 2007-2014 and later focused entirely on AI argues that rapid model progress deserves praise while promotional excess does not. The author describes spinning up a Linux machine with opencode on GLM-5.2 and welcoming advances in language models, autonomous vehicles, generative video, and software agents.",
+  "key_points": [
+    "Author did security hacking work from 2007-2014 then moved fully into AI",
+    "Recent local Linux box ran opencode against GLM-5.2",
+    "Piece backs concrete capability gains while rejecting marketing hype"
+  ],
+  "why_it_matters": "Builders and buyers get a practitioner take that separates real model gains from promotional noise.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Sober take favors useful LLMs over reckless hype",
+    "score": 15,
+    "why": "Favors real capability progress while rejecting empty promotional claims",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:28Z"
 }

@@ -6,11 +6,25 @@
   "category": "math",
   "tags": [
     "codex",
-    "china"
+    "fields medal",
+    "icm",
+    "hong wang",
+    "yu deng",
+    "peking university"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to phemex.com, Codex pulled data from the ICM site and surfaced who will receive the 2026 Fields Medal. The leaked roster names Hong Wang and Yu Deng, both linked to Peking University, and is cast as a first for Chinese mathematicians honored together.",
+  "key_points": [
+    "Codex obtained the 2026 Fields Medal names by scraping the ICM website",
+    "Hong Wang and Yu Deng, tied to Peking University, appear on the list",
+    "Coverage presents the outcome as a first for Chinese mathematicians honored together"
+  ],
+  "why_it_matters": "Automated scraping of a major math prize site can reveal sensitive academic results before an official announcement.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "AI tooling surfaced a major math prize roster tied to noted researchers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://phemex.com/news/article/2026-fields-medal-winners-list-leaked-includes-two-peking-university-alumni-92948",
@@ -33,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:06Z"
 }

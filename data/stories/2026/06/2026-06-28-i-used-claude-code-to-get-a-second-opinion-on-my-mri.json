@@ -1,16 +1,24 @@
 {
   "id": "s-064435cfcb3b",
   "slug": "i-used-claude-code-to-get-a-second-opinion-on-my-mri",
-  "title": "I used Claude Code to get a second opinion on my MRI",
+  "title": "Blogger uses Claude Code to get a second opinion on an MRI",
   "date": "2026-06-28T16:35:19Z",
   "category": "biology",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A blogger at antoine.fi wrote about using Claude Code to obtain a second opinion on a personal MRI scan. The post appears on a personal blog covering technology, business, and health topics.",
+  "key_points": [
+    "A writer on antoine.fi used Claude Code to review an MRI scan for a second opinion",
+    "The account was shared on a personal blog focused on technology, business, and health"
+  ],
+  "why_it_matters": "Patients are beginning to use general-purpose AI coding tools to interpret medical imaging, raising questions about consumer health workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Patients using AI tools to review medical scans shows growing personal access to health information.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://antoine.fi/mri-analysis-using-claude-code-opus",
@@ -33,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-d7499a6963c6",
   "slug": "gptlive",
-  "title": "GPT‑Live",
+  "title": "OpenAI introduces GPT‑Live voice models for ChatGPT Voice",
   "date": "2026-07-08T17:03:19Z",
   "category": "models",
   "tags": [
-    "gpt",
-    "chatgpt"
+    "openai",
+    "gpt-live",
+    "chatgpt voice"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced GPT‑Live, a new line of voice models built for natural conversation between people and AI, according to OpenAI. The models are now running ChatGPT Voice.",
+  "key_points": [
+    "OpenAI released GPT‑Live as a new generation of voice models",
+    "The models now power ChatGPT Voice for human-AI interaction"
+  ],
+  "why_it_matters": "ChatGPT Voice users receive updated voice models designed to make spoken interactions with the assistant more natural.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Updated voice models aim to make spoken AI assistants more natural and useful for everyday users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-gpt-live/",
@@ -33,6 +43,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:02Z"
 }

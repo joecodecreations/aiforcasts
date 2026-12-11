@@ -1,16 +1,28 @@
 {
   "id": "s-fdbfcdeb599b",
   "slug": "openai-in-early-talks-to-give-5-stake-to-us-government",
-  "title": "OpenAI ‘in early talks to give 5% stake to US government’",
+  "title": "OpenAI reportedly in early talks to give 5% stake to US government",
   "date": "2026-07-02T11:16:31Z",
   "category": "funding",
   "tags": [
     "openai",
-    "sam-altman"
+    "sam altman",
+    "us government",
+    "the guardian"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is in early discussions about giving the US government a 5% equity stake, according to a report from The Guardian. CEO Sam Altman reportedly argued that the arrangement would share the benefits of AI and would involve other companies taking similar steps.",
+  "key_points": [
+    "OpenAI is reportedly discussing a 5% stake for the US government",
+    "CEO Sam Altman argued the move would help distribute AI benefits",
+    "The proposal would reportedly involve other AI firms making similar arrangements"
+  ],
+  "why_it_matters": "Direct government ownership in leading AI companies would reshape how public oversight, national interests, and commercial incentives interact.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Sharing equity could broaden public benefit, though government stakes in private labs raise concentration concerns.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/jul/02/openai-stake-us-government-ai-sam-altman",
@@ -33,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:40Z"
 }

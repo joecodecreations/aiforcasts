@@ -5,11 +5,21 @@
   "date": "2026-06-17T03:55:16Z",
   "category": "security",
   "tags": [
-    "deepseek"
+    "deepseek",
+    "united states"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Reuters, the United States has held off blacklisting DeepSeek. The same report says more than 100 firms have been deemed security risks.",
+  "key_points": [
+    "The US has delayed a DeepSeek blacklist, Reuters reports",
+    "More than 100 firms are labeled security risks in the same account"
+  ],
+  "why_it_matters": "Builders and buyers tied to listed firms face sharper export and partnership limits from US security screening.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Wide security-risk labels point to tighter controls on AI firms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/world/china/us-holds-off-blacklisting-chinas-deepseek-more-than-100-firms-deemed-security-2026-06-17/",
@@ -28,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:32Z"
 }

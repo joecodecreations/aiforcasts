@@ -6,11 +6,21 @@
   "category": "models",
   "tags": [
     "glm-5.2",
-    "zhipu"
+    "z.ai",
+    "unsloth.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to unsloth.ai, the new GLM-5.2 model from Z.ai can be run on local hardware. The site published a how-to covering local setup for the release.",
+  "key_points": [
+    "GLM-5.2 is a new model from Z.ai",
+    "unsloth.ai published guidance for running it on local hardware"
+  ],
+  "why_it_matters": "Local installs let developers try GLM-5.2 without depending on a hosted API.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Local access to a new model widens who can run it",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://unsloth.ai/docs/models/glm-5.2",
@@ -29,6 +39,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:04Z"
 }

@@ -4,10 +4,20 @@
   "title": "Norway imposes near ban on AI in elementary school",
   "date": "2026-06-19T16:03:15Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "norway"
+  ],
+  "summary": "Norway has put a near ban on the use of AI in elementary schools, according to a report from Reuters.",
+  "key_points": [
+    "Norway is restricting AI use in elementary schools with a near ban, Reuters reports"
+  ],
+  "why_it_matters": "National restrictions on classroom AI set a precedent for how governments regulate student access to the technology.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Limiting AI in elementary schools reflects a cautious regulatory approach to protecting young students.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/technology/norway-imposes-near-ban-ai-elementary-school-2026-06-19/",
@@ -26,6 +36,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:22Z"
 }

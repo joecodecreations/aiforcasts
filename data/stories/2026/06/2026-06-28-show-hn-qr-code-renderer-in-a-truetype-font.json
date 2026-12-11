@@ -1,17 +1,29 @@
 {
   "id": "s-62e4f7adeaab",
   "slug": "show-hn-qr-code-renderer-in-a-truetype-font",
-  "title": "Show HN: QR code renderer in a TrueType font",
+  "title": "QR code renderer built inside a TrueType font",
   "date": "2026-06-28T00:37:42Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
     "gemini",
     "gpt",
-    "claude"
+    "claude",
+    "truetype",
+    "qr-code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Show HN project implements QR code rendering through TrueType font hinting code. The author says a mix of Gemini, GPT, and Claude built it as usage limits ran out, after a Libre Barcode Project discussion asked whether a TTF approach was possible.",
+  "key_points": [
+    "QR rendering runs through TrueType font hinting code",
+    "Build mixed Gemini, GPT, and Claude as limits expired",
+    "Idea followed a Libre Barcode Project discussion"
+  ],
+  "why_it_matters": "Shows coding models can tackle unusual low-level font and graphics experiments.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Creative multi-model experiment yields a working open demo.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qr.jim.sh/",
@@ -30,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

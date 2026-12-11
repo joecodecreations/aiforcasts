@@ -3,14 +3,25 @@
   "slug": "gpt-5-5-codex-reasoning-token-clustering-may-be-leading-to-degraded",
   "title": "GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance",
   "date": "2026-07-04T21:51:09Z",
-  "category": "open-source",
+  "category": "models",
   "tags": [
     "gpt-5.5",
-    "codex"
+    "codex",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report notes that GPT-5.5 responses in Codex disproportionately cluster at 516 reasoning output tokens, with other fixed-boundary spikes in token count metadata. The author suggests this pattern may be causing degraded performance.",
+  "key_points": [
+    "GPT-5.5 Codex responses frequently stop at 516 reasoning output tokens according to a GitHub report",
+    "Additional fixed-boundary spikes appear in the Codex token count metadata",
+    "The report links this clustering pattern to potential performance degradation"
+  ],
+  "why_it_matters": "Unexpected token-count ceilings in coding models can silently reduce reasoning depth and output quality for developers relying on them.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Token-count clustering could quietly degrade coding model reliability for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/issues/30364",
@@ -33,6 +44,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:51Z"
 }

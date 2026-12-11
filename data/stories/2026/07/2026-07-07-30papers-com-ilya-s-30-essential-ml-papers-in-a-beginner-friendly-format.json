@@ -1,13 +1,24 @@
 {
   "id": "s-484e04daa10f",
   "slug": "30papers-com-ilya-s-30-essential-ml-papers-in-a-beginner-friendly-format",
-  "title": "30papers.com – Ilya's 30 essential ML papers, in a beginner friendly format",
+  "title": "30papers.com presents Ilya's 30 essential ML papers for beginners",
   "date": "2026-07-07T15:58:13Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ilya"
+  ],
+  "summary": "30papers.com hosts a curated set of foundational AI and deep learning papers drawn from Ilya's essential reading list. According to the site, each paper appears in full with plain-language notes that explain hard terms for newcomers.",
+  "key_points": [
+    "The site curates Ilya's 30 essential machine-learning papers",
+    "Papers are hosted in full with plain-language term explanations"
+  ],
+  "why_it_matters": "Newcomers get a structured path into core AI research without needing prior jargon fluency.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open beginner-friendly access to foundational ML papers widens learning",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://30papers.com/",
@@ -26,6 +37,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:01Z"
 }

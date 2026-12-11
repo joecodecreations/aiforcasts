@@ -13,6 +13,12 @@
     "Most of the targeted code is located in the networking subsystem"
   ],
   "why_it_matters": "Automated security reports from language models are prompting maintainers to drop legacy or vulnerable kernel code rather than patch it.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "LLM security reports prompt removal of vulnerable kernel networking code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lwn.net/Articles/1068928/",

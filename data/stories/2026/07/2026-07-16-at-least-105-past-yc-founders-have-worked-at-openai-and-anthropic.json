@@ -6,15 +6,19 @@
   "category": "companies",
   "tags": [
     "openai",
-    "anthropic"
+    "anthropic",
+    "yc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI and Anthropic have employed 105 or more former YC founders, according to joinedanthropic.com. The count tracks past founders from YC who have taken roles at either company.",
+  "key_points": [
+    "A report from joinedanthropic.com counts 105 or more former YC founders employed by OpenAI and Anthropic",
+    "Both OpenAI and Anthropic have drawn talent from the ranks of former YC founders"
+  ],
+  "why_it_matters": "The hiring of former YC founders by OpenAI and Anthropic shows how major AI labs compete for experienced technical leadership.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Talent concentration at top labs points toward industry power centralization",
+    "side": "good",
+    "score": 0,
+    "why": "Former YC founders joining OpenAI and Anthropic reflects standard talent movement without clear harm or benefit.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:10Z"
 }

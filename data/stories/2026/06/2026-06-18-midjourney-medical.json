@@ -5,11 +5,21 @@
   "date": "2026-06-18T01:59:51Z",
   "category": "biology",
   "tags": [
-    "midjourney"
+    "midjourney",
+    "midjourney medical"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to midjourney.com, Midjourney has introduced Midjourney Medical. The notice is limited to that title and a video reference.",
+  "key_points": [
+    "midjourney.com presents Midjourney Medical",
+    "The announcement is paired with video material"
+  ],
+  "why_it_matters": "Health-related generative tools from Midjourney may affect how medical visuals are created and reviewed.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A Midjourney medical offering points to AI use in health imagery.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.midjourney.com/medical/blogpost",
@@ -28,6 +38,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

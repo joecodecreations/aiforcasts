@@ -1,17 +1,23 @@
 {
   "id": "s-7b684d5de28d",
   "slug": "ask-hn-add-flag-for-ai-generated-articles",
-  "title": "Ask HN: Add flag for AI-generated articles",
+  "title": "Ask HN: add a flag for AI-generated articles",
   "date": "2026-07-13T01:24:20Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "A Hacker News Ask HN thread proposes a way to mark posts as AI-generated as a visible indicator that would not de-rank them, so readers who dislike that writing can skip it. The thread also asks whether ordinary voting is enough and whether HN should adapt in the generative AI era.",
+  "key_points": [
+    "Proposed mark would indicate AI text without de-ranking",
+    "Thread asks if ordinary voting is already enough",
+    "Discussion covers whether HN should adapt to generative AI"
+  ],
+  "why_it_matters": "Clear labels would help readers filter AI-written posts on a major tech forum.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Flags for AI-generated articles fight misinformation",
+    "score": 15,
+    "why": "Labeling AI-written posts supports reader choice and content transparency.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:28Z"
 }

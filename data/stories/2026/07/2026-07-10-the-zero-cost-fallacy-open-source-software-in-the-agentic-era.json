@@ -4,10 +4,23 @@
   "title": "The zero-cost fallacy: open-source software in the agentic era",
   "date": "2026-07-10T20:45:43Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "thoughtworks",
+    "open-source"
+  ],
+  "summary": "Thoughtworks argues that open-source software underpins much of digital infrastructure and examines whether AI is weakening the incentives that sustain it. The piece considers what may need to change as agents reshape how that software is used.",
+  "key_points": [
+    "Thoughtworks treats open source as foundational to digital infrastructure",
+    "The analysis focuses on AI pressure on open-source incentive structures",
+    "It weighs what may need to change in an agentic era"
+  ],
+  "why_it_matters": "Shifts in open-source incentives affect the shared tools AI agents and developers depend on.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Warns AI may erode incentives that keep open-source software viable",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.thoughtworks.com/insights/blog/open-source/zero-cost-fallacy-open-source-agentic-era",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:43Z"
 }

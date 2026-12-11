@@ -1,21 +1,25 @@
 {
   "id": "s-065047e21dc3",
   "slug": "claude-code-sends-33k-tokens-before-reading-the-prompt-opencode-sends-7k",
-  "title": "Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+  "title": "Claude Code sends 33k tokens before the prompt; OpenCode sends 7k",
   "date": "2026-07-12T18:25:51Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "mcp"
+    "claude code",
+    "opencode",
+    "systima"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Systima measured token overhead at the API boundary and reported 33k tokens for Claude Code versus 7k for OpenCode before the user prompt is read. The comparison covers default baselines, instruction-file weight, MCP schema cost, subagent multipliers, and cache-write behavior.",
+  "key_points": [
+    "Claude Code overhead measured at 33k tokens",
+    "OpenCode overhead measured at 7k tokens",
+    "Analysis includes MCP schemas, subagents, and cache writes"
+  ],
+  "why_it_matters": "Lower fixed token overhead reduces API cost and latency for coding-agent users.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Token-efficiency comparison points toward cheaper leaner tools",
+    "score": 12,
+    "why": "Clear overhead data helps teams pick cheaper, leaner coding agents.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:28Z"
 }

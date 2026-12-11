@@ -1,13 +1,27 @@
 {
   "id": "s-3fc5c87d9d3f",
   "slug": "ternlight-7-mb-embedding-model-that-runs-in-browser-wasm",
-  "title": "Ternlight – 7 MB embedding model that runs in browser (WASM)",
+  "title": "Ternlight packs a 7 MB browser embedding model in WASM",
   "date": "2026-07-06T23:06:31Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "ternlight",
+    "wasm",
+    "react"
+  ],
+  "summary": "Ternlight is a 7 MB embedding model that runs in the browser via WASM, bundling engine, weights, and tokenizer for on-device sentence embeddings. A demo shows searching the React docs entirely on the local CPU.",
+  "key_points": [
+    "Ternlight is a 7 MB embedding model for browser WASM",
+    "Engine, weights, and tokenizer ship together on-device",
+    "A demo searches the React docs using only local CPU"
+  ],
+  "why_it_matters": "Developers can add private, offline semantic search without a remote embedding API.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Tiny on-device embeddings enable private browser search without servers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ternlight-demo.vercel.app/",
@@ -26,6 +40,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:01Z"
 }

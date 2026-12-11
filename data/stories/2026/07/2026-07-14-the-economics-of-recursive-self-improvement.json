@@ -3,15 +3,21 @@
   "slug": "the-economics-of-recursive-self-improvement",
   "title": "The Economics of Recursive Self-Improvement",
   "date": "2026-07-14T01:35:23Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "elasticity.institute",
+    "recursive self-improvement"
+  ],
+  "summary": "According to elasticity.institute, the outlet released an article on the economics of recursive self-improvement. The piece frames self-improving AI as a subject for economic analysis.",
+  "key_points": [
+    "elasticity.institute published on the economics of recursive self-improvement",
+    "The piece treats self-improving AI through an economic lens"
+  ],
+  "why_it_matters": "Economic analysis of self-improving AI can inform how builders and policymakers weigh capability growth costs.",
   "outlook": {
-    "side": "bad",
-    "score": -40,
-    "why": "Recursive self-improvement economics raises loss-of-control risk",
+    "side": "good",
+    "score": 10,
+    "why": "Economic framing of self-improving AI aids planning around capability growth",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:06Z"
 }

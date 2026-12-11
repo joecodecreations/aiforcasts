@@ -1,15 +1,25 @@
 {
   "id": "s-54ee76ae9206",
   "slug": "gpt-5-6",
-  "title": "GPT-5.6",
+  "title": "OpenAI introduces GPT-5.6",
   "date": "2026-07-09T17:04:14Z",
   "category": "models",
   "tags": [
+    "openai",
     "gpt-5.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced GPT-5.6, describing the release as delivering higher intelligence per token and improved performance per dollar. According to OpenAI, the model also provides added capability on demand for difficult tasks.",
+  "key_points": [
+    "OpenAI says GPT-5.6 delivers higher intelligence per token and better performance per dollar",
+    "The release is positioned to offer extra on-demand capability for demanding workloads"
+  ],
+  "why_it_matters": "Improved efficiency per token and dollar can lower the cost of running capable AI models on complex tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More capable and cost-efficient models make advanced AI tools easier to deploy for complex work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/gpt-5-6/",
@@ -32,6 +42,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:08Z"
 }

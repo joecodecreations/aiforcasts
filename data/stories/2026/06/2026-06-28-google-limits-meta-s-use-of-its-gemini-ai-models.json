@@ -3,15 +3,25 @@
   "slug": "google-limits-meta-s-use-of-its-gemini-ai-models",
   "title": "Google limits Meta's use of its Gemini AI models",
   "date": "2026-06-28T13:30:06Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
     "google",
     "meta",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google is restricting Meta's access to its Gemini AI models, according to CNBC. The Financial Times reports that Meta had asked for more computing capacity than Google could supply.",
+  "key_points": [
+    "Google is limiting Meta's access to Gemini AI models",
+    "Meta sought more computing capacity than Google could provide",
+    "The Financial Times is the source for the capacity shortfall"
+  ],
+  "why_it_matters": "It constrains how Meta can depend on Google's Gemini models and shared compute.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Major-lab compute limits tighten access between rival AI firms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/06/28/google-limits-metas-use-of-its-gemini-ai-models-ft-reports.html",
@@ -34,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

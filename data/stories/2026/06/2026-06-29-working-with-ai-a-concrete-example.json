@@ -1,13 +1,27 @@
 {
   "id": "s-5803a03d5b38",
   "slug": "working-with-ai-a-concrete-example",
-  "title": "Working With AI: A concrete example",
+  "title": "Carson Gross details AI help and limits in a hyperscript fix",
   "date": "2026-06-29T14:53:41Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "carson gross",
+    "hyperscript",
+    "htmx"
+  ],
+  "summary": "Carson Gross walks through a hyperscript bug fix to show how AI assisted the work and where it was weak. He argues that a knowledgeable human staying involved kept complexity under control. The essay is published on htmx.org.",
+  "key_points": [
+    "Carson Gross recounts an AI-aided hyperscript bug fix",
+    "The essay stresses AI limits and human oversight",
+    "Published on htmx.org"
+  ],
+  "why_it_matters": "Concrete examples help teams judge when AI coding help needs a skilled human in control.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Human-in-the-loop practice curbs AI-driven complexity in coding.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://htmx.org/essays/working-with-ai/",
@@ -26,6 +40,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:06Z"
 }

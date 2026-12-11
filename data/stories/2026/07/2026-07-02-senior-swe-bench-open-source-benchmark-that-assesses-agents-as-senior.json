@@ -1,13 +1,24 @@
 {
   "id": "s-7e92e2ba00a9",
   "slug": "senior-swe-bench-open-source-benchmark-that-assesses-agents-as-senior",
-  "title": "Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers",
+  "title": "Senior SWE-Bench assesses agents as senior engineers",
   "date": "2026-07-02T02:55:16Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "senior swe-bench"
+  ],
+  "summary": "Senior SWE-Bench is an open-source benchmark that evaluates AI agents as senior engineers, according to its own announcement. It focuses on the kind of work those agents are actually assigned.",
+  "key_points": [
+    "Senior SWE-Bench is an open-source agent evaluation benchmark",
+    "It measures agents against senior-engineer style work"
+  ],
+  "why_it_matters": "Builders gain a shared yardstick for how coding agents handle senior-level tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open evaluation of coding agents supports clearer comparisons and progress.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://senior-swe-bench.snorkel.ai/",
@@ -30,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:45Z"
 }

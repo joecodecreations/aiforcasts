@@ -6,16 +6,20 @@
   "category": "models",
   "tags": [
     "gpt-5.6",
-    "claude-opus",
-    "claude"
+    "claude opus",
+    "ploy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Ploy, Claude Opus held the lead on the company's production evals for four months until GPT-5.6 overtook every other frontier option. Shifting a live agent to GPT-5.6 yielded 2.2x faster runs and 27% lower spend, and the post recounts what the migration taught.",
+  "key_points": [
+    "GPT-5.6 topped Claude Opus on Ploy production evals after four months",
+    "Switch delivered 2.2x speed and 27% lower operating cost",
+    "Write-up shares lessons from moving a live agent"
+  ],
+  "why_it_matters": "Teams choosing production models get concrete speed and cost evidence from a real agent migration.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Faster cheaper production agent migration aids productivity",
+    "score": 20,
+    "why": "Faster cheaper production agent shows usable frontier model gains",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:28Z"
 }

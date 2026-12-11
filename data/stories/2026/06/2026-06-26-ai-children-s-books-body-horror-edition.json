@@ -4,10 +4,21 @@
   "title": "AI children's books, body horror edition",
   "date": "2026-06-26T01:15:14Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "substack"
+  ],
+  "summary": "A Substack post titled around AI children’s books in a body-horror vein follows an earlier visual demo of how AI-generated content looks the same. The piece ties that sameness theme to children’s-book imagery.",
+  "key_points": [
+    "Substack post frames AI children’s books in a body-horror light",
+    "Author previously showed visual sameness in AI-generated content"
+  ],
+  "why_it_matters": "Homogeneous or unsettling AI imagery in kids’ media affects what families and schools encounter.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Unsettling AI children’s imagery highlights quality and safety concerns for kids.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lcamtuf.substack.com/p/ai-childrens-books-body-horror-edition",
@@ -30,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

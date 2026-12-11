@@ -1,15 +1,26 @@
 {
   "id": "s-25475716ab25",
   "slug": "show-hn-microsoft-releases-flint-a-visualization-language-for-ai-agents",
-  "title": "Show HN: Microsoft releases Flint, a visualization language for AI agents",
+  "title": "Microsoft releases Flint, a visualization language for AI agents",
   "date": "2026-07-08T17:46:12Z",
   "category": "products",
   "tags": [
-    "microsoft"
+    "microsoft",
+    "flint"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft released Flint, a visualization language meant to help AI agents produce charts more reliably. The project notes that simple chart specs stay dependable but often look weak under defaults, while richly detailed specs look better yet grow so long that agents struggle.",
+  "key_points": [
+    "Microsoft shipped Flint for AI-generated data visualizations",
+    "Simple chart specs stay steady but often look weak by default",
+    "Detailed specs look better yet can overwhelm agents"
+  ],
+  "why_it_matters": "A shared visualization language can make agent-built charts more usable for data work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Better agent chart tools improve how people see and use data.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://microsoft.github.io/flint-chart/#/",
@@ -28,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:04Z"
 }

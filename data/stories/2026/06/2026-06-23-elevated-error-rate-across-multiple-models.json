@@ -1,15 +1,24 @@
 {
   "id": "s-d44f51535904",
   "slug": "elevated-error-rate-across-multiple-models",
-  "title": "Elevated error rate across multiple models",
+  "title": "Anthropic reports elevated error rates across multiple Claude models",
   "date": "2026-06-23T14:19:47Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported an elevated error rate affecting multiple Claude models on June 23, 2026, according to a notice posted on Claude's Status Page.",
+  "key_points": [
+    "Claude's Status Page logged elevated error rates across multiple models"
+  ],
+  "why_it_matters": "Service disruptions across multiple models can interrupt workflows for developers and businesses relying on Anthropic.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Service errors temporarily reduce reliability for users of Claude models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/jbhf20wjmzrf",
@@ -28,6 +37,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:53Z"
 }

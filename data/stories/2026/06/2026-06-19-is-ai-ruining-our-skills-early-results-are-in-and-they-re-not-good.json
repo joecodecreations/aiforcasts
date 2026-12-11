@@ -1,13 +1,22 @@
 {
   "id": "s-40a16641dca8",
   "slug": "is-ai-ruining-our-skills-early-results-are-in-and-they-re-not-good",
-  "title": "Is AI ruining our skills? Early results are in – and they're not good",
+  "title": "AI tool reliance linked to skill loss for doctors and engineers",
   "date": "2026-06-19T18:00:48Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nature reports that studies find physicians and software engineers lose competence when they lean on artificial-intelligence tools. Early results point to eroded professional abilities in both groups.",
+  "key_points": [
+    "Nature cites studies on skill loss among physicians using AI",
+    "Software engineers also show weaker abilities with heavy AI use"
+  ],
+  "why_it_matters": "Doctors and developers who lean on AI may see core professional skills weaken over time.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Studies link AI reliance to weaker skills in medicine and engineering",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nature.com/articles/d41586-026-01947-1",
@@ -30,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:00Z"
 }

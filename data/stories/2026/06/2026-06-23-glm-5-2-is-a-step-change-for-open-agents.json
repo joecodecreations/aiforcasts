@@ -1,15 +1,25 @@
 {
   "id": "s-cbe8e4bf1ed6",
   "slug": "glm-5-2-is-a-step-change-for-open-agents",
-  "title": "GLM-5.2 is a step change for open agents",
+  "title": "Interconnects calls GLM-5.2 a step change for open agents",
   "date": "2026-06-23T03:23:28Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "glm-5.2"
+    "glm-5.2",
+    "interconnects"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Interconnects published an analysis describing GLM-5.2 as a step change for open AI agents. The author noted that the release crosses a capability threshold they have been tracking closely.",
+  "key_points": [
+    "Interconnects characterizes GLM-5.2 as a major advance for open agents",
+    "The author says the model reaches a closely monitored capability threshold"
+  ],
+  "why_it_matters": "Stronger open agent models give developers more capable alternatives to proprietary agent systems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "More capable open-agent models broaden access to agentic AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.interconnects.ai/p/glm-52-is-the-step-change-for-open",
@@ -32,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:53Z"
 }

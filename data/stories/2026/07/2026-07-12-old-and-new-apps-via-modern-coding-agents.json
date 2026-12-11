@@ -1,17 +1,23 @@
 {
   "id": "s-d9a2efbb68a1",
   "slug": "old-and-new-apps-via-modern-coding-agents",
-  "title": "Old and new apps, via modern coding agents",
+  "title": "Author examines old and new math apps built with modern coding agents",
   "date": "2026-07-12T11:09:42Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "java 1.0",
+    "what's new"
+  ],
+  "summary": "A post on What's new discusses building both older and newer applications using modern coding agents. The author traces an interest in machine-assisted math work and teaching back to 1999, beginning with Java 1.0 applets written for complex analysis and linear algebra.",
+  "key_points": [
+    "A What's new post examines creating old and new apps with modern coding agents",
+    "The author began building Java 1.0 math applets for complex analysis and linear algebra in 1999"
+  ],
+  "why_it_matters": "Modern coding agents can help educators and mathematicians build or modernize software tools for teaching and research.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Coding agents help build and revive apps, productivity gain",
+    "score": 15,
+    "why": "Coding agents can make it easier to create educational and mathematical software.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:40Z"
 }

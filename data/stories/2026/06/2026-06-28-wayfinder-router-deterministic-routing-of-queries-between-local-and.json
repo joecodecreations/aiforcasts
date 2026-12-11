@@ -1,13 +1,26 @@
 {
   "id": "s-5b273f77cdfd",
   "slug": "wayfinder-router-deterministic-routing-of-queries-between-local-and",
-  "title": "Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+  "title": "Wayfinder Router routes queries between local and hosted LLMs",
   "date": "2026-06-28T04:31:18Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wayfinder-router",
+    "github",
+    "llm"
+  ],
+  "summary": "Wayfinder Router is a simple command-line tool that routes queries between local and hosted LLM models on fixed rules. The project is published on GitHub as asdecided/WayfinderRouter.",
+  "key_points": [
+    "CLI routes LLM queries between local and hosted models",
+    "Code is on GitHub under asdecided/WayfinderRouter"
+  ],
+  "why_it_matters": "Developers get a fixed way to choose when work stays local or goes hosted.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open tooling supports local models and clearer hosted routing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/itsthelore/wayfinder-router",
@@ -30,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

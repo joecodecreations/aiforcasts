@@ -1,15 +1,26 @@
 {
   "id": "s-d9e603a6f82c",
   "slug": "llms-are-complicated-now",
-  "title": "LLMs Are Complicated Now",
+  "title": "LLMs are complicated now",
   "date": "2026-06-20T01:25:14Z",
   "category": "research",
   "tags": [
+    "meta",
     "llama"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Ian’s Blog argues that large language models have grown more complex since Meta’s work in 2022 and 2023. It contrasts the Llama path of repeated Transformer modules with Meta’s recommendation systems of that period.",
+  "key_points": [
+    "Ian’s Blog contrasts Meta LLM work that led to Llama with recommenders",
+    "Early Llama stack is described as repeated Transformer modules",
+    "The piece frames LLM design as more complex than in 2022 and 2023"
+  ],
+  "why_it_matters": "Engineers tracking model design get a clearer view of how Meta’s LLM stacks diverged.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Technical commentary clarifies how LLM stacks evolved at Meta",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ianbarber.blog/2026/06/19/llms-are-complicated-now/",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:00Z"
 }

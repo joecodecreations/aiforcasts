@@ -1,16 +1,27 @@
 {
   "id": "s-6154952d1295",
   "slug": "a-way-to-exclude-sensitive-files-issue-still-open-for-openai-codex",
-  "title": "A way to exclude sensitive files issue still open for OpenAI Codex",
+  "title": "OpenAI Codex still lacks a way to exclude sensitive files",
   "date": "2026-06-28T12:27:33Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "openai",
-    "codex"
+    "codex",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, a feature request for OpenAI Codex that would let users flag files and paths the coding agent is barred from opening or uploading remains unresolved. Backers want ignore rules for individual repositories and as a machine-wide setting, including a local ignore file. The goal is to keep secrets and private data out of model context.",
+  "key_points": [
+    "OpenAI Codex still has no official path block for sensitive files",
+    "Users want repository and machine-wide ignore rules",
+    "A GitHub issue continues to track the unmet request"
+  ],
+  "why_it_matters": "Coding-agent users need a reliable way to stop secrets and private files from reaching the model.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "File exclusion would cut secret leaks from coding agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/issues/2847",
@@ -33,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

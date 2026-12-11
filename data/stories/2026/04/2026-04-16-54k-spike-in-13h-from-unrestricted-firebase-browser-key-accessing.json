@@ -18,6 +18,12 @@
     "The billing spike occurred shortly after the developer enabled Firebase AI Logic"
   ],
   "why_it_matters": "Teams enabling AI features on existing cloud projects face rapid, costly billing spikes if browser API keys remain unrestricted.",
+  "outlook": {
+    "side": "bad",
+    "score": -38,
+    "why": "Unrestricted browser key caused massive unexpected Gemini API billing in hours",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://discuss.ai.google.dev/t/unexpected-54k-billing-spike-in-13-hours-firebase-browser-key-without-api-restrictions-used-for-gemini-requests/140262",

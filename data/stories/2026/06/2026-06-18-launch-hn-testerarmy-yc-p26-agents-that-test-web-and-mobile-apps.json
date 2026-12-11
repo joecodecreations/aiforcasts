@@ -1,13 +1,29 @@
 {
   "id": "s-330bb6dcae8f",
   "slug": "launch-hn-testerarmy-yc-p26-agents-that-test-web-and-mobile-apps",
-  "title": "Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps",
+  "title": "TesterArmy launches AI agents to test web and mobile apps",
   "date": "2026-06-18T14:49:44Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "testerarmy",
+    "yc p26",
+    "oskar",
+    "szymon",
+    "piotr"
+  ],
+  "summary": "Founders Oskar, Szymon, and Piotr have launched TesterArmy, a Y Combinator P26 startup offering AI agents that test web and mobile applications. The platform executes end-to-end checks both before deployment and in production. Users define tests in natural language rather than running manual checks or maintaining static scripts.",
+  "key_points": [
+    "TesterArmy is a YC P26 startup founded by Oskar, Szymon, and Piotr",
+    "Its agents run end-to-end tests on web and mobile apps pre-deployment and in production",
+    "Teams write test specifications in natural language instead of maintaining static scripts"
+  ],
+  "why_it_matters": "Natural-language testing agents could save software teams time spent on manual QA and brittle test scripts.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Automated testing agents can help software teams catch bugs faster and reduce manual work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tester.army",
@@ -26,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:22Z"
 }

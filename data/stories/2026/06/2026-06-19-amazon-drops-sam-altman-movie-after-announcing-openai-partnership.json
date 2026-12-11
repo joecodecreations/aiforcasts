@@ -6,12 +6,24 @@
   "category": "companies",
   "tags": [
     "amazon",
-    "sam-altman",
-    "openai"
+    "openai",
+    "sam altman",
+    "luca guadagnino",
+    "andrew garfield"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Amazon has dropped a nearly completed Sam Altman biopic after announcing a partnership with OpenAI, according to The Independent. Luca Guadagnino directed the film, which stars Andrew Garfield as the OpenAI founder.",
+  "key_points": [
+    "Amazon shelved the Altman biopic after an OpenAI partnership announcement",
+    "Luca Guadagnino directed the nearly completed film",
+    "Andrew Garfield was cast as the OpenAI founder"
+  ],
+  "why_it_matters": "Corporate AI partnerships can reshape which portrayals of industry leaders reach audiences.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "OpenAI partnership coincides with Amazon shelving an Altman biopic",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.the-independent.com/arts-entertainment/films/news/sam-altman-biopic-amazon-openai-deal-b2999321.html",
@@ -34,6 +46,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:00Z"
 }

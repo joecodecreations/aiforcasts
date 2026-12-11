@@ -3,13 +3,24 @@
   "slug": "nsa-lost-access-to-mythos-amid-anthropic-dispute",
   "title": "NSA lost access to Mythos amid Anthropic dispute",
   "date": "2026-06-24T11:45:47Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
+    "nsa",
+    "mythos",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The New York Times, the NSA lost access to Mythos amid a dispute with Anthropic.",
+  "key_points": [
+    "The New York Times reports the NSA lost Mythos access",
+    "The loss came amid a dispute involving Anthropic"
+  ],
+  "why_it_matters": "A break between a major AI lab and a U.S. intelligence agency affects who can use advanced models.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Lost government access amid a lab dispute signals friction over AI control.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/06/23/us/politics/nsa-lost-access-anthropic-tool.html",
@@ -28,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:46Z"
 }

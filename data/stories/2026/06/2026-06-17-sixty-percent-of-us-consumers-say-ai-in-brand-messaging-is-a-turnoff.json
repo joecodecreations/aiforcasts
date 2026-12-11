@@ -1,13 +1,26 @@
 {
   "id": "s-eb6648cf127b",
   "slug": "sixty-percent-of-us-consumers-say-ai-in-brand-messaging-is-a-turnoff",
-  "title": "Sixty percent of US consumers say 'AI' in brand messaging is a turnoff",
+  "title": "Sixty percent of US consumers dislike AI references in brand messaging",
   "date": "2026-06-17T12:11:27Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "wordpress vip",
+    "us"
+  ],
+  "summary": "A WordPress VIP study of 2,000 consumers and decision-makers found that 60% of US consumers react negatively when brands mention AI in their messaging. According to the report, 74% of respondents believe the online experience has lost human character compared with 10 years ago. The research examines content trust and brand visibility.",
+  "key_points": [
+    "WordPress VIP surveyed 2,000 consumers and business decision-makers on content trust",
+    "Sixty percent of US consumers view AI mentions in marketing messages negatively",
+    "Compared with 10 years ago, 74% of respondents feel the web has become less human"
+  ],
+  "why_it_matters": "Companies promoting AI features risk alienating customers if marketing messages erode trust and make digital experiences feel impersonal.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Growing consumer distrust of AI branding and a less human web signal friction in everyday AI adoption.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://wpvip.com/future-of-the-web-2026/",
@@ -30,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:46Z"
 }

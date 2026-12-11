@@ -1,13 +1,28 @@
 {
   "id": "s-269964bab90b",
   "slug": "ai-meets-cryptography-1-what-ai-found-in-cloudflare-s-circl",
-  "title": "AI Meets Cryptography 1: What AI Found in Cloudflare's Circl",
+  "title": "AI audit finds seven bugs in Cloudflare's CIRCL cryptography library",
   "date": "2026-07-07T18:36:35Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cloudflare",
+    "circl",
+    "rsa"
+  ],
+  "summary": "According to ZK/SEC Quarterly, an automated audit turned up seven confirmed flaws in Cloudflare's CIRCL crypto codebase. Issues ranged from float64 precision loss affecting threshold RSA to a full access-control failure in attribute-based encryption. All seven have been patched upstream, and the report opens a series on agent-discovered open-source cryptography defects.",
+  "key_points": [
+    "ZK/SEC Quarterly reports an AI audit found seven real CIRCL bugs",
+    "One flaw was float64 precision loss in threshold RSA",
+    "Attribute-based encryption had a full access-control failure",
+    "All seven defects are fixed in the upstream CIRCL code"
+  ],
+  "why_it_matters": "AI-assisted audits that catch crypto flaws and drive fixes strengthen security for systems using those libraries.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Agents found real crypto bugs that maintainers have already fixed upstream",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.zksecurity.xyz/posts/circl-bugs/",
@@ -30,6 +45,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:01Z"
 }

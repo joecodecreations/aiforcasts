@@ -5,11 +5,22 @@
   "date": "2026-06-22T21:43:22Z",
   "category": "security",
   "tags": [
-    "meta"
+    "meta",
+    "business insider"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta has paused an AI training effort that monitored workers' keystrokes after sensitive employee information leaked inside the company, according to Business Insider. The pause followed internal backlash and put fresh focus on security risks in how staff data is used to train models.",
+  "key_points": [
+    "Meta halted a keystroke-tracking AI training program after an internal leak",
+    "Sensitive employee data was exposed, prompting internal backlash",
+    "Business Insider reported the pause and related security concerns"
+  ],
+  "why_it_matters": "Staff monitoring for model training raises privacy and security risks for workers whose data feeds AI systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Employee keystroke tracking plus a staff data leak heighten workplace surveillance harms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.businessinsider.com/meta-ai-training-data-leak-exposed-employee-activity-across-company-2026-6",
@@ -32,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:04Z"
 }

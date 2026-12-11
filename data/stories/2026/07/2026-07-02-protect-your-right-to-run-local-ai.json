@@ -3,11 +3,21 @@
   "slug": "protect-your-right-to-run-local-ai",
   "title": "Protect your right to run local AI",
   "date": "2026-07-02T23:54:03Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "righttointelligence"
+  ],
+  "summary": "According to righttointelligence.org, a campaign urges people to protect the right to run local AI.",
+  "key_points": [
+    "righttointelligence.org urges protecting the right to run local AI"
+  ],
+  "why_it_matters": "Rules on local AI use shape whether people can run models without cloud providers.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Advocacy for local AI rights supports personal control of models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://righttointelligence.org/",
@@ -26,6 +36,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:24Z"
 }

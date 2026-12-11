@@ -1,16 +1,28 @@
 {
   "id": "s-86e5755f87b1",
   "slug": "a-robot-is-sprinting-towards-you-do-you-want-it-running-on-claude-or",
-  "title": "A robot is sprinting towards you. Do you want it running on Claude or Grok?",
+  "title": "OpenRouter runs eleven LLMs in a 30-game robot battle royale",
   "date": "2026-06-17T21:00:07Z",
   "category": "robotics",
   "tags": [
+    "openrouter",
     "claude",
     "grok"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The OpenRouter Blog describes a 30-game battle royale that tested eleven LLMs for robot-style control, at a cost of $482 in inference. The write-up says the result should change how readers interpret model benchmarks, including choices such as Claude or Grok.",
+  "key_points": [
+    "OpenRouter compared eleven LLMs in a 30-game contest",
+    "Inference for the experiment cost $482",
+    "Findings are framed as a caution on reading model benchmarks",
+    "Claude and Grok are among the models discussed"
+  ],
+  "why_it_matters": "Robot and agent builders need benchmarks that reflect real control tasks, not leaderboard scores alone.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Richer robot-control benchmarks improve how teams choose models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openrouter.ai/blog/insights/royale-last-agent-standing/",
@@ -33,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

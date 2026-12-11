@@ -1,17 +1,22 @@
 {
   "id": "s-e7c3ab251152",
   "slug": "ai-boosts-research-careers-but-narrow-the-span-of-ideas-explored-study",
-  "title": "AI boosts research careers but narrow the span of ideas explored: study",
+  "title": "Study finds AI boosts research careers while narrowing explored ideas",
   "date": "2026-07-12T13:26:13Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "A study reported by IEEE Spectrum finds that AI tools can help advance individual research careers. At the same time, the analysis indicates that using these tools reduces the breadth of ideas that researchers investigate.",
+  "key_points": [
+    "AI tools can help advance researchers' careers, according to a study covered by IEEE Spectrum",
+    "The same analysis indicates AI adoption narrows the variety of ideas researchers explore"
+  ],
+  "why_it_matters": "Research institutions and scientists may need to balance individual career gains from AI tools against the risk of narrower scientific inquiry.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Study finds AI narrows research idea diversity despite career gains",
+    "score": -15,
+    "why": "Narrowing the range of scientific ideas could slow broader discovery despite short-term career gains.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:40Z"
 }

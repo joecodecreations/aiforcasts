@@ -3,13 +3,23 @@
   "slug": "leaked-financial-docs-show-openai-is-losing-billions-of-dollars-a-year",
   "title": "Leaked financial docs show OpenAI is losing billions of dollars a year",
   "date": "2026-06-17T21:31:35Z",
-  "category": "security",
+  "category": "funding",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ars Technica reports that leaked financial documents indicate OpenAI is losing billions of dollars a year. Audited accounting cited in the report shows rising revenue still far below research and other spending.",
+  "key_points": [
+    "Ars Technica cites leaked OpenAI financial documents",
+    "Annual losses are described in the billions of dollars",
+    "Growing revenue remains below R&D and other expenses"
+  ],
+  "why_it_matters": "Large ongoing losses shape how OpenAI prices products, raises capital, and sustains growth.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Heavy yearly losses raise questions about durable, widely accessible AI supply.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2026/06/leaked-financial-docs-show-openai-is-losing-billions-of-dollars-a-year/",
@@ -32,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

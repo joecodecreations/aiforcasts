@@ -5,12 +5,21 @@
   "date": "2026-06-30T17:59:52Z",
   "category": "models",
   "tags": [
-    "claude-sonnet-5",
-    "claude"
+    "anthropic",
+    "claude sonnet 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Claude Sonnet 5, describing it as the company's most agentic Sonnet model to date. According to Anthropic, the release delivers strong intelligence aimed at software coding and daily professional tasks.",
+  "key_points": [
+    "Anthropic describes Claude Sonnet 5 as its most agentic Sonnet release",
+    "The model targets coding and everyday professional work"
+  ],
+  "why_it_matters": "More capable agentic models can help professionals and developers automate routine coding and workplace tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Improved coding and workplace assistance supports everyday productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-sonnet-5",
@@ -33,6 +42,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:09Z"
 }

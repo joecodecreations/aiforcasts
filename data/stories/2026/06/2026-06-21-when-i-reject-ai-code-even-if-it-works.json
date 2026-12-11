@@ -1,13 +1,24 @@
 {
   "id": "s-bea99f24c301",
   "slug": "when-i-reject-ai-code-even-if-it-works",
-  "title": "When I reject AI code even if it works",
+  "title": "Why Vinicius Brasil rejects working AI-generated code",
   "date": "2026-06-21T00:58:13Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "vinicius brasil"
+  ],
+  "summary": "In a post by Vinicius Brasil, the author discusses turning down AI-generated code even when it functions properly. According to the piece, AI tools can lower the cost of writing code while increasing the burden of reviewing it and applying engineering judgment.",
+  "key_points": [
+    "Vinicius Brasil argues that functioning AI-generated code can still merit rejection during review",
+    "The post states that cheaper code generation can raise the cost of review and judgment"
+  ],
+  "why_it_matters": "Software teams adopting AI coding tools may face higher code review and oversight costs even as writing initial code becomes cheaper.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Higher review and judgment costs can strain software teams adopting AI-generated code.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://vinibrasil.com/when-i-reject-ai-code-even-if-it-works/",
@@ -30,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

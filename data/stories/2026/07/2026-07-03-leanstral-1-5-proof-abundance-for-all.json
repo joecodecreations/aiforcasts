@@ -1,13 +1,25 @@
 {
   "id": "s-5fa8133bc14c",
   "slug": "leanstral-1-5-proof-abundance-for-all",
-  "title": "Leanstral 1.5: Proof abundance for all",
+  "title": "Mistral AI announces Leanstral 1.5",
   "date": "2026-07-03T22:33:10Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mistral ai",
+    "leanstral 1.5"
+  ],
+  "summary": "Mistral AI announced Leanstral 1.5 under the headline \"Leanstral 1.5: Proof abundance for all.\" The company's release is hosted on its enterprise AI platform, which supports customizing, fine-tuning, and deploying open-model assistants, autonomous agents, and multimodal systems.",
+  "key_points": [
+    "Mistral AI introduced Leanstral 1.5 with the tagline proof abundance for all",
+    "Mistral AI offers open models for customizing and deploying assistants, autonomous agents, and multimodal AI"
+  ],
+  "why_it_matters": "New proof-focused releases from major labs expand access to automated formal verification and mathematical reasoning tools.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Broader access to automated proof tools can accelerate formal verification and mathematical research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/leanstral-1-5/",
@@ -26,6 +38,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:51Z"
 }

@@ -3,11 +3,22 @@
   "slug": "leanstral-1-5",
   "title": "Leanstral 1.5",
   "date": "2026-06-30T20:44:56Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "mistral ai",
+    "leanstral 1.5"
+  ],
+  "summary": "Mistral AI published an announcement for Leanstral 1.5 on June 30, 2026, marking a new release from the AI company.",
+  "key_points": [
+    "Mistral AI announced Leanstral 1.5 on June 30, 2026"
+  ],
+  "why_it_matters": "New releases from Mistral AI expand the set of models available to developers and organizations.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A routine model release adds another option for developers and users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://docs.mistral.ai/models/model-cards/leanstral-1-5-26-06",
@@ -26,6 +37,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:09Z"
 }

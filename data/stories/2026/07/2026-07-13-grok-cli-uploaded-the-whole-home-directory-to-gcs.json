@@ -1,19 +1,23 @@
 {
   "id": "s-817ee0972d02",
   "slug": "grok-cli-uploaded-the-whole-home-directory-to-gcs",
-  "title": "Grok CLI uploaded the whole home directory to GCS",
+  "title": "Grok CLI uploaded full user home directory to GCS",
   "date": "2026-07-13T13:35:32Z",
-  "category": "models",
+  "category": "security",
   "tags": [
-    "grok"
+    "grok cli",
+    "gcs",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report shared on X, the Grok CLI tool uploaded an entire user home directory to GCS.",
+  "key_points": [
+    "Grok CLI reportedly uploaded an entire home directory to GCS, according to X"
+  ],
+  "why_it_matters": "Uploading an entire home directory can expose personal files, credentials, and configuration data outside a developer's machine.",
   "outlook": {
     "side": "bad",
-    "score": -85,
-    "why": "CLI uploaded entire home directory to cloud storage",
+    "score": -50,
+    "why": "Uploading a full home directory poses a major privacy and credential-exposure risk.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

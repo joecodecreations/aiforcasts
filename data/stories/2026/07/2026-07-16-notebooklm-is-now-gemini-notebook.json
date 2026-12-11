@@ -3,19 +3,23 @@
   "slug": "notebooklm-is-now-gemini-notebook",
   "title": "NotebookLM is now Gemini Notebook",
   "date": "2026-07-16T16:08:13Z",
-  "category": "models",
+  "category": "products",
   "tags": [
     "notebooklm",
-    "gemini",
+    "gemini notebook",
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google says NotebookLM has been renamed Gemini Notebook. It remains a standalone product, with tighter Google integration and a secure cloud computer.",
+  "key_points": [
+    "NotebookLM has been renamed Gemini Notebook",
+    "The product stays standalone under Google",
+    "Google cites deeper integration and a secure cloud computer"
+  ],
+  "why_it_matters": "Users of Google’s notebook assistant get a renamed product with closer ties to the rest of Google’s stack.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Product rename and rebrand of a notebook tool; mild routine launch",
+    "why": "A renamed product with deeper Google integration may improve everyday assistant use.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:47Z"
 }

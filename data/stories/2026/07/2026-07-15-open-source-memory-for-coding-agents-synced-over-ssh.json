@@ -5,11 +5,24 @@
   "date": "2026-07-15T16:15:03Z",
   "category": "open-source",
   "tags": [
-    "mcp"
+    "deja-vu",
+    "mcp",
+    "github",
+    "vshulcz"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The GitHub project deja-vu from vshulcz adds local, zero-cloud memory for 53 coding agents and syncs it over SSH. It indexes session logs on disk, uses a 590-token MCP schema, and supports sub-millisecond search.",
+  "key_points": [
+    "deja-vu gives 53 coding agents local memory without cloud storage",
+    "Session logs are indexed on disk with sub-millisecond search",
+    "A 590-token MCP schema is included and state syncs over SSH"
+  ],
+  "why_it_matters": "Builders of coding agents can keep session memory local, searchable, and shareable over SSH.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open local agent memory cuts cloud dependence for developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/vshulcz/deja-vu/",
@@ -32,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:26Z"
 }

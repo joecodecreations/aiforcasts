@@ -1,13 +1,24 @@
 {
   "id": "s-ee436cdd41ec",
   "slug": "are-we-offloading-too-much-of-our-thinking-to-ai",
-  "title": "Are we offloading too much of our thinking to AI?",
+  "title": "Artfish.ai examines whether people offload too much thinking to AI",
   "date": "2026-07-14T15:18:13Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "artfish.ai"
+  ],
+  "summary": "An essay on artfish.ai explores whether people are offloading too much of their thinking to AI systems. The piece reflects on personal autonomy and the importance of independent thought.",
+  "key_points": [
+    "An artfish.ai essay examines the risks of delegating too much thinking to AI",
+    "The piece focuses on human autonomy and the value of independent thought"
+  ],
+  "why_it_matters": "Growing reliance on AI assistants raises questions about how people maintain independent judgment and cognitive autonomy.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Excessive reliance on AI for thinking risks weakening human autonomy.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.artfish.ai/p/offloading-thinking-to-ai",
@@ -30,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:16Z"
 }

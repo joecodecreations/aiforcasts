@@ -1,15 +1,26 @@
 {
   "id": "s-ce872f03d2ee",
   "slug": "cursorbench-3-1",
-  "title": "CursorBench 3.1",
+  "title": "Cursor publishes CursorBench 3.1 model evaluation results",
   "date": "2026-07-02T05:19:34Z",
   "category": "models",
   "tags": [
-    "cursor"
+    "cursor",
+    "cursorbench 3.1",
+    "cursorbench 4.1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cursor has published CursorBench 3.1, a benchmark page that allows users to compare CursorBench 4.1 evaluation results across the models the company tests, according to Cursor.",
+  "key_points": [
+    "Cursor released an updated CursorBench page comparing evaluated models",
+    "The page displays CursorBench 4.1 results under the CursorBench 3.1 listing"
+  ],
+  "why_it_matters": "Public benchmark comparisons help developers evaluate which language models perform best inside Cursor's coding environment.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Transparent model evaluations help developers choose better-performing coding tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cursor.com/evals",
@@ -32,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:40Z"
 }

@@ -1,22 +1,25 @@
 {
   "id": "s-98a9920bcc16",
   "slug": "kimi-k3-and-what-we-can-still-learn-from-the-pelican-benchmark",
-  "title": "Kimi K3, and what we can still learn from the pelican benchmark",
+  "title": "Moonshot AI announces 2.8 trillion parameter Kimi K3 model",
   "date": "2026-07-17T14:21:51Z",
   "category": "models",
   "tags": [
-    "kimi-k3",
-    "kimi",
-    "china",
-    "moonshot-ai"
+    "moonshot ai",
+    "kimi k3",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Chinese lab Moonshot AI has introduced Kimi K3, according to Simon Willison. The company calls the 2.8 trillion parameter release its most capable model so far and has made it accessible through its website.",
+  "key_points": [
+    "Moonshot AI released Kimi K3 with 2.8 trillion parameters",
+    "The company describes Kimi K3 as its strongest model to date",
+    "Users can access the new model through Moonshot AI's website"
+  ],
+  "why_it_matters": "A 2.8 trillion parameter release from Moonshot AI expands the frontier model options available to developers and users.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Routine model and benchmark discussion leans mildly toward capability progress",
+    "score": 15,
+    "why": "A new large-scale model from Moonshot AI expands access to stronger AI capabilities.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:43Z"
 }

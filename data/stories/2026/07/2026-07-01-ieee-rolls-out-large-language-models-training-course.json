@@ -1,13 +1,25 @@
 {
   "id": "s-83cd86d6b232",
   "slug": "ieee-rolls-out-large-language-models-training-course",
-  "title": "IEEE Rolls Out Large Language Models Training Course",
+  "title": "IEEE rolls out large language models training course",
   "date": "2026-07-01T05:41:22Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ieee",
+    "ieee spectrum"
+  ],
+  "summary": "IEEE has launched a training course on large language models, according to IEEE Spectrum. The course covers how to design, secure, and deploy LLMs.",
+  "key_points": [
+    "IEEE launched a training course on large language models",
+    "Topics include designing, securing, and deploying LLMs"
+  ],
+  "why_it_matters": "Engineers get structured training on building and securing LLM systems from a major standards body.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Training on design, security, and deployment supports safer LLM adoption.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/large-language-models-ieee-course",
@@ -30,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:45Z"
 }

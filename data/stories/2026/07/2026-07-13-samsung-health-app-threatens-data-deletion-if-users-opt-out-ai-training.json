@@ -1,19 +1,22 @@
 {
   "id": "s-a1fa564a6b63",
   "slug": "samsung-health-app-threatens-data-deletion-if-users-opt-out-ai-training",
-  "title": "Samsung Health app threatens data deletion if users opt out AI training",
+  "title": "Samsung Health app threatens data deletion if users opt out of AI training",
   "date": "2026-07-13T20:01:43Z",
-  "category": "biology",
+  "category": "security",
   "tags": [
+    "samsung health",
     "samsung"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to neow.in, the Samsung Health app warns users that their data will be deleted if they opt out of AI training.",
+  "key_points": [
+    "Samsung Health links opting out of AI training to data deletion, according to neow.in"
+  ],
+  "why_it_matters": "Tying data retention to training consent reduces user control over personal health records.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Health app coerces users into AI training with data deletion threat",
+    "score": -35,
+    "why": "Threatening to delete health data pressures users into giving up privacy for model training.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

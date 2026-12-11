@@ -6,11 +6,19 @@
   "category": "policy",
   "tags": [
     "openai",
-    "european-union"
+    "eu"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI lost a trademark dispute at an EU court, according to a report from dpa-international.com.",
+  "key_points": [
+    "dpa-international.com reports OpenAI lost an EU trademark dispute"
+  ],
+  "why_it_matters": "The EU ruling affects how OpenAI can enforce trademark claims in Europe.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Court limits an OpenAI trademark claim in the EU",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dpa-international.com/economics/urn:newsml:dpa.com:20090101:260715-930-389143/",
@@ -29,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:26Z"
 }

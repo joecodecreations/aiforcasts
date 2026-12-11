@@ -8,9 +8,18 @@
     "gpt-5.5",
     "glm-5.2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to arrowtsx.dev, GPT-5.5 hallucinates 3x more than GLM-5.2, which carries an MIT license. The comparison presents the open-licensed model as stronger on that reliability measure.",
+  "key_points": [
+    "GPT-5.5 shows a 3x higher hallucination rate than GLM-5.2",
+    "GLM-5.2 is available under an MIT license"
+  ],
+  "why_it_matters": "Builders choosing models get a concrete hallucination comparison favoring an MIT-licensed option.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "MIT-licensed GLM-5.2 reported to hallucinate far less than GPT-5.5",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arrowtsx.dev/bigger-models/",
@@ -29,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:00Z"
 }

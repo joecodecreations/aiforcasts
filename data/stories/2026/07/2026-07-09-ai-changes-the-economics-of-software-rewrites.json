@@ -3,11 +3,20 @@
   "slug": "ai-changes-the-economics-of-software-rewrites",
   "title": "AI changes the economics of software rewrites",
   "date": "2026-07-09T05:46:50Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An analysis argues that artificial intelligence is shifting the cost structure of rewriting software. According to the piece, projects built on standard, well-structured designs gain far more benefit from AI tools than bespoke or irregular codebases.",
+  "key_points": [
+    "AI alters the financial calculus behind rewriting existing software",
+    "Codebases using standard, predictable structures benefit more from AI than inconsistent or proprietary ones"
+  ],
+  "why_it_matters": "Engineering teams deciding whether to refactor or rebuild legacy systems may see better returns from AI when their code follows common conventions.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "AI lowers the cost of modernizing well-structured software, improving developer productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thetruthasiseeitnow.com/ai-slop-starts-with-the-codebase-itself/",
@@ -26,6 +35,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:08Z"
 }

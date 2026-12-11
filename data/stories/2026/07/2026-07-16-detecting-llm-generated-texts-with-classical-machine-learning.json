@@ -1,17 +1,22 @@
 {
   "id": "s-3a0994dbed9e",
   "slug": "detecting-llm-generated-texts-with-classical-machine-learning",
-  "title": "Detecting LLM-Generated Texts with “Classical” Machine Learning",
+  "title": "Detecting LLM-generated text with classical machine learning",
   "date": "2026-07-16T16:41:37Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "llm"
+  ],
+  "summary": "A post on Lyc8503's blog covers detecting LLM-generated writing with classical machine learning methods. Further method details are limited to that framing.",
+  "key_points": [
+    "Lyc8503's blog discusses detecting LLM-written text",
+    "The approach uses classical machine learning techniques"
+  ],
+  "why_it_matters": "Cheaper detectors help platforms and educators flag synthetic text without large neural classifiers.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Detecting LLM-generated text aids defense against deepfakes and misuse",
+    "score": 15,
+    "why": "Better detection tools can curb misuse of synthetic writing.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:47Z"
 }

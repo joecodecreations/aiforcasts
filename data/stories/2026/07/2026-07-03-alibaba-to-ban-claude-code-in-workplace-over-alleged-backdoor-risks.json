@@ -3,15 +3,23 @@
   "slug": "alibaba-to-ban-claude-code-in-workplace-over-alleged-backdoor-risks",
   "title": "Alibaba to ban Claude Code in workplace over alleged backdoor risks, source says",
   "date": "2026-07-03T08:31:37Z",
-  "category": "hacking",
+  "category": "security",
   "tags": [
     "alibaba",
-    "claude",
     "claude-code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a source cited by Reuters, Alibaba plans to prohibit Claude Code at work because of alleged backdoor risks.",
+  "key_points": [
+    "Reuters source says Alibaba will ban Claude Code at work",
+    "Alleged backdoor risks are cited as the reason"
+  ],
+  "why_it_matters": "Security-driven workplace bans decide which AI coding tools enterprises will allow.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Alleged backdoor risks and a workplace ban signal security distrust",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/world/china/alibaba-ban-claude-code-workplace-over-alleged-backdoor-risks-source-says-2026-07-03/",
@@ -30,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:24Z"
 }

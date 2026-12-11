@@ -1,17 +1,24 @@
 {
   "id": "s-e035463f99ef",
   "slug": "automation-without-understanding",
-  "title": "Automation Without Understanding",
+  "title": "Automation without understanding",
   "date": "2026-07-12T16:54:47Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "arxiv",
+    "united states"
+  ],
+  "summary": "An arXiv essay says AI systems are starting to produce research-grade mathematics while the United States weakens the pipeline of people who can understand that work. The author treats the combination as a strategic error and stresses trained mathematical capacity.",
+  "key_points": [
+    "Essay says AI is producing research-level mathematics",
+    "US human math pipeline is described as weakening",
+    "Author calls that pairing a strategic error"
+  ],
+  "why_it_matters": "Weaker human math depth would leave society less able to verify AI-generated results.",
   "outlook": {
     "side": "bad",
     "score": -35,
-    "why": "Automation without understanding risks opaque failure modes",
+    "why": "AI math gains paired with a weaker human pipeline raise loss-of-understanding risk.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:28Z"
 }

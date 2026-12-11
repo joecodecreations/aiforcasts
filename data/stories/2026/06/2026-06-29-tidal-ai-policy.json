@@ -4,10 +4,21 @@
   "title": "Tidal AI Policy",
   "date": "2026-06-29T13:09:03Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tidal"
+  ],
+  "summary": "According to tidal.com, Tidal has published an AI Policy outlining the company's approach to artificial intelligence. The document appears on the Tidal website under that title.",
+  "key_points": [
+    "Tidal released an AI Policy according to tidal.com",
+    "The policy is posted on the Tidal company website"
+  ],
+  "why_it_matters": "A public AI policy from Tidal gives customers and partners a reference for how the company handles the technology.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Public AI policy from Tidal signals corporate transparency on AI use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tidal.com/ai-policy",
@@ -26,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:06Z"
 }

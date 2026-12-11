@@ -5,13 +5,23 @@
   "date": "2026-07-10T20:00:28Z",
   "category": "models",
   "tags": [
-    "gemini-2.5",
-    "gemini",
-    "gemini-3"
+    "gemini 2.5 flash",
+    "gemini 3 flash",
+    "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On Google AI for Developers, a user thanked the Gemini team and asked that Gemini 2.5 Flash remain available, citing workflows that depend on it. The post said internal benchmarks found Gemini 3 flash weaker even after prompt changes guided by new guidelines.",
+  "key_points": [
+    "A developer post urges Google to keep Gemini 2.5 Flash available",
+    "Described workflows depend specifically on Gemini 2.5 Flash",
+    "Internal benchmarks reportedly found Gemini 3 flash weaker after prompt tweaks"
+  ],
+  "why_it_matters": "Teams with tuned pipelines may lose a Flash model they still prefer over a newer option.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Users fear losing Gemini 2.5 Flash after weaker Gemini 3 flash results",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://discuss.ai.google.dev/t/please-dont-discontinue-gemini-2-5-flash/174246",
@@ -34,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:43Z"
 }

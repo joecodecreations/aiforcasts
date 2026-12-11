@@ -1,20 +1,25 @@
 {
   "id": "s-be3acb7db699",
   "slug": "claude-code-plugin-that-plays-a-mr-meeseeks-voice-line-whene-claude-is",
-  "title": "Claude Code plugin that plays a Mr. Meeseeks voice line whene Claude is waiting",
+  "title": "Claude Code plugin plays Mr. Meeseeks voice line while waiting",
   "date": "2026-07-13T22:03:54Z",
   "category": "open-source",
   "tags": [
+    "claude code",
     "claude",
-    "claude-code"
+    "github",
+    "mr. meeseeks"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer under the GitHub repository thephw/claude-meseeks published a plugin for Claude Code, according to GitHub. The add-on triggers a Mr. Meeseeks audio clip whenever Claude pauses to wait for user input.",
+  "key_points": [
+    "The plugin is hosted on GitHub at thephw/claude-meseeks",
+    "It plays a Mr. Meeseeks voice clip when Claude waits for the user"
+  ],
+  "why_it_matters": "Audio alerts let developers know when coding assistants need input without watching the terminal.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Playful open plugin mildly improves coding-agent usability",
+    "score": 5,
+    "why": "Small open-source plugins make coding tools more convenient for developers.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

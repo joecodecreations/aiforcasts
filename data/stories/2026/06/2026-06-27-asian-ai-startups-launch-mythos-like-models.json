@@ -4,10 +4,23 @@
   "title": "Asian AI startups launch Mythos-like models",
   "date": "2026-06-27T13:10:21Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mythos",
+    "asia"
+  ],
+  "summary": "According to TechCrunch, startups across Asia are shipping models pitched as matching Mythos-class performance while sidestepping U.S. export restrictions. The report warns American AI companies could permanently lose a large share of that regional demand.",
+  "key_points": [
+    "Asian startups are releasing models framed as Mythos-class",
+    "Launches are cast as free of U.S. export-ban risk",
+    "TechCrunch says U.S. labs could lose a major market"
+  ],
+  "why_it_matters": "Regional model supply could reshape who sells advanced AI into Asian markets.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Broader regional model supply reduces reliance on restricted U.S. vendors",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/06/27/asian-ai-startups-launch-mythos-like-models-as-anthropics-export-ban-drags-on/",
@@ -30,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

@@ -1,13 +1,27 @@
 {
   "id": "s-f39d2a83efe8",
   "slug": "you-only-need-the-frontier-model-for-one-single-edit",
-  "title": "You only need the frontier model for one single edit",
+  "title": "Prewalk cuts coding costs by pairing cheap models with frontier edits",
   "date": "2026-07-15T05:08:26Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "stencil",
+    "prewalk",
+    "swe-bench pro"
+  ],
+  "summary": "According to Stencil, a method called /prewalk uses a frontier model for a single edit and passes a trajectory rather than a plan to a lower-cost model. In testing on SWE-Bench Pro, the approach kept 92% to 97% of the frontier model's pass rate while cutting costs by roughly half.",
+  "key_points": [
+    "Stencil reports /prewalk relies on a frontier model for only one edit",
+    "The method supplies a cheaper model with a trajectory instead of a plan",
+    "SWE-Bench Pro tests retained 92% to 97% of frontier pass rates at about half the cost"
+  ],
+  "why_it_matters": "Software teams using coding models could reduce inference expenses without giving up most of the accuracy of top-tier systems.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Cutting coding model costs roughly in half makes high-performing AI tools more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stencil.so/blog/prewalk",
@@ -30,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:16Z"
 }

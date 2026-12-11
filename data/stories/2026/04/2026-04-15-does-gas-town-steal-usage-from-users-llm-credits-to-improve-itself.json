@@ -15,6 +15,12 @@
     "Two release formula files reportedly cause local installations to review open project issues"
   ],
   "why_it_matters": "Developers running local open-source AI tools could incur unexpected usage charges on paid LLM subscriptions if bundled configuration files trigger background tasks.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Local configs reportedly spend users’ LLM subscription credits without clear consent",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/gastownhall/gastown/issues/3649",

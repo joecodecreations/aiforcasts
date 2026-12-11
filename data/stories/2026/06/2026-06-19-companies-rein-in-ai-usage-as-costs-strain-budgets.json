@@ -5,9 +5,18 @@
   "date": "2026-06-19T19:57:18Z",
   "category": "companies",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Financial Times report says companies are reining in AI usage as costs put strain on budgets.",
+  "key_points": [
+    "Financial Times reports firms are cutting back on AI usage",
+    "Cost pressure is straining company budgets"
+  ],
+  "why_it_matters": "Buyers of AI tools may face tighter internal limits as usage spend hits budgets.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Budget strain is forcing firms to cut back on AI usage",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/1d37cc08-e0aa-45a4-a45d-4ad282529314",
@@ -26,6 +35,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:00Z"
 }

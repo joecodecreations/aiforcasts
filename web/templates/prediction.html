@@ -1,10 +1,102 @@
 {% extends "base.html" %}
+{% import "_macros.html" as m %}
 {% block meta %}
 <meta property="article:published_time" content="{{ iso(p.dt) }}">
 <meta property="article:modified_time" content="{{ iso(p.updated_dt) }}">
 <meta property="article:section" content="Predictions">
 {% endblock %}
 {% block main %}
+{% if calls %}
+{# ---------- rich forecast layout (front matter has odds / calls) #}
+<article class="fx">
+  <header class="fx-hero">
+    <div class="wrap">
+      <nav class="crumbs crumbs-light" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/predictions/') }}">Predictions</a></nav>
+      <p class="fx-kicker">{% if p.stance == 'current' %}<span class="fx-current">Current stance</span>{% endif %}Prediction · {{ fmt_date(p.dt, 'day') }}</p>
+      <h1 class="fx-title">{{ p.title }}</h1>
+      <p class="fx-claim">{{ p.claim }}</p>
+      <p class="fx-by">By {{ p.author or 'Joey Sanchez' }}{% if p.horizon %} · Scored {{ p.horizon }}{% endif %} · Status: <span class="status status-{{ p.status or 'open' }}">{{ p.status or 'open' }}</span></p>
+      {% if p.odds %}
+      <div class="fx-odds" role="img" aria-label="Odds: {{ p.odds.doom }}% doom, {{ p.odds.utopia }}% utopia">
+        <div class="fx-odds-nums">
+          <div class="fx-odd fx-odd-doom"><span class="fx-odd-v">{{ p.odds.doom }}%</span><span class="fx-odd-l">{{ m.side_icon('bad') }} Doom</span></div>
+          <div class="fx-odd fx-odd-utopia"><span class="fx-odd-v">{{ p.odds.utopia }}%</span><span class="fx-odd-l">{{ m.side_icon('good') }} Utopia</span></div>
+        </div>
+        <div class="fx-odds-bar"><span class="fx-bar-doom" style="width:{{ p.odds.doom }}%"></span><span class="fx-bar-utopia" style="width:{{ p.odds.utopia }}%"><span class="fx-bar-clean" style="width:{{ (100 * p.odds.clean / p.odds.utopia)|round|int if p.odds.utopia else 0 }}%"></span></span></div>
+        {% if p.odds.clean %}<p class="fx-clean"><span class="fx-clean-key"></span><b>&lt;{{ p.odds.clean }}%</b> {{ p.odds.clean_label }}</p>{% endif %}
+      </div>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if p.si_timeline %}
+  <section class="wrap fx-section" aria-labelledby="si-h">
+    <h2 id="si-h" class="section-h">When superintelligence arrives</h2>
+    <ol class="fx-timeline">
+      {% for t in p.si_timeline %}
+      <li class="fx-step{% if loop.first %} fx-step-now{% endif %}"><span class="fx-when">{{ t.when }}</span><span class="fx-dot"></span><b>{{ t.label }}</b><span class="fx-note">{{ t.note }}</span></li>
+      {% endfor %}
+    </ol>
+    <p class="small muted fx-si-link">How close are we by the numbers? See the <a href="{{ u('/superintelligence/') }}">Superintelligence watch</a>: compute, data and capability trends, charted.</p>
+  </section>
+  {% endif %}
+
+  {% set n_cert = calls|selectattr('likelihood', 'equalto', 'Certain')|list|length %}
+  {% set n_exp = calls|selectattr('likelihood', 'equalto', 'Expected')|list|length %}
+  {% set n_like = calls|selectattr('likelihood', 'equalto', 'Likely')|list|length %}
+  <section class="wrap fx-section" aria-labelledby="calls-h">
+    <div class="fx-calls-head">
+      <h2 id="calls-h" class="section-h">The calls</h2>
+      <p class="fx-legend"><span class="lk lk-certain">Certain</span> {{ n_cert }} <span class="lk lk-expected">Expected</span> {{ n_exp }} <span class="lk lk-likely">Likely</span> {{ n_like }}</p>
+    </div>
+    <p class="fx-explain">Each card shows the call, how it will be checked, and what the news on {{ site.name }} shows right now: stories about it in the last 30 days, the past 12 months by month, and how many of them lean <a href="{{ u('/bad/') }}">Bad AI</a>.</p>
+    {% for area in areas %}
+    <h3 class="fx-area">{{ area }}</h3>
+    <div class="fx-grid">
+      {% for c in calls if (c.area or 'Other') == area %}
+      <article class="fx-card{% if c.cooked %} fx-cooked{% endif %}">
+        <p class="fx-card-top"><span class="lk lk-{{ c.likelihood|lower }}">{{ c.likelihood }}</span>{% if c.cooked %}<span class="fx-stamp">Cooked</span>{% endif %}</p>
+        <h4 class="fx-card-claim">{{ c.claim }}</h4>
+        {% if c.check %}<p class="fx-check"><b>Check:</b> {{ c.check }}</p>{% endif %}
+        <div class="fx-signal">
+          <p class="fx-signal-h">What the news shows</p>
+          <p class="fx-signal-n"><b>{{ c.n30 }}</b> {{ 'story' if c.n30 == 1 else 'stories' }} in 30 days{% if c.p30 or c.n30 %} <span class="delta {{ 'down' if c.trend >= 0 else 'up' }}">{{ '▲' if c.trend >= 0 else '▼' }}{{ c.trend|abs }}</span>{% endif %}{% if c.bad_pct90 is not none %} · <span class="fx-badpct">{{ c.bad_pct90 }}% Bad AI</span>{% endif %}</p>
+          <div class="fx-spark" role="img" aria-label="Stories per month, last 12 months: {% for b in c.bars %}{{ b.n }}{% if not loop.last %}, {% endif %}{% endfor %}">{% for b in c.bars %}<span style="height:{{ [b.h, 4]|max if b.n else 2 }}%" title="{{ b.m }}: {{ b.n }}"></span>{% endfor %}</div>
+          <p class="fx-spark-axis"><span>{{ c.bars[0].m }}</span><span>{{ c.bars[-1].m }}</span></p>
+          {% if c.latest %}<ul class="fx-latest">{% for s in c.latest[:2] %}<li><span class="side-dot side-dot-{{ s.side }}"></span><a href="{{ u(s.url) }}">{{ s.title }}</a></li>{% endfor %}</ul>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+
+  {% if p.odds %}
+  <section class="wrap fx-section" aria-labelledby="vs-h">
+    <h2 id="vs-h" class="section-h">My odds vs. the news so far</h2>
+    <div class="fx-vs">
+      <div class="fx-vs-row"><span class="fx-vs-l">My call</span><span class="fx-vs-bar"><span class="fx-vs-bad" style="width:{{ p.odds.doom }}%"></span></span><span class="fx-vs-v">{{ p.odds.doom }}% doom</span></div>
+      {% for key in ['30d', '1y'] %}{% set w = win[key] %}
+      <div class="fx-vs-row"><span class="fx-vs-l">News, {{ w.label|lower }}</span><span class="fx-vs-bar"><span class="fx-vs-bad" style="width:{{ w.bad_pct or 0 }}%"></span></span><span class="fx-vs-v">{{ w.bad_pct }}% Bad AI</span></div>
+      {% endfor %}
+    </div>
+    <p class="small muted">"News" is the share of AI stories on {{ site.name }} that point toward a bad AI future (n = {{ '{:,}'.format(win['30d'].total) }} stories in 30 days, {{ '{:,}'.format(win['1y'].total) }} in a year). <a href="{{ u('/data/') }}">See every chart</a>.</p>
+  </section>
+  {% endif %}
+
+  <section class="wrap prose-wrap fx-body">
+    <div class="prose">{{ p.html | safe }}</div>
+    <p class="fx-disclaimer">This is a personal forecast and opinion, not financial, legal or career advice. Signal counts come from keyword matches in the stories on this site and update three times a day.</p>
+  </section>
+
+  {% if others %}
+  <section class="wrap prose-wrap more-preds">
+    <h2 class="section-h">More predictions</h2>
+    <ul class="compact-list">{% for o in others %}<li class="compact"><a href="{{ u(o.url) }}">{{ o.title }}</a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+</article>
+{% else %}
 <article class="wrap prose-wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/predictions/') }}">Predictions</a></nav>
   <header class="story-head">
@@ -28,4 +120,5 @@
   </section>
   {% endif %}
 </article>
+{% endif %}
 {% endblock %}

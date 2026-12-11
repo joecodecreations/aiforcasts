@@ -3,13 +3,23 @@
   "slug": "a-global-workspace-in-language-models",
   "title": "A global workspace in language models",
   "date": "2026-07-06T17:44:08Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published interpretability research titled A global workspace in language models. According to Anthropic, the work examines how Claude processes its internal thoughts.",
+  "key_points": [
+    "Anthropic released interpretability research focused on a global workspace in language models",
+    "The study examines Claude's internal thoughts"
+  ],
+  "why_it_matters": "Interpretability work helps researchers understand how large language models process information internally, which can support safety and reliability efforts.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Interpretability research improves understanding of how language models work internally, supporting safer AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/global-workspace",
@@ -32,6 +42,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:38Z"
 }

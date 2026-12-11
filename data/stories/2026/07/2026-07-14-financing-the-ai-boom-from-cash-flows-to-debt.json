@@ -1,13 +1,23 @@
 {
   "id": "s-65c24d6cd2e3",
   "slug": "financing-the-ai-boom-from-cash-flows-to-debt",
-  "title": "Financing the AI boom: from cash flows to debt",
+  "title": "BIS examines shift from cash flows to debt in financing AI",
   "date": "2026-07-14T21:58:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "funding",
+  "tags": [
+    "bis"
+  ],
+  "summary": "A publication from bis.org examines how financing for the AI boom is shifting away from cash flows and toward debt.",
+  "key_points": [
+    "bis.org published an analysis on AI boom financing moving from cash flows to debt"
+  ],
+  "why_it_matters": "Greater reliance on debt to fund AI expansion could change financial risk for companies and investors.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Shifting AI expansion from cash flows to debt can increase financial fragility.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bis.org/publ/bisbull120.pdf",
@@ -26,6 +36,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:16Z"
 }

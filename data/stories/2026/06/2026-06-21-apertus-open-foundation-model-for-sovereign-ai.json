@@ -5,11 +5,22 @@
   "date": "2026-06-21T21:29:43Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "apertus",
+    "swiss ai initiative"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apertus is presented as an open foundation model for sovereign AI, with open weights, open data, and open science from the Swiss AI Initiative.",
+  "key_points": [
+    "Apertus is an open foundation model aimed at sovereign AI",
+    "It emphasizes open weights, open data, and open science",
+    "The project comes from the Swiss AI Initiative"
+  ],
+  "why_it_matters": "Open weights and data give labs and governments models they can inspect and host themselves.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Open weights, data, and science support broader sovereign model access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://apertvs.ai/",
@@ -28,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:04Z"
 }

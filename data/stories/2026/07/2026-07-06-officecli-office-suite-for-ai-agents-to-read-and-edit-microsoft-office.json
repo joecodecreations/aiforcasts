@@ -1,15 +1,30 @@
 {
   "id": "s-f99d93502f25",
   "slug": "officecli-office-suite-for-ai-agents-to-read-and-edit-microsoft-office",
-  "title": "OfficeCLI: Office suite for AI agents to read and edit Microsoft Office files",
+  "title": "OfficeCLI lets AI agents work with Microsoft Office files",
   "date": "2026-07-06T16:47:44Z",
   "category": "open-source",
   "tags": [
-    "microsoft"
+    "officecli",
+    "microsoft office",
+    "word",
+    "excel",
+    "powerpoint",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called OfficeCLI provides an open-source, free toolset designed specifically for AI agents working with Microsoft Office documents. Distributed as a single binary that does not require Microsoft Office to be installed, it supports inspecting, modifying, and automating Word documents, Excel spreadsheets, and PowerPoint presentations.",
+  "key_points": [
+    "The GitHub project is free, open-source, and distributed as a single binary",
+    "Agents can inspect, modify, and automate Word, Excel, and PowerPoint documents",
+    "Running the software does not require a local Microsoft Office installation"
+  ],
+  "why_it_matters": "Giving AI agents a lightweight, standalone way to handle common office documents makes it easier to automate everyday business workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Free open-source tooling helps developers build practical document automation for everyday work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/iOfficeAI/OfficeCLI",
@@ -32,6 +47,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:38Z"
 }

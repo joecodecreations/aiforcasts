@@ -1,13 +1,26 @@
 {
   "id": "s-51562230a5e4",
   "slug": "dsls-enable-reliable-use-of-llms",
-  "title": "DSLs Enable Reliable Use of LLMs",
+  "title": "DSLs enable reliable use of LLMs",
   "date": "2026-07-15T10:11:11Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "llms",
+    "dsls",
+    "martin fowler"
+  ],
+  "summary": "An article on martinfowler.com argues that domain-specific languages and solid abstractions help teams use LLMs for code generation more dependably. The author says those boundaries also make the output easier for humans to review.",
+  "key_points": [
+    "Domain-specific languages can constrain LLM code generation",
+    "Abstractions are framed as central to reviewable LLM output"
+  ],
+  "why_it_matters": "Teams generating code with LLMs gain clearer review paths when DSLs bound the output.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "DSLs and abstractions improve reliability of LLM-written code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://martinfowler.com/articles/llm-and-dsls.html",
@@ -26,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:26Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-b5c05464da42",
   "slug": "benchmarking-coding-agents-on-databricks-multi-million-line-codebase",
-  "title": "Benchmarking coding agents on Databricks' multi-million line codebase",
+  "title": "Databricks benchmarks coding agents on a multi-million-line codebase",
   "date": "2026-07-08T21:30:09Z",
-  "category": "models",
+  "category": "products",
   "tags": [
     "databricks"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Databricks shared results from an internal coding benchmark that puts coding agents to work on a repository with millions of lines of code. The company is using those results to tune engineering cost and performance.",
+  "key_points": [
+    "Databricks ran coding agents against its multi-million-line codebase",
+    "The internal benchmark targets engineering cost and performance",
+    "Results come from Databricks' own evaluation"
+  ],
+  "why_it_matters": "Large-repo agent benchmarks help teams cut engineering cost while keeping coding performance.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Agent benchmarks on real codebases can lower engineering cost.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.databricks.com/blog/benchmarking-coding-agents-databricks-multi-million-line-codebase",
@@ -32,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:04Z"
 }

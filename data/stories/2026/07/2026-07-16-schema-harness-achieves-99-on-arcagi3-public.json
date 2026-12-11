@@ -1,19 +1,23 @@
 {
   "id": "s-c4dec08c6d95",
   "slug": "schema-harness-achieves-99-on-arcagi3-public",
-  "title": "Schema Harness Achieves ~99% on Arc‑AGI‑3 Public",
+  "title": "Schema Harness scores about 99% on Arc-AGI-3 Public",
   "date": "2026-07-16T15:29:12Z",
-  "category": "safety",
+  "category": "models",
   "tags": [
-    "agi"
+    "schema harness",
+    "arc-agi-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to schema-harness.github.io, Schema Harness recorded roughly 99 percent on Arc-AGI-3 Public. That figure is the central claim in the site's coverage of the result.",
+  "key_points": [
+    "Schema Harness reports about 99% on Arc-AGI-3 Public",
+    "The result is attributed to schema-harness.github.io"
+  ],
+  "why_it_matters": "Teams tracking Arc-AGI-3 Public gain a new Schema Harness mark near 99 percent to compare.",
   "outlook": {
     "side": "good",
-    "score": 60,
-    "why": "Near-perfect Arc-AGI-3 score signals strong progress on hard reasoning",
+    "score": 20,
+    "why": "A high public benchmark mark points to stronger reasoning tools",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:47Z"
 }

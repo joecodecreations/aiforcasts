@@ -3,13 +3,26 @@
   "slug": "codex-logging-bug-may-write-tbs-to-local-ssds",
   "title": "Codex logging bug may write TBs to local SSDs",
   "date": "2026-06-22T07:30:17Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "codex"
+    "codex",
+    "github",
+    "jif-oai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report warned that a Codex logging bug could write TBs of data to local SSDs. An update on Jun 23, 2026 said 3 related pull requests had merged and could avoid 85% of the logs, with fix #29432 released in 0.142.0, and credited @jif-oai.",
+  "key_points": [
+    "Codex logging bug risked writing TBs to local SSDs",
+    "Three pull requests merged by Jun 23, 2026",
+    "Fix in 0.142.0 may avoid 85% of the excess logs",
+    "@jif-oai was credited for the fix"
+  ],
+  "why_it_matters": "Codex users can avoid runaway local disk use once the logging fix in 0.142.0 ships.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Merged fixes cut most excess Codex logs that filled local disks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/issues/28224",
@@ -32,6 +45,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:04Z"
 }

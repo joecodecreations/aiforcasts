@@ -1,15 +1,29 @@
 {
   "id": "s-3345b33384a9",
   "slug": "show-hn-openknowledge-open-source-ai-first-alternative-to-obsidian",
-  "title": "Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
+  "title": "OpenKnowledge: open-source AI-first alternative to Obsidian and Notion",
   "date": "2026-06-25T16:04:46Z",
   "category": "open-source",
   "tags": [
+    "openknowledge",
+    "obsidian",
+    "notion",
+    "inkeep",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub hosts OpenKnowledge, an open-source, AI-first project pitched as an alternative to Obsidian and Notion. The inkeep/open-knowledge repo describes it as an AI-native markdown IDE and LLM wiki.",
+  "key_points": [
+    "OpenKnowledge is open source and aimed as an Obsidian/Notion alternative",
+    "The inkeep/open-knowledge project is an AI-native markdown IDE and LLM wiki",
+    "Coverage appears via a Show HN-style GitHub listing"
+  ],
+  "why_it_matters": "An open AI-native notes stack gives builders a free path beside closed knowledge apps.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source AI tooling widens access beyond closed note apps.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/inkeep/open-knowledge",
@@ -32,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

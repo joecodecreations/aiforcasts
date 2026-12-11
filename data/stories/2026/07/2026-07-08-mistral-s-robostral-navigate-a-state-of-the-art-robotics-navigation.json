@@ -1,15 +1,27 @@
 {
   "id": "s-9f661bf376d1",
   "slug": "mistral-s-robostral-navigate-a-state-of-the-art-robotics-navigation",
-  "title": "Mistral's Robostral Navigate: a state of the art robotics navigation model",
+  "title": "Mistral AI unveils Robostral Navigate robotics navigation model",
   "date": "2026-07-08T14:09:17Z",
   "category": "robotics",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "robostral navigate",
+    "r2r-ce"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI introduced Robostral Navigate, an 8B robotics navigation model that relies on a single RGB camera, according to Mistral AI. The model scored 76.6% on the R2R-CE benchmark without requiring depth sensors, LiDAR, or multi-camera setups.",
+  "key_points": [
+    "Robostral Navigate is an 8B parameter model for robotics navigation",
+    "The model reached 76.6% on R2R-CE using only one RGB camera",
+    "It operates without LiDAR, depth sensors, or additional cameras"
+  ],
+  "why_it_matters": "Navigation models that work with a single standard camera could lower hardware costs and complexity for robotics builders.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Simpler sensor requirements can make robotic navigation cheaper and more accessible across physical applications.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/robostral-navigate/",
@@ -32,6 +44,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:02Z"
 }

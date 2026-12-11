@@ -1,18 +1,28 @@
 {
   "id": "s-5fee0646c751",
   "slug": "brainless-shadcn-components-that-look-like-claude-code-codex-and-grok",
-  "title": "Brainless: Shadcn components that look like Claude Code, Codex and Grok",
+  "title": "Brainless offers shadcn components modeled on Claude Code, Codex, and Grok",
   "date": "2026-07-15T19:42:53Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "brainless",
+    "shadcn",
+    "claude code",
     "codex",
     "grok"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Brainless has released a set of shadcn UI components modeled after the interfaces of Claude Code, Codex, and Grok, according to the project. The package lets developers recreate the look of those AI tools using shadcn components.",
+  "key_points": [
+    "Brainless provides shadcn components styled after Claude Code, Codex, and Grok",
+    "The components recreate those AI interfaces for web developers"
+  ],
+  "why_it_matters": "Ready-made interface components make it faster for developers to build AI applications with familiar chat and coding layouts.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Gives developers reusable interface components for building AI apps.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://brainless.swerdlow.dev",
@@ -35,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:10Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-7bd447334a41",
   "slug": "the-gap-between-open-weights-llms-and-closed-source-llms",
-  "title": "The gap between open weights LLMs and closed source LLMs",
+  "title": "Analysis estimates when open-weight LLMs will match frontier models",
   "date": "2026-06-26T21:14:47Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "doubleword",
+    "artificial analysis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Doubleword examined the performance gap between open-weight and closed-source large language models, according to a post from the company. Drawing on Artificial Analysis benchmarks, the study attempts to forecast when an open-source model will reach parity with frontier systems.",
+  "key_points": [
+    "Doubleword compared open-weight and closed-source large language models",
+    "The analysis uses Artificial Analysis benchmarks to forecast when open models will match frontier performance"
+  ],
+  "why_it_matters": "Forecasting when open-weight models will catch up helps teams decide whether to build on proprietary or open systems.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Tracking open-weight progress supports broader, more competitive access to capable language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.doubleword.ai/frontier-os-llm",
@@ -28,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:40Z"
 }

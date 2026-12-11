@@ -1,17 +1,24 @@
 {
   "id": "s-4db33473a9d6",
   "slug": "how-to-train-a-gen-ai-kick-drum-model-on-your-old-linux-desktop-with",
-  "title": "How to Train a Gen AI Kick Drum Model on Your Old Linux Desktop with 6GB VRAM",
+  "title": "Train a generative AI kick drum model on Linux with 6GB VRAM",
   "date": "2026-07-16T15:13:00Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "linux",
+    "vram",
+    "gen ai"
+  ],
+  "summary": "A guide on zhinit.dev explains how to train a generative AI kick drum model on an older Linux desktop that has 6GB of VRAM.",
+  "key_points": [
+    "Tutorial covers training a gen AI kick drum model",
+    "Target hardware is an older Linux desktop with 6GB VRAM"
+  ],
+  "why_it_matters": "Low-VRAM training guides let hobbyists build niche audio models on aging consumer GPUs.",
   "outlook": {
     "side": "good",
-    "score": 50,
-    "why": "Training generative audio on old low-VRAM hardware democratizes access",
+    "score": 15,
+    "why": "Accessible local training on modest GPUs lowers the barrier for creative AI work.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:47Z"
 }

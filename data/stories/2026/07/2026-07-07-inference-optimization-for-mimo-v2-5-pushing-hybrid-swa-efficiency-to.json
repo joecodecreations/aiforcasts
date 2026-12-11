@@ -1,13 +1,27 @@
 {
   "id": "s-ef7842df9ece",
   "slug": "inference-optimization-for-mimo-v2-5-pushing-hybrid-swa-efficiency-to",
-  "title": "Inference Optimization for MiMo v2.5: Pushing Hybrid SWA Efficiency to the Limit",
+  "title": "Inference optimization for MiMo v2.5 targets hybrid SWA efficiency",
   "date": "2026-07-07T06:06:25Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mimo-v2.5",
+    "mimo",
+    "xiaomi",
+    "swa"
+  ],
+  "summary": "A report from mimo.xiaomi.com details an end-to-end effort to speed inference for the MiMo-V2.5 series. The write-up walks through cache handling, scheduling, Prefill and Decode paths, and multimodal tweaks aimed at hybrid SWA efficiency.",
+  "key_points": [
+    "mimo.xiaomi.com documents inference engineering for MiMo-V2.5",
+    "Work spans caching, scheduling, Prefill/Decode, and multimodal paths"
+  ],
+  "why_it_matters": "Faster MiMo-V2.5 inference can cut serving cost and latency for teams deploying the series.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Serving optimizations make MiMo-V2.5 cheaper and quicker to run",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mimo.xiaomi.com/blog/mimo-v2-5-inference",
@@ -26,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:01Z"
 }

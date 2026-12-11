@@ -5,12 +5,24 @@
   "date": "2026-07-06T20:14:55Z",
   "category": "models",
   "tags": [
-    "open-weights",
-    "gpt"
+    "glm 5.2",
+    "opus",
+    "gpt",
+    "martin alderson"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post by Martin Alderson, GLM 5.2 is described as an open-weights release capable of competing with Opus and GPT on agentic tasks. Alderson notes that running it costs roughly 15% to 20% of what those proprietary models charge, arguing that this pricing gap signals a looming drop in AI inference margins.",
+  "key_points": [
+    "Martin Alderson calls GLM 5.2 a real rival to Opus and GPT for agentic tasks",
+    "Alderson estimates the open-weights model costs roughly 15% to 20% as much as those alternatives",
+    "The post is the first part of an argument that AI inference margins face steep pressure"
+  ],
+  "why_it_matters": "Cheaper open-weights models that match proprietary systems on agentic work could compress pricing and profit margins for AI inference providers.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Lower-cost open-weights models make capable agentic AI more accessible to developers and businesses.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://martinalderson.com/posts/the-upcoming-ai-margin-collapse-part-1-glm-5-2/",
@@ -33,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:38Z"
 }

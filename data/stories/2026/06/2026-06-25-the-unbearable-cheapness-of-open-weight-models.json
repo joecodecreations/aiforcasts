@@ -1,15 +1,23 @@
 {
   "id": "s-114fba844a39",
   "slug": "the-unbearable-cheapness-of-open-weight-models",
-  "title": "The unbearable cheapness of open weight models",
+  "title": "The low cost of open-weight AI models",
   "date": "2026-06-25T02:51:29Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
     "open-weights"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article published on jamesoclaire.com examines the low cost of open-weight AI models, focusing on how inexpensive they have become to use.",
+  "key_points": [
+    "A jamesoclaire.com post discusses the low price of open-weight models"
+  ],
+  "why_it_matters": "Cheaper open-weight models lower the barrier for developers and companies to deploy AI without paying high proprietary fees.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lower costs for open-weight models broaden access to AI capabilities for smaller teams and independent builders.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jamesoclaire.com/2026/06/25/the-unbearable-cheapness-of-open-weight-models/",
@@ -28,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:37Z"
 }

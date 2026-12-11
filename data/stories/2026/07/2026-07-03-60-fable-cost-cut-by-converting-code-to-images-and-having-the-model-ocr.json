@@ -5,12 +5,24 @@
   "date": "2026-07-03T15:50:49Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "pxpipe",
+    "teamchong",
+    "claude-code",
+    "fable"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the teamchong/pxpipe project on GitHub, turning code into images for the model to OCR cut Fable costs by 60%. The technique reduces Claude Code token use by showing text context as pictures instead of raw tokens.",
+  "key_points": [
+    "teamchong/pxpipe reports a 60% cut in Fable costs",
+    "Converts code to images so the model can OCR them",
+    "Technique aims to lower Claude Code token usage"
+  ],
+  "why_it_matters": "Cheaper coding-agent usage can make AI-assisted development more affordable for teams.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lower token costs via image OCR make AI coding more affordable",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/teamchong/pxpipe",
@@ -33,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:24Z"
 }

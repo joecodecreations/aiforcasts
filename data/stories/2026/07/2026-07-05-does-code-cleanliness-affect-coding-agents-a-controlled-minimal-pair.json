@@ -1,13 +1,25 @@
 {
   "id": "s-45db783519d6",
   "slug": "does-code-cleanliness-affect-coding-agents-a-controlled-minimal-pair",
-  "title": "Does code cleanliness affect coding agents? A controlled minimal-pair study",
+  "title": "Controlled study examines how code cleanliness affects coding agents",
   "date": "2026-07-05T23:03:55Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv paper presents a controlled minimal-pair study on whether structural and stylistic code quality changes how well autonomous coding agents navigate and edit a repository. Earlier evaluations largely kept the target codebase fixed and scored task completion alone, leaving cleanliness effects unclear.",
+  "key_points": [
+    "Minimal-pair design separates code cleanliness from agent capability",
+    "Prior evals mostly measured task completion on a fixed codebase",
+    "Focus is autonomous coding agents seeing wider real-world use"
+  ],
+  "why_it_matters": "Teams shipping coding agents need to know if messy repos blunt performance.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Clearer agent evaluation helps builders improve coding tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2605.20049",
@@ -26,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:36Z"
 }

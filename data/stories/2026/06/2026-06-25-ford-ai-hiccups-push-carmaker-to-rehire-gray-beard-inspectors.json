@@ -1,13 +1,25 @@
 {
   "id": "s-5969573356f2",
   "slug": "ford-ai-hiccups-push-carmaker-to-rehire-gray-beard-inspectors",
-  "title": "Ford AI hiccups push carmaker to rehire ‘gray beard’ inspectors",
+  "title": "Ford AI hiccups push carmaker to rehire gray beard inspectors",
   "date": "2026-06-25T14:58:50Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ford",
+    "bloomberg"
+  ],
+  "summary": "Bloomberg reports that problems with Ford’s AI led the carmaker to bring back experienced “gray beard” inspectors.",
+  "key_points": [
+    "Bloomberg links Ford AI troubles to rehiring veteran inspectors",
+    "Experienced human inspectors are being brought back"
+  ],
+  "why_it_matters": "When factory AI falters, manufacturers lean again on skilled human quality checks.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "AI reliability failures force a return to human inspection roles.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bloomberg.com/news/articles/2026-06-25/ford-has-been-rehiring-quality-inspectors-after-ai-fell-short",
@@ -26,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

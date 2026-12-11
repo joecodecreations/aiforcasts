@@ -1,15 +1,27 @@
 {
   "id": "s-2968cfab9e46",
   "slug": "apple-to-skip-high-end-m6-mac-chips-in-favor-of-ai-focused-m7-line",
-  "title": "Apple to skip high-end M6 Mac chips in favor of AI-focused M7 line",
+  "title": "Apple to skip high-end M6 Mac chips for AI-focused M7 line",
   "date": "2026-06-25T17:38:44Z",
   "category": "hardware",
   "tags": [
-    "apple"
+    "apple",
+    "m6",
+    "m7",
+    "bloomberg"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Bloomberg reports that Apple plans to skip high-end M6 Mac chips and move instead to an AI-focused M7 line.",
+  "key_points": [
+    "Bloomberg says Apple will skip high-end M6 Mac chips",
+    "The company is said to favor an AI-focused M7 chip line"
+  ],
+  "why_it_matters": "Chip roadmaps decide how much on-device AI power Mac buyers get and when.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "An AI-focused M7 line points to stronger on-device AI compute.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bloomberg.com/news/articles/2026-06-25/apple-to-skip-high-end-m6-mac-chips-to-launch-m7-pro-m7-max-m7-ultra-instead?embedded-checkout=true",
@@ -28,6 +40,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

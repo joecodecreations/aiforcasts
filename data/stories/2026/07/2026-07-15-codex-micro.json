@@ -1,15 +1,27 @@
 {
   "id": "s-d7170a299af9",
   "slug": "codex-micro",
-  "title": "Codex Micro",
+  "title": "Supply Co. and Work Louder release Codex Micro keyboard",
   "date": "2026-07-15T16:12:58Z",
   "category": "products",
   "tags": [
-    "codex"
+    "openai",
+    "codex micro",
+    "work louder",
+    "kbd-1.0"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is featuring Codex Micro, a kbd-1.0 keyboard from a Supply Co. and Work Louder collaboration. The release is presented as a limited hardware product with AI-inspired styling rather than a software update.",
+  "key_points": [
+    "Codex Micro is a kbd-1.0 keyboard from Supply Co. and Work Louder",
+    "OpenAI lists the collaboration as an AI-inspired hardware drop"
+  ],
+  "why_it_matters": "The Codex name now appears on a limited physical keyboard aimed at buyers.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Routine branded peripheral launch tied to Codex",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/supply/co-lab/work-louder/",
@@ -32,6 +44,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:26Z"
 }

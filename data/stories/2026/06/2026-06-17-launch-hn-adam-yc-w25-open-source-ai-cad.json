@@ -1,13 +1,27 @@
 {
   "id": "s-894460bdca7f",
   "slug": "launch-hn-adam-yc-w25-open-source-ai-cad",
-  "title": "Launch HN: Adam (YC W25) – Open-Source AI CAD",
+  "title": "Adam launches CADAM, an open-source text-to-CAD web application",
   "date": "2026-06-17T16:14:04Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "adam",
+    "cadam",
+    "yc w25",
+    "github"
+  ],
+  "summary": "Adam, a YC W25 company, has introduced CADAM, an open-source AI tool for computer-aided design, according to a GitHub listing. CADAM operates as a web application that generates CAD designs from text prompts.",
+  "key_points": [
+    "Adam is a YC W25 company behind the CADAM project",
+    "CADAM is an open-source web application that turns text into CAD models"
+  ],
+  "why_it_matters": "Open-source text-to-CAD tools give engineers and designers accessible ways to build and modify computer-aided designs directly in a browser.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source AI design software broadens access to computer-aided design tools for builders and engineers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Adam-CAD/CADAM",
@@ -30,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:46Z"
 }

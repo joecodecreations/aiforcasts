@@ -1,17 +1,22 @@
 {
   "id": "s-afc80c46cea0",
   "slug": "stop-telling-me-to-ask-an-llm",
-  "title": "Stop Telling Me to Ask an LLM",
+  "title": "Essay pushes back against advice to just ask an LLM",
   "date": "2026-07-11T22:28:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "string literal"
+  ],
+  "summary": "An essay published by String Literal objects to being told to consult an LLM, with the author noting they have already tried doing so.",
+  "key_points": [
+    "A String Literal post pushes back on suggestions to ask an LLM",
+    "The author states they have already consulted an LLM before hearing that advice"
+  ],
+  "why_it_matters": "Routine advice to use language models can frustrate users who have already tested them and still need human help.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Pushback on defaulting people to LLMs over human judgment",
+    "score": -5,
+    "why": "Defaulting to chatbot referrals can degrade everyday human communication and support.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:40Z"
 }

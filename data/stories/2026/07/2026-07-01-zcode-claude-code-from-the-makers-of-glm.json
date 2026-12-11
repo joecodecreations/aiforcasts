@@ -1,17 +1,27 @@
 {
   "id": "s-ea1941e76b83",
   "slug": "zcode-claude-code-from-the-makers-of-glm",
-  "title": "ZCode: Claude Code from the Makers of GLM",
+  "title": "ZCode: Claude Code from the makers of GLM",
   "date": "2026-07-01T19:11:38Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "glm-5.4"
+    "zcode",
+    "glm",
+    "glm-5.4",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ZCode, from the makers of GLM, describes itself as Claude Code-style tooling. According to ZCode, it pairs GLM-5.4 with leading AI coding agents and existing toolchains to support planning, coding, review, and deployment.",
+  "key_points": [
+    "ZCode is positioned by its makers as Claude Code-style tooling",
+    "It combines GLM-5.4 with coding agents and existing developer tools"
+  ],
+  "why_it_matters": "GLM’s makers are shipping a coding product aimed at end-to-end agent-assisted workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Another coding-agent product from GLM’s makers expands developer tool choice.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://zcode.z.ai/cn",
@@ -34,6 +44,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:45Z"
 }

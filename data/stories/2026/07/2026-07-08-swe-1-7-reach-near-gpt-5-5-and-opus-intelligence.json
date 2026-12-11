@@ -1,15 +1,27 @@
 {
   "id": "s-1c2e0b9ec777",
   "slug": "swe-1-7-reach-near-gpt-5-5-and-opus-intelligence",
-  "title": "SWE-1.7 Reach Near GPT 5.5 and Opus Intelligence",
+  "title": "Cognition launches SWE-1.7 model approaching GPT 5.5 and Opus intelligence",
   "date": "2026-07-08T16:19:36Z",
   "category": "models",
   "tags": [
-    "gpt"
+    "cognition",
+    "swe-1.7",
+    "gpt 5.5",
+    "opus"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cognition has launched SWE-1.7, describing it as the most capable model the company has trained to date, according to cognition.com. The company says the model delivers intelligence near GPT 5.5 and Opus at a substantially lower cost.",
+  "key_points": [
+    "Cognition released SWE-1.7 as its most capable model so far",
+    "The company says SWE-1.7 approaches GPT 5.5 and Opus performance at lower cost"
+  ],
+  "why_it_matters": "Lower-cost models that approach top-tier capability can reduce expenses for teams building and running AI software.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Stronger performance at a lower cost broadens access to capable AI models for developers and organizations.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cognition.com/blog/swe-1-7",
@@ -32,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:02Z"
 }

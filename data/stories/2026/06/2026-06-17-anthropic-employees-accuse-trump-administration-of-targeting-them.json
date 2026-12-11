@@ -3,14 +3,23 @@
   "slug": "anthropic-employees-accuse-trump-administration-of-targeting-them",
   "title": "Anthropic employees accuse Trump administration of targeting them",
   "date": "2026-06-17T15:15:34Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "anthropic",
-    "donald-trump"
+    "trump administration"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Employees at Anthropic have accused the Trump administration of targeting them, according to a report from The New York Times.",
+  "key_points": [
+    "Anthropic staff allege they are being targeted by the Trump administration",
+    "The New York Times reported the accusations from company employees"
+  ],
+  "why_it_matters": "Tensions between federal officials and major AI labs could shape future oversight and government relations across the industry.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Political conflict between government officials and AI lab staff raises concerns about retaliation and governance.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/06/17/technology/anthropic-trump-administration-fable.html",
@@ -29,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:46Z"
 }

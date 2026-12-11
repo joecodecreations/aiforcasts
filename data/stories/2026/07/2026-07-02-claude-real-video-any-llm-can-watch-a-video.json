@@ -1,15 +1,29 @@
 {
   "id": "s-9e5663cb740f",
   "slug": "claude-real-video-any-llm-can-watch-a-video",
-  "title": "Claude-real-video － any LLM can watch a video",
+  "title": "Claude-real-video lets local LLMs process video frames and transcripts",
   "date": "2026-07-02T19:10:12Z",
   "category": "open-source",
   "tags": [
-    "claude"
+    "claude-real-video",
+    "claude",
+    "github",
+    "huangchihhungleo",
+    "mit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source GitHub project called Claude-real-video from HUANGCHIHHUNGLeo enables Claude and other large language models to process videos from URLs or local files. According to the repository, the tool runs locally under an MIT license and extracts scene-aware, deduplicated frames alongside transcripts.",
+  "key_points": [
+    "The tool works with Claude and other large language models",
+    "It extracts deduplicated, scene-aware video frames and transcripts from local files or URLs",
+    "HUANGCHIHHUNGLeo released the software locally under an MIT license"
+  ],
+  "why_it_matters": "Developers gain a free, local way to feed video content into language models without building custom frame and transcript pipelines.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source local tooling broadens access to multimodal video processing for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
@@ -32,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:40Z"
 }

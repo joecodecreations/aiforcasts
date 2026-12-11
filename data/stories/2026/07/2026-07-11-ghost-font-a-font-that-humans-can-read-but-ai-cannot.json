@@ -1,13 +1,25 @@
 {
   "id": "s-efe48def85b1",
   "slug": "ghost-font-a-font-that-humans-can-read-but-ai-cannot",
-  "title": "Ghost Font: A font that humans can read but AI cannot",
+  "title": "Ghost Font: a font that humans can read but AI cannot",
   "date": "2026-07-11T09:36:53Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "ghost font",
+    "mixfont"
+  ],
+  "summary": "According to Mixfont, Ghost Font is type designed for people to read while leading AI models cannot. Users enter text, then download and share a video clip that carries the message.",
+  "key_points": [
+    "Mixfont presents Ghost Font as human-readable type that leading AI models cannot parse",
+    "Users type a message and download a shareable video clip of it"
+  ],
+  "why_it_matters": "Offers a practical way to share text that stays clear to people while opaque to AI readers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Gives people a privacy tool against AI reading of shared text",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mixfont.com/ghost-font",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:43Z"
 }

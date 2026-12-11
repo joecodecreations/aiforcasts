@@ -5,11 +5,21 @@
   "date": "2026-07-03T15:03:43Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "jamesob",
+    "local-llm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, jamesob published local-llm, a guide on running SOTA large language models on local machines. The repository gathers what the author knows about operating LLMs without relying on remote APIs.",
+  "key_points": [
+    "jamesob released the local-llm guide on GitHub",
+    "Covers how to run SOTA LLMs on local hardware"
+  ],
+  "why_it_matters": "Local-run guides help developers keep strong models on their own hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open local-LLM guidance expands access beyond cloud providers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/jamesob/local-llm",
@@ -32,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:24Z"
 }

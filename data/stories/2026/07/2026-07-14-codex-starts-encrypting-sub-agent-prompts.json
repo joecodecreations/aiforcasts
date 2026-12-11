@@ -1,15 +1,26 @@
 {
   "id": "s-23f5e51c2e95",
   "slug": "codex-starts-encrypting-sub-agent-prompts",
-  "title": "Codex starts encrypting sub-agent prompts",
+  "title": "Codex begins encrypting sub-agent prompts",
   "date": "2026-07-14T11:21:32Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "codex"
+    "codex",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Codex now encrypts prompts sent to sub-agents, according to a GitHub report. The change is tied to pull request #26210 on encrypting multi-agent v2 message payloads, merged on 2026-06-05 and shipping after version 0.137.0.",
+  "key_points": [
+    "Codex encrypts prompts sent to sub-agents",
+    "Change linked to GitHub pull request #26210",
+    "Merged 2026-06-05 and shipped after version 0.137.0"
+  ],
+  "why_it_matters": "Encrypting multi-agent payloads lowers the chance that sensitive prompt text is exposed.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Encrypting sub-agent prompts strengthens privacy in multi-agent use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/issues/28058",
@@ -32,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:06Z"
 }

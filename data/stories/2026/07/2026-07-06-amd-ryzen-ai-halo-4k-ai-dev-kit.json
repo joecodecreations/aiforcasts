@@ -1,15 +1,26 @@
 {
   "id": "s-a38e24754988",
   "slug": "amd-ryzen-ai-halo-4k-ai-dev-kit",
-  "title": "AMD Ryzen AI Halo – $4k AI Dev Kit",
+  "title": "AMD Ryzen AI Halo $4k AI dev kit",
   "date": "2026-07-06T15:01:18Z",
   "category": "hardware",
   "tags": [
-    "amd"
+    "amd",
+    "ryzen ai halo",
+    "ltt labs"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "LTT Labs published hardware testing and analysis covering the AMD Ryzen AI Halo, an AI developer kit priced at $4,000.",
+  "key_points": [
+    "LTT Labs published hardware coverage of the AMD Ryzen AI Halo",
+    "The AMD Ryzen AI Halo is an AI developer kit priced at $4,000"
+  ],
+  "why_it_matters": "Independent hardware testing helps developers evaluate whether dedicated local AI kits justify their upfront cost.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Dedicated developer hardware and independent testing expand options for running AI workloads locally.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lttlabs.com/articles/2026/07/06/amd-ryzen-ai-halo",
@@ -32,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:38Z"
 }

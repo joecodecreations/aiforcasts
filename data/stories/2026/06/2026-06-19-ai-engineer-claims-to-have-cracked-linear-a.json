@@ -1,13 +1,23 @@
 {
   "id": "s-b2899054e0ae",
   "slug": "ai-engineer-claims-to-have-cracked-linear-a",
-  "title": "AI Engineer Claims to Have Cracked Linear A",
+  "title": "AI engineer claims to have cracked Linear A",
   "date": "2026-06-19T16:04:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "linear a"
+  ],
+  "summary": "An AI engineer claims to have cracked Linear A, according to a post on aiclambake.com. The report centers on the engineer's claim of solving Linear A.",
+  "key_points": [
+    "An AI engineer claims to have solved Linear A, according to aiclambake.com"
+  ],
+  "why_it_matters": "If verified, applying AI to decipher Linear A would demonstrate a notable use of machine learning in historical research.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Using AI to decipher Linear A could advance historical and linguistic research if verified.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aiclambake.com/clamtakes/linear-a/",
@@ -26,6 +36,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:22Z"
 }

@@ -1,0 +1,38 @@
+{
+  "id": "s-a85b1c9053cf",
+  "slug": "compromised-pytorch-nightly-dependency-chain-between-december-25th",
+  "title": "Compromised PyTorch-nightly dependency chain between December 25th – December 30",
+  "date": "2023-01-01T01:34:04Z",
+  "category": "hacking",
+  "tags": [
+    "pytorch"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://pytorch.org/blog/compromised-nightly-dependency/",
+      "title": "Compromised PyTorch-nightly dependency chain between December 25th – December 30",
+      "publisher": "PyTorch",
+      "date": "2023-01-01T01:34:04Z"
+    }
+  ],
+  "image": {
+    "url": "https://pytorch.org/wp-content/uploads/2025/01/pytorch_seo.png",
+    "alt": "Compromised PyTorch-nightly dependency chain between December 25th – December 30",
+    "credit": "PyTorch"
+  },
+  "signals": {
+    "hn_id": "34202662",
+    "hn_points": 327,
+    "hn_comments": 175,
+    "feed_ids": [],
+    "description": "If you installed PyTorch-nightly on Linux via pip between December 25, 2022 and December 30, 2022, please uninstall it and torchtriton immediately, and use the latest nightly binaries (newer than..."
+  },
+  "importance": 43,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:57:50Z"
+}

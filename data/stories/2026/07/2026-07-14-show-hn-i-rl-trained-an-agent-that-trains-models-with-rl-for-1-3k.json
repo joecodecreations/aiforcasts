@@ -1,15 +1,27 @@
 {
   "id": "s-35843c88e632",
   "slug": "show-hn-i-rl-trained-an-agent-that-trains-models-with-rl-for-1-3k",
-  "title": "Show HN: I RL-trained an agent that trains models with RL (for ~$1.3k)",
+  "title": "RL-trained agent that trains models with RL costs about $1.3k",
   "date": "2026-07-14T12:41:25Z",
   "category": "open-source",
   "tags": [
+    "danau5tin",
+    "ai-trains-ai",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named ai-trains-ai shows an agent trained with reinforcement learning that then trains models using RL, at a reported cost of about $1.3k. According to the Show HN post, the work is from Danau5tin and is open for contributions on GitHub.",
+  "key_points": [
+    "Danau5tin released ai-trains-ai on GitHub",
+    "An RL-trained agent trains models with reinforcement learning",
+    "Reported cost for the approach is about $1.3k"
+  ],
+  "why_it_matters": "Cheaper open RL pipelines can help smaller teams automate parts of model training.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open low-cost RL agent training widens access to automated model work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Danau5tin/ai-trains-ai",
@@ -32,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:06Z"
 }

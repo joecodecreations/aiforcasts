@@ -1,16 +1,28 @@
 {
   "id": "s-9460969a98fc",
   "slug": "popping-the-gpu-bubble",
-  "title": "Popping the GPU Bubble",
+  "title": "Moondream Photon hits about 33ms VLM inference on B200",
   "date": "2026-06-30T05:14:35Z",
   "category": "hardware",
   "tags": [
+    "moondream",
+    "photon",
     "nvidia",
-    "blackwell"
+    "b200"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Moondream says its Photon inference engine reaches near-realtime vision-language model inference at about 33ms on NVIDIA B200. The post describes how the engine can raise decode throughput by as much as 35% through changes in how the GPU is driven.",
+  "key_points": [
+    "Photon is Moondream's inference engine for VLMs",
+    "About 33ms latency is reported on NVIDIA B200",
+    "Decode throughput can rise by up to 35%"
+  ],
+  "why_it_matters": "Lower VLM latency on high-end GPUs can make multimodal products feel more responsive.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Faster inference improves practical multimodal performance for builders.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://moondream.ai/blog/popping-the-gpu-bubble",
@@ -33,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:06Z"
 }

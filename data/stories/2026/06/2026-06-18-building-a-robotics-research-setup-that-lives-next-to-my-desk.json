@@ -1,13 +1,25 @@
 {
   "id": "s-7633dbbd888b",
   "slug": "building-a-robotics-research-setup-that-lives-next-to-my-desk",
-  "title": "Building a robotics research setup that lives next to my desk",
+  "title": "Independent researcher builds deskside robotics setup for under €5,000",
   "date": "2026-06-18T14:51:53Z",
   "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "dfdx labs"
+  ],
+  "summary": "An independent robotics research project published by dfdx labs details a complete tabletop manipulation setup built for under €5,000. The deskside system combines an industrial arm, 2 cameras, teleoperation capabilities, and a custom software stack written from scratch.",
+  "key_points": [
+    "The tabletop manipulation setup from dfdx labs costs under €5,000",
+    "Hardware includes an industrial arm, 2 cameras, and teleoperation support",
+    "The project uses a custom software stack built from scratch"
+  ],
+  "why_it_matters": "Affordable tabletop hardware lowers the barrier for independent researchers to experiment with robotic manipulation.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Low-cost robotics setups make hands-on research more accessible to independent builders.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dfdxlabs.com/research/2026/robotics-setup/",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:22Z"
 }

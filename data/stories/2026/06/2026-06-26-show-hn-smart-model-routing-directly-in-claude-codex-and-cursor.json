@@ -1,17 +1,29 @@
 {
   "id": "s-14667f465e75",
   "slug": "show-hn-smart-model-routing-directly-in-claude-codex-and-cursor",
-  "title": "Show HN: Smart model routing directly in Claude, Codex and Cursor",
+  "title": "Weave-os releases open-source model router for Claude, Codex, and Cursor",
   "date": "2026-06-26T16:40:11Z",
   "category": "open-source",
   "tags": [
+    "weave-os",
     "claude",
     "codex",
-    "cursor"
+    "cursor",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source project called weave-os/router on GitHub offers smart model routing for agentic systems working directly with Claude, Codex, and Cursor. According to the GitHub repository, the tool selects a model for each prompt in under 50 milliseconds and can reduce costs by 40% to 70% through an endpoint change.",
+  "key_points": [
+    "The weave-os/router project supports Claude, Codex, and Cursor",
+    "It routes each prompt to a chosen model in under 50 milliseconds",
+    "The tool claims 40% to 70% cost reductions via an endpoint change"
+  ],
+  "why_it_matters": "Fast, drop-in model routing lets developers cut spending on coding agents without rebuilding their existing workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source routing tools lower AI costs and make agentic coding workflows more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/workweave/router",
@@ -34,6 +46,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:40Z"
 }

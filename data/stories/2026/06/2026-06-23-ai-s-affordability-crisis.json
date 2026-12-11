@@ -1,13 +1,22 @@
 {
   "id": "s-213d71eb073e",
   "slug": "ai-s-affordability-crisis",
-  "title": "AI's Affordability Crisis",
+  "title": "AI's affordability crisis",
   "date": "2026-06-23T15:11:17Z",
-  "category": "biology",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on blog.dshr.org examines what the author calls an affordability crisis in AI. The piece revisits an earlier essay, The Back Of The AI Envelope, which argued that AI platforms rely on introductory pricing tactics to attract users.",
+  "key_points": [
+    "The blog.dshr.org post argues AI faces an affordability crisis",
+    "It references an earlier essay comparing AI platform pricing to introductory free-sample tactics"
+  ],
+  "why_it_matters": "Rising costs or unsustainable pricing models could affect how businesses and consumers budget for AI services.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Raises concerns that AI platform pricing may become unaffordable for users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.dshr.org/2026/06/ais-affordability-crisis.html",
@@ -30,6 +39,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:53Z"
 }

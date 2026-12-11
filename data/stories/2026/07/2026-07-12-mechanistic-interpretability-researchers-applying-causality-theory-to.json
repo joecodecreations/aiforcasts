@@ -1,17 +1,22 @@
 {
   "id": "s-1061a57c7386",
   "slug": "mechanistic-interpretability-researchers-applying-causality-theory-to",
-  "title": "Mechanistic interpretability researchers applying causality theory to LLMs",
+  "title": "Interpretability researchers apply causality theory to LLMs",
   "date": "2026-07-12T18:04:41Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "llms"
+  ],
+  "summary": "According to cacm.acm.org, mechanistic interpretability researchers are applying causality theory to large language models.",
+  "key_points": [
+    "Researchers apply causality theory to LLMs",
+    "Coverage appears on cacm.acm.org"
+  ],
+  "why_it_matters": "Causal tools could help auditors explain and check how language models behave.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Causal interpretability research advances alignment understanding",
+    "score": 25,
+    "why": "Causality-based interpretability work advances understanding of model behavior.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:28Z"
 }

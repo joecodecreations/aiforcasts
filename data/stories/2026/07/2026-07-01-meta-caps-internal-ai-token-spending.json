@@ -5,11 +5,23 @@
   "date": "2026-07-01T23:58:48Z",
   "category": "companies",
   "tags": [
-    "meta"
+    "meta",
+    "andrew bosworth",
+    "the information"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta has begun capping employee AI token budgets after internal AI costs for 2026 neared billions of dollars, The Information reports. Coverage of an internal memo says CTO Andrew Bosworth informed staff about the new limits.",
+  "key_points": [
+    "Meta is capping how employees spend AI tokens",
+    "2026 internal AI costs neared billions of dollars",
+    "CTO Andrew Bosworth set out the limits in a memo"
+  ],
+  "why_it_matters": "Staff AI use at Meta is now treated as a large cost that leadership is actively constraining.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Billions in internal AI spend show rising cost strain inside a major lab.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mlq.ai/news/meta-caps-internal-ai-token-spending-after-costs-approach-billions-in-2026/",
@@ -32,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:45Z"
 }

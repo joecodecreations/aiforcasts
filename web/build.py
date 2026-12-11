@@ -473,6 +473,43 @@ def outlook_summary(stories: list[dict], by_cat: dict, topics: dict) -> dict:
     }
 
 
+
+def prediction_signals(p: dict, stories: list[dict]) -> list[dict]:
+    """For each call in a prediction's front matter, what the news on this site shows: matching stories in
+    the last 30 days vs the 30 before, the last 12 months by month, the Bad AI share, and the latest matches."""
+    end = BUILD_TIME
+    months = []
+    y, m = end.year, end.month
+    for _ in range(12):
+        months.append(f"{y:04d}-{m:02d}")
+        y, m = (y - 1, 12) if m == 1 else (y, m - 1)
+    months.reverse()
+    texts = [(s, f" {s['title']} {s['summary_text']} {' '.join(s.get('tags') or [])} ".lower()) for s in stories]
+    out = []
+    for call in p.get("calls") or []:
+        terms = [str(x).lower() for x in call.get("watch") or [] if str(x).strip()]
+        rx = re.compile(r"(?<![a-z0-9])(?:" + "|".join(re.escape(x) for x in terms) + r")(?:s|es|ed|ing)?(?![a-z0-9])") if terms else None
+        cats_watch = set(call.get("cats") or [])
+        hits = [s for s, txt in texts if (rx and rx.search(txt)) or s["category"] in cats_watch]
+        d30 = [s for s in hits if s["dt"] > end - timedelta(days=30)]
+        p30 = [s for s in hits if end - timedelta(days=60) < s["dt"] <= end - timedelta(days=30)]
+        d90 = [s for s in hits if s["dt"] > end - timedelta(days=90)]
+        by_month = defaultdict(int)
+        for s in hits:
+            by_month[s["day"][:7]] += 1
+        series = [by_month.get(mo, 0) for mo in months]
+        peak = max(series) or 1
+        bars = [{"m": mo, "n": n, "h": round(100 * n / peak)} for mo, n in zip(months, series)]
+        bad90 = sum(1 for s in d90 if s["side"] == "bad")
+        latest = sorted(d90 or hits, key=lambda s: (s["side"] == "bad", s["importance"], s["dt"]), reverse=True)[:3]
+        latest.sort(key=lambda s: s["dt"], reverse=True)
+        out.append({**call, "n30": len(d30), "p30": len(p30), "total": len(hits), "bars": bars,
+                    "trend": (len(d30) - len(p30)), "bad_pct90": round(100 * bad90 / len(d90)) if d90 else None,
+                    "n90": len(d90), "latest": latest,
+                    "search": u("/search/") + "?q=" + (terms[0] if terms else "")})
+    return out
+
+
 def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -718,8 +755,11 @@ def main() -> None:
             "publisher": {"@id": f"{SITE_URL}/#org"},
             "image": [abs_url(u(p.get("image") or "/static/img/og-predictions.png"))],
         }
+        calls = prediction_signals(p, stories)
+        areas = list(dict.fromkeys(c.get("area") or "Other" for c in calls))
         render(
-            "prediction.html", p["url"], p=p, others=[x for x in predictions if x["slug"] != p["slug"]][:4],
+            "prediction.html", p["url"], p=p, calls=calls, areas=areas,
+            others=[x for x in predictions if x["slug"] != p["slug"]][:4],
             title=p["title"], description=p["teaser"], og_type="article",
             og_image=abs_url(u(p.get("image") or "/static/img/og-predictions.png")),
             jsonld=ld(org_ld(), posting, breadcrumbs_ld([("Home", "/"), ("Predictions", "/predictions/"), (p["title"], p["url"])])),

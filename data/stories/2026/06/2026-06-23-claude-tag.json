@@ -1,15 +1,25 @@
 {
   "id": "s-38bdcf66481f",
   "slug": "claude-tag",
-  "title": "Claude Tag",
+  "title": "Anthropic introduces Claude Tag for team collaboration",
   "date": "2026-06-23T17:09:18Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude tag"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced Claude Tag on June 23, 2026, describing it as a new feature designed for teams to collaborate while using Claude, according to the company.",
+  "key_points": [
+    "Anthropic released Claude Tag for team collaboration with Claude"
+  ],
+  "why_it_matters": "Teams using Claude gain a dedicated feature for shared workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A routine collaboration feature for teams using Claude.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/introducing-claude-tag",
@@ -32,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:53Z"
 }

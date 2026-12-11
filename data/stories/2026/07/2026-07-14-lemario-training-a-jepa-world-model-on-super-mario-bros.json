@@ -3,11 +3,25 @@
   "slug": "lemario-training-a-jepa-world-model-on-super-mario-bros",
   "title": "LeMario: Training a JEPA World Model on Super Mario Bros",
   "date": "2026-07-14T22:30:47Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "lemario",
+    "jepa",
+    "super mario bros",
+    "ben"
+  ],
+  "summary": "A project published by Ben introduces LeMario, a world model built from the ground up using the JEPA architecture. Trained using Super Mario Bros., the system examines how models predict outcomes based on actions and plan without explicit rewards.",
+  "key_points": [
+    "Ben developed the LeMario system from the ground up using the JEPA architecture",
+    "The project uses Super Mario Bros. to explore planning without rewards and action-based prediction"
+  ],
+  "why_it_matters": "Studying world models on classic games helps researchers test planning and prediction methods without relying on reward signals.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open experimentation with world models supports research into more capable planning and prediction techniques.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.benjamin-bai.com/projects/lemario",
@@ -30,6 +44,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:16Z"
 }

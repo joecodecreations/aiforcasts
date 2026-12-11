@@ -5,14 +5,24 @@
   "date": "2026-07-03T21:16:16Z",
   "category": "security",
   "tags": [
-    "claude-mythos",
-    "claude",
-    "epoch-ai",
-    "anthropic"
+    "anthropic",
+    "claude mythos preview",
+    "project glasswing",
+    "epoch ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Epoch AI, June 2026 saw major organizations report about 1,300 CVEs rated high or critical in severity after Anthropic's Project Glasswing and the release of Claude Mythos Preview. That monthly figure is roughly 3.5 times the previous peak recorded before Mythos.",
+  "key_points": [
+    "In June 2026, major organizations reported roughly 1,300 CVEs of high or critical severity",
+    "Epoch AI says that total is about 3.5 times the highest monthly level seen before Mythos",
+    "The surge occurred around the debut of Claude Mythos Preview and Anthropic's Project Glasswing"
+  ],
+  "why_it_matters": "A sharp rise in severe CVE disclosures suggests AI tools may accelerate vulnerability discovery, increasing the patching workload for security teams.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "A surge in severe vulnerability disclosures raises immediate security risks for organizations managing software defenses.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://epoch.ai/data-insights/cve-severity-spike",
@@ -35,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:51Z"
 }

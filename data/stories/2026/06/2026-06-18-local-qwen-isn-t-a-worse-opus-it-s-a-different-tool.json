@@ -1,15 +1,26 @@
 {
   "id": "s-9db762f334fd",
   "slug": "local-qwen-isn-t-a-worse-opus-it-s-a-different-tool",
-  "title": "Local Qwen isn't a worse Opus, it's a different tool",
+  "title": "Local Qwen is a different tool from Opus, not a worse one",
   "date": "2026-06-18T03:04:20Z",
   "category": "models",
   "tags": [
-    "qwen"
+    "qwen",
+    "opus"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Alex Ellis' Blog argues that local Qwen should not be treated as a lesser stand-in for Opus. The author says people often call Qwen near-Opus level and offers comparisons meant to show the two serve different roles.",
+  "key_points": [
+    "Alex Ellis' Blog compares local Qwen with Opus",
+    "The author treats Qwen as a distinct tool, not a weaker Opus",
+    "Claims of near-Opus Qwen performance are examined with evidence"
+  ],
+  "why_it_matters": "Teams choosing local models need clear comparisons so they pick tools that fit real workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Clearer model comparisons help people pick the right local tool.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.alexellis.io/local-ai-is-not-opus/",
@@ -28,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-ea5379cae11a",
   "slug": "the-100k-whys-of-ai",
-  "title": "The 100k whys of AI",
+  "title": "Substack post examines debate over detecting AI-generated text",
   "date": "2026-06-21T05:45:21Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "substack"
+  ],
+  "summary": "A Substack essay titled The 100k whys of AI addresses ongoing disagreements among technologists over whether people can reliably tell human writing apart from AI-generated text.",
+  "key_points": [
+    "The Substack post focuses on whether human and AI-generated writing can be distinguished",
+    "The author describes the issue as a recurring point of contention among technologists"
+  ],
+  "why_it_matters": "Uncertainty over telling human writing from machine output complicates trust, moderation, and editorial standards across online platforms.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Difficulty distinguishing AI-generated text from human writing complicates authenticity and trust.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lcamtuf.substack.com/p/the-100000-whys-of-ai",
@@ -30,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

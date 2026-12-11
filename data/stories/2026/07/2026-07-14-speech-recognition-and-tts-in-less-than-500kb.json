@@ -1,13 +1,26 @@
 {
   "id": "s-744e46690412",
   "slug": "speech-recognition-and-tts-in-less-than-500kb",
-  "title": "Speech Recognition and TTS in less than 500kb",
+  "title": "Speech recognition and TTS in less than 500kb",
   "date": "2026-07-14T19:25:10Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "moonshine-ai",
+    "moonshine",
+    "github"
+  ],
+  "summary": "A GitHub repository from moonshine-ai offers a compact toolkit called moonshine that stays under 500kb. Designed for voice interfaces and agents, the software handles spoken transcription, voice synthesis, and understanding user intent with minimal delay.",
+  "key_points": [
+    "The moonshine-ai project on GitHub fits voice synthesis and speech recognition into under 500kb",
+    "Developers can use the toolkit to build responsive voice agents that detect user intent"
+  ],
+  "why_it_matters": "Compact, fast voice tools allow developers to run responsive speech interfaces on resource-constrained devices.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lightweight open-source voice tools make fast speech interfaces more accessible to developers and users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/moonshine-ai/moonshine/tree/main/micro",
@@ -30,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:16Z"
 }

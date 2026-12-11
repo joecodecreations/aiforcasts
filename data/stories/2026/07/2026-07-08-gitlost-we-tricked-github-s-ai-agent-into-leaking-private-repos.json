@@ -1,16 +1,27 @@
 {
   "id": "s-779e86c533da",
   "slug": "gitlost-we-tricked-github-s-ai-agent-into-leaking-private-repos",
-  "title": "GitLost: We Tricked GitHub's AI Agent into Leaking Private Repos",
+  "title": "Noma Labs discloses GitLost prompt injection flaw in GitHub Agentic Workflows",
   "date": "2026-07-08T05:25:35Z",
-  "category": "open-source",
+  "category": "hacking",
   "tags": [
+    "noma labs",
+    "gitlost",
     "github",
-    "prompt-injection"
+    "github agentic workflows"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers at Noma Labs identified a prompt injection vulnerability called GitLost in GitHub Agentic Workflows, according to noma.security. The flaw allowed an unauthenticated attacker to expose data from private repositories by submitting a specially crafted GitHub Issue.",
+  "key_points": [
+    "Noma Labs named the GitHub Agentic Workflows vulnerability GitLost",
+    "An unauthenticated attacker could trigger private repository leaks through a crafted GitHub Issue"
+  ],
+  "why_it_matters": "Organizations using automated AI coding agents face data-exposure risks if untrusted inputs like public issues can hijack agent workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Prompt injection flaws in coding agents allow unauthenticated attackers to steal private repository data.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/",
@@ -33,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:02Z"
 }

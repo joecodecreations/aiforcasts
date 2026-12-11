@@ -1,19 +1,29 @@
 {
   "id": "s-731ba307f072",
   "slug": "the-korean-telecom-giant-at-the-center-of-anthropic-s-mythos-controversy",
-  "title": "The Korean telecom giant at the center of Anthropic's Mythos controversy",
+  "title": "White House ordered Anthropic to cut SK Telecom's Claude Mythos access",
   "date": "2026-06-18T12:44:09Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "anthropic",
-    "white-house",
-    "claude-mythos",
-    "claude",
+    "sk telecom",
+    "claude mythos",
+    "white house",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to WIRED, the White House instructed Anthropic to cut off SK Telecom from Claude Mythos because of alleged links to China. The directive arrived shortly before Anthropic pulled its top AI models offline.",
+  "key_points": [
+    "The White House directed Anthropic to end SK Telecom's use of Claude Mythos, WIRED reports",
+    "The order cited allegations that the Korean telecom company has ties to China",
+    "Anthropic took its most advanced AI models offline days after the directive"
+  ],
+  "why_it_matters": "Government security directives can abruptly sever international corporate access to frontier AI models, complicating partnerships for both AI labs and foreign enterprise customers.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Geopolitical restrictions and abrupt model shutdowns increase friction and uncertainty around global access to advanced AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/sk-telecom-anthropic-mythos-export-controls/",
@@ -36,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:22Z"
 }

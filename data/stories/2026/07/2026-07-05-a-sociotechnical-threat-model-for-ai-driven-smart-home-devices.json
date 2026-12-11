@@ -1,13 +1,25 @@
 {
   "id": "s-c39b7836f50e",
   "slug": "a-sociotechnical-threat-model-for-ai-driven-smart-home-devices",
-  "title": "A sociotechnical threat model for AI-driven smart home devices",
+  "title": "Sociotechnical threat model for AI-driven smart home devices",
   "date": "2026-07-05T17:05:57Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "uk"
+  ],
+  "summary": "An arXiv study interviewed 18 UK-based domestic workers and built a human-centered threat model of AI-powered smart home devices. It examines privacy risks when workers are monitored in employers' homes and when they use similar devices in their own households, using a Communication Privacy lens.",
+  "key_points": [
+    "Eighteen UK domestic workers described smart home AI privacy risks",
+    "Threat modeling covers employers' homes and workers' own households",
+    "Analysis applies a Communication Privacy framing"
+  ],
+  "why_it_matters": "Domestic workers face rising monitoring as AI home devices spread.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Smart home AI expands surveillance risks for domestic workers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2602.09239",
@@ -26,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:36Z"
 }

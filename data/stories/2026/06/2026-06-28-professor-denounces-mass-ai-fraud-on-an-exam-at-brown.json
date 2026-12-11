@@ -3,11 +3,24 @@
   "slug": "professor-denounces-mass-ai-fraud-on-an-exam-at-brown",
   "title": "Professor denounces mass AI fraud on an exam at Brown",
   "date": "2026-06-28T16:41:12Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "brown",
+    "roberto serrano"
+  ],
+  "summary": "Economist Roberto Serrano reported finding strong evidence of widespread AI cheating on an exam at Brown, according to EL PAÍS English. Serrano called for a serious discussion on the issue to stop the technology from threatening higher education.",
+  "key_points": [
+    "Roberto Serrano says he has strong evidence that students cheated using AI on an exam at Brown",
+    "Serrano called for a serious discussion so AI does not bring an end to higher education",
+    "The case was reported by EL PAÍS English"
+  ],
+  "why_it_matters": "Widespread AI cheating on university exams pressures schools to rethink how they test students and maintain academic integrity.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Widespread AI cheating on university exams threatens academic integrity and the credibility of higher education.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://english.elpais.com/education/2026-06-28/ai-fraud-at-brown-university-academic-integrity-is-at-risk.html",
@@ -30,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

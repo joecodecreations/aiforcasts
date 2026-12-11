@@ -1,0 +1,32 @@
+{
+  "id": "s-4b87487be76e",
+  "slug": "discovering-latent-knowledge-in-language-models-without-supervision",
+  "title": "Discovering latent knowledge in language models without supervision",
+  "date": "2022-12-12T03:30:51Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2212.03827",
+      "title": "Discovering latent knowledge in language models without supervision",
+      "publisher": "arXiv",
+      "date": "2022-12-12T03:30:51Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "33950542",
+    "hn_points": 149,
+    "hn_comments": 85,
+    "feed_ids": [],
+    "description": "Existing techniques for training language models can be misaligned with the truth: if we train models with imitation learning, they may reproduce errors that humans make; if we train them to generate text that humans rate highly, they may output errors that human evaluators can't detect. We propose circumventing this issue by directly finding latent knowledge inside the internal activations of a…"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:56:09Z"
+}

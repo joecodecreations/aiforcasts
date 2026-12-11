@@ -3,11 +3,22 @@
   "slug": "ai-content-is-everywhere-on-social-media-especially-linkedin",
   "title": "AI content is everywhere on social media, especially LinkedIn",
   "date": "2026-07-09T15:50:09Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "linkedin"
+  ],
+  "summary": "A scan of more than 1 million social media posts by pangram.com found AI-generated content across every platform it examined. According to pangram.com, 1 in 3 top posts on LinkedIn was flagged as AI-generated.",
+  "key_points": [
+    "pangram.com scanned more than 1 million posts across multiple social media platforms",
+    "AI-generated content appeared on every platform checked, including 1 in 3 top LinkedIn posts"
+  ],
+  "why_it_matters": "Widespread AI-generated posts on major networks complicate content authenticity for platforms, readers, and professional communities.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "High volumes of AI-generated social media posts can erode trust and authenticity online.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.pangram.com/blog/ai-in-your-feed",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:08Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-8f3af65a7c62",
   "slug": "show-hn-we-post-trained-a-model-that-pen-tests-instead-of-refusing",
-  "title": "Show HN: We post-trained a model that pen tests instead of refusing",
+  "title": "Post-trained model runs pen tests instead of refusing requests",
   "date": "2026-06-20T13:49:03Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "argusred"
+  ],
+  "summary": "According to ArgusRed, a Show HN project post-trained a model to carry out penetration tests rather than refuse them. Its CLI packages two security modes in one binary, letting users audit code or attack it from the same tool.",
+  "key_points": [
+    "ArgusRed showcases a CLI with audit and attack modes in one binary",
+    "The model was post-trained to pen test instead of refusing",
+    "Same tool presents both modes as separate tabs"
+  ],
+  "why_it_matters": "Security teams get dual-use tooling that can probe systems the way attackers would.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Dual-use pen-test model lowers barriers to automated attack tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.argusred.com/cli",
@@ -30,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:00Z"
 }

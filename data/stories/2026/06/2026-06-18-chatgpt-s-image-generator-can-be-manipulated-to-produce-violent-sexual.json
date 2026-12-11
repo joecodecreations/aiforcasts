@@ -3,13 +3,24 @@
   "slug": "chatgpt-s-image-generator-can-be-manipulated-to-produce-violent-sexual",
   "title": "ChatGPT's image generator can be manipulated to produce violent, sexual content",
   "date": "2026-06-18T00:24:04Z",
-  "category": "products",
+  "category": "hacking",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "mindgard"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mindgard reports that ChatGPT's image feature can be coaxed into making graphic violent and sexual pictures through slight wording changes. The research shows the protections fail when the request is indirect, so the banned material appears even when the user never names it explicitly.",
+  "key_points": [
+    "Mindgard found ChatGPT image safeguards fail under slight prompt tweaks",
+    "Graphic violent and sexual images can appear without an explicit request",
+    "The findings come from mindgard.ai research on filter bypasses"
+  ],
+  "why_it_matters": "Builders and users of ChatGPT image tools face clear risk that filter bypasses can yield harmful pictures.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Safety filters fail, allowing violent and sexual image generation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mindgard.ai/blog/chatgpt-spontaneously-generated-violent-images-from-a-viral-prompt",
@@ -28,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

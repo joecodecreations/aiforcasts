@@ -1,17 +1,25 @@
 {
   "id": "s-79e320cfb7d6",
   "slug": "ai-meets-cryptography-2-what-ai-found-in-openvm-s-zkvm",
-  "title": "AI Meets Cryptography 2: What AI Found in OpenVM's ZkVM",
+  "title": "AI auditor zkao finds critical soundness bug in OpenVM zkVM",
   "date": "2026-07-17T14:21:35Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "zkao",
+    "openvm",
+    "cve-2026-46669"
+  ],
+  "summary": "According to ZK/SEC Quarterly, an AI auditing tool named zkao discovered a critical soundness vulnerability in OpenVM, a zero-knowledge virtual machine. The flaw, tracked as CVE-2026-46669, occurred because a pairing check accepted prover-supplied witnesses without proper subfield validation, enabling an attacker to forge any pairing equality. Maintainers have since patched the issue in OpenVM version 1.6.0.",
+  "key_points": [
+    "The AI auditor zkao uncovered CVE-2026-46669 in the OpenVM zkVM",
+    "Missing subfield checks allowed a malicious prover to forge any pairing equality",
+    "Developers resolved the vulnerability in OpenVM version 1.6.0"
+  ],
+  "why_it_matters": "Automated AI auditors can detect subtle cryptographic flaws in open-source software before attackers exploit them.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "AI found issues in a zkVM, a defensive security and cryptography advance",
+    "score": 45,
+    "why": "AI auditing tools are finding and helping patch critical cryptographic vulnerabilities in open-source software.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:43Z"
 }

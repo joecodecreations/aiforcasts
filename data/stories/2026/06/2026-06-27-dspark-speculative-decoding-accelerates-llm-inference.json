@@ -4,10 +4,22 @@
   "title": "DSpark: Speculative decoding accelerates LLM inference",
   "date": "2026-06-27T09:18:52Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "dspark",
+    "github"
+  ],
+  "summary": "A project named DSpark on GitHub uses speculative decoding to make large language model inference faster, according to its GitHub page.",
+  "key_points": [
+    "DSpark is hosted on GitHub",
+    "The project applies speculative decoding to accelerate LLM inference"
+  ],
+  "why_it_matters": "Faster inference methods can lower latency and compute costs for developers running large language models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source inference speedups can make AI models faster and cheaper to run.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf",
@@ -26,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:40Z"
 }

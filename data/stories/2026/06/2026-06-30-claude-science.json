@@ -5,11 +5,22 @@
   "date": "2026-06-30T17:07:41Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude science"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced Claude Science, an AI workbench built for scientific research. According to the company, the tool conducts analyses, tracks each step of the workflow like an experienced researcher, and reduces the manual effort needed to connect data pipelines.",
+  "key_points": [
+    "Anthropic launched Claude Science as a dedicated workbench for scientific research",
+    "The tool runs analyses and traces every step of the research process",
+    "It is designed to cut time spent assembling pipelines"
+  ],
+  "why_it_matters": "Automating analysis and pipeline tracking lets scientists focus more effort on core research.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Tools that streamline scientific analysis can help researchers work faster and more transparently.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/product/claude-science",
@@ -32,6 +43,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:09Z"
 }

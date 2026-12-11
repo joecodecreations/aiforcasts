@@ -3,11 +3,23 @@
   "slug": "godot-will-no-longer-accept-ai-authored-code-contributions",
   "title": "Godot will no longer accept AI-authored code contributions",
   "date": "2026-07-01T07:43:22Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "godot",
+    "pc gamer"
+  ],
+  "summary": "Godot will stop accepting code contributions written by AI, according to PC Gamer. The project is tightening contribution rules amid concern that AI-generated submissions could overwhelm maintainers.",
+  "key_points": [
+    "Godot is barring AI-written code from contributions",
+    "PC Gamer reports the project is tightening contribution rules"
+  ],
+  "why_it_matters": "Open-source maintainers may set stricter rules on AI-generated patches to protect review quality.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Stricter rules aim to limit low-quality AI-generated code in a major open project.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.pcgamer.com/gaming-industry/open-source-game-engine-godot-will-no-longer-accept-ai-authored-code-contributions-we-cant-trust-heavy-users-of-ai-to-understand-their-code-enough-to-fix-it/",
@@ -30,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:45Z"
 }

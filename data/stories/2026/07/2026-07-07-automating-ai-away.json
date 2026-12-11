@@ -1,17 +1,30 @@
 {
   "id": "s-4b27787c28c1",
   "slug": "automating-ai-away",
-  "title": "Automating AI Away",
+  "title": "Coding with Anthropic's Fable shows power and clumsy mistakes",
   "date": "2026-07-07T15:11:08Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "andrej-karpathy",
+    "anthropic",
+    "fable",
     "openai",
-    "anthropic"
+    "beagle scm",
+    "a. karpathy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A replicated.live post recalls A. Karpathy's remark that OpenAI researchers are automating their own work by improving AI. The author builds Beagle SCM with Anthropic's Fable, which catches code nits, opens tickets, and applies fixes, yet twice committed the build/ directory. The model is described as strong but still error-prone.",
+  "key_points": [
+    "A. Karpathy said OpenAI researchers are automating themselves away",
+    "Beagle SCM is developed with Anthropic's Fable coding model",
+    "Fable can spot nits, file tickets, and apply fixes",
+    "It twice committed the build/ directory into a project"
+  ],
+  "why_it_matters": "Teams adopting coding agents still need review so strong models do not ship careless mistakes.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Agent coding boosts productivity but still makes clumsy repository mistakes",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://replicated.live/blog/away",
@@ -34,6 +47,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:01Z"
 }

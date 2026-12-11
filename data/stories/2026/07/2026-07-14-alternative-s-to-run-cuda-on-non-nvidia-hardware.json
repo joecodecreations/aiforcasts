@@ -1,19 +1,24 @@
 {
   "id": "s-d1b63edd5ba5",
   "slug": "alternative-s-to-run-cuda-on-non-nvidia-hardware",
-  "title": "Alternative(s) to run CUDA on non-Nvidia hardware",
+  "title": "Alternatives for running CUDA on non-Nvidia hardware",
   "date": "2026-07-14T08:24:49Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "cuda",
+    "nvidia",
+    "hpcwire"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from hpcwire.com discusses alternative ways to run CUDA on hardware that is not from Nvidia.",
+  "key_points": [
+    "hpcwire.com covers CUDA options beyond Nvidia hardware",
+    "Focus is running CUDA on non-Nvidia machines"
+  ],
+  "why_it_matters": "More CUDA portability would let teams run GPU workloads without one-vendor lock-in.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "CUDA alternatives widen compute access beyond Nvidia lock-in",
+    "score": 15,
+    "why": "CUDA on non-Nvidia hardware eases compute vendor lock-in",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:06Z"
 }

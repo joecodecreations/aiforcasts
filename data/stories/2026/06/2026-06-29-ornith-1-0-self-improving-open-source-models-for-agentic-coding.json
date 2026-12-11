@@ -1,13 +1,25 @@
 {
   "id": "s-54f2380bc124",
   "slug": "ornith-1-0-self-improving-open-source-models-for-agentic-coding",
-  "title": "Ornith-1.0: self-improving open-source models for agentic coding",
+  "title": "Ornith-1.0 brings self-improving open models for agent coding",
   "date": "2026-06-29T17:16:17Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ornith-1.0",
+    "github"
+  ],
+  "summary": "According to GitHub, Ornith-1.0 is an open-source release of models that improve themselves for agentic coding.",
+  "key_points": [
+    "Ornith-1.0 appears on GitHub as an open-source project",
+    "Focus is self-improving models for agentic coding"
+  ],
+  "why_it_matters": "Open agentic coding models give developers alternatives to closed coding assistants.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source agent coding models expand access beyond closed tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/deepreinforce-ai/Ornith-1",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:06Z"
 }

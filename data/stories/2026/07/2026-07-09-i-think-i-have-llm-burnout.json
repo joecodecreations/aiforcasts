@@ -1,13 +1,24 @@
 {
   "id": "s-6a084270c39c",
   "slug": "i-think-i-have-llm-burnout",
-  "title": "I think I have LLM burnout",
+  "title": "Alec Scollon describes burnout from reading LLM output",
   "date": "2026-07-09T01:56:28Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "alec scollon"
+  ],
+  "summary": "According to Alec Scollon, reading large volumes of LLM-generated text has become unexpectedly draining. The writer frames that fatigue as LLM burnout.",
+  "key_points": [
+    "Alec Scollon reports unexpected tiredness from reading LLM output",
+    "The piece labels the experience as LLM burnout"
+  ],
+  "why_it_matters": "Heavy LLM text use is leaving some readers drained, which may change how people consume AI writing.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Reader fatigue with LLM text points to weaker trust in AI writing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.alecscollon.com/blog/llm-burnout/",
@@ -26,6 +37,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:04Z"
 }

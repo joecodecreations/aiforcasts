@@ -1,13 +1,24 @@
 {
   "id": "s-7669484c209f",
   "slug": "the-three-second-theft-why-ai-voice-fraud-outruns-every-defence",
-  "title": "The Three-Second Theft: Why AI Voice Fraud Outruns Every Defence",
+  "title": "AI voice fraud can overwhelm defenses in three seconds",
   "date": "2026-07-15T13:18:15Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sharon brightwell"
+  ],
+  "summary": "SmarterArticles recounts how Sharon Brightwell answered a call that sounded like her daughter crying and lost any chance to resist. The piece says AI voice fraud can overtake defenses in about three seconds.",
+  "key_points": [
+    "Sharon Brightwell got a call mimicking her daughter in distress",
+    "SmarterArticles says AI voice fraud can beat defenses in about three seconds"
+  ],
+  "why_it_matters": "Voice cloning scams can bypass family verification before people can react.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "AI voice cloning enables fast family-impersonation fraud",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://smarterarticles.co.uk/the-three-second-theft-why-ai-voice-fraud-outruns-every-defence",
@@ -30,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:26Z"
 }

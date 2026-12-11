@@ -3,13 +3,25 @@
   "slug": "leaked-openai-financials-show-38-5b-loss-and-compute-burn",
   "title": "Leaked OpenAI financials show $38.5B loss and compute burn",
   "date": "2026-06-17T02:47:29Z",
-  "category": "security",
+  "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "ed zitron",
+    "financial times"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ed Zitron reviewed audited OpenAI figures that the Financial Times also verified. They show $13.07 billion in 2025 revenue, $34 billion in costs, and a $38.5 billion loss attributable to OpenAI, tied to heavy compute spending.",
+  "key_points": [
+    "2025 revenue reached $13.07 billion against $34 billion in costs",
+    "The attributable loss totaled $38.5 billion",
+    "Ed Zitron and the Financial Times checked the audited books"
+  ],
+  "why_it_matters": "Investors and rivals can see how costly frontier compute remains for OpenAI-scale training and serving.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Large losses and compute burn show strain from scaling frontier AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://runtimewire.com/article/openai-leaked-financials-altman-compute-burn",
@@ -32,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:32Z"
 }

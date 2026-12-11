@@ -1,15 +1,26 @@
 {
   "id": "s-a293cb3a14b0",
   "slug": "when-ai-costs-more-than-the-engineer",
-  "title": "When AI Costs More Than the Engineer",
+  "title": "When AI costs more than the engineer",
   "date": "2026-07-06T07:05:25Z",
   "category": "hardware",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "tomasz tunguz"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Tomasz Tunguz examines the growing share of corporate budgets devoted to AI compute relative to engineering salaries. According to his analysis, Anthropic spends 2.3 times its payroll on compute, compared with 0.4 times at top software firms, and he outlines 3 scenarios for where the broader market could land by 2029.",
+  "key_points": [
+    "Anthropic spends 2.3 times its payroll on compute, according to Tomasz Tunguz",
+    "Top software firms spend 0.4 times payroll on compute",
+    "The analysis outlines 3 scenarios for broader market compute spending by 2029"
+  ],
+  "why_it_matters": "Rising compute-to-payroll ratios suggest that infrastructure spending could become a larger budget item than engineering headcount for software companies.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Compute costs exceeding engineering payroll could concentrate power among well-funded firms and strain software budgets.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tomtunguz.com/ai-spend-breakeven-2029/",
@@ -32,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:38Z"
 }

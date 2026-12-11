@@ -4,10 +4,26 @@
   "title": "Wolfram Language and Mathematica version 15",
   "date": "2026-06-16T23:15:44Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wolfram language",
+    "mathematica",
+    "wolfram",
+    "modelfit"
+  ],
+  "summary": "Wolfram Language and Mathematica version 15 is out, with AI features that include an onboard AI Assistant plus expanded tools for agents and computation-backed generation. The update also improves TimeSeries and Tabular analysis, adds categorical data support, ModelFit automated model selection, and symbolic music. Notebooks can handle gigabyte-scale files more efficiently, visualization is stronger, and algebra, matrices, and PDE modeling gain new functions.",
+  "key_points": [
+    "Version 15 of Wolfram Language and Mathematica ships with a built-in AI Assistant",
+    "Release expands agent tooling and computation-backed generation capabilities",
+    "Update adds ModelFit automated selection, symbolic music, and gigabyte notebook support",
+    "Algebra, matrix, PDE, TimeSeries, Tabular, and visualization tools all advance"
+  ],
+  "why_it_matters": "Builders who rely on Mathematica gain tighter AI assistance and richer data, math, and notebook workflows in one release.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New AI assistant and agent tools expand useful computation workflows for users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://writings.stephenwolfram.com/2026/06/launching-version-15-of-wolfram-language-mathematica-built-in-useful-ai-lots-of-new-core-functionality/",
@@ -30,6 +46,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:32Z"
 }

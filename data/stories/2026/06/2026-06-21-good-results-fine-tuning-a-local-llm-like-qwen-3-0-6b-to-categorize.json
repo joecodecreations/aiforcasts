@@ -1,16 +1,25 @@
 {
   "id": "s-6906ad59614b",
   "slug": "good-results-fine-tuning-a-local-llm-like-qwen-3-0-6b-to-categorize",
-  "title": "Good results fine tuning a local LLM like Qwen 3:0.6B to categorize questions",
+  "title": "Fine-tuning local Qwen 3:0.6B to categorize household chatbot questions",
   "date": "2026-06-21T22:55:23Z",
   "category": "models",
   "tags": [
-    "qwen3",
     "qwen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project on teachmecoolstuff.com builds a household chatbot that answers maintenance and appointment questions using RAG over a vector database. To improve retrieval, a local Qwen 3:0.6B model was fine-tuned to categorize questions so vector searches become metadata-aware.",
+  "key_points": [
+    "Local Qwen 3:0.6B was fine-tuned to categorize user questions",
+    "Household chatbot pairs RAG with metadata-aware vector search",
+    "Topics range from home maintenance to doctor appointments"
+  ],
+  "why_it_matters": "Small local models can steer RAG retrieval for personal assistants without a large hosted model.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Local fine-tuning improves practical household chatbot retrieval",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.teachmecoolstuff.com/viewarticle/fine-tuning-a-local-llm-to-categorize-questions",
@@ -33,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:04Z"
 }

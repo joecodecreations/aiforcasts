@@ -1,18 +1,28 @@
 {
   "id": "s-279d788d0c63",
   "slug": "qwen-3-6-27b-is-the-sweet-spot-for-local-development",
-  "title": "Qwen 3.6 27B is the sweet spot for local development",
+  "title": "Qwen 3.6 27B fits local coding on MacBook and RTX",
   "date": "2026-06-29T17:05:16Z",
   "category": "models",
   "tags": [
     "qwen3.6",
-    "qwen",
+    "llama.cpp",
+    "opencode",
     "nvidia",
-    "llama-cpp"
+    "macbook"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Quesma reports that Qwen3.6 27B is usable as a coding model on MacBook or NVIDIA RTX machines. The piece covers running it locally with llama.cpp and OpenCode.",
+  "key_points": [
+    "Qwen3.6 27B can run on MacBook or NVIDIA RTX",
+    "Local use is shown with llama.cpp and OpenCode"
+  ],
+  "why_it_matters": "A strong local coding model lets developers work offline on consumer hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Capable local models cut cloud dependence for everyday coding.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://quesma.com/blog/qwen-36-is-awesome/",
@@ -35,6 +45,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:06Z"
 }

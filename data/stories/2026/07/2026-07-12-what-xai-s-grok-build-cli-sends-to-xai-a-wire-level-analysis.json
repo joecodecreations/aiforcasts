@@ -1,20 +1,24 @@
 {
   "id": "s-b21c70de14cb",
   "slug": "what-xai-s-grok-build-cli-sends-to-xai-a-wire-level-analysis",
-  "title": "What xAI's Grok build CLI sends to xAI: A wire-level analysis",
+  "title": "Wire-level analysis examines data xAI's Grok build CLI sends to xAI",
   "date": "2026-07-12T01:09:50Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
     "xai",
-    "grok"
+    "grok",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A repository published on GitHub presents a wire-level analysis of the data that xAI's Grok build CLI transmits back to xAI.",
+  "key_points": [
+    "A GitHub post documents a wire-level inspection of xAI's Grok build CLI",
+    "The analysis focuses on what network traffic the tool sends to xAI"
+  ],
+  "why_it_matters": "Developers using command-line AI tools rely on network inspections to understand what data leaves their machines.",
   "outlook": {
-    "side": "bad",
-    "score": -45,
-    "why": "Wire analysis of CLI data sent to vendor highlights privacy risk",
+    "side": "good",
+    "score": 5,
+    "why": "Independent network inspection improves transparency around what data developer tools transmit.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:40Z"
 }

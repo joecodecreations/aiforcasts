@@ -1,17 +1,28 @@
 {
   "id": "s-65dcc592608f",
   "slug": "geosql-a-claude-codex-skill-for-geospatial-data",
-  "title": "Geosql: A Claude/Codex skill for geospatial data",
+  "title": "Geosql released as a Claude and Codex skill for geospatial data",
   "date": "2026-07-08T08:37:26Z",
   "category": "open-source",
   "tags": [
+    "geosql",
+    "dekart-xyz",
     "claude",
     "codex",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source repository called Geosql has been published on GitHub under dekart-xyz/geosql, according to GitHub. The project provides a skill designed for Claude and Codex to work with geospatial data.",
+  "key_points": [
+    "Geosql is hosted on GitHub under the dekart-xyz/geosql repository",
+    "The tool adds a geospatial data skill for Claude and Codex"
+  ],
+  "why_it_matters": "Developers using Claude or Codex gain an open-source skill for handling geospatial data tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source skills extend AI coding assistants to specialized data domains like geospatial analysis.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/dekart-xyz/geosql",
@@ -34,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:02Z"
 }

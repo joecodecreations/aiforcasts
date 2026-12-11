@@ -3,11 +3,23 @@
   "slug": "rubyllm-a-ruby-framework-for-all-major-ai-providers",
   "title": "RubyLLM: A Ruby framework for all major AI providers",
   "date": "2026-06-24T14:41:41Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "rubyllm",
+    "ruby"
+  ],
+  "summary": "RubyLLM offers a Ruby framework that connects to major AI providers, according to the project. It is aimed at developers who want to build with AI in Ruby rather than Python or JavaScript.",
+  "key_points": [
+    "RubyLLM is a Ruby framework for major AI providers",
+    "It targets developers who prefer Ruby over Python or JavaScript"
+  ],
+  "why_it_matters": "Ruby developers gain a native path to call major AI providers without switching languages.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Wider language support lowers barriers for developers building with AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rubyllm.com/",
@@ -30,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:46Z"
 }

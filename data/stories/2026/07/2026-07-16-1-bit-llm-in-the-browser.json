@@ -1,17 +1,24 @@
 {
   "id": "s-5660439cb621",
   "slug": "1-bit-llm-in-the-browser",
-  "title": "1-Bit LLM in the Browser",
+  "title": "1-bit Bonsai LLMs can run locally in the browser on WebGPU",
   "date": "2026-07-16T16:50:32Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "bonsai",
+    "webgpu",
+    "hugging face"
+  ],
+  "summary": "According to Hugging Face, 1-bit Bonsai language models can run on-device inside a browser using WebGPU. The post points to local inference without a remote server.",
+  "key_points": [
+    "1-bit Bonsai LLMs run locally in the browser",
+    "Inference uses WebGPU for on-device execution"
+  ],
+  "why_it_matters": "Browser-side 1-bit models let people try small LLMs without shipping data to a cloud host.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "1-bit LLM in-browser enables cheap local inference and wider access",
+    "score": 25,
+    "why": "Local browser inference widens cheap, private access to small models.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:47Z"
 }

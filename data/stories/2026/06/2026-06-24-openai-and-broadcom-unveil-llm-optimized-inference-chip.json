@@ -8,9 +8,19 @@
     "openai",
     "broadcom"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI and Broadcom have revealed Jalapeño, silicon tailored to run large language model inference. The partners say the design aims at better throughput, power use, and growth across AI deployments, according to OpenAI.",
+  "key_points": [
+    "OpenAI and Broadcom jointly launched the Jalapeño chip",
+    "The part targets inference workloads for large language models",
+    "Goals include higher performance, efficiency, and system scale"
+  ],
+  "why_it_matters": "Custom inference silicon could cut costs and latency for organizations serving large language models at scale.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Dedicated inference silicon may raise efficiency and scale for LLM serving",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
@@ -33,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:46Z"
 }

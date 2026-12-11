@@ -3,11 +3,22 @@
   "slug": "ai-boom-risks-global-financial-crash-warn-central-bankers",
   "title": "AI boom risks global financial crash, warn central bankers",
   "date": "2026-06-29T01:25:04Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "central bankers"
+  ],
+  "summary": "Central bankers have warned that the rapid growth in artificial intelligence investment could trigger a worldwide financial crash, according to telegraph.co.uk. The warning highlights concerns among monetary authorities about systemic economic risks tied to the current expansion of the AI sector.",
+  "key_points": [
+    "Central bankers warned that the AI boom could lead to a global financial crash",
+    "The warning was reported by telegraph.co.uk"
+  ],
+  "why_it_matters": "Warnings from central bankers signal that rapid AI spending may pose broader stability risks to global financial markets and investors.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Central bankers warn that rapid AI expansion could destabilize global financial markets and cause a crash.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.telegraph.co.uk/business/2026/06/28/ai-boom-risks-global-financial-crash-central-bankers-warn/",
@@ -26,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

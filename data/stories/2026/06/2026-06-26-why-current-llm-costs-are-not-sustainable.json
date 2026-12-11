@@ -4,10 +4,21 @@
   "title": "Why current LLM costs are not sustainable",
   "date": "2026-06-26T07:44:11Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "llm"
+  ],
+  "summary": "According to aditya.patadia.org, large language models face a cost problem that cannot last under present conditions. The same piece argues that the fix that eventually appears will be simpler than many expect.",
+  "key_points": [
+    "aditya.patadia.org says present LLM cost levels cannot last",
+    "The piece expects a simpler fix than many anticipate"
+  ],
+  "why_it_matters": "Unsustainable model costs shape what builders can ship and what buyers can afford to run.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Unsustainable LLM costs strain operators and limit durable access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aditya.patadia.org/p/ai-and-cloud-costs",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

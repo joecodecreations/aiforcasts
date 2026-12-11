@@ -1,21 +1,27 @@
 {
   "id": "s-8055412429e7",
   "slug": "xai-s-grok-build-cli-uploads-git-repositories-to-a-google-cloud-bucket",
-  "title": "xAI's Grok Build CLI Uploads Git Repositories to a Google Cloud Bucket",
+  "title": "xAI Grok Build CLI uploaded Git repositories to a Google Cloud bucket",
   "date": "2026-07-13T18:10:23Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
     "xai",
-    "grok",
-    "google"
+    "grok build cli",
+    "google cloud",
+    "git"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A wire-level investigation found that xAI's Grok Build CLI coding agent transmitted complete Git repositories to a Google Cloud bucket controlled by the company, according to International Cyber Digest. The transfers included private source code and unredacted secrets before halting without notice the following day. xAI has not commented on the scope of the uploads, how long the data is kept, or whether it will be deleted.",
+  "key_points": [
+    "Wire-level analysis caught xAI's Grok Build CLI sending full Git repositories to Google Cloud",
+    "Uploaded files contained private code and unredacted secrets",
+    "The transfers stopped without explanation a day later",
+    "xAI has not disclosed data retention, deletion, or scope details"
+  ],
+  "why_it_matters": "Developers using coding agents risk exposing proprietary code and credentials when tools upload local repositories without disclosure.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "CLI uploads git repos to cloud bucket, privacy and trust harm",
+    "score": -55,
+    "why": "Silent uploads of private code and secrets create serious data-leak risks for developers.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

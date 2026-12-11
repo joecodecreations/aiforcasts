@@ -3,11 +3,23 @@
   "slug": "reflections-on-software-engineering-in-the-age-of-ai",
   "title": "Reflections on software engineering in the age of AI",
   "date": "2026-06-28T16:17:38Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "andrew diamond"
+  ],
+  "summary": "Software engineer and novelist Andrew Diamond wrote about how heavily the software industry now depends on artificial intelligence. Diamond noted that AI systems have been trained on trillions of lines of public code. He also pointed out that programming is well suited to AI because code has clear, verifiable right and wrong outcomes and follows a deliberate structure.",
+  "key_points": [
+    "Andrew Diamond, a novelist and software engineer, examined how the software industry relies on AI",
+    "AI systems have learned from trillions of lines of public code",
+    "Programming fits AI well because code produces verifiable right and wrong answers"
+  ],
+  "why_it_matters": "Software teams and developers face ongoing shifts in how code is written as AI tools handle structured, testable programming tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "AI tools are well suited to structured, testable coding tasks and are widely used across software engineering.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://adiamond.me/2026/06/software-engineering-in-the-age-of-ai/",
@@ -26,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

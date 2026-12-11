@@ -1,15 +1,27 @@
 {
   "id": "s-f26aefe7e833",
   "slug": "inkling-our-open-weights-model",
-  "title": "Inkling: Our Open-Weights Model",
+  "title": "Thinking Machines Lab releases Inkling, its first open-weights model",
   "date": "2026-07-15T18:12:45Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "thinking machines lab",
+    "inkling",
+    "tinker"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Thinking Machines Lab has introduced Inkling, its first open-weights AI model, according to the company. Inkling uses a multimodal Mixture-of-Experts architecture with controllable reasoning effort and can be fine-tuned on Tinker.",
+  "key_points": [
+    "Inkling is the first open-weights model from Thinking Machines Lab",
+    "The model is multimodal and uses a Mixture-of-Experts architecture",
+    "Inkling supports controllable reasoning effort and fine-tuning on Tinker"
+  ],
+  "why_it_matters": "An open-weights multimodal model with adjustable reasoning gives developers more flexibility to customize performance and compute costs.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Expands open-weights access to multimodal models with controllable reasoning.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thinkingmachines.ai/news/introducing-inkling/",
@@ -32,6 +44,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:10Z"
 }

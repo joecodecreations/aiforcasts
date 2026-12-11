@@ -1,19 +1,23 @@
 {
   "id": "s-bd87c1bd9f8f",
   "slug": "zig-creator-calls-spade-a-spade-anthropic-blows-smoke",
-  "title": "Zig Creator Calls Spade a Spade, Anthropic Blows Smoke",
+  "title": "Zig creator criticizes Anthropic, raymyers.org says",
   "date": "2026-07-13T08:39:39Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "zig"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to raymyers.org, the creator of Zig has publicly criticized Anthropic. The post casts the company's messaging as empty spin.",
+  "key_points": [
+    "Zig's creator criticized Anthropic, per raymyers.org",
+    "The post frames Anthropic's messaging as empty spin"
+  ],
+  "why_it_matters": "Sharp public criticism from a language creator can sway how developers trust Anthropic.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Critique of corporate spin and concentration of narrative power",
+    "score": -15,
+    "why": "Story frames a major AI lab as offering empty, deceptive messaging.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:28Z"
 }

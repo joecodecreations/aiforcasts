@@ -1,15 +1,27 @@
 {
   "id": "s-9c5372d46845",
   "slug": "hey-nico-you-didn-t-vibe-code-your-data-room-but-stole-it-from-papermark",
-  "title": "Hey Nico, you didn't vibe code your data room but stole it from Papermark",
+  "title": "Papermark accuses developer of copying its data room code",
   "date": "2026-06-25T12:23:05Z",
-  "category": "security",
+  "category": "policy",
   "tags": [
-    "copyright"
+    "papermark",
+    "nico",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X accused a developer named Nico of copying Papermark's open-source and enterprise-licensed code to build a data room product rather than creating it through vibe coding. The post called the product copyright and license infringement and demanded its immediate removal.",
+  "key_points": [
+    "A developer named Nico was accused of copying Papermark's code",
+    "The X post cited both open-source and enterprise-licensed software",
+    "The poster demanded the data room product be taken down immediately"
+  ],
+  "why_it_matters": "Disputes over AI-assisted coding and software licenses raise legal risks for developers building commercial products from existing codebases.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Alleged code theft and license infringement under the guise of AI coding undermines trust in open-source software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/mfts0/status/2070080422482977095",
@@ -32,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:37Z"
 }

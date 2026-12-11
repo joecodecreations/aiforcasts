@@ -14,7 +14,7 @@
     {% for p in posts %}
     <article class="pred-card">
       <p class="meta"><time datetime="{{ iso(p.dt) }}">{{ fmt_date(p.dt) }}</time>{% if p.horizon %}<span class="dot">·</span><span>Check by {{ p.horizon }}</span>{% endif %}{% if p.confidence %}<span class="dot">·</span><span>{{ p.confidence }} confident</span>{% endif %}{% if p.status and p.status != 'open' %}<span class="status status-{{ p.status }}">{{ p.status }}</span>{% endif %}</p>
-      <h2 class="card-title"><a href="{{ u(p.url) }}">{{ p.title }}</a></h2>
+      <h2 class="card-title">{% if p.stance == 'current' %}<span class="pred-current">Current stance</span>{% endif %}<a href="{{ u(p.url) }}">{{ p.title }}</a></h2>
       <p class="card-teaser">{{ p.teaser }}</p>
     </article>
     {% endfor %}

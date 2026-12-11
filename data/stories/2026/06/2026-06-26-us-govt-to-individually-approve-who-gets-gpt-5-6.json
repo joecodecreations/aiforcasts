@@ -1,15 +1,24 @@
 {
   "id": "s-1f3c1784acfd",
   "slug": "us-govt-to-individually-approve-who-gets-gpt-5-6",
-  "title": "US Govt to individually approve who gets GPT 5.6",
+  "title": "US government to individually approve who gets GPT 5.6",
   "date": "2026-06-26T06:24:39Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "gpt"
+    "gpt 5.6",
+    "us government"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on old.reddit.com says the US government plans to approve access to GPT 5.6 on an individual basis. No other verified details accompany that claim.",
+  "key_points": [
+    "old.reddit.com reports individual US government approval for GPT 5.6 access"
+  ],
+  "why_it_matters": "Government gatekeeping of a major model would decide who can build with or use it.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Centralized approval concentrates control over who may use GPT 5.6.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://old.reddit.com/r/LocalLLaMA/comments/1ufo0un/us_govt_to_individually_approve_who_gets_gpt_56/",
@@ -28,6 +37,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

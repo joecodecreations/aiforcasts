@@ -1,15 +1,25 @@
 {
   "id": "s-de7af40a60b1",
   "slug": "herdr-agent-multiplexer-that-lives-in-your-terminal",
-  "title": "Herdr: Agent multiplexer that lives in your terminal",
+  "title": "Herdr multiplexes coding agents in the terminal",
   "date": "2026-06-29T04:27:46Z",
   "category": "open-source",
   "tags": [
+    "herdr",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, Herdr is an agent multiplexer that runs in the terminal. The project presents itself as a runtime for coding agents, with source hosted at herdrdev/herdr.",
+  "key_points": [
+    "Herdr is a terminal multiplexer for coding agents",
+    "Development is hosted on GitHub at herdrdev/herdr"
+  ],
+  "why_it_matters": "A shared terminal runtime can help developers run and coordinate several coding agents together.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open terminal tooling aids productive multi-agent coding workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/ogulcancelik/herdr",
@@ -32,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:06Z"
 }

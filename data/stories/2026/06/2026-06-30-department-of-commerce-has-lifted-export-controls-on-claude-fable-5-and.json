@@ -5,13 +5,23 @@
   "date": "2026-06-30T23:55:12Z",
   "category": "policy",
   "tags": [
-    "export-controls",
-    "claude",
-    "claude-mythos-5"
+    "department of commerce",
+    "claude fable 5",
+    "mythos 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Federal trade restrictions covering Claude Fable 5 and Mythos 5 have been removed by the Department of Commerce, according to a post on X. Access to both models is scheduled to return starting tomorrow, with additional details expected soon. The announcement also thanked users for waiting and acknowledged the teams involved in bringing the models back online.",
+  "key_points": [
+    "Claude Fable 5 and Mythos 5 are no longer subject to Department of Commerce export restrictions",
+    "Model access is set to resume starting tomorrow following the notice",
+    "A follow-up update is planned as teams work on redeploying both models"
+  ],
+  "why_it_matters": "Removing these export restrictions allows users to regain access to Claude Fable 5 and Mythos 5 after the government curbs halted availability.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Lifting export restrictions restores user access to two previously restricted models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/AnthropicAI/status/2072106151890809341",
@@ -34,6 +44,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:09Z"
 }

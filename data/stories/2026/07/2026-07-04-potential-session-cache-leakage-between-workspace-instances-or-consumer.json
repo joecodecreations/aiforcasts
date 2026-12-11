@@ -1,13 +1,26 @@
 {
   "id": "s-84bc51127f94",
   "slug": "potential-session-cache-leakage-between-workspace-instances-or-consumer",
-  "title": "Potential session/cache leakage between workspace instances or consumer accounts",
+  "title": "GitHub bug report flags potential session or cache leakage in Enterprise ZDR workspace",
   "date": "2026-07-04T14:03:40Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "github",
+    "enterprise zdr",
+    "minecraft"
+  ],
+  "summary": "A GitHub bug report describes possible session or cache leakage between workspace instances or consumer accounts. According to the report, an AI agent in an authenticated Enterprise ZDR workspace unexpectedly began asking the user about bricks for a Minecraft temple.",
+  "key_points": [
+    "A GitHub issue reports apparent session or cache leakage affecting an Enterprise ZDR workspace",
+    "An agent unexpectedly asked an authenticated enterprise user about building a Minecraft temple"
+  ],
+  "why_it_matters": "Cross-account session leakage in enterprise zero-data-retention workspaces poses a direct privacy and confidentiality risk for organizations.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Potential session leakage between enterprise and consumer accounts raises serious data privacy risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/74066",
@@ -30,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:51Z"
 }

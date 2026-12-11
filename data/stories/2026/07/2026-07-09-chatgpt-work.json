@@ -1,15 +1,25 @@
 {
   "id": "s-5941cef110c0",
   "slug": "chatgpt-work",
-  "title": "ChatGPT Work",
+  "title": "OpenAI launches ChatGPT Work agent",
   "date": "2026-07-09T17:03:53Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "openai",
+    "chatgpt work"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI introduced ChatGPT Work, an AI agent designed to operate across a user's applications and files. According to OpenAI, the agent can remain on a project for hours at a time to turn a stated goal into completed work.",
+  "key_points": [
+    "ChatGPT Work is an OpenAI agent that acts across user apps and files",
+    "OpenAI says the agent can stay on a project for hours to produce finished work"
+  ],
+  "why_it_matters": "Agents that work autonomously across apps and files for hours shift AI from short prompts toward multi-step task completion.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Long-running AI agents that coordinate across apps and files can boost everyday workplace productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
@@ -32,6 +42,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:08Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-f114c3e37dda",
   "slug": "show-hn-i-implemented-a-neural-network-in-sql",
-  "title": "Show HN: I implemented a neural network in SQL",
+  "title": "Developer implements a neural network in SQL using xarray-sql",
   "date": "2026-07-13T20:00:10Z",
   "category": "open-source",
   "tags": [
+    "sql",
+    "xarray",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project shared on GitHub demonstrates a neural network built in SQL, according to GitHub. The repository xqlsystems/xarray-sql allows users to query Xarray datasets using SQL.",
+  "key_points": [
+    "The GitHub project demonstrates running a neural network inside SQL",
+    "The xqlsystems/xarray-sql repository supports querying Xarray datasets with SQL"
+  ],
+  "why_it_matters": "Running model logic directly in SQL shows how data query tools can handle basic machine-learning workloads.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Open neural-net-in-SQL demo expands accessible learning",
+    "score": 10,
+    "why": "Open-source experiments broaden how developers build and run models with standard tools.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

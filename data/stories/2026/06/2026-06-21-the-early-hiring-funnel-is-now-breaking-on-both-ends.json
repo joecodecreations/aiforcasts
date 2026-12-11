@@ -1,13 +1,25 @@
 {
   "id": "s-4844aebee7fc",
   "slug": "the-early-hiring-funnel-is-now-breaking-on-both-ends",
-  "title": "The early hiring funnel is now breaking on both ends",
+  "title": "Generative AI undermines early hiring signals, Harvard Business Review reports",
   "date": "2026-06-21T16:14:54Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "harvard business review"
+  ],
+  "summary": "Generative AI is weakening traditional hiring signals by helping applicants produce polished resumes and use real-time assistance during remote interviews, according to Harvard Business Review. Based on interviews with 120 talent-acquisition leaders and a review of over 6,000 screening sessions, the report finds that employers face a growing risk of selecting candidates based on AI-assisted performance.",
+  "key_points": [
+    "Harvard Business Review examined 120 talent-acquisition leader interviews and over 6,000 screening sessions",
+    "Candidates can use generative AI to polish resumes and get real-time help in remote interviews",
+    "Traditional early-stage hiring signals are becoming less reliable for employers"
+  ],
+  "why_it_matters": "Employers may need to redesign resume reviews and remote screening processes as AI tools blur the line between candidate skill and automated assistance.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI-assisted deception in hiring undermines trust and makes fair candidate evaluation harder.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hbr.org/2026/06/ai-has-broken-hiring-heres-how-to-fix-it",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

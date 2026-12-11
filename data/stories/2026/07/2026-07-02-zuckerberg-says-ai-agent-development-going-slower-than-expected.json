@@ -5,11 +5,19 @@
   "date": "2026-07-02T20:38:06Z",
   "category": "products",
   "tags": [
-    "mark-zuckerberg"
+    "zuckerberg"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Reuters report says Zuckerberg stated that progress on AI agent development has been slower than expected.",
+  "key_points": [
+    "Zuckerberg says AI agent work is slower than expected, per Reuters"
+  ],
+  "why_it_matters": "Slower agent progress affects product timelines for builders and buyers of AI assistants.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Slower agent progress tempers near-term hopes for capable assistants",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/business/zuckerberg-says-ai-agent-development-going-slower-than-expected-2026-07-02/",
@@ -28,6 +36,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:24Z"
 }

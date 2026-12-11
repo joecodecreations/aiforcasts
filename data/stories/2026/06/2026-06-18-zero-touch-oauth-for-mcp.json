@@ -1,15 +1,27 @@
 {
   "id": "s-b90ea68d3583",
   "slug": "zero-touch-oauth-for-mcp",
-  "title": "Zero-Touch OAuth for MCP",
+  "title": "Zero-touch OAuth arrives for the Model Context Protocol",
   "date": "2026-06-18T21:54:10Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "model context protocol",
+    "mcp",
+    "oauth"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Enterprise-Managed Authorization extension for the Model Context Protocol has reached stability, according to the Model Context Protocol Blog. Organizations can now manage MCP server access centrally via their identity provider. This setup connects users to servers upon their first sign-in, removing the need for separate OAuth flows for each application.",
+  "key_points": [
+    "Enterprise-Managed Authorization for the Model Context Protocol is now stable",
+    "Organizations can provision MCP server access centrally through their identity provider",
+    "Users gain connected servers on initial login without per-app OAuth prompts"
+  ],
+  "why_it_matters": "Centralized authorization simplifies enterprise deployment of MCP servers and reduces login friction for employees.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Centralized identity management makes enterprise AI integrations easier to secure and administer.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/",
@@ -32,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:22Z"
 }

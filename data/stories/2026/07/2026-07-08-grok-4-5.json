@@ -1,16 +1,26 @@
 {
   "id": "s-6258cf13f3d5",
   "slug": "grok-4-5",
-  "title": "Grok 4.5",
+  "title": "Grok 4.5 targets coding, agentic tasks, and knowledge work",
   "date": "2026-07-08T18:00:32Z",
   "category": "models",
   "tags": [
-    "grok-4.5",
-    "grok"
+    "grok 4.5",
+    "spacexsi",
+    "xai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "xAI presents Grok 4.5 as SpaceXSI’s smartest model, aimed at coding, agent-style workflows, and knowledge work.",
+  "key_points": [
+    "Grok 4.5 is billed as SpaceXSI’s smartest model",
+    "xAI positions it for coding, agents, and knowledge work"
+  ],
+  "why_it_matters": "A stronger coding and agent model gives teams another option for knowledge work.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "A new coding and agent model is a routine capability gain.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://x.ai/news/grok-4-5",
@@ -33,6 +43,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:04Z"
 }

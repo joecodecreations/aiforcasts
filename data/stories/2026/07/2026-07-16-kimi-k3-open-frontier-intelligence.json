@@ -1,20 +1,24 @@
 {
   "id": "s-e1a7b6361b98",
   "slug": "kimi-k3-open-frontier-intelligence",
-  "title": "Kimi K3: Open Frontier Intelligence",
+  "title": "Kimi K3 launches as an open 3T-class multimodal model",
   "date": "2026-07-16T14:46:05Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "kimi-k3",
+    "kimi k3",
     "kimi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to kimi.com, Kimi K3 is an open 3T-class model aimed at coding, knowledge work, and reasoning. The site says it offers native multimodality and a 1M context window.",
+  "key_points": [
+    "Kimi K3 is described as an open 3T-class model",
+    "Targets coding, knowledge work, and reasoning",
+    "Supports native multimodality and 1M context"
+  ],
+  "why_it_matters": "An open model at this scale gives builders a high-capability alternative for long-context and multimodal apps.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Open frontier model release advances open intelligence and wider access",
+    "score": 25,
+    "why": "Open frontier-scale weights expand access beyond closed proprietary labs.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:47Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-0e200addd03b",
   "slug": "ai-2040-plan-a",
-  "title": "AI 2040: Plan A",
+  "title": "AI 2040 publishes Plan A on navigating superintelligence",
   "date": "2026-07-09T16:21:44Z",
   "category": "safety",
   "tags": [
-    "china",
-    "agi"
+    "ai 2040",
+    "us",
+    "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AI 2040 published Plan A, a detailed forecast and set of recommendations on how the US, China, and other nations should approach superintelligence, according to the publication.",
+  "key_points": [
+    "AI 2040 released a forecast and policy recommendation titled Plan A",
+    "The document focuses on how the US, China, and the wider world should navigate superintelligence"
+  ],
+  "why_it_matters": "Structured forecasts and recommendations help policymakers and researchers plan for international coordination around advanced AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Planning for international coordination around superintelligence supports safer long-term AI governance.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ai-2040.com/",
@@ -33,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:08Z"
 }

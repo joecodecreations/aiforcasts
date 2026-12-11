@@ -5,11 +5,26 @@
   "date": "2026-06-16T17:54:02Z",
   "category": "models",
   "tags": [
-    "gpt"
+    "gpt-nl",
+    "tno",
+    "surf",
+    "netherlands forensic institute",
+    "netherlands",
+    "europe"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TNO is building GPT‑NL with SURF and the Netherlands Forensic Institute (NFI). The effort aims for an independent Dutch language model and ecosystem that supports digital autonomy for the Netherlands and Europe and underpins responsible AI applications.",
+  "key_points": [
+    "TNO, SURF, and the NFI are jointly building GPT‑NL",
+    "The project targets an independent Dutch model and ecosystem",
+    "Goals include Dutch and European digital autonomy"
+  ],
+  "why_it_matters": "Dutch and European users gain a local model path less tied to foreign AI providers.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Sovereign Dutch model effort widens access and local AI control",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/",
@@ -32,6 +47,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:32Z"
 }

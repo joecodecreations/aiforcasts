@@ -5,19 +5,23 @@
   "date": "2026-07-13T18:32:27Z",
   "category": "models",
   "tags": [
-    "claude",
-    "claude-opus-5",
+    "claude fable 5.1",
+    "opus 5",
     "gpt-5.6",
-    "gemini-3.7",
-    "gemini"
+    "gemini 3.7 flash",
+    "typescript"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Playcode.io compared the effective pricing and tokenizer counts of several leading AI models using an identical TypeScript sample. The analysis measures actual token expenses across Gemini 3.7 Flash and GPT-5.6 alongside Opus 5 and Claude Fable 5.1.",
+  "key_points": [
+    "Playcode.io evaluated effective token expenses using a single shared TypeScript input",
+    "The comparison covers Gemini 3.7 Flash, Opus 5, GPT-5.6, and Claude Fable 5.1",
+    "Tokenizer counts are tracked alongside final pricing for each model"
+  ],
+  "why_it_matters": "Understanding how different tokenizers affect real spending helps developers choose cost-effective models for coding tasks.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Transparent frontier model pricing aids cheaper wider access",
+    "score": 10,
+    "why": "Transparent token pricing comparisons help developers manage AI costs more effectively.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

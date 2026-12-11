@@ -1,15 +1,29 @@
 {
   "id": "s-4b1cbcbcba1b",
   "slug": "krea-2-sota-open-weights-12b-image-model",
-  "title": "Krea 2: SOTA open-weights 12B image model",
+  "title": "Krea releases open-weights 12B image model Krea 2",
   "date": "2026-06-23T15:31:21Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "krea",
+    "krea 2",
+    "k2",
+    "k2 raw",
+    "k2 turbo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Krea published a technical report for Krea 2, also called K2, a 12B open-weights text-to-image foundation model aimed at creative exploration. The release includes open weights for both K2 Raw and K2 Turbo, according to Krea.",
+  "key_points": [
+    "Krea 2 is a 12B open-weights text-to-image foundation model",
+    "The release provides open weights for K2 Raw and K2 Turbo",
+    "Krea describes the model as built for creative exploration"
+  ],
+  "why_it_matters": "Open-weights image models give developers and artists local access to high-end image generation without relying on closed APIs.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open-weights release expands public access to capable image generation models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.krea.ai/blog/krea-2-technical-report",
@@ -32,6 +46,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:53Z"
 }

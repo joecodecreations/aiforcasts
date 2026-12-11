@@ -1,15 +1,26 @@
 {
   "id": "s-8cd148225b1c",
   "slug": "glm-5-2-performance-benchmarks",
-  "title": "GLM 5.2 Performance Benchmarks",
+  "title": "Artificial Analysis publishes GLM-5.2 performance benchmarks",
   "date": "2026-06-17T07:30:51Z",
   "category": "models",
   "tags": [
-    "glm-5.2"
+    "glm-5.2",
+    "z ai",
+    "artificial analysis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Artificial Analysis has published performance benchmarks for GLM-5.2, a model developed by Z AI, comparing its results against other AI systems.",
+  "key_points": [
+    "Z AI developed the GLM-5.2 model",
+    "Artificial Analysis released benchmark comparisons against other AI models"
+  ],
+  "why_it_matters": "Independent benchmarks help developers evaluate how new models like GLM-5.2 stack up before adopting them.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Public benchmarking improves transparency and helps users compare AI model capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://artificialanalysis.ai/models/glm-5-2",
@@ -32,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:46Z"
 }

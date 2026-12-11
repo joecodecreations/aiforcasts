@@ -5,13 +5,24 @@
   "date": "2026-07-15T15:34:05Z",
   "category": "hardware",
   "tags": [
-    "gemma-4",
-    "gemma",
-    "google"
+    "google",
+    "gemma-4-26b",
+    "xeon",
+    "moe"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to neomindlabs.com, Google's Gemma 4 26B mixture-of-experts model now runs on a storage appliance in a home setup, reaching about 5 tokens per second. The machine uses a Xeon processor from 13 years ago and has no graphics card. The write-up explains adapting inference for a CPU that predates AVX2 and lacks instruction support the engine expected.",
+  "key_points": [
+    "Gemma 4 26B reaches about 5 tokens per second on the old Xeon",
+    "Setup uses a pre-AVX2 storage appliance without a GPU",
+    "Inference was adapted for a CPU missing expected instructions"
+  ],
+  "why_it_matters": "Large MoE models running on obsolete server CPUs widens who can experiment without buying new GPUs.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Running modern open models on old CPUs expands low-cost local inference",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.neomindlabs.com/2026/06/08/running-gemma-4-26b-at-5-tokens-sec-on-a-13-year-old-xeon-with-no-gpu/",
@@ -30,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:56:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:26Z"
 }

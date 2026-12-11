@@ -1,18 +1,28 @@
 {
   "id": "s-44de5f528adc",
   "slug": "claude-design-system-prompt",
-  "title": "Claude Design System Prompt",
+  "title": "Claude Design System Prompt offers agent skills for product engineers",
   "date": "2026-07-05T08:43:37Z",
   "category": "open-source",
   "tags": [
     "claude",
-    "agent-skills",
-    "claude-code",
-    "codex"
+    "claude code",
+    "codex",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub resource called Claude Design System Prompt lists agent skills for product engineers. It covers click counting along a happy path, checking flows against a UX budget, adoption planning, analytics instrumentation, and A/B test design and interpretation, including use with Claude Code and Codex.",
+  "key_points": [
+    "Prompt targets product engineers on Claude Code and Codex",
+    "Skills include UX budgets, adoption plans, analytics, and A/B tests",
+    "Material is published on GitHub"
+  ],
+  "why_it_matters": "Shared prompts help engineers apply coding agents more consistently to product work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open agent skill prompts mildly improve product engineering practice.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Trystan-SA/claude-design-system-prompt",
@@ -35,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:36Z"
 }

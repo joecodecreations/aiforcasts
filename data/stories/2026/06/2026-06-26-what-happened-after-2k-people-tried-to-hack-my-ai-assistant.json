@@ -1,13 +1,24 @@
 {
   "id": "s-5f43247bd20c",
   "slug": "what-happened-after-2k-people-tried-to-hack-my-ai-assistant",
-  "title": "What happened after 2k people tried to hack my AI assistant",
+  "title": "What happened after 2k people tried to hack an AI assistant",
   "date": "2026-06-26T02:29:23Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "ai assistant"
+  ],
+  "summary": "According to fernandoi.cl, about 2k people attempted to hack the author’s AI assistant, and the piece recounts what followed those attempts.",
+  "key_points": [
+    "fernandoi.cl covers roughly 2k attempts to hack an AI assistant",
+    "The write-up reports what happened after those attempts"
+  ],
+  "why_it_matters": "Public attack attempts show how assistants hold up when many people try to break them.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Large-scale hack attempts surface weaknesses that can harden assistants.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.fernandoi.cl/posts/hackmyclaw/",
@@ -26,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

@@ -1,13 +1,22 @@
 {
   "id": "s-adb703e42fd4",
   "slug": "building-reliable-agentic-ai-systems",
-  "title": "Building reliable agentic AI systems",
+  "title": "Building reliable agentic AI systems for pharmaceutical PDF research",
   "date": "2026-06-21T04:28:39Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article published on martinfowler.com examines how to build reliable agentic AI systems. According to the post, these systems are being used to help pharmaceutical researchers search and query decades of information stored in PDF reports.",
+  "key_points": [
+    "The martinfowler.com post focuses on engineering reliable agentic AI systems",
+    "It highlights pharmaceutical researchers using AI to query decades of archived PDF reports"
+  ],
+  "why_it_matters": "Reliable agentic systems could help drug researchers extract usable data from large archives of legacy documents faster.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Reliable AI agents helping pharmaceutical researchers mine decades of reports can accelerate medical work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://martinfowler.com/articles/reliable-llm-bayer.html",
@@ -30,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

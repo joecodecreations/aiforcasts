@@ -1,13 +1,28 @@
 {
   "id": "s-adf06ac7b9b7",
   "slug": "show-hn-getting-glm-5-2-running-on-my-slow-computer",
-  "title": "Show HN: Getting GLM 5.2 running on my slow computer",
+  "title": "Developer builds C inference engine to run GLM 5.2 on consumer hardware",
   "date": "2026-07-09T08:05:04Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "glm 5.2",
+    "github",
+    "cuda",
+    "vulkan",
+    "nvme"
+  ],
+  "summary": "A GitHub project shared on Show HN demonstrates running GLM 5.2 on slower existing hardware using a hierarchical inference engine written in C. According to the repository description, the engine supports CUDA and Vulkan by keeping active mixture-of-experts weights on the GPU, warm experts in RAM, and cold experts streamed from NVMe storage.",
+  "key_points": [
+    "The C-based engine runs frontier mixture-of-experts models like GLM 5.2 on existing consumer hardware",
+    "It tiers experts across GPU via CUDA or Vulkan, system RAM, and NVMe storage"
+  ],
+  "why_it_matters": "Tiered inference engines make large mixture-of-experts models accessible to developers without high-end data center GPUs.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open-source tools that run large models on existing hardware broaden local access to AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/JustVugg/colibri",
@@ -30,6 +45,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:08Z"
 }

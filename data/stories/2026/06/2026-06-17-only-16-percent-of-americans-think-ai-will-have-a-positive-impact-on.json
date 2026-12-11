@@ -1,13 +1,26 @@
 {
   "id": "s-23f2c395dac7",
   "slug": "only-16-percent-of-americans-think-ai-will-have-a-positive-impact-on",
-  "title": "Only 16 Percent of Americans Think AI Will Have a Positive Impact on Society",
+  "title": "Only 16% of Americans think AI will have a positive impact on society",
   "date": "2026-06-17T17:07:32Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pew research",
+    "wall street",
+    "united states"
+  ],
+  "summary": "A Pew Research report covered by TechCrunch finds that just 16% of Americans expect AI to affect society positively. While Wall Street remains enthusiastic about the sector, ordinary Americans hold a much less optimistic view of the industry.",
+  "key_points": [
+    "Just 16% of Americans believe AI will have a positive social impact",
+    "Pew Research highlights a gap between Wall Street enthusiasm and public optimism"
+  ],
+  "why_it_matters": "Low public trust could slow consumer adoption and increase pressure on lawmakers to regulate AI companies.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Widespread public skepticism suggests many people see AI bringing more social harm than benefit.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/06/17/only-16-percent-of-americans-think-ai-will-have-a-positive-impact-on-society-a-new-study-shows/",
@@ -30,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:46Z"
 }

@@ -1,17 +1,28 @@
 {
   "id": "s-96e6e17a1115",
   "slug": "fable-ban-was-never-about-a-jailbreak",
-  "title": "Fable ban was never about a jailbreak?",
+  "title": "Trump administration push led Anthropic to pull cybersecurity models",
   "date": "2026-06-16T15:27:56Z",
   "category": "policy",
   "tags": [
-    "jailbreak",
-    "donald-trump",
-    "anthropic"
+    "anthropic",
+    "fable",
+    "trump administration",
+    "united states"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A TechCrunch report says a Trump administration decision forced Anthropic to pull its latest cybersecurity models, and that the move may have been reactionary, retaliatory, or both. The article argues the episode shows AI firms can face U.S. government interference.",
+  "key_points": [
+    "Anthropic withdrew its latest cybersecurity models after a US decision",
+    "TechCrunch questions whether a jailbreak drove the Fable ban",
+    "The report frames the episode as government interference in AI"
+  ],
+  "why_it_matters": "Labs shipping security-focused models must plan for sudden US political limits on release.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Government pressure forced Anthropic to withdraw cybersecurity models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/06/15/the-us-governments-anthropic-models-ban-was-never-about-an-ai-jailbreak/",
@@ -34,6 +45,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:32Z"
 }

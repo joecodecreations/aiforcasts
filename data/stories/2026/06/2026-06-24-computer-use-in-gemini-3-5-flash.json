@@ -1,16 +1,25 @@
 {
   "id": "s-8920bc1fc121",
   "slug": "computer-use-in-gemini-3-5-flash",
-  "title": "Computer use in Gemini 3.5 Flash",
+  "title": "Google highlights built-in computer use in Gemini 3.5 Flash",
   "date": "2026-06-24T17:21:34Z",
   "category": "models",
   "tags": [
-    "gemini-3.5",
-    "gemini"
+    "google",
+    "gemini 3.5 flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google published an overview of the built-in computer use capability available in Gemini 3.5 Flash. The feature is integrated directly into the model as a tool.",
+  "key_points": [
+    "Gemini 3.5 Flash includes a built-in computer use tool",
+    "Google shared an overview of how the feature works"
+  ],
+  "why_it_matters": "Native computer use tools allow AI models to interact directly with software interfaces on behalf of users and developers.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Built-in computer use tools can make AI assistants more practical for automating everyday software tasks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/",
@@ -33,6 +42,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:37Z"
 }

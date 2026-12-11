@@ -5,11 +5,24 @@
   "date": "2026-07-03T01:37:11Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "safari",
+    "webkit",
+    "mcp",
+    "safari-27",
+    "model-context-protocol"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "WebKit says Safari 27 and Safari Technology Preview 247 add a Safari MCP server. The Model Context Protocol server is aimed at web developers doing development and debugging work.",
+  "key_points": [
+    "Safari MCP server arrives in Safari 27 and Technology Preview 247",
+    "WebKit frames it as a Model Context Protocol server for developers"
+  ],
+  "why_it_matters": "Native MCP support in Safari can connect AI tools more tightly to browser debugging.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Safari MCP support expands AI tooling for web developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/",
@@ -32,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:24Z"
 }

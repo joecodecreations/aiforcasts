@@ -1,16 +1,24 @@
 {
   "id": "s-551ababa133a",
   "slug": "anthropic-updates-their-terms-to-verify-age-or-identity",
-  "title": "Anthropic updates their terms to verify age or identity",
+  "title": "Anthropic updates terms to verify age or identity",
   "date": "2026-06-23T19:45:07Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Anthropic has updated its terms to require age or identity verification, according to the company.",
+  "key_points": [
+    "Anthropic updated its terms of service",
+    "The changes involve verifying age or identity"
+  ],
+  "why_it_matters": "Age and identity checks affect who can use Anthropic’s systems and how minors are protected.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Age and identity checks help limit harmful access by underage users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/legal/privacy",
@@ -29,6 +37,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:46Z"
 }

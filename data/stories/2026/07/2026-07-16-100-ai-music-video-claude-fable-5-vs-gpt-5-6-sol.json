@@ -1,20 +1,25 @@
 {
   "id": "s-2834407e1b80",
   "slug": "100-ai-music-video-claude-fable-5-vs-gpt-5-6-sol",
-  "title": "$100 AI Music Video: Claude Fable 5 vs. GPT-5.6 Sol",
+  "title": "TryAI tests Claude Fable 5 against GPT-5.6 Sol on $100 music video",
   "date": "2026-07-16T20:03:23Z",
   "category": "society",
   "tags": [
-    "claude",
-    "gpt-5.6"
+    "claude fable 5",
+    "gpt-5.6 sol",
+    "tryai",
+    "ffmpeg"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TryAI ran a head-to-head test pitting Claude Fable 5 against GPT-5.6 Sol on directing a music video autonomously. Both models received the same song, a $100 budget, web search access, and local ffmpeg tools to complete the project.",
+  "key_points": [
+    "TryAI tasked Claude Fable 5 and GPT-5.6 Sol with directing a music video for the same song",
+    "Each model had a $100 budget, web search, and local ffmpeg access"
+  ],
+  "why_it_matters": "Autonomous creative benchmarks show how well competing AI models combine budgeting, web search, and local media tools on multi-step projects.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Cheap AI music video production shows accessible creative productivity",
+    "score": 10,
+    "why": "Comparing autonomous model workflows helps clarify how AI handles creative and multi-step media tasks.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:43Z"
 }

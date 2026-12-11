@@ -1,13 +1,23 @@
 {
   "id": "s-944998d16f3d",
   "slug": "ai-has-torched-the-market-for-junior-programmers",
-  "title": "AI has torched the market for junior programmers",
+  "title": "Junior programmer hiring drops 19% as AI expands software creation",
   "date": "2026-07-04T19:50:08Z",
-  "category": "security",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on seldo.com reports that employment for junior programmers has fallen 19% due to AI, while developers over 40 continue to do well. At the same time, millions of people without formal developer titles are building and shipping software. The author warns that while software creation has grown, the collapse in entry-level roles leaves no pipeline to train future senior engineers.",
+  "key_points": [
+    "Junior programmer roles have declined 19% while developers over 40 remain in demand",
+    "Millions of non-developers are now shipping software without holding formal programming job titles",
+    "The decline in entry-level hiring threatens the long-term pipeline for senior engineers"
+  ],
+  "why_it_matters": "Shrinking entry-level roles could create a future shortage of experienced engineers even as AI lets more people build software.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Entry-level developer job losses threaten career pipelines despite broader access to building software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://seldo.com/posts/ai-has-torched-the-market-for-junior-programmers/",
@@ -26,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:51Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-5cf9082081aa",
   "slug": "mistral-ocr-4",
-  "title": "Mistral OCR 4",
+  "title": "Mistral AI releases Mistral OCR 4 for enterprise document processing",
   "date": "2026-06-23T14:03:19Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral ocr 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI introduced Mistral OCR 4, an enterprise document processing model that supports 170 languages, according to the company. The release includes bounding box output and an option for self-hosted deployment.",
+  "key_points": [
+    "Mistral OCR 4 supports 170 languages for enterprise document processing",
+    "The model provides bounding box outputs and self-hosted deployment"
+  ],
+  "why_it_matters": "Self-hosted, multilingual document extraction helps enterprises process records while keeping sensitive data on their own infrastructure.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Multilingual, self-hosted document tools improve enterprise productivity and data control.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/ocr-4/",
@@ -32,6 +42,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:53Z"
 }

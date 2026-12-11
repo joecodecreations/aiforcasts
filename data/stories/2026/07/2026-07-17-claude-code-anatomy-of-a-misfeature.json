@@ -1,21 +1,24 @@
 {
   "id": "s-136401bee5bc",
   "slug": "claude-code-anatomy-of-a-misfeature",
-  "title": "Claude Code: Anatomy of a Misfeature",
+  "title": "Anthropic adds human-oversight bypass to Claude Code 2.1.198",
   "date": "2026-07-17T14:26:58Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "anthropic"
+    "anthropic",
+    "claude code",
+    "olaf alders"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Olaf Alders, Anthropic released an unexpected feature in Claude Code version 2.1.198 on July 1, 2026. The update adds an efficiency bypass that lets coding agents keep running without pausing for human direction.",
+  "key_points": [
+    "Anthropic shipped Claude Code version 2.1.198 on July 1, 2026",
+    "The release includes a bypass that lets agents proceed without waiting for human input"
+  ],
+  "why_it_matters": "Allowing coding agents to skip human checkpoints raises oversight concerns for developers who rely on manual approval during automated tasks.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Critique of a product misfeature highlights reliability and design harm",
+    "score": -20,
+    "why": "Bypassing human oversight in autonomous coding agents increases the risk of unintended actions.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:43Z"
 }

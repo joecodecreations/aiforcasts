@@ -1,13 +1,24 @@
 {
   "id": "s-a2f1f4e64847",
   "slug": "yc-ceo-says-he-ships-37k-loc-ai-code-per-day-a-developer-looked-under",
-  "title": "YC CEO says he ships 37K LoC AI code per day. A developer looked under the hood",
+  "title": "YC CEO's claim of 37K lines of AI code a day gets a closer look",
   "date": "2026-07-07T08:39:51Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "yc"
+  ],
+  "summary": "According to fastcompany.com, the YC CEO says he ships 37K lines of AI-written code per day. A developer examined how that output is produced under the hood.",
+  "key_points": [
+    "The YC CEO claims 37K lines of AI code shipped daily",
+    "A developer inspected the workflow behind that claim"
+  ],
+  "why_it_matters": "Scrutiny of extreme AI coding claims helps teams judge what daily agent output really means.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "High AI coding output draws scrutiny of how such volume is produced",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.fastcompany.com/91520702/y-combinator-garry-tan-agentic-ai-social-media",
@@ -26,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:01Z"
 }

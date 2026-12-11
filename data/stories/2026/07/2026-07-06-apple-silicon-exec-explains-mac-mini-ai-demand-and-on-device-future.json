@@ -1,15 +1,30 @@
 {
   "id": "s-f35f6f131a13",
   "slug": "apple-silicon-exec-explains-mac-mini-ai-demand-and-on-device-future",
-  "title": "Apple Silicon Exec Explains Mac Mini AI Demand and On-Device Future",
+  "title": "Apple Silicon exec explains Mac mini AI demand and on-device future",
   "date": "2026-07-06T14:59:21Z",
   "category": "companies",
   "tags": [
-    "apple"
+    "apple",
+    "mac mini",
+    "mac studio",
+    "doug brooks",
+    "wwdc 2026",
+    "apple silicon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple senior product manager of Apple silicon Doug Brooks said the Mac mini and Mac Studio have become popular choices for running AI agents, according to MacRumors. Speaking in an interview with The Deep View recorded shortly before WWDC 2026 in June, Brooks discussed Apple's chip strategy and noted strong demand for both desktop systems.",
+  "key_points": [
+    "Doug Brooks manages Apple silicon products at Apple",
+    "He said the Mac mini and Mac Studio are widely used to run AI agents",
+    "The remarks came in an interview with The Deep View recorded before WWDC 2026 in June"
+  ],
+  "why_it_matters": "Rising demand for Mac desktops to run AI agents signals growing interest in local, on-device AI hardware alongside cloud services.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Growing adoption of on-device hardware for AI agents supports local computing and user control.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.macrumors.com/2026/07/06/apple-silicon-exec-explains-mac-mini-ai-demand/",
@@ -32,6 +47,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:38Z"
 }

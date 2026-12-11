@@ -1,15 +1,28 @@
 {
   "id": "s-12119eb3ecaa",
   "slug": "munich-1991-the-roots-of-the-current-ai-boom",
-  "title": "Munich 1991: The Roots of the Current AI Boom",
+  "title": "Munich 1991 and the roots of the current AI boom",
   "date": "2026-06-19T15:54:23Z",
   "category": "research",
   "tags": [
-    "chatgpt"
+    "munich",
+    "chatgpt",
+    "lstm",
+    "gan",
+    "idsia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on people.idsia.ch traces the origins of the current AI boom to research in Munich in 1991. It points to early work connected to ChatGPT, distillation, deep residual learning, LSTM, and GAN.",
+  "key_points": [
+    "A people.idsia.ch post links the current AI boom to 1991 work in Munich",
+    "The post cites roots of ChatGPT, distillation, deep residual learning, LSTM, and GAN"
+  ],
+  "why_it_matters": "Tracing foundational techniques back to 1991 highlights how modern AI systems build on decades-old research ideas.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Documenting the long history of core AI methods provides useful context for researchers and developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://people.idsia.ch/~juergen/ai-boom-roots-munich-1991.html",
@@ -32,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:22Z"
 }

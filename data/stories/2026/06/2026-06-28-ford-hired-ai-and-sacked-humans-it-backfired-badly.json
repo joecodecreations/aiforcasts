@@ -1,13 +1,24 @@
 {
   "id": "s-ed33d0e249b1",
   "slug": "ford-hired-ai-and-sacked-humans-it-backfired-badly",
-  "title": "Ford hired AI and sacked humans. It backfired badly",
+  "title": "Ford says cutting staff for AI backfired",
   "date": "2026-06-28T03:09:13Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ford"
+  ],
+  "summary": "According to The Independent, Ford brought in AI and cut human roles, then found the change went poorly. The automaker said it gave too little weight to the knowledge of its most experienced engineers.",
+  "key_points": [
+    "Ford used AI while cutting human roles, The Independent reports",
+    "The automaker said it undervalued experienced engineers' knowledge"
+  ],
+  "why_it_matters": "Job cuts for AI can hurt when veteran engineering expertise is lost.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "AI-driven layoffs at Ford led to lost expert knowledge.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.the-independent.com/tech/ford-ai-automation-human-workers-b3003787.html",
@@ -30,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

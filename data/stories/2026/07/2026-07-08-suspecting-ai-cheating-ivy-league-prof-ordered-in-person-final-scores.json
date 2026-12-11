@@ -4,10 +4,23 @@
   "title": "Suspecting AI cheating, Ivy League prof ordered in-person final; scores fell 50%",
   "date": "2026-07-08T23:11:28Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ars technica",
+    "ivy league"
+  ],
+  "summary": "Suspecting AI-assisted cheating, an Ivy League professor required an in-person final, and scores fell 50%, according to Ars Technica. The professor said AI cheating leads to a failed society.",
+  "key_points": [
+    "An Ivy League professor moved a final exam to in-person format",
+    "Exam scores fell 50% after the change",
+    "The professor tied AI cheating to a failed society"
+  ],
+  "why_it_matters": "Schools are changing exam formats as AI cheating reshapes grades and academic trust.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Suspected AI cheating and a 50% score drop harm academic integrity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2026/07/we-cannot-choose-to-become-idiots-the-ai-cheating-scandal-roiling-brown-university/",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:04Z"
 }

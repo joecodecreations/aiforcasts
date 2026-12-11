@@ -5,11 +5,21 @@
   "date": "2026-06-17T07:04:42Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has published a guide detailing how AI-native startup founders use Claude across different stages of building a company. The playbook includes practical exercises, frameworks, and prompts for founders.",
+  "key_points": [
+    "Anthropic released a playbook for building AI-native startups with Claude",
+    "The guide features frameworks, practical exercises, and prompts for every startup stage"
+  ],
+  "why_it_matters": "Structured playbooks can help early-stage founders integrate AI assistants into product development and operations more effectively.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical guides help small teams use AI tools to boost productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/the-founders-playbook",
@@ -32,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:59:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:46Z"
 }

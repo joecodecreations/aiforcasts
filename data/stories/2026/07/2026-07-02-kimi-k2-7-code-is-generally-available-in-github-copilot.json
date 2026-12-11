@@ -5,15 +5,23 @@
   "date": "2026-07-02T04:32:41Z",
   "category": "open-source",
   "tags": [
-    "kimi-k2.7",
-    "kimi",
+    "kimi k2.7 code",
     "github",
-    "copilot",
-    "open-weights"
+    "github copilot",
+    "copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub says Kimi K2.7 Code is now a generally available option inside Copilot. The open-weight model is the first of its kind listed in the Copilot model picker, giving developers another choice for coding assistance.",
+  "key_points": [
+    "GitHub added Kimi K2.7 Code as a Copilot model choice",
+    "It is the first open-weight model in the Copilot picker"
+  ],
+  "why_it_matters": "Copilot users can select an open-weight coding model beside the closed options already offered.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-weight coding model access expands developer choice inside Copilot.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.blog/changelog/2026-07-01-kimi-k2-7-is-now-available-in-github-copilot/",
@@ -36,6 +44,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:45Z"
 }

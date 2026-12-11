@@ -1,13 +1,27 @@
 {
   "id": "s-01625050bccf",
   "slug": "ai-2040-and-the-cult-of-intelligence",
-  "title": "AI 2040 and the cult of intelligence",
+  "title": "Comma author critiques AI 2040 and hard-takeoff expectations",
   "date": "2026-07-11T18:04:01Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "comma",
+    "yudkowsky",
+    "ai 2040"
+  ],
+  "summary": "In a post on the singularity is nearer, an author from comma critiques the AI 2040 document and expectations of recursive self-improvement and a hard takeoff. Drawing on experience shipping hardware comparable in complexity to a cell phone, the writer argues that real-world engineering involves difficult, finicky details that earlier views influenced by Yudkowsky overlooked.",
+  "key_points": [
+    "An author at comma criticizes the AI 2040 document in a post on the singularity is nearer",
+    "The writer once expected recursive self-improvement and a hard takeoff after reading Yudkowsky",
+    "Shipping hardware as complex as a cell phone convinced the author that physical reality poses tough obstacles"
+  ],
+  "why_it_matters": "Hardware builders' skepticism highlights the ongoing debate between rapid AI takeoff forecasts and the practical friction of real-world engineering.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Grounding AI forecasts in real-world engineering limits can lead to more realistic planning.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://geohot.github.io//blog/jekyll/update/2026/07/11/ai-2040.html",
@@ -26,6 +40,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:40Z"
 }

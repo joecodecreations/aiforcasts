@@ -1,15 +1,26 @@
 {
   "id": "s-317719e9c378",
   "slug": "solving-20-erdos-problems-with-20-codex-accounts-running-in-parallel",
-  "title": "Solving 20 Erdős Problems with 20 Codex Accounts Running in Parallel",
+  "title": "Parallel Codex accounts solve 20 open Erdős problems with Lean 4",
   "date": "2026-07-15T00:15:56Z",
   "category": "math",
   "tags": [
-    "codex"
+    "star fleet math",
+    "codex",
+    "lean 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Star Fleet Math reports an AI setup that ran 20 Codex accounts in parallel to tackle 20 open Erdős problems. Using Lean 4, the system produced kernel-verified solutions for each problem, with all of them made available for download.",
+  "key_points": [
+    "Star Fleet Math used 20 parallel Codex accounts to solve 20 Erdős problems",
+    "Every solution was written in Lean 4, kernel-verified, and released for download"
+  ],
+  "why_it_matters": "Formal verification paired with parallel AI agents shows how automated systems can produce checkable proofs for open math problems.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Kernel-verified AI solutions to open math problems advance formal mathematics with checkable rigor.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.starfleetmath.com/",
@@ -32,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:16Z"
 }

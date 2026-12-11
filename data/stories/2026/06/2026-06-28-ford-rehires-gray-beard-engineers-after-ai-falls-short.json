@@ -4,10 +4,21 @@
   "title": "Ford rehires 'gray beard' engineers after AI falls short",
   "date": "2026-06-28T19:35:57Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ford"
+  ],
+  "summary": "Ford is bringing back experienced engineers after artificial intelligence tools failed to meet expectations, according to TechCrunch. The company acknowledged it had mistakenly assumed that simply adding artificial intelligence would result in a high-quality product.",
+  "key_points": [
+    "Ford is rehiring veteran engineers after AI tools fell short of expectations",
+    "The automaker acknowledged that simply introducing artificial intelligence did not yield a high-quality product"
+  ],
+  "why_it_matters": "Ford's experience shows that companies adopting AI may still need seasoned human engineers to maintain product quality.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Recognizing AI limitations and valuing experienced human engineers supports product quality and realistic deployment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/06/28/ford-rehires-gray-beard-engineers-after-ai-falls-short/",
@@ -30,6 +41,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:36Z"
 }

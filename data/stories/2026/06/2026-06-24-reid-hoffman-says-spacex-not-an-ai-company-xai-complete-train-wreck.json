@@ -1,18 +1,30 @@
 {
   "id": "s-f2ff27bae731",
   "slug": "reid-hoffman-says-spacex-not-an-ai-company-xai-complete-train-wreck",
-  "title": "Reid Hoffman says SpaceX 'not an AI company', xAI 'complete train wreck'",
+  "title": "Reid Hoffman calls SpaceX not an AI company and xAI a train wreck",
   "date": "2026-06-24T12:23:59Z",
   "category": "companies",
   "tags": [
+    "reid hoffman",
+    "spacex",
     "xai",
     "anthropic",
     "openai",
-    "elon-musk"
+    "fortune"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Fortune reports that Reid Hoffman, the LinkedIn cofounder and an investor in both Anthropic and OpenAI, gave a sharp public critique of Elon Musk’s AI efforts. He said SpaceX is not an AI company and called xAI a complete train wreck.",
+  "key_points": [
+    "Reid Hoffman is LinkedIn cofounder and invests in Anthropic and OpenAI",
+    "He said SpaceX is not an AI company",
+    "He called xAI a complete train wreck in Fortune’s report"
+  ],
+  "why_it_matters": "A prominent AI investor’s critique shapes how markets and talent view Musk’s AI ventures.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Public claim that xAI is a train wreck signals instability in that effort.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fortune.com/2026/06/24/reid-hoffman-spacex-musk-openai-anthropic-gen-z-mistake/",
@@ -35,6 +47,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:46Z"
 }

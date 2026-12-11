@@ -1,13 +1,25 @@
 {
   "id": "s-e9cf44690277",
   "slug": "ai-fake-news-complaining-about-how-ai-fake-news-is-the-death-of-real",
-  "title": "AI fake news complaining about how AI fake news is the death of real news",
+  "title": "AI-generated fake news falsely claims 47 Alabama newspapers shut down",
   "date": "2026-07-02T12:40:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "nieman lab",
+    "alabama"
+  ],
+  "summary": "According to Nieman Lab, an AI-generated fake news story falsely claimed that 47 newspapers in Alabama shut down on the same day. The fabricated piece ironically lamented that AI-generated fake news is destroying real journalism.",
+  "key_points": [
+    "An AI-generated story falsely claimed 47 Alabama newspapers closed in one day",
+    "Nieman Lab noted the fabricated article complained about AI fake news harming journalism"
+  ],
+  "why_it_matters": "Automated misinformation can fabricate plausible local media crises, making it harder for readers to verify basic facts about their communities.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI-generated fake news erodes public trust and spreads fabricated claims about local institutions.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.niemanlab.org/2026/07/now-were-getting-ai-fake-news-complaining-about-how-ai-fake-news-is-the-death-of-real-news/",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:40Z"
 }

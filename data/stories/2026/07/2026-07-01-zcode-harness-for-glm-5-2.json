@@ -3,14 +3,24 @@
   "slug": "zcode-harness-for-glm-5-2",
   "title": "ZCode – Harness for GLM-5.2",
   "date": "2026-07-01T22:03:36Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "zcode",
     "glm-5.2",
     "glm-5.4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ZCode presents itself as a coding harness built around GLM-5.2. According to ZCode, the product pairs GLM-5.4 with major AI coding agents and works alongside tools teams already use for planning, writing, reviewing, and shipping software.",
+  "key_points": [
+    "ZCode is a coding harness centered on GLM-5.2",
+    "It pairs GLM-5.4 with coding agents and existing tools"
+  ],
+  "why_it_matters": "Teams can link GLM models and coding agents into one workflow for day-to-day software work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine coding-harness launch that aims to smooth everyday developer workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://zcode.z.ai/en",
@@ -33,6 +43,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:45Z"
 }

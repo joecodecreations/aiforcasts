@@ -6,11 +6,20 @@
   "category": "funding",
   "tags": [
     "openai",
-    "ipo"
+    "ipo",
+    "the new york times"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The New York Times reports that OpenAI is leaning toward delaying its IPO until next year.",
+  "key_points": [
+    "The New York Times says OpenAI may wait until next year to IPO"
+  ],
+  "why_it_matters": "IPO timing affects investors, employees, and how capital flows through the AI market.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "A delayed IPO is routine corporate timing with limited harm signal.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/06/25/technology/openai-ipo-artificial-intelligence.html",
@@ -29,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:58:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:21Z"
 }

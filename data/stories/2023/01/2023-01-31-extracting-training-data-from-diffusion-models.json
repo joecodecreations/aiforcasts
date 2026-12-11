@@ -1,0 +1,34 @@
+{
+  "id": "s-c95258c18624",
+  "slug": "extracting-training-data-from-diffusion-models",
+  "title": "Extracting training data from diffusion models",
+  "date": "2023-01-31T15:22:12Z",
+  "category": "research",
+  "tags": [
+    "stability-ai"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2301.13188",
+      "title": "Extracting training data from diffusion models",
+      "publisher": "arXiv",
+      "date": "2023-01-31T15:22:12Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "34596187",
+    "hn_points": 163,
+    "hn_comments": 309,
+    "feed_ids": [],
+    "description": "Image diffusion models such as DALL-E 2, Imagen, and Stable Diffusion have attracted significant attention due to their ability to generate high-quality synthetic images. In this work, we show that diffusion models memorize individual images from their training data and emit them at generation time. With a generate-and-filter pipeline, we extract over a thousand training examples from…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:58:51Z"
+}

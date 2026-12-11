@@ -1,15 +1,26 @@
 {
   "id": "s-eaad4cbcfa7f",
   "slug": "separating-signal-from-noise-in-coding-evaluations",
-  "title": "Separating signal from noise in coding evaluations",
+  "title": "OpenAI finds reliability issues in the SWE-Bench Pro coding benchmark",
   "date": "2026-07-08T21:03:51Z",
-  "category": "safety",
+  "category": "research",
   "tags": [
-    "openai"
+    "openai",
+    "swe-bench pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI released an analysis that identifies problems in SWE-Bench Pro, a popular coding benchmark used to score AI systems. The write-up warns that those flaws undermine reliability and accuracy when people judge coding models.",
+  "key_points": [
+    "OpenAI analyzed flaws in the SWE-Bench Pro coding benchmark",
+    "The findings question how dependable the benchmark scores are",
+    "Concerns focus on reliability and accuracy of model evaluations"
+  ],
+  "why_it_matters": "Unreliable coding benchmarks can mislead buyers and labs about real model skill.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Exposing weak benchmarks improves how coding models are judged.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
@@ -32,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:04Z"
 }

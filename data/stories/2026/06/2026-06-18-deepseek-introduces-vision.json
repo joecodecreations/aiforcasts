@@ -1,15 +1,25 @@
 {
   "id": "s-3aca118931f9",
   "slug": "deepseek-introduces-vision",
-  "title": "DeepSeek Introduces Vision",
+  "title": "DeepSeek introduces Vision",
   "date": "2026-06-18T06:17:40Z",
   "category": "models",
   "tags": [
-    "deepseek"
+    "deepseek",
+    "vision"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to DeepSeek, the company has introduced Vision. The announcement names the new offering but does not elaborate on features, pricing, or availability.",
+  "key_points": [
+    "DeepSeek announced a new offering called Vision",
+    "The notice comes from DeepSeek itself"
+  ],
+  "why_it_matters": "Builders tracking DeepSeek’s lineup gain a named vision product to watch for multimodal work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A new DeepSeek vision model expands available multimodal options.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://chat.deepseek.com/",
@@ -28,6 +38,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:30Z"
 }

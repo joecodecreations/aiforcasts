@@ -1,13 +1,22 @@
 {
   "id": "s-5460b1553a60",
   "slug": "we-charge-10k-a-week-to-delete-ai-generated-code",
-  "title": "We charge $10k a week to delete AI-generated code",
+  "title": "Odra.dev charges $10,000 a week to clean up AI-generated code",
   "date": "2026-07-07T20:35:42Z",
   "category": "companies",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A service advertised on odra.dev charges a fixed price of $10,000 per week to remove and refactor AI-generated code. The offering assigns 3 senior engineers for 1 week to restore maintainability to AI-built products that become fragile past 100,000 lines of code.",
+  "key_points": [
+    "The service assigns 3 senior engineers for 1 week at a fixed $10,000 fee",
+    "It targets AI-built codebases exceeding 100,000 lines where changes frequently break features"
+  ],
+  "why_it_matters": "Demand for paid cleanup services highlights the technical debt and maintenance costs teams can face after scaling AI-generated software.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Large AI-generated codebases can accumulate fragile code that requires costly human engineering to repair.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://odra.dev/slopfix/",
@@ -26,6 +35,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:02Z"
 }

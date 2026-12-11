@@ -1,17 +1,26 @@
 {
   "id": "s-9d6f1edd7517",
   "slug": "german-ai-consortium-releases-soofi-s-an-open-30b-model-that-tops",
-  "title": "German AI consortium releases Soofi S, an open 30B model that tops benchmarks",
+  "title": "German consortium says GPQA questions entered Soofi S training data",
   "date": "2026-07-16T17:44:46Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "soofi-s",
+    "gpqa",
+    "the decoder"
+  ],
+  "summary": "Builders of Soofi S, an open German 30B model, disclosed through tech report version 3.0 that GPQA science benchmark questions had been mixed into training by accident. Community members found the problem when they inspected publicly released data. The consortium then pulled GPQA from its evaluation suite and recomputed every score.",
+  "key_points": [
+    "Soofi S is an open 30B model from a German consortium",
+    "GPQA exam items were accidentally present in the training set",
+    "Outsiders spotted the leak in publicly available data",
+    "The team dropped GPQA from scoring and recalculated results"
+  ],
+  "why_it_matters": "Corrected open-model scores give builders and buyers a clearer read on real capability.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "Open 30B model topping benchmarks expands access and open capabilities",
+    "score": 15,
+    "why": "Public data and a corrected report strengthen trust in open scores",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +45,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:47Z"
 }

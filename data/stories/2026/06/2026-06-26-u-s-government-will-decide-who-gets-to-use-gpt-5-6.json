@@ -5,11 +5,20 @@
   "date": "2026-06-26T18:23:14Z",
   "category": "policy",
   "tags": [
-    "gpt-5.6"
+    "gpt-5.6",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The U.S. government will determine which users or organizations are permitted to access GPT-5.6, according to a report from The Washington Post.",
+  "key_points": [
+    "The Washington Post reports that U.S. officials will control access to GPT-5.6"
+  ],
+  "why_it_matters": "Federal oversight of access to GPT-5.6 marks a direct government role in deciding who can deploy advanced AI models.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Government gatekeeping over GPT-5.6 access concentrates control and limits who can use advanced models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model/",
@@ -28,6 +37,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:58:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:58:40Z"
 }

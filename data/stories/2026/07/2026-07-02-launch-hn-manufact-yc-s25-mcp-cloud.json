@@ -1,17 +1,29 @@
 {
   "id": "s-a6b8b1089f0b",
   "slug": "launch-hn-manufact-yc-s25-mcp-cloud",
-  "title": "Launch HN: Manufact (YC S25) – MCP Cloud",
+  "title": "Manufact launches MCP Cloud for plugin marketplaces and analytics",
   "date": "2026-07-02T15:11:20Z",
   "category": "products",
   "tags": [
-    "mcp",
+    "manufact",
+    "mcp cloud",
+    "yc s25",
     "chatgpt",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Y Combinator S25 startup Manufact has launched MCP Cloud, according to the company. The service helps developers gain approval in plugin marketplaces for ChatGPT, Claude, and other platforms while offering MCP-focused analytics and evaluations across different harnesses and clients.",
+  "key_points": [
+    "Manufact is a YC S25 company launching MCP Cloud",
+    "The platform assists with approval in ChatGPT, Claude, and other plugin marketplaces",
+    "Users can track performance with MCP-first analytics and run evaluations across clients"
+  ],
+  "why_it_matters": "Teams building Model Context Protocol integrations get dedicated tools to publish, monitor, and test their plugins across major assistant ecosystems.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Better analytics and evaluation tools can improve the reliability of AI plugin ecosystems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://manufact.com",
@@ -34,6 +46,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:57:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:40Z"
 }

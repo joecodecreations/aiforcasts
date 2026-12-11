@@ -1,13 +1,25 @@
 {
   "id": "s-1ff584407ad8",
   "slug": "the-log-is-the-agent",
-  "title": "The Log is the Agent",
+  "title": "ActiveGraph makes the event log the agent source of truth",
   "date": "2026-07-05T02:57:38Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "activegraph"
+  ],
+  "summary": "An arXiv paper introduces ActiveGraph, a runtime that flips the usual agent stack. Rather than centering a model conversation loop and attaching logging later, it treats an append-only event log as authoritative state and builds the working graph as a deterministic projection of that log.",
+  "key_points": [
+    "ActiveGraph inverts typical model-first agent frameworks",
+    "The working graph is a deterministic projection of the log",
+    "Logging is primary rather than an observability add-on"
+  ],
+  "why_it_matters": "A log-centric runtime can make agent behavior easier to replay and audit.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Log-first agent design supports clearer, more auditable systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2605.21997",
@@ -26,6 +38,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:57:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:57:36Z"
 }

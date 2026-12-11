@@ -1,17 +1,24 @@
 {
   "id": "s-eaef28e1554a",
   "slug": "show-hn-clawk-give-coding-agents-a-disposable-linux-vm-not-your-laptop",
-  "title": "Show HN: Clawk – Give coding agents a disposable Linux VM, not your laptop",
+  "title": "Clawk isolates coding agents inside disposable Linux virtual machines",
   "date": "2026-07-13T14:02:03Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "clawk",
+    "linux",
+    "github"
+  ],
+  "summary": "A GitHub project called Clawk, hosted at clawkwork/clawk, lets developers run coding agents inside disposable Linux virtual machines instead of directly on their laptops, according to GitHub.",
+  "key_points": [
+    "Clawk is published on GitHub under the clawkwork/clawk repository",
+    "The tool runs coding agents in disposable Linux virtual machines rather than on host laptops"
+  ],
+  "why_it_matters": "Sandboxing coding agents in throwaway virtual machines limits the damage from unintended local file or system changes.",
   "outlook": {
     "side": "good",
-    "score": 50,
-    "why": "Disposable VMs isolate agents from host, security defense",
+    "score": 20,
+    "why": "Disposable virtual machines give developers a safer way to contain autonomous coding agents.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:56:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:56:29Z"
 }

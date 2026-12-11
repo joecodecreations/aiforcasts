@@ -31,6 +31,9 @@ _spec.loader.exec_module(si)
 
 PATH = "/consciousness/"
 CONTENT = Path(__file__).resolve().parent.parent / "content" / "essays" / "consciousness.yaml"
+# Articles that argue one idea from the theory, each at /consciousness/<slug>/ (content/essays/<slug>.yaml).
+ARTICLES = ["more-conscious-than-humans"]
+ARTICLE_FIGS = ("spectrum", "scale", "potential", "chain", "dials", "looks", "roadmap")
 WPM = 230
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -254,8 +257,9 @@ def build(ctx) -> None:
     profiles = [{**p, "dials": [{**d, **dial((p.get("values") or {}).get(d["key"], 0))} for d in dials.get("dials") or []]}
                 for p in dials.get("profiles") or []]
 
+    articles = [build_article(ctx, slug, c, figs, sources, params, profiles) for slug in ARTICLES]
     ctx.render(
-        "consciousness.html", PATH, title=title, description=description, og_image=og, og_type="article", jsonld=jsonld,
+        "consciousness.html", PATH, articles=articles, title=title, description=description, og_image=og, og_type="article", jsonld=jsonld,
         c=c, ideas=ideas, intro_html=mdx(c.get("intro")), conclusion_html=mdx(c.get("conclusion")),
         status_html=mdx(c.get("status"), inline=True), science=science, science_intro=mdx(science.get("intro")),
         sci_items=sci_items, sources=sources, faq=faq, figs=figs, profiles=profiles,
@@ -271,3 +275,68 @@ def build(ctx) -> None:
         "learning and experience; nine ideas, seven figures (including brain synapses vs AI parameter counts from Epoch AI), and a "
         "neutral summary of where the science stands (Integrated Information Theory, Global Workspace Theory, the 2025 "
         "Cogitate adversarial test, the 2023 AI consciousness indicators report, the perturbational complexity index).")
+
+
+def build_article(ctx, slug: str, essay: dict, figs: dict, sources: dict, params: dict | None, profiles: list) -> dict:
+    """One-idea article at /consciousness/<slug>/, reusing the essay's figures. Returns a card for the essay page."""
+    a = load_content(CONTENT.with_name(f"{slug}.yaml"))
+    path = f"/consciousness/{a.get('slug') or slug}/"
+    for key in ("title", "dek", "description", "intro", "sections", "conclusion"):
+        if not a.get(key):
+            raise ValueError(f"content/essays/{slug}.yaml: missing {key!r}")
+    notes = a.get("figure_notes") or {}
+    n_fig, sections = 0, []
+    for s in a["sections"]:
+        fig = s.get("figure")
+        if fig and fig not in ARTICLE_FIGS:
+            raise ValueError(f"{slug}: unknown figure {fig!r}")
+        if fig:
+            n_fig += 1
+        missing = [k for k in s.get("sources") or [] if k not in sources]
+        if missing:
+            raise ValueError(f"{slug}: unknown source keys {missing}")
+        sections.append({**s, "html": mdx(s.get("body")), "fig_n": n_fig if fig else None,
+                         "fig": dict(figs.get(fig) or {}, lede=notes.get(fig) or (figs.get(fig) or {}).get("lede")) if fig else None,
+                         "srcs": [dict(sources[k], key=k) for k in s.get("sources") or []]})
+    text = " ".join([a["intro"], a["conclusion"]] + [s.get("body") or "" for s in a["sections"]])
+    n_words = words(text)
+    published = a.get("published") or ctx.build_time.date()
+    updated = a.get("updated") or published
+    pub = published if isinstance(published, date) else date.fromisoformat(str(published))
+    upd = updated if isinstance(updated, date) else date.fromisoformat(str(updated))
+    page_url = ctx.abs_url(ctx.u(path))
+    og = ctx.abs_url(ctx.u(f"/static/img/og-{slug}.png"))
+    if not (Path(ctx.web) / f"static/img/og-{slug}.png").exists():
+        og = ctx.abs_url(ctx.u("/static/img/og-consciousness.png"))
+    desc = " ".join(str(a["description"]).split())
+    faq = [dict(f, a=" ".join(str(f["a"]).split())) for f in a.get("faq") or [] if f.get("q") and f.get("a")]
+    used = [k for s in sections for k in (s.get("sources") or [])]
+    if any(s.get("figure") == "scale" for s in sections):
+        used += [figs["scale"].get("neurons_src"), figs["scale"].get("synapses_src")]
+    cited = [dict(sources[k], key=k) for k in dict.fromkeys(k for k in used if k in sources)]
+    article = {
+        "@type": "Article", "@id": page_url + "#article", "headline": str(a["title"])[:110], "description": desc,
+        "url": page_url, "mainEntityOfPage": page_url, "image": [og], "datePublished": pub.isoformat(),
+        "dateModified": upd.isoformat(), "inLanguage": "en", "wordCount": n_words, "genre": "Opinion",
+        "author": {"@type": "Person", "name": a.get("author") or "Joey Sanchez",
+                   "url": ctx.abs_url(ctx.u("/about/joey-sanchez/"))},
+        "publisher": {"@id": f"{ctx.site_url}/#org"}, "isAccessibleForFree": True,
+        "isPartOf": {"@id": ctx.abs_url(ctx.u(PATH)) + "#article"},
+        "about": [{"@type": "Thing", "name": "Artificial consciousness"}, {"@type": "Thing", "name": "Consciousness"},
+                  {"@type": "Thing", "name": "Artificial intelligence"}],
+        "citation": [s["url"] for s in cited if s.get("url")],
+    }
+    crumbs = ctx.breadcrumbs_ld([("Home", "/"), ("Consciousness", PATH), (str(a["title"]), path)])
+    jsonld = ctx.ld(ctx.org_ld(), article, *( [faq_ld(page_url, faq)] if faq else [] ), crumbs)
+    scale = scale_figure(figs["scale"], sources, params) if figs.get("scale") else None
+    ctx.render(
+        "consciousness_article.html", path, title=str(a["title"]), description=desc, og_image=og, og_type="article",
+        jsonld=jsonld, a=a, sections=sections, intro_html=mdx(a["intro"]), conclusion_html=mdx(a["conclusion"]),
+        faq=faq, cited=cited, scale=scale, profiles=profiles, net=network(seed=29), essay_title=essay.get("title"),
+        read_min=max(1, round(n_words / WPM)), pub=pub, upd=upd,
+        pub_t=f"{MON[pub.month - 1]} {pub.day}, {pub.year}", upd_t=f"{MON[upd.month - 1]} {upd.day}, {upd.year}",
+        cx_css_v=ctx.asset_hash(Path(ctx.web) / "static/css/consciousness.css"),
+    )
+    ctx.sitemap.append((path, ctx.build_time, "monthly"))
+    ctx.llms.append(f"- [{a['title']}]({page_url}): {desc}")
+    return {"url": path, "title": a["title"], "dek": " ".join(str(a["dek"]).split()), "kicker": a.get("kicker")}

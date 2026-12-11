@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{# /consciousness/<slug>/ — one-idea articles built on the theory. Prose: content/essays/<slug>.yaml; figures are the
+   essay's own (web/templates/_cx_figs.html), renumbered for this page. No JS. #}
+{% from "_cx_figs.html" import fig_spectrum, fig_scale, fig_potential, fig_chain, fig_dials, fig_looks, fig_roadmap with context %}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/consciousness.css') }}?v={{ cx_css_v }}">
+<meta property="article:published_time" content="{{ pub.isoformat() }}">
+<meta property="article:modified_time" content="{{ upd.isoformat() }}">
+<meta name="author" content="{{ a.author }}">{% endblock %}
+
+{% block main %}
+<article class="cx cx-article" aria-labelledby="cx-title">
+<header class="cx-hero">
+  <svg class="cx-net" viewBox="0 0 {{ net.w }} {{ net.h }}" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+    <g class="cx-net-e">{% for e in net.edges %}<path d="{{ e.d }}" stroke-opacity="{{ e.o }}"/>{% endfor %}</g>
+    <g class="cx-net-n">{% for d in net.dots %}<circle cx="{{ d.x }}" cy="{{ d.y }}" r="{{ d.r }}" fill-opacity="{{ d.o }}"/>{% endfor %}</g>
+  </svg>
+  <div class="wrap cx-hero-in">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/consciousness/') }}">Consciousness</a> <span>/</span> <span>More conscious than us?</span></nav>
+    <p class="kicker cx-kicker">{{ a.kicker }}</p>
+    <h1 class="cx-title" id="cx-title">{{ a.title }}</h1>
+    <p class="cx-dek">{{ a.dek }}</p>
+    <p class="cx-byline">By <a href="{{ u('/about/joey-sanchez/') }}"><b>{{ a.author }}</b></a> <span aria-hidden="true">·</span> <time datetime="{{ pub.isoformat() }}">{{ pub_t }}</time>{% if upd != pub %} <span aria-hidden="true">·</span> updated <time datetime="{{ upd.isoformat() }}">{{ upd_t }}</time>{% endif %} <span aria-hidden="true">·</span> {{ read_min }} min read</p>
+    <p class="cx-status"><span class="cx-badge">Hypothesis</span> <span>An argument built on my theory, <a href="{{ u('/consciousness/') }}">{{ essay_title }}</a>. It's a working idea for discussion, not settled science.</span></p>
+  </div>
+</header>
+
+<div class="cx-body wrap">
+  <nav class="cx-toc" aria-labelledby="cx-toc-h">
+    <h2 class="cx-toc-h" id="cx-toc-h">In this article</h2>
+    <ol>
+      {% for s in sections %}<li><a href="#{{ s.id }}"><span class="cx-toc-n">{{ loop.index }}</span>{{ s.title }}</a></li>{% endfor %}
+    </ol>
+  </nav>
+
+  <section class="cx-col cx-prose cx-intro" aria-label="Introduction">
+    {{ intro_html|safe }}
+  </section>
+
+  {% for s in sections %}
+  <section class="cx-idea" id="{{ s.id }}" aria-labelledby="{{ s.id }}-h">
+    <div class="cx-col">
+      <p class="cx-idea-n">{{ loop.index }} of {{ sections|length }}</p>
+      <h2 class="cx-h2" id="{{ s.id }}-h">{{ s.title }}</h2>
+      <div class="cx-prose">{{ s.html|safe }}</div>
+      {% if s.pull %}<blockquote class="cx-pull"><p>{{ s.pull }}</p></blockquote>{% endif %}
+      {% if s.srcs %}<p class="cx-card-src">Sources: {% for r in s.srcs %}<a href="{{ r.url }}" rel="noopener">{{ r.short or r.text }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>{% endif %}
+    </div>
+    {% if s.figure == 'spectrum' %}{{ fig_spectrum(s.fig, n=s.fig_n) }}
+    {% elif s.figure == 'scale' and scale %}{{ fig_scale(s.fig, scale, n=s.fig_n) }}
+    {% elif s.figure == 'potential' %}{{ fig_potential(s.fig, n=s.fig_n) }}
+    {% elif s.figure == 'chain' %}{{ fig_chain(s.fig, n=s.fig_n, idea_base=u('/consciousness/')) }}
+    {% elif s.figure == 'dials' %}{{ fig_dials(s.fig, profiles, n=s.fig_n) }}
+    {% elif s.figure == 'looks' %}{{ fig_looks(s.fig, n=s.fig_n) }}
+    {% elif s.figure == 'roadmap' %}{{ fig_roadmap(s.fig, n=s.fig_n) }}
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <section class="cx-idea cx-conclusion" id="conclusion" aria-labelledby="conclusion-h">
+    <div class="cx-col">
+      <p class="cx-idea-n">Conclusion</p>
+      <h2 class="cx-h2" id="conclusion-h">The question is open</h2>
+      <div class="cx-prose">{{ conclusion_html|safe }}</div>
+      <p class="cx-author"><b>About the author.</b> <a href="{{ u('/about/joey-sanchez/') }}">Joey Sanchez</a> runs AIForcasts and publishes dated forecasts about where AI is heading. This article builds on his theory of consciousness; the full theory, with the science around it, is <a href="{{ u('/consciousness/') }}">here</a>.</p>
+    </div>
+  </section>
+</div>
+
+<div class="wrap cx-end">
+  {% if faq %}
+  <section class="faq cx-faq" id="faq" aria-labelledby="faq-h">
+    <h2 class="cx-h2" id="faq-h">Questions</h2>
+    {% for f in faq %}<details{% if loop.index <= 2 %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </section>
+  {% endif %}
+
+  {% if cited or (scale and scale.src) %}
+  <section class="cx-sources" id="sources" aria-labelledby="sources-h">
+    <h2 class="cx-h2" id="sources-h">Sources</h2>
+    <ol>
+      {% for s in cited %}<li><a href="{{ s.url }}" rel="noopener">{{ s.text }}</a></li>{% endfor %}
+      {% if scale and scale.src %}<li><a href="{{ scale.src.url }}" rel="noopener">{{ scale.src.citation or (scale.src.name ~ ', ' ~ scale.src.dataset) }}</a> Licensed {{ scale.src.license }}.</li>{% endif %}
+    </ol>
+  </section>
+  {% endif %}
+
+  <nav class="cx-next" aria-label="More from Joey">
+    <a class="cx-next-card" href="{{ u('/consciousness/') }}"><span>The full theory</span><b>{{ essay_title }} →</b><small>Nine ideas, seven figures and where the science stands.</small></a>
+    <a class="cx-next-card" href="{{ u('/predictions/') }}"><span>More from Joey</span><b>Joey’s AI predictions →</b><small>Why superintelligence is the only way through, with confidence on every call.</small></a>
+  </nav>
+</div>
+</article>
+{% endblock %}

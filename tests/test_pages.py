@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -387,5 +388,13 @@ def test_consciousness_page_renders(tmp_path, monkeypatch, with_params):
     assert g["Article"]["author"] == {"@type": "Person", "name": "Joey Sanchez"}
     assert g["Article"]["headline"] == "Consciousness as an emergent and scalable property of intelligence"
     assert [i["name"] for i in g["BreadcrumbList"]["itemListElement"]] == ["Home", "Predictions", "Consciousness"]
-    assert ctx.sitemap and ctx.sitemap[0][0] == cx.PATH
-    assert ctx.llms and "Joey Sanchez" in ctx.llms[0]
+    paths = [s[0] for s in ctx.sitemap]
+    assert cx.PATH in paths and "/consciousness/more-conscious-than-humans/" in paths
+    assert any("Joey Sanchez" in line for line in ctx.llms)
+    # the one-idea article: own page, linked from the essay, figures renumbered from 1
+    art = ctx.out["/consciousness/more-conscious-than-humans/"]
+    assert 'href="/consciousness/more-conscious-than-humans/"' in html
+    assert art.count("<h1") == 1 and "AI might become more conscious than we are" in art
+    assert 'id="fig-spectrum"' in art and ">Figure 1<" in art and 'href="/consciousness/#idea-1"' in art
+    ga = {n["@type"]: n for n in json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', art, re.S).group(1))["@graph"]}
+    assert ga["Article"]["author"]["name"] == "Joey Sanchez" and ga["FAQPage"]["mainEntity"]

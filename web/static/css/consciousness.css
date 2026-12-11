@@ -1384,3 +1384,14 @@ a.cx-row-sub:hover {
     grid-template-columns:1fr;
   }
 }
+
+/* ---------- links to one-idea articles (/consciousness/<slug>/) */
+.cx .cx-feature { display: flex; flex-direction: column; gap: 8px; margin: 22px 0 0; padding: 22px 26px; border-radius: 16px; text-decoration: none; color: #eef0ff; background: radial-gradient(700px 260px at 92% 0%, rgba(131, 120, 255, .42), transparent 60%), linear-gradient(135deg, #0f1230, #1b1744); box-shadow: 0 14px 34px rgba(16, 24, 40, .16); }
+.cx .cx-feature:hover { color: #fff; }
+.cx .cx-feature-k { font: 800 12px/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: #b9b3ff; }
+.cx .cx-feature-t { font: 800 clamp(22px, 2.6vw, 30px)/1.15 var(--sans); letter-spacing: -.02em; color: #fff; }
+.cx .cx-feature-d { font-size: 16.5px; line-height: 1.55; color: #d6d8f5; max-width: 70ch; }
+.cx .cx-feature-go { font-weight: 800; color: #fff; margin-top: 2px; }
+.cx .cx-feature-go::after { content: " →"; }
+.cx .cx-more { margin: 18px 0 0; font: 700 16px/1.4 var(--sans); }
+.cx-article .cx-byline a { color: inherit; }

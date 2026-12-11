@@ -205,6 +205,7 @@
 .pk-consc-d { font-size: 17px; line-height: 1.55; max-width: 72ch; color: #d6d8f5; }
 .pk-consc-go { font-weight: 800; color: #fff; }
 .pk-consc-go::after { content: " →"; }
+.pk-consc-more { margin: 12px 4px 0; font: 700 16px/1.4 var(--sans); }
 .pk-arts { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
 .pk-art { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px 18px; }
 .pk-art h3 { font: 800 20px/1.25 var(--sans); margin: 4px 0 8px; }

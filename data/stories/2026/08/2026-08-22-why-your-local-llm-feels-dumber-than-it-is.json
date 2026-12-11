@@ -1,13 +1,19 @@
 {
   "id": "s-c0f9d10986f5",
   "slug": "why-your-local-llm-feels-dumber-than-it-is",
-  "title": "Why your local LLM feels dumber than it is",
+  "title": "Why local LLMs can underperform due to inference hazards",
   "date": "2026-08-22T18:14:16Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "level1techs"
+  ],
+  "summary": "A technical post on Level1Techs Forums investigates why locally run language models, often downloaded in quantized form, can perform worse than users expect based on online praise. The author presents a series of experiments designed to show how implementation-specific inference hazards affect model output.",
+  "key_points": [
+    "The Level1Techs Forums post examines why downloaded local models often disappoint users",
+    "Many users run quantized versions of models discussed on forums, Reddit, Discord, and YouTube",
+    "A technical series of experiments tests the effect of implementation-specific inference hazards"
+  ],
+  "why_it_matters": "Understanding inference-level bugs and quantization pitfalls helps developers and enthusiasts get accurate performance from locally hosted language models.",
   "sources": [
     {
       "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917",
@@ -30,6 +36,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:59Z"
 }

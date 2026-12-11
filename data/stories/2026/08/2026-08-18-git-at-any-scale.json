@@ -1,13 +1,19 @@
 {
   "id": "s-cb08e9af981e",
   "slug": "git-at-any-scale",
-  "title": "Git at any scale",
+  "title": "Cursor publishes note on Git at large scale",
   "date": "2026-08-18T16:26:56Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cursor",
+    "git"
+  ],
+  "summary": "According to Cursor, the company published a piece on using Git when projects grow to a large scale. Cursor presented the topic as relevant for teams managing substantial codebases.",
+  "key_points": [
+    "Cursor published a note on Git at large scale",
+    "The piece came directly from Cursor"
+  ],
+  "why_it_matters": "Cursor users get guidance on keeping Git workable as their repositories expand.",
   "sources": [
     {
       "url": "https://cursor.com/blog/git-at-any-scale",
@@ -30,6 +36,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

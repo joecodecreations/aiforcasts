@@ -3,14 +3,17 @@
   "slug": "deepseek-harness-developer-preview",
   "title": "DeepSeek Harness developer preview",
   "date": "2026-08-13T12:58:02Z",
-  "category": "models",
+  "category": "products",
   "tags": [
     "deepseek",
-    "github"
+    "deepseek harness"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to DeepSeek, a developer preview of DeepSeek Harness is now available. The announcement names the preview DeepSeek Harness and presents it for developer use.",
+  "key_points": [
+    "DeepSeek announced a developer preview of DeepSeek Harness",
+    "The preview is presented for developer use"
+  ],
+  "why_it_matters": "Developers following DeepSeek can start evaluating DeepSeek Harness in preview form.",
   "sources": [
     {
       "url": "https://deepseek.com/harness/en/",
@@ -29,6 +32,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:21Z"
 }

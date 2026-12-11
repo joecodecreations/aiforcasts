@@ -5,11 +5,15 @@
   "date": "2026-08-22T14:54:07Z",
   "category": "companies",
   "tags": [
-    "elevenlabs"
+    "elevenlabs",
+    "twelvelabs",
+    "thirteenlabs"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article published on quantumi.sh focuses on ElevenLabs, TwelveLabs, and ThirteenLabs. The piece brings the three similarly named organizations together under a single headline.",
+  "key_points": [
+    "quantumi.sh published a piece titled ElevenLabs, TwelveLabs, ThirteenLabs"
+  ],
+  "why_it_matters": "Coverage comparing similarly named AI companies helps readers distinguish between separate firms operating in the sector.",
   "sources": [
     {
       "url": "https://quantumi.sh/public/labs.html",
@@ -28,6 +32,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:59Z"
 }

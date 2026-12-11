@@ -5,11 +5,16 @@
   "date": "2026-08-20T14:08:09Z",
   "category": "hacking",
   "tags": [
-    "claude"
+    "claude",
+    "pine time"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to mikekasberg.com, Claude was used to hack a Pine Time smart watch. The device costs $27 and relies on open source firmware.",
+  "key_points": [
+    "Pine Time smart watch is priced at $27",
+    "The watch relies on open source firmware",
+    "Claude was used for the hacking work"
+  ],
+  "why_it_matters": "Builders can pair inexpensive open-firmware watches with Claude for hands-on hardware security work.",
   "sources": [
     {
       "url": "https://www.mikekasberg.com/blog/2026/08/19/hacking-with-claude-on-a-27-smart-watch.html",
@@ -32,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:28Z"
 }

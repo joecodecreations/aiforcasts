@@ -1,15 +1,19 @@
 {
   "id": "s-c39ef5a33b71",
   "slug": "degraded-performance-for-multiple-models",
-  "title": "Degraded performance for multiple models",
+  "title": "Anthropic reports degraded performance across multiple models",
   "date": "2026-08-18T16:28:20Z",
   "category": "models",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic's status page reported degraded performance affecting multiple Claude models. The company logged the incident on its Claude status page for users to track.",
+  "key_points": [
+    "Anthropic flagged degraded performance on its status page",
+    "Multiple Claude models were affected"
+  ],
+  "why_it_matters": "Builders and users relying on Claude may face slower or unreliable responses while the issue lasts.",
   "sources": [
     {
       "url": "https://status.claude.com/incidents/q7txxvbsftgq",
@@ -28,6 +32,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

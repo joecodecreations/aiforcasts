@@ -1,0 +1,50 @@
+{
+  "id": "s-9a9856c86d17",
+  "slug": "perplexity-and-cloudflare-decision-models-carry-china-bias",
+  "title": "Perplexity and Cloudflare decision models carry China bias",
+  "date": "2026-11-29T15:38:02Z",
+  "category": "safety",
+  "tags": [
+    "perplexity",
+    "cloudflare",
+    "qwen",
+    "hirundo",
+    "china"
+  ],
+  "summary": "According to Hirundo, decision models built on Qwen and used by Cloudflare, Perplexity and other providers place limits on queries involving China. Hirundo reports that a patch it developed lowers that bias by 46% to 82% across 17 tested models without reducing safety or accuracy.",
+  "key_points": [
+    "Decision models built on Qwen from Cloudflare, Perplexity and other companies limit China-related queries",
+    "A patch from Hirundo reduces that bias by 46% to 82% across 17 models",
+    "Hirundo says the fix preserves both accuracy and safety"
+  ],
+  "why_it_matters": "Organizations relying on Qwen-based decision models can face unintended restrictions on China-related requests, while targeted patches may reduce that bias without harming performance.",
+  "sources": [
+    {
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "publisher": "hirundo.io",
+      "date": "2026-11-29T15:38:02Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.prod.website-files.com/660fce732403d63a75c55289/6b0c40d4c07ceaf6b5f70e06_Blog%20cover%203%202%20(blog%20header)%401x.png",
+    "alt": "Perplexity and Cloudflare decision models carry China bias",
+    "credit": "hirundo.io"
+  },
+  "signals": {
+    "hn_id": "50688934",
+    "hn_points": 114,
+    "hn_comments": 97,
+    "feed_ids": [],
+    "description": "Qwen-based decision models from Perplexity, Cloudflare and others restrict China-related requests. Hirundo's patch cuts the bias 46–82% in 17 models, with no accuracy or safety loss."
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:28:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:28:46Z"
+}

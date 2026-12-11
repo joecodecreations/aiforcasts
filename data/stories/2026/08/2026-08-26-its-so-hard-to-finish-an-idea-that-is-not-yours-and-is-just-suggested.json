@@ -1,13 +1,18 @@
 {
   "id": "s-8ea489af9c74",
   "slug": "its-so-hard-to-finish-an-idea-that-is-not-yours-and-is-just-suggested",
-  "title": "It’s so hard to finish an idea that is not yours and is just suggested by AI",
+  "title": "Writer argues AI-assisted Obsidian workflows are a dead end",
   "date": "2026-08-26T15:30:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "obsidian"
+  ],
+  "summary": "In a post on Simon Späti's Second Brain, the author argues that using Obsidian with AI to boost productivity is a dead end. The essay contends that it is difficult to complete an idea when it originates from an AI suggestion rather than the writer.",
+  "key_points": [
+    "Simon Späti's Second Brain criticizes the trend of pairing Obsidian with AI for productivity",
+    "The author argues that ideas suggested by AI are harder to see through to completion"
+  ],
+  "why_it_matters": "Skepticism from productivity writers underscores ongoing debate over whether AI note-taking tools genuinely help people finish creative and intellectual work.",
   "sources": [
     {
       "url": "https://www.ssp.sh/brain/using-obsidian-with-ai/",
@@ -30,6 +35,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:09Z"
 }

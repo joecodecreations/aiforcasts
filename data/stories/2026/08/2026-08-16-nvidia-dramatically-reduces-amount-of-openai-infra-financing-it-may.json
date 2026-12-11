@@ -1,16 +1,20 @@
 {
   "id": "s-d7a5fddc6fe9",
   "slug": "nvidia-dramatically-reduces-amount-of-openai-infra-financing-it-may",
-  "title": "Nvidia dramatically reduces amount of OpenAI infra financing it may guarantee",
+  "title": "Nvidia reduces OpenAI infrastructure financing it may guarantee",
   "date": "2026-08-16T21:07:10Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "nvidia",
-    "openai"
+    "openai",
+    "reuters"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Reuters, Nvidia has sharply cut how much OpenAI infrastructure financing it may guarantee. The report covers Nvidia's possible backing for OpenAI computing build-out costs.",
+  "key_points": [
+    "Reuters says Nvidia cut its potential OpenAI infrastructure financing guarantee",
+    "The story concerns backing for OpenAI computing infrastructure"
+  ],
+  "why_it_matters": "A smaller Nvidia guarantee would change how OpenAI funds data-center capacity.",
   "sources": [
     {
       "url": "https://www.reuters.com/business/nvidia-scales-back-250-billion-openai-data-center-guarantee-wsj-reports-2026-08-14/",
@@ -29,6 +33,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

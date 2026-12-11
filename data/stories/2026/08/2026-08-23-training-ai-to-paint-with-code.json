@@ -1,13 +1,18 @@
 {
   "id": "s-b832fd5e0972",
   "slug": "training-ai-to-paint-with-code",
-  "title": "Training AI to Paint with Code",
+  "title": "Training AI to paint with code",
   "date": "2026-08-23T19:39:29Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "brooklyn"
+  ],
+  "summary": "According to surya.website, a Brooklyn creative who works in design and technology describes teaching AI systems to create paintings through code.",
+  "key_points": [
+    "surya.website covers teaching AI systems to paint through code",
+    "The author works in design and creative technology from Brooklyn"
+  ],
+  "why_it_matters": "Practitioners can apply AI to visual art by generating paintings through code.",
   "sources": [
     {
       "url": "https://surya.website/rling-qwen-to-paint-with-code",
@@ -30,6 +35,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:48Z"
 }

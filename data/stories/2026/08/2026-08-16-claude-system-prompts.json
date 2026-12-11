@@ -1,15 +1,22 @@
 {
   "id": "s-9ffac573dcb5",
   "slug": "claude-system-prompts",
-  "title": "Claude: System Prompts",
+  "title": "Anthropic publishes updates to Claude system prompts",
   "date": "2026-08-16T12:48:21Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude.ai",
+    "ios",
+    "android"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has posted updates detailing changes to the core system prompts used by Claude. According to Anthropic, the published revisions apply across the claude.ai web interface as well as the Claude mobile apps for iOS and Android.",
+  "key_points": [
+    "Anthropic released documentation covering updates to Claude's core system prompts",
+    "The prompt changes apply to claude.ai and the Claude iOS and Android apps"
+  ],
+  "why_it_matters": "Publishing system prompt changes gives users and developers visibility into the instructions shaping Claude's behavior across web and mobile.",
   "sources": [
     {
       "url": "https://platform.claude.com/docs/en/release-notes/system-prompts",
@@ -32,6 +39,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

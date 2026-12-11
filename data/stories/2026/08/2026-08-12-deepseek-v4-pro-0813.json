@@ -1,16 +1,20 @@
 {
   "id": "s-fbdfaa10f2aa",
   "slug": "deepseek-v4-pro-0813",
-  "title": "DeepSeek V4 Pro 0813",
+  "title": "DeepSeek V4 Pro 0813 listed on OpenRouter with token pricing",
   "date": "2026-08-12T16:04:50Z",
   "category": "models",
   "tags": [
-    "deepseek-v4",
-    "deepseek"
+    "deepseek",
+    "deepseek v4 pro 0813",
+    "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek V4 Pro 0813 is available on openrouter.ai as a large-scale mixture-of-experts model developed by DeepSeek. According to openrouter.ai, usage is priced at $0.1386 per million input tokens and $0.4158 per million output tokens.",
+  "key_points": [
+    "DeepSeek V4 Pro 0813 uses a large-scale mixture-of-experts architecture",
+    "OpenRouter lists the model at $0.1386 per million input tokens and $0.4158 per million output tokens"
+  ],
+  "why_it_matters": "Published per-token rates let engineering teams estimate costs before integrating DeepSeek V4 Pro 0813 into production workloads.",
   "sources": [
     {
       "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
@@ -33,6 +37,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:38Z"
 }

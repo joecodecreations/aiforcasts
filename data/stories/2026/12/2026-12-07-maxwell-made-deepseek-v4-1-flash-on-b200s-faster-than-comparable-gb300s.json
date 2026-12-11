@@ -1,0 +1,40 @@
+{
+  "id": "s-7dc40c65088a",
+  "slug": "maxwell-made-deepseek-v4-1-flash-on-b200s-faster-than-comparable-gb300s",
+  "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+  "date": "2026-12-07T08:28:33Z",
+  "category": "hardware",
+  "tags": [
+    "deepseek-v4.1",
+    "deepseek",
+    "nvidia",
+    "blackwell"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "publisher": "doubleAI",
+      "date": "2026-12-07T08:28:33Z"
+    }
+  ],
+  "image": {
+    "url": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
+    "alt": "Chart of output throughput per GPU against p90 end-to-end speed per user for DeepSeek-V4.1-Flash on B200. Maxwell's line sits above vLLM and SGLang at every load, from 1 to 1,024 concurrent agents.",
+    "credit": "doubleAI"
+  },
+  "signals": {
+    "hn_id": "50792703",
+    "hn_points": 112,
+    "hn_comments": 39,
+    "feed_ids": [],
+    "description": "Maxwell optimised DeepSeek-V4.1-Flash serving for NVIDIA B200s. On AgentX it is the fastest known B200 serving, ahead of every comparable published GB300 setup."
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:27:01Z"
+}

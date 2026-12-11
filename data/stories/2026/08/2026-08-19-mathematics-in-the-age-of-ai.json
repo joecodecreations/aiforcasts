@@ -4,10 +4,17 @@
   "title": "Mathematics in the age of AI",
   "date": "2026-08-19T15:14:25Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "international-congress-of-mathematicians"
+  ],
+  "summary": "An arXiv essay based on a public lecture at the 2026 International Congress of Mathematicians asks how the field should respond once AI can perform research-level math. The author assumes those abilities will arrive and focuses on what that means for the community.",
+  "key_points": [
+    "Essay draws on a 2026 International Congress of Mathematicians lecture",
+    "It assumes AI will reach research-level mathematical work",
+    "Focus is how mathematicians should respond as a community"
+  ],
+  "why_it_matters": "Helps mathematicians plan how research practice may change as AI reaches research-level tasks.",
   "sources": [
     {
       "url": "https://arxiv.org/abs/2608.16753",
@@ -26,6 +33,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:28Z"
 }

@@ -1,13 +1,21 @@
 {
   "id": "s-5d36aa2deb2b",
   "slug": "i-built-a-low-latency-ai-companion-that-plays-skyrim-with-me",
-  "title": "I built a low-latency AI companion that plays Skyrim with me",
+  "title": "Varkos: a low-latency AI companion built to play Skyrim",
   "date": "2026-08-23T23:18:17Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "varkos",
+    "skyrim",
+    "pantelis kalogiros"
+  ],
+  "summary": "Pantelis Kalogiros describes building Varkos, a low-latency AI companion meant to play Skyrim alongside a person. The system is designed to follow complex instructions and to change over time through shared play.",
+  "key_points": [
+    "Varkos is a low-latency AI companion for Skyrim",
+    "It follows complex instructions during play",
+    "Shared experiences shape how the companion evolves"
+  ],
+  "why_it_matters": "Game companions that keep pace with live play show how AI can sit inside long, interactive entertainment sessions.",
   "sources": [
     {
       "url": "https://pantel.is/projects/ai-gaming-companion/",
@@ -30,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:48Z"
 }

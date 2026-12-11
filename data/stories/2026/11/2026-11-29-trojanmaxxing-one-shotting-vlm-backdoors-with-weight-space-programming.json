@@ -1,0 +1,43 @@
+{
+  "id": "s-abb9f28457f6",
+  "slug": "trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-programming",
+  "title": "TrojanMaxxing uses weight-space programming to insert VLM backdoors",
+  "date": "2026-11-29T17:12:02Z",
+  "category": "hacking",
+  "tags": [
+    "trojanmaxxing",
+    "arxiv"
+  ],
+  "summary": "A paper on arXiv titled TrojanMaxxing examines inserting backdoors into vision-language models in a single attempt using weight-space programming. The technique relies on large language models that inspect another neural network's weights, interpret what they compute, and edit them directly from a natural-language goal without gradient-based optimization. Previously, weight-space programming has been applied to improve model performance in math.",
+  "key_points": [
+    "The arXiv paper TrojanMaxxing targets vision-language models with one-shot backdoors",
+    "Weight-space programming lets LLMs inspect and edit neural network weights directly",
+    "The method modifies weights from natural-language objectives without gradient-based optimization"
+  ],
+  "why_it_matters": "Direct weight editing by LLMs creates a new backdoor attack vector that model developers and auditors must defend against.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "publisher": "arXiv",
+      "date": "2026-11-29T17:12:02Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "50689903",
+    "hn_points": 256,
+    "hn_comments": 82,
+    "feed_ids": [],
+    "description": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math…"
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:28:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:28:46Z"
+}

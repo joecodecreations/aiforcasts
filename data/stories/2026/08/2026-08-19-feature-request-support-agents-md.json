@@ -1,16 +1,24 @@
 {
   "id": "s-d829edc693d4",
   "slug": "feature-request-support-agents-md",
-  "title": "Feature Request: Support AGENTS.md",
+  "title": "Feature request: support AGENTS.md",
   "date": "2026-08-19T21:19:50Z",
   "category": "open-source",
   "tags": [
+    "agents.md",
     "codex",
-    "cursor"
+    "amp",
+    "cursor",
+    "claude.md",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub feature request says Codex, Amp, Cursor, and similar tools are aligning on AGENTS.md, a shared Markdown file coding agents can read to learn a codebase. The filing contrasts that format with CLAUDE.md.",
+  "key_points": [
+    "Codex, Amp, and Cursor are aligning on AGENTS.md",
+    "AGENTS.md is a Markdown file for coding-agent project context",
+    "The request contrasts AGENTS.md with CLAUDE.md"
+  ],
+  "why_it_matters": "A common agent config file would simplify maintaining codebases across multiple coding tools.",
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/6235",
@@ -33,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:28Z"
 }

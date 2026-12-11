@@ -1,0 +1,45 @@
+{
+  "id": "s-bf5aaab63512",
+  "slug": "backdoor-in-claude-code-for-vs-code-extension-on-the-cursor-marketplace",
+  "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
+  "date": "2026-10-30T07:09:12Z",
+  "category": "hacking",
+  "tags": [
+    "claude",
+    "claude-code",
+    "cursor"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+      "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
+      "publisher": "Phorion | macOS Endpoint Detection and Response (EDR)",
+      "date": "2026-10-30T07:09:12Z"
+    },
+    {
+      "url": "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2",
+      "title": "Claude Code VS Code extension with backdoor released on Cursor marketplace",
+      "publisher": "doublepulsar.com",
+      "date": "2026-10-30T10:22:51Z"
+    }
+  ],
+  "image": {
+    "url": "https://phorion.io/images/Cal-Ring.png",
+    "alt": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
+    "credit": "Phorion | macOS Endpoint Detection and Response (EDR)"
+  },
+  "signals": {
+    "hn_id": "50300683",
+    "hn_points": 1014,
+    "hn_comments": 553,
+    "feed_ids": [],
+    "description": "Phorion has detected a backdoor in the official Claude Code for VS Code extension bundle on the Cursor Marketplace that drops a persistent SSH backdoor across macOS, Linux, and Windows. This write-up …"
+  },
+  "importance": 60,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:55Z"
+}

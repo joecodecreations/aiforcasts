@@ -1,16 +1,21 @@
 {
   "id": "s-0f2dda7c9a41",
   "slug": "anthropic-s-watermark-text-adulteration-in-claude-is-a-perversion-of",
-  "title": "Anthropic's ‘watermark’ text adulteration in Claude is a perversion of writing",
+  "title": "Daring Fireball criticizes Anthropic watermarking in Claude",
   "date": "2026-08-16T21:53:43Z",
   "category": "companies",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "daring fireball"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Daring Fireball criticizes Anthropic for embedding hidden provenance clues in Claude's output. The author argues that any loss of clarity, coherence, meaning, or quality to mark text as machine-made is unacceptable. In that view, only the user's needs should shape text written for them, and watermarking that undercuts writing quality is called a perversion of the craft.",
+  "key_points": [
+    "Daring Fireball attacks Anthropic watermarking in Claude-generated text",
+    "The critic says hidden provenance marks must not harm writing quality",
+    "Only the recipient's needs should guide text produced for them"
+  ],
+  "why_it_matters": "Claude users and writers face a live debate over whether provenance marks should alter generated prose.",
   "sources": [
     {
       "url": "https://daringfireball.net/2026/08/anthropics_watermark_text_adulteration_in_claude_is_a_perversion_of_writing",
@@ -29,6 +34,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

@@ -1,13 +1,20 @@
 {
   "id": "s-3e834173ba77",
   "slug": "serve-markdown-to-ai-agents-with-accept-headers",
-  "title": "Serve Markdown to AI Agents with Accept Headers",
+  "title": "Serve Markdown to AI agents using Accept headers",
   "date": "2026-08-26T19:45:59Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "acceptmarkdown.com",
+    "markdown",
+    "html"
+  ],
+  "summary": "According to acceptmarkdown.com, websites can deliver Markdown to AI agents and large language models by using the Accept: text/markdown HTTP header. Under this approach, standard web browsers continue receiving HTML pages while automated agents receive clean Markdown.",
+  "key_points": [
+    "Websites can use the Accept: text/markdown header to send Markdown to AI agents and LLMs",
+    "Standard browsers still receive HTML while agents get clean Markdown"
+  ],
+  "why_it_matters": "Returning clean Markdown directly to agents gives web publishers a way to serve machine-readable content without changing the HTML experience for human visitors.",
   "sources": [
     {
       "url": "https://acceptmarkdown.com/",
@@ -30,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:09Z"
 }

@@ -1,15 +1,18 @@
 {
   "id": "s-8f4802b23876",
   "slug": "ai-at-home-part-1-a-box-of-scraps",
-  "title": "AI At Home Part 1: A Box Of Scraps",
+  "title": "AI at home part 1: a box of scraps",
   "date": "2026-08-13T16:22:05Z",
   "category": "hardware",
   "tags": [
     "data-centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on jdagostino.github.io makes the case for putting a data center in every house. It appears as the first installment in an AI At Home series.",
+  "key_points": [
+    "jdagostino.github.io published AI At Home Part 1",
+    "The post argues every house should have a data center"
+  ],
+  "why_it_matters": "Home compute experiments shape how hobbyists try local AI hardware outside cloud data centers.",
   "sources": [
     {
       "url": "https://jdagostino.github.io/ai-pt1-box-o-scraps/index.html",
@@ -32,6 +35,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:21Z"
 }

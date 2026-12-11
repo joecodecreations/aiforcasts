@@ -1,13 +1,19 @@
 {
   "id": "s-1130499a9347",
   "slug": "i-m-becoming-ai-blind",
-  "title": "I'm becoming AI-blind",
+  "title": "Author says AI-written work docs no longer hold focus",
   "date": "2026-08-21T11:48:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "cymerys"
+  ],
+  "summary": "According to a post on cymerys.com, the writer has started noticing spells at work when a colleague’s document looks readable yet the mind will not lock onto what it says. After reviewing those moments, they decided the common thread was clear signs of AI authorship in the text. The essay calls this learned pullback becoming AI-blind, a habit of skimming past writing that carries that mark.",
+  "key_points": [
+    "Writer loses focus on workplace docs that look AI-generated",
+    "Each such episode traced back to clear AI authorship marks",
+    "cymerys.com post names the habit becoming AI-blind"
+  ],
+  "why_it_matters": "Teams that rely on AI-drafted documents may find readers skim or ignore that writing at work.",
   "sources": [
     {
       "url": "https://cymerys.com/w/im-becoming-ai-blind",
@@ -26,6 +32,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:54Z"
 }

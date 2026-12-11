@@ -1,16 +1,19 @@
 {
   "id": "s-dd378ea08187",
   "slug": "gemini-3-7-flash",
-  "title": "Gemini 3.7 Flash",
+  "title": "Google launches Gemini 3.7 Flash",
   "date": "2026-08-13T17:23:22Z",
   "category": "models",
   "tags": [
-    "gemini-3.7",
-    "gemini"
+    "google",
+    "gemini 3.7 flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has introduced Gemini 3.7 Flash, calling it its strongest workhorse model so far for coding and agent tasks. The announcement comes from Google.",
+  "key_points": [
+    "Google released Gemini 3.7 Flash",
+    "Positioned as a workhorse for coding and agents"
+  ],
+  "why_it_matters": "Developers gain another Google model option aimed at coding and agent workloads.",
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
@@ -33,6 +36,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:21Z"
 }

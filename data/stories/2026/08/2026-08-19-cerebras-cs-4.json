@@ -1,16 +1,19 @@
 {
   "id": "s-1d17b12bb91e",
   "slug": "cerebras-cs-4",
-  "title": "Cerebras CS-4",
+  "title": "Cerebras introduces CS-4 rack-scale AI accelerator",
   "date": "2026-08-19T00:28:18Z",
   "category": "hardware",
   "tags": [
     "cerebras",
-    "scale-ai"
+    "cerebras cs-4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cerebras has introduced the Cerebras CS-4, a rack-scale AI accelerator built for hyperscale and disaggregated inference, according to cerebras.ai. The company states the system delivers up to 30x the performance of GPU-based systems.",
+  "key_points": [
+    "Cerebras CS-4 is a rack-scale AI accelerator designed for hyperscale and disaggregated inference",
+    "Cerebras says the system runs up to 30x faster than GPU systems"
+  ],
+  "why_it_matters": "Faster rack-scale inference hardware gives hyperscale AI operators an alternative to GPU clusters for serving models at scale.",
   "sources": [
     {
       "url": "https://www.cerebras.ai/cs4",
@@ -33,6 +36,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:27Z"
 }

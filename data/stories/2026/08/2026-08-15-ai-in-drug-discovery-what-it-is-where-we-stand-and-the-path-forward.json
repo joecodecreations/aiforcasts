@@ -4,10 +4,15 @@
   "title": "AI in drug discovery – what it is, where we stand and the path forward",
   "date": "2026-08-15T19:12:53Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "science"
+  ],
+  "summary": "According to Science, a review examines how AI is used in drug discovery, the field’s current standing and possible next steps.",
+  "key_points": [
+    "Science published a review on AI applied to drug discovery",
+    "The piece covers what the approach is and where the field stands"
+  ],
+  "why_it_matters": "Drug researchers and developers get a Science-backed map of AI’s role in discovery work.",
   "sources": [
     {
       "url": "https://www.science.org/content/blog-post/so-how-ai-drug-discovery-doing-really",
@@ -26,6 +31,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

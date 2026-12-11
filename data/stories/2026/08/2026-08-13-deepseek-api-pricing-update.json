@@ -1,16 +1,19 @@
 {
   "id": "s-343822196c2c",
   "slug": "deepseek-api-pricing-update",
-  "title": "DeepSeek API Pricing Update",
+  "title": "DeepSeek updates API pricing and launches DeepSeek-V4-Pro",
   "date": "2026-08-13T12:49:21Z",
   "category": "models",
   "tags": [
     "deepseek",
-    "deepseek-v4"
+    "deepseek-v4-pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek announced an update to its API pricing alongside the release of DeepSeek-V4-Pro, according to a notice from DeepSeek. The company rolled out the new model on August 13, 2026.",
+  "key_points": [
+    "DeepSeek released its DeepSeek-V4-Pro model",
+    "The company also issued an update to its API pricing"
+  ],
+  "why_it_matters": "Developers using the DeepSeek API have a new model option and updated pricing terms to evaluate for their applications.",
   "sources": [
     {
       "url": "https://api-docs.deepseek.com/news/news260813/",
@@ -29,6 +32,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:38Z"
 }

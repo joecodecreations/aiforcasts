@@ -1,0 +1,37 @@
+{
+  "id": "s-605a80a50559",
+  "slug": "openai-seems-to-be-silently-re-enabling-model-training-on-codex-chats",
+  "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+  "date": "2026-11-03T14:53:41Z",
+  "category": "products",
+  "tags": [
+    "openai",
+    "codex",
+    "claude",
+    "claude-code",
+    "chatgpt"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50352757",
+      "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+      "publisher": "Hacker News",
+      "date": "2026-11-03T14:53:41Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "50352757",
+    "hn_points": 536,
+    "hn_comments": 162,
+    "feed_ids": [],
+    "description": "My company is pretty paranoid about leaking IP to the frontier labs through prompts, so we've all been diligent about disabling data sharing in Codex/Claude Code/etc. But yesterday my coworkers and I noticed that the setting had been silently reenabled in Codex. None of us knowingly opted back in. You can check your settings here: https://chatgpt.com/settings/data-controls. Look for \"Improve the…"
+  },
+  "importance": 46,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:55Z"
+}

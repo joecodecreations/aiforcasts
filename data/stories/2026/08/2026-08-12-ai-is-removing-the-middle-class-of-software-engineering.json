@@ -1,13 +1,18 @@
 {
   "id": "s-52fa033e5f1f",
   "slug": "ai-is-removing-the-middle-class-of-software-engineering",
-  "title": "AI is removing the middle class of software engineering?",
+  "title": "AI speeds collapse for teams with weak engineering culture",
   "date": "2026-08-12T13:20:05Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "florian herrengt"
+  ],
+  "summary": "Software projects that lack strong engineering habits break down more quickly when AI is in the mix, according to a post on Florian Herrengt’s blog. The piece links that faster failure to pressure on the middle layer of software engineering roles.",
+  "key_points": [
+    "Weak engineering culture leads to faster project failure with AI",
+    "The post ties that pattern to mid-level software engineering work"
+  ],
+  "why_it_matters": "Engineering managers must strengthen review and design practices as AI tooling spreads through teams.",
   "sources": [
     {
       "url": "https://blog.florianherrengt.com/ai-removing-middle-class-software-engineering.html",
@@ -30,6 +35,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:29Z"
 }

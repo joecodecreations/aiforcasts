@@ -1,18 +1,23 @@
 {
   "id": "s-ad9e90903af4",
   "slug": "copyright-does-not-protect-ai-generated-content-in-eu",
-  "title": "Copyright does not protect AI-generated content in EU",
+  "title": "Copyright does not protect AI-generated content in the EU",
   "date": "2026-08-21T00:15:12Z",
   "category": "policy",
   "tags": [
-    "copyright",
-    "european-union",
+    "eu",
+    "daniel j. gervais",
     "chatgpt",
-    "claude"
+    "claude",
+    "mathstodon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Material created solely by artificial intelligence does not receive copyright protection in the European Union, according to a Mathstodon post. The post notes that EU copyright law rests on a strictly human-centric foundation. It also quotes Daniel J. Gervais saying that placing a person's name on an article written by ChatGPT or Claude acts as a provenance mark indicating responsibility for the work.",
+  "key_points": [
+    "Content created entirely by artificial intelligence is not protected by copyright in the EU",
+    "EU copyright law relies on a strictly human-centric legal foundation",
+    "Daniel J. Gervais describes putting a name on ChatGPT or Claude text as taking responsibility"
+  ],
+  "why_it_matters": "Businesses and creators using AI tools in the EU cannot rely on copyright to protect fully AI-generated material.",
   "sources": [
     {
       "url": "https://mathstodon.xyz/@maxpool/117128107757895678",
@@ -31,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:21Z"
 }

@@ -1,13 +1,18 @@
 {
   "id": "s-394dfc3977b6",
   "slug": "the-ai-credit-resale-economy",
-  "title": "The AI Credit Resale Economy",
+  "title": "Vectoral investigates the AI credit resale economy",
   "date": "2026-08-16T14:44:55Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "vectoral"
+  ],
+  "summary": "Vectoral published an investigation into the resale market for AI model credits. According to Vectoral, sellers use cold emails and dedicated marketplaces to advertise discounted access to major models, prompting the outlet to examine what customers actually receive.",
+  "key_points": [
+    "Sellers market discounted access to leading AI models via cold emails and marketplaces",
+    "Vectoral tracked these resale offers to evaluate what buyers receive in practice"
+  ],
+  "why_it_matters": "Buyers seeking lower AI compute costs face an opaque secondary market where advertised discounts may not match actual service delivery.",
   "sources": [
     {
       "url": "https://vectoral.com/blog/who-are-the-token-brokers",
@@ -30,6 +35,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

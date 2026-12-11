@@ -1,0 +1,31 @@
+{
+  "id": "s-9fe3e937f57a",
+  "slug": "language-models-can-rewrite-their-own-weights",
+  "title": "Language Models Can Rewrite Their Own Weights",
+  "date": "2026-11-20T16:29:06Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2611.21885",
+      "title": "Language Models Can Rewrite Their Own Weights",
+      "publisher": "arXiv",
+      "date": "2026-11-20T16:29:06Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "50577265",
+    "hn_points": 495,
+    "hn_comments": 147,
+    "feed_ids": [],
+    "description": "A language model is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends. We show a third way: to our knowledge for the first time, a language model rewrites its own weights by its own reasoning and becomes better, with no gradients and no training. We call this self-rewriting: the model is…"
+  },
+  "importance": 46,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:26:49Z"
+}

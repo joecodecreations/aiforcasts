@@ -5,11 +5,17 @@
   "date": "2026-08-18T12:22:58Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "hp",
+    "macos",
+    "windows"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X describes Claude writing a macOS driver for an obscure HP printer that previously had support only on Windows.",
+  "key_points": [
+    "Claude produced a macOS driver for an obscure HP printer",
+    "The printer had previously been supported only on Windows"
+  ],
+  "why_it_matters": "Users can apply Claude to niche hardware tasks that once needed custom Windows-only software.",
   "sources": [
     {
       "url": "https://twitter.com/kuberwastaken/status/2089377982536388964",
@@ -32,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

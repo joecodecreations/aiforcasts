@@ -1,13 +1,19 @@
 {
   "id": "s-3783053d9ef9",
   "slug": "launch-hn-discovered-materials-yc-p26-ai-agents-to-discover-new",
-  "title": "Launch HN: Discovered Materials (YC P26) – AI agents to discover new materials",
+  "title": "Discovered Materials launches AI agents to find new materials",
   "date": "2026-08-12T07:51:20Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "discovered materials",
+    "yc"
+  ],
+  "summary": "Discovered Materials, a YC P26 company, launched on Hacker News with AI agents built to discover new materials. The team points readers to blog posts covering benchmarks and what models find on grand challenges.",
+  "key_points": [
+    "Discovered Materials is a YC P26 launch focused on materials discovery",
+    "The company publishes benchmarks of what its models find"
+  ],
+  "why_it_matters": "AI agents aimed at materials discovery could change how labs search for useful compounds.",
   "sources": [
     {
       "url": "https://discoveredmaterials.com/research/",
@@ -30,6 +36,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:29Z"
 }

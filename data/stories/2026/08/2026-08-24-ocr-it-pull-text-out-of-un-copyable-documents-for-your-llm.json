@@ -1,13 +1,23 @@
 {
   "id": "s-b0c0eb916d82",
   "slug": "ocr-it-pull-text-out-of-un-copyable-documents-for-your-llm",
-  "title": "OCR It – pull text out of un-copyable documents for your LLM",
+  "title": "OCR It Chrome extension extracts text offline for LLMs",
   "date": "2026-08-24T06:25:31Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ocr it",
+    "chrome",
+    "tesseract",
+    "github",
+    "thiagotigaz"
+  ],
+  "summary": "OCR It is an open-source Chrome extension on GitHub by thiagotigaz that extracts text from un-copyable documents for use with large language models. Users can pin a screen region once and use hotkeys to capture paginated documents, with optical character recognition running 100% offline using bundled Tesseract.",
+  "key_points": [
+    "OCR It is a Chrome extension hosted on GitHub under thiagotigaz/ocr-it",
+    "Users pin a screen area once and use hotkeys to extract text across paginated documents",
+    "The tool runs optical character recognition 100% offline using bundled Tesseract"
+  ],
+  "why_it_matters": "Offline browser-based OCR lets users feed text from locked or paginated documents into language models without uploading screenshots to external servers.",
   "sources": [
     {
       "url": "https://github.com/thiagotigaz/ocr-it",
@@ -30,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:58Z"
 }

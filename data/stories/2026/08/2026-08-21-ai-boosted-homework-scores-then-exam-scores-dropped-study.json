@@ -3,11 +3,14 @@
   "slug": "ai-boosted-homework-scores-then-exam-scores-dropped-study",
   "title": "AI boosted homework scores, then exam scores dropped: Study",
   "date": "2026-08-21T15:25:42Z",
-  "category": "research",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from canews24.online says a study found AI use raised homework scores, then exam scores fell. Coverage ties the pattern to students relying on AI for schoolwork.",
+  "key_points": [
+    "Study links AI use to higher homework scores",
+    "Same study reports exam scores falling afterward"
+  ],
+  "why_it_matters": "Educators weighing AI in coursework face evidence that homework gains may not transfer to exams.",
   "sources": [
     {
       "url": "https://canews24.online/?p=71",
@@ -26,6 +29,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:54Z"
 }

@@ -1,0 +1,83 @@
+# Curated RSS/Atom sources for pipeline/ingest.py.
+#   ai_only: true  -> every item is AI news (lab blogs, AI-section feeds)
+#   ai_only: false -> general feed; items must pass pipeline/relevance.py
+#   weight 1-5     -> editorial weight (importance + primary-source choice):
+#                     5 = lab news / rare high-signal writer, 4 = major AI desk,
+#                     3 = specialist / independent, 2 = general or high-volume,
+#                     1 = tutorials / case studies (only surface when another source or HN picks them up)
+#   official: true -> first-party lab/company news feed (importance bonus)
+#   category       -> optional classifier nudge for this feed's items
+# Every feed below returned valid, dated items when checked on 2026-12-11.
+#
+# Dropped on 2026-12-11 (re-test before re-adding):
+#   https://ai.meta.com/blog/rss/                         200 but empty (no public Meta AI feed)
+#   https://blogs.microsoft.com/ai/feed/                  410 Gone (replaced by microsoft.com/en-us/ai/blog/feed/)
+#   https://venturebeat.com/category/ai/feed/             429 rate-limited for bots (also /feed/)
+#   https://www.engadget.com/ai/rss.xml                   403
+#   https://epoch.ai/blog/rss.xml                         404
+#   https://semianalysis.com/feed/                        stale (last item ~450 days old)
+#   https://x.ai/news (no feed), https://api.axios.com/feed/technology (404)
+#   phys.org ML feed: same items as techxplore (kept techxplore); quantamagazine.org/feed = api.quantamagazine.org/feed
+#   simonwillison.net/atom/everything/: too many link-blog items; kept /atom/entries/
+#   Anthropic has no feed: pipeline/sources_anthropic.py scrapes /news, /research, /engineering.
+
+feeds:
+  # ---- Labs and companies (first-party)
+  - {id: openai, name: OpenAI, url: "https://openai.com/news/rss.xml", kind: rss, ai_only: true, weight: 5, official: true}
+  - {id: deepmind, name: Google DeepMind, url: "https://deepmind.google/blog/rss.xml", kind: rss, ai_only: true, weight: 5, official: true}
+  - {id: google-ai, name: Google AI (The Keyword), url: "https://blog.google/technology/ai/rss/", kind: rss, ai_only: true, weight: 5, official: true}
+  - {id: google-research, name: Google Research, url: "https://research.google/blog/rss/", kind: rss, ai_only: false, weight: 4, official: true, category: research}
+  - {id: microsoft-ai, name: Microsoft AI Blog, url: "https://www.microsoft.com/en-us/ai/blog/feed/", kind: rss, ai_only: true, weight: 4, official: true}
+  - {id: microsoft-research, name: Microsoft Research, url: "https://www.microsoft.com/en-us/research/feed/", kind: rss, ai_only: false, weight: 4, official: true, category: research}
+  - {id: microsoft-source-ai, name: Microsoft Source (AI), url: "https://news.microsoft.com/source/topics/ai/feed/", kind: rss, ai_only: true, weight: 4, official: true}
+  - {id: nvidia, name: NVIDIA Blog, url: "https://blogs.nvidia.com/feed/", kind: rss, ai_only: false, weight: 4, official: true}
+  - {id: nvidia-dev, name: NVIDIA Technical Blog, url: "https://developer.nvidia.com/blog/feed", kind: atom, ai_only: false, weight: 1}
+  - {id: meta-engineering, name: Engineering at Meta, url: "https://engineering.fb.com/feed/", kind: rss, ai_only: false, weight: 3, official: true}
+  - {id: huggingface, name: Hugging Face Blog, url: "https://huggingface.co/blog/feed.xml", kind: rss, ai_only: true, weight: 3, category: open-source}
+  - {id: aws-ml, name: AWS Machine Learning Blog, url: "https://aws.amazon.com/blogs/machine-learning/feed/", kind: rss, ai_only: true, weight: 1}
+  - {id: apple-ml, name: Apple Machine Learning Research, url: "https://machinelearning.apple.com/rss.xml", kind: rss, ai_only: true, weight: 4, official: true, category: research}
+  - {id: mistral, name: Mistral AI, url: "https://mistral.ai/rss.xml", kind: rss, ai_only: true, weight: 5, official: true}
+  - {id: github-ai, name: GitHub Blog (AI & ML), url: "https://github.blog/ai-and-ml/feed/", kind: rss, ai_only: false, weight: 3, official: true}
+
+  # ---- AI news desks
+  - {id: techcrunch-ai, name: TechCrunch AI, url: "https://techcrunch.com/category/artificial-intelligence/feed/", kind: rss, ai_only: true, weight: 4}
+  - {id: verge-ai, name: The Verge AI, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", kind: atom, ai_only: true, weight: 4}
+  - {id: ars-ai, name: Ars Technica AI, url: "https://arstechnica.com/ai/feed/", kind: rss, ai_only: true, weight: 4}
+  - {id: ars, name: Ars Technica, url: "https://feeds.arstechnica.com/arstechnica/index", kind: rss, ai_only: false, weight: 3}
+  - {id: mittr-ai, name: MIT Technology Review AI, url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", kind: rss, ai_only: true, weight: 4}
+  - {id: wired-ai, name: WIRED AI, url: "https://www.wired.com/feed/tag/ai/latest/rss", kind: rss, ai_only: true, weight: 4}
+  - {id: register-ai, name: The Register AI/ML, url: "https://www.theregister.com/software/ai_ml/headlines.atom", kind: atom, ai_only: true, weight: 3}
+  - {id: guardian-ai, name: The Guardian AI, url: "https://www.theguardian.com/technology/artificialintelligenceai/rss", kind: rss, ai_only: false, weight: 4}   # tag feed also carries culture pieces
+  - {id: decoder, name: The Decoder, url: "https://the-decoder.com/feed/", kind: rss, ai_only: true, weight: 3}
+  - {id: zdnet-ai, name: ZDNET AI, url: "https://www.zdnet.com/topic/artificial-intelligence/rss.xml", kind: atom, ai_only: true, weight: 2}
+  - {id: ieee-ai, name: IEEE Spectrum AI, url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", kind: rss, ai_only: true, weight: 3}
+  - {id: axios, name: Axios, url: "https://api.axios.com/feed/", kind: rss, ai_only: false, weight: 3}
+  - {id: 404media, name: 404 Media, url: "https://www.404media.co/rss/", kind: rss, ai_only: false, weight: 3}
+  - {id: newscientist-tech, name: New Scientist Technology, url: "https://www.newscientist.com/subject/technology/feed/", kind: rss, ai_only: false, weight: 3}
+
+  # ---- Science, math, biology
+  - {id: quanta, name: Quanta Magazine, url: "https://api.quantamagazine.org/feed/", kind: rss, ai_only: false, weight: 5}
+  - {id: sciencedaily-ai, name: ScienceDaily AI, url: "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml", kind: rss, ai_only: true, weight: 3}
+  - {id: nature-ml, name: Nature (Machine learning), url: "https://www.nature.com/subjects/machine-learning.rss", kind: rss, ai_only: true, weight: 3, category: research}
+  - {id: techxplore-ai, name: Tech Xplore ML & AI, url: "https://techxplore.com/rss-feed/machine-learning-ai-news/", kind: rss, ai_only: true, weight: 2}
+  - {id: mit-news-ai, name: MIT News AI, url: "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml", kind: rss, ai_only: true, weight: 3, category: research}
+
+  # ---- Security and hacking
+  - {id: bleepingcomputer, name: BleepingComputer, url: "https://www.bleepingcomputer.com/feed/", kind: rss, ai_only: false, weight: 3, category: security}
+  - {id: thehackernews, name: The Hacker News, url: "https://feeds.feedburner.com/TheHackersNews", kind: rss, ai_only: false, weight: 3, category: security}
+  - {id: krebs, name: Krebs on Security, url: "https://krebsonsecurity.com/feed/", kind: rss, ai_only: false, weight: 4, category: security}
+  - {id: darkreading, name: Dark Reading, url: "https://www.darkreading.com/rss.xml", kind: rss, ai_only: false, weight: 3, category: security}
+  - {id: securityweek-ai, name: SecurityWeek AI, url: "https://www.securityweek.com/category/artificial-intelligence/feed/", kind: rss, ai_only: true, weight: 3, category: security}
+  - {id: securityweek, name: SecurityWeek, url: "https://www.securityweek.com/feed/", kind: rss, ai_only: false, weight: 2, category: security}
+  - {id: schneier, name: Schneier on Security, url: "https://www.schneier.com/feed/atom/", kind: atom, ai_only: false, weight: 3, category: security}
+  - {id: embracethered, name: Embrace The Red, url: "https://embracethered.com/blog/index.xml", kind: rss, ai_only: false, weight: 4, category: hacking}
+
+  # ---- Independent writers
+  - {id: simonwillison, name: Simon Willison, url: "https://simonwillison.net/atom/entries/", kind: atom, ai_only: false, weight: 5}
+  - {id: importai, name: Import AI, url: "https://importai.substack.com/feed", kind: rss, ai_only: true, weight: 5}
+  - {id: interconnects, name: Interconnects, url: "https://www.interconnects.ai/feed", kind: rss, ai_only: true, weight: 4}
+  - {id: oneusefulthing, name: One Useful Thing, url: "https://www.oneusefulthing.org/feed", kind: rss, ai_only: true, weight: 4}
+  - {id: latentspace, name: Latent Space, url: "https://www.latent.space/feed", kind: rss, ai_only: true, weight: 3}
+  - {id: aisnakeoil, name: AI as Normal Technology, url: "https://www.aisnakeoil.com/feed", kind: rss, ai_only: true, weight: 4}
+  - {id: garymarcus, name: Marcus on AI, url: "https://garymarcus.substack.com/feed", kind: rss, ai_only: true, weight: 3}
+  - {id: alignmentforum, name: AI Alignment Forum, url: "https://www.alignmentforum.org/feed.xml", kind: rss, ai_only: true, weight: 3, category: safety}

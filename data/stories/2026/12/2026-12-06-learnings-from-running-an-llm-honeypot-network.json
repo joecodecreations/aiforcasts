@@ -1,0 +1,35 @@
+{
+  "id": "s-4b3fac51bd36",
+  "slug": "learnings-from-running-an-llm-honeypot-network",
+  "title": "Learnings from running an LLM honeypot network",
+  "date": "2026-12-06T20:02:17Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "title": "Learnings from running an LLM honeypot network",
+      "publisher": "Vectoral",
+      "date": "2026-12-06T20:02:17Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
+    "alt": "What we learned running an LLM Honeypot network",
+    "credit": "Vectoral"
+  },
+  "signals": {
+    "hn_id": "50787125",
+    "hn_points": 119,
+    "hn_comments": 21,
+    "feed_ids": [],
+    "description": "We put 14 decoy LLM servers on the internet to feed our fraud engine. In four weeks they took 426,832 requests from 11,312 addresses. Here is what the people probing them were actually doing."
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:27:01Z"
+}

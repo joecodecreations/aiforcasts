@@ -3,11 +3,16 @@
   "slug": "ai-boosted-homework-scores-then-exam-scores-dropped-study",
   "title": "AI boosted homework scores, then exam scores dropped: study",
   "date": "2026-08-19T06:13:31Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "the economist"
+  ],
+  "summary": "A study covered by The Economist found that students using AI earned higher scores on homework assignments, but their exam performance subsequently declined.",
+  "key_points": [
+    "Students achieved higher homework scores when using AI, according to The Economist",
+    "Exam scores later declined among the students in the study"
+  ],
+  "why_it_matters": "Educators and schools weighing AI policies face evidence that short-term homework gains may come at the cost of exam performance.",
   "sources": [
     {
       "url": "https://www.economist.com/graphic-detail/2026/08/18/does-ai-stop-children-from-learning",
@@ -26,6 +31,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:27Z"
 }

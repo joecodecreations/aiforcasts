@@ -1,13 +1,18 @@
 {
   "id": "s-c146019457b7",
   "slug": "show-hn-huzzah-a-novel-approach-to-coding-with-ai",
-  "title": "Show HN: Huzzah – a novel approach to coding with AI",
+  "title": "Huzzah introduces an experimental approach to coding with AI",
   "date": "2026-08-20T19:05:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "huzzah",
+    "danielvaughn.dev"
+  ],
+  "summary": "A post on danielvaughn.dev introduces Huzzah, an experimental project described as a new way to write code with artificial intelligence.",
+  "key_points": [
+    "Huzzah is presented on danielvaughn.dev as an experimental approach to coding with AI"
+  ],
+  "why_it_matters": "Experimental coding tools show developers continuing to test new workflows for writing software with AI.",
   "sources": [
     {
       "url": "https://www.danielvaughn.dev/posts/huzzah/",
@@ -30,6 +35,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:21Z"
 }

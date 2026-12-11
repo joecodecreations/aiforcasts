@@ -1,19 +1,23 @@
 {
   "id": "s-1de56f78e523",
   "slug": "ai-chip-architectures",
-  "title": "AI Chip Architectures",
+  "title": "Jacob Peake examines AI chip architectures",
   "date": "2026-08-23T02:25:10Z",
   "category": "hardware",
   "tags": [
     "nvidia",
     "amd",
     "tpu",
+    "trainium",
     "groq",
     "cerebras"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post by Jacob Peake examines AI chip architectures across several major hardware platforms. The write-up covers offerings from NVIDIA, AMD, Groq, and Cerebras, alongside TPUs and Trainium.",
+  "key_points": [
+    "Jacob Peake published an overview focused on AI chip architectures",
+    "The piece covers NVIDIA, AMD, TPUs, Trainium, Groq, and Cerebras"
+  ],
+  "why_it_matters": "Comparing different chip architectures helps hardware buyers and developers evaluate alternatives across competing AI compute platforms.",
   "sources": [
     {
       "url": "https://www.jepeake.com/ai-chip-architectures",
@@ -36,6 +40,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:59Z"
 }

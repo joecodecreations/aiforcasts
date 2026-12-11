@@ -1,16 +1,20 @@
 {
   "id": "s-04f8d146dcf4",
   "slug": "a-week-of-using-codex-more-than-claude",
-  "title": "A week of using Codex more than Claude",
+  "title": "Developer shares 10 impressions after a week of using Codex over Claude",
   "date": "2026-08-21T19:51:48Z",
   "category": "products",
   "tags": [
     "codex",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on All about coding shares 10 impressions after spending a week using Codex more than Claude. According to the author, Claude tends to go beyond instructions and anticipate extra needs, while Codex follows prompts literally and stops as soon as a task appears finished.",
+  "key_points": [
+    "All about coding published 10 impressions from a week of favoring Codex over Claude",
+    "The author observes that Claude goes beyond explicit requests to guess what users want",
+    "Codex is described as following instructions directly and stopping once work seems complete"
+  ],
+  "why_it_matters": "Differences in how coding agents interpret instructions affect how developers prompt, review, and choose between competing tools.",
   "sources": [
     {
       "url": "https://allaboutcoding.ghinda.com/a-week-of-using-codex-more-than-claude/",
@@ -33,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:59Z"
 }

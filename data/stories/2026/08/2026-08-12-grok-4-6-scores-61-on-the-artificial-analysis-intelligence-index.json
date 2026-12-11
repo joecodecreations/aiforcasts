@@ -5,12 +5,16 @@
   "date": "2026-08-12T16:54:25Z",
   "category": "models",
   "tags": [
-    "grok-4.6",
-    "grok"
+    "grok 4.6",
+    "spacexai",
+    "artificial analysis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Grok 4.6 achieved a score of 61 on the Artificial Analysis Intelligence Index, according to artificialanalysis.ai. The benchmark provider noted that SpaceXAI is back near the intelligence frontier, highlighting the model's agentic performance and cost efficiency.",
+  "key_points": [
+    "Grok 4.6 recorded a score of 61 on the Artificial Analysis Intelligence Index",
+    "The evaluation highlights SpaceXAI's agentic performance and cost efficiency"
+  ],
+  "why_it_matters": "Independent benchmark scores help developers and buyers compare Grok 4.6 against competing models on agentic tasks and cost.",
   "sources": [
     {
       "url": "https://artificialanalysis.ai/articles/grok-4-6-benchmarks-and-analysis",
@@ -33,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:38Z"
 }

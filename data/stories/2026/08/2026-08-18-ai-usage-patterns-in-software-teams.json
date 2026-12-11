@@ -1,13 +1,18 @@
 {
   "id": "s-d3c89fb31dea",
   "slug": "ai-usage-patterns-in-software-teams",
-  "title": "AI usage patterns in software teams",
+  "title": "Linear examines AI usage patterns in software teams",
   "date": "2026-08-18T22:08:07Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "linear"
+  ],
+  "summary": "Linear published an analysis of AI adoption across software teams, examining which team members use AI tools, how those tools shift where teams allocate time, and the resulting impact on shipping output.",
+  "key_points": [
+    "Linear analyzed which members of software teams are adopting AI",
+    "The report tracks how AI changes time allocation and increases how much teams ship"
+  ],
+  "why_it_matters": "Engineering leaders can use concrete adoption and output data to evaluate how AI tools affect software delivery.",
   "sources": [
     {
       "url": "https://linear.app/data",
@@ -30,6 +35,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:27Z"
 }

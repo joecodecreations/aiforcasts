@@ -4,10 +4,15 @@
   "title": "Building an (almost) fully self-hosted, sandboxed, agentic software factory",
   "date": "2026-08-21T16:27:52Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "unfinished side projects"
+  ],
+  "summary": "According to Unfinished Side Projects, a developer assembled a largely self-hosted software factory that runs agents inside sandboxes. The post walks through that agentic setup for producing software with heavy local control.",
+  "key_points": [
+    "Unfinished Side Projects details a largely self-hosted agentic software factory",
+    "Agents operate inside sandboxed environments in the described setup"
+  ],
+  "why_it_matters": "Builders seeking local agent stacks get a concrete pattern for sandboxed, self-hosted software production.",
   "sources": [
     {
       "url": "https://blog.jakesaunders.dev/building-an-almost-fully-self-hosted-sandboxed-agentic-software-factory/",
@@ -30,6 +35,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:54Z"
 }

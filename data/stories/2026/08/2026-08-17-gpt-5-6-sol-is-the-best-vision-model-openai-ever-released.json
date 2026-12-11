@@ -1,16 +1,23 @@
 {
   "id": "s-a511bed68f3b",
   "slug": "gpt-5-6-sol-is-the-best-vision-model-openai-ever-released",
-  "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
+  "title": "GPT 5.6 Sol is the best vision model OpenAI ever released",
   "date": "2026-08-17T12:09:42Z",
   "category": "models",
   "tags": [
     "openai",
-    "gpt-5.6"
+    "gpt-5.6 sol",
+    "roboflow",
+    "terra",
+    "luna"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Roboflow, OpenAI's GPT-5.6 Sol tops every prior vision release from the lab. Testers put Sol, Terra, and Luna through detection, counting, OCR, and extraction workloads, then measured how each stacked up against rival vision-language systems on quality, speed, and spend. Roboflow concludes Sol leads OpenAI's visual-understanding lineup.",
+  "key_points": [
+    "Roboflow ranks GPT-5.6 Sol ahead of OpenAI's earlier vision models",
+    "Sol, Terra, and Luna were compared on detection, counting, OCR, and extraction",
+    "Benchmarks also covered speed and cost versus leading VLMs"
+  ],
+  "why_it_matters": "Teams picking OpenAI vision models get a clearer read on Sol versus Terra, Luna, and rival VLMs.",
   "sources": [
     {
       "url": "https://blog.roboflow.com/openai-gpt-5-6/",
@@ -33,6 +40,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

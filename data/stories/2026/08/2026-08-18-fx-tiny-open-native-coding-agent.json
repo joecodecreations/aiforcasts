@@ -1,13 +1,19 @@
 {
   "id": "s-bb00701314a4",
   "slug": "fx-tiny-open-native-coding-agent",
-  "title": "fx :Tiny, open, native coding agent.",
+  "title": "fx launches as a minimal open coding agent written in Zig",
   "date": "2026-08-18T22:00:21Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "fx",
+    "zig"
+  ],
+  "summary": "fx is a compact, open, native coding agent built as a minimal command-line interface in Zig, according to its project page. It is designed for research use and for embedding inside larger software systems.",
+  "key_points": [
+    "fx is a native command-line coding agent written in Zig",
+    "The open project is built for research and embedding into larger systems"
+  ],
+  "why_it_matters": "A lightweight, embeddable CLI agent gives researchers and developers a small footprint for integrating coding agents into custom tools.",
   "sources": [
     {
       "url": "https://fx.sh",
@@ -30,6 +36,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:27Z"
 }

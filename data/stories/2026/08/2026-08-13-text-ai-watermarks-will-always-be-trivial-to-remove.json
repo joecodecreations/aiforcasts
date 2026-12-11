@@ -5,12 +5,17 @@
   "date": "2026-08-13T15:07:10Z",
   "category": "policy",
   "tags": [
-    "european-union",
-    "eu-ai-act"
+    "european union ai act",
+    "article 50",
+    "eu ai act"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on seangoedecke.com says the European Union AI Act becomes enforceable in August 2026. It highlights Article 50 and argues that watermarks on AI-generated text remain easy to strip away.",
+  "key_points": [
+    "European Union AI Act enforcement begins in August 2026",
+    "Article 50 is singled out as a major new obligation",
+    "The post says text AI watermarks are trivial to remove"
+  ],
+  "why_it_matters": "Builders and regulators counting on text watermarks face a practical limit if removal stays easy.",
   "sources": [
     {
       "url": "https://www.seangoedecke.com/text-ai-watermarks/",
@@ -29,6 +34,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:21Z"
 }

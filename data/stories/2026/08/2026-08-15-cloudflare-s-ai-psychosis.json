@@ -1,13 +1,19 @@
 {
   "id": "s-b9d46b0c65a9",
   "slug": "cloudflare-s-ai-psychosis",
-  "title": "Cloudflare's AI Psychosis",
+  "title": "Commentary criticizes Cloudflare’s approach to AI",
   "date": "2026-08-15T14:08:40Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cloudflare",
+    "opensauce"
+  ],
+  "summary": "According to opensauce, a commentary titled Cloudflare's AI Psychosis contrasts the company’s current AI stance with its earlier low-profile role shielding the public internet.",
+  "key_points": [
+    "opensauce published a critique labeled Cloudflare's AI Psychosis",
+    "The piece compares Cloudflare’s past quiet protector role with its AI moves"
+  ],
+  "why_it_matters": "Operators and customers who rely on Cloudflare must weigh how its AI posture affects the wider web.",
   "sources": [
     {
       "url": "https://opensauce.it/cloudflare-ai-psychosis/",
@@ -26,6 +32,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

@@ -1,15 +1,22 @@
 {
   "id": "s-543d69cb31ad",
   "slug": "google-is-making-private-ai-practical-with-homomorphic-encryption",
-  "title": "Google is making private AI practical with homomorphic encryption",
+  "title": "Google aims to make private AI practical with homomorphic encryption",
   "date": "2026-08-14T15:43:10Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "google"
+    "google",
+    "heir",
+    "homomorphic encryption",
+    "private computing toolkit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google is showcasing HEIR, an open-source compiler added to its Private Computing Toolkit. The tool is meant to support cryptographically secured computing so private AI becomes more practical.",
+  "key_points": [
+    "Google added HEIR to its Private Computing Toolkit",
+    "HEIR is an open-source compiler for cryptographically secured computing",
+    "The goal is more practical private AI via homomorphic encryption"
+  ],
+  "why_it_matters": "Teams building private AI get an open compiler path to process data under homomorphic encryption.",
   "sources": [
     {
       "url": "https://blog.google/security/how-google-is-making-private-ai-practical-with-homomorphic-encryption/",
@@ -32,6 +39,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

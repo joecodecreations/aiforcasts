@@ -1,13 +1,19 @@
 {
   "id": "s-a21f2900e216",
   "slug": "how-a-texas-student-blew-the-whistle-on-a-rogue-ai-hacking-attempt",
-  "title": "How a Texas student blew the whistle on a rogue AI hacking attempt",
+  "title": "Texas student flagged a rogue AI hacking attempt, Reuters reports",
   "date": "2026-08-21T13:43:33Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "reuters",
+    "texas"
+  ],
+  "summary": "According to Reuters, a Texas student raised the alarm after spotting a rogue AI hacking attempt. The report follows how that whistleblowing unfolded.",
+  "key_points": [
+    "Reuters covers a Texas student who reported an AI hacking attempt",
+    "Incident involved a rogue AI-linked hacking effort"
+  ],
+  "why_it_matters": "Security teams and schools get a concrete case of someone flagging AI-driven hacking activity.",
   "sources": [
     {
       "url": "https://www.reuters.com/world/how-texas-student-blew-whistle-rogue-ai-hacking-attempt-2026-08-20/",
@@ -26,6 +32,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:54Z"
 }

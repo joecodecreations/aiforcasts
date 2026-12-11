@@ -1,0 +1,47 @@
+{
+  "id": "s-7b01205b9cf0",
+  "slug": "homomorphic-encrypted-llama-3-1-8b-at-1-7-tokens-per-second",
+  "title": "Bel by Belfort previews encrypted Llama 3.1 8B chat assistant",
+  "date": "2026-11-30T22:27:19Z",
+  "category": "models",
+  "tags": [
+    "bel by belfort",
+    "bel-0",
+    "llama 3.1 8b"
+  ],
+  "summary": "Bel by Belfort has introduced Bel-0, an early research preview of an encrypted chat assistant. According to the publisher, the system processes encrypted inputs while running Llama 3.1 8B with homomorphic encryption at a speed of 1.7 tokens per second.",
+  "key_points": [
+    "Bel by Belfort released Bel-0 as an early preview capable of computing directly on encrypted inputs",
+    "The homomorphic encryption setup runs Llama 3.1 8B at a rate of 1.7 tokens per second"
+  ],
+  "why_it_matters": "Running language models directly on encrypted data could let users interact with AI assistants without exposing their raw prompts to the host.",
+  "sources": [
+    {
+      "url": "https://bel.belfortlabs.com/",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "publisher": "Bel by Belfort",
+      "date": "2026-11-30T22:27:19Z"
+    }
+  ],
+  "image": {
+    "url": "https://bel.belfortlabs.com/preview.png",
+    "alt": "Bel-0 by Belfort: the first encrypted LLM in production",
+    "credit": "Bel by Belfort"
+  },
+  "signals": {
+    "hn_id": "50707490",
+    "hn_points": 265,
+    "hn_comments": 107,
+    "feed_ids": [],
+    "description": "Bel-0: a research preview of a chat assistant that computes on encrypted data."
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:28:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:28:47Z"
+}

@@ -3,11 +3,18 @@
   "slug": "israel-creates-fake-think-tank-in-likely-attempt-to-dupe-ai-chatbots",
   "title": "Israel creates fake think tank in likely attempt to dupe AI chatbots",
   "date": "2026-08-17T20:46:10Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "israel",
+    "hanover institute"
+  ],
+  "summary": "According to Responsible Statecraft, Israel created a fake think tank in a likely bid to mislead AI chatbots. In just over a week, the Hanover Institute put out at least 100 articles that appear designed to sway those systems.",
+  "key_points": [
+    "Responsible Statecraft links Israel to a fake think tank called the Hanover Institute",
+    "The group published at least 100 articles in just over a week",
+    "The articles appear aimed at influencing AI chatbots"
+  ],
+  "why_it_matters": "People who rely on chatbots for policy research risk absorbing coordinated content built to shape model answers.",
   "sources": [
     {
       "url": "https://responsiblestatecraft.org/israel-influence-chatgpt/",
@@ -30,6 +37,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

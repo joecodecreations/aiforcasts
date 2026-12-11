@@ -5,15 +5,19 @@
   "date": "2026-08-13T13:05:29Z",
   "category": "models",
   "tags": [
+    "netlify",
     "openrouter",
-    "kimi-k3",
-    "kimi",
-    "deepseek-v4",
-    "deepseek"
+    "kimi k3",
+    "glm 5.2",
+    "deepseek v4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Netlify, its platform can call models hosted through OpenRouter, among them Kimi K3, GLM 5.2 and DeepSeek V4. The company compared 11 options against one shared build prompt and found clear differences in the outputs.",
+  "key_points": [
+    "Netlify can call OpenRouter-hosted models such as Kimi K3",
+    "Supported options also include GLM 5.2 and DeepSeek V4",
+    "Eleven models were run on one identical build prompt"
+  ],
+  "why_it_matters": "Builders on Netlify can compare OpenRouter models before picking a default for coding work.",
   "sources": [
     {
       "url": "https://www.netlify.com/blog/one-prompt-11-models-very-different-results/",
@@ -36,6 +40,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:21Z"
 }

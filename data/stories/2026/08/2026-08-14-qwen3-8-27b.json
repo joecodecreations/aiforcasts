@@ -1,17 +1,22 @@
 {
   "id": "s-f12d63981716",
   "slug": "qwen3-8-27b",
-  "title": "Qwen3.8-27B",
+  "title": "Open-weight Qwen3.8-27B multimodal model launches",
   "date": "2026-08-14T15:03:54Z",
   "category": "models",
   "tags": [
+    "qwen3.8-27b",
     "qwen3.8",
-    "open-weights",
-    "qwen3.7"
+    "qwen3.7-plus",
+    "yarn"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Open weights for Qwen3.8-27B have been released, according to a post on X. The native multimodal dense model has 27 billion parameters and surpasses Qwen3.7-Plus overall, with strong performance in coding and office workflows. It features a 262K native context window that can be extended to 1 million tokens using YaRN.",
+  "key_points": [
+    "Qwen3.8-27B is a native multimodal dense model with 27 billion parameters",
+    "The model outperforms Qwen3.7-Plus overall and handles coding and office workflows",
+    "Its 262K native context window extends to 1 million tokens via YaRN"
+  ],
+  "why_it_matters": "Developers and organizations gain an open-weight multimodal model with long-context support for coding and office tasks.",
   "sources": [
     {
       "url": "https://twitter.com/alibaba_qwen/status/2088280182356611304",
@@ -34,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:17Z"
 }

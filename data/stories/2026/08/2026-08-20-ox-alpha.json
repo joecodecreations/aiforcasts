@@ -1,13 +1,19 @@
 {
   "id": "s-2f7b33868b15",
   "slug": "ox-alpha",
-  "title": "Ox Alpha",
+  "title": "Ox Alpha reasoning model launches with 1,048,576-token context window",
   "date": "2026-08-20T23:56:35Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ox alpha",
+    "openrouter.ai"
+  ],
+  "summary": "According to openrouter.ai, Ox Alpha is a reasoning model built for coding, sustained agentic tasks, and production workloads. The model supports a context window of 1,048,576 tokens.",
+  "key_points": [
+    "Ox Alpha is a reasoning model built for coding, sustained agentic work, and production workloads",
+    "The model features a 1,048,576-token context window, according to openrouter.ai"
+  ],
+  "why_it_matters": "A reasoning model with a 1,048,576-token context window gives developers another option for long-running coding and production agent tasks.",
   "sources": [
     {
       "url": "https://openrouter.ai/stealth/ox-alpha",
@@ -30,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:21Z"
 }

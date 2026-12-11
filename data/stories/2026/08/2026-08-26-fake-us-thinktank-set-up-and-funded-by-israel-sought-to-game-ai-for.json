@@ -1,13 +1,20 @@
 {
   "id": "s-dc0fb27c7d80",
   "slug": "fake-us-thinktank-set-up-and-funded-by-israel-sought-to-game-ai-for",
-  "title": "Fake US thinktank set up and funded by Israel sought to game AI for propaganda",
+  "title": "Fake US thinktank funded by Israel sought to influence AI chatbots",
   "date": "2026-08-26T12:11:19Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "israel",
+    "us",
+    "the guardian"
+  ],
+  "summary": "A fake US thinktank established and funded by Israel attempted to influence AI chatbots for propaganda, according to an analysis by The Guardian. To prime chatbots to produce pro-Israel arguments, the website published 124 reports totaling more than 560,000 words over 9 days.",
+  "key_points": [
+    "The Guardian reported that a fake US thinktank funded by Israel tried to manipulate AI chatbots",
+    "The site published 124 reports and over 560,000 words in 9 days to prime pro-Israel responses"
+  ],
+  "why_it_matters": "Coordinated publishing campaigns aimed at chatbot training and retrieval pipelines highlight how AI systems can be targeted for political influence.",
   "sources": [
     {
       "url": "https://www.theguardian.com/world/2026/aug/26/fake-thinktank-israel-ai-propaganda",
@@ -30,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:09Z"
 }

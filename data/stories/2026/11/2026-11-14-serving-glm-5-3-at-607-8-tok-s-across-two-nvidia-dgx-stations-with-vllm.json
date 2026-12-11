@@ -1,0 +1,39 @@
+{
+  "id": "s-8f2daa11c505",
+  "slug": "serving-glm-5-3-at-607-8-tok-s-across-two-nvidia-dgx-stations-with-vllm",
+  "title": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
+  "date": "2026-11-14T14:09:25Z",
+  "category": "hardware",
+  "tags": [
+    "glm-5.3",
+    "nvidia",
+    "vllm"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
+      "title": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
+      "publisher": "NVIDIA Developer",
+      "date": "2026-11-14T14:09:25Z"
+    }
+  ],
+  "image": {
+    "url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image3-3.webp",
+    "alt": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
+    "credit": "NVIDIA Developer"
+  },
+  "signals": {
+    "hn_id": "50497155",
+    "hn_points": 150,
+    "hn_comments": 74,
+    "feed_ids": [],
+    "description": "Running a frontier-scale model locally means keeping all its weights in GPU memory; the largest models no longer fit on one machine. Two NVIDIA DGX Stations connected over ConnectX-8 RDMA serve one…"
+  },
+  "importance": 49,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:26:40Z"
+}

@@ -1,15 +1,21 @@
 {
   "id": "s-e9bd6d4edbf3",
   "slug": "launch-hn-speko-yc-s26-openrouter-for-voice-ai",
-  "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
+  "title": "Speko launches voice agent platform for business phone calls",
   "date": "2026-08-17T15:36:18Z",
   "category": "products",
   "tags": [
+    "speko",
+    "yc s26",
     "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Speko, a YC S26 startup, has introduced a platform for business phone calls that it describes as OpenRouter for Voice AI, according to its launch post. The service allows teams to create, test, deploy, and oversee automated phone agents handling scripted conversations like intake, interviews, and candidate screening.",
+  "key_points": [
+    "Speko is part of the YC S26 batch and positions itself as OpenRouter for Voice AI",
+    "Teams use the platform to create, test, operate, and oversee AI phone agents",
+    "Supported scripted call workflows include interviews, intake, and candidate screening"
+  ],
+  "why_it_matters": "Businesses using automated phone workflows gain a dedicated platform for managing and monitoring voice AI agents.",
   "sources": [
     {
       "url": "https://speko.ai/",
@@ -32,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:46Z"
 }

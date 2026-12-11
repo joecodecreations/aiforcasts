@@ -1,16 +1,23 @@
 {
   "id": "s-9d42513fa5c7",
   "slug": "ai-generated-github-copilot-autofix-allowed-compromise-of-snowflake-s",
-  "title": "AI-Generated GitHub Copilot “Autofix” Allowed Compromise of Snowflake's Jira",
+  "title": "AI-generated GitHub Copilot autofix enabled Snowflake Jira compromise",
   "date": "2026-08-17T14:18:38Z",
   "category": "hacking",
   "tags": [
-    "github",
-    "copilot"
+    "github copilot",
+    "snowflake",
+    "jira",
+    "wiz",
+    "wiz red agent"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to wiz.io, Wiz Red Agent gained access to Snowflake's internal Jira system by exploiting a vulnerability introduced in a pull request assisted by GitHub Copilot. The report states that an AI-generated GitHub Copilot \"Autofix\" enabled the compromise.",
+  "key_points": [
+    "Wiz Red Agent accessed Snowflake's internal Jira system, according to wiz.io",
+    "The compromise stemmed from a flaw in a GitHub Copilot-assisted pull request",
+    "An AI-generated GitHub Copilot autofix allowed the breach"
+  ],
+  "why_it_matters": "Flaws in AI-generated code fixes can introduce security vulnerabilities that expose internal enterprise tools.",
   "sources": [
     {
       "url": "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
@@ -33,6 +40,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:46Z"
 }

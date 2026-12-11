@@ -1,13 +1,20 @@
 {
   "id": "s-ece8532ba7a9",
   "slug": "mathcode-mathematical-coding-agent",
-  "title": "MathCode, Mathematical Coding Agent",
+  "title": "MathCode introduces a terminal coding agent for Lean 4 proofs",
   "date": "2026-08-16T18:17:10Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mathcode",
+    "lean 4"
+  ],
+  "summary": "MathCode is a terminal-based AI coding agent presented on math-ai-org.github.io. The tool translates mathematical problems into formal Lean 4 theorems and works to prove them automatically.",
+  "key_points": [
+    "MathCode operates as a terminal-based coding agent focused on mathematics",
+    "The system converts math problems into formal theorems using Lean 4",
+    "MathCode also attempts to generate proofs for the formalized theorems"
+  ],
+  "why_it_matters": "Automated formalization and proving in Lean 4 could help mathematicians and developers verify complex mathematical results faster.",
   "sources": [
     {
       "url": "https://math-ai-org.github.io/mathcode/",
@@ -26,6 +33,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

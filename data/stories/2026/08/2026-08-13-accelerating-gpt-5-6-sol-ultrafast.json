@@ -1,17 +1,22 @@
 {
   "id": "s-29213e0fec13",
   "slug": "accelerating-gpt-5-6-sol-ultrafast",
-  "title": "Accelerating GPT-5.6 Sol Ultrafast",
+  "title": "Cerebras runs GPT-5.6 Sol in OpenAI Ultrafast mode",
   "date": "2026-08-13T18:10:02Z",
-  "category": "models",
+  "category": "hardware",
   "tags": [
-    "gpt-5.6",
     "cerebras",
-    "openai"
+    "openai",
+    "gpt-5.6 sol",
+    "ultrafast"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cerebras is speeding up OpenAI's GPT-5.6 Sol in Ultrafast mode, with output reaching 750 tokens per second, according to cerebras.ai. The company frames the work for time-sensitive AI and agent workflows.",
+  "key_points": [
+    "Cerebras accelerates GPT-5.6 Sol under OpenAI Ultrafast mode",
+    "Output can reach 750 tokens per second",
+    "Target use cases include time-sensitive AI and agent workflows"
+  ],
+  "why_it_matters": "Higher token throughput can cut latency for builders running agents and other time-critical AI jobs.",
   "sources": [
     {
       "url": "https://www.cerebras.ai/blog/accelerating-gpt-5-6-sol-ultrafast-with-openai",
@@ -34,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:21Z"
 }

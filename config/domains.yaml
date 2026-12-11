@@ -1,0 +1,328 @@
+# Domain knowledge for the deterministic pipeline (relevance, enrich, cluster, importance).
+# A domain matches itself and any subdomain ("openai.com" also matches "cdn.openai.com").
+
+# First-party lab / company sources. Get the official-source importance bonus and win
+# the "primary source" slot when a story has several sources.
+official:
+  - openai.com
+  - anthropic.com
+  - claude.com
+  - deepmind.google
+  - deepmind.com
+  - blog.google
+  - research.google
+  - ai.google.dev
+  - ai.google
+  - developers.googleblog.com
+  - ai.meta.com
+  - about.fb.com
+  - engineering.fb.com
+  - blogs.microsoft.com
+  - news.microsoft.com
+  - microsoft.com/en-us/research
+  - microsoft.com/en-us/ai
+  - blogs.nvidia.com
+  - nvidianews.nvidia.com
+  - developer.nvidia.com
+  - huggingface.co
+  - mistral.ai
+  - x.ai
+  - machinelearning.apple.com
+  - apple.com/newsroom
+  - aws.amazon.com
+  - aboutamazon.com
+  - github.blog
+  - qwenlm.github.io
+  - qwen.ai
+  - deepseek.com
+  - api-docs.deepseek.com
+  - moonshot.ai
+  - kimi.com
+  - cohere.com
+  - stability.ai
+  - perplexity.ai
+  - cursor.com
+  - thinkingmachines.ai
+  - ssi.inc
+  - figure.ai
+  - waymo.com
+  - z.ai
+  - minimax.io
+
+# Major outlets: preferred over random blogs as primary source.
+major:
+  - techcrunch.com
+  - theverge.com
+  - arstechnica.com
+  - wired.com
+  - technologyreview.com
+  - nytimes.com
+  - wsj.com
+  - ft.com
+  - bloomberg.com
+  - reuters.com
+  - apnews.com
+  - theguardian.com
+  - bbc.com
+  - bbc.co.uk
+  - cnbc.com
+  - axios.com
+  - theinformation.com
+  - washingtonpost.com
+  - economist.com
+  - theatlantic.com
+  - nature.com
+  - science.org
+  - quantamagazine.org
+  - 404media.co
+  - theregister.com
+  - venturebeat.com
+  - semafor.com
+  - cnn.com
+  - npr.org
+  - newyorker.com
+  - businessinsider.com
+  - fortune.com
+  - platformer.news
+  - spectrum.ieee.org
+  - newscientist.com
+  - bleepingcomputer.com
+  - krebsonsecurity.com
+  - zdnet.com
+  - engadget.com
+  - the-decoder.com
+  - politico.com
+  - latimes.com
+  - restofworld.org
+  - scientificamerican.com
+  - time.com
+  - vox.com
+  - thehackernews.com
+  - darkreading.com
+  - securityweek.com
+
+# Every item from these domains is AI news (passes the relevance filter on its own).
+ai_domains:
+  - openai.com
+  - anthropic.com
+  - claude.com
+  - claude.ai
+  - deepmind.google
+  - deepmind.com
+  - huggingface.co
+  - mistral.ai
+  - x.ai
+  - ai.meta.com
+  - ai.google.dev
+  - ai.google
+  - qwenlm.github.io
+  - qwen.ai
+  - deepseek.com
+  - moonshot.ai
+  - kimi.com
+  - perplexity.ai
+  - cohere.com
+  - stability.ai
+  - midjourney.com
+  - elevenlabs.io
+  - the-decoder.com
+  - epoch.ai
+  - alignmentforum.org
+  - ollama.com
+  - lmarena.ai
+  - arcprize.org
+  - metr.org
+  - together.ai
+  - cursor.com
+  - windsurf.com
+  - character.ai
+  - runwayml.com
+  - thinkingmachines.ai
+  - ssi.inc
+  - machinelearning.apple.com
+  - interconnects.ai
+  - importai.substack.com
+  - z.ai
+  - minimax.io
+  - openrouter.ai
+  - lmsys.org
+  - paperswithcode.com
+  - alignment.anthropic.com
+  - institute.anthropic.com
+  - github.com/openai
+  - github.com/anthropics
+  - github.com/google-deepmind
+  - github.com/google-gemini
+  - github.com/facebookresearch
+  - github.com/meta-llama
+  - github.com/qwenlm
+  - github.com/deepseek-ai
+  - github.com/huggingface
+  - github.com/mistralai
+  - github.com/moonshotai
+  - github.com/apple-aiml-research
+  - github.com/ollama
+  - github.com/ggml-org
+  - github.com/vllm-project
+  - github.com/xai-org
+  - github.com/zai-org
+  - github.com/microsoft/autogen
+
+# Never ingest (press wires, link shorteners, aggregator redirects, spam).
+block:
+  - prnewswire.com
+  - globenewswire.com
+  - businesswire.com
+  - einpresswire.com
+  - openpr.com
+  - accesswire.com
+  - news.google.com
+  - t.co
+  - bit.ly
+  - lnkd.in
+  - msn.com
+  - theguardian.com/commentisfree/picture    # cartoons
+
+# Category nudges by domain (added to the keyword score; see classify.py).
+category_hints:
+  arxiv.org: research
+  openreview.net: research
+  biorxiv.org: biology
+  medrxiv.org: biology
+  krebsonsecurity.com: security
+  bleepingcomputer.com: security
+  thehackernews.com: security
+  darkreading.com: security
+  securityweek.com: security
+  embracethered.com: hacking
+  alignmentforum.org: safety
+  lesswrong.com: safety
+  metr.org: safety
+  courtlistener.com: policy
+  federalregister.gov: policy
+  whitehouse.gov: policy
+  congress.gov: policy
+  eur-lex.europa.eu: policy
+  sec.gov: funding
+  crunchbase.com: funding
+  github.com: open-source
+  huggingface.co: open-source
+  ollama.com: open-source
+  quantamagazine.org: science
+
+# Display names for the most common domains (used when og:site_name is missing).
+publishers:
+  openai.com: OpenAI
+  anthropic.com: Anthropic
+  claude.com: Anthropic
+  claude.ai: Anthropic
+  deepmind.google: Google DeepMind
+  deepmind.com: Google DeepMind
+  blog.google: Google
+  research.google: Google Research
+  ai.google.dev: Google AI for Developers
+  developers.googleblog.com: Google Developers Blog
+  ai.meta.com: Meta AI
+  about.fb.com: Meta
+  engineering.fb.com: Engineering at Meta
+  microsoft.com: Microsoft
+  blogs.microsoft.com: Microsoft
+  news.microsoft.com: Microsoft
+  nvidia.com: NVIDIA
+  blogs.nvidia.com: NVIDIA
+  developer.nvidia.com: NVIDIA Developer
+  huggingface.co: Hugging Face
+  mistral.ai: Mistral AI
+  x.ai: xAI
+  machinelearning.apple.com: Apple Machine Learning Research
+  apple.com: Apple
+  aws.amazon.com: AWS
+  aboutamazon.com: Amazon
+  github.blog: GitHub
+  github.com: GitHub
+  qwenlm.github.io: Qwen
+  deepseek.com: DeepSeek
+  techcrunch.com: TechCrunch
+  theverge.com: The Verge
+  arstechnica.com: Ars Technica
+  wired.com: WIRED
+  technologyreview.com: MIT Technology Review
+  nytimes.com: The New York Times
+  wsj.com: The Wall Street Journal
+  ft.com: Financial Times
+  bloomberg.com: Bloomberg
+  reuters.com: Reuters
+  apnews.com: AP News
+  theguardian.com: The Guardian
+  bbc.com: BBC
+  bbc.co.uk: BBC
+  cnbc.com: CNBC
+  axios.com: Axios
+  theinformation.com: The Information
+  washingtonpost.com: The Washington Post
+  economist.com: The Economist
+  theatlantic.com: The Atlantic
+  nature.com: Nature
+  science.org: Science
+  quantamagazine.org: Quanta Magazine
+  404media.co: 404 Media
+  theregister.com: The Register
+  venturebeat.com: VentureBeat
+  semafor.com: Semafor
+  cnn.com: CNN
+  npr.org: NPR
+  newyorker.com: The New Yorker
+  businessinsider.com: Business Insider
+  fortune.com: Fortune
+  platformer.news: Platformer
+  spectrum.ieee.org: IEEE Spectrum
+  newscientist.com: New Scientist
+  bleepingcomputer.com: BleepingComputer
+  krebsonsecurity.com: Krebs on Security
+  zdnet.com: ZDNET
+  engadget.com: Engadget
+  the-decoder.com: The Decoder
+  politico.com: Politico
+  latimes.com: Los Angeles Times
+  restofworld.org: Rest of World
+  scientificamerican.com: Scientific American
+  time.com: TIME
+  vox.com: Vox
+  thehackernews.com: The Hacker News
+  darkreading.com: Dark Reading
+  securityweek.com: SecurityWeek
+  schneier.com: Schneier on Security
+  simonwillison.net: Simon Willison
+  arxiv.org: arXiv
+  biorxiv.org: bioRxiv
+  youtube.com: YouTube
+  x.com: X
+  twitter.com: X
+  substack.com: Substack
+  medium.com: Medium
+  news.ycombinator.com: Hacker News
+  sciencedaily.com: ScienceDaily
+  techxplore.com: Tech Xplore
+  phys.org: Phys.org
+  news.mit.edu: MIT News
+  importai.substack.com: Import AI
+  interconnects.ai: Interconnects
+  latent.space: Latent Space
+  oneusefulthing.org: One Useful Thing
+  alignmentforum.org: AI Alignment Forum
+  lesswrong.com: LessWrong
+  embracethered.com: Embrace The Red
+  garymarcus.substack.com: Marcus on AI
+  epoch.ai: Epoch AI
+  economictimes.indiatimes.com: The Economic Times
+  tomshardware.com: Tom's Hardware
+  marktechpost.com: MarkTechPost
+  infoq.com: InfoQ
+  lwn.net: LWN.net
+  science.slashdot.org: Slashdot
+  slashdot.org: Slashdot
+  gizmodo.com: Gizmodo
+  futurism.com: Futurism
+  macrumors.com: MacRumors
+  9to5mac.com: 9to5Mac
+  9to5google.com: 9to5Google

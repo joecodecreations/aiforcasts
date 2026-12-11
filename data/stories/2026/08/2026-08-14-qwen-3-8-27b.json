@@ -1,17 +1,19 @@
 {
   "id": "s-afb6d0b82506",
   "slug": "qwen-3-8-27b",
-  "title": "Qwen 3.8 27B",
+  "title": "Qwen 3.8 27B available on Hugging Face",
   "date": "2026-08-14T15:00:00Z",
   "category": "open-source",
   "tags": [
-    "qwen3.8",
-    "qwen",
-    "hugging-face"
+    "qwen 3.8 27b",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen 3.8 27B is available to download and run on Hugging Face, according to its model page. The platform lists it as an image-text-to-text model containing 28 billion parameters, with its files open for users to inspect.",
+  "key_points": [
+    "Hugging Face hosts Qwen 3.8 27B as an image-text-to-text model with 28 billion parameters",
+    "Users can download, inspect files, and run the model directly through Hugging Face"
+  ],
+  "why_it_matters": "Hosting the model on Hugging Face makes it straightforward for developers to download and test its image and text capabilities.",
   "sources": [
     {
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
@@ -34,6 +36,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:17Z"
 }

@@ -1,15 +1,18 @@
 {
   "id": "s-c302d2d33537",
   "slug": "gpt-5-6-sol-20-price-reduction",
-  "title": "GPT 5.6 Sol 20% price reduction",
+  "title": "OpenAI cuts GPT 5.6 Sol pricing by 20%",
   "date": "2026-08-22T04:33:06Z",
   "category": "companies",
   "tags": [
-    "gpt"
+    "openai",
+    "gpt 5.6 sol"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced a 20% price reduction for GPT 5.6 Sol. The company published the pricing update directly under the headline announcing the cut.",
+  "key_points": [
+    "OpenAI announced a 20% price cut for GPT 5.6 Sol"
+  ],
+  "why_it_matters": "Lower pricing for GPT 5.6 Sol reduces operating costs for developers and businesses running workloads on the model.",
   "sources": [
     {
       "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
@@ -32,6 +35,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:59Z"
 }

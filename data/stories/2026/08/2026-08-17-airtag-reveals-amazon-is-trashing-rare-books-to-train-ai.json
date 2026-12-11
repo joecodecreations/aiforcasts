@@ -5,11 +5,15 @@
   "date": "2026-08-17T19:06:11Z",
   "category": "companies",
   "tags": [
-    "amazon"
+    "amazon",
+    "airtag"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Ars Technica, an AirTag revealed that Amazon is discarding rare books as part of its effort to train AI. The report adds that the Amazon team involved uses a logo showing a T. rex about to eat a book.",
+  "key_points": [
+    "An AirTag uncovered Amazon discarding rare books for AI training, according to Ars Technica",
+    "The Amazon team's logo depicts a T. rex preparing to eat a book"
+  ],
+  "why_it_matters": "Physical book destruction for training data raises preservation and reputational concerns for AI developers.",
   "sources": [
     {
       "url": "https://arstechnica.com/tech-policy/2026/08/hidden-airtag-reveals-amazon-is-trashing-rare-books-to-train-ai/",
@@ -32,6 +36,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:46Z"
 }

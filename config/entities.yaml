@@ -1,0 +1,173 @@
+# Known-entity dictionary for story tags (pipeline/classify.py: tags()).
+#   tag    output tag: lowercase, hyphenated ("sam-altman", "gpt-5")
+#   match  phrases, case-insensitive on word boundaries (case: true = case-sensitive)
+#   regex  versioned names; {1}, {2} in the tag are filled from the groups (lowercased, missing ones dropped)
+# Tags are ordered by first appearance (title first, then description), max 6 per story.
+
+versioned:
+  - {regex: '\bGPT-?(\d+(?:\.\d+)?o?)\b', tag: "gpt-{1}"}
+  - {regex: '\bgpt-oss\b', tag: "gpt-oss", flags: i}
+  - {regex: '\bClaude (Opus|Sonnet|Haiku|Mythos)(?: (\d+(?:\.\d+)?))?', tag: "claude-{1}-{2}"}
+  - {regex: '\bClaude (\d+(?:\.\d+)?) (Opus|Sonnet|Haiku)\b', tag: "claude-{2}-{1}"}
+  - {regex: '(?<!Claude )\b(Opus|Sonnet|Haiku|Mythos) (\d+(?:\.\d+)?)\b', tag: "claude-{1}-{2}"}
+  - {regex: '\bGemini (\d+(?:\.\d+)?)', tag: "gemini-{1}"}
+  - {regex: '\bGemma ?(\d+(?:\.\d+)?)\b', tag: "gemma-{1}"}
+  - {regex: '\bLlama[- ]?(\d+(?:\.\d+)?)\b', tag: "llama-{1}"}
+  - {regex: '\bDeepSeek[- ]?(V\d+(?:\.\d+)?|R\d+)\b', tag: "deepseek-{1}", flags: i}
+  - {regex: '\bQwen[- ]?(\d+(?:\.\d+)?)', tag: "qwen{1}"}
+  - {regex: '\bGrok[- ]?(\d+(?:\.\d+)?)\b', tag: "grok-{1}"}
+  - {regex: '\bKimi[- ]?(K\d+(?:\.\d+)?)\b', tag: "kimi-{1}"}
+  - {regex: '\bVeo ?(\d+(?:\.\d+)?)\b', tag: "veo-{1}"}
+  - {regex: '\bSora ?(\d)\b', tag: "sora-{1}"}
+  - {regex: '\b(o[1345])(?:-(?:mini|pro))?\b', tag: "{1}"}
+  - {regex: '\bGLM-?(\d+(?:\.\d+)?)', tag: "glm-{1}"}
+
+entities:
+  # ---- Labs and AI companies
+  - {tag: openai, match: [OpenAI]}
+  - {tag: anthropic, match: [Anthropic]}
+  - {tag: google, match: [Google, Alphabet]}
+  - {tag: deepmind, match: [DeepMind, Google DeepMind]}
+  - {tag: microsoft, match: [Microsoft]}
+  - {tag: meta, match: [Meta, Meta AI, Facebook, Meta Superintelligence Labs], case: true}
+  - {tag: apple, match: [Apple], case: true}
+  - {tag: amazon, match: [Amazon]}
+  - {tag: aws, match: [AWS, Amazon Web Services, Bedrock]}
+  - {tag: nvidia, match: [Nvidia]}
+  - {tag: amd, match: [AMD]}
+  - {tag: intel, match: [Intel], case: true}
+  - {tag: tsmc, match: [TSMC]}
+  - {tag: arm, match: [Arm Holdings], case: true}
+  - {tag: broadcom, match: [Broadcom]}
+  - {tag: qualcomm, match: [Qualcomm]}
+  - {tag: samsung, match: [Samsung]}
+  - {tag: huawei, match: [Huawei]}
+  - {tag: xai, match: [xAI], case: true}
+  - {tag: mistral, match: [Mistral AI, Mistral], case: true}
+  - {tag: deepseek, match: [DeepSeek]}
+  - {tag: alibaba, match: [Alibaba]}
+  - {tag: qwen, match: [Qwen]}
+  - {tag: moonshot-ai, match: [Moonshot AI, Moonshot]}
+  - {tag: kimi, match: [Kimi]}
+  - {tag: zhipu, match: [Zhipu, Z.ai]}
+  - {tag: minimax, match: [MiniMax]}
+  - {tag: bytedance, match: [ByteDance, TikTok]}
+  - {tag: tencent, match: [Tencent]}
+  - {tag: baidu, match: [Baidu]}
+  - {tag: ibm, match: [IBM]}
+  - {tag: oracle, match: [Oracle], case: true}
+  - {tag: salesforce, match: [Salesforce]}
+  - {tag: palantir, match: [Palantir]}
+  - {tag: databricks, match: [Databricks]}
+  - {tag: perplexity, match: [Perplexity], case: true}
+  - {tag: cohere, match: [Cohere], case: true}
+  - {tag: hugging-face, match: [Hugging Face, HuggingFace]}
+  - {tag: stability-ai, match: [Stability AI, Stable Diffusion]}
+  - {tag: midjourney, match: [Midjourney]}
+  - {tag: runway, match: [Runway ML, Runway's, RunwayML]}
+  - {tag: elevenlabs, match: [ElevenLabs]}
+  - {tag: character-ai, match: [Character.AI, Character AI]}
+  - {tag: cursor, match: [Cursor, Anysphere], case: true}
+  - {tag: windsurf, match: [Windsurf], case: true}
+  - {tag: cognition, match: [Cognition AI, Devin AI]}
+  - {tag: replit, match: [Replit]}
+  - {tag: lovable, match: [Lovable], case: true}
+  - {tag: github, match: [GitHub]}
+  - {tag: scale-ai, match: [Scale AI]}
+  - {tag: ssi, match: [Safe Superintelligence, SSI], case: true}
+  - {tag: thinking-machines, match: [Thinking Machines Lab, Thinking Machines]}
+  - {tag: figure-ai, match: [Figure AI, Figure 03, Figure 02]}
+  - {tag: tesla, match: [Tesla]}
+  - {tag: waymo, match: [Waymo]}
+  - {tag: neuralink, match: [Neuralink]}
+  - {tag: coreweave, match: [CoreWeave]}
+  - {tag: cerebras, match: [Cerebras]}
+  - {tag: groq, match: [Groq], case: true}
+  - {tag: softbank, match: [SoftBank]}
+  - {tag: stargate, match: [Stargate], case: true}
+  - {tag: ai2, match: [Ai2, AI2, Allen Institute for AI, OLMo], case: true}
+  - {tag: openrouter, match: [OpenRouter]}
+  - {tag: ollama, match: [Ollama]}
+  - {tag: llama-cpp, match: [llama.cpp]}
+  - {tag: vllm, match: [vLLM]}
+  - {tag: pytorch, match: [PyTorch]}
+  - {tag: metr, match: [METR], case: true}
+  - {tag: epoch-ai, match: [Epoch AI]}
+  - {tag: arc-prize, match: [ARC-AGI, ARC Prize]}
+  - {tag: lmarena, match: [LMArena, Chatbot Arena, LM Arena]}
+  - {tag: aisi, match: [AI Security Institute, AI Safety Institute, AISI, CAISI], case: true}
+
+  # ---- Models and products (families; versions come from `versioned`)
+  - {tag: chatgpt, match: [ChatGPT]}
+  - {tag: gpt, match: [GPT], case: true}
+  - {tag: claude, match: [Claude], case: true}
+  - {tag: claude-code, match: [Claude Code]}
+  - {tag: codex, match: [Codex], case: true}
+  - {tag: gemini, match: [Gemini], case: true}
+  - {tag: gemini-cli, match: [Gemini CLI]}
+  - {tag: notebooklm, match: [NotebookLM]}
+  - {tag: nano-banana, match: [Nano Banana]}
+  - {tag: gemma, match: [Gemma], case: true}
+  - {tag: llama, match: [Llama], case: true}
+  - {tag: grok, match: [Grok, Grokipedia], case: true}
+  - {tag: sora, match: [Sora], case: true}
+  - {tag: veo, match: [Veo], case: true}
+  - {tag: copilot, match: [Copilot]}
+  - {tag: alphafold, match: [AlphaFold]}
+  - {tag: alphaevolve, match: [AlphaEvolve]}
+  - {tag: alphaproof, match: [AlphaProof, AlphaGeometry]}
+  - {tag: siri, match: [Siri], case: true}
+  - {tag: apple-intelligence, match: [Apple Intelligence]}
+  - {tag: alexa, match: [Alexa, Alexa+], case: true}
+  - {tag: mcp, match: [MCP, Model Context Protocol], case: true}
+  - {tag: agent-skills, match: [Agent Skills]}
+  - {tag: atlas, match: [ChatGPT Atlas]}
+  - {tag: comet, match: [Perplexity Comet, Comet browser]}
+  - {tag: whisper, match: [Whisper], case: true}
+  - {tag: optimus, match: [Optimus], case: true}
+  - {tag: blackwell, match: [Blackwell, B200, GB200, B300, GB300], case: true}
+  - {tag: rubin, match: [Rubin GPU, Rubin GPUs, Rubin Ultra, Rubin CPX, Vera Rubin NVL144], case: true}
+  - {tag: h100, match: [H100, H200, H20], case: true}
+  - {tag: tpu, match: [TPU, TPUs, Ironwood], case: true}
+
+  # ---- People
+  - {tag: sam-altman, match: [Sam Altman, Altman]}
+  - {tag: dario-amodei, match: [Dario Amodei, Amodei]}
+  - {tag: demis-hassabis, match: [Demis Hassabis, Hassabis]}
+  - {tag: elon-musk, match: [Elon Musk, Musk]}
+  - {tag: jensen-huang, match: [Jensen Huang, Huang]}
+  - {tag: satya-nadella, match: [Satya Nadella, Nadella]}
+  - {tag: sundar-pichai, match: [Sundar Pichai, Pichai]}
+  - {tag: mark-zuckerberg, match: [Mark Zuckerberg, Zuckerberg]}
+  - {tag: mustafa-suleyman, match: [Mustafa Suleyman, Suleyman]}
+  - {tag: ilya-sutskever, match: [Ilya Sutskever, Sutskever]}
+  - {tag: andrej-karpathy, match: [Andrej Karpathy, Karpathy]}
+  - {tag: yann-lecun, match: [Yann LeCun, LeCun]}
+  - {tag: geoffrey-hinton, match: [Geoffrey Hinton]}
+  - {tag: yoshua-bengio, match: [Yoshua Bengio, Bengio]}
+  - {tag: mira-murati, match: [Mira Murati, Murati]}
+  - {tag: greg-brockman, match: [Greg Brockman, Brockman]}
+  - {tag: alexandr-wang, match: [Alexandr Wang]}
+  - {tag: tim-cook, match: [Tim Cook]}
+  - {tag: lisa-su, match: [Lisa Su]}
+  - {tag: masayoshi-son, match: [Masayoshi Son]}
+  - {tag: donald-trump, match: [Donald Trump, Trump]}
+  - {tag: terence-tao, match: [Terence Tao]}
+  - {tag: simon-willison, match: [Simon Willison]}
+
+  # ---- Governments, laws and topics
+  - {tag: eu-ai-act, match: [EU AI Act, AI Act]}
+  - {tag: european-union, match: [European Union, European Commission, EU], case: true}
+  - {tag: china, match: [China, Chinese]}
+  - {tag: white-house, match: [White House]}
+  - {tag: ftc, match: [FTC, Federal Trade Commission]}
+  - {tag: export-controls, match: [export controls, export control, export restrictions]}
+  - {tag: copyright, match: [copyright, copyrighted]}
+  - {tag: prompt-injection, match: [prompt injection, prompt-injection]}
+  - {tag: jailbreak, match: [jailbreak, jailbreaks, jailbreaking]}
+  - {tag: deepfakes, match: [deepfake, deepfakes]}
+  - {tag: vibe-coding, match: [vibe coding, vibe-coded, vibe coded, vibe-coding]}
+  - {tag: agi, match: [AGI, superintelligence], case: true}
+  - {tag: open-weights, match: [open-weight, open weights, open-weights, open weight]}
+  - {tag: data-centers, match: [data center, data centers, datacenter, datacenters, data centre]}
+  - {tag: ipo, match: [IPO], case: true}

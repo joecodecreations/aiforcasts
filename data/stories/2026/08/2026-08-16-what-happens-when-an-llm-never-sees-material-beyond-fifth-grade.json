@@ -1,13 +1,18 @@
 {
   "id": "s-81ad09ea2459",
   "slug": "what-happens-when-an-llm-never-sees-material-beyond-fifth-grade",
-  "title": "What happens when an LLM never sees material beyond fifth grade?",
+  "title": "Project tests an LLM trained only on material through fifth grade",
   "date": "2026-08-16T07:37:53Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "littlelearner-ll.github.io"
+  ],
+  "summary": "A project published on littlelearner-ll.github.io examines the behavior of a large language model that is never exposed to training material above a fifth-grade level.",
+  "key_points": [
+    "The littlelearner-ll.github.io project studies an LLM restricted to fifth-grade-level material",
+    "It explores how limiting training data complexity affects model outcomes"
+  ],
+  "why_it_matters": "Testing models on restricted reading levels can help researchers study how data complexity shapes language model capabilities.",
   "sources": [
     {
       "url": "https://littlelearner-ll.github.io/",
@@ -26,6 +31,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

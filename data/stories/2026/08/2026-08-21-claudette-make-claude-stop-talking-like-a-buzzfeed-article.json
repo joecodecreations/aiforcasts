@@ -1,17 +1,24 @@
 {
   "id": "s-0dbbd03afc61",
   "slug": "claudette-make-claude-stop-talking-like-a-buzzfeed-article",
-  "title": "Claudette: Make Claude stop talking like a BuzzFeed article",
+  "title": "Claudette: a Claude Code skill that strips BuzzFeed-style writing",
   "date": "2026-08-21T14:31:52Z",
   "category": "open-source",
   "tags": [
+    "claudette",
     "claude",
-    "claude-code",
-    "gemini"
+    "claude code",
+    "gemini",
+    "github",
+    "nobuzz"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Claudette adds a Claude Code skill named /debuzz that sends Claude replies through Gemini to cut BuzzFeed-like phrasing. The project is published on GitHub under adnanakil/nobuzz.",
+  "key_points": [
+    "/debuzz routes Claude output through Gemini for tone cleanup",
+    "GitHub project adnanakil/nobuzz hosts the Claudette skill",
+    "Target is flashy, article-style phrasing in Claude answers"
+  ],
+  "why_it_matters": "Claude Code users get a practical way to tone down flashy, magazine-style model replies.",
   "sources": [
     {
       "url": "https://github.com/adnanakil/nobuzz/blob/main/README.md",
@@ -34,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:54Z"
 }

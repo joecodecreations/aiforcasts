@@ -1,13 +1,18 @@
 {
   "id": "s-f866f5655cac",
   "slug": "company-offering-100-human-written-never-ai-medical-research-is-100-ai",
-  "title": "Company Offering '100% Human-Written, Never AI' Medical Research Is 100% AI",
+  "title": "Research Gold sold human-only medical studies that relied on AI",
   "date": "2026-08-12T02:05:42Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "research gold"
+  ],
+  "summary": "Research Gold marketed medical research as fully human-written and free of AI, according to 404 Media. The outlet reports that its so-called human methodologists were either produced by AI or used real people’s identities without permission.",
+  "key_points": [
+    "Research Gold claimed its medical research was never written by AI",
+    "404 Media says its methodologists were AI-made or misused real identities"
+  ],
+  "why_it_matters": "False human authorship claims undermine trust in medical research buyers and publishers rely on.",
   "sources": [
     {
       "url": "https://www.404media.co/company-offering-100-human-written-never-ai-peer-review-is-entirely-ai/",
@@ -30,6 +35,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:29Z"
 }

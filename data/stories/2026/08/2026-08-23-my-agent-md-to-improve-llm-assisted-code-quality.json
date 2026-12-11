@@ -1,13 +1,20 @@
 {
   "id": "s-451496f8489c",
   "slug": "my-agent-md-to-improve-llm-assisted-code-quality",
-  "title": "My agent.md to improve LLM-assisted code quality",
+  "title": "Sharing an agent.md file to raise LLM-assisted code quality",
   "date": "2026-08-23T17:59:52Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "agent.md",
+    "fabiensanglard.net",
+    "llm"
+  ],
+  "summary": "A post on fabiensanglard.net presents an agent.md configuration aimed at improving code quality when large language models help write software.",
+  "key_points": [
+    "Author publishes an agent.md for LLM coding help",
+    "Goal is higher quality in model-assisted code"
+  ],
+  "why_it_matters": "Reusable agent instructions give developers a concrete way to steer coding assistants toward cleaner output.",
   "sources": [
     {
       "url": "https://fabiensanglard.net/agent.md/index.html",
@@ -26,6 +33,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:48Z"
 }

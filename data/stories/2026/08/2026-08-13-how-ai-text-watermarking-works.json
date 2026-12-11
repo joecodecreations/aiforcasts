@@ -1,13 +1,18 @@
 {
   "id": "s-5f1da29a0d57",
   "slug": "how-ai-text-watermarking-works",
-  "title": "How AI text watermarking works",
+  "title": "Visual guide explains how AI text watermarking works",
   "date": "2026-08-13T23:16:55Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "declaude"
+  ],
+  "summary": "A visual guide published by declaude explains how AI text watermarking operates. The piece walks through how a statistical mark can be embedded inside generated text and examines what causes that mark to be erased.",
+  "key_points": [
+    "The declaude guide visually explains how statistical watermarks are hidden inside generated text",
+    "It also covers the factors that can erase an embedded watermark"
+  ],
+  "why_it_matters": "Understanding how text watermarks are embedded and removed helps developers, publishers, and regulators assess the limits of AI content detection.",
   "sources": [
     {
       "url": "https://declaude.org/watermarking/",
@@ -30,6 +35,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:17Z"
 }

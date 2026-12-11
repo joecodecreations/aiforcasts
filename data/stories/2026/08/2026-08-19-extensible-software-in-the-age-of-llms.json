@@ -1,13 +1,18 @@
 {
   "id": "s-7cb24afa7d5a",
   "slug": "extensible-software-in-the-age-of-llms",
-  "title": "Extensible Software in the age of LLMs",
+  "title": "Extensible software in the age of LLMs",
   "date": "2026-08-19T16:26:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "jeremy-morrell"
+  ],
+  "summary": "Jeremy Morrell writes that a solid core, capability-based sandboxes, and LLMs can combine to give users much greater control over software. The essay frames that mix as a basis for more extensible applications.",
+  "key_points": [
+    "Jeremy Morrell writes on LLM-era extensible software",
+    "The piece pairs a solid core with capability-based sandboxes"
+  ],
+  "why_it_matters": "Patterns for LLM-extendable apps shape what users can safely customize in products.",
   "sources": [
     {
       "url": "https://jeremymorrell.dev/blog/extensible-software-in-the-age-of-llms/",
@@ -30,6 +35,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:28Z"
 }

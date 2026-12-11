@@ -1,13 +1,21 @@
 {
   "id": "s-aaf05fa0c7fe",
   "slug": "ai-by-hand",
-  "title": "AI by Hand",
+  "title": "AI by Hand teaches math, algorithms and architectures by hand",
   "date": "2026-08-14T15:58:59Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tom yeh",
+    "ai by hand",
+    "byhand.ai"
+  ],
+  "summary": "According to byhand.ai, Prof. Tom Yeh’s Substack AI by Hand walks through math, algorithms and architectures by hand. The publication has tens of thousands of subscribers.",
+  "key_points": [
+    "Prof. Tom Yeh runs the AI by Hand Substack on byhand.ai",
+    "Topics include math, algorithms and architectures taught by hand",
+    "The publication has tens of thousands of subscribers"
+  ],
+  "why_it_matters": "Learners who want grounded AI foundations get a hand-worked path through core math and architectures.",
   "sources": [
     {
       "url": "https://www.byhand.ai/",
@@ -30,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

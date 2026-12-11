@@ -5,12 +5,15 @@
   "date": "2026-08-18T17:02:15Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude Code is offering a weekly limits promotion that runs from May through August 2026. Anthropic posted the promotion for Claude Code users under that date window.",
+  "key_points": [
+    "Anthropic announced a Claude Code weekly limits promotion",
+    "The promotional window spans May through August 2026"
+  ],
+  "why_it_matters": "Claude Code users may see changed weekly usage caps during the May–August 2026 window.",
   "sources": [
     {
       "url": "https://support.claude.com/en/articles/15910845-claude-code-may-august-2026-weekly-limits-promotion",
@@ -29,6 +32,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

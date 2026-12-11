@@ -5,13 +5,19 @@
   "date": "2026-08-16T23:45:09Z",
   "category": "models",
   "tags": [
-    "qwen3.8",
+    "qwen 3.8 27b",
+    "alibaba",
     "qwen",
-    "alibaba"
+    "simon willison",
+    "apache 2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Simon Willison reviews Alibaba's new Qwen 3.8 27B, a multimodal model released Friday under an Apache 2 license. The 27B-scale system can handle vision as well as text. He finds the release strong overall, though it tends to overthink by default.",
+  "key_points": [
+    "Qwen 3.8 27B shipped Friday from Alibaba's Qwen lab",
+    "The model is Apache 2 licensed and supports vision",
+    "Willison finds it strong but prone to overthinking"
+  ],
+  "why_it_matters": "Builders get an open-licensed 27B vision-capable option, with a caveat about verbose reasoning.",
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
@@ -34,6 +40,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

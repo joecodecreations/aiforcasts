@@ -1,15 +1,22 @@
 {
   "id": "s-0ac0123bfb33",
   "slug": "vomit-clean-up-claude-5-s-token-output-with-a-separate-llm",
-  "title": "Vomit: Clean up Claude 5's token output with a separate LLM",
+  "title": "Vomit uses a separate LLM to clean up Claude 5 token output",
   "date": "2026-08-20T15:26:02Z",
   "category": "open-source",
   "tags": [
-    "claude"
+    "vomit",
+    "claude 5",
+    "opus",
+    "zachahn",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Vomit, published under zachahn/vomit, uses a separate language model to clean up token output from Claude 5. The project's author frames the tool as a way to save tokens when using Opus.",
+  "key_points": [
+    "The GitHub project zachahn/vomit cleans up Claude 5 token output with a separate language model",
+    "The project is aimed at saving tokens when working with Opus"
+  ],
+  "why_it_matters": "Developers working with Claude 5 and Opus are building open-source workarounds to trim verbose model output and reduce token usage.",
   "sources": [
     {
       "url": "https://github.com/zachahn/vomit",
@@ -32,6 +39,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:21Z"
 }

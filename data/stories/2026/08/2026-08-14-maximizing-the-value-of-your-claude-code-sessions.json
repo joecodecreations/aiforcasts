@@ -5,12 +5,15 @@
   "date": "2026-08-14T16:15:21Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published practical guidance on running Claude Code sessions efficiently so users extract more value from every token.",
+  "key_points": [
+    "Anthropic released tips for efficient Claude Code sessions",
+    "Guidance focuses on getting more value from each token"
+  ],
+  "why_it_matters": "Claude Code users can stretch token budgets and run more productive coding sessions.",
   "sources": [
     {
       "url": "https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions",
@@ -33,6 +36,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

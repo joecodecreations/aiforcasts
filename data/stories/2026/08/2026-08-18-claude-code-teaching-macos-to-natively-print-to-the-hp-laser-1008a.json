@@ -1,16 +1,23 @@
 {
   "id": "s-f37f0d787656",
   "slug": "claude-code-teaching-macos-to-natively-print-to-the-hp-laser-1008a",
-  "title": "Claude Code teaching macOS to natively print to the HP Laser 1008a",
+  "title": "Claude Code enables native macOS printing to HP Laser 1008a",
   "date": "2026-08-18T21:14:21Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "macos",
+    "hp",
+    "hp laser 1008a",
+    "spl3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A session published on cdn.kuber.studio documents roughly 4 hours of using Claude Code to make macOS print natively to an HP Laser 1008a. The work involved reverse-engineering an SPL3 laser printer, bypassing the USB sandbox, and running HP's codec inside a container.",
+  "key_points": [
+    "The Claude Code session lasted about 4 hours to enable native macOS printing",
+    "Steps included reverse-engineering an SPL3 laser and getting past the USB sandbox",
+    "The setup ran HP's actual codec inside a container"
+  ],
+  "why_it_matters": "This demonstrates how coding agents can tackle multi-hour systems programming and hardware reverse-engineering tasks.",
   "sources": [
     {
       "url": "https://cdn.kuber.studio/chat/hp-laser-1008a-driver",
@@ -33,6 +40,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:27Z"
 }

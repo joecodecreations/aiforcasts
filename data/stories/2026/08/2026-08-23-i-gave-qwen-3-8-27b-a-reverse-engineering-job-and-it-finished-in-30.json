@@ -1,16 +1,18 @@
 {
   "id": "s-e84c39b9fbb2",
   "slug": "i-gave-qwen-3-8-27b-a-reverse-engineering-job-and-it-finished-in-30",
-  "title": "I gave Qwen 3.8 27B a reverse-engineering job and it finished in 30 minutes",
+  "title": "Qwen 3.8 27B finished a reverse-engineering job in 30 minutes",
   "date": "2026-08-23T10:02:51Z",
   "category": "models",
   "tags": [
-    "qwen3.8",
-    "qwen"
+    "qwen-3.8-27b"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to XDA, Qwen 3.8 27B completed a reverse-engineering assignment in 30 minutes. The article says the model delivered results that impressed the author on that task.",
+  "key_points": [
+    "XDA tested Qwen 3.8 27B on a reverse-engineering assignment",
+    "The model completed the job in 30 minutes"
+  ],
+  "why_it_matters": "Qwen 3.8 27B can finish reverse-engineering work fast enough for practical day-to-day use.",
   "sources": [
     {
       "url": "https://www.xda-developers.com/qwen-3-8-27b-reverse-engineering-job-frontier-model/",
@@ -33,6 +35,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:48Z"
 }

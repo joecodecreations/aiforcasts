@@ -1,15 +1,20 @@
 {
   "id": "s-60521017caf7",
   "slug": "mistral-ocr-4-1",
-  "title": "Mistral OCR 4.1",
+  "title": "Mistral AI releases Mistral OCR 4.1",
   "date": "2026-08-13T17:05:12Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral ocr 4.1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI has shipped Mistral OCR 4.1, its latest OCR service. The update adds bounding boxes for paragraphs, labels for structural blocks, and confidence scores for each block.",
+  "key_points": [
+    "Mistral AI launched Mistral OCR 4.1",
+    "Supports paragraph bounding boxes and structural block labels",
+    "Provides confidence scores at the block level"
+  ],
+  "why_it_matters": "Richer layout signals help products that extract and structure text from scanned documents.",
   "sources": [
     {
       "url": "https://docs.mistral.ai/models/ocr-4-1",
@@ -32,6 +37,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:21Z"
 }

@@ -1,13 +1,20 @@
 {
   "id": "s-24211c015d50",
   "slug": "what-happens-when-the-cost-of-intelligence-drops-100x",
-  "title": "What Happens When the Cost of Intelligence Drops 100x",
+  "title": "What happens when the cost of intelligence drops 100x",
   "date": "2026-08-21T13:24:28Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "catalystneuro",
+    "artificial analysis"
+  ],
+  "summary": "CatalystNeuro argues that a fixed level of LLM capability now costs roughly one thirtieth of its price a year earlier, and that slide is speeding up. The piece cites Artificial Analysis figures while exploring a 100x fall in the cost of intelligence.",
+  "key_points": [
+    "Same LLM capability level costs about one thirtieth versus a year ago",
+    "CatalystNeuro says the pace of price decline is accelerating",
+    "Discussion draws on Artificial Analysis cost data"
+  ],
+  "why_it_matters": "Cheaper model capability changes what builders can ship and how buyers budget for AI.",
   "sources": [
     {
       "url": "https://catalystneuro.com/blog/cost-of-intelligence-drops-100x/",
@@ -30,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:54Z"
 }

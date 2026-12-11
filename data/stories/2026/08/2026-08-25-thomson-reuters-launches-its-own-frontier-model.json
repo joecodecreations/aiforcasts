@@ -1,13 +1,20 @@
 {
   "id": "s-7215b98e82ad",
   "slug": "thomson-reuters-launches-its-own-frontier-model",
-  "title": "Thomson Reuters Launches Its Own Frontier Model",
+  "title": "Thomson Reuters launches its own frontier model",
   "date": "2026-08-25T02:11:39Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "thomson reuters",
+    "thomson"
+  ],
+  "summary": "Thomson Reuters has introduced Thomson, an in-house large language model, according to thomsonreuters.com. The company states that it retains complete ownership and control over the model, which it built and operates far more cheaply than similar frontier systems.",
+  "key_points": [
+    "Thomson is a proprietary large language model developed by Thomson Reuters",
+    "The company keeps full ownership and control over the system",
+    "Thomson Reuters says training and operating costs are much lower than similar frontier models"
+  ],
+  "why_it_matters": "Building an in-house frontier model at lower cost gives enterprises like Thomson Reuters direct control over their AI infrastructure without relying on outside providers.",
   "sources": [
     {
       "url": "https://www.thomsonreuters.com/en/press-releases/2026/august/thomson-reuters-leverages-its-world-class-data-assets-to-launch-its-own-frontier-model",
@@ -30,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:58Z"
 }

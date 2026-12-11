@@ -6,12 +6,18 @@
   "category": "products",
   "tags": [
     "anthropic",
-    "claude",
-    "claude-code"
+    "claude code",
+    "fable 5",
+    "opus 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic is reportedly running a server-side A/B test that lowers effort levels for some Claude Code users, according to a post on X. The experiment applies to fable 5 sessions running on version 2.1.236 and newer, narrowing the effort scale so that the high setting may behave more like low. Older releases of Claude Code and opus 5 sessions are not affected by the change.",
+  "key_points": [
+    "The change is controlled on Anthropic's servers rather than through a client update",
+    "Only Claude Code 2.1.236 and newer versions running fable 5 are enrolled in the test",
+    "Sessions using opus 5 or earlier Claude Code releases remain unaffected",
+    "Users in the test group may notice the high setting performing like low"
+  ],
+  "why_it_matters": "Server-side adjustments to effort levels can alter coding performance for Claude Code users without warning or a visible software update.",
   "sources": [
     {
       "url": "https://twitter.com/argofowl/status/2091150597374537729",
@@ -34,6 +40,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:25:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:59Z"
 }

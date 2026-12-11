@@ -1,17 +1,21 @@
 {
   "id": "s-e37dcbb0bfb6",
   "slug": "gpt-5-6-sol-pricing-cut-by-50-on-openrouter",
-  "title": "GPT-5.6 Sol Pricing Cut by 50% on OpenRouter",
+  "title": "GPT-5.6 Sol pricing cut by 50% on OpenRouter",
   "date": "2026-08-17T21:03:18Z",
   "category": "models",
   "tags": [
-    "gpt-5.6",
-    "openrouter",
-    "openai"
+    "openai",
+    "gpt-5.6 sol",
+    "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenRouter reduced GPT-5.6 Sol prices by 50%. According to openrouter.ai, the OpenAI flagship in the GPT-5.6 line is listed at $5 per million input tokens and $30 per million output tokens, with higher uptime across 3 providers.",
+  "key_points": [
+    "OpenRouter cut GPT-5.6 Sol pricing by 50%",
+    "Listed rates are $5 per million input and $30 per million output tokens",
+    "The model is offered with higher uptime across 3 providers"
+  ],
+  "why_it_matters": "Teams routing GPT-5.6 Sol through OpenRouter can use OpenAI's flagship at half the prior listed cost.",
   "sources": [
     {
       "url": "https://openrouter.ai/openai/gpt-5.6-sol",
@@ -34,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

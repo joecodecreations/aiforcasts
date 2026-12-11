@@ -1,13 +1,16 @@
 {
   "id": "s-fac684a4b3b6",
   "slug": "error-by-ai-scribe-during-medical-appointment-leaves-patient-devastated",
-  "title": "Error by AI scribe during medical appointment leaves patient devastated",
+  "title": "AI scribe error during medical appointment leaves patient devastated",
   "date": "2026-08-14T03:24:10Z",
   "category": "biology",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An AI scribe made an error during a medical appointment that left a patient devastated, according to a report from abc.net.au. The outlet notes that while artificial intelligence tools are increasingly used to listen in on medical visits, they do not always capture what is said accurately.",
+  "key_points": [
+    "A patient was left devastated after an AI scribe made a mistake during a medical visit",
+    "According to abc.net.au, AI tools listening to appointments do not always transcribe speech accurately"
+  ],
+  "why_it_matters": "Transcription errors by medical AI scribes show the risks of deploying automated documentation tools in clinical care without reliable oversight.",
   "sources": [
     {
       "url": "https://www.abc.net.au/news/2026-08-14/ai-medical-scribe-error-leaves-patient-devastated/107031672",
@@ -30,6 +33,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:17Z"
 }

@@ -1,15 +1,18 @@
 {
   "id": "s-ff28b0d1d2ac",
   "slug": "llama-cpp",
-  "title": "llama.cpp",
+  "title": "llama.cpp runs open models locally on your computer",
   "date": "2026-08-12T04:51:59Z",
   "category": "open-source",
   "tags": [
-    "llama-cpp"
+    "llama.cpp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "llama.cpp lets people run recent open models on their own machines, according to llama.app. Users can chat with the models or hook them into coding agents, editors, and other apps, with a free, private setup that needs no configuration.",
+  "key_points": [
+    "llama.cpp runs open models locally for chat and app integrations",
+    "The tool is free, private, and requires no setup"
+  ],
+  "why_it_matters": "Local open-model tooling gives developers private inference without sending data to a hosted API.",
   "sources": [
     {
       "url": "https://llama.app",
@@ -32,6 +35,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:29Z"
 }

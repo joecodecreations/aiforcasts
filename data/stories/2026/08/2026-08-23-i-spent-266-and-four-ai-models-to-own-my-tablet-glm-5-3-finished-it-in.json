@@ -1,16 +1,21 @@
 {
   "id": "s-36a58a3d5841",
   "slug": "i-spent-266-and-four-ai-models-to-own-my-tablet-glm-5-3-finished-it-in",
-  "title": "I spent $266 and four AI models to own my tablet. GLM-5.3 finished it in a day",
+  "title": "Four AI models and $266 reclaim a locked Amazon tablet",
   "date": "2026-08-23T14:23:09Z",
-  "category": "models",
+  "category": "hacking",
   "tags": [
     "glm-5.3",
-    "amazon"
+    "amazon",
+    "cve-2022-38181"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report on ericpardee.github.io recounts spending $266 and four AI models over five months to take control of a tablet Amazon kept shutting down, linked to CVE-2022-38181. GLM-5.3 finished the remaining work in a day.",
+  "key_points": [
+    "Effort cost $266 and used four AI models over five months",
+    "Target was an Amazon tablet tied to CVE-2022-38181",
+    "GLM-5.3 completed the unfinished work in one day"
+  ],
+  "why_it_matters": "The case shows how current models can speed device reverse-engineering once a vulnerability path is known.",
   "sources": [
     {
       "url": "https://ericpardee.github.io/fire-hd-ownership/",
@@ -29,6 +34,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:48Z"
 }

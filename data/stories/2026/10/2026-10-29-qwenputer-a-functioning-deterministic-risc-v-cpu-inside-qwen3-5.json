@@ -1,0 +1,38 @@
+{
+  "id": "s-44e3e5f137f8",
+  "slug": "qwenputer-a-functioning-deterministic-risc-v-cpu-inside-qwen3-5",
+  "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
+  "date": "2026-10-29T00:25:45Z",
+  "category": "models",
+  "tags": [
+    "qwen3.5",
+    "qwen"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://divagr.com/blog/qwenputer",
+      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
+      "publisher": "Divyansh Agrawal",
+      "date": "2026-10-29T00:25:45Z"
+    }
+  ],
+  "image": {
+    "url": "https://divagr.com/qwenputer/og.png",
+    "alt": "Qwenputer: a fully functioning, deterministic RISC-V CPU inside Qwen3.5",
+    "credit": "Divyansh Agrawal"
+  },
+  "signals": {
+    "hn_id": "50282838",
+    "hn_points": 709,
+    "hn_comments": 147,
+    "feed_ids": [],
+    "description": "I compiled a RISC-V CPU into Qwen 3.5 4B's weights, using its Gated DeltaNet layers as RAM. It runs C and MicroPython inside the forward passes, and Qwen uses it for exact arithmetic."
+  },
+  "importance": 48,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:55Z"
+}

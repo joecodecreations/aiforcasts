@@ -1,15 +1,22 @@
 {
   "id": "s-d09bfc862e00",
   "slug": "agi-64-brings-sierra-adventures-to-the-commodore-64",
-  "title": "AGI-64 Brings Sierra Adventures to the Commodore 64",
+  "title": "AGI-64 brings Sierra adventures to the Commodore 64",
   "date": "2026-08-17T01:45:36Z",
-  "category": "safety",
+  "category": "society",
   "tags": [
-    "agi"
+    "agi-64",
+    "commodore 64",
+    "sierra",
+    "space quest 1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "meanhamster.com reports that AGI-64, which runs Sierra adventure titles on the Commodore 64, has entered production. Space Quest 1 already plays through end to end at about 75% finished. When the remaining work wraps up, AGI-64 will be offered as a free download.",
+  "key_points": [
+    "AGI-64 for Commodore 64 Sierra games is now in production",
+    "Space Quest 1 is fully playable and about 75% complete",
+    "The finished build will be free to download"
+  ],
+  "why_it_matters": "Retro fans gain a free path to play classic Sierra adventures on original Commodore 64 hardware.",
   "sources": [
     {
       "url": "https://meanhamster.com/news/agi-64-brings-sierra-adventures-to-the-commodore-64",
@@ -32,6 +39,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

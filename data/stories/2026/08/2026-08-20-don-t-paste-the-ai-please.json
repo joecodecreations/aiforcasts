@@ -3,11 +3,16 @@
   "slug": "don-t-paste-the-ai-please",
   "title": "Don't paste the AI, please",
   "date": "2026-08-20T08:20:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "dontpastetheai.com"
+  ],
+  "summary": "dontpastetheai.com urges people who are asked a question to send their own reply. The site says the answer should come from the person, not from an AI.",
+  "key_points": [
+    "dontpastetheai.com asks people not to paste AI replies",
+    "It says answers should come from the person asked"
+  ],
+  "why_it_matters": "Social pressure against pasted AI text affects trust in everyday online replies.",
   "sources": [
     {
       "url": "https://dontpastetheai.com/",
@@ -30,6 +35,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:28Z"
 }

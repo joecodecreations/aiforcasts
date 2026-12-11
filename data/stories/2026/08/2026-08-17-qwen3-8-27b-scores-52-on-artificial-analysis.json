@@ -5,12 +5,17 @@
   "date": "2026-08-17T17:25:17Z",
   "category": "models",
   "tags": [
-    "qwen3.8",
-    "alibaba"
+    "alibaba",
+    "qwen3.8 27b",
+    "artificial analysis",
+    "intelligence index"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Alibaba's Qwen3.8 27B model received a score of 52 on Artificial Analysis, according to artificialanalysis.ai. The site also reports that the model scores up to 20 on the Intelligence Index.",
+  "key_points": [
+    "Alibaba's Qwen3.8 27B achieved a score of 52 on Artificial Analysis",
+    "The model scores up to 20 on the Intelligence Index, according to artificialanalysis.ai"
+  ],
+  "why_it_matters": "Independent benchmark scores help developers compare Alibaba's 27B model against rival AI releases.",
   "sources": [
     {
       "url": "https://artificialanalysis.ai/models/qwen3-8-27b",
@@ -33,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:46Z"
 }

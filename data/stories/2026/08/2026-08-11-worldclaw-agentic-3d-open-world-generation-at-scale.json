@@ -1,13 +1,18 @@
 {
   "id": "s-b27577b38f67",
   "slug": "worldclaw-agentic-3d-open-world-generation-at-scale",
-  "title": "WorldClaw Agentic 3D open-world generation at scale",
+  "title": "WorldClaw generates explorable 3D open worlds from one prompt",
   "date": "2026-08-11T21:56:18Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "worldclaw"
+  ],
+  "summary": "WorldClaw describes an agentic system for large-scale 3D open-world generation. From a single open-ended prompt, it builds an explicit 3D world that can be explored and edited.",
+  "key_points": [
+    "WorldClaw turns one open-ended prompt into a 3D world",
+    "The generated worlds are explorable and editable"
+  ],
+  "why_it_matters": "Prompt-to-world tools can speed how game and simulation teams prototype large 3D environments.",
   "sources": [
     {
       "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/",
@@ -30,6 +35,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:29Z"
 }

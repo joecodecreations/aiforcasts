@@ -1,17 +1,20 @@
 {
   "id": "s-abadfb45f943",
   "slug": "grok-4-6",
-  "title": "Grok 4.6",
+  "title": "xAI introduces Grok 4.6 with focus on long-running agents",
   "date": "2026-08-12T15:32:50Z",
   "category": "models",
   "tags": [
-    "grok-4.6",
-    "grok",
-    "grok-4.5"
+    "xai",
+    "grok 4.6",
+    "grok 4.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "xAI released Grok 4.6 as a successor to Grok 4.5, according to an announcement from the company. The updated model places particular emphasis on long-running agents as well as interactive and visual tasks.",
+  "key_points": [
+    "Grok 4.6 builds directly on xAI's previous Grok 4.5 model",
+    "The release prioritizes long-running agents and interactive, visual work"
+  ],
+  "why_it_matters": "Teams building extended agent workflows and visual applications gain an updated model from xAI aimed at those tasks.",
   "sources": [
     {
       "url": "https://x.ai/news/grok-4-6",
@@ -34,6 +37,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:38Z"
 }

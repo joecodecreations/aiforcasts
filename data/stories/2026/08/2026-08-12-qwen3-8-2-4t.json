@@ -1,16 +1,19 @@
 {
   "id": "s-f9e1ef66ab3d",
   "slug": "qwen3-8-2-4t",
-  "title": "Qwen3.8-2.4T",
+  "title": "Qwen3.8-2.4T text generation model released on Hugging Face",
   "date": "2026-08-12T15:01:17Z",
   "category": "open-source",
   "tags": [
-    "qwen3.8",
-    "hugging-face"
+    "qwen3.8-2.4t",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen3.8-2.4T, a text generation model with 2.4 trillion parameters, is available on Hugging Face. Users can inspect the model files, download the weights, and run it through the platform, according to Hugging Face.",
+  "key_points": [
+    "Qwen3.8-2.4T is a text generation model with 2.4 trillion parameters",
+    "Its files are available to explore, download, and run on Hugging Face"
+  ],
+  "why_it_matters": "Researchers and developers with sufficient compute can download and inspect a 2.4 trillion parameter open-weight text model.",
   "sources": [
     {
       "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
@@ -33,6 +36,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:38Z"
 }

@@ -1,15 +1,19 @@
 {
   "id": "s-8de61cc216d8",
   "slug": "opus-5-0-drives-incoherence-into-the-stratosphere",
-  "title": "Opus 5.0 drives incoherence into the stratosphere",
+  "title": "Bug report says Opus 5.0 output turns incoherent",
   "date": "2026-08-19T17:40:06Z",
-  "category": "open-source",
+  "category": "models",
   "tags": [
-    "claude-opus-5.0"
+    "opus-5.0",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub bug report claims Opus 5.0 produces incoherent output. The reporter says existing issues were checked and the latest version was in use.",
+  "key_points": [
+    "GitHub issue links Opus 5.0 to incoherent output",
+    "Reporter says the issue is new on the latest version"
+  ],
+  "why_it_matters": "Incoherence reports affect teams that rely on Opus 5.0 in production workflows.",
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/77136",
@@ -32,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:28Z"
 }

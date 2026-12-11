@@ -1,15 +1,19 @@
 {
   "id": "s-14ba20b4c402",
   "slug": "what-sort-of-maths-are-llms-good-at",
-  "title": "What sort of maths are LLMs good at?",
+  "title": "Which kinds of mathematics large language models handle well",
   "date": "2026-08-12T10:04:25Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "gowers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Gowers’s Weblog examines the kinds of mathematics large language models handle well. The author wrote it a few days after OpenAI said it had solved ten major problems, according to the truncated note on the post.",
+  "key_points": [
+    "Gowers’s Weblog analyzes where LLMs succeed at mathematics",
+    "The post followed an OpenAI claim of solving ten major problems"
+  ],
+  "why_it_matters": "Clearer limits on LLM math skill help researchers and educators decide where the tools are reliable.",
   "sources": [
     {
       "url": "https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at/",
@@ -28,6 +32,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:29Z"
 }

@@ -1,13 +1,20 @@
 {
   "id": "s-a1a4fdb6d6a5",
   "slug": "show-hn-thoughtdag-an-editable-context-graph-for-llm-conversations",
-  "title": "Show HN: ThoughtDAG – An editable context graph for LLM conversations",
+  "title": "ThoughtDAG: an editable context graph for LLM conversations",
   "date": "2026-08-15T04:42:07Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "thoughtdag",
+    "llm"
+  ],
+  "summary": "ThoughtDAG is an open-source canvas that makes a model’s conversation context visible, editable and testable. The project also shares research on what a model should see next.",
+  "key_points": [
+    "ThoughtDAG is an open-source canvas for LLM conversation context",
+    "Users can view, edit and test what the model sees",
+    "Published research addresses what context should come next"
+  ],
+  "why_it_matters": "Developers gain a way to inspect and control the context that drives large-language-model chats.",
   "sources": [
     {
       "url": "https://chenxiachan.github.io/thoughtdag/",
@@ -30,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:49Z"
 }

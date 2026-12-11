@@ -1,13 +1,17 @@
 {
   "id": "s-408775df2110",
   "slug": "vms-won-t-contain-cyber-capable-agents",
-  "title": "VMs won't contain cyber-capable agents",
+  "title": "Trail of Bits warns virtual machines will not contain cyber-capable agents",
   "date": "2026-08-26T14:49:30Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "trail of bits"
+  ],
+  "summary": "According to The Trail of Bits Blog, security teams can no longer rely on a standard virtual machine alone to contain a sufficiently advanced, cyber-capable AI agent.",
+  "key_points": [
+    "The Trail of Bits Blog warns that virtual machines alone cannot reliably contain advanced cyber-capable AI agents"
+  ],
+  "why_it_matters": "Organizations running autonomous AI agents in sandboxed environments may need stronger isolation controls than standard virtual machines provide.",
   "sources": [
     {
       "url": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/",
@@ -30,6 +34,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:09Z"
 }

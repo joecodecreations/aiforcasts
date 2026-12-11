@@ -1,16 +1,21 @@
 {
   "id": "s-cb481993e0b2",
   "slug": "deepseek-v4-flash-vision-exp",
-  "title": "DeepSeek-v4-flash-vision-exp",
+  "title": "DeepSeek retires deepseek-v4-flash-vision-exp for latest Flash",
   "date": "2026-08-21T10:33:56Z",
   "category": "models",
   "tags": [
-    "deepseek-v4",
-    "deepseek"
+    "deepseek",
+    "deepseek-flash",
+    "deepseek-v4-flash-vision-exp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek says its flash model now takes images together with text, covering jobs such as describing photos, pulling text from screenshots, and reading charts. The older identifier deepseek-v4-flash-vision-exp still works for callers, but that experimental vision build has been retired. Calls that still use the legacy name are handled by the current Flash model.",
+  "key_points": [
+    "deepseek-flash takes images with text for description and charts",
+    "Legacy name deepseek-v4-flash-vision-exp remains accepted",
+    "Retired vision-exp traffic is handled by the latest Flash model"
+  ],
+  "why_it_matters": "Callers on the old vision-exp name keep working while DeepSeek folds image traffic into Flash.",
   "sources": [
     {
       "url": "https://api-docs.deepseek.com/guides/vision/",
@@ -29,6 +34,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:24:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:25:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:25:54Z"
 }

@@ -1,15 +1,19 @@
 {
   "id": "s-9cf73f232e68",
   "slug": "we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training",
-  "title": "We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility",
+  "title": "Rare book shipment tracked to an Amazon AI training facility",
   "date": "2026-08-17T13:44:23Z",
   "category": "companies",
   "tags": [
     "amazon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to 404 Media, reporters hid a tracker in a rare-book shipment to see which AI company was buying it. The package arrived at an Amazon AI training facility, where Amazon scans and destroys books.",
+  "key_points": [
+    "404 Media tracked a rare-book shipment to learn the buyer",
+    "The package ended at an Amazon AI training facility",
+    "Amazon scans and destroys books at that site"
+  ],
+  "why_it_matters": "The report ties physical book purchases to Amazon’s AI training pipeline and how those volumes are handled.",
   "sources": [
     {
       "url": "https://www.404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility/",
@@ -32,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:27:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:09Z"
 }

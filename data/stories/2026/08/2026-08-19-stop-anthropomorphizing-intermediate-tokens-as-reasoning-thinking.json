@@ -1,13 +1,20 @@
 {
   "id": "s-b88ae5665d4b",
   "slug": "stop-anthropomorphizing-intermediate-tokens-as-reasoning-thinking",
-  "title": "Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces (2025)",
+  "title": "Stop anthropomorphizing intermediate tokens as reasoning traces",
   "date": "2026-08-19T11:35:26Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "intermediate-token-generation"
+  ],
+  "summary": "An arXiv paper argues that intermediate token generation, where a model emits text before the final answer, should not be treated as human-like reasoning. The authors say terms such as reasoning traces and thinking traces anthropomorphize those tokens and suggest they match steps a person would take.",
+  "key_points": [
+    "Intermediate token generation is used to improve reasoning-task results",
+    "Paper rejects calling those tokens reasoning or thinking traces",
+    "Authors say the labels wrongly imply human-like steps"
+  ],
+  "why_it_matters": "How labs label intermediate tokens shapes evaluation, interpretability, and claims about reasoning.",
   "sources": [
     {
       "url": "https://arxiv.org/abs/2504.09762",
@@ -26,6 +33,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:26:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:28Z"
 }

@@ -1,15 +1,19 @@
 {
   "id": "s-6aab60a60a73",
   "slug": "show-hn-interactive-animated-architecture-of-any-huggingface-models",
-  "title": "Show HN: Interactive, animated architecture of any HuggingFace models",
+  "title": "Interactive tool animates architectures of HuggingFace models",
   "date": "2026-08-18T23:57:36Z",
-  "category": "research",
+  "category": "products",
   "tags": [
-    "hugging-face"
+    "huggingface",
+    "modelmap.cc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project published on modelmap.cc provides interactive, animated architecture visualizations for any model hosted on HuggingFace, according to a Show HN post.",
+  "key_points": [
+    "The modelmap.cc tool animates the architecture of HuggingFace models",
+    "Users can interactively explore model structures through the site"
+  ],
+  "why_it_matters": "Visualizing model architectures interactively helps developers and researchers inspect how HuggingFace models are structured.",
   "sources": [
     {
       "url": "https://modelmap.cc",
@@ -28,6 +32,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:27Z"
 }

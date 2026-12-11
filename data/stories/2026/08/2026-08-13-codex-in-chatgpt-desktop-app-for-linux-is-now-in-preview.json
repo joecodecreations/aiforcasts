@@ -5,12 +5,20 @@
   "date": "2026-08-13T04:53:41Z",
   "category": "products",
   "tags": [
+    "openai",
+    "chatgpt",
     "codex",
-    "chatgpt"
+    "linux",
+    "ubuntu",
+    "debian"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has released a preview of the ChatGPT desktop app for Linux, combining ChatGPT, Work, and Codex in a single native workspace for managing projects and files. The preview ships as .deb and .rpm packages for x64 and ARM64 architectures. Supported distributions currently include Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, Debian 13, and Fedora 43 and 44.",
+  "key_points": [
+    "The Linux preview combines ChatGPT, Work, and Codex in one native desktop workspace",
+    "OpenAI provides .deb and .rpm packages for both x64 and ARM64 systems",
+    "Initial support covers Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, Debian 13, and Fedora 43 and 44"
+  ],
+  "why_it_matters": "Developers on Linux can now run Codex and ChatGPT natively on their desktop without relying on a browser.",
   "sources": [
     {
       "url": "https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027",
@@ -33,6 +41,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:38Z"
 }

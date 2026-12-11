@@ -1,15 +1,20 @@
 {
   "id": "s-2156e302859a",
   "slug": "glm-5-3-artificial-analysis-benchmarks",
-  "title": "GLM-5.3 Artificial Analysis Benchmarks",
+  "title": "Z AI's GLM-5.3 scores up to 32 on Artificial Analysis benchmarks",
   "date": "2026-08-18T22:06:10Z",
   "category": "models",
   "tags": [
-    "glm-5.3"
+    "z ai",
+    "glm-5.3",
+    "artificial analysis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Z AI's GLM-5.3 model scored up to 32 on the Intelligence Index, according to benchmark results published by artificialanalysis.ai. The site also compares GLM-5.3 against competing AI models.",
+  "key_points": [
+    "GLM-5.3 from Z AI reached a score of up to 32 on the Intelligence Index",
+    "Artificial Analysis published comparative benchmark data against other models"
+  ],
+  "why_it_matters": "Independent benchmark scores help developers and buyers compare GLM-5.3 against rival models before choosing a provider.",
   "sources": [
     {
       "url": "https://artificialanalysis.ai/models/glm-5-3",
@@ -32,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:26:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:26:27Z"
 }

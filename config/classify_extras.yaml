@@ -1,0 +1,25 @@
+# Extra keywords for the deterministic classifier (pipeline/classify.py), added on top of
+# config/categories.yaml. Same syntax: case-insensitive, word boundaries, trailing * = prefix.
+# These are PROPOSED additions to categories.yaml: once merged there, delete them here.
+extra_keywords:
+  policy: [bills, bans, lawmakers, legislators, legislature, senators, senator, regulat*, testimony,
+           house committee, supreme court, attorney general, attorneys general, infringement, ai act,
+           state law, federal, governor, eu commission, european commission, congressional]
+  hacking: [penetration test*, pentest*, offensive ai, offensive security, red-teaming, jailbroke*, prompt-injection,
+            heap overflow, buffer overflow, rce chain, compromise*, breakout, sandbox escape]
+  security: [cyberattack*, cyber attack*, cybercrim*, zero-click, remote code execution, rce, threat actor*,
+             infostealer*, credential*, cyber, cybersecurity firm, patch*, misconfigur*, sso, exposed data, data exposure,
+             cryptograph*, encryption, post-quantum]
+  safety: [extinction, x-risk, doom, doomer*, ai risk, risk report, misuse, model behavior, chain of thought monitor*,
+           reward hacking, guardrail*, safeguard*]
+  society: [job losses, white-collar, labor market, labour market, entry-level, teens, teenagers, parents,
+            loneliness, ai slop, slop]
+  hardware: [chip diversion, smuggl*, h20, gigawatt*, power plant*, chipmaker*, fab, fabs]
+  funding: [ipo, s-1, valuation, raises, funding round, market cap, shares, stock, investors]
+  research: [neurips, icml, iclr, cvpr, benchmark study, technical report]
+  math: [navier-stokes, riemann, millennium prize, open problem*, unsolved problem*, cipher]
+  models: [model, models, model card, system card, weights, checkpoint*, open-weight model*, kimi, gemma, nemotron,
+           gpt-oss, olmo, glm-*, minimax, phi-*, claude mythos, opus, sonnet, haiku, nano banana, image model*]
+  products: [rolls out, rolling out, now available, launches in, beta, claude, cli, ide, extension, extensions,
+             vibe coding, vibe-coded, vibe coded, coding agent*, ai browser, smart glasses, gadget*, tv, tvs, mcp,
+             ads, advertising, chatgpt ads]

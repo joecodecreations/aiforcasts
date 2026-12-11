@@ -4,10 +4,17 @@
   "title": "Hax – a minimalist, terminal-native coding agent written in C",
   "date": "2026-08-12T14:43:45Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hax",
+    "usehax.dev"
+  ],
+  "summary": "According to usehax.dev, Hax is a lightweight coding agent written in C that ships as one executable roughly 2 MB in size and requires only a small amount of memory. The tool operates directly inside the command line, displays the exact context sent to the AI model, and supports local models without requiring a configuration file.",
+  "key_points": [
+    "Ships as a single C binary measuring around 2 MB with a small memory footprint",
+    "Operates inline within the terminal and exposes the exact input visible to the model",
+    "Supports running local AI models without needing a separate configuration file"
+  ],
+  "why_it_matters": "Developers who prefer lightweight command-line workflows gain a compact coding agent that inspects model input directly and works with local models out of the box.",
   "sources": [
     {
       "url": "https://usehax.dev/",
@@ -30,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:27:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:27:38Z"
 }

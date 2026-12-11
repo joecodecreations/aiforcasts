@@ -11,7 +11,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Exposes a serious AI vulnerability enabling arbitrary data exfiltration from enterprise Copilot users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.adamlogue.com/microsoft-365-copilot-arbitrary-data-exfiltration-via-mermaid-diagrams-fixed/",

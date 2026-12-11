@@ -8,7 +8,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Indiscriminate AI web scrapers waste server resources by fetching even commented-out scripts",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cryptography.dog/blog/AI-scrapers-request-commented-scripts/",

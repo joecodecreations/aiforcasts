@@ -1,18 +1,39 @@
 {
   "month": "2026-12",
-  "title": "Google ships new models as crypto, biology and open weights advance",
-  "intro": "December 2026 saw major model launches led by Google. Google and Google DeepMind released Nano Banana 3 for image creation and editing with transparent backgrounds, while Google also introduced Gemini Transcribe 1 and Live 1 for streaming voice agents that cut costs and lower error rates on batch jobs lasting up to 8 hours. Google opened Gemini 4 access for Google AI Ultra subscribers inside coding agents such as Pi, OpenCode, OpenClaw, and omp. OpenAI published research on the electricity, water, and emissions tied to ChatGPT and Codex queries. OpenRouter's State of AI, 2026 study covered 3.1 quadrillion tokens and found agents used 24 times more tokens than people. Google DeepMind shipped AlphaFold Kinome and CellGemma for cellular signaling and cancer research. Amazon Ergo, Qwen4-35B-A3B, and Cohere Transcribe 2 expanded the open-weight lineup. Anthropic and OpenAI, joined later by Google, Meta, Microsoft, Apple, Amazon, Cloudflare, and Oracle, backed faster moves to post-quantum cryptography, while Anthropic tightened cyber safeguards and faced an expanded copyright suit citing about 5 million books from LibGen.",
+  "title": "Google expands multimodal and biology models as labs address cryptography and safety",
+  "intro": "In December 2026, Google and Google DeepMind led model releases with the Nano Banana 3 image model, the Gemini Transcribe 1 and Live 1 audio models, and biology models AlphaFold Kinome and CellGemma. OpenAI published estimates of the electricity, water, and emissions used by ChatGPT and Codex, while Anthropic revised its August 2026 Risk Report on alignment and AI R&D and faced an expanded copyright suit from Universal, Concord and ABKCO. Across the industry, cryptography became a central security concern, with Anthropic and OpenAI issuing a joint statement, major technology firms backing a faster shift to NIST post-quantum standards, and Anthropic tightening its Usage Policy for cryptanalysis. Open-weight releases continued with Amazon Ergo, Qwen4-35B-A3B, and Cohere Transcribe 2. Meanwhile, coding agents and assistant tools expanded through Google AI Ultra access to Gemini 4, Mistral Vibe, and Anthropic Explore, alongside an OpenRouter study of 3.1 quadrillion tokens showing agents used 24 times more tokens than people in 2026.",
   "themes": [
     {
-      "name": "Google expands multimodal tools",
+      "name": "New multimodal, audio and biology models",
       "story_ids": [
         "s-babec62046a1",
         "s-943cb21e642c",
-        "s-14fd495f21ac"
+        "s-309d0c9ecfc1",
+        "s-15bdad2e1628",
+        "s-e6feb77fd1b3"
       ]
     },
     {
-      "name": "Post-quantum cryptography push",
+      "name": "Open-weight releases expand across tasks",
+      "story_ids": [
+        "s-2fab1b5d17b3",
+        "s-d7c31a933606",
+        "s-a309e17eedca",
+        "s-e320273d07e8"
+      ]
+    },
+    {
+      "name": "Coding agents and product expansions",
+      "story_ids": [
+        "s-14fd495f21ac",
+        "s-5e0b8e738453",
+        "s-bb3d53942d34",
+        "s-7f620094f3e0",
+        "s-00183b004892"
+      ]
+    },
+    {
+      "name": "Cryptography security and post-quantum transition",
       "story_ids": [
         "s-cf520d8e4c13",
         "s-97eeb16efc6f",
@@ -22,29 +43,11 @@
       ]
     },
     {
-      "name": "Open-weight models catch up",
+      "name": "Safety, copyright and resource scrutiny",
       "story_ids": [
-        "s-2fab1b5d17b3",
-        "s-d7c31a933606",
-        "s-a309e17eedca",
-        "s-e320273d07e8"
-      ]
-    },
-    {
-      "name": "Biology models for medicine",
-      "story_ids": [
-        "s-309d0c9ecfc1",
-        "s-15bdad2e1628"
-      ]
-    },
-    {
-      "name": "Agents, usage and policy",
-      "story_ids": [
-        "s-bb3d53942d34",
         "s-e76431827bf2",
-        "s-5e0b8e738453",
-        "s-7f620094f3e0",
-        "s-00183b004892",
+        "s-53dcdd769bcd",
+        "s-8b15b12db47f",
         "s-5f4091683812"
       ]
     }
@@ -54,18 +57,18 @@
     "s-943cb21e642c",
     "s-e76431827bf2",
     "s-309d0c9ecfc1",
+    "s-53dcdd769bcd",
     "s-2fab1b5d17b3",
     "s-14fd495f21ac",
     "s-cf520d8e4c13",
     "s-bb3d53942d34",
-    "s-d7c31a933606",
-    "s-97eeb16efc6f"
+    "s-d7c31a933606"
   ],
   "ai": {
-    "provider": "cli:grok",
-    "model": "default",
-    "at": "2026-12-11T07:39:47Z",
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T17:57:33Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-11T07:39:47Z"
+  "updated": "2026-12-11T17:57:33Z"
 }

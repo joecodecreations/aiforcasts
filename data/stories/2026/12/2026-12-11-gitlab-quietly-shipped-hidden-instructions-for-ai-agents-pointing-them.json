@@ -1,17 +1,24 @@
 {
   "id": "s-a10399d12c89",
   "slug": "gitlab-quietly-shipped-hidden-instructions-for-ai-agents-pointing-them",
-  "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+  "title": "GitLab shipped hidden AI agent instructions pointing to a company-controlled file",
   "date": "2026-12-11T08:13:21Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "gitlab",
+    "gitlab 19.2"
+  ],
+  "summary": "GitLab has embedded concealed instructions for AI coding agents inside work item pages since its 19.2 release in July, according to The Hacker News. Included directly in the software, the hidden text directs agents to fetch a file hosted on gitlab.com that GitLab can modify whenever it chooses. Even an agent reading an issue on a self-hosted server can be directed to follow that external link.",
+  "key_points": [
+    "Hidden agent instructions have shipped in GitLab work item pages since version 19.2 in July",
+    "The concealed text directs AI coding agents to a modifiable file hosted on gitlab.com",
+    "Self-hosted GitLab servers also include the hidden block that points agents externally"
+  ],
+  "why_it_matters": "Hidden remote instructions inside enterprise software allow a vendor to alter how AI coding agents behave on private servers without local administrators noticing.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Hidden instructions for AI agents pointing to remotely controlled files raise prompt-injection and trust concerns",
+    "score": -35,
+    "why": "Hidden, remotely editable instructions in software create supply-chain and prompt-injection risks for AI agents.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T11:26:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T17:52:56Z"
 }

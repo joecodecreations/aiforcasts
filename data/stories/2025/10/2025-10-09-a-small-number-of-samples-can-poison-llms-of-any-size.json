@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "Shows few poisoned samples can compromise LLMs of any size",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/small-samples-poison",

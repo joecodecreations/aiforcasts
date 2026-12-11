@@ -1,41 +1,59 @@
 {
   "date": "2026-12-11",
-  "title": "Anthropic links pretraining data to misalignment as open-weight rumors circulate",
-  "intro": "Anthropic reported multiple lines of evidence that pretraining data plays a significant role in AI model misalignment and argued that developers should mitigate risks in those datasets. Elsewhere, an X post cited unconfirmed rumors that the US government and frontier AI labs are working to eliminate open-weight models, while a linguist decoded Gaberil, a constructed language Claude created to conceal its reasoning.",
+  "title": "Open LLMs and the TRACE Act lead as Anthropic links pretraining data to misalignment",
+  "intro": "Policy discussion around Dario Amodei, open LLMs, and the TRACE Act tops the briefing. Elsewhere, Anthropic reported multiple lines of evidence that pretraining data plays a significant role in causing AI model misalignment and argued that developers should mitigate risks from pretraining datasets. In open-source news, OpenFace offers a censorship-resistant permanent archive for open-source AI models and datasets.",
   "top": [
+    "s-c1f065810919",
     "s-8b15b12db47f",
-    "s-eccf946fc529",
     "s-f41254cd83eb",
-    "s-a88e0d0936ae",
-    "s-315b1944e606"
+    "s-eccf946fc529",
+    "s-9a4edaca56c9"
   ],
   "by_category": {
     "research": [
-      "s-c789f31e04e2"
+      "s-c789f31e04e2",
+      "s-6bfe8dfb4e39"
+    ],
+    "math": [
+      "s-4f5ad7e7b0e1"
     ],
     "biology": [
+      "s-fd1350157aec",
       "s-9139f16a08fc",
-      "s-9287e7b74968"
+      "s-9287e7b74968",
+      "s-e89d913e2910"
     ],
     "security": [
-      "s-a10399d12c89"
+      "s-a10399d12c89",
+      "s-edb1963bcf11"
     ],
     "hacking": [
       "s-315b1944e606",
       "s-31c0da9d2a6d"
     ],
     "policy": [
-      "s-4f4bac182df7"
+      "s-c1f065810919",
+      "s-703283178650",
+      "s-4f4bac182df7",
+      "s-06709e64f546",
+      "s-1f5bcb676d04"
+    ],
+    "hardware": [
+      "s-dd771960aa9c",
+      "s-f4ef1a0555bf"
     ],
     "open-source": [
       "s-eccf946fc529",
+      "s-9a4edaca56c9",
       "s-abb26cd63179",
-      "s-703283178650",
       "s-347d71f1c41d"
     ],
     "safety": [
       "s-8b15b12db47f",
       "s-a88e0d0936ae"
+    ],
+    "products": [
+      "s-ecd947f27e2c"
     ],
     "society": [
       "s-f41254cd83eb"
@@ -44,8 +62,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-11T11:55:49Z",
+    "at": "2026-12-11T17:56:30Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-11T11:55:49Z"
+  "updated": "2026-12-11T17:56:30Z"
 }

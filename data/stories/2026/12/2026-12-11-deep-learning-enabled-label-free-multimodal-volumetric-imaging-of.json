@@ -4,14 +4,19 @@
   "title": "Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells",
   "date": "2026-12-11T00:00:00Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nature"
+  ],
+  "summary": "Researchers publishing in Nature introduced a label-free volumetric imaging method for living cells that combines chemical, metabolic, and spatiotemporal measurements. The approach uses deep learning to restore, reconstruct, and analyze the resulting multimodal microscopy data.",
+  "key_points": [
+    "A Nature study pairs label-free volumetric microscopy with deep learning for live cell samples",
+    "The method integrates chemical, metabolic, and spatiotemporal data for image restoration and analysis"
+  ],
+  "why_it_matters": "Label-free deep learning microscopy lets biologists observe living cell metabolism in three dimensions without chemical stains that can disrupt cellular behavior.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Deep learning enables non-invasive volumetric imaging of live-cell metabolism and intracellular dynamics",
+    "score": 30,
+    "why": "Deep learning imaging advances help biologists study live cell metabolism more accurately without invasive labels.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T11:26:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T17:52:56Z"
 }

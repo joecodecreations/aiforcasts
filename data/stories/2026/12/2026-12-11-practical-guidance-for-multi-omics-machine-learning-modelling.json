@@ -1,17 +1,23 @@
 {
   "id": "s-9139f16a08fc",
   "slug": "practical-guidance-for-multi-omics-machine-learning-modelling",
-  "title": "Practical guidance for multi-omics machine learning modelling",
+  "title": "Practical guidance for multi-omics machine learning modeling",
   "date": "2026-12-11T00:00:00Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nature"
+  ],
+  "summary": "A Nature paper outlines practical guidance for building machine learning models that combine multi-omics datasets to study complex diseases and support clinical decisions. The authors note that while machine learning and multi-omics tools are advancing quickly, researchers need a principled framework to avoid producing inconsistent models that fail in scientific discovery. A central challenge is reliably integrating diverse biological data layers such as genomics and proteomics.",
+  "key_points": [
+    "Nature published a framework for applying machine learning to multi-omics disease modeling",
+    "Without principled standards, researchers risk building inconsistent models unsuitable for scientific discovery",
+    "Reliably combining varied biological layers like genomics and proteomics remains a primary technical hurdle"
+  ],
+  "why_it_matters": "Clear modeling standards can help biomedical researchers turn multi-omics machine learning into reliable tools for clinical decision-making.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Provides practical guidance to improve machine learning models in biological multi-omics research",
+    "score": 25,
+    "why": "Better standards for multi-omics machine learning support more reliable disease modeling and clinical tools.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T11:26:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T17:52:56Z"
 }

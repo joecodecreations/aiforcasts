@@ -13,7 +13,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Describes training-data leakage from an open model release, a privacy and security exposure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fi-le.net/oss/",

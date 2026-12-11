@@ -3,19 +3,20 @@
   "slug": "inside-nvidia-and-microsoft-s-fight-against-open-weight-ai-rules",
   "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
   "date": "2026-12-11T03:02:37Z",
-  "category": "open-source",
+  "category": "policy",
   "tags": [
     "nvidia",
-    "microsoft",
-    "open-weights"
+    "microsoft"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia and Microsoft have been campaigning against regulatory rules targeting open-weight AI models, according to a report from Politico.",
+  "key_points": [
+    "Politico reports that Nvidia and Microsoft are opposing rules aimed at open-weight AI models"
+  ],
+  "why_it_matters": "Major chip and cloud companies lobbying on open-weight AI rules could shape how freely developers can release and use model weights.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Major tech firms lobbying against open-weight AI rules reflects corporate influence over AI governance",
+    "score": -10,
+    "why": "Corporate lobbying over open-weight rules highlights growing tension between industry interests and AI governance.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +37,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T11:26:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T17:52:56Z"
 }

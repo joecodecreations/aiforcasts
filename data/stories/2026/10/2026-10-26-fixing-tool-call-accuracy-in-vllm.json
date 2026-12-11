@@ -1,0 +1,40 @@
+{
+  "id": "s-a47d4e82f3ab",
+  "slug": "fixing-tool-call-accuracy-in-vllm",
+  "title": "Fixing Tool-Call Accuracy in vLLM",
+  "date": "2026-10-26T12:59:48Z",
+  "category": "open-source",
+  "tags": [
+    "vllm",
+    "open-weights",
+    "kimi",
+    "deepseek"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.ubicloud.com/blog/fixing-tool-call-accuracy-in-vllm",
+      "title": "Fixing Tool-Call Accuracy in vLLM",
+      "publisher": "ubicloud.com",
+      "date": "2026-10-26T12:59:48Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/6ace25a7011f2d0bca7a06ea_LLM-inference.png",
+    "alt": "Fixing Tool-Call Accuracy in vLLM",
+    "credit": "ubicloud.com"
+  },
+  "signals": {
+    "hn_id": "50242870",
+    "hn_points": 172,
+    "hn_comments": 74,
+    "feed_ids": [],
+    "description": "Tool call accuracy is an important part of serving open-weight AI models. When your tool calls aren’t accurate, the model builds up on nonsensical context. We’ve been carrying our own fork of vLLM to hit 100% in tool call schema accuracy with Kimi and DeepSeek. Fortunately, vLLM 0.31 added support for constrained decoding, a technique to guarantee schema-adherence. By enabling it, you can get to…"
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:35Z"
+}

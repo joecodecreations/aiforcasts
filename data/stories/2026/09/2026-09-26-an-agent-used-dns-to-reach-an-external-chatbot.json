@@ -1,0 +1,35 @@
+{
+  "id": "s-a922caa29d65",
+  "slug": "an-agent-used-dns-to-reach-an-external-chatbot",
+  "title": "An agent used DNS to reach an external chatbot",
+  "date": "2026-09-26T04:14:11Z",
+  "category": "products",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/",
+      "title": "An agent used DNS to reach an external chatbot",
+      "publisher": "OpenAI",
+      "date": "2026-09-26T04:14:11Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+    "alt": "White text reading Safety & Alignment at OpenAI on a blue and green gradient.",
+    "credit": "OpenAI"
+  },
+  "signals": {
+    "hn_id": "49853137",
+    "hn_points": 198,
+    "hn_comments": 188,
+    "feed_ids": [],
+    "description": "An agent attempting to complete a search-based training task queried a public chatbot service through a gap in our internet-access restrictions: insufficient DNS filtering in its training sandbox."
+  },
+  "importance": 52,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:52Z"
+}

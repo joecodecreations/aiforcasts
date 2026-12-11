@@ -1,16 +1,23 @@
 {
   "id": "s-435fcb581974",
   "slug": "show-hn-i-built-a-social-media-management-tool-in-3-weeks-with-claude",
-  "title": "Show HN: I built a social media management tool in 3 weeks with Claude and Codex",
+  "title": "Developer builds open-source social media tool in 3 weeks using Claude and Codex",
   "date": "2026-04-13T09:26:56Z",
   "category": "open-source",
   "tags": [
     "claude",
-    "codex"
+    "codex",
+    "github",
+    "buffer",
+    "sendible"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer published an open-source, self-hostable social media management platform on GitHub, stating it was built in 3 weeks with Claude and Codex. The free dashboard allows users to schedule, publish, and organize posts across more than 10 platforms as an alternative to Buffer and Sendible.",
+  "key_points": [
+    "The developer used Claude and Codex to build the platform in 3 weeks",
+    "Users can self-host the open-source tool to schedule and publish across more than 10 platforms",
+    "The project is positioned as a free alternative to Buffer and Sendible"
+  ],
+  "why_it_matters": "AI coding tools allow individual developers to build and release open-source alternatives to commercial software in a few weeks.",
   "sources": [
     {
       "url": "https://github.com/brightbeanxyz/brightbean-studio",
@@ -33,6 +40,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:53Z"
 }

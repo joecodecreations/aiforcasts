@@ -1,13 +1,18 @@
 {
   "id": "s-da7f49bd33ba",
   "slug": "multi-agentic-software-development-is-a-distributed-systems-problem",
-  "title": "Multi-Agentic Software Development Is a Distributed Systems Problem",
+  "title": "Multi-agentic software development is a distributed systems problem",
   "date": "2026-04-14T05:32:48Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kirancodes.me"
+  ],
+  "summary": "A post on kirancodes.me argues that developing software with multiple agents amounts to a distributed systems problem. The article was published on April 14, 2026.",
+  "key_points": [
+    "A kirancodes.me article compares multi-agent software engineering to distributed systems",
+    "The post appeared on April 14, 2026"
+  ],
+  "why_it_matters": "Teams building software with multiple agents may need to apply distributed systems principles rather than single-agent workflows.",
   "sources": [
     {
       "url": "https://kirancodes.me/posts/log-distributed-llms.html",
@@ -26,6 +31,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:42Z"
 }

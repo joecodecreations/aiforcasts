@@ -1,0 +1,40 @@
+{
+  "id": "s-f8d5e817777c",
+  "slug": "codex-on-aws-bedrock-bug-causing-10x-charges",
+  "title": "Codex on AWS bedrock bug causing 10x charges",
+  "date": "2026-08-21T03:17:43Z",
+  "category": "open-source",
+  "tags": [
+    "codex",
+    "aws",
+    "amazon",
+    "gpt-5.6"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://github.com/openai/codex/issues/37674",
+      "title": "Codex on AWS bedrock bug causing 10x charges",
+      "publisher": "GitHub",
+      "date": "2026-08-21T03:17:43Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/3d827365982eb9c38e739cfe2fb8fa187cb7047e2b72c30320e74b6ae440f125/openai/codex/issues/37674",
+    "alt": "Summary Native Codex CLI requests to Amazon Bedrock Mantle cannot opt into GPT-5.6 Sol explicit prompt caching. On an agentic coding workload, this has produced a large volume of cache-write tokens...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "49383326",
+    "hn_points": 148,
+    "hn_comments": 66,
+    "feed_ids": [],
+    "description": "Summary Native Codex CLI requests to Amazon Bedrock Mantle cannot opt into GPT-5.6 Sol explicit prompt caching. On an agentic coding workload, this has produced a large volume of cache-write tokens..."
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:02Z"
+}

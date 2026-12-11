@@ -1,0 +1,38 @@
+{
+  "id": "s-59f1f537529d",
+  "slug": "codex-desktop-continuously-generates-crashpad-pending-dumps",
+  "title": "Codex Desktop continuously generates Crashpad pending dumps",
+  "date": "2026-10-17T17:45:08Z",
+  "category": "open-source",
+  "tags": [
+    "codex",
+    "openai"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://github.com/openai/codex/issues/25921",
+      "title": "Codex Desktop continuously generates Crashpad pending dumps",
+      "publisher": "GitHub",
+      "date": "2026-10-17T17:45:08Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/e190c5d6d581a2fbd98d3ea3835a7baa644d005ad58b7d41a105051c02b62f61/openai/codex/issues/25921",
+    "alt": "Summary Codex Desktop is continuously adding paired .dmp and _sidecar.json files under: ~/Library/Application Support/com.openai.codex/web/Crashpad/pending On my machine this directory grew to 4.9G...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "50133231",
+    "hn_points": 176,
+    "hn_comments": 89,
+    "feed_ids": [],
+    "description": "Summary Codex Desktop is continuously adding paired .dmp and _sidecar.json files under: ~/Library/Application Support/com.openai.codex/web/Crashpad/pending On my machine this directory grew to 4.9G..."
+  },
+  "importance": 39,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:25Z"
+}

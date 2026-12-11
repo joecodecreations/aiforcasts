@@ -1,0 +1,38 @@
+{
+  "id": "s-a221931bfe78",
+  "slug": "benchmarking-qwen3-8-27b-quantizations-4-bit-holds-up-1-bit-collapses",
+  "title": "Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
+  "date": "2026-09-08T14:49:19Z",
+  "category": "models",
+  "tags": [
+    "qwen3.8",
+    "llama-cpp"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://quesma.com/blog/qwen38-27b-quantizations-benchmarked/",
+      "title": "Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
+      "publisher": "Quesma",
+      "date": "2026-09-08T14:49:19Z"
+    }
+  ],
+  "image": {
+    "url": "https://quesma.com/_astro/thumbnail.B4Hy1R5v.png",
+    "alt": "Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
+    "credit": "Quesma"
+  },
+  "signals": {
+    "hn_id": "49611128",
+    "hn_points": 286,
+    "hn_comments": 139,
+    "feed_ids": [],
+    "description": "I test Unsloth GGUFs of Qwen3.8 27B (Q4_K_M, UD-Q2_K_XL, UD-IQ1_S) with llama.cpp on GPQA Diamond, IFBench, Terminal-Bench 2.1. Q4_K_M matches BF16 and fits an RTX 4090."
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:21Z"
+}

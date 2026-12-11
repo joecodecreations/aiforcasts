@@ -1,15 +1,17 @@
 {
   "id": "s-6d4934bdbe39",
   "slug": "can-claude-fly-a-plane",
-  "title": "Can Claude Fly a Plane?",
+  "title": "Post examines whether Claude can fly a plane",
   "date": "2026-04-14T06:32:45Z",
   "category": "products",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article published on April 14, 2026, on so.long.thanks.fish examines whether Claude can fly a plane, looking at how the model handles the task.",
+  "key_points": [
+    "A post on so.long.thanks.fish asks whether Claude can fly a plane"
+  ],
+  "why_it_matters": "Testing general-purpose models like Claude on complex control tasks helps readers gauge the practical boundaries of current AI systems.",
   "sources": [
     {
       "url": "https://so.long.thanks.fish/can-claude-fly-a-plane/",
@@ -28,6 +30,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:42Z"
 }

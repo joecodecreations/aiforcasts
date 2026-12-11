@@ -1,0 +1,37 @@
+{
+  "id": "s-95d5916fd628",
+  "slug": "cross-request-kv-cache-exposure-in-the-glm-5-3-workers-ai-model-155",
+  "title": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model (155 responses)",
+  "date": "2026-10-26T22:41:48Z",
+  "category": "society",
+  "tags": [
+    "glm-5.3"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/",
+      "title": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model (155 responses)",
+      "publisher": "Cloudflare Blog",
+      "date": "2026-10-26T22:41:48Z"
+    }
+  ],
+  "image": {
+    "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M5X2YJT16K16BFFJGEMCAXRS.01M5X2YM62P3YQRBGRP96FS4P6.png",
+    "alt": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model (155 responses)",
+    "credit": "Cloudflare Blog"
+  },
+  "signals": {
+    "hn_id": "50252159",
+    "hn_points": 182,
+    "hn_comments": 79,
+    "feed_ids": [],
+    "description": "A configuration mismatch in GLM 5.3 on Workers AI triggered an SGLang bug that exposed KV cache pages across requests. Here is how we addressed the issue."
+  },
+  "importance": 39,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:35Z"
+}

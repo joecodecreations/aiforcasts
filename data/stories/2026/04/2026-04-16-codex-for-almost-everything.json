@@ -1,15 +1,22 @@
 {
   "id": "s-bed35cf1aaf9",
   "slug": "codex-for-almost-everything",
-  "title": "Codex for almost everything",
+  "title": "OpenAI updates Codex app for macOS and Windows with new tools",
   "date": "2026-04-16T17:12:19Z",
   "category": "products",
   "tags": [
-    "codex"
+    "openai",
+    "codex",
+    "macos",
+    "windows"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI released an updated version of its Codex application for Windows and macOS. According to OpenAI, the desktop tool now supports persistent memory, plugin extensions, image creation, built-in web browsing, and direct computer control to speed up software development.",
+  "key_points": [
+    "OpenAI shipped an updated Codex desktop application for both macOS and Windows users",
+    "The release brings built-in browsing, computer control, and image creation into the app",
+    "Developers also gain plugin support and memory features to streamline their workflows"
+  ],
+  "why_it_matters": "Expanding Codex beyond code editing into browsing, memory, and desktop control turns it into a broader workspace for software developers.",
   "sources": [
     {
       "url": "https://openai.com/index/codex-for-almost-everything/",
@@ -32,6 +39,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:06Z"
 }

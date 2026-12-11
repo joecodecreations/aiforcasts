@@ -1,15 +1,20 @@
 {
   "id": "s-a699e98c44ae",
   "slug": "an-ai-vibe-coding-horror-story",
-  "title": "An AI Vibe Coding Horror Story",
+  "title": "AI-built medical app exposes patient data and sends voice recordings without consent",
   "date": "2026-04-14T08:35:45Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "vibe-coding"
+    "swiss ndsg",
+    "tobias brunner"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A medical professional used AI to build a patient management application that left all patient data exposed online without protection, according to a post by Tobias Brunner. The app also transmitted voice recordings to AI services without consent, potentially violating Switzerland's nDSG and other laws.",
+  "key_points": [
+    "A medical worker created a patient management app using AI coding tools",
+    "The application left all patient records exposed unprotected on the internet",
+    "Voice recordings were sent to AI services without patient consent, likely breaching Swiss nDSG"
+  ],
+  "why_it_matters": "Unreviewed AI-generated software in healthcare can create severe privacy breaches and legal liability under data protection laws.",
   "sources": [
     {
       "url": "https://www.tobru.ch/an-ai-vibe-coding-horror-story/",
@@ -32,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:13Z"
 }

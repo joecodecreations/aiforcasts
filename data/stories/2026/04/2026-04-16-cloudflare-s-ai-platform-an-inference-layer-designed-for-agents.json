@@ -1,13 +1,20 @@
 {
   "id": "s-c299b4af18f3",
   "slug": "cloudflare-s-ai-platform-an-inference-layer-designed-for-agents",
-  "title": "Cloudflare's AI Platform: an inference layer designed for agents",
+  "title": "Cloudflare expands AI Gateway into a unified inference layer for agents",
   "date": "2026-04-16T13:17:37Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cloudflare",
+    "ai gateway",
+    "workers ai"
+  ],
+  "summary": "Cloudflare is expanding AI Gateway into a single inference layer built for agents, according to the Cloudflare Blog. The update lets developers access models across more than 14 providers while adding Workers AI binding integration and multimodal models to its catalog.",
+  "key_points": [
+    "AI Gateway now connects developers to models from more than 14 providers",
+    "The release adds Workers AI binding integration and multimodal models"
+  ],
+  "why_it_matters": "Developers building AI agents can route requests across multiple model providers through one Cloudflare interface.",
   "sources": [
     {
       "url": "https://blog.cloudflare.com/ai-platform/",
@@ -30,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:58Z"
 }

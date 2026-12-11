@@ -1,17 +1,21 @@
 {
   "id": "s-0e67b16c9ca1",
   "slug": "show-hn-langalpha-what-if-claude-code-was-built-for-wall-street",
-  "title": "Show HN: LangAlpha – what if Claude Code was built for Wall Street?",
+  "title": "LangAlpha launches on GitHub as a financial market tool inspired by Claude Code",
   "date": "2026-04-14T14:48:46Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "langalpha",
+    "ginlix-ai",
+    "claude code",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project called LangAlpha has been published on GitHub by ginlix-ai as a tool modeled on Claude Code for financial markets, according to GitHub.",
+  "key_points": [
+    "Developer ginlix-ai released LangAlpha on GitHub for financial market workflows",
+    "The project adapts the Claude Code concept for Wall Street use cases"
+  ],
+  "why_it_matters": "Open-source projects adapting coding agents for finance show how developers are tailoring general AI tools for specialized industries.",
   "sources": [
     {
       "url": "https://github.com/ginlix-ai/langalpha",
@@ -34,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:13Z"
 }

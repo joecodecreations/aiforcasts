@@ -1,0 +1,35 @@
+{
+  "id": "s-5bd8289ee626",
+  "slug": "dropping-ebpf-cpu-cost-by-about-90-with-memoization-not-ai-gen",
+  "title": "Dropping eBPF CPU Cost by About 90% with Memoization (Not AI Gen)",
+  "date": "2026-09-14T14:29:23Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://nathannaveen.dev/posts/dropping-ebpf-cpu-cost-by-90/",
+      "title": "Dropping eBPF CPU Cost by About 90% with Memoization (Not AI Gen)",
+      "publisher": "nathan naveen",
+      "date": "2026-09-14T14:29:23Z"
+    }
+  ],
+  "image": {
+    "url": "https://nathannaveen.dev/",
+    "alt": "Dropping eBPF CPU Cost by About 90% with Memoization (Not AI Gen)",
+    "credit": "nathan naveen"
+  },
+  "signals": {
+    "hn_id": "49697477",
+    "hn_points": 155,
+    "hn_comments": 29,
+    "feed_ids": [],
+    "description": "My brother and I spent a lot of time designing our eBPF security agent to be really fast from the ground up, but recently we discovered we could make it much faster using memoization! A couple of weeks ago, I profiled the eBPF code and found that the most expensive part of the protection isn’t actually enforcing a policy (allow/deny), but figuring out which policy applies to a given file open."
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:29Z"
+}

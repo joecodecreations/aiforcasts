@@ -1,16 +1,20 @@
 {
   "id": "s-f2faaf4ce440",
   "slug": "chatgpt-for-excel",
-  "title": "ChatGPT for Excel",
+  "title": "ChatGPT launches beta integrations for Excel and Google Sheets",
   "date": "2026-04-15T21:21:05Z",
   "category": "products",
   "tags": [
     "chatgpt",
-    "google"
+    "excel",
+    "google sheets"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ChatGPT is available in beta for Excel and Google Sheets, according to chatgpt.com. Subscribers on Plus, Pro, Business, and Enterprise plans can install the tool to create spreadsheets, analyze information across multiple tabs, and check outputs before sharing them.",
+  "key_points": [
+    "The beta release supports both Excel and Google Sheets for Plus, Pro, Business, and Enterprise subscribers",
+    "Users can build spreadsheets, run cross-tab data analysis, and review outputs before sharing"
+  ],
+  "why_it_matters": "Spreadsheet users on paid ChatGPT tiers can now bring AI analysis directly into Excel and Google Sheets workflows.",
   "sources": [
     {
       "url": "https://chatgpt.com/apps/spreadsheets/",
@@ -33,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:58Z"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "s-1594dec735b1",
+  "slug": "we-found-a-division-by-zero-bug-in-ffmpeg-with-a-vibecoded-fuzzer",
+  "title": "We found a division by zero bug in FFmpeg with a vibecoded fuzzer",
+  "date": "2026-08-27T17:53:40Z",
+  "category": "open-source",
+  "tags": [
+    "github"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/issues/24290",
+      "title": "We found a division by zero bug in FFmpeg with a vibecoded fuzzer",
+      "publisher": "FFmpeg Forgejo",
+      "date": "2026-08-27T17:53:40Z"
+    }
+  ],
+  "image": {
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/issues/24290/summary-card",
+    "alt": "Summary card of an issue titled \"Integer Divide-by-Zero in `vpk_read_packet` (VPK Demuxer)\" in repository FFmpeg/FFmpeg",
+    "credit": "FFmpeg Forgejo"
+  },
+  "signals": {
+    "hn_id": "49468642",
+    "hn_points": 293,
+    "hn_comments": 253,
+    "feed_ids": [],
+    "description": "Hello. This is a bug found with our fuzzer: https://github.com/daedalus/fuzzer/ **File**: `libavformat/vpk.c:89` **Severity**: Medium — crafted 21-byte input crashes any FFmpeg-based application that opens a malicious `.vpk` file or stream **Root cause**: `vpk_read_packet` divides `vpk->l..."
+  },
+  "importance": 43,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:11Z"
+}

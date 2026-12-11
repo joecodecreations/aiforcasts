@@ -1,16 +1,19 @@
 {
   "id": "s-05861203128e",
   "slug": "codex-hacked-a-samsung-tv",
-  "title": "Codex Hacked a Samsung TV",
+  "title": "Codex gains root shell access on a Samsung TV",
   "date": "2026-04-16T10:44:45Z",
   "category": "hacking",
   "tags": [
     "codex",
     "samsung"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers writing on blog.calif.io reported that Codex obtained a root shell on a Samsung TV. According to the post, the team first provided Codex with an initial foothold on the device.",
+  "key_points": [
+    "Researchers gave Codex an initial foothold on a Samsung TV",
+    "Codex escalated access to obtain a root shell, according to blog.calif.io"
+  ],
+  "why_it_matters": "AI coding systems can automate privilege escalation on consumer hardware once they have an initial entry point.",
   "sources": [
     {
       "url": "https://blog.calif.io/p/codex-hacked-a-samsung-tv",
@@ -33,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:58Z"
 }

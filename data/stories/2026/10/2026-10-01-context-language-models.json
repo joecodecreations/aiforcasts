@@ -1,0 +1,31 @@
+{
+  "id": "s-83044bac058d",
+  "slug": "context-language-models",
+  "title": "Context Language Models",
+  "date": "2026-10-01T14:51:33Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2609.37725",
+      "title": "Context Language Models",
+      "publisher": "arXiv",
+      "date": "2026-10-01T14:51:33Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "49922437",
+    "hn_points": 178,
+    "hn_comments": 52,
+    "feed_ids": [],
+    "description": "We introduce Context Language Models (CLMs), language models that natively manage their own context. We implement this by treating the context as a file and allowing the model to make unrestricted updates to this file. This allows the model to learn what is most important to maintain in context, and naturally extends to multi-agent systems where multiple agent contexts coexist as files. Building…"
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:01Z"
+}

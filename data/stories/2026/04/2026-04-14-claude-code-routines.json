@@ -1,17 +1,20 @@
 {
   "id": "s-a4cc7467e695",
   "slug": "claude-code-routines",
-  "title": "Claude Code Routines",
+  "title": "Anthropic offers scheduled cloud tasks in Claude Code",
   "date": "2026-04-14T16:54:33Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "anthropic",
+    "claude code",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic lets Claude Code users set up automated cloud tasks, previously called routines, according to the company. These scheduled tasks can be triggered on a set schedule, through API calls, or by GitHub events.",
+  "key_points": [
+    "Claude Code supports cloud-based scheduled tasks formerly known as routines",
+    "Tasks can run automatically on a schedule, via API calls, or on GitHub events"
+  ],
+  "why_it_matters": "Event-driven and scheduled cloud execution lets software teams automate recurring coding workflows without manual intervention.",
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/routines",
@@ -34,6 +37,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:13Z"
 }

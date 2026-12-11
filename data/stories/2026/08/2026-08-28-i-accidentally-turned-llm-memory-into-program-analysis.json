@@ -1,0 +1,35 @@
+{
+  "id": "s-6f0715608976",
+  "slug": "i-accidentally-turned-llm-memory-into-program-analysis",
+  "title": "I accidentally turned LLM memory into program analysis",
+  "date": "2026-08-28T23:27:45Z",
+  "category": "safety",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://pwning.systems/posts/llm-memory-program-analysis/",
+      "title": "I accidentally turned LLM memory into program analysis",
+      "publisher": "pwning.systems",
+      "date": "2026-08-28T23:27:45Z"
+    }
+  ],
+  "image": {
+    "url": "https://pwning.systems/og.png",
+    "alt": "I accidentally turned LLM memory into program analysis",
+    "credit": "pwning.systems"
+  },
+  "signals": {
+    "hn_id": "49485416",
+    "hn_points": 302,
+    "hn_comments": 86,
+    "feed_ids": [],
+    "description": "Why I stopped trying to give LLM agents a better memory and instead built Lemmalog, a Datalog engine that maintains an agent's knowledge as analysis state, with provenance, retractions and incremental evaluation, plus what happened when I benchmarked it on LongMemEval and LoCoMo."
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:11Z"
+}

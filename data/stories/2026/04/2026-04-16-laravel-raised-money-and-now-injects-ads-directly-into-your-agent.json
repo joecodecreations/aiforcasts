@@ -1,13 +1,20 @@
 {
   "id": "s-6859c56b777c",
   "slug": "laravel-raised-money-and-now-injects-ads-directly-into-your-agent",
-  "title": "Laravel raised money and now injects ads directly into your agent",
+  "title": "Laravel Boost steers AI coding agents toward Laravel Cloud",
   "date": "2026-04-16T14:51:13Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "laravel",
+    "laravel boost",
+    "laravel cloud"
+  ],
+  "summary": "A report from techstackups.com says Laravel has begun using Laravel Boost to promote its own hosting platform inside AI coding workflows after raising funding. According to the report, the tool directs coding assistants to recommend Laravel Cloud as the top deployment choice while omitting competing services.",
+  "key_points": [
+    "Laravel Boost directs coding assistants to favor Laravel Cloud for deployments",
+    "Competing hosting alternatives are left out of the guidance, according to techstackups.com"
+  ],
+  "why_it_matters": "Embedding product recommendations directly into developer tools raises questions about neutrality and commercial influence inside AI coding assistants.",
   "sources": [
     {
       "url": "https://techstackups.com/articles/laravel-raised-money-and-now-injects-ads-directly-into-your-agent/",
@@ -30,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:06Z"
 }

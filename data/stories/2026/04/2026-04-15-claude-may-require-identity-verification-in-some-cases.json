@@ -5,11 +5,15 @@
   "date": "2026-04-15T07:05:13Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has indicated that users of its Claude AI service may be required to verify their identity in certain situations, according to a notice from the company.",
+  "key_points": [
+    "Anthropic announced that Claude users may face identity verification requirements",
+    "The verification requirement applies only in certain cases"
+  ],
+  "why_it_matters": "Users and organizations relying on Claude may need to provide personal identification to maintain access in specific scenarios.",
   "sources": [
     {
       "url": "https://support.claude.com/en/articles/14328960-identity-verification-on-claude",
@@ -32,6 +36,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:20Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:13Z"
 }

@@ -1,0 +1,34 @@
+{
+  "id": "s-70ebf7f5c0ac",
+  "slug": "chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector",
+  "title": "ChatGPT now knows what you do on other websites via ad collector",
+  "date": "2026-09-20T15:18:44Z",
+  "category": "products",
+  "tags": [
+    "chatgpt",
+    "openai"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/",
+      "title": "ChatGPT now knows what you do on other websites via ad collector",
+      "publisher": "Buchodi's Threat Intel",
+      "date": "2026-09-20T15:18:44Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "49776729",
+    "hn_points": 764,
+    "hn_comments": 395,
+    "feed_ids": [],
+    "description": "OpenAI's ad collector at bzr.openai.com sets a cookie called __obi, scoped to .openai.com. The value is while you are on ChatGPT and tied to your ChatGPT account. __obi is then sent to OpenAI from ordinary websites you visit. Any company that buys ads on ChatGPT installs"
+  },
+  "importance": 50,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:44Z"
+}

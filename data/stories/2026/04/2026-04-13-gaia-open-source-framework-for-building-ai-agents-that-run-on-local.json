@@ -1,15 +1,20 @@
 {
   "id": "s-189924a80a9b",
   "slug": "gaia-open-source-framework-for-building-ai-agents-that-run-on-local",
-  "title": "GAIA – Open-source framework for building AI agents that run on local hardware",
+  "title": "AMD GAIA open-source framework builds AI agents for local hardware",
   "date": "2026-04-13T19:28:41Z",
   "category": "open-source",
   "tags": [
-    "amd"
+    "amd",
+    "gaia",
+    "gaia sdk"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AMD GAIA is an open-source framework and software development kit for creating AI agents that operate on local hardware. According to GAIA SDK, developers can run the built-in GAIA agent, construct a custom agent harness, or integrate an agent directly into an application.",
+  "key_points": [
+    "AMD GAIA provides an open-source framework and SDK for local AI agents",
+    "Developers can use the GAIA agent, create a custom harness, or embed agents in apps"
+  ],
+  "why_it_matters": "Open-source frameworks built for local hardware give developers more ways to run and embed AI agents without relying on cloud servers.",
   "sources": [
     {
       "url": "https://amd-gaia.ai/docs",
@@ -32,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:42Z"
 }

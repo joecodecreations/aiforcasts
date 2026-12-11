@@ -1,16 +1,20 @@
 {
   "id": "s-77f8026af133",
   "slug": "show-hn-spice-simulation-oscilloscope-verification-with-claude-code",
-  "title": "Show HN: SPICE simulation → oscilloscope → verification with Claude Code",
+  "title": "Demo links SPICE simulation and LeCroy oscilloscope with Claude Code",
   "date": "2026-04-17T00:37:47Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "lecroy",
+    "spice"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A demonstration published on lucasgerads.com connects SPICE circuit simulation, LeCroy oscilloscope control, and Claude Code into a single verification workflow. The project shows how an AI coding tool can link simulated circuit behavior with physical oscilloscope measurements.",
+  "key_points": [
+    "The workflow pairs SPICE simulation with LeCroy oscilloscope control",
+    "Claude Code is used to drive verification across both tools"
+  ],
+  "why_it_matters": "Connecting coding agents directly to lab test equipment could speed up how hardware engineers verify physical circuits against simulations.",
   "sources": [
     {
       "url": "https://lucasgerads.com/blog/lecroy-mcp-spice-demo/",
@@ -29,6 +33,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:06Z"
 }

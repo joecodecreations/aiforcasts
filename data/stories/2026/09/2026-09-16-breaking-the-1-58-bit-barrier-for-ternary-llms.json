@@ -1,0 +1,31 @@
+{
+  "id": "s-6c3aabdc873f",
+  "slug": "breaking-the-1-58-bit-barrier-for-ternary-llms",
+  "title": "Breaking the 1.58-bit Barrier for Ternary LLMs",
+  "date": "2026-09-16T20:59:24Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2609.16338",
+      "title": "Breaking the 1.58-bit Barrier for Ternary LLMs",
+      "publisher": "arXiv",
+      "date": "2026-09-16T20:59:24Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "49732931",
+    "hn_points": 245,
+    "hn_comments": 41,
+    "feed_ids": [],
+    "description": "Ternary Large Language Models (LLM) store every weight as one of three symbols $\\{-1,0,+1\\}$, so the cost of a ternary model is conventionally referenced to the information-theoretic $\\log_2 3 \\approx 1.585$ bits per weight. The prevailing deployment format packs five ternary weights into one byte (five-trit packing), and due to the power-of-two group sizes used in practice this rounds up to…"
+  },
+  "importance": 39,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:29Z"
+}

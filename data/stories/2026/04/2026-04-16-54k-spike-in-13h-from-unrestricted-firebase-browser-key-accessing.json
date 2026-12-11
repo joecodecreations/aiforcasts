@@ -1,15 +1,23 @@
 {
   "id": "s-4262e0dba861",
   "slug": "54k-spike-in-13h-from-unrestricted-firebase-browser-key-accessing",
-  "title": "€54k spike in 13h from unrestricted Firebase browser key accessing Gemini APIs",
+  "title": "Unrestricted Firebase browser key triggers €54,000 Gemini API charge in 13 hours",
   "date": "2026-04-16T12:13:30Z",
-  "category": "models",
+  "category": "security",
   "tags": [
-    "gemini"
+    "firebase",
+    "firebase ai logic",
+    "firebase authentication",
+    "gemini",
+    "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer reported an unexpected Gemini API bill exceeding €54,000 over 13 hours on the Google AI for Developers forum. The charge followed the addition of a text-to-web-snippet feature and the activation of Firebase AI Logic on an existing Firebase project originally created more than a year earlier for Firebase Authentication. An unrestricted Firebase browser key allowed access to the Gemini APIs.",
+  "key_points": [
+    "An unrestricted Firebase browser key racked up more than €54,000 in Gemini API charges in 13 hours",
+    "The project originally ran only Firebase Authentication for over a year before adding a prompt-based feature",
+    "The billing spike occurred shortly after the developer enabled Firebase AI Logic"
+  ],
+  "why_it_matters": "Teams enabling AI features on existing cloud projects face rapid, costly billing spikes if browser API keys remain unrestricted.",
   "sources": [
     {
       "url": "https://discuss.ai.google.dev/t/unexpected-54k-billing-spike-in-13-hours-firebase-browser-key-without-api-restrictions-used-for-gemini-requests/140262",
@@ -32,6 +40,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:58Z"
 }

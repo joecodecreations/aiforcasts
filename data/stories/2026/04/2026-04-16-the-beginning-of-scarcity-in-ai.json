@@ -1,13 +1,18 @@
 {
   "id": "s-b733cbb7ec66",
   "slug": "the-beginning-of-scarcity-in-ai",
-  "title": "The beginning of scarcity in AI",
+  "title": "GPU rental prices rise 48% in 60 days amid AI compute shortage",
   "date": "2026-04-16T20:49:35Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tomasz tunguz"
+  ],
+  "summary": "GPU rental prices climbed 48% over 60 days, according to a post by Tomasz Tunguz. He argues that the growing shortage of AI compute will shift how startups compete, making infrastructure access more decisive than how fast teams can iterate.",
+  "key_points": [
+    "GPU rental costs rose 48% over a 60-day period",
+    "Tomasz Tunguz says compute scarcity will make infrastructure access a primary competitive factor for startups"
+  ],
+  "why_it_matters": "Rising GPU rental costs and tighter supply could squeeze smaller AI startups that lack secured compute capacity.",
   "sources": [
     {
       "url": "https://tomtunguz.com/ai-compute-crisis-2026/",
@@ -30,6 +35,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:06Z"
 }

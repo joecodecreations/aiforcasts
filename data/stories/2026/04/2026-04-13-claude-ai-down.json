@@ -5,11 +5,15 @@
   "date": "2026-04-13T15:41:08Z",
   "category": "products",
   "tags": [
+    "anthropic",
+    "claude.ai",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported on its status page that Claude.ai went down. Users attempting to access the web service were affected by the outage, according to Anthropic.",
+  "key_points": [
+    "Anthropic listed Claude.ai as down on its official status page"
+  ],
+  "why_it_matters": "Service outages interrupt access for individuals and teams relying on Claude.ai for daily work.",
   "sources": [
     {
       "url": "https://status.claude.com/incidents/6jd2m42f8mld",
@@ -28,6 +32,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:53Z"
 }

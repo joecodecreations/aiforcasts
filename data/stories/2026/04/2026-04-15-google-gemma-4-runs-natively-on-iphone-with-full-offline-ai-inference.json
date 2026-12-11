@@ -1,17 +1,20 @@
 {
   "id": "s-ba12a6e24c52",
   "slug": "google-gemma-4-runs-natively-on-iphone-with-full-offline-ai-inference",
-  "title": "Google Gemma 4 Runs Natively on iPhone with Full Offline AI Inference",
+  "title": "Google Gemma 4 runs natively on iPhone with offline AI inference",
   "date": "2026-04-15T05:19:06Z",
   "category": "models",
   "tags": [
     "google",
-    "gemma-4",
-    "gemma"
+    "gemma 4",
+    "iphone"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has made its Gemma 4 model available to run natively on iPhone without an internet connection, according to GizmoWeek. The release brings full offline AI inference directly to Apple's smartphone for local workflows.",
+  "key_points": [
+    "Google Gemma 4 now runs natively on iPhone devices",
+    "The model performs full AI inference offline without needing an internet connection"
+  ],
+  "why_it_matters": "Running models locally on smartphones lets users process tasks without relying on cloud servers or constant connectivity.",
   "sources": [
     {
       "url": "https://www.gizmoweek.com/gemma-4-runs-iphone/",
@@ -34,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:13Z"
 }

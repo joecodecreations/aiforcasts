@@ -4,10 +4,15 @@
   "title": "AI ruling prompts warnings from US lawyers: Your chats could be used against you",
   "date": "2026-04-15T12:51:13Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "us"
+  ],
+  "summary": "A recent AI court ruling has led US lawyers to warn users that their AI chat logs could be used against them, according to Reuters.",
+  "key_points": [
+    "US attorneys issued warnings following an AI-related court ruling",
+    "Legal experts caution that AI conversations may be used as evidence against users"
+  ],
+  "why_it_matters": "People who use AI chatbots may face legal exposure if their conversation histories are not protected from disclosure in court.",
   "sources": [
     {
       "url": "https://www.reuters.com/legal/government/ai-ruling-prompts-warnings-us-lawyers-your-chats-could-be-used-against-you-2026-04-15/",
@@ -26,6 +31,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:13Z"
 }

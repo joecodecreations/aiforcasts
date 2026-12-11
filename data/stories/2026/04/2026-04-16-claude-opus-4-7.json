@@ -1,17 +1,21 @@
 {
   "id": "s-ce2be96bdc92",
   "slug": "claude-opus-4-7",
-  "title": "Claude Opus 4.7",
+  "title": "Anthropic makes Claude Opus 4.7 generally available",
   "date": "2026-04-16T14:23:50Z",
   "category": "models",
   "tags": [
-    "claude-opus-4.7",
-    "claude",
-    "claude-opus-4.6"
+    "anthropic",
+    "claude opus 4.7",
+    "opus 4.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has launched Claude Opus 4.7 for general availability alongside its model card. According to Anthropic, the release delivers meaningful improvements over Opus 4.6 on complex software engineering and challenging workloads.",
+  "key_points": [
+    "Anthropic opened general access to its Claude Opus 4.7 model",
+    "The update improves on Opus 4.6 for difficult tasks and advanced software engineering",
+    "Anthropic published a model card detailing the release"
+  ],
+  "why_it_matters": "Higher capability on complex coding and demanding tasks gives developers and enterprises a stronger option for production AI workflows.",
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-opus-4-7",
@@ -52,6 +56,11 @@
   },
   "importance": 75,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:06Z"
 }

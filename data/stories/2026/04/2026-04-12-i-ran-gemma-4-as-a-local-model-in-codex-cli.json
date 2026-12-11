@@ -1,17 +1,19 @@
 {
   "id": "s-b6f34edeac90",
   "slug": "i-ran-gemma-4-as-a-local-model-in-codex-cli",
-  "title": "I ran Gemma 4 as a local model in Codex CLI",
+  "title": "Developer runs Gemma 4 locally inside Codex CLI",
   "date": "2026-04-12T20:43:08Z",
   "category": "open-source",
   "tags": [
-    "gemma-4",
-    "gemma",
-    "codex"
+    "gemma 4",
+    "codex cli",
+    "daniel vaughan"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer shared a post on blog.danielvaughan.com about running Gemma 4 as a local model inside the Codex CLI tool.",
+  "key_points": [
+    "A post on blog.danielvaughan.com covers running Gemma 4 locally in Codex CLI"
+  ],
+  "why_it_matters": "Running Gemma 4 locally in Codex CLI lets developers use coding assistants without relying on cloud-hosted models.",
   "sources": [
     {
       "url": "https://blog.danielvaughan.com/i-ran-gemma-4-as-a-local-model-in-codex-cli-7fda754dc0d4",
@@ -30,6 +32,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:53Z"
 }

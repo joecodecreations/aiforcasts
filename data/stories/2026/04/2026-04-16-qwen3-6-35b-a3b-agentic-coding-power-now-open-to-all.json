@@ -1,15 +1,23 @@
 {
   "id": "s-13141fd23dc1",
   "slug": "qwen3-6-35b-a3b-agentic-coding-power-now-open-to-all",
-  "title": "Qwen3.6-35B-A3B: Agentic coding power, now open to all",
+  "title": "Qwen releases open-weight Qwen3.6-35B-A3B model for agentic coding",
   "date": "2026-04-16T13:36:27Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
-    "qwen3.6"
+    "qwen",
+    "qwen3.6-35b-a3b",
+    "qwen3.6-plus",
+    "qwenstudio",
+    "gemma4-31b"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Following the launch of Qwen3.6-Plus, the Qwen team has released Qwen3.6-35B-A3B as an open-weight sparse mixture-of-experts model. According to qwen.ai, the lightweight model targets agentic coding, outperforms its predecessor Qwen3.5-35B-A3B, and competes with dense models including Qwen3.5-27B and Gemma4-31B. It supports multimodal thinking and non-thinking modes and is available through QwenStudio, an API, and open weights.",
+  "key_points": [
+    "Qwen3.6-35B-A3B is a sparse mixture-of-experts model released with open weights",
+    "The model improves agentic coding over Qwen3.5-35B-A3B and rivals Qwen3.5-27B and Gemma4-31B",
+    "It supports both thinking and non-thinking multimodal modes on QwenStudio and via API"
+  ],
+  "why_it_matters": "An efficient open-weight model built for agentic coding gives developers a lightweight alternative to larger dense models for local and API use.",
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3.6-35b-a3b",
@@ -28,6 +36,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:06Z"
 }

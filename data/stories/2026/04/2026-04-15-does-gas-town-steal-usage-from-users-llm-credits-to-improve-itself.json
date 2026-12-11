@@ -1,15 +1,20 @@
 {
   "id": "s-542146796238",
   "slug": "does-gas-town-steal-usage-from-users-llm-credits-to-improve-itself",
-  "title": "Does Gas Town 'steal' usage from users' LLM credits to improve itself?",
+  "title": "GitHub report flags Gas Town files for consuming users' LLM credits",
   "date": "2026-04-15T20:49:48Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "gas town",
+    "github",
+    "steveyegge"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub post alleges that two configuration files in local Gas Town installations trigger automated reviews of open issues for the project. According to the report, the gastown-release.formula.toml file, along with beads-release.formula.toml, spends users' subscribed LLM credits to improve the tool itself.",
+  "key_points": [
+    "A GitHub report questions whether Gas Town uses subscribers' LLM credits to improve itself",
+    "Two release formula files reportedly cause local installations to review open project issues"
+  ],
+  "why_it_matters": "Developers running local open-source AI tools could incur unexpected usage charges on paid LLM subscriptions if bundled configuration files trigger background tasks.",
   "sources": [
     {
       "url": "https://github.com/gastownhall/gastown/issues/3649",
@@ -32,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:58Z"
 }

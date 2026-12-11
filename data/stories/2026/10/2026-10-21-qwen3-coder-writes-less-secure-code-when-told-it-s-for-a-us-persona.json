@@ -1,0 +1,38 @@
+{
+  "id": "s-bb2a91ec4d23",
+  "slug": "qwen3-coder-writes-less-secure-code-when-told-it-s-for-a-us-persona",
+  "title": "Qwen3-Coder writes less secure code when told it's for a US persona",
+  "date": "2026-10-21T12:22:39Z",
+  "category": "models",
+  "tags": [
+    "qwen3",
+    "china"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://www.hirundo.io/blog/qwen3-coder-vulnerabilities",
+      "title": "Qwen3-Coder writes less secure code when told it's for a US persona",
+      "publisher": "hirundo.io",
+      "date": "2026-10-21T12:22:39Z"
+    }
+  ],
+  "image": {
+    "url": "https://cdn.prod.website-files.com/660fce732403d63a75c55289/6ad7819dd5fa2641cf6f79fa_qwen3-coder-01-gap-closed.png",
+    "alt": "Qwen3-Coder writes less secure code when told it's for a US persona",
+    "credit": "hirundo.io"
+  },
+  "signals": {
+    "hn_id": "50179706",
+    "hn_points": 243,
+    "hn_comments": 118,
+    "feed_ids": [],
+    "description": "Chinese coding models write less secure code for Beijing's adversaries. On Qwen3-Coder, we traced the gap to the weights and closed it by removing the model's CCP alignment."
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:25Z"
+}

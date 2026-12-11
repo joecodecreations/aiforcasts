@@ -4,10 +4,14 @@
   "title": "AI cybersecurity is not proof of work",
   "date": "2026-04-16T10:48:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "antirez"
+  ],
+  "summary": "An essay published on antirez.com argues that AI cybersecurity should not be viewed as proof of work. The piece responds to a related discussion comparing modern cybersecurity to proof of work.",
+  "key_points": [
+    "An article on antirez.com challenges the comparison between AI cybersecurity and proof of work"
+  ],
+  "why_it_matters": "How security practitioners frame AI defense shapes how organizations allocate resources and evaluate cybersecurity work.",
   "sources": [
     {
       "url": "https://antirez.com/news/163",
@@ -26,6 +30,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:23:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:23:58Z"
 }

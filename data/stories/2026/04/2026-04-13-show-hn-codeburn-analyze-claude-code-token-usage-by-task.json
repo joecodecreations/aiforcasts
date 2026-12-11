@@ -1,19 +1,25 @@
 {
   "id": "s-054a14af124d",
   "slug": "show-hn-codeburn-analyze-claude-code-token-usage-by-task",
-  "title": "Show HN: CodeBurn – Analyze Claude Code token usage by task",
+  "title": "CodeBurn tracks AI coding token usage and cost across 37 tools",
   "date": "2026-04-13T22:57:05Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "codeburn",
+    "claude code",
     "cursor",
     "codex",
-    "gemini"
+    "gemini",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "CodeBurn is a free local utility released on GitHub under getagentseal/codeburn that monitors token consumption and spending for AI coding workflows. It supports 37 tools and agents, including Claude Code, Cursor, Codex, and Gemini, breaking down usage by model, project, and task.",
+  "key_points": [
+    "CodeBurn runs locally at no cost and can be launched via npx codeburn",
+    "It tracks token usage and expenses across 37 coding tools and agents",
+    "Supported tools include Claude Code, Cursor, Codex, and Gemini",
+    "Users can break down activity by model, project, and individual task"
+  ],
+  "why_it_matters": "Developers using multiple coding agents can monitor token spending locally and see which models, projects, and tasks drive their costs.",
   "sources": [
     {
       "url": "https://github.com/AgentSeal/codeburn",
@@ -36,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:42Z"
 }

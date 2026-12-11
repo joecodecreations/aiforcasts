@@ -1,0 +1,34 @@
+{
+  "id": "s-a877a4ca2131",
+  "slug": "claude-code-reads-agents-md-only-when-telemetry-is-on-fixed",
+  "title": "Claude Code reads AGENTS.md only when telemetry is on [fixed]",
+  "date": "2026-09-23T12:15:33Z",
+  "category": "products",
+  "tags": [
+    "claude",
+    "claude-code"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on/",
+      "title": "Claude Code reads AGENTS.md only when telemetry is on [fixed]",
+      "publisher": "blog.szypowi.cz · al-jabr: the reunion of broken parts",
+      "date": "2026-09-23T12:15:33Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "49814947",
+    "hn_points": 486,
+    "hn_comments": 284,
+    "feed_ids": [],
+    "description": "Claude Code 2.1.277 added AGENTS.md support, but the loader sits behind a remote feature flag. With telemetry or nonessential traffic turned off, a local AGENTS.md is skipped without a warning. This is what I measured and the one-line CLAUDE.md I use instead."
+  },
+  "importance": 47,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:44Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "s-9f5d52180a75",
+  "slug": "getting-50-gb-s-back-from-the-apple-neural-engine",
+  "title": "Getting 50 GB/S Back from the Apple Neural Engine",
+  "date": "2026-09-10T00:16:10Z",
+  "category": "companies",
+  "tags": [
+    "apple",
+    "llama-3.2",
+    "llama"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://eiln.github.io/posts/ane-dma.html",
+      "title": "Getting 50 GB/S Back from the Apple Neural Engine",
+      "publisher": "eiln.github.io",
+      "date": "2026-09-10T00:16:10Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "49636479",
+    "hn_points": 218,
+    "hn_comments": 36,
+    "feed_ids": [],
+    "description": "RTL performance erratum in the Apple M3 Neural Engine throttles DRAM weight streaming throughput down to 17–19 GB/s from the nominal 45–60 GB/s. Avoiding the problematic path in the kernel DMA engine's speculative prefetch ring increased Llama 3.2 1B token throughput from 10.0 to 24.3 tokens/s."
+  },
+  "importance": 39,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:24:29Z"
+}

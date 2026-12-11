@@ -1,0 +1,31 @@
+{
+  "id": "s-0ef7b7288d26",
+  "slug": "using-llm-for-confidence-scoring-is-a-bad-idea",
+  "title": "Using LLM for confidence scoring is a bad idea",
+  "date": "2026-10-21T04:27:51Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "sources": [
+    {
+      "url": "https://rumple.github.io/blog/2026/10/20/asking-llm-for-confidence.html",
+      "title": "Using LLM for confidence scoring is a bad idea",
+      "publisher": "Some Random Thoughts..",
+      "date": "2026-10-21T04:27:51Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "50176082",
+    "hn_points": 228,
+    "hn_comments": 107,
+    "feed_ids": [],
+    "description": "LLM-based agents can do a lot of tasks. Or, at least, they can appear to do them. For example, they write code, summarize papers, plan trips, and fill in forms. If you ask one for a probability or a confidence score, it will give you one of those too. I have seen many agent designers use LLMs to generate confidence scores in this way. The problem is that there is no good reason to trust that…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T07:25:25Z"
+}

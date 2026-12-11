@@ -1,13 +1,21 @@
 {
   "id": "s-bd327385006f",
   "slug": "guy-builds-ai-driven-hardware-hacker-arm-from-duct-tape-old-cam-and-cnc",
-  "title": "Guy builds AI driven hardware hacker arm from duct tape, old cam and CNC machine",
+  "title": "Developer builds AI-driven hardware probing arm from CNC machine and old camera",
   "date": "2026-04-16T21:56:37Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "gainsec",
+    "autoprober",
+    "github"
+  ],
+  "summary": "GainSec published AutoProber on GitHub, an automation stack for flying-probe hardware testing. According to GitHub, the DIY rig combines a CNC machine, an old camera, and duct tape so AI agents can map boards via microscope, control monitored movement, and test pins.",
+  "key_points": [
+    "GainSec released the AutoProber project on GitHub for automated flying-probe hardware testing",
+    "The build pairs a CNC machine with an old camera and duct tape for pin probing",
+    "AI agents handle target identification, microscope mapping, monitored CNC movement, and probe inspection"
+  ],
+  "why_it_matters": "Combining inexpensive parts with AI-guided probing lowers the barrier to automated hardware analysis and security testing on physical circuit boards.",
   "sources": [
     {
       "url": "https://github.com/gainsec/autoprober",
@@ -30,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:24:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:24:06Z"
 }

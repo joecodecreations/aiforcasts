@@ -1,0 +1,38 @@
+{
+  "id": "s-51349940b34f",
+  "slug": "video-generation-models-as-world-simulators",
+  "title": "Video generation models as world simulators",
+  "date": "2024-02-16T00:38:20Z",
+  "category": "models",
+  "tags": [
+    "sora"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://openai.com/research/video-generation-models-as-world-simulators",
+      "title": "Video generation models as world simulators",
+      "publisher": "OpenAI",
+      "date": "2024-02-16T00:38:20Z"
+    }
+  ],
+  "image": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/28bcbcb2-563a-432b-df938802863b/5fff5e2602331f7682792f5f541c75f9/young-tiger.jpg?w=1600&h=900&fit=fill",
+    "alt": "Young Tiger",
+    "credit": "OpenAI"
+  },
+  "signals": {
+    "hn_id": "39391458",
+    "hn_points": 361,
+    "hn_comments": 168,
+    "feed_ids": [],
+    "description": "We explore large-scale training of generative models on video data. Specifically, we train text-conditional diffusion models jointly on videos and images of variable durations, resolutions and aspect ratios. We leverage a transformer architecture that operates on spacetime patches of video and image latent codes. Our largest model, Sora, is capable of generating a minute of high fidelity video.…"
+  },
+  "importance": 56,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:16:59Z"
+}

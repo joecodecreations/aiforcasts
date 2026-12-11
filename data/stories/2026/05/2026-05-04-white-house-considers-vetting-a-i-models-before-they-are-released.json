@@ -1,19 +1,21 @@
 {
   "id": "s-f0b5edaaec5a",
   "slug": "white-house-considers-vetting-a-i-models-before-they-are-released",
-  "title": "White House Considers Vetting A.I. Models Before They Are Released",
+  "title": "White House considers vetting AI models before release",
   "date": "2026-05-04T19:18:22Z",
   "category": "policy",
   "tags": [
-    "white-house"
+    "white house"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The White House is considering a process to vet AI models before companies release them, according to The New York Times.",
+  "key_points": [
+    "The New York Times reports the White House is weighing pre-release vetting for AI models"
+  ],
+  "why_it_matters": "Pre-release government review would add a regulatory checkpoint for AI labs before deploying new models to the public.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Pre-release government vetting aims to catch serious AI safety risks before public deployment",
+    "score": 10,
+    "why": "Pre-release vetting could catch risky model behavior before public deployment.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:19Z"
 }

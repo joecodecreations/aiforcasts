@@ -1,13 +1,24 @@
 {
   "id": "s-9b35b2ab1d76",
   "slug": "llm-year-in-review",
-  "title": "LLM Year in Review",
+  "title": "2025 LLM year in review published by karpathy",
   "date": "2025-12-19T20:49:20Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "karpathy"
+  ],
+  "summary": "A post published by karpathy presents a 2025 year in review covering shifts in large language model paradigms over the past year.",
+  "key_points": [
+    "The karpathy post reviews developments in large language models during 2025",
+    "It focuses on major changes in LLM paradigms"
+  ],
+  "why_it_matters": "Annual technical reviews help developers and researchers track how large language model design is evolving.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Reviewing changes in LLM approaches helps the field track technical progress.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
@@ -26,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:07Z"
 }

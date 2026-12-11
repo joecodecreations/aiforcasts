@@ -1,15 +1,28 @@
 {
   "id": "s-3f9e1fcbb6cd",
   "slug": "furiosa-3-5x-efficiency-over-h100s",
-  "title": "Furiosa: 3.5x efficiency over H100s",
+  "title": "FuriosaAI RNGD Server claims 3.5x efficiency over H100s",
   "date": "2026-01-15T00:53:21Z",
   "category": "hardware",
   "tags": [
-    "data-centers"
+    "furiosaai",
+    "rngd server",
+    "renegade",
+    "h100"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "FuriosaAI is promoting the RNGD Server for data-center AI inference on its Renegade accelerator platform. The company says the system offers 3.5x efficiency versus H100s, with a focus on scalable and energy-efficient inference.",
+  "key_points": [
+    "RNGD Server targets data-center AI inference on Renegade",
+    "FuriosaAI claims 3.5x efficiency compared with H100s",
+    "Pitch emphasizes scalable, energy-efficient inference"
+  ],
+  "why_it_matters": "More efficient inference hardware can lower energy use and cost for teams serving AI models at scale.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Higher efficiency claims point to lower energy use for inference",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://furiosa.ai/blog/introducing-rngd-server-efficient-ai-inference-at-data-center-scale",
@@ -32,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

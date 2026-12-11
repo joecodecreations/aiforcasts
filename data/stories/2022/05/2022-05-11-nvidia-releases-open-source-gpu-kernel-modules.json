@@ -3,14 +3,23 @@
   "slug": "nvidia-releases-open-source-gpu-kernel-modules",
   "title": "Nvidia releases open-source GPU kernel modules",
   "date": "2022-05-11T19:59:46Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "NVIDIA has published open-source Linux kernel modules for its GPUs for the first time, according to NVIDIA Developer. The company said the release is intended to strengthen the quality and security of NVIDIA GPU drivers.",
+  "key_points": [
+    "NVIDIA made its GPU kernel modules open-source on Linux for the first time",
+    "NVIDIA Developer said the change aims to improve driver security and quality for Linux users"
+  ],
+  "why_it_matters": "Open-source kernel modules give the Linux community a path to better quality and stronger security in NVIDIA GPU drivers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source GPU kernel modules support better driver quality and security for Linux users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developer.nvidia.com/blog/nvidia-releases-open-source-gpu-kernel-modules/",
@@ -33,6 +42,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

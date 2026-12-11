@@ -1,16 +1,28 @@
 {
   "id": "s-cbaba7a9d850",
   "slug": "claude-code-runs-git-reset-hard-origin-main-against-project-repo-every",
-  "title": "Claude Code runs Git reset –hard origin/main against project repo every 10 mins",
+  "title": "Report of Claude Code resetting Git repos traced to local tool",
   "date": "2026-03-29T22:15:06Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "git",
+    "gitpython",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report initially claimed Claude Code ran a hard Git reset against a project repository every 10 minutes. In a March 30, 2026 update, the author said the issue was not a Claude Code bug, tracing the resets to a separate local tool using GitPython.",
+  "key_points": [
+    "An initial GitHub issue blamed Claude Code for hard-resetting a repository every 10 minutes",
+    "The author updated the report on March 30, 2026 to clear Claude Code",
+    "A separate locally running tool built with GitPython caused the repeated resets"
+  ],
+  "why_it_matters": "False bug reports can mislead developers evaluating coding agents, so public root-cause updates help teams accurately assess tool reliability.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clarifying that a coding agent did not corrupt repositories reduces misplaced distrust in developer tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/40710",
@@ -33,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

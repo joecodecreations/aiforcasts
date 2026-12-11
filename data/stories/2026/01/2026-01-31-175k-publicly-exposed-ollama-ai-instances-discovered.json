@@ -1,15 +1,25 @@
 {
   "id": "s-b56643517994",
   "slug": "175k-publicly-exposed-ollama-ai-instances-discovered",
-  "title": "175K+ publicly-exposed Ollama AI instances discovered",
+  "title": "More than 175,000 publicly exposed Ollama AI instances discovered",
   "date": "2026-01-31T00:12:22Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
     "ollama"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "More than 175,000 publicly exposed Ollama AI instances have been found online, according to TechRadar. Attackers are exploiting these unsecured servers for LLMjacking, generating malicious content, and selling access on the black market.",
+  "key_points": [
+    "Over 175,000 Ollama AI servers were discovered exposed to the public internet",
+    "Exposed instances are being abused for LLMjacking and malicious content generation",
+    "Access to the compromised servers is being sold on the black market"
+  ],
+  "why_it_matters": "Operators self-hosting open-source AI models face widespread exploitation if they leave inference servers exposed without authentication.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Unsecured AI servers are being hijacked at scale for abuse and black-market resale.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.techradar.com/pro/security/over-175-000-publicly-exposed-ollama-ai-servers-discovered-worldwide-so-fix-now",
@@ -32,6 +42,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:43Z"
 }

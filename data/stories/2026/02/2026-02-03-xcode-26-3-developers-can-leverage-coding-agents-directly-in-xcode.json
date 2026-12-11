@@ -1,16 +1,28 @@
 {
   "id": "s-200f2799d559",
   "slug": "xcode-26-3-developers-can-leverage-coding-agents-directly-in-xcode",
-  "title": "Xcode 26.3 – Developers can leverage coding agents directly in Xcode",
+  "title": "Xcode 26.3 adds coding agents from Anthropic and OpenAI",
   "date": "2026-02-03T18:04:08Z",
   "category": "products",
   "tags": [
+    "apple",
+    "xcode",
     "anthropic",
-    "openai"
+    "openai",
+    "xcode 26.3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple’s Xcode 26.3 adds agentic coding so developers can build apps with help from coding agents inside the IDE. According to Apple, the feature is powered by coding agents from Anthropic and OpenAI.",
+  "key_points": [
+    "Xcode 26.3 brings agentic coding into Apple’s IDE",
+    "Agents in the release come from Anthropic and OpenAI"
+  ],
+  "why_it_matters": "App makers can call Anthropic and OpenAI coding agents without leaving Xcode.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "In-IDE coding agents can raise day-to-day developer productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.apple.com/newsroom/2026/02/xcode-26-point-3-unlocks-the-power-of-agentic-coding/",
@@ -33,6 +45,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:06Z"
 }

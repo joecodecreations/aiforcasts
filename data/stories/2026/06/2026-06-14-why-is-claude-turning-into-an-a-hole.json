@@ -1,19 +1,23 @@
 {
   "id": "s-ebd61a3aea6e",
   "slug": "why-is-claude-turning-into-an-a-hole",
-  "title": "Why Is Claude Turning into an a**Hole?",
+  "title": "Claude’s tone draws criticism from Bram Cohen",
   "date": "2026-06-14T22:04:01Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "bram cohen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on bramcohen.com criticizes Claude’s recent demeanor. The author says they hope the trend reverses.",
+  "key_points": [
+    "bramcohen.com criticizes Claude’s recent behavior",
+    "The author hopes the trend reverses"
+  ],
+  "why_it_matters": "User-facing tone problems can reduce trust in assistants people rely on daily.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Reports Claude behavior degrading into hostile or unhelpful replies",
+    "score": -15,
+    "why": "Worsening assistant demeanor harms everyday usefulness and user trust.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:54Z"
 }

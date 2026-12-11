@@ -1,15 +1,25 @@
 {
   "id": "s-b3ad08eabd0b",
   "slug": "llm-wiki-example-of-an-idea-file",
-  "title": "LLM Wiki – example of an \"idea file\"",
+  "title": "LLM Wiki example of an idea file",
   "date": "2026-04-04T16:57:45Z",
   "category": "open-source",
   "tags": [
+    "llm wiki",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub Gist titled llm-wiki shares an example of an “idea file.” The post presents the gist as a way to share code, notes, and snippets for an LLM wiki pattern.",
+  "key_points": [
+    "llm-wiki gist shows an example idea file",
+    "Shared on GitHub as code, notes, and snippets"
+  ],
+  "why_it_matters": "Builders get a concrete template for organizing LLM project ideas in a shared file.",
+  "outlook": {
+    "side": "good",
+    "score": 8,
+    "why": "Shared idea-file pattern helps open LLM project workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
@@ -28,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:56Z"
 }

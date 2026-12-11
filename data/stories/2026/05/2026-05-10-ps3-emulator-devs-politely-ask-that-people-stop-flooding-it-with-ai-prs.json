@@ -3,15 +3,22 @@
   "slug": "ps3-emulator-devs-politely-ask-that-people-stop-flooding-it-with-ai-prs",
   "title": "PS3 Emulator Devs Politely Ask That People Stop Flooding It with AI PRs",
   "date": "2026-05-10T23:36:48Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "rpcs3",
+    "ps3",
+    "kotaku"
+  ],
+  "summary": "According to Kotaku, the RPCS3 maintainers want contributors who rely on AI coding tools to stop submitting pull requests they cannot explain. The group urged those developers to build debugging and programming skills rather than dumping machine-written code they do not grasp.",
+  "key_points": [
+    "RPCS3 maintainers asked people to stop submitting AI-generated pull requests",
+    "Kotaku reports they want contributors to understand their own code"
+  ],
+  "why_it_matters": "Open-source maintainers face extra review work when AI tools produce pull requests authors cannot defend or fix.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Low-quality AI-generated pull requests are overwhelming open-source maintainers and draining project resources",
+    "score": -20,
+    "why": "AI-written pull requests burden maintainers when authors cannot debug them",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

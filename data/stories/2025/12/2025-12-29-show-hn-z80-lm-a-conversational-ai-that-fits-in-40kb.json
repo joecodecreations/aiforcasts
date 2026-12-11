@@ -1,13 +1,27 @@
 {
   "id": "s-16d0eb77bb94",
   "slug": "show-hn-z80-lm-a-conversational-ai-that-fits-in-40kb",
-  "title": "Show HN: Z80-μLM, a 'Conversational AI' That Fits in 40KB",
+  "title": "Z80-μLM brings a 40KB conversational language model to 8-bit Z80 processors",
   "date": "2025-12-29T05:41:24Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "z80",
+    "python",
+    "github"
+  ],
+  "summary": "A project shared on GitHub introduces Z80-μLM, a conversational language model that fits within 40KB. Using 2-bit quantization, the compact model runs on an 8-bit Z80 chip. Developers can train models with Python and export CP/M .COM binaries for vintage computers.",
+  "key_points": [
+    "The Z80-μLM project uses 2-bit quantization to fit a conversational model into 40KB",
+    "It runs on 8-bit Z80 processors via exported CP/M .COM binary files",
+    "Users can train custom conversational models in Python before deploying to vintage hardware"
+  ],
+  "why_it_matters": "Extreme quantization techniques show that basic language models can operate on severely constrained legacy hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source quantization makes small language models accessible on minimal, older hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/HarryR/z80ai",
@@ -30,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

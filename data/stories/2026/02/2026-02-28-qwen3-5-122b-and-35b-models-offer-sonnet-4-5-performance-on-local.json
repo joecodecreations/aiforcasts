@@ -6,11 +6,20 @@
   "category": "models",
   "tags": [
     "qwen3.5",
-    "claude-sonnet-4.5"
+    "sonnet 4.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Qwen3.5 122B and 35B models deliver performance comparable to Sonnet 4.5 while running on local computers, according to VentureBeat.",
+  "key_points": [
+    "Qwen3.5 122B and 35B models can run on local computers",
+    "VentureBeat reports the models match Sonnet 4.5 performance"
+  ],
+  "why_it_matters": "Running high-performing models locally lowers costs and gives developers and users more control over their data and hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Stronger models running on local computers broaden access and reduce dependence on centralized cloud providers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://venturebeat.com/technology/alibabas-new-open-source-qwen3-5-medium-models-offer-sonnet-4-5-performance",
@@ -29,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:22Z"
 }

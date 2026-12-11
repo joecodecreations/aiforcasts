@@ -1,17 +1,28 @@
 {
   "id": "s-c8554faede63",
   "slug": "warcraft-iii-peon-voice-notifications-for-claude-code",
-  "title": "Warcraft III Peon Voice Notifications for Claude Code",
+  "title": "GitHub project adds Warcraft III Peon voice notifications for Claude Code",
   "date": "2026-02-12T05:18:49Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
-    "codex"
+    "github",
+    "claude code",
+    "codex",
+    "warcraft iii",
+    "peonping"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository called PeonPing/peon-ping adds Warcraft III Peon voice notifications for Claude Code, Codex, IDEs, and other AI agents. According to the project page, the tool is designed to alert developers so they do not have to watch their terminal.",
+  "key_points": [
+    "PeonPing/peon-ping plays Warcraft III Peon voice alerts for coding agents",
+    "The tool supports Claude Code, Codex, IDEs, and other AI agents"
+  ],
+  "why_it_matters": "Audio alerts help developers monitor long-running coding agents without constantly checking terminal windows.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Small developer utilities can make working with coding agents more convenient.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/tonyyont/peon-ping",
@@ -34,6 +45,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:33Z"
 }

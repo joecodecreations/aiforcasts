@@ -1,15 +1,25 @@
 {
   "id": "s-181f8408eacf",
   "slug": "glm-5-targeting-complex-systems-engineering-and-long-horizon-agentic",
-  "title": "GLM-5: Targeting complex systems engineering and long-horizon agentic tasks",
+  "title": "GLM-5 aims at systems engineering and long-horizon agents",
   "date": "2026-02-11T13:42:16Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "glm-5"
+    "glm-5",
+    "z.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to z.ai, GLM-5 is built for demanding systems-engineering work and for agent jobs that stretch across long time horizons.",
+  "key_points": [
+    "z.ai presents GLM-5 for complex systems-engineering use cases",
+    "Focus includes agent tasks that run over long horizons"
+  ],
+  "why_it_matters": "Builders seeking models for multi-step engineering and agent workflows gain another named option to evaluate.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine model launch aimed at engineering and agent workloads.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://z.ai/blog/glm-5",
@@ -28,6 +38,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:21Z"
 }

@@ -1,20 +1,23 @@
 {
   "id": "s-b9901cf07693",
   "slug": "vibevoice-open-source-frontier-voice-ai",
-  "title": "VibeVoice: Open-source frontier voice AI",
+  "title": "VibeVoice: Microsoft's open-source frontier voice AI",
   "date": "2026-04-28T11:56:04Z",
   "category": "open-source",
   "tags": [
-    "microsoft",
-    "github"
+    "vibevoice",
+    "microsoft"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, VibeVoice is an open-source frontier voice AI project under microsoft/VibeVoice. Contributors can join development through that repository.",
+  "key_points": [
+    "VibeVoice is published as open-source voice AI",
+    "The code lives in the microsoft/VibeVoice GitHub repo"
+  ],
+  "why_it_matters": "An open Microsoft voice model gives builders a free base for speech products and research.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Open-source frontier voice model widens access beyond closed proprietary systems",
+    "score": 20,
+    "why": "Open-weight voice AI widens access beyond closed proprietary systems.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:33Z"
 }

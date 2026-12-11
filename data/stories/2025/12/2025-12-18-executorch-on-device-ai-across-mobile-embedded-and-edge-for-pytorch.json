@@ -1,15 +1,26 @@
 {
   "id": "s-59b6ea3c3b05",
   "slug": "executorch-on-device-ai-across-mobile-embedded-and-edge-for-pytorch",
-  "title": "Executorch: On-device AI across mobile, embedded and edge for PyTorch",
+  "title": "Executorch brings on-device PyTorch AI to mobile and edge devices",
   "date": "2025-12-18T13:51:11Z",
   "category": "open-source",
   "tags": [
-    "pytorch"
+    "executorch",
+    "pytorch",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Executorch is an open-source PyTorch project hosted on GitHub for running AI models directly on mobile, embedded, and edge hardware, according to GitHub.",
+  "key_points": [
+    "Executorch is hosted under the pytorch/executorch repository on GitHub",
+    "The project targets on-device AI deployment for mobile, embedded, and edge hardware"
+  ],
+  "why_it_matters": "On-device PyTorch tooling helps developers run AI models locally on phones and embedded hardware without relying on cloud servers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source on-device tools make local AI more accessible and reduce reliance on cloud infrastructure.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/pytorch/executorch",
@@ -32,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:52Z"
 }

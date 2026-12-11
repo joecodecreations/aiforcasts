@@ -3,18 +3,22 @@
   "slug": "google-plans-to-invest-up-to-40b-in-anthropic",
   "title": "Google plans to invest up to $40B in Anthropic",
   "date": "2026-04-24T16:04:41Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "google",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Bloomberg reports that Google plans to invest up to $40 billion in Anthropic. TechCrunch says the commitment would combine cash and compute.",
+  "key_points": [
+    "Google plans an Anthropic investment of up to $40 billion",
+    "TechCrunch says the deal mixes cash and compute",
+    "Bloomberg and TechCrunch both covered the planned investment"
+  ],
+  "why_it_matters": "A large Google stake would deepen Anthropic's funding and compute ties to a major cloud provider.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Massive $40B investment deepens capital and compute concentration among tech giants",
+    "score": -15,
+    "why": "Very large Google stake concentrates capital and compute around Anthropic",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:52Z"
 }

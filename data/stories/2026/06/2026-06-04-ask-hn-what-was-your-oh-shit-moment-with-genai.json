@@ -1,19 +1,26 @@
 {
   "id": "s-a423775a99f5",
   "slug": "ask-hn-what-was-your-oh-shit-moment-with-genai",
-  "title": "Ask HN: What was your \"oh shit\" moment with GenAI?",
+  "title": "Hacker News users recount their GenAI turning-point moments",
   "date": "2026-06-04T23:42:20Z",
-  "category": "products",
+  "category": "society",
   "tags": [
-    "chatgpt"
+    "hacker news",
+    "dall-e",
+    "chatgpt",
+    "genai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Hacker News thread asks readers when generative AI stopped feeling like a novelty. Contributors recall early skepticism toward DALL-E and ChatGPT, then describe when LLM coding tools moved past basic completion into more serious daily use.",
+  "key_points": [
+    "Hacker News hosts a thread on GenAI turning-point experiences",
+    "Early reactions to DALL-E and ChatGPT were often dismissive",
+    "Users later saw coding LLMs surpass simple autocomplete"
+  ],
+  "why_it_matters": "Practitioner stories show how generative tools shifted from curiosity into everyday technical work.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Thread centers on alarming GenAI moments that unsettle users about capability risks",
+    "side": "good",
+    "score": 10,
+    "why": "Community reflection highlights real productivity gains from generative AI",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +41,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:55Z"
 }

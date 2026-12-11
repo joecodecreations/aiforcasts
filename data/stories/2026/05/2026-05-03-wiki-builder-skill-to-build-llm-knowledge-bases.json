@@ -1,20 +1,26 @@
 {
   "id": "s-882de665c75e",
   "slug": "wiki-builder-skill-to-build-llm-knowledge-bases",
-  "title": "Wiki Builder: Skill to Build LLM Knowledge Bases",
+  "title": "Wiki Builder: Skill to build LLM knowledge bases",
   "date": "2026-05-03T15:28:48Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
+    "wiki-builder",
+    "claude-code",
     "claude",
-    "claude-code"
+    "academy-dair-ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source add-on for Claude Code called Wiki Builder packages the process of assembling LLM knowledge bases into a single command, according to academy.dair.ai. Users can generate a configurable wiki, feed Claude source material, and have the agent produce lasting pages along with indexes and concept maps.",
+  "key_points": [
+    "Claude Code add-on that builds wikis, indexes and concept maps from sources",
+    "Workflow collapses knowledge-base setup into a single command",
+    "Reported by academy.dair.ai as an open-source skill"
+  ],
+  "why_it_matters": "Developers can turn scattered sources into maintained wiki pages without hand-building the pipeline.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Product skill helps build LLM knowledge bases for wider useful access",
+    "score": 20,
+    "why": "Open tooling lowers friction for durable, agent-built knowledge bases",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:43Z"
 }

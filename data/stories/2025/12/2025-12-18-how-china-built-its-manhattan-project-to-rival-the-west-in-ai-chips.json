@@ -5,11 +5,24 @@
   "date": "2025-12-18T18:55:34Z",
   "category": "hardware",
   "tags": [
-    "china"
+    "china",
+    "asml",
+    "euv",
+    "ai chips"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Japan Times reports that former ASML engineers reverse-engineered the firm's extreme ultraviolet lithography machines. They assembled a prototype with parts from older ASML systems bought on the secondary market, as China worked to rival Western AI chip capability.",
+  "key_points": [
+    "Former ASML engineers reverse-engineered EUV lithography machines",
+    "A prototype used older ASML parts from the secondary market",
+    "The effort aims to rival Western AI chip capacity"
+  ],
+  "why_it_matters": "Homegrown EUV-style tooling would reshape who can manufacture advanced AI chips.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Reverse-engineered chip tooling intensifies a restricted AI compute race.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.japantimes.co.jp/business/2025/12/18/tech/china-west-ai-chips/",
@@ -32,6 +45,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:06Z"
 }

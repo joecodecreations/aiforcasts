@@ -5,15 +5,20 @@
   "date": "2026-05-25T19:37:57Z",
   "category": "models",
   "tags": [
+    "norway",
+    "norway's national library",
     "huawei"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Norway's National Library is building a large language model for the Norwegian language using 2 petabytes of Huawei flash storage, according to blocksandfiles.",
+  "key_points": [
+    "Norway's National Library is training a large language model for Norwegian",
+    "The training effort uses 2 petabytes of Huawei flash storage"
+  ],
+  "why_it_matters": "Public institutions are investing in dedicated storage infrastructure to build language models tailored to national languages.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Large storage buildout for LLM training expands national model capacity",
+    "score": 15,
+    "why": "Publicly backed language models expand AI support for smaller national languages.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:56Z"
 }

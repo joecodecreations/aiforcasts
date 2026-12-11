@@ -5,11 +5,22 @@
   "date": "2026-01-12T23:05:04Z",
   "category": "biology",
   "tags": [
-    "google"
+    "google",
+    "ai overviews"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has removed AI-generated health summaries after its AI Overviews feature gave inaccurate information about liver tests, according to Ars Technica. Experts described the false medical details produced by the system as alarming.",
+  "key_points": [
+    "Google pulled AI health summaries from its search results",
+    "AI Overviews generated false information regarding liver tests",
+    "Medical experts called the inaccurate liver test summaries alarming"
+  ],
+  "why_it_matters": "Inaccurate AI health summaries in search results can mislead patients about medical tests, underscoring the risks of deploying generative AI in clinical topics.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "AI search summaries delivered false medical information about liver tests.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2026/01/google-removes-some-ai-health-summaries-after-investigation-finds-dangerous-flaws/",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

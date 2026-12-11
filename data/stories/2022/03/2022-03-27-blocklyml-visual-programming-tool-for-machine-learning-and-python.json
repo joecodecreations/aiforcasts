@@ -1,14 +1,27 @@
 {
   "id": "s-f3be76d7215c",
   "slug": "blocklyml-visual-programming-tool-for-machine-learning-and-python",
-  "title": "BlocklyML visual programming tool for Machine learning and Python",
+  "title": "BlocklyML offers visual programming for Python and machine learning",
   "date": "2022-03-27T17:52:33Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "blocklyml",
+    "python",
+    "github",
+    "chekoduadarsh"
+  ],
+  "summary": "BlocklyML is an open-source visual programming tool for Python and machine learning hosted on GitHub. Created by user chekoduadarsh, the project provides a simplified visual interface for building workflows.",
+  "key_points": [
+    "BlocklyML provides a visual programming interface for Python and machine learning",
+    "The project is hosted on GitHub under the chekoduadarsh repository"
+  ],
+  "why_it_matters": "Visual programming tools lower the barrier to entry for beginners and developers building Python machine learning workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Visual open-source tools make machine learning development more accessible to a wider audience.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/chekoduadarsh/BlocklyML",
@@ -31,6 +44,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:33Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:28Z"
 }

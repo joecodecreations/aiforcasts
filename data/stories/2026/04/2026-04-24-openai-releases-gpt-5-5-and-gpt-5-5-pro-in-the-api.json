@@ -3,18 +3,23 @@
   "slug": "openai-releases-gpt-5-5-and-gpt-5-5-pro-in-the-api",
   "title": "OpenAI releases GPT-5.5 and GPT-5.5 Pro in the API",
   "date": "2026-04-24T18:23:32Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
     "openai",
-    "gpt-5.5"
+    "gpt-5.5",
+    "gpt-5.5-pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says developers can now call GPT-5.5 through its programming interface, with a Pro edition offered as well. The company's notice directs readers to recent API features and other updates.",
+  "key_points": [
+    "OpenAI made GPT-5.5 available to API developers",
+    "A Pro tier of that model ships alongside it",
+    "Company post covers recent API features and updates"
+  ],
+  "why_it_matters": "API users gain access to newer OpenAI models for building and shipping applications.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Routine API launch expands developer access to newer frontier models",
+    "score": 20,
+    "why": "New model access via API expands what builders can ship",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:52Z"
 }

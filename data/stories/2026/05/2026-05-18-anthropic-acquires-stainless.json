@@ -6,16 +6,20 @@
   "category": "funding",
   "tags": [
     "anthropic",
-    "mcp",
-    "claude"
+    "stainless",
+    "claude",
+    "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced that it has acquired Stainless, a company that builds SDK and MCP server tooling. According to Anthropic, the deal is intended to improve how Claude connects with external tools and data.",
+  "key_points": [
+    "Anthropic bought SDK and MCP server tooling maker Stainless",
+    "The acquisition aims to strengthen Claude's links to outside data and tools"
+  ],
+  "why_it_matters": "Stronger SDK and MCP tooling can make it easier for developers to connect Claude to external software and data sources.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Routine acquisition expands Anthropic tooling and company capacity",
+    "score": 15,
+    "why": "Better tooling helps developers connect AI assistants to external data and software more reliably.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

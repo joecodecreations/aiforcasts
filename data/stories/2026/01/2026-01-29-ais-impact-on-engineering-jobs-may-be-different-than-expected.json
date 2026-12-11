@@ -1,13 +1,22 @@
 {
   "id": "s-0b0df09530f8",
   "slug": "ais-impact-on-engineering-jobs-may-be-different-than-expected",
-  "title": "AI’s impact on engineering jobs may be different than expected",
+  "title": "AI may affect engineering jobs differently than expected",
   "date": "2026-01-29T18:00:10Z",
   "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Artificial intelligence is changing engineering workflows and adding new capabilities faster than earlier technologies did, according to Semiconductor Engineering. The publication notes that recent graduates could play an important role as organizations adapt to these rapid shifts.",
+  "key_points": [
+    "AI is altering engineering workflows more rapidly than previous technological shifts",
+    "New graduates may be essential in helping engineering teams adopt new AI capabilities"
+  ],
+  "why_it_matters": "Engineering organizations may need to rethink hiring and training strategies rather than simply cutting entry-level roles.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Faster engineering workflows and vital roles for new graduates suggest constructive job adaptation rather than pure displacement.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://semiengineering.com/ais-impact-on-engineering-jobs-may-be-different-than-initial-projections/",
@@ -30,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:40Z"
 }

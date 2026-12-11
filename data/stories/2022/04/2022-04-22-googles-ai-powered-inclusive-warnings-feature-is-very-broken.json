@@ -1,16 +1,26 @@
 {
   "id": "s-523b60b9e018",
   "slug": "googles-ai-powered-inclusive-warnings-feature-is-very-broken",
-  "title": "Google’s AI-powered ‘inclusive warnings’ feature is very broken",
+  "title": "Google Docs inclusive warnings feature shows bias issues",
   "date": "2022-04-22T15:59:53Z",
   "category": "products",
   "tags": [
-    "google"
+    "google",
+    "google docs",
+    "vice"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to VICE, an algorithmic editing feature rolling out in Google Docs is failing to work as intended. The tool suggests inclusive wording changes, but VICE reports that it reproduces the same kinds of bias it was designed to avoid.",
+  "key_points": [
+    "Google is rolling out an algorithmic inclusive-language suggestion feature in Google Docs",
+    "VICE reported that the feature falls into the same bias issues it aims to prevent"
+  ],
+  "why_it_matters": "Flawed automated writing suggestions in widely used tools like Google Docs can introduce bias rather than reduce it.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Automated writing tools that reproduce bias highlight ongoing reliability problems in consumer AI features.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.vice.com/en/article/v7dk8m/googles-ai-powered-inclusive-warnings-feature-is-very-broken",
@@ -33,6 +43,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:50Z"
 }

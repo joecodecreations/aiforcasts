@@ -1,20 +1,27 @@
 {
   "id": "s-804f592d3588",
   "slug": "anthropic-is-expanding-to-colossus2-will-use-gb200",
-  "title": "Anthropic is expanding to Colossus2. Will use GB200",
+  "title": "Anthropic expands to Colossus 2 using GB200 capacity",
   "date": "2026-05-20T20:55:52Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
     "anthropic",
-    "blackwell"
+    "spacex",
+    "colossus 2",
+    "gb200",
+    "elon musk",
+    "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic is expanding its partnership with SpaceX and scaling up GB200 compute capacity in Colossus 2 throughout June, according to a post on X. The announcement thanked Elon Musk and his team for helping host Claude models.",
+  "key_points": [
+    "Anthropic is broadening its partnership with SpaceX to use Colossus 2",
+    "The company plans to ramp up GB200 capacity for Claude throughout June"
+  ],
+  "why_it_matters": "Securing additional GB200 compute capacity gives Anthropic more infrastructure to train and run its Claude models.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Anthropic expands compute infrastructure with GB200 chips to support model development",
+    "why": "Added GB200 compute capacity supports wider availability of frontier AI models.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:05Z"
 }

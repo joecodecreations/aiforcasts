@@ -5,15 +5,19 @@
   "date": "2026-05-24T16:31:29Z",
   "category": "hardware",
   "tags": [
-    "epoch-ai"
+    "epoch ai",
+    "hbm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "High-bandwidth memory now makes up 63% of component costs for AI chips, up from 52% in Q1 2024, according to an analysis from Epoch AI. The report examines how component cost shares have shifted across major chip designers.",
+  "key_points": [
+    "High-bandwidth memory accounts for 63% of AI chip component costs, according to Epoch AI",
+    "That share rose from 52% in the first quarter of 2024"
+  ],
+  "why_it_matters": "Rising memory cost shares make high-bandwidth memory supply and pricing a central constraint for AI hardware makers and buyers.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Memory now dominates AI chip costs, intensifying hardware resource strain",
+    "score": -5,
+    "why": "Growing memory cost shares can keep AI hardware expensive and tighten supply bottlenecks.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:56Z"
 }

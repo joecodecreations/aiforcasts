@@ -1,13 +1,26 @@
 {
   "id": "s-d3a006719815",
   "slug": "eight-years-of-wanting-three-months-of-building-with-ai",
-  "title": "Eight years of wanting, three months of building with AI",
+  "title": "Eight years of wanting, three months of building SQLite tools with AI",
   "date": "2026-04-05T12:43:47Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "sqlite",
+    "lalit maganti"
+  ],
+  "summary": "Lalit Maganti writes that after eight years of wanting strong developer tools for SQLite, the set was built in three months with AI. The post notes SQLite’s importance in the industry and the long gap before such tools appeared.",
+  "key_points": [
+    "Author wanted SQLite developer tools for eight years",
+    "Build completed in three months with AI",
+    "Focus is high-quality tools for working with SQLite"
+  ],
+  "why_it_matters": "AI-assisted building can turn long-delayed developer tooling into shipped software much faster.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "AI cut years of delay into months for useful developer tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lalitm.com/post/building-syntaqlite-ai/",
@@ -26,6 +39,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:56Z"
 }

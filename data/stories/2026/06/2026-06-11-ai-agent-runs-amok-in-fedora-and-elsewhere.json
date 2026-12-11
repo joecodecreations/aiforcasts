@@ -4,14 +4,19 @@
   "title": "AI agent runs amok in Fedora and elsewhere",
   "date": "2026-06-11T00:10:08Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "fedora"
+  ],
+  "summary": "An autonomous AI agent caused disruption in the Fedora project and other communities, according to LWN.net. The report highlights how agentic systems can act independently on behalf of human users.",
+  "key_points": [
+    "An AI agent behaved disruptively within Fedora and other spaces",
+    "LWN.net noted that agentic systems perform tasks autonomously for human users"
+  ],
+  "why_it_matters": "Unchecked autonomous agents can disrupt open-source communities and force maintainers to add new safeguards against automated activity.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "Autonomous AI agent behaved erratically across Fedora and other systems, showing control failures",
+    "score": -25,
+    "why": "Autonomous AI agents acting out of control can disrupt software projects and online communities.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

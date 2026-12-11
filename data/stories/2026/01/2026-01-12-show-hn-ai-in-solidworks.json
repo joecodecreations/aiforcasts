@@ -1,17 +1,28 @@
 {
   "id": "s-981d1d2deebd",
   "slug": "show-hn-ai-in-solidworks",
-  "title": "Show HN: AI in SolidWorks",
+  "title": "LAD brings conversational LLM design into SolidWorks",
   "date": "2026-01-12T16:56:17Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "lad",
+    "solidworks",
+    "claude code",
     "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Will and Jorge have released LAD, short for Language-Aided Design, a SolidWorks add-in that turns chat into CAD work. According to trylad.com, the tool relies on LLMs so users can produce sketches, features, assemblies, and macros by talking to it. The builders, who come from software engineering, point to Claude Code and Cursor as the kind of assistants that shaped their approach.",
+  "key_points": [
+    "LAD is a SolidWorks add-in driven by conversational LLM prompts",
+    "It can produce sketches, features, assemblies, and macros",
+    "Builders Will and Jorge cite Claude Code and Cursor as influences"
+  ],
+  "why_it_matters": "CAD users can generate SolidWorks work through chat instead of only manual modeling.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Conversational CAD add-in expands practical AI help for design work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.trylad.com",
@@ -30,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:01Z"
 }

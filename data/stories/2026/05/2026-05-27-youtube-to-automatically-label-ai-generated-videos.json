@@ -3,15 +3,21 @@
   "slug": "youtube-to-automatically-label-ai-generated-videos",
   "title": "YouTube to automatically label AI-generated videos",
   "date": "2026-05-27T20:00:51Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "youtube"
+  ],
+  "summary": "YouTube said it will automatically label AI-generated videos after community feedback seeking clearer generative AI transparency. The company plans two updates meant to ease the process for creators and viewers.",
+  "key_points": [
+    "YouTube will automatically label AI-generated videos",
+    "Move follows community calls for generative AI transparency",
+    "Two updates target creators and viewers on the platform"
+  ],
+  "why_it_matters": "Viewers can spot synthetic video more easily, and creators get clearer labeling steps on YouTube.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Automatic AI video labeling strengthens transparency and helps viewers identify synthetic media",
+    "score": 30,
+    "why": "Automatic labels improve transparency around synthetic video on YouTube",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:57Z"
 }

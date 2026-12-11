@@ -1,13 +1,22 @@
 {
   "id": "s-1a5475f38266",
   "slug": "i-built-an-ai-receptionist-for-a-mechanic-shop",
-  "title": "I built an AI receptionist for a mechanic shop",
+  "title": "Developer builds an AI receptionist for a mechanic shop",
   "date": "2026-03-23T10:32:33Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to itsthatlady.dev, a developer built an AI receptionist for a brother's mechanic shop and explained how the system was put together.",
+  "key_points": [
+    "AI receptionist created for a mechanic shop",
+    "Build write-up published on itsthatlady.dev"
+  ],
+  "why_it_matters": "Small shops can use AI to handle routine calls and front-desk tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical AI helper supports a small local service business",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.itsthatlady.dev/blog/building-an-ai-receptionist-for-my-brother/",
@@ -30,6 +39,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

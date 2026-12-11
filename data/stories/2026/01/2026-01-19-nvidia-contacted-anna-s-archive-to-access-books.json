@@ -3,13 +3,24 @@
   "slug": "nvidia-contacted-anna-s-archive-to-access-books",
   "title": "Nvidia contacted Anna's Archive to access books",
   "date": "2026-01-19T11:11:10Z",
-  "category": "hardware",
+  "category": "policy",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "anna's archive"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to torrentfreak.com, NVIDIA executives allegedly authorized using millions of pirated books from Anna's Archive to train AI. The report says Nvidia contacted the archive about access to books.",
+  "key_points": [
+    "NVIDIA executives allegedly authorized AI training on pirated books",
+    "Millions of books were said to come from Anna's Archive",
+    "torrentfreak.com reports Nvidia contacted the archive for access"
+  ],
+  "why_it_matters": "Alleged use of pirated books for training raises copyright and data-sourcing risks for AI builders and publishers.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Alleged pirated training data raises copyright harm and legal risk.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://torrentfreak.com/nvidia-contacted-annas-archive-to-secure-access-to-millions-of-pirated-books/",
@@ -32,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:19Z"
 }

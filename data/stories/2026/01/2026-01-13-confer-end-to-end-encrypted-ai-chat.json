@@ -1,13 +1,24 @@
 {
   "id": "s-b3de902eb29c",
   "slug": "confer-end-to-end-encrypted-ai-chat",
-  "title": "Confer – End to end encrypted AI chat",
+  "title": "Confer launches end-to-end encrypted AI chat assistant",
   "date": "2026-01-13T13:45:45Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "confer"
+  ],
+  "summary": "Confer is an AI chat assistant offering writing, image generation, web search, and memory features, according to confer.to. The service applies end-to-end encryption to every conversation to prevent outside parties from reading user chats.",
+  "key_points": [
+    "Confer combines writing, image tools, web search, and memory in one assistant",
+    "End-to-end encryption protects all conversations from being read by third parties"
+  ],
+  "why_it_matters": "Encrypted AI assistants give privacy-conscious users a way to use everyday chat and search tools without exposing their prompts to service providers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "End-to-end encryption strengthens user privacy in everyday AI chat tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://confer.to/",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

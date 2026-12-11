@@ -1,0 +1,32 @@
+{
+  "id": "s-7c950d0d85a9",
+  "slug": "scaling-transformers-to-1b-tokens",
+  "title": "Scaling Transformers to 1B Tokens",
+  "date": "2023-07-06T12:28:27Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2307.02486",
+      "title": "Scaling Transformers to 1B Tokens",
+      "publisher": "arXiv",
+      "date": "2023-07-06T12:28:27Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "36614774",
+    "hn_points": 234,
+    "hn_comments": 68,
+    "feed_ids": [],
+    "description": "Scaling sequence length has become a critical demand in the era of large language models. However, existing methods struggle with either computational complexity or model expressivity, rendering the maximum sequence length restricted. To address this issue, we introduce LongNet, a Transformer variant that can scale sequence length to more than 1 billion tokens, without sacrificing the…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:07:42Z"
+}

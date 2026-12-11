@@ -4,14 +4,20 @@
   "title": "US House lawmakers release draft bill to prohibit state AI rules",
   "date": "2026-06-06T13:40:22Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "us house",
+    "reuters"
+  ],
+  "summary": "A report from Reuters says US House lawmakers have released a draft bill that would prohibit state AI rules.",
+  "key_points": [
+    "US House draft bill would prohibit state AI rules",
+    "Reuters reported the draft bill release"
+  ],
+  "why_it_matters": "Would stop state legislatures from setting their own AI regulations across the country.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Draft federal bill would block state-level AI regulations, weakening local oversight and safeguards",
+    "score": -20,
+    "why": "Federal preemption would block state AI rules and concentrate power",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

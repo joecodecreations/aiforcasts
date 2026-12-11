@@ -4,14 +4,20 @@
   "title": "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model",
   "date": "2026-06-14T15:37:31Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rio de janeiro",
+    "github"
+  ],
+  "summary": "According to a GitHub post, a large language model promoted as a local creation by Rio de Janeiro may actually have been built by combining an already released model. The post questions the claim that the system was developed from scratch.",
+  "key_points": [
+    "A GitHub post questions whether Rio de Janeiro built its language model from scratch",
+    "The post suggests the system was created by combining an already released model"
+  ],
+  "why_it_matters": "Unverified claims about locally built models can mislead taxpayers and developers who rely on accurate provenance when evaluating public-sector AI.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "City ‘homegrown’ LLM appears to be a merge of an existing model",
+    "score": -10,
+    "why": "Misleading claims about model origins undermine transparency and trust in public-sector AI projects.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:26Z"
 }

@@ -3,12 +3,21 @@
   "slug": "ai-predicts-if-and-when-someone-will-experience-cardiac-arrest",
   "title": "AI predicts if and when someone will experience cardiac arrest",
   "date": "2022-04-08T21:09:44Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "biology",
+  "tags": [
+    "hub.jhu.edu"
+  ],
+  "summary": "According to hub.jhu.edu, an AI system can predict whether a person will suffer cardiac arrest and estimate when it might occur.",
+  "key_points": [
+    "An AI system predicts both the likelihood and timing of cardiac arrest, according to hub.jhu.edu"
+  ],
+  "why_it_matters": "Predicting cardiac arrest risk and timing could help doctors identify high-risk patients earlier.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Early prediction of cardiac arrest points toward life-saving medical diagnosis.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hub.jhu.edu/2022/04/07/trayanova-artificial-intelligence-cardiac-arrhythmia/",
@@ -27,6 +36,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:20Z"
 }

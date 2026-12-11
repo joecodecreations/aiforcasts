@@ -3,19 +3,23 @@
   "slug": "microsoft-turns-to-aws-as-github-faces-ai-capacity-crunch",
   "title": "Microsoft turns to AWS as GitHub faces AI capacity crunch",
   "date": "2026-06-16T02:47:57Z",
-  "category": "open-source",
+  "category": "companies",
   "tags": [
     "microsoft",
     "aws",
-    "github"
+    "github",
+    "azure"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft is bringing in AWS infrastructure to support GitHub after heavy AI usage strained the coding platform, according to RuntimeWire. The move highlights capacity limits on Azure and the computing demands created by agentic coding tools.",
+  "key_points": [
+    "Microsoft is adding AWS capacity to support GitHub operations",
+    "AI-driven demand and agentic coding have strained GitHub and exposed Azure limits"
+  ],
+  "why_it_matters": "Relying on a rival cloud provider shows that surging demand for AI coding tools is stretching even the largest cloud networks.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "AI demand is causing infrastructure capacity crunches across major developer platforms",
+    "score": -10,
+    "why": "Heavy AI coding demand is straining cloud infrastructure and raising compute costs.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

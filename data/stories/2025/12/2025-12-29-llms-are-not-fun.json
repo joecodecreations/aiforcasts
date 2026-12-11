@@ -1,13 +1,21 @@
 {
   "id": "s-f04e01e70346",
   "slug": "llms-are-not-fun",
-  "title": "LLMs Are Not Fun",
+  "title": "LLMs are not fun",
   "date": "2025-12-29T19:06:21Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on orib.dev argues that large language models are not fun to use. The author shared the critique under the title LLMs Are Not Fun.",
+  "key_points": [
+    "An orib.dev post argues that working with large language models is not fun"
+  ],
+  "why_it_matters": "User dissatisfaction with large language models highlights limits in how enjoyable current AI tools feel.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Criticism suggests current language models can make everyday work less enjoyable.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://orib.dev/nofun.html",
@@ -26,6 +34,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

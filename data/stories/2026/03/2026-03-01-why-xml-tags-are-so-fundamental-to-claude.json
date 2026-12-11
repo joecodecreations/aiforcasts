@@ -1,16 +1,27 @@
 {
   "id": "s-d9db43275b2e",
   "slug": "why-xml-tags-are-so-fundamental-to-claude",
-  "title": "Why XML tags are so fundamental to Claude",
+  "title": "Why XML tags matter so much in Claude prompts",
   "date": "2026-03-01T14:52:22Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude",
-    "anthropic"
+    "xml"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GLTHR.com piece by Guillaume Lethuillier explains why Anthropic favors XML-style tags in Claude prompts. Those tags act like quotation marks and special tokens, keeping instructions apart from quoted data.",
+  "key_points": [
+    "Anthropic recommends XML tags when prompting Claude",
+    "Tags keep instructions apart from quoted data",
+    "They behave like quotation marks and special tokens"
+  ],
+  "why_it_matters": "Prompt authors who structure Claude inputs this way can keep instructions and data cleaner.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clearer prompting patterns help people get more reliable Claude outputs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://glthr.com/XML-fundamental-to-Claude",
@@ -33,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

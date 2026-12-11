@@ -1,17 +1,23 @@
 {
   "id": "s-a90c5f1b6b1a",
   "slug": "a-good-agents-md-is-a-model-upgrade-a-bad-one-is-worse-than-no-docs-at",
-  "title": "A good AGENTS.md is a model upgrade. A bad one is worse than no docs at all",
+  "title": "Augment Code finds AGENTS.md quality heavily affects coding agent output",
   "date": "2026-04-28T18:26:53Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "agents.md",
+    "augmentcode"
+  ],
+  "summary": "According to augmentcode.com, testing dozens of AGENTS.md files from a monorepo showed that documentation quality strongly influences code generation. Well-written AGENTS.md files noticeably improved the coding agent's output quality, whereas poor ones performed worse than providing no documentation at all.",
+  "key_points": [
+    "Researchers at augmentcode.com evaluated dozens of AGENTS.md files from a monorepo for code generation impact",
+    "High-quality AGENTS.md files improved coding agent performance while poor files hurt results compared to no documentation"
+  ],
+  "why_it_matters": "Engineering teams using coding agents need to maintain accurate repository instructions, since flawed guidance can actively degrade generated code.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Shares practical engineering guidance for improving AI agent performance through better documentation",
+    "score": 10,
+    "why": "Empirical findings on agent instructions help developers improve code generation reliability.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:43Z"
 }

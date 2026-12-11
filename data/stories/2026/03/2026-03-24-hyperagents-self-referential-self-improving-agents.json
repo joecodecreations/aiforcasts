@@ -1,13 +1,27 @@
 {
   "id": "s-82fc7e4b38da",
   "slug": "hyperagents-self-referential-self-improving-agents",
-  "title": "HyperAgents: Self-referential self-improving agents",
+  "title": "HyperAgents: self-referential self-improving agents",
   "date": "2026-03-24T16:54:10Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hyperagents",
+    "facebookresearch",
+    "github"
+  ],
+  "summary": "Facebook Research published HyperAgents on GitHub as open-source agents built to improve themselves in a self-referential loop. The project says they can optimize toward any computable task they are given.",
+  "key_points": [
+    "HyperAgents is an open GitHub project from facebookresearch",
+    "Agents are designed to improve themselves recursively",
+    "Stated aim is optimization across computable tasks"
+  ],
+  "why_it_matters": "Researchers get an open codebase for agents that refine their own behavior.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Open release of self-improving agent code aids research use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/facebookresearch/hyperagents",
@@ -30,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

@@ -1,17 +1,20 @@
 {
   "id": "s-2bd75592f05a",
   "slug": "agentic-coding-is-a-trap",
-  "title": "Agentic Coding Is a Trap",
+  "title": "Essay warns that agentic coding risks cognitive debt and skill atrophy",
   "date": "2026-05-03T22:52:07Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on larsfaye.com argues that agentic coding can be a trap for developers. The author warns readers to stay alert to cognitive debt and skill atrophy when relying on coding agents.",
+  "key_points": [
+    "A post on larsfaye.com characterizes agentic coding as a potential trap",
+    "The author cautions developers about cognitive debt and skill atrophy"
+  ],
+  "why_it_matters": "Concerns about skill atrophy may influence how software teams balance automated coding agents with hands-on engineering work.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Warns that over-reliance on agentic coding tools introduces hidden engineering pitfalls",
+    "score": -15,
+    "why": "Overreliance on coding agents could erode developers' understanding and cause cognitive debt.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:19Z"
 }

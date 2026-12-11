@@ -1,13 +1,26 @@
 {
   "id": "s-8b48f17ff8db",
   "slug": "cern-uses-ultra-compact-ai-models-on-fpgas-for-real-time-lhc-data",
-  "title": "CERN uses ultra-compact AI models on FPGAs for real-time LHC data filtering",
+  "title": "CERN uses ultra-compact AI models on FPGAs for real-time LHC filtering",
   "date": "2026-03-28T08:06:19Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "cern",
+    "lhc",
+    "fpga"
+  ],
+  "summary": "According to theopenreader.org, CERN is using ultra-compact AI models on FPGAs to filter Large Hadron Collider data in real time.",
+  "key_points": [
+    "CERN runs ultra-compact AI models on FPGAs",
+    "The setup filters LHC data in real time"
+  ],
+  "why_it_matters": "Collider experiments can process physics data faster with compact on-chip AI models.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Compact AI on FPGAs speeds real-time filtering for particle physics",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://theopenreader.org/Journalism:CERN_Uses_Tiny_AI_Models_Burned_into_Silicon_for_Real-Time_LHC_Data_Filtering",
@@ -26,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:59Z"
 }

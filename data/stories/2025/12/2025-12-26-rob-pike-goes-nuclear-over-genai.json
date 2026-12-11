@@ -1,13 +1,25 @@
 {
   "id": "s-b3281b76028b",
   "slug": "rob-pike-goes-nuclear-over-genai",
-  "title": "Rob Pike Goes Nuclear over GenAI",
+  "title": "Rob Pike goes nuclear over GenAI",
   "date": "2025-12-26T05:27:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "rob pike",
+    "genai"
+  ],
+  "summary": "According to Imgur and skyview.social, Rob Pike has sharply criticized generative AI. Both outlets framed the episode as him going nuclear over GenAI.",
+  "key_points": [
+    "Rob Pike sharply criticized GenAI, according to Imgur",
+    "skyview.social ran matching coverage of the same reaction"
+  ],
+  "why_it_matters": "A high-profile critique of GenAI can influence how builders and buyers weigh the technology.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Public fury at GenAI from a noted figure signals rising industry unease",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://imgur.com/nUJCI3o",
@@ -36,6 +48,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:15Z"
 }

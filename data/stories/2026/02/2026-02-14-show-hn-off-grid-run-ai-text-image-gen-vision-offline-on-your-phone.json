@@ -1,16 +1,29 @@
 {
   "id": "s-64982e77ba60",
   "slug": "show-hn-off-grid-run-ai-text-image-gen-vision-offline-on-your-phone",
-  "title": "Show HN: Off Grid – Run AI text, image gen, vision offline on your phone",
+  "title": "Off Grid runs AI text, image generation, and vision offline on phones",
   "date": "2026-02-14T22:39:24Z",
   "category": "open-source",
   "tags": [
+    "off-grid",
+    "github",
+    "stable-diffusion",
     "whisper",
-    "stability-ai"
+    "gguf"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Off Grid, shared on GitHub, brings chat, picture creation, and on-device sight to phones and Macs with no cloud required. Builders can load quantized models, run Stable Diffusion locally, convert speech with Whisper, call tools, and host servers on a home network.",
+  "key_points": [
+    "Off Grid runs language, vision, and image models offline on phones and Macs",
+    "Supports Whisper, Stable Diffusion, tool calling, and home-network model serving",
+    "Shared as a Show HN project on GitHub"
+  ],
+  "why_it_matters": "Builders and users can keep AI workloads private and usable without cloud connectivity.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Local offline AI expands private access without depending on cloud services",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/alichherawalla/off-grid-mobile",
@@ -33,6 +46,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:55Z"
 }

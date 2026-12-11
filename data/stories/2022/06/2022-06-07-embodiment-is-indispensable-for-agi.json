@@ -3,15 +3,26 @@
   "slug": "embodiment-is-indispensable-for-agi",
   "title": "Embodiment is indispensable for AGI",
   "date": "2022-06-07T21:25:37Z",
-  "category": "safety",
+  "category": "research",
   "tags": [
-    "agi",
-    "deepmind"
+    "deepmind",
+    "gato",
+    "nando-de-freitas",
+    "agi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to keerthanapg, reaching AGI may require embodied systems rather than scale alone. Nando de Freitas argued that scale is all you need after Deepmind released the Gato paper, favoring ever-larger transformers trained with language interfaces on big datasets. Gato draws on robot data, yet the author still treats physical embodiment as essential for AGI.",
+  "key_points": [
+    "Nando de Freitas said scale is all you need after Deepmind's Gato paper",
+    "One proposed AGI path relies on larger transformers and language-supervised datasets",
+    "The author argues physical embodiment remains essential for AGI"
+  ],
+  "why_it_matters": "The debate shapes whether labs chase bigger models alone or invest in robots and grounded interaction for AGI.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Argues grounded physical systems are needed for AGI beyond scale alone",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://keerthanapg.com/tech/embodiment-agi/",
@@ -34,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:36Z"
 }

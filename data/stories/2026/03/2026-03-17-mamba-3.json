@@ -1,13 +1,28 @@
 {
   "id": "s-505374eed5c6",
   "slug": "mamba-3",
-  "title": "Mamba-3",
+  "title": "Mamba-3 is an open-source SSM built for faster inference",
   "date": "2026-03-17T22:45:12Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mamba-3",
+    "mamba-2",
+    "together.ai",
+    "transformers"
+  ],
+  "summary": "Together.ai presents Mamba-3 as a state space model tuned for inference that outperforms Transformers on decode speed and beats Mamba-2 on strength. The release ships as open source from day one.",
+  "key_points": [
+    "Mamba-3 is an open-source state space model from together.ai",
+    "Claimed faster decode than Transformers and stronger than Mamba-2",
+    "Positioned for inference workloads from launch"
+  ],
+  "why_it_matters": "Faster open inference architectures give builders cheaper alternatives to Transformer-heavy serving stacks.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Open-source SSM promises faster decode than Transformers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.together.ai/blog/mamba-3",
@@ -30,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:02Z"
 }

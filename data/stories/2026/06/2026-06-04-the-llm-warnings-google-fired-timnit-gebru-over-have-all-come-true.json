@@ -1,19 +1,25 @@
 {
   "id": "s-6bfa8bc11612",
   "slug": "the-llm-warnings-google-fired-timnit-gebru-over-have-all-come-true",
-  "title": "The LLM warnings Google fired Timnit Gebru over have all come true",
+  "title": "Post argues Timnit Gebru's 2020 LLM warnings at Google came true",
   "date": "2026-06-04T15:34:43Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
-    "google"
+    "google",
+    "timnit gebru",
+    "darren o'connor",
+    "tumblr"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Tumblr post by Darren O'Connor argues that every warning about large language models in a 2020 research paper by Timnit Gebru has come true. According to the post, Google fired Gebru in December 2020 after she declined to retract the paper.",
+  "key_points": [
+    "Darren O'Connor wrote on Tumblr that all LLM warnings in Timnit Gebru's paper materialized",
+    "Google dismissed Gebru in December 2020 after she refused to withdraw the research paper"
+  ],
+  "why_it_matters": "The renewed attention highlights ongoing debate over whether major AI labs ignored early research warnings about large language models.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Earlier dismissed LLM harm warnings are framed as having materialized",
+    "score": -25,
+    "why": "Suggests early warnings about large language model risks were ignored after a researcher was dismissed.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

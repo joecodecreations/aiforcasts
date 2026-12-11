@@ -1,19 +1,23 @@
 {
   "id": "s-1f9cf2abf48d",
   "slug": "lockdown-mode",
-  "title": "Lockdown Mode",
+  "title": "OpenAI Lockdown Mode limits web access to cut prompt injection risk",
   "date": "2026-06-06T03:36:15Z",
-  "category": "hacking",
+  "category": "security",
   "tags": [
-    "prompt-injection"
+    "openai",
+    "lockdown mode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI describes Lockdown Mode as a control that restricts access to the web and external services. The aim is to lower the chance that prompt injection attacks can pull data out of a session.",
+  "key_points": [
+    "Lockdown Mode restricts web and external service access",
+    "Goal is to reduce data exfiltration from prompt injection"
+  ],
+  "why_it_matters": "Gives users a tighter setting when prompt injection could leak data through tool access.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Security-focused lockdown mode strengthens device defenses against targeted cyberattacks",
+    "score": 30,
+    "why": "Mode aims to block data leaks from prompt injection",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

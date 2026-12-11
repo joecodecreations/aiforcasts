@@ -3,18 +3,25 @@
   "slug": "apple-foundation-models",
   "title": "Apple Foundation Models",
   "date": "2026-06-15T04:55:34Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "anthropic",
+    "claude",
     "apple",
-    "claude"
+    "foundation models",
+    "swift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published Claude for Foundation Models, a Swift package that wires Claude into Apple’s Foundation Models framework. App makers on Apple systems can reach Claude through that native path.",
+  "key_points": [
+    "Anthropic shipped a Swift package called Claude for Foundation Models",
+    "The package links Claude with Apple’s Foundation Models framework",
+    "It targets developers building software on Apple platforms"
+  ],
+  "why_it_matters": "Apple developers can call Claude from apps using the Foundation Models framework.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Apple foundation model release expands on-device AI availability",
+    "score": 18,
+    "why": "Routine product integration expands Claude access on Apple platforms",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +46,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:54Z"
 }

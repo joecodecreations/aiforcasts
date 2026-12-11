@@ -4,10 +4,24 @@
   "title": "AI misses nearly one-third of breast cancers, study finds",
   "date": "2026-01-08T06:43:07Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "breast cancer",
+    "mri",
+    "european medical journal"
+  ],
+  "summary": "A study reported by the European Medical Journal finds AI misses nearly one-third of breast cancers. MRI on its own caught most cases the models overlooked, and the report flags that path as a backup for dense breasts.",
+  "key_points": [
+    "The study finds AI missed nearly one-third of breast cancers",
+    "MRI alone detected most cancers the AI overlooked",
+    "Dense breasts are cited as a case for MRI as backup"
+  ],
+  "why_it_matters": "Screening programs that lean on AI still need imaging fallbacks so missed cancers are caught.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Missing nearly one-third of breast cancers raises direct patient safety concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.emjreviews.com/radiology/news/ai-misses-nearly-one-third-of-breast-cancers-study-finds/",
@@ -30,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:45Z"
 }

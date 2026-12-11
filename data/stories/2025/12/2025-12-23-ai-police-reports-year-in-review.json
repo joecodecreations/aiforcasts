@@ -1,13 +1,28 @@
 {
   "id": "s-406d5a2d563e",
   "slug": "ai-police-reports-year-in-review",
-  "title": "AI Police Reports: Year in Review",
+  "title": "Electronic Frontier Foundation reviews rapid spread of AI police reports",
   "date": "2025-12-23T17:30:15Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "electronic frontier foundation",
+    "eff",
+    "axon",
+    "draft one"
+  ],
+  "summary": "The Electronic Frontier Foundation published a year-in-review report examining the rapid adoption of generative AI tools for writing police reports since its initial 2024 warning. According to the organization, Axon's Draft One has become the most widely used tool in this category.",
+  "key_points": [
+    "EFF first warned in 2024 about risks of AI-generated police reports",
+    "The organization says police use of AI report-writing tools has grown rapidly since then",
+    "EFF identifies Axon's Draft One as the most popular generative AI tool for police reports"
+  ],
+  "why_it_matters": "Widespread use of AI to draft official police reports raises accuracy and accountability concerns for law enforcement, courts, and the public.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Rapid, unchecked adoption of AI in police reporting risks errors and harms in the justice system.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.eff.org/deeplinks/2025/12/ai-police-reports-year-review",
@@ -30,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:44Z"
 }

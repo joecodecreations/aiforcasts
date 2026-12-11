@@ -1,16 +1,25 @@
 {
   "id": "s-60d30aad171a",
   "slug": "my-deepfake-dall-e-2-vacation-photos-passed-the-turing-test",
-  "title": "My deepfake DALL-E 2 vacation photos passed the Turing Test",
+  "title": "DALL-E 2 fake vacation photos fool most viewers in informal test",
   "date": "2022-05-18T15:59:39Z",
   "category": "security",
   "tags": [
-    "deepfakes"
+    "dall-e 2",
+    "matt bell"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Writer Matt Bell used DALL-E 2 to generate images of a fabricated vacation alongside pictures from a real trip, according to a post by Bell. Most people who viewed the images were unable to distinguish the synthetic photos from the real ones.",
+  "key_points": [
+    "Matt Bell generated fake vacation photos with DALL-E 2 alongside real trip pictures",
+    "Most viewers could not tell the synthetic images apart from authentic photos"
+  ],
+  "why_it_matters": "Image generators that routinely fool human viewers complicate trust in everyday photography and online media.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Synthetic photos that fool most people raise risks of deception and eroded visual trust.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mattbell.us/my-fake-dall-e-2-vacation-photos-passed-the-turing-test/",
@@ -33,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:08Z"
 }

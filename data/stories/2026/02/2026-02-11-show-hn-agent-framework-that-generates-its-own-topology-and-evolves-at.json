@@ -1,15 +1,26 @@
 {
   "id": "s-1c51c076dc52",
   "slug": "show-hn-agent-framework-that-generates-its-own-topology-and-evolves-at",
-  "title": "Show HN: Agent framework that generates its own topology and evolves at runtime",
+  "title": "Hive agent framework builds its own topology and adapts at runtime",
   "date": "2026-02-11T19:39:43Z",
   "category": "open-source",
   "tags": [
+    "hive",
+    "aden-hive",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hive, on GitHub under aden-hive/hive, is described as a multi-agent harness for production AI. A Show HN listing says the framework builds its own agent layout and adapts while it runs.",
+  "key_points": [
+    "Hive is a multi-agent harness listed on GitHub as aden-hive/hive",
+    "The framework builds agent layouts and adapts them while running"
+  ],
+  "why_it_matters": "Runtime-adapting agent layouts give developers another open option for production multi-agent systems.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open production agent tooling widens access for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/adenhq/hive/blob/main/README.md",
@@ -32,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:21Z"
 }

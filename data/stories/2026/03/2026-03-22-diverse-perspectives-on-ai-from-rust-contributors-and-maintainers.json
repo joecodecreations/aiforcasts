@@ -3,11 +3,22 @@
   "slug": "diverse-perspectives-on-ai-from-rust-contributors-and-maintainers",
   "title": "Diverse perspectives on AI from Rust contributors and maintainers",
   "date": "2026-03-22T22:19:03Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "rust"
+  ],
+  "summary": "According to nikomatsakis.github.io, Rust contributors and maintainers shared a range of views on artificial intelligence.",
+  "key_points": [
+    "Rust contributors and maintainers discussed AI",
+    "Piece appeared on nikomatsakis.github.io"
+  ],
+  "why_it_matters": "Maintainer attitudes help decide how AI tools enter major open-source ecosystems.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Community debate can guide AI use inside open-source projects",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nikomatsakis.github.io/rust-project-perspectives-on-ai/feb27-summary.html",
@@ -26,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

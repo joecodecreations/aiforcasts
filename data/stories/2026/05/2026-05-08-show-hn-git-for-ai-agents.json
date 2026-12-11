@@ -1,17 +1,23 @@
 {
   "id": "s-868029f2875a",
   "slug": "show-hn-git-for-ai-agents",
-  "title": "Show HN: Git for AI Agents",
+  "title": "Git-style version control for AI agents",
   "date": "2026-05-08T14:15:36Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "regent-vcs",
+    "github"
+  ],
+  "summary": "re_gent is a version-control tool for AI agents that records what an agent did, attributes any line to a prompt, and lets users review each step. The project is available on GitHub under regent-vcs/re_gent.",
+  "key_points": [
+    "re_gent records agent actions and ties lines back to prompts",
+    "The project lives at regent-vcs/re_gent on GitHub"
+  ],
+  "why_it_matters": "Agent version control helps builders debug, audit, and trust automated AI workflows.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source Git for agents improves versioned, collaborative AI workflows",
+    "score": 15,
+    "why": "Agent version control improves debugging and accountability for AI workflows",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:29Z"
 }

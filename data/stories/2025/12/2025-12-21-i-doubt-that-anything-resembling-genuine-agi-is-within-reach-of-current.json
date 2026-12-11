@@ -1,15 +1,26 @@
 {
   "id": "s-a68599c10bca",
   "slug": "i-doubt-that-anything-resembling-genuine-agi-is-within-reach-of-current",
-  "title": "I doubt that anything resembling genuine AGI is within reach of current AI tools",
+  "title": "Genuine AGI said to be beyond reach of current AI tools",
   "date": "2025-12-21T05:02:36Z",
   "category": "safety",
   "tags": [
+    "mathstodon",
     "agi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Mathstodon post argues that nothing like true artificial general intelligence is close with today's tools. The author says a weaker form, called artificial general cleverness, is taking shape: an ability to tackle wide classes of hard problems through ad hoc, sometimes stochastic methods.",
+  "key_points": [
+    "Mathstodon post says genuine AGI remains out of reach for current tools",
+    "Author points to emerging artificial general cleverness for complex problems",
+    "Cleverness means solving broad problem classes by ad hoc means"
+  ],
+  "why_it_matters": "Frames near-term AI value around practical problem-solving rather than full AGI claims.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Tempered AGI claims while valuing practical general problem-solving",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mathstodon.xyz/@tao/115722360006034040",
@@ -28,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:46Z"
 }

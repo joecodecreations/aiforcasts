@@ -1,19 +1,25 @@
 {
   "id": "s-da7b192a4d04",
   "slug": "claude-fable-5-mid-tier-results-on-coding-tasks",
-  "title": "Claude Fable 5: mid-tier results on coding tasks",
+  "title": "Claude Fable 5 posts mid-tier results on coding tasks",
   "date": "2026-06-11T16:03:21Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "claude"
+    "claude fable 5",
+    "agent security league",
+    "endorlabs"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to endorlabs.com, Claude Fable 5 was scored on 200 real-world coding tasks tied to the Agent Security League. The evaluation placed the model in the mid tier on those coding workloads.",
+  "key_points": [
+    "Claude Fable 5 was tested on 200 real-world coding tasks",
+    "The Agent Security League benchmarking put it in the mid tier",
+    "endorlabs.com reported the coding-task results"
+  ],
+  "why_it_matters": "Builders comparing coding models get a concrete mid-tier signal for Claude Fable 5 on security-league tasks.",
   "outlook": {
     "side": "good",
-    "score": 5,
-    "why": "Routine model evaluation showing incremental, mid-tier coding performance without indicating specific harms",
+    "score": 10,
+    "why": "Routine model benchmark gives buyers clearer coding performance data",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

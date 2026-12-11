@@ -1,16 +1,25 @@
 {
   "id": "s-b77cb21358c1",
   "slug": "claude-code-is-being-dumbed-down",
-  "title": "Claude Code is being dumbed down?",
+  "title": "Blog argues Claude Code is losing capability",
   "date": "2026-02-11T18:23:39Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude-code",
+    "yoshi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a blog by Yoshi on symmetrybreak.ing, Claude Code is being dumbed down. The post is a personal essay criticizing the coding product.",
+  "key_points": [
+    "Yoshi claims Claude Code has lost capability",
+    "The critique appears on symmetrybreak.ing"
+  ],
+  "why_it_matters": "Perceived quality drops in Claude Code affect developers who depend on it for coding work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Claimed product decline would hurt developers who rely on the tool.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://symmetrybreak.ing/blog/claude-code-is-being-dumbed-down/",
@@ -29,6 +38,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:21Z"
 }

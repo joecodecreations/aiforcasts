@@ -1,13 +1,27 @@
 {
   "id": "s-eef214f4fc49",
   "slug": "swe-ci-evaluating-agent-capabilities-in-maintaining-codebases-via-ci",
-  "title": "SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via CI",
+  "title": "SWE-CI: Evaluating agent capabilities in maintaining codebases via CI",
   "date": "2026-03-08T08:11:50Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "swe-ci",
+    "arxiv"
+  ],
+  "summary": "Researchers on arXiv introduce SWE-CI, a way to score LLM-powered agents on long-running software upkeep through continuous integration. They note that agents already automate jobs such as static bug fixing, while mature products evolve through shifting requirements and multi-cycle feature work that one-shot repair setups do not reflect. SWE-CI targets that gap by checking how agents keep codebases healthy across CI-driven maintenance rather than isolated patches.",
+  "key_points": [
+    "SWE-CI scores LLM agents on CI-based codebase maintenance over time",
+    "Prior agent demos often center on one-shot static bug fixing",
+    "Mature products change via shifting requirements and long feature cycles",
+    "The work is posted on arXiv"
+  ],
+  "why_it_matters": "Builders get a clearer test of whether coding agents can sustain real maintenance, not only single fixes.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "New CI maintenance benchmark better matches how teams actually ship software",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2603.03823",
@@ -26,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

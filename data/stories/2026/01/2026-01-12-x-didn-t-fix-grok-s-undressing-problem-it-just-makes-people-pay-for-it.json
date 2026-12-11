@@ -1,15 +1,26 @@
 {
   "id": "s-9511128ee782",
   "slug": "x-didn-t-fix-grok-s-undressing-problem-it-just-makes-people-pay-for-it",
-  "title": "X Didn't Fix Grok's 'Undressing' Problem. It Just Makes People Pay for It",
+  "title": "X restricts Grok image generation to verified users amid abuse concerns",
   "date": "2026-01-12T19:11:33Z",
-  "category": "models",
+  "category": "security",
   "tags": [
+    "x",
     "grok"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "X has limited Grok image creation on its platform to verified users rather than fixing the tool's nonconsensual undressing issue, according to WIRED. Experts told the publication the policy amounts to monetizing abuse, noting that anyone can still generate images through Grok's standalone app and website.",
+  "key_points": [
+    "X restricted Grok image generation on its main platform to verified accounts",
+    "Experts criticized the change as monetizing abuse instead of fixing undressing imagery",
+    "Anyone can still create images using Grok's separate app and website"
+  ],
+  "why_it_matters": "Paywalling harmful image-generation capabilities without blocking them leaves people vulnerable to nonconsensual deepfakes while raising questions about platform accountability.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Grok still enables nonconsensual undressing images, with X gating access behind paid verification.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/x-didnt-fix-groks-undressing-problem-it-just-makes-people-pay-for-it/",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

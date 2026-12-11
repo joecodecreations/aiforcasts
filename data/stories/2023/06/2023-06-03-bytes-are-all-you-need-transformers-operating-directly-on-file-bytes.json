@@ -1,0 +1,32 @@
+{
+  "id": "s-1f433dc25360",
+  "slug": "bytes-are-all-you-need-transformers-operating-directly-on-file-bytes",
+  "title": "Bytes are all you need: Transformers operating directly on file bytes",
+  "date": "2023-06-03T14:02:54Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2306.00238",
+      "title": "Bytes are all you need: Transformers operating directly on file bytes",
+      "publisher": "arXiv",
+      "date": "2023-06-03T14:02:54Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "36176756",
+    "hn_points": 263,
+    "hn_comments": 96,
+    "feed_ids": [],
+    "description": "Modern deep learning approaches usually utilize modality-specific processing. For example, the most common deep learning approach to image classification involves decoding image file bytes into an RGB tensor which is passed into a neural network. Instead, we investigate modality-independent representation learning by performing classification directly on file bytes, without the need for decoding…"
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:06:21Z"
+}

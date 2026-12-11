@@ -8,9 +8,18 @@
     "claude",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Forbes, Claude is struggling to handle users leaving ChatGPT. The report presents the shift as a strain on Claude's ability to keep up.",
+  "key_points": [
+    "Forbes says Claude is strained by a ChatGPT user exodus",
+    "Coverage frames the move as a coping challenge for Claude"
+  ],
+  "why_it_matters": "Sudden demand swings between assistants can hurt capacity and reliability for users.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Assistant strain under a user surge points to reliability and capacity stress",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.forbes.com/sites/barrycollins/2026/03/06/claude-struggles-to-cope-with-chatgpt-exodus/",
@@ -29,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

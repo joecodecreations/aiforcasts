@@ -1,13 +1,25 @@
 {
   "id": "s-64acbb15668c",
   "slug": "ai-doesn-t-reduce-workit-intensifies-it",
-  "title": "AI Doesn't Reduce Work–It Intensifies It",
+  "title": "AI doesn't reduce work–it intensifies it",
   "date": "2026-02-09T14:44:30Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "harvard-business-review"
+  ],
+  "summary": "New research covered by Harvard Business Review finds that AI tools intensify work instead of lightening it. People in the study sped up their pace, handled a wider range of duties, and pushed work later into the day, frequently without any request from managers.",
+  "key_points": [
+    "Research finds AI tools intensify rather than reduce workloads",
+    "Workers sped up, widened task scope, and worked longer hours",
+    "Extra effort often happened without managers asking for it"
+  ],
+  "why_it_matters": "Teams adopting AI should plan for denser workloads rather than assuming automatic time savings.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Study finds AI speeds and extends work instead of reducing it",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it",
@@ -36,6 +48,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:35Z"
 }

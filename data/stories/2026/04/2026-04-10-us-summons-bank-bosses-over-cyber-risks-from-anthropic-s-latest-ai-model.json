@@ -5,15 +5,21 @@
   "date": "2026-04-10T13:47:17Z",
   "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "jerome powell",
+    "washington"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "US officials summoned bank leaders over cybersecurity risks tied to Anthropic's newest AI model, The Guardian reports. Fed chair Jerome Powell was among those said to attend the meeting in Washington.",
+  "key_points": [
+    "Bank executives were called in over cyber risks from Anthropic's latest model",
+    "Jerome Powell was reported among attendees in Washington",
+    "The Guardian covered the US meeting with bank bosses"
+  ],
+  "why_it_matters": "Regulators are treating frontier-model cyber risk as a live concern for banks.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "US warns banks about cyber risks from Anthropic's latest model, centering attack threat",
+    "score": -30,
+    "why": "Officials flag cyber risks from a frontier model for banks",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:30Z"
 }

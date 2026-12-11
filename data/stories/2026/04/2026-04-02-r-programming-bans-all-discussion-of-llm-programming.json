@@ -3,11 +3,21 @@
   "slug": "r-programming-bans-all-discussion-of-llm-programming",
   "title": "r/programming bans all discussion of LLM programming",
   "date": "2026-04-02T05:33:20Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "reddit"
+  ],
+  "summary": "The Reddit community r/programming has banned all discussion of programming with large language models, according to a post on old.reddit.com.",
+  "key_points": [
+    "The r/programming community on Reddit prohibited all posts discussing LLM programming"
+  ],
+  "why_it_matters": "Bans in major developer forums reflect growing friction over how AI-assisted coding is discussed and moderated in technical communities.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Community bans highlight growing friction and fatigue around AI-assisted coding discussions.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://old.reddit.com/r/programming/comments/1s9jkzi/announcement_temporary_llm_content_ban/",
@@ -26,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

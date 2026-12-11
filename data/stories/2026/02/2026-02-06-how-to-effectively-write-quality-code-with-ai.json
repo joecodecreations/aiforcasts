@@ -3,11 +3,20 @@
   "slug": "how-to-effectively-write-quality-code-with-ai",
   "title": "How to effectively write quality code with AI",
   "date": "2026-02-06T18:49:59Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article on heidenstedt.org outlines a workflow for software developers seeking to produce robust, high-quality code with AI tools. The piece notes that AI has become a standard part of programming and focuses on maintaining craftsmanship alongside those tools.",
+  "key_points": [
+    "A post on heidenstedt.org details a workflow for writing reliable code with AI tools",
+    "The guide addresses maintaining software craftsmanship as AI becomes standard in development"
+  ],
+  "why_it_matters": "Practical coding workflows help software engineers integrate AI assistance without sacrificing code quality or maintainability.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Structured workflows can help developers use AI tools while keeping software reliable.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://heidenstedt.org/posts/2026/how-to-effectively-write-quality-code-with-ai/",
@@ -30,6 +39,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:01Z"
 }

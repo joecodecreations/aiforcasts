@@ -1,13 +1,28 @@
 {
   "id": "s-97f630c372e7",
   "slug": "show-hn-axe-a-12mb-binary-that-replaces-your-ai-framework",
-  "title": "Show HN: Axe – A 12MB binary that replaces your AI framework",
+  "title": "Axe offers a 12MB binary for running single-purpose AI agents",
   "date": "2026-03-12T13:49:12Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "axe",
+    "jrswab",
+    "github",
+    "toml"
+  ],
+  "summary": "Axe is a 12MB command-line binary designed to replace heavier AI frameworks for running single-purpose agents, according to its GitHub repository by jrswab. Developers define focused agents in TOML files and can trigger them from the terminal, pipes, git hooks, or cron.",
+  "key_points": [
+    "Axe ships as a 12MB command-line binary hosted at jrswab/axe on GitHub",
+    "Users configure single-purpose AI agents in TOML files",
+    "Agents can be triggered from pipes, git hooks, cron, or the terminal"
+  ],
+  "why_it_matters": "A compact binary lowers setup overhead for developers who want to embed small AI agents directly into existing command-line workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Lightweight open-source tools make running AI agents simpler and more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/jrswab/axe",
@@ -30,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

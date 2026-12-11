@@ -3,11 +3,23 @@
   "slug": "training-students-to-prove-they-re-not-robots-is-pushing-them-to-use",
   "title": "Training students to prove they're not robots is pushing them to use more AI",
   "date": "2026-03-07T19:01:01Z",
-  "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "techdirt",
+    "chromebook"
+  ],
+  "summary": "According to Techdirt, requiring students to prove their work is not AI-generated is leading them to use more AI. The article references an earlier account of a child encountering a pre-installed AI checker on a school-issued Chromebook during an essay assignment.",
+  "key_points": [
+    "Techdirt argues that forcing students to prove human authorship increases their AI use",
+    "The piece cites a student using an AI checker pre-installed on a school Chromebook"
+  ],
+  "why_it_matters": "School AI detection policies may backfire by pushing students toward AI tools rather than encouraging original writing.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Flawed AI detection in schools creates friction for students and undermines trust in education.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.techdirt.com/2026/03/06/were-training-students-to-write-worse-to-prove-theyre-not-robots-and-its-pushing-them-to-use-more-ai/",
@@ -26,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:27Z"
 }

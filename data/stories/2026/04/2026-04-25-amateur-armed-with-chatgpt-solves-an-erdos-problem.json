@@ -1,19 +1,24 @@
 {
   "id": "s-105ad996bbcc",
   "slug": "amateur-armed-with-chatgpt-solves-an-erdos-problem",
-  "title": "Amateur armed with ChatGPT solves an Erdős problem",
+  "title": "Amateur using ChatGPT solves an Erdős math problem",
   "date": "2026-04-25T17:40:38Z",
   "category": "math",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "scientific american"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An amateur mathematician used ChatGPT to solve an Erdős problem, according to Scientific American. The system proved a conjecture using an approach no human had previously devised, and experts think the method could have additional applications.",
+  "key_points": [
+    "ChatGPT helped an amateur prove a mathematical conjecture from the Erdős problems",
+    "The proof relied on a method no human had previously thought of",
+    "Experts expect the new approach may have further uses"
+  ],
+  "why_it_matters": "AI tools that generate novel proof techniques could help both researchers and non-specialists tackle open mathematical problems.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "AI enables an amateur to solve an open Erdős mathematics problem",
+    "score": 40,
+    "why": "AI helping solve an open mathematical conjecture with a novel method advances scientific discovery.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:54Z"
 }

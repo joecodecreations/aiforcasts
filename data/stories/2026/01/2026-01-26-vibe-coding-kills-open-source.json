@@ -1,15 +1,25 @@
 {
   "id": "s-aa1137d2c7b4",
   "slug": "vibe-coding-kills-open-source",
-  "title": "Vibe coding kills open source",
+  "title": "Research paper examines how vibe coding affects the open-source ecosystem",
   "date": "2026-01-26T13:01:00Z",
   "category": "open-source",
   "tags": [
-    "vibe-coding"
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A paper published on arXiv examines the long-term effects of AI-assisted vibe coding on the open-source software ecosystem. The researchers note that when AI agents assemble open-source components on behalf of users, those users rarely read documentation, file bug reports, or interact with project maintainers. Using an economic model with endogenous entry, the study evaluates how this reduced engagement could reshape open-source development.",
+  "key_points": [
+    "An arXiv paper models the equilibrium effects of vibe coding on open-source software",
+    "AI agents assemble open-source packages without users reading docs or reporting bugs",
+    "Reduced direct engagement with maintainers could alter incentives across the open-source ecosystem"
+  ],
+  "why_it_matters": "If AI coding agents cut off user feedback and community participation, open-source maintainers may face weaker incentives to build and support shared software.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "AI coding workflows could erode community engagement and threaten the sustainability of open-source software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2601.15494",
@@ -28,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:18Z"
 }

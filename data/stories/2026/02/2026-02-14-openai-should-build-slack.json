@@ -1,16 +1,27 @@
 {
   "id": "s-9dc8022b6bc0",
   "slug": "openai-should-build-slack",
-  "title": "OpenAI should build Slack",
+  "title": "Latent Space argues OpenAI should build a Slack rival",
   "date": "2026-02-14T07:50:13Z",
   "category": "companies",
   "tags": [
     "openai",
-    "sam-altman"
+    "sam altman",
+    "slack",
+    "latent space"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Latent Space uses a quiet news day to answer a Sam Altman question about what OpenAI should build next. The piece argues the company ought to create a Slack-like product.",
+  "key_points": [
+    "Latent Space responds to a Sam Altman product question",
+    "The suggested next build is a Slack-style workplace tool"
+  ],
+  "why_it_matters": "An OpenAI workplace chat product would put the lab in direct competition with existing collaboration software.",
+  "outlook": {
+    "side": "good",
+    "score": 8,
+    "why": "A workplace collaboration product would be a mild productivity-oriented expansion.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.latent.space/p/ainews-why-openai-should-build-slack",
@@ -33,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:55Z"
 }

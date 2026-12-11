@@ -3,15 +3,20 @@
   "slug": "making-a-vintage-llm-from-scratch",
   "title": "Making a vintage LLM from scratch",
   "date": "2026-06-11T08:38:00Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "llm"
+  ],
+  "summary": "According to Cr;Lf;, readers get a look at building a vintage large language model entirely from scratch. The Cr;Lf; piece centers on constructing such a model rather than using one that already exists.",
+  "key_points": [
+    "Cr;Lf; covers building a vintage large language model",
+    "The project is framed as construction from scratch"
+  ],
+  "why_it_matters": "Builders gain a clearer view of how language models are put together from basic pieces.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Educational project demonstrating how to build a language model from scratch, aiding understanding",
+    "score": 15,
+    "why": "Hands-on model building aids open learning about how LLMs work",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

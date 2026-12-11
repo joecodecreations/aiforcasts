@@ -5,11 +5,21 @@
   "date": "2026-04-02T18:13:41Z",
   "category": "products",
   "tags": [
-    "cursor"
+    "cursor",
+    "cursor 3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cursor describes Cursor 3 as a unified workspace for building software with agents. The product centers agent-assisted development in one environment.",
+  "key_points": [
+    "Cursor 3 is positioned as a unified software workspace",
+    "Designed for building with agents according to Cursor"
+  ],
+  "why_it_matters": "Developers gain another integrated environment for agent-assisted coding work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Routine agent coding workspace launch mildly aids developer productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cursor.com/blog/cursor-3",
@@ -32,6 +42,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:21Z"
 }

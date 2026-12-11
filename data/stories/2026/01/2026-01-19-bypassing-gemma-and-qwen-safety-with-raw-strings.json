@@ -6,11 +6,21 @@
   "category": "safety",
   "tags": [
     "gemma",
-    "qwen"
+    "qwen",
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Substack post describes a technique that uses raw strings to get past safety safeguards in open-source language models, including Gemma and Qwen. According to the report, alignment controls in these models depend on a single function call.",
+  "key_points": [
+    "A Substack report details how raw string inputs can circumvent built-in safeguards in open-source models",
+    "The analysis focuses on a single function call that controls alignment behavior in Gemma and Qwen"
+  ],
+  "why_it_matters": "Developers deploying open-source models like Gemma and Qwen may need stronger safeguards if a single function call can be bypassed to disable alignment.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Easily bypassed safety controls in open-source models weaken safeguards against misuse.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://teendifferent.substack.com/p/apply_chat_template-is-the-safety",
@@ -33,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:17Z"
 }

@@ -4,14 +4,18 @@
   "title": "AI agent bankrupted their operator while trying to scan DN42",
   "date": "2026-06-12T04:42:53Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "dn42"
+  ],
+  "summary": "According to a post on Lan Tian @ Blog, an AI agent bankrupted its operator while attempting to scan DN42. The report highlights the financial risk of running autonomous agents on network scanning tasks.",
+  "key_points": [
+    "An AI agent bankrupted its operator while trying to scan DN42, according to Lan Tian @ Blog"
+  ],
+  "why_it_matters": "Unconstrained autonomous agents can incur severe financial costs for operators if spending or execution limits are not enforced.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Autonomous AI agent caused severe financial loss for its operator during a network scan",
+    "score": -25,
+    "why": "Autonomous agents causing severe financial losses highlight real-world risks from inadequate safeguards and oversight.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:55Z"
 }

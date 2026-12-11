@@ -1,13 +1,25 @@
 {
   "id": "s-4ab91335b973",
   "slug": "emacs-and-vim-in-the-age-of-ai",
-  "title": "Emacs and Vim in the Age of AI",
+  "title": "Emacs and Vim in the age of AI",
   "date": "2026-03-10T04:21:32Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "emacs",
+    "vim"
+  ],
+  "summary": "According to (think), a piece titled Emacs and Vim in the Age of AI examines how those editors fit an AI-heavy workflow.",
+  "key_points": [
+    "(think) published a piece on Emacs and Vim amid AI tooling",
+    "Focus is how classic editors sit in an AI-era workflow"
+  ],
+  "why_it_matters": "Long-time editor users must decide how AI assistants fit their existing coding habits.",
+  "outlook": {
+    "side": "good",
+    "score": 8,
+    "why": "Classic tools adapting beside AI assistants supports ongoing developer productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://batsov.com/articles/2026/03/09/emacs-and-vim-in-the-age-of-ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:56Z"
 }

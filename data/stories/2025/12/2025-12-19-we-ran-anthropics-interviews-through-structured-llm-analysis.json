@@ -1,15 +1,25 @@
 {
   "id": "s-9f666ff70619",
   "slug": "we-ran-anthropics-interviews-through-structured-llm-analysis",
-  "title": "We ran Anthropic’s interviews through structured LLM analysis",
+  "title": "Structured LLM analysis of Anthropic interviews finds unresolved AI tensions",
   "date": "2025-12-19T22:48:24Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from playbookatlas.com analyzed interviews from Anthropic using structured large language model methods. The analysis found that 85.7% of respondents live with unresolved tensions around AI, and that creative workers struggle the most while adopting the tools fastest.",
+  "key_points": [
+    "The analysis processed Anthropic interviews using structured LLM methods",
+    "85.7% of people in the dataset experience unresolved tensions with AI",
+    "Creative workers report the greatest difficulty alongside the fastest adoption"
+  ],
+  "why_it_matters": "Understanding how workers experience AI tensions helps companies and policymakers address workplace adoption challenges.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Most interviewed workers report unresolved tensions around AI, especially in creative fields.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.playbookatlas.com/research/ai-adoption-explorer",
@@ -28,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:07Z"
 }

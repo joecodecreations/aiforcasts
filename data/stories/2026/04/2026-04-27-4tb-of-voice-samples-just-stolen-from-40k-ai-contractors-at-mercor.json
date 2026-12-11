@@ -1,19 +1,23 @@
 {
   "id": "s-62ed6078e9d1",
   "slug": "4tb-of-voice-samples-just-stolen-from-40k-ai-contractors-at-mercor",
-  "title": "4TB of voice samples just stolen from 40k AI contractors at Mercor",
+  "title": "4TB of voice samples stolen from 40k Mercor AI contractors",
   "date": "2026-04-27T09:57:10Z",
   "category": "security",
   "tags": [
-    "deepfakes"
+    "mercor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Lapsus$ listed Mercor on its leak site after theft of 4TB of voice samples from 40,000 AI contractors, according to ORAVYS. The haul pairs voice biometrics with ID documents, forming a bundle suited to deepfake misuse.",
+  "key_points": [
+    "Lapsus$ posted Mercor on its leak site",
+    "About 4TB of voice samples from 40,000 AI contractors were taken",
+    "Stolen data pairs voice biometrics with ID documents"
+  ],
+  "why_it_matters": "Contractors and platforms face deepfake and identity fraud risk when voice and ID files leak together.",
   "outlook": {
     "side": "bad",
-    "score": -78,
-    "why": "Theft of 4TB of contractor voice samples enables misuse, scams, and deepfake risk",
+    "score": -70,
+    "why": "Stolen voice biometrics and IDs enable deepfake fraud at scale.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:29Z"
 }

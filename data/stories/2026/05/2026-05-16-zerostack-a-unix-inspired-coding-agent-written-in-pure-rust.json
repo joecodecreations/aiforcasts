@@ -1,17 +1,23 @@
 {
   "id": "s-ffda8588c6a7",
   "slug": "zerostack-a-unix-inspired-coding-agent-written-in-pure-rust",
-  "title": "Zerostack – A Unix-inspired coding agent written in pure Rust",
+  "title": "Zerostack is a Unix-inspired coding agent written in pure Rust",
   "date": "2026-05-16T22:23:50Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "zerostack",
+    "rust"
+  ],
+  "summary": "Zerostack, a Unix-inspired coding agent written entirely in Rust, has been listed on crates.io. The crates.io registry hosts shared Rust packages and libraries for developers to use in their software projects.",
+  "key_points": [
+    "Zerostack is a Unix-inspired coding agent built in pure Rust",
+    "The software is distributed through the crates.io package registry for Rust developers"
+  ],
+  "why_it_matters": "Publishing a pure Rust coding agent on crates.io gives developers an additional open ecosystem option for automated coding workflows.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "New lightweight, Rust-based coding agent expands developer productivity tools",
+    "score": 15,
+    "why": "Openly distributed coding agents broaden developer access to software automation tools.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:41Z"
 }

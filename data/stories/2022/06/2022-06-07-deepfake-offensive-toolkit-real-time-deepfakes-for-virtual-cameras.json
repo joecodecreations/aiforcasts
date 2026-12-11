@@ -1,17 +1,26 @@
 {
   "id": "s-c19c6a29c00a",
   "slug": "deepfake-offensive-toolkit-real-time-deepfakes-for-virtual-cameras",
-  "title": "Deepfake Offensive Toolkit (real-time deepfakes for virtual cameras)",
+  "title": "Deepfake Offensive Toolkit enables real-time deepfakes for virtual cameras",
   "date": "2022-06-07T07:07:38Z",
   "category": "security",
   "tags": [
-    "deepfakes",
+    "sensity-ai",
+    "deepfake offensive toolkit",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "The Deepfake Offensive Toolkit is a software project hosted on GitHub under the sensity-ai/dot repository. According to GitHub, the toolkit generates real-time deepfakes for virtual cameras and accepts contributions from developers.",
+  "key_points": [
+    "The Deepfake Offensive Toolkit produces real-time deepfakes for virtual cameras",
+    "Development is hosted on GitHub in the sensity-ai/dot repository"
+  ],
+  "why_it_matters": "Publicly available tools for real-time virtual camera deepfakes raise impersonation and verification risks for video calls while giving security teams software to test defenses.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Openly available real-time deepfake tools increase the risk of impersonation and fraud on video calls.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/sensity-ai/dot",
@@ -34,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:00Z"
 }

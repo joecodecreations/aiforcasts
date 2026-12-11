@@ -1,17 +1,23 @@
 {
   "id": "s-77dd8e03bc3b",
   "slug": "various-llm-smells",
-  "title": "Various LLM Smells",
+  "title": "Math blogger catalogs telltale writing patterns left by LLMs",
   "date": "2026-05-28T19:02:18Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "shiv's page",
+    "hacker news"
+  ],
+  "summary": "A post on Shiv's Page that reached the Hacker News front page examines telltale patterns left by large language models in text. The author began noting the traits after using LLMs to polish posts for a math blog started late last year.",
+  "key_points": [
+    "The post on Shiv's Page reached the Hacker News front page",
+    "The author observed LLM writing habits while editing a math blog"
+  ],
+  "why_it_matters": "Recognizing recurring LLM phrasing helps writers and readers spot machine-edited prose and maintain clearer human writing.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Cataloging recurring LLM output flaws points to reliability and quality limitations in current models",
+    "side": "good",
+    "score": 5,
+    "why": "Documenting LLM writing patterns helps readers and writers evaluate AI-assisted text.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:00Z"
 }

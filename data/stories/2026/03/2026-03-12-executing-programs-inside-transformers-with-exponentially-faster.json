@@ -1,13 +1,24 @@
 {
   "id": "s-85222c1f8384",
   "slug": "executing-programs-inside-transformers-with-exponentially-faster",
-  "title": "Executing programs inside transformers with exponentially faster inference",
+  "title": "Percepta executes arbitrary C programs inside transformers with 2D attention heads",
   "date": "2026-03-12T09:17:56Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "percepta"
+  ],
+  "summary": "Percepta built a computer inside a transformer capable of executing arbitrary C programs for millions of steps, according to the company. The approach uses 2D attention heads to achieve exponentially faster inference.",
+  "key_points": [
+    "Percepta's transformer executes arbitrary C programs for millions of steps",
+    "The design relies on 2D attention heads for exponentially faster inference"
+  ],
+  "why_it_matters": "Running long programs efficiently inside transformer architectures could expand how neural networks handle complex, multi-step computation.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Faster program execution inside transformers marks a technical advance in neural computation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.percepta.ai/blog/can-llms-be-computers",
@@ -30,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

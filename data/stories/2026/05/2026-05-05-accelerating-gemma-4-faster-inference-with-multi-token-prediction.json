@@ -1,20 +1,23 @@
 {
   "id": "s-d4a46d4b9324",
   "slug": "accelerating-gemma-4-faster-inference-with-multi-token-prediction",
-  "title": "Accelerating Gemma 4: faster inference with multi-token prediction drafters",
+  "title": "Google accelerates Gemma 4 inference with multi-token prediction drafters",
   "date": "2026-05-05T16:14:17Z",
   "category": "models",
   "tags": [
-    "gemma-4",
-    "gemma"
+    "google",
+    "gemma 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google published an overview explaining how Multi-Token Prediction drafters speed up its Gemma 4 models. According to the company, the MTP drafter technique can make Gemma 4 run up to 3 times faster during inference.",
+  "key_points": [
+    "Google detailed Multi-Token Prediction drafters for Gemma 4",
+    "The method speeds up Gemma 4 inference by up to 3 times"
+  ],
+  "why_it_matters": "Faster inference lowers latency and compute costs for developers running Gemma 4 models in production.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Faster inference for open model Gemma 4 lowers compute costs and broadens access",
+    "score": 20,
+    "why": "Up to 3x faster inference reduces compute overhead and makes capable models cheaper to run.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:09Z"
 }

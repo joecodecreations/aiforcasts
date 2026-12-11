@@ -1,17 +1,27 @@
 {
   "id": "s-c6321a9bfda9",
   "slug": "opencv-5-is-here-the-biggest-leap-in-years-for-computer-vision",
-  "title": "OpenCV 5 Is Here: The Biggest Leap in Years for Computer Vision",
+  "title": "OpenCV 5 ships with DNN overhaul, ONNX gains and LLM support",
   "date": "2026-06-06T06:02:28Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "opencv",
+    "onnx",
+    "llm",
+    "vlm"
+  ],
+  "summary": "OpenCV has released version 5 of its computer vision toolkit. The project says the release rebuilds deep-network handling around a graph design, lifts ONNX support above 80%, adds hardware acceleration and LLM/VLM backing, and speeds up a Python-first core.",
+  "key_points": [
+    "OpenCV 5 rebuilds deep-network handling around a graph design",
+    "ONNX operator coverage rises above 80 percent",
+    "Hardware acceleration plus LLM and VLM backing are included",
+    "The Python-first core is faster according to OpenCV"
+  ],
+  "why_it_matters": "Vision and multimodal developers get a stronger open toolkit for production pipelines.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Major OpenCV 5 release advances open-source computer vision tools for developers and researchers",
+    "score": 20,
+    "why": "Open tooling gains make vision and multimodal work easier to ship",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +46,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

@@ -1,17 +1,25 @@
 {
   "id": "s-9bc8d1116fa4",
   "slug": "building-a-no-code-toxicity-classifier-by-talking-to-github-copilot",
-  "title": "Building a no-code toxicity classifier by talking to GitHub Copilot",
+  "title": "Post explores building a no-code toxicity classifier with GitHub Copilot",
   "date": "2022-03-25T00:30:16Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "github",
-    "copilot"
+    "github copilot",
+    "surgehq.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A post published on surgehq.ai describes an approach to creating a no-code toxicity classifier by interacting directly with GitHub Copilot.",
+  "key_points": [
+    "The surgehq.ai post covers building a toxicity classifier without writing code manually",
+    "The workflow relies on prompting GitHub Copilot"
+  ],
+  "why_it_matters": "Using coding assistants for content moderation classifiers could simplify how teams prototype safety tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Easier creation of toxicity classifiers can help teams build content moderation tools faster.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.surgehq.ai/blog/building-a-no-code-toxicity-classifier-by-talking-to-copilot",
@@ -30,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:28Z"
 }

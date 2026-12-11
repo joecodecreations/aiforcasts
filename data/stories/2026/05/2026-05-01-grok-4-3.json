@@ -5,16 +5,19 @@
   "date": "2026-05-01T08:29:31Z",
   "category": "models",
   "tags": [
-    "grok-4.3",
-    "grok"
+    "grok 4.3",
+    "xai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "xAI introduced Grok 4.3, calling it a fast and reliable model. The company says it handles tool use well and follows instructions closely.",
+  "key_points": [
+    "xAI released Grok 4.3",
+    "Stated strengths include tool use and instruction following"
+  ],
+  "why_it_matters": "Another Grok option expands what builders can pick for tool-using assistants.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Routine Grok 4.3 model launch expands available AI capability",
+    "score": 15,
+    "why": "A routine model launch with stronger tool use leans mildly constructive.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:41Z"
 }

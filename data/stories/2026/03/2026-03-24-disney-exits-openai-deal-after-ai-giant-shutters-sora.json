@@ -1,16 +1,26 @@
 {
   "id": "s-6ec5a66061f6",
   "slug": "disney-exits-openai-deal-after-ai-giant-shutters-sora",
-  "title": "Disney Exits OpenAI Deal After AI Giant Shutters Sora",
+  "title": "Disney exits OpenAI deal after OpenAI shutters Sora",
   "date": "2026-03-24T21:01:21Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
+    "disney",
     "openai",
     "sora"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Disney is pulling out of its planned investment in OpenAI after the AI company shut down Sora, according to The Hollywood Reporter. The decision follows OpenAI's exit from the video generation business.",
+  "key_points": [
+    "Disney will not proceed with its investment deal with OpenAI",
+    "OpenAI has shut down Sora and left the video generation business"
+  ],
+  "why_it_matters": "OpenAI's withdrawal from video generation and the end of Disney's investment reshape partnerships between major media studios and AI labs.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "A canceled corporate investment and product shutdown reflect normal business shifts without clear societal harm.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.hollywoodreporter.com/business/digital/openai-shutting-down-sora-ai-video-app-1236546187/",
@@ -33,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:15Z"
 }

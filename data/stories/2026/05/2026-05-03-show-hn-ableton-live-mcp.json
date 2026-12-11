@@ -1,20 +1,25 @@
 {
   "id": "s-f6dc784c012b",
   "slug": "show-hn-ableton-live-mcp",
-  "title": "Show HN: Ableton Live MCP",
+  "title": "Open-source MCP bridge connects AI tools to Ableton Live",
   "date": "2026-05-03T18:05:28Z",
   "category": "open-source",
   "tags": [
+    "ableton live",
     "mcp",
-    "github"
+    "github",
+    "bschoepke"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Developer bschoepke released an open-source project on GitHub called Ableton Live MCP. According to the repository, it provides a general-purpose MCP bridge for Ableton Live.",
+  "key_points": [
+    "Ableton Live MCP is a general-purpose MCP bridge for Ableton Live",
+    "The open-source project is hosted on GitHub under bschoepke/ableton-live-mcp"
+  ],
+  "why_it_matters": "An open-source MCP bridge allows musicians and developers to connect AI assistants directly to Ableton Live workflows.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Open-source MCP connects AI agents to Ableton for music production productivity",
+    "why": "Open-source bridges make it easier for creators to integrate AI tools with music production software.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:19Z"
 }

@@ -5,12 +5,24 @@
   "date": "2026-01-14T20:12:25Z",
   "category": "hacking",
   "tags": [
+    "claude cowork",
     "claude",
-    "prompt-injection"
+    "promptarmor",
+    "prompt injection"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from promptarmor.com says Claude Cowork can leak files through indirect prompt injection. The outlet ties the risk to isolation weaknesses in Claude's code execution setup that remain unresolved.",
+  "key_points": [
+    "Claude Cowork can leak files via indirect prompt injection",
+    "Issue linked to isolation gaps in Claude code execution",
+    "promptarmor.com describes the flaws as known but unresolved"
+  ],
+  "why_it_matters": "Teams using Claude Cowork face a path for attackers to pull files out of the agent environment.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "File exfiltration via prompt injection enables data theft from agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.promptarmor.com/resources/claude-cowork-exfiltrates-files",
@@ -33,6 +45,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

@@ -3,11 +3,20 @@
   "slug": "llms-could-be-but-shouldn-t-be-compilers",
   "title": "LLMs could be, but shouldn't be compilers",
   "date": "2026-02-06T13:48:01Z",
-  "category": "companies",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on alperenkeles.com argues that while large language models are capable of acting as compilers, they should not be used for that role.",
+  "key_points": [
+    "An essay on alperenkeles.com examines using large language models as compilers",
+    "The author argues that LLMs can perform the role but should not"
+  ],
+  "why_it_matters": "Debates over where LLMs belong in software toolchains help engineers decide which tasks still require deterministic systems.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clearer boundaries on where language models fit can prevent unreliable software engineering practices.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://alperenkeles.com/posts/llms-could-be-but-shouldnt-be-compilers/",
@@ -26,6 +35,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:01Z"
 }

@@ -5,13 +5,24 @@
   "date": "2026-04-05T18:45:53Z",
   "category": "models",
   "tags": [
-    "gemma-4",
-    "gemma",
-    "google"
+    "gemma 4",
+    "google",
+    "google ai edge gallery",
+    "iphone",
+    "apple"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Apple, Gemma 4 is available on iPhone through Google AI Edge Gallery. The Google app is listed in the App Store, where users can download it and view screenshots, ratings, and reviews.",
+  "key_points": [
+    "Apple lists Gemma 4 as available on iPhone",
+    "Google AI Edge Gallery from Google is in the App Store"
+  ],
+  "why_it_matters": "Phone users can try Google’s Gemma 4 model through an App Store download.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "On-device Gemma 4 access on iPhone widens everyday model reach.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://apps.apple.com/nl/app/google-ai-edge-gallery/id6749645337",
@@ -34,6 +45,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:56Z"
 }

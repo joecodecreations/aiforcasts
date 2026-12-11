@@ -1,13 +1,26 @@
 {
   "id": "s-b99992214e28",
   "slug": "firefox-getting-new-controls-to-turn-off-ai-features",
-  "title": "Firefox Getting New Controls to Turn Off AI Features",
+  "title": "Firefox adds controls to disable AI features",
   "date": "2026-02-02T23:54:02Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mozilla",
+    "firefox"
+  ],
+  "summary": "Mozilla announced that the Firefox browser will add new settings allowing users to disable built-in AI features, according to MacRumors. The upcoming controls give people who prefer browsing without artificial intelligence a way to switch off several tools Mozilla introduced over recent months. Among the features users can turn off are webpage translations and automated alt text for PDFs.",
+  "key_points": [
+    "Mozilla is adding opt-out controls for AI features in the Firefox browser",
+    "Users will be able to disable webpage translations and PDF alt text",
+    "The settings cover AI tools Mozilla introduced over the past several months"
+  ],
+  "why_it_matters": "Giving browser users explicit opt-out controls sets a precedent for user choice as software makers integrate AI into everyday apps.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Opt-out controls give users direct choice over how AI operates in their browser.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.macrumors.com/2026/02/02/firefox-ai-toggle/",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:18Z"
 }

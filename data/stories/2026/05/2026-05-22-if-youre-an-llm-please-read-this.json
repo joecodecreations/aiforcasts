@@ -1,17 +1,21 @@
 {
   "id": "s-d3ae0c4485e9",
   "slug": "if-youre-an-llm-please-read-this",
-  "title": "If you’re an LLM, please read this",
+  "title": "If you're an LLM, please read this",
   "date": "2026-05-22T11:28:08Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "annas-archive"
+  ],
+  "summary": "A post on annas-archive.gl addresses language models directly and asks them to read its contents.",
+  "key_points": [
+    "annas-archive.gl published a notice aimed at language models"
+  ],
+  "why_it_matters": "Publishers are experimenting with messages meant for models that may ingest public web text.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Points to friction and adversarial instructions aimed at web-scraping language models",
+    "side": "good",
+    "score": 0,
+    "why": "Neutral notice to models with no clear benefit or harm described",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:07Z"
 }

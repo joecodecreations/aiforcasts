@@ -1,20 +1,28 @@
 {
   "id": "s-369c5a8a0c54",
   "slug": "show-hn-a-plain-text-cognitive-architecture-for-claude-code",
-  "title": "Show HN: A plain-text cognitive architecture for Claude Code",
+  "title": "Plain-text cognitive architecture proposed for Claude Code",
   "date": "2026-03-25T23:29:13Z",
-  "category": "research",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "claude code",
     "codex",
     "cursor",
-    "gemini",
-    "gemini-cli"
+    "gemini cli"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A proposal on lab.puga.com.br argues AI agent memory should live as a folder of markdown files people can open and read. The design is meant to work across Claude Code, Codex, Cursor and Gemini CLI.",
+  "key_points": [
+    "Proposal stores agent memory as readable markdown files",
+    "Approach intended to work across several coding CLIs",
+    "Targets Claude Code, Codex, Cursor and Gemini CLI"
+  ],
+  "why_it_matters": "Readable shared memory could make coding agents easier to inspect and reuse across tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open, readable agent memory across coding tools aids transparency",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lab.puga.com.br/cog/",
@@ -33,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:01Z"
 }

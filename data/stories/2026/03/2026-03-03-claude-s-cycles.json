@@ -3,13 +3,22 @@
   "slug": "claude-s-cycles",
   "title": "Claude's Cycles",
   "date": "2026-03-03T10:57:42Z",
-  "category": "products",
+  "category": "research",
   "tags": [
-    "claude"
+    "claude",
+    "stanford"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a Stanford computer science faculty website, a piece titled Claude’s Cycles has been published.",
+  "key_points": [
+    "Stanford CS faculty site published Claude’s Cycles"
+  ],
+  "why_it_matters": "Developers and researchers following Claude gain another academic source on the model.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Academic writing on Claude adds public technical discussion",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf",
@@ -28,6 +37,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

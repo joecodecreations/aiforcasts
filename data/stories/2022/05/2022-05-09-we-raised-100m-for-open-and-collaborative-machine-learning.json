@@ -1,14 +1,24 @@
 {
   "id": "s-3d8c1be737f1",
   "slug": "we-raised-100m-for-open-and-collaborative-machine-learning",
-  "title": "We raised $100M for open and collaborative machine learning",
+  "title": "Hugging Face raises $100M for open and collaborative machine learning",
   "date": "2022-05-09T13:56:08Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "hugging-face"
+  ],
+  "summary": "Hugging Face announced a $100M raise aimed at open, collaborative machine learning. The company says the funds will back work that opens up AI via open-source tools and open science.",
+  "key_points": [
+    "Hugging Face secured $100M in new funding",
+    "The round backs open-source and open-science AI efforts"
+  ],
+  "why_it_matters": "More capital for open tools can widen who can build and share AI models.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Funding expands open access to machine learning tools and science",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/blog/series-c",
@@ -31,6 +41,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:42Z"
 }

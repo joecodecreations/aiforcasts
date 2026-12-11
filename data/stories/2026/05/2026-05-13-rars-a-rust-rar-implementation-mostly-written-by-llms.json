@@ -1,19 +1,27 @@
 {
   "id": "s-943c1bda438e",
   "slug": "rars-a-rust-rar-implementation-mostly-written-by-llms",
-  "title": "Rars: a Rust RAR implementation, mostly written by LLMs",
+  "title": "Developer builds working Rust RAR implementation mostly with Claude and gpt-5.5",
   "date": "2026-05-13T19:59:35Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "claude"
+    "rars",
+    "rust",
+    "rar",
+    "claude",
+    "gpt-5.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer published Rars, a Rust implementation of the RAR archive format written largely by large language models, according to bitplane.net. The author spent a fortnight using Claude to draft specifications for each RAR version, then another fortnight using gpt-5.5 to generate the Rust compressor code. The author noted that the software is neither fast nor polished, though it works.",
+  "key_points": [
+    "Rars is a working Rust implementation of RAR built mostly by LLMs",
+    "Claude produced specifications for every RAR version over a fortnight",
+    "gpt-5.5 generated the Rust compressor code over a second fortnight"
+  ],
+  "why_it_matters": "Combining different models for specification writing and code generation shows how AI can produce functional systems software.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Mostly LLM-written Rust RAR library shows coding productivity on real software",
+    "score": 15,
+    "why": "Using multiple models to specify and build working software shows practical developer productivity gains.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:05Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-b88bc3678bf0",
   "slug": "lm-studio-0-4",
-  "title": "LM Studio 0.4",
+  "title": "LM Studio 0.4 adds server mode, batching, and new REST API",
   "date": "2026-01-28T18:23:14Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "lm studio"
+  ],
+  "summary": "LM Studio 0.4 brings server deployment and parallel requests with continuous batching, the LM Studio Blog says. The release also adds a new REST API endpoint and refreshes the application interface.",
+  "key_points": [
+    "LM Studio 0.4 supports server deployment",
+    "Parallel requests use continuous batching",
+    "A new REST API endpoint and updated UI ship too"
+  ],
+  "why_it_matters": "Local-model users gain smoother multi-request serving and a clearer API for integrations.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Routine local-model app upgrade improves serving, APIs, and everyday usability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lmstudio.ai/blog/0.4.0",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:41Z"
 }

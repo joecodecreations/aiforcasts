@@ -1,15 +1,25 @@
 {
   "id": "s-440a75c8baed",
   "slug": "show-hn-microgpt-is-a-gpt-you-can-visualize-in-the-browser",
-  "title": "Show HN: Microgpt is a GPT you can visualize in the browser",
+  "title": "Microgpt visualizes a small GPT model directly in the browser",
   "date": "2026-02-15T18:40:35Z",
   "category": "products",
   "tags": [
+    "microgpt",
     "gpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microgpt is a browser-based tool that lets users visualize a small GPT model running locally, according to microgpt.boratto.ca. The project demonstrates how a compact language model operates directly inside a web browser.",
+  "key_points": [
+    "Microgpt runs and visualizes a small GPT model inside a web browser",
+    "The project is hosted at microgpt.boratto.ca"
+  ],
+  "why_it_matters": "Interactive browser visualizations make language model mechanics easier for students, engineers, and non-specialists to inspect and understand.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Accessible browser visualizations help more people understand how language models work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://microgpt.boratto.ca",
@@ -28,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:35Z"
 }

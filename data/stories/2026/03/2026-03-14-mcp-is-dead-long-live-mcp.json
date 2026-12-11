@@ -1,15 +1,24 @@
 {
   "id": "s-421166e4756b",
   "slug": "mcp-is-dead-long-live-mcp",
-  "title": "MCP is dead; long live MCP",
+  "title": "Essay says talk of MCP's death is premature",
   "date": "2026-03-14T19:32:13Z",
   "category": "products",
   "tags": [
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on chrlschn.dev takes up social media claims that MCP is finished and the buzz around CLIs. The author treats reports of MCP's demise as premature.",
+  "key_points": [
+    "chrlschn.dev addresses claims that MCP is dead",
+    "The post also covers social media focus on CLIs"
+  ],
+  "why_it_matters": "Developers choosing agent tooling need clearer signal on whether MCP remains worth supporting.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Pushback on MCP's demise supports continuity for an existing AI tooling standard.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://chrlschn.dev/blog/2026/03/mcp-is-dead-long-live-mcp/",
@@ -32,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:49Z"
 }

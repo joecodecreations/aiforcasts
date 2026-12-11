@@ -1,0 +1,258 @@
+{% extends "base.html" %}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/charts.css') }}?v={{ charts_css_v }}">{% endblock %}
+{% block main %}
+<script>document.documentElement.classList.add("viz-js")</script>
+<div class="viz-page">
+<section class="wrap dp-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <span>Data</span></nav>
+  <p class="kicker">The scoreboard</p>
+  <h1 class="page-title">Good AI vs Bad AI, by the numbers</h1>
+  <p class="page-dek">Every AI story we summarize is scored for whether it points toward a better or a worse AI future. This is the running tally, rebuilt three times a day.</p>
+</section>
+
+{# ---------------------------------------------------------------- 1. hero split + window tiles #}
+<section class="wrap" aria-labelledby="split-h">
+  <h2 id="split-h" class="visually-hidden">The split, all time and by window</h2>
+  <div class="dp-hero">
+    <div class="dp-hero-main viz-card">
+      <p class="dp-label">All time · {{ '{:,}'.format(total.total) }} stories since {{ d_fmt(d_parse(o.first_day)) }}</p>
+      <p class="dp-fig"><span class="dp-big">{{ total.good_pct }}%</span><span class="dp-fig-l">of AI news points toward<br><b>Good AI</b></span></p>
+      <div class="meter" role="img" aria-label="All time: {{ total.good_pct }}% Good AI, {{ total.bad_pct }}% Bad AI, n = {{ '{:,}'.format(total.total) }}">
+        <a class="meter-good" href="{{ u('/good/') }}" style="width:{{ total.good_pct }}%" data-tip="{{ {'title': 'Good AI, all time', 'rows': [['var(--viz-good)', total.good_pct ~ '%', '{:,}'.format(total.good) ~ ' stories', 'rect']], 'foot': 'Click for the Good AI stories'}|tojson|forceescape }}" aria-label="Good AI: {{ total.good_pct }}%, {{ total.good }} stories">{% if total.good_pct >= 14 %}Good {{ total.good_pct|round|int }}%{% endif %}</a>
+        <a class="meter-bad" href="{{ u('/bad/') }}" style="width:{{ total.bad_pct }}%" data-tip="{{ {'title': 'Bad AI, all time', 'rows': [['var(--viz-bad)', total.bad_pct ~ '%', '{:,}'.format(total.bad) ~ ' stories', 'rect']], 'foot': 'Click for the Bad AI stories'}|tojson|forceescape }}" aria-label="Bad AI: {{ total.bad_pct }}%, {{ total.bad }} stories">{% if total.bad_pct >= 14 %}Bad {{ total.bad_pct|round|int }}%{% endif %}</a>
+      </div>
+      <ul class="viz-legend">
+        <li><i class="viz-key viz-key-rect" style="background:var(--viz-good)"></i><span><b>Good AI</b>: cures, discoveries, cheaper and safer tools</span></li>
+        <li><i class="viz-key viz-key-rect" style="background:var(--viz-bad)"></i><span><b>Bad AI</b>: weapons, surveillance, scams, job loss, loss of control</span></li>
+      </ul>
+      {% if total.avg_score is not none %}<p class="dp-note">Average story score {{ signed(total.avg_score) }} on a −100 to +100 scale.</p>{% endif %}
+    </div>
+    <ul class="dp-tiles" aria-label="Good AI share by time window">
+      {% for w in windows %}
+      <li class="wtile viz-card">
+        <p class="wtile-l">{{ w.label }}</p>
+        {% if w.total %}
+        <p class="wtile-v">{{ w.good_pct }}%<small> good</small></p>
+        <div class="meter meter-thin" aria-hidden="true"><span class="meter-good" style="width:{{ w.good_pct }}%"></span><span class="meter-bad" style="width:{{ w.bad_pct }}%"></span></div>
+        <p class="wtile-d">{% if w.delta is not none %}<span class="dlt {{ 'dlt-up' if w.delta > 0 else 'dlt-down' if w.delta < 0 else '' }}">{{ '▲' if w.delta > 0 else '▼' if w.delta < 0 else '■' }} {{ w.delta|abs }} pts</span> vs the {{ w.days }} days before{% else %}No earlier data to compare{% endif %}</p>
+        <p class="wtile-n">{{ w.bad_pct }}% bad · n = {{ '{:,}'.format(w.total) }}</p>
+        {% else %}
+        <p class="wtile-v">–</p><p class="wtile-n">No stories yet · n = 0</p>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{# ---------------------------------------------------------------- range filter: scopes the next two sections #}
+<section class="wrap" aria-labelledby="time-h">
+  <h2 id="time-h" class="section-h">Good vs Bad over time</h2>
+  <div class="viz-filter" role="group" aria-label="Time range for the charts below">
+    <span class="viz-filter-l">Range</span>
+    {% for k, lab, days, unit in ranges %}<button type="button" data-range="{{ k }}" aria-pressed="{{ 'true' if k == default_range else 'false' }}" title="{{ 'All time' if days is none else 'Last ' ~ days ~ ' days' }}">{{ lab }}</button>{% endfor %}
+  </div>
+  <p class="viz-lede" id="range-sum" aria-live="polite">{{ range_name }}: <b>{{ range_sum.good_pct }}% Good AI</b>, {{ range_sum.bad_pct }}% Bad AI · n = {{ '{:,}'.format(range_sum.total) }} stories, {{ range_sum.unit }}ly bars.{% if best_wk and worst_wk %} Best week of the last year for Good AI: {{ best_wk.label|replace('Week of ', '') }} ({{ best_wk.good_pct }}% good, n = {{ best_wk.total }}); worst: {{ worst_wk.label|replace('Week of ', '') }} ({{ worst_wk.good_pct }}%, n = {{ worst_wk.total }}).{% endif %}</p>
+  <figure class="viz viz-card">
+    <ul class="viz-legend">
+      <li><i class="viz-key viz-key-rect" style="background:var(--viz-good)"></i><span>Good AI stories (bars up)</span></li>
+      <li><i class="viz-key viz-key-rect" style="background:var(--viz-bad)"></i><span>Bad AI stories (bars down)</span></li>
+      <li><i class="viz-key viz-key-line" style="background:var(--viz-good)"></i><span>Good share of each period</span></li>
+    </ul>
+    <div class="viz-plot viz-plot-trend" id="chart-trend"></div>
+    <noscript><p class="viz-empty">The interactive chart needs JavaScript. Every number is in the table below.</p></noscript>
+    <figcaption class="viz-cap">Bars count stories per period; the lower panel is the Good AI share of the same stories. Hover or tap a period for its numbers. A period marked partial is cut by the range or still in progress.</figcaption>
+    <details class="viz-data" id="table-trend"><summary>Data table</summary><div class="viz-table-wrap"><table class="viz-table">
+      <thead><tr><th scope="col">Period</th><th scope="col" class="num">Good AI</th><th scope="col" class="num">Bad AI</th><th scope="col" class="num">Total</th><th scope="col" class="num">Good share</th></tr></thead>
+      <tbody>{% for b in trend_rows %}<tr><th scope="row">{{ b.label }}{% if b.partial %} (partial){% endif %}</th><td class="num">{{ b.good }}</td><td class="num">{{ b.bad }}</td><td class="num">{{ b.total }}</td><td class="num">{{ b.good_pct ~ '%' if b.good_pct is not none else '–' }}</td></tr>{% endfor %}</tbody>
+    </table></div></details>
+  </figure>
+</section>
+
+{# ---------------------------------------------------------------- timeline of notable stories #}
+<section class="wrap" aria-labelledby="tl-h">
+  <h2 id="tl-h" class="section-h">Notable stories on the timeline</h2>
+  <p class="viz-lede">The {{ o.notable|length }} most important stories we have scored, placed by date: Good AI above the line, Bad AI below, bigger dots for more important stories. Same range as the chart above. Hover a dot for the headline and the reason it was scored that way; click to read it.</p>
+  <figure class="viz viz-card">
+    <div class="viz-plot viz-plot-swarm" id="chart-swarm"></div>
+    <details class="viz-data" id="table-swarm"><summary>Stories in this range</summary><div class="viz-table-wrap"><table class="viz-table">
+      <thead><tr><th scope="col">Date</th><th scope="col">Side</th><th scope="col" class="num">Score</th><th scope="col">Story</th></tr></thead>
+      <tbody>{% for x in top_notable %}<tr><th scope="row">{{ x.d }}</th><td>{{ 'Bad AI' if x.side == 'bad' else 'Good AI' }}</td><td class="num">{{ signed(x.score, 0) }}</td><td><a href="{{ x.u }}">{{ x.t }}</a></td></tr>{% endfor %}</tbody>
+    </table></div></details>
+  </figure>
+</section>
+
+{# ---------------------------------------------------------------- calendar heatmap #}
+<section class="wrap" aria-labelledby="cal-h">
+  <h2 id="cal-h" class="section-h">Every day of the last year</h2>
+  <p class="viz-lede">Each square is one day since {{ d_fmt(cal_start) }}, colored by the average outlook score of that day's stories.{% if cal_avg is not none %} Across the year the average is <b>{{ signed(cal_avg) }}</b> (n = {{ '{:,}'.format(cal_n) }} stories).{% endif %}{% if cal_best and cal_worst %} Most positive day with at least 5 stories: {{ d_fmt(cal_best[0]) }} ({{ signed(cal_best[1]) }}); most negative: {{ d_fmt(cal_worst[0]) }} ({{ signed(cal_worst[1]) }}).{% endif %}</p>
+  <figure class="viz viz-card">
+    <div class="cal-legend" aria-hidden="true">
+      <span>More Bad AI</span>
+      {% for i in range(7) %}<i class="cal-sw c{{ i }}"></i>{% endfor %}
+      <span>More Good AI</span>
+      <i class="cal-sw c-e"></i><span>No stories</span>
+    </div>
+    <p class="visually-hidden">Color steps, by average score: −25 or less, −25 to −12, −12 to −4, −4 to +4, +4 to +12, +12 to +25, above +25.</p>
+    <div class="viz-plot viz-plot-cal" id="chart-cal"></div>
+    <details class="viz-data"><summary>Month by month</summary><div class="viz-table-wrap"><table class="viz-table">
+      <thead><tr><th scope="col">Month</th><th scope="col" class="num">Days with stories</th><th scope="col" class="num">Good AI</th><th scope="col" class="num">Bad AI</th><th scope="col" class="num">Average score</th></tr></thead>
+      <tbody>{% for m in cal_months %}<tr><th scope="row">{{ m.label }}{% if m.partial %} (partial){% endif %}</th><td class="num">{{ m.days }}</td><td class="num">{{ m.good }}</td><td class="num">{{ m.bad }}</td><td class="num">{{ signed(m.avg) }}</td></tr>{% endfor %}</tbody>
+    </table></div></details>
+  </figure>
+</section>
+
+{# ---------------------------------------------------------------- fields #}
+<section class="wrap" aria-labelledby="fields-h">
+  <h2 id="fields-h" class="section-h">By field</h2>
+  <p class="viz-lede">Share of each field's stories that point toward Bad AI (left) and Good AI (right), all time, most negative first. The upright tick marks where the Bad AI share stood in the last 30 days. Click either side to read those stories.</p>
+  <figure class="viz viz-card">
+    <ul class="viz-legend">
+      <li><i class="viz-key viz-key-rect" style="background:var(--viz-bad)"></i><span>Bad AI share</span></li>
+      <li><i class="viz-key viz-key-rect" style="background:var(--viz-good)"></i><span>Good AI share</span></li>
+      <li><i class="viz-key viz-key-tick"></i><span>Bad AI share, last 30 days</span></li>
+    </ul>
+    {% if not cats %}<p class="viz-empty">No fields yet.</p>{% endif %}
+    <ul class="sb">
+      {% for c in cats %}
+      <li class="sb-row">
+        <span class="sb-name"><i class="sb-sw" style="--c:{{ c.color }}"></i><a href="{{ c.url }}">{{ c.name }}</a></span>
+        <span class="sb-n">n = {{ '{:,}'.format(c.n) }}</span>
+        <span class="sb-bar">
+          {% if c.bad %}<a class="sb-bad" href="{{ c.bad_url }}" style="width:{{ c.bp }}%" data-tip="{{ c.tip_bad }}" aria-label="{{ c.name }}: {{ c.bp }}% Bad AI, {{ c.bad }} of {{ c.n }} stories">{% if c.bp >= 13 %}{{ c.bp|round|int }}%{% endif %}</a>{% endif %}
+          {% if c.good %}<a class="sb-good" href="{{ c.good_url }}" style="width:{{ c.gp }}%" data-tip="{{ c.tip_good }}" aria-label="{{ c.name }}: {{ c.gp }}% Good AI, {{ c.good }} of {{ c.n }} stories">{% if c.gp >= 13 %}{{ c.gp|round|int }}%{% endif %}</a>{% endif %}
+          {% if c.mark is not none %}<i class="sb-mark" style="left:{{ c.mark }}%" title="Last 30 days: {{ c.mark }}% Bad AI (n = {{ c.d30.total }})"></i>{% endif %}
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+  </figure>
+</section>
+
+{# ---------------------------------------------------------------- topics #}
+{% if topics %}
+<section class="wrap" aria-labelledby="topics-h">
+  <h2 id="topics-h" class="section-h">Which companies, models and topics lean good or bad</h2>
+  <p class="viz-lede">The {{ topics|length }} most covered topics, all time, most negative first. Site-wide, {{ total.bad_pct }}% of stories are Bad AI; topics well above that lean bad.</p>
+  <figure class="viz viz-card">
+    <ul class="sb sb-2col" style="--ref:{{ total.bad_pct }}%">
+      {% for c in topics %}
+      <li class="sb-row">
+        <span class="sb-name"><a href="{{ c.url }}">{{ c.name }}</a></span>
+        <span class="sb-n">n = {{ '{:,}'.format(c.n) }}</span>
+        <span class="sb-bar">
+          {% if c.bad %}<span class="sb-bad" tabindex="0" style="width:{{ c.bp }}%" data-tip="{{ c.tip_bad|replace('Click for the Bad AI stories', '') }}" aria-label="{{ c.name }}: {{ c.bp }}% Bad AI">{% if c.bp >= 13 %}{{ c.bp|round|int }}%{% endif %}</span>{% endif %}
+          {% if c.good %}<span class="sb-good" tabindex="0" style="width:{{ c.gp }}%" data-tip="{{ c.tip_good|replace('Click for the Good AI stories', '') }}" aria-label="{{ c.name }}: {{ c.gp }}% Good AI">{% if c.gp >= 13 %}{{ c.gp|round|int }}%{% endif %}</span>{% endif %}
+          <i class="sb-ref" aria-hidden="true"></i>
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="viz-cap"><i class="viz-key viz-key-ref"></i> Dotted line: the site-wide Bad AI share ({{ total.bad_pct }}%).</p>
+  </figure>
+</section>
+{% endif %}
+
+{# ---------------------------------------------------------------- extremes #}
+<section class="wrap" aria-labelledby="ext-h">
+  <h2 id="ext-h" class="section-h">Strongest signals this month</h2>
+  <p class="viz-lede">The most strongly scored stories of the last 30 days on each side, weighted by importance.</p>
+  <div class="ext">
+    {% for key in ['good', 'bad'] %}{% set items = o.extremes[key] %}
+    <div class="ext-col ext-{{ key }} viz-card">
+      <h3 class="ext-h"><i class="viz-key viz-key-rect" style="background:var(--viz-{{ key }})"></i>{{ sides[key].label }}</h3>
+      {% if items %}
+      <ol class="ext-list">
+        {% for x in items %}
+        <li>
+          <span class="ext-score" aria-label="Score {{ signed(x.score, 0) }}">{{ signed(x.score, 0) }}</span>
+          <div>
+            <a class="ext-t" href="{{ x.u }}">{{ x.t }}</a>
+            {% if x.why %}<p class="ext-why">{{ x.why }}</p>{% endif %}
+            <p class="ext-m">{{ d_fmt(d_parse(x.d)) }} · {{ cat_short.get(x.c, x.c) }}{% if x.by != 'ai' %} · provisional score{% endif %}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+      {% else %}<p class="viz-empty">No {{ sides[key].label }} stories in the last 30 days.</p>{% endif %}
+      <a class="more" href="{{ u(sides[key].path) }}">All {{ sides[key].label }} stories →</a>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{# ---------------------------------------------------------------- method + FAQ #}
+<section class="wrap faq dp-faq" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="section-h">Method and questions</h2>
+  {% for q, a in faq %}<details{% if loop.index <= 2 %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+  <p class="dp-dl"><a class="btn" href="{{ u('/data/outlook.json') }}" download>Download outlook.json</a>
+    <span class="muted small">Generated {{ o.generated[:10] }} · every number on this page · <a href="{{ u('/superintelligence/') }}">Superintelligence watch →</a></span></p>
+</section>
+</div>
+<script type="application/json" id="aif-data">{{ payload|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="{{ u('/static/js/charts.js') }}?v={{ charts_js_v }}" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var A = window.AIFC, el = document.getElementById("aif-data");
+  if (!A || !el) return;
+  var P = JSON.parse(el.textContent), DAY = A.DAY, T0 = A.pd(P.d0), N = P.g.length, END = T0 + (N - 1) * DAY;
+  var UNIT = { day: "day", week: "week", month: "month" };
+  function range(key) { for (var i = 0; i < P.ranges.length; i++) if (P.ranges[i][0] === key) return P.ranges[i]; return null; }
+  function startIdx(r) { return r[2] == null ? 0 : Math.max(0, N - r[2]); }
+  /* same bucketing as pages_data.buckets() */
+  function bucketsFor(r) {
+    var unit = r[3], s = startIdx(r), out = [], i = s;
+    while (i < N) {
+      var t = T0 + i * DAY, d = new Date(t), b0, b1;
+      if (unit === "day") { b0 = b1 = t; }
+      else if (unit === "week") { b0 = t - ((d.getUTCDay() + 6) % 7) * DAY; b1 = b0 + 6 * DAY; }
+      else { b0 = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1); b1 = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1) - DAY; }
+      var lo = Math.max(b0, T0 + s * DAY), hi = Math.min(b1, END), j0 = Math.round((lo - T0) / DAY), j1 = Math.round((hi - T0) / DAY), g = 0, b = 0;
+      for (var j = j0; j <= j1; j++) { g += P.g[j]; b += P.b[j]; }
+      out.push({ t0: lo, t1: hi + DAY, good: g, bad: b, partial: unit !== "day" && (lo > b0 || hi < b1),
+        label: unit === "day" ? A.fd(b0, "wd") : unit === "week" ? "Week of " + A.fd(b0) : A.fd(b0, "m") });
+      i = j1 + 1;
+    }
+    return out;
+  }
+  function pc(a, n) { return n ? Math.round(1000 * a / n) / 10 : null; }
+  var btns = document.querySelectorAll("[data-range]"), sum = document.getElementById("range-sum");
+  var trendEl = document.getElementById("chart-trend"), swarmEl = document.getElementById("chart-swarm");
+  var notable = P.notable.map(function (x) { return { t: A.pd(x[0]), side: x[1] ? "bad" : "good", score: x[2], imp: x[3], cat: x[4], title: x[5], u: x[6], why: x[7] }; });
+  function setRange(key, push) {
+    var r = range(key) || range(P.def);
+    key = r[0];
+    btns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-range") === key ? "true" : "false"); });
+    var B = bucketsFor(r), g = 0, b = 0;
+    B.forEach(function (x) { g += x.good; b += x.bad; });
+    var name = P.names[key], txt = name + ": " + (pc(g, g + b) == null ? "–" : pc(g, g + b)) + "% Good AI, " + (pc(b, g + b) == null ? "–" : pc(b, g + b)) + "% Bad AI · n = " + A.num(g + b, 0) + " stories, " + UNIT[r[3]] + "ly bars.";
+    sum.textContent = "";
+    var bold = document.createElement("b"); bold.textContent = txt.split(",")[0];
+    sum.appendChild(bold); sum.appendChild(document.createTextNode(txt.slice(txt.split(",")[0].length)));
+    A.trend(trendEl, { buckets: B, label: "Good AI and Bad AI stories per " + r[3] + ", " + name.toLowerCase() + ". " + txt, title1: "Stories per " + r[3] + ": Good AI up, Bad AI down", title2: "Good AI share of each " + r[3] });
+    A.table(document.getElementById("table-trend"), ["Period", "Good AI", "Bad AI", "Total", "Good share"], B.map(function (x) {
+      var n = x.good + x.bad; return [x.label + (x.partial ? " (partial)" : ""), x.good, x.bad, n, n ? pc(x.good, n) + "%" : "–"];
+    }));
+    var t0 = T0 + startIdx(r) * DAY, items = notable.filter(function (x) { return x.t >= t0; });
+    A.swarm(swarmEl, { items: items, t0: t0, t1: END + DAY, label: items.length + " notable stories, " + name.toLowerCase() + ": " + items.filter(function (x) { return x.side === "good"; }).length + " Good AI, " + items.filter(function (x) { return x.side === "bad"; }).length + " Bad AI." });
+    A.table(document.getElementById("table-swarm"), ["Date", "Side", "Score", "Story"], items.slice().sort(function (a, z) { return z.imp - a.imp; }).slice(0, 80).map(function (x) {
+      return [A.fd(x.t), x.side === "bad" ? "Bad AI" : "Good AI", A.signed(x.score).replace(".0", ""), { text: x.title, href: x.u }];
+    }));
+    if (push && history.replaceState) history.replaceState(null, "", "#range=" + key);
+  }
+  btns.forEach(function (b) { b.addEventListener("click", function () { setRange(b.getAttribute("data-range"), true); }); });
+  var m = location.hash.match(/range=(\w+)/);
+  setRange(m ? m[1] : P.def, false);
+  var days = [];
+  for (var i = Math.max(0, N - 365); i < N; i++) {
+    var t = T0 + i * DAY;
+    days.push({ t: t, d: new Date(t).toISOString().slice(0, 10), g: P.g[i], b: P.b[i], s: P.s[i] });
+  }
+  A.calendar(document.getElementById("chart-cal"), { days: days, bins: P.bins, label: "Calendar of the last " + days.length + " days, colored by average outlook score.",
+    href: function (d) { return P.base + "/archive/" + d.slice(0, 4) + "/" + d.slice(5, 7) + "/" + d.slice(8) + "/"; } });
+  A.tips(document);
+});
+</script>
+{% endblock %}

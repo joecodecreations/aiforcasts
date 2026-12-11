@@ -4,11 +4,21 @@
   "title": "Algorithms could increasingly influence human culture",
   "date": "2022-05-26T10:39:49Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "vice"
+  ],
+  "summary": "Algorithms may play a growing role in shaping human culture, according to a report from VICE. The article notes that people still lack a clear understanding of how these systems interact with humans and with one another.",
+  "key_points": [
+    "VICE reports that algorithms could exert greater influence over human culture",
+    "Interactions between algorithms and people, as well as among algorithms themselves, remain poorly understood"
+  ],
+  "why_it_matters": "Limited understanding of algorithmic interactions makes it harder for researchers and policymakers to anticipate cultural shifts driven by automated systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Poorly understood algorithms exerting growing influence over human culture raises concerns about unintended societal effects.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.vice.com/en/article/pkp7y7/human-culture-to-increasingly-come-from-unexplainable-ai-sociologists-find",
@@ -31,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:28Z"
 }

@@ -1,19 +1,23 @@
 {
   "id": "s-87e558d08812",
   "slug": "sloppenheimer-amazon-employees-mock-the-company-s-ai-on-slack",
-  "title": "'Sloppenheimer:' Amazon employees mock the company's AI on Slack",
+  "title": "Amazon employees mock the company's AI coding product on Slack",
   "date": "2026-06-09T15:59:41Z",
   "category": "companies",
   "tags": [
-    "amazon"
+    "amazon",
+    "slack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Amazon workers use a dedicated Slack channel to share memes criticizing and venting about the company's faulty AI coding tool, according to 404 Media. The outlet noted that employees have dubbed the tool Sloppenheimer.",
+  "key_points": [
+    "Amazon staff share memes about the company's AI coding product on Slack, 404 Media reports",
+    "Employees refer to the faulty coding tool as Sloppenheimer"
+  ],
+  "why_it_matters": "Internal pushback shows that enterprise AI coding tools can frustrate engineers when reliability falls short of expectations.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Internal mockery of company AI highlights low-quality slop and failed utility",
+    "score": -10,
+    "why": "Internal dissatisfaction highlights reliability problems in a major company's AI coding product.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:15Z"
 }

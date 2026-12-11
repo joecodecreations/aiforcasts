@@ -5,11 +5,21 @@
   "date": "2026-02-09T04:38:14Z",
   "category": "hardware",
   "tags": [
-    "tsmc"
+    "tsmc",
+    "japan"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to AP News, chipmaker TSMC plans to manufacture advanced semiconductors for artificial intelligence in Japan. The report says the company will produce those chips at facilities in the country.",
+  "key_points": [
+    "AP News says TSMC will manufacture advanced AI chips in Japan",
+    "The planned work centers on semiconductors for artificial intelligence"
+  ],
+  "why_it_matters": "More AI chip capacity in Japan can diversify supply for firms that build and buy AI hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Extra AI chip manufacturing capacity supports supply for builders and buyers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://apnews.com/article/semiconductors-tsmc-japan-taiwan-ai-11256f2bfde73ca23d08331ad138d6d5",
@@ -28,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:35Z"
 }

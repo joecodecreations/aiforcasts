@@ -1,20 +1,25 @@
 {
   "id": "s-a716230018a8",
   "slug": "update-on-co-authored-by-copilot-in-commit-messages",
-  "title": "Update on \"Co-authored-by: Copilot\" in commit messages",
+  "title": "GitHub updates Copilot co-author credit in commit messages",
   "date": "2026-05-06T03:15:05Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
+    "github",
     "copilot",
-    "github"
+    "git.addaicoauthor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub says version 1.110 added an option that lists Copilot as a commit coauthor. The trailer uses the address copilot@github.com, and the preference git.addAICoAuthor supports three choices.",
+  "key_points": [
+    "Version 1.110 can credit Copilot on commits",
+    "Attribution uses the copilot@github.com address",
+    "git.addAICoAuthor exposes three configuration choices"
+  ],
+  "why_it_matters": "Developers gain clearer attribution when Copilot helps write code that lands in version control.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Addresses attribution practices for AI-assisted code commits in open-source workflows",
+    "score": 15,
+    "why": "Clearer commit attribution for AI-assisted coding work.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:13Z"
 }

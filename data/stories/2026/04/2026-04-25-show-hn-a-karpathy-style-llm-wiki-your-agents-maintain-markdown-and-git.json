@@ -1,19 +1,28 @@
 {
   "id": "s-c62ed3845c8d",
   "slug": "show-hn-a-karpathy-style-llm-wiki-your-agents-maintain-markdown-and-git",
-  "title": "Show HN: A Karpathy-style LLM wiki your agents maintain (Markdown and Git)",
+  "title": "Open-source project pairs agent-maintained wiki with gawkbot automation",
   "date": "2026-04-25T08:53:53Z",
   "category": "open-source",
   "tags": [
-    "andrej-karpathy"
+    "github",
+    "karpathy",
+    "markdown",
+    "git",
+    "grok",
+    "gawkbot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project titled Show HN highlights a Karpathy-style LLM wiki maintained by agents using Markdown and Git. Its repository, najmuzzaman-mohammad/gawkbot, describes an open-source Grok bot that uses AI models to automate routine tasks and generate microapps for managing results.",
+  "key_points": [
+    "The GitHub project references a Karpathy-style LLM wiki maintained in Markdown and Git",
+    "The najmuzzaman-mohammad/gawkbot repository offers an open-source bot for automating routine tasks",
+    "Gawk bots generate microapps to help users manage automated outcomes"
+  ],
+  "why_it_matters": "Open-source agent tools let developers experiment with automated workflows and self-maintained documentation using Markdown and Git.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open-source tool helps users organize knowledge with AI-maintained wikis",
+    "score": 10,
+    "why": "Open-source automation tools make agent workflows more accessible for developers to inspect and customize.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +47,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:54Z"
 }

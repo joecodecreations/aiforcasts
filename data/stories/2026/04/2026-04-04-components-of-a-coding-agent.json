@@ -1,13 +1,24 @@
 {
   "id": "s-d0c7d5449da9",
   "slug": "components-of-a-coding-agent",
-  "title": "Components of a Coding Agent",
+  "title": "Components of a coding agent",
   "date": "2026-04-04T13:16:33Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sebastian raschka"
+  ],
+  "summary": "An article on magazine.sebastianraschka.com examines the core components of a coding agent. It explains how these systems combine repository context, memory, and external tools to improve the practical performance of large language models.",
+  "key_points": [
+    "Coding agents rely on tools, memory, and repository context",
+    "These components help large language models perform better in real-world coding tasks"
+  ],
+  "why_it_matters": "Understanding how coding agents combine context, memory, and tools helps developers build and evaluate more effective software assistants.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clear technical explanations of coding agent architecture help developers build more reliable software tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://magazine.sebastianraschka.com/p/components-of-a-coding-agent",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:08Z"
 }

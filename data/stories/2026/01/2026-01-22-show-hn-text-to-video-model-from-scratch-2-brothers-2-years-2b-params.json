@@ -1,13 +1,27 @@
 {
   "id": "s-27d0145ce42f",
   "slug": "show-hn-text-to-video-model-from-scratch-2-brothers-2-years-2b-params",
-  "title": "Show HN: Text-to-video model from scratch (2 brothers, 2 years, 2B params)",
+  "title": "Brothers release 2B-parameter text-to-video model after 2 years",
   "date": "2026-01-22T16:31:47Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hugging face",
+    "apache 2.0"
+  ],
+  "summary": "A Hugging Face Show HN post describes a text-to-video model with 2 billion parameters built from scratch by 2 brothers over 2 years. It outputs 2–5 second clips at 360p or 720p under Apache 2.0.",
+  "key_points": [
+    "2B-parameter text-to-video model built from scratch",
+    "Two brothers spent 2 years on the project",
+    "Clips run 2–5 seconds at 360p or 720p",
+    "Weights released under Apache 2.0"
+  ],
+  "why_it_matters": "An open-licensed video model gives builders a free path to short generative clips.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open Apache 2.0 video model widens access to generative tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/collections/Linum-AI/linum-v2-2b-text-to-video",
@@ -30,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

@@ -16,6 +16,12 @@
     "BleepingComputer reported the disclosure from Microsoft regarding the policy bypass"
   ],
   "why_it_matters": "Organizations deploying workplace AI assistants cannot assume existing data loss prevention rules will automatically prevent sensitive records from being processed.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Software flaw caused Copilot to bypass data loss prevention controls and summarize confidential corporate emails",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-bug-causes-copilot-to-summarize-confidential-emails/",

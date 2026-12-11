@@ -1,15 +1,24 @@
 {
   "id": "s-83b42cc3a28c",
   "slug": "open-weights-isn-t-open-training",
-  "title": "Open Weights isn't Open Training",
+  "title": "Open weights are not the same as open training",
   "date": "2026-03-09T23:37:08Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "workshoplabs.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post from workshoplabs.ai argues that releasing open model weights differs from offering open training. The article examines the number of workarounds needed to post-train a trillion-parameter model.",
+  "key_points": [
+    "The workshoplabs.ai post distinguishes between releasing open weights and enabling open training",
+    "It highlights the engineering workarounds required to post-train a trillion-parameter model"
+  ],
+  "why_it_matters": "Developers relying on open-weight models still face practical barriers when trying to customize or post-train them.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Difficulties in post-training open-weight models limit how freely independent developers can adapt large AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.workshoplabs.ai/blog/open-weights-open-training",
@@ -32,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:42Z"
 }

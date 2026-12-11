@@ -1,13 +1,24 @@
 {
   "id": "s-ec62893d38d8",
   "slug": "2-in-3-americans-think-ai-will-cause-major-harm-to-humans-in-the-next",
-  "title": "2 in 3 Americans think AI will cause major harm to humans in the next 20 years [pdf] (2024)",
+  "title": "Two-thirds of Americans expect AI to cause major human harm within 20 years",
   "date": "2025-12-28T16:53:34Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "united states"
+  ],
+  "summary": "According to pewresearch.org, roughly two-thirds of people in the United States expect artificial intelligence to inflict serious harm on humans within the next 20 years. The finding comes from a 2024 survey.",
+  "key_points": [
+    "About two-thirds of US adults foresee serious AI harm, pewresearch.org found",
+    "The outlook covers the next 20 years in the 2024 survey"
+  ],
+  "why_it_matters": "Broad public fear of AI harm can push lawmakers toward tighter rules and oversight.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Most Americans surveyed expect serious AI harm within two decades",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/03/pi_2025.04.03_us-public-and-ai-experts_topline.pdf",
@@ -26,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

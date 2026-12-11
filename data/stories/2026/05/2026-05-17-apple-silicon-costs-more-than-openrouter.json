@@ -3,18 +3,21 @@
   "slug": "apple-silicon-costs-more-than-openrouter",
   "title": "Apple Silicon costs more than OpenRouter",
   "date": "2026-05-17T12:09:23Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
-    "apple",
+    "apple silicon",
     "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article on williamangel.net compares the cost of running models on Apple Silicon against using OpenRouter. While noting that local large language models can be very inexpensive, the post argues that Apple Silicon still costs more than OpenRouter.",
+  "key_points": [
+    "A post on williamangel.net finds that Apple Silicon costs more than using OpenRouter",
+    "The article notes that running local large language models can still be inexpensive"
+  ],
+  "why_it_matters": "Cost comparisons between local hardware and hosted routing services help developers decide how to deploy language models economically.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Highlights affordable cloud API access to AI models compared to buying local hardware",
+    "score": 10,
+    "why": "Lower costs for both local and routed models make AI more accessible to developers.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:41Z"
 }

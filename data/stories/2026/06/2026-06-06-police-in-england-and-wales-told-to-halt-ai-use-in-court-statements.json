@@ -4,14 +4,20 @@
   "title": "Police in England and Wales told to halt AI use in court statements",
   "date": "2026-06-06T15:35:49Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "england",
+    "wales"
+  ],
+  "summary": "According to the Financial Times, police in England and Wales have been told to stop using AI in court statements.",
+  "key_points": [
+    "England and Wales police directed to halt AI in court statements",
+    "The Financial Times reported the instruction"
+  ],
+  "why_it_matters": "Restricts AI-written wording from entering criminal court records that can affect defendants.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Authorities halted police use of AI in court statements to protect legal accuracy",
+    "score": 25,
+    "why": "Limits AI-written text from entering criminal court proceedings",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

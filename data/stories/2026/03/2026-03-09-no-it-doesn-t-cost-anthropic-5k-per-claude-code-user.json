@@ -1,17 +1,26 @@
 {
   "id": "s-3ad7fef7bfcb",
   "slug": "no-it-doesn-t-cost-anthropic-5k-per-claude-code-user",
-  "title": "No, it doesn't cost Anthropic $5k per Claude Code user",
+  "title": "Analysis disputes claim that Anthropic loses $5,000 per Claude Code user",
   "date": "2026-03-09T23:22:06Z",
   "category": "companies",
   "tags": [
     "anthropic",
-    "claude",
-    "claude-code"
+    "claude code",
+    "martin alderson"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post by Martin Alderson challenges viral claims that Anthropic spends or loses $5,000 for each Claude Code user. Alderson argues the figure does not hold up under scrutiny and examines the underlying math behind the product's costs.",
+  "key_points": [
+    "Martin Alderson questioned viral claims of $5,000 per-user losses on Claude Code",
+    "The post examines the underlying math behind Anthropic's subscriber costs"
+  ],
+  "why_it_matters": "Accurate cost estimates help developers and enterprise buyers judge whether AI coding tools like Claude Code are priced sustainably.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clearer cost scrutiny supports more realistic expectations around AI coding tools and their pricing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://martinalderson.com/posts/no-it-doesnt-cost-anthropic-5k-per-claude-code-user/",
@@ -34,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:42Z"
 }

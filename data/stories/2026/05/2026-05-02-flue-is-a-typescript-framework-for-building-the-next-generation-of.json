@@ -1,17 +1,24 @@
 {
   "id": "s-2f11e1e8e7c3",
   "slug": "flue-is-a-typescript-framework-for-building-the-next-generation-of",
-  "title": "Flue is a TypeScript framework for building the next generation of agents",
+  "title": "Flue is a TypeScript framework for building AI agents",
   "date": "2026-05-02T17:32:07Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "flue",
+    "typescript"
+  ],
+  "summary": "Flue is a TypeScript framework for building durable AI agents with a programmable harness. According to the project, developers write once, deploy anywhere, and can use any LLM.",
+  "key_points": [
+    "TypeScript framework for durable AI agents",
+    "Programmable harness works with any LLM",
+    "Write-once, deploy-anywhere design"
+  ],
+  "why_it_matters": "Agent builders get a portable TypeScript option that is not locked to one model.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "TypeScript framework launch for building next-generation AI agents",
+    "score": 18,
+    "why": "Portable agent framework widens how developers ship multi-model assistants",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:43Z"
 }

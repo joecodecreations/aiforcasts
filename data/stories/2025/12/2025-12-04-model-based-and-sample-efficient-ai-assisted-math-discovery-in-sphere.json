@@ -1,13 +1,26 @@
 {
   "id": "s-6368c836b7e3",
   "slug": "model-based-and-sample-efficient-ai-assisted-math-discovery-in-sphere",
-  "title": "Model-Based and Sample-Efficient AI-Assisted Math Discovery in Sphere Packing",
+  "title": "Model-based AI assists mathematical discovery in sphere packing",
   "date": "2025-12-04T00:00:00Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "hilbert's eighteenth problem"
+  ],
+  "summary": "A paper posted on arXiv examines model-based, sample-efficient AI methods for mathematical discovery in sphere packing. Known as Hilbert's eighteenth problem, sphere packing seeks the densest way to arrange identical spheres in n-dimensional Euclidean space. The problem remains open in most dimensions beyond a few special cases such as dimension 8, despite its relevance to cryptography, crystallography, and medical imaging.",
+  "key_points": [
+    "An arXiv paper applies sample-efficient, model-based AI to sphere packing research",
+    "Sphere packing is Hilbert's eighteenth problem and remains unsolved in most dimensions",
+    "The mathematical problem has applications in cryptography, crystallography, and medical imaging"
+  ],
+  "why_it_matters": "AI-assisted discovery methods could help mathematicians make progress on long-standing problems with applications in science and cryptography.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "AI-assisted math research can accelerate progress on foundational problems with scientific applications.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.04829",
@@ -26,6 +39,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:20Z"
 }

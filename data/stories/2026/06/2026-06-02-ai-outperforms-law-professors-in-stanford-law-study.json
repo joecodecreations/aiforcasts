@@ -3,15 +3,21 @@
   "slug": "ai-outperforms-law-professors-in-stanford-law-study",
   "title": "AI outperforms law professors in Stanford Law study",
   "date": "2026-06-02T23:43:12Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "stanford law school",
+    "julian nyarko"
+  ],
+  "summary": "A Stanford Law School study led by Professor Julian Nyarko found that AI outperformed law professors, according to Stanford Law School. The university reported that law professors strongly preferred answers produced by AI.",
+  "key_points": [
+    "Stanford Law School Professor Julian Nyarko led the study",
+    "Law professors strongly preferred AI-generated answers in the evaluation"
+  ],
+  "why_it_matters": "Strong performance on legal tasks could accelerate AI adoption in legal education and practice.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Study finds AI beats law professors, signaling wider legal reasoning access",
+    "score": 15,
+    "why": "AI producing high-quality legal answers suggests useful productivity gains for legal professionals.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:49Z"
 }

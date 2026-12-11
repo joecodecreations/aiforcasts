@@ -1,20 +1,25 @@
 {
   "id": "s-9adfe0eae73e",
   "slug": "how-fast-does-claude-acting-as-a-user-space-ip-stack-respond-to-pings",
-  "title": "How Fast Does Claude, Acting as a User Space IP Stack, Respond to Pings?",
+  "title": "Claude Code tried as a user-space IP stack answering pings",
   "date": "2026-05-10T23:02:31Z",
   "category": "products",
   "tags": [
     "claude",
-    "claude-code"
+    "claude code",
+    "adam dunkels"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Adam Dunkels describes asking Claude Code to behave as a user-space IP stack and measuring how quickly it can answer a ping. The write-up treats the setup as an experiment in using Claude for low-level networking duties.",
+  "key_points": [
+    "Adam Dunkels tested Claude Code as a user-space IP stack",
+    "The experiment measured how fast it could answer a ping",
+    "Claude is cast in a networking role rather than a chat role"
+  ],
+  "why_it_matters": "Developers get a concrete look at whether Claude Code can handle basic network stack tasks.",
   "outlook": {
     "side": "good",
-    "score": 5,
-    "why": "Technical experiment exploring AI model capabilities and latency in an unconventional networking task",
+    "score": 10,
+    "why": "Shows an experimental networking use of Claude Code with measurable ping response.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

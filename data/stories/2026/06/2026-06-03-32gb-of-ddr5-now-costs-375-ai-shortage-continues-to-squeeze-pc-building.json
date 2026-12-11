@@ -1,17 +1,24 @@
 {
   "id": "s-7ffa494ffbb4",
   "slug": "32gb-of-ddr5-now-costs-375-ai-shortage-continues-to-squeeze-pc-building",
-  "title": "32GB of DDR5 now costs $375 – AI shortage continues to squeeze PC building",
+  "title": "32GB of DDR5 now costs $375 as AI shortage hits PC builders",
   "date": "2026-06-03T12:43:43Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "ddr5",
+    "tom's hardware"
+  ],
+  "summary": "According to Tom's Hardware, a 32GB DDR5 kit now costs $375 as an AI-linked shortage keeps pressuring PC building. Cheaper memory kits are vanishing quickly from the market.",
+  "key_points": [
+    "32GB of DDR5 memory now sells for $375",
+    "Tom's Hardware ties the spike to an ongoing AI shortage",
+    "Lower-priced kits are disappearing quickly"
+  ],
+  "why_it_matters": "Higher memory prices raise the cost of building and upgrading PCs for local AI work.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "AI-driven memory shortage sharply raises PC hardware costs for consumers",
+    "score": -30,
+    "why": "AI-driven memory shortages push up costs for ordinary PC builders.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:53Z"
 }

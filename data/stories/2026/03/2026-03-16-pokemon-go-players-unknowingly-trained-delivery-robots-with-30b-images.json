@@ -4,10 +4,23 @@
   "title": "'Pokémon Go' players unknowingly trained delivery robots with 30B images",
   "date": "2026-03-16T13:05:33Z",
   "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pokemon go",
+    "popular science"
+  ],
+  "summary": "According to Popular Science, Pokémon Go players unknowingly supplied 30 billion images used to train delivery robots. The crowdsourcing effort could apply real-world data to help robots deliver pizza.",
+  "key_points": [
+    "30 billion images from Pokémon Go play trained delivery robots",
+    "Players were not aware their data was used this way",
+    "Crowdsourcing may support real-world robot pizza delivery"
+  ],
+  "why_it_matters": "Everyday gameplay data can train physical robots without players knowing they contributed.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Players' images used without knowledge for robot training",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.popsci.com/technology/pokemon-go-delivery-robots-crowdsourcing/",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

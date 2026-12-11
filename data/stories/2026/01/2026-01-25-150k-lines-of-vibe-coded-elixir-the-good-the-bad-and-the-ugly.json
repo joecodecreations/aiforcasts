@@ -1,17 +1,27 @@
 {
   "id": "s-f55c9dd211e6",
   "slug": "150k-lines-of-vibe-coded-elixir-the-good-the-bad-and-the-ugly",
-  "title": "150k lines of vibe coded Elixir: The good, the bad and the ugly",
+  "title": "150,000 lines of production Elixir written by AI",
   "date": "2026-01-25T10:54:29Z",
   "category": "products",
   "tags": [
-    "vibe-coding",
-    "claude",
-    "claude-code"
+    "elixir",
+    "claude code",
+    "boothiq"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A BoothIQ account describes 150,000 lines of production Elixir produced by AI, covering what succeeded, what failed, and why Elixir suits coding agents such as Claude Code.",
+  "key_points": [
+    "BoothIQ reports 150,000 lines of production Elixir written by AI",
+    "The write-up weighs successes and failures of that approach",
+    "Elixir is framed as a strong fit for agents like Claude Code"
+  ],
+  "why_it_matters": "Builders weighing AI coding agents get a concrete production case study in Elixir.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Shows large-scale AI-assisted coding reaching production with practical lessons",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://getboothiq.com/blog/150k-lines-vibe-coded-elixir-good-bad-ugly",
@@ -34,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

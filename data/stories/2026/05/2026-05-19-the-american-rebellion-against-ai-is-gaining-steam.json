@@ -1,17 +1,22 @@
 {
   "id": "s-4834f7469b7d",
   "slug": "the-american-rebellion-against-ai-is-gaining-steam",
-  "title": "The American Rebellion Against AI Is Gaining Steam",
+  "title": "The American rebellion against AI is gaining steam",
   "date": "2026-05-19T01:51:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "united-states"
+  ],
+  "summary": "According to The Wall Street Journal, pushback against artificial intelligence in the United States is building. The paper casts the trend as a growing American revolt aimed at AI.",
+  "key_points": [
+    "The Wall Street Journal reports rising U.S. pushback against AI",
+    "Coverage frames the trend as a growing American revolt"
+  ],
+  "why_it_matters": "Wider public resistance can change how firms ship AI and how officials regulate it.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Growing public rebellion frames AI as a social and economic threat",
+    "score": -15,
+    "why": "Growing public revolt signals sharper social conflict over AI.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

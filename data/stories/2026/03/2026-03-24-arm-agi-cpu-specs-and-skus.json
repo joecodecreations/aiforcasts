@@ -1,16 +1,27 @@
 {
   "id": "s-8bd6d3821886",
   "slug": "arm-agi-cpu-specs-and-skus",
-  "title": "ARM AGI CPU: Specs and SKUs",
+  "title": "ARM AGI CPU specs and SKUs for AI infrastructure",
   "date": "2026-03-24T17:59:16Z",
-  "category": "safety",
+  "category": "hardware",
   "tags": [
-    "agi",
-    "data-centers"
+    "arm",
+    "agi cpu",
+    "neoverse v3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SBCwiki covers the ARM AGI CPU family, described as Arm's first production silicon aimed at AI infrastructure. The chips are Neoverse V3 datacenter processors, with specs, SKUs, and datasheets available for review.",
+  "key_points": [
+    "ARM AGI CPU is Arm's first production silicon for AI infrastructure",
+    "The family uses Neoverse V3 datacenter processor designs",
+    "Specs, SKUs, and datasheets are published for the chips"
+  ],
+  "why_it_matters": "Datacenter buyers get another Arm-based silicon option for AI infrastructure.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "New production AI silicon expands compute choices for infrastructure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sbcwiki.com/docs/soc-manufacturers/arm/arm-silicon/",
@@ -33,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

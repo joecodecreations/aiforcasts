@@ -1,16 +1,28 @@
 {
   "id": "s-bfb15c88f3a9",
   "slug": "show-hn-claude-reflect-auto-turn-claude-corrections-into-project-config",
-  "title": "Show HN: Claude Reflect – Auto-turn Claude corrections into project config",
+  "title": "Claude Reflect converts Claude Code corrections into project configuration",
   "date": "2026-01-04T04:31:11Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude reflect",
+    "claude code",
+    "github",
+    "bayramannakov"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Published on GitHub by BayramAnnakov, Claude Reflect is a self-learning tool for Claude Code that records user corrections, preferences, and positive feedback. The open-source system automatically synchronizes those inputs into CLAUDE.md and AGENTS.md project configuration files.",
+  "key_points": [
+    "BayramAnnakov released Claude Reflect on GitHub as a self-learning tool for Claude Code",
+    "The tool captures user corrections, preferences, and positive feedback during coding sessions",
+    "Captured instructions are automatically synced to CLAUDE.md and AGENTS.md configuration files"
+  ],
+  "why_it_matters": "Automating configuration updates from developer feedback reduces repetitive prompting and keeps coding agents aligned with project conventions.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source tools that retain user corrections make coding assistants more predictable and useful.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/BayramAnnakov/claude-reflect",
@@ -33,6 +45,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:40Z"
 }

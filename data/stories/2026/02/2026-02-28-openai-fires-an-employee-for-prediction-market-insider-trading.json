@@ -5,11 +5,23 @@
   "date": "2026-02-28T13:46:20Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "polymarket",
+    "kalshi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has fired an employee for trading on prediction markets using insider knowledge, according to WIRED. The report notes that platforms such as Polymarket and Kalshi have grown into large businesses, with some tech workers testing rules by trading on non-public information.",
+  "key_points": [
+    "OpenAI terminated an employee over prediction market insider trading",
+    "WIRED highlights platforms like Polymarket and Kalshi as major markets",
+    "Some tech employees are testing boundaries using insider knowledge"
+  ],
+  "why_it_matters": "Insider trading on prediction markets creates governance and compliance challenges for AI labs whose announcements can move markets.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Insider trading by tech employees undermines trust, though firing the worker shows enforcement of internal rules.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/openai-fires-employee-insider-trading-polymarket-kalshi/",
@@ -32,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:22Z"
 }

@@ -1,17 +1,27 @@
 {
   "id": "s-2c23fd39cf3a",
   "slug": "show-hn-a-context-aware-permission-guard-for-claude-code",
-  "title": "Show HN: A context-aware permission guard for Claude Code",
+  "title": "A context-aware permission guard for Claude Code",
   "date": "2026-03-11T23:26:25Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "claude code",
+    "manuelschipper",
+    "nah",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The open-source GitHub project manuelschipper/nah adds a context-aware permission guard for Claude Code. It is designed to block catastrophic actions by coding agents before they run.",
+  "key_points": [
+    "manuelschipper/nah is an open-source guard for Claude Code",
+    "It aims to block catastrophic agent actions with context-aware permissions"
+  ],
+  "why_it_matters": "Developers get an open tool to limit damaging moves by coding agents.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open guardrails that block catastrophic agent actions improve safer coding use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/manuelschipper/nah/",
@@ -34,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:03Z"
 }

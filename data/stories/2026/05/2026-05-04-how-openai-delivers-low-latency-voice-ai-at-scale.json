@@ -5,15 +5,19 @@
   "date": "2026-05-04T19:42:47Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "webrtc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published an account of how it rebuilt its WebRTC stack to support real-time Voice AI. According to OpenAI, the updated infrastructure is designed for low latency, global scale, and smooth conversational turn-taking.",
+  "key_points": [
+    "OpenAI rebuilt its WebRTC stack to run real-time Voice AI",
+    "The architecture targets low latency, global reach, and smooth conversational turn-taking"
+  ],
+  "why_it_matters": "Faster, more reliable voice infrastructure makes real-time spoken assistants more practical for developers and users worldwide.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Engineering advances enable faster, more responsive voice AI access at scale",
+    "why": "Lower latency and smoother turn-taking make real-time voice tools more usable at global scale.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:19Z"
 }

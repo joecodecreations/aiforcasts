@@ -1,14 +1,25 @@
 {
   "id": "s-abb9b9cfbeaa",
   "slug": "physicists-are-building-neural-networks-out-of-vibrations-voltages-and",
-  "title": "Physicists are building neural networks out of vibrations, voltages and lasers",
+  "title": "Neural networks assembled from vibrations, voltages and lasers",
   "date": "2022-06-01T10:02:31Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "quanta magazine",
+    "neural networks"
+  ],
+  "summary": "Quanta Magazine reports physicists constructing neural networks with vibrations, voltages and lasers. They argue that computing gains will come from harnessing complex physical behaviors found in nature.",
+  "key_points": [
+    "Quanta Magazine covers physics-based nets using vibrations, voltages and lasers",
+    "Researchers want computing to exploit complex natural physical behaviors"
+  ],
+  "why_it_matters": "Physical neural hardware could reshape how builders approach efficient AI compute.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Physical substrates for neural nets open new paths for computing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.quantamagazine.org/how-to-make-the-universe-think-for-us-20220531/",
@@ -31,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:30Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-627413d21cd7",
   "slug": "openai-acquires-tbpn",
-  "title": "OpenAI Acquires TBPN",
+  "title": "OpenAI acquires TBPN",
   "date": "2026-04-02T17:26:49Z",
   "category": "funding",
   "tags": [
-    "openai"
+    "openai",
+    "tbpn"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to OpenAI, the firm has purchased TBPN so it can speed up worldwide AI discussion and aid independent media that speak to developers, companies and the wider technology audience.",
+  "key_points": [
+    "OpenAI announced it has bought TBPN",
+    "The company says the deal will aid independent media and AI discussion"
+  ],
+  "why_it_matters": "A leading AI lab now owns a media property that helps shape public and industry talk about artificial intelligence.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Purchase framed as aiding independent press covering AI topics",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/openai-acquires-tbpn/",
@@ -32,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:21Z"
 }

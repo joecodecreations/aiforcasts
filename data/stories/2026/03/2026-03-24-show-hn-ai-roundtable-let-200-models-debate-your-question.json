@@ -1,13 +1,26 @@
 {
   "id": "s-b7c42aa4709a",
   "slug": "show-hn-ai-roundtable-let-200-models-debate-your-question",
-  "title": "Show HN: AI Roundtable – Let 200 models debate your question",
+  "title": "AI Roundtable lets 200 models debate a question",
   "date": "2026-03-24T19:15:27Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "opper.ai",
+    "ai roundtable"
+  ],
+  "summary": "Opper.ai listed AI Roundtable, a Show HN tool that puts a question before more than 200 AI models so they can debate it and try to agree. The project frames the product as a way to gather multi-model consensus on a single prompt.",
+  "key_points": [
+    "AI Roundtable sends one question to 200-plus AI models",
+    "The models debate and aim to reach consensus",
+    "The tool was listed as a Show HN project from opper.ai"
+  ],
+  "why_it_matters": "Builders can compare many model answers at once instead of relying on a single system.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Multi-model debate tool widens access to broader AI consensus",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://opper.ai/ai-roundtable/",
@@ -30,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

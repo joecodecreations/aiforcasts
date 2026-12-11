@@ -1,13 +1,24 @@
 {
   "id": "s-734bc5ec0c68",
   "slug": "llm-structured-outputs-handbook",
-  "title": "LLM Structured Outputs Handbook",
+  "title": "Nanonets publishes handbook on LLM structured outputs",
   "date": "2026-01-15T16:46:50Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "nanonets"
+  ],
+  "summary": "Nanonets has published the LLM Structured Outputs Handbook on nanonets.com. The guide is written as a practical resource for software developers who want to generate structured outputs from large language models.",
+  "key_points": [
+    "The handbook on nanonets.com focuses on producing structured outputs from LLMs",
+    "It is intended as a practical reference for software developers"
+  ],
+  "why_it_matters": "Reliable structured outputs make it easier for developers to connect language models to downstream software systems.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical documentation helps developers build more reliable applications with language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nanonets.com/cookbooks/structured-llm-outputs",
@@ -30,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:25Z"
 }

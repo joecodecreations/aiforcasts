@@ -1,16 +1,25 @@
 {
   "id": "s-71f49482f130",
   "slug": "anthropic-explicitly-blocking-opencode",
-  "title": "Anthropic Explicitly Blocking OpenCode",
+  "title": "Anthropic explicitly blocking OpenCode",
   "date": "2026-01-15T00:04:24Z",
   "category": "open-source",
   "tags": [
     "anthropic",
-    "github"
+    "opencode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub post, Anthropic is explicitly blocking OpenCode. The headline frames the move as a direct restriction by Anthropic against OpenCode.",
+  "key_points": [
+    "Anthropic is described as explicitly blocking OpenCode",
+    "The claim appears in a GitHub post"
+  ],
+  "why_it_matters": "Developers who rely on OpenCode may lose a working path to Anthropic models if the block holds.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Blocking OpenCode concentrates control over which tools work with Anthropic",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gist.github.com/R44VC0RP/bd391f6a23185c0fed6c6b5fb2bac50e",
@@ -29,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

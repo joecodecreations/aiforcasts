@@ -3,15 +3,20 @@
   "slug": "local-ai-needs-to-be-the-norm",
   "title": "Local AI needs to be the norm",
   "date": "2026-05-10T17:19:28Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "unix.foo"
+  ],
+  "summary": "A post on unix.foo argues that local AI ought to be the usual setup. It says local AI models should be treated as the default choice.",
+  "key_points": [
+    "unix.foo argues local AI should be the usual setup",
+    "Local AI models are cast as the default choice"
+  ],
+  "why_it_matters": "Defaulting to local models would change how users control privacy, cost, and offline access.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Advocates running AI locally to improve user privacy, independence, and broader access",
+    "score": 20,
+    "why": "Pushes local AI models as the default, favoring user control and access.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

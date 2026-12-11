@@ -1,0 +1,38 @@
+{
+  "id": "s-525d4540a99b",
+  "slug": "revert-for-jarts-llama-cpp-mmap-miracles",
+  "title": "Revert for jart’s llama.cpp MMAP miracles",
+  "date": "2023-04-02T15:57:39Z",
+  "category": "open-source",
+  "tags": [
+    "llama-cpp"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/ggerganov/llama.cpp/pull/711",
+      "title": "Revert for jart’s llama.cpp MMAP miracles",
+      "publisher": "GitHub",
+      "date": "2023-04-02T15:57:39Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/e88513e3ed06862e87b6cdb293078d26e1c23f287c75bb38fc06a55db9e331e4/ggml-org/llama.cpp/pull/711",
+    "alt": "Revert recent breaking change to model format and regressions introduced by #613 After that the mmap support can be introduced properly in a better thought-out manner When reintroducing mmap suppor...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "35411909",
+    "hn_points": 86,
+    "hn_comments": 86,
+    "feed_ids": [],
+    "description": "Revert recent breaking change to model format and regressions introduced by #613 After that the mmap support can be introduced properly in a better thought-out manner When reintroducing mmap suppor..."
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:03:23Z"
+}

@@ -5,11 +5,25 @@
   "date": "2026-03-09T05:18:46Z",
   "category": "open-source",
   "tags": [
-    "mcp"
+    "mcp2cli",
+    "knowsuchagency",
+    "mcp",
+    "openapi",
+    "graphql",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source GitHub project called mcp2cli, published by knowsuchagency, converts MCP, OpenAPI, or GraphQL servers into a command-line interface at runtime without code generation. According to the project on GitHub, the tool uses 96% to 99% fewer tokens than native MCP.",
+  "key_points": [
+    "Mcp2cli converts MCP, OpenAPI, and GraphQL servers into a CLI at runtime without code generation",
+    "The knowsuchagency GitHub project claims a 96% to 99% token reduction over native MCP"
+  ],
+  "why_it_matters": "Cutting token overhead for API tools can lower inference costs and speed up AI agent workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source tools that sharply reduce token usage make AI agents cheaper and more efficient to run.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/knowsuchagency/mcp2cli",
@@ -32,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:42Z"
 }

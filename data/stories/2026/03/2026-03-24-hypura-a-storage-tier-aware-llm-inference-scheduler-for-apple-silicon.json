@@ -1,16 +1,27 @@
 {
   "id": "s-6e539db2410c",
   "slug": "hypura-a-storage-tier-aware-llm-inference-scheduler-for-apple-silicon",
-  "title": "Hypura – A storage-tier-aware LLM inference scheduler for Apple Silicon",
+  "title": "Hypura schedules LLM inference on Apple Silicon storage tiers",
   "date": "2026-03-24T16:02:22Z",
   "category": "open-source",
   "tags": [
-    "apple",
+    "hypura",
+    "apple silicon",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hypura is a GitHub project that schedules LLM inference on Apple Silicon with awareness of storage tiers. According to the project, it is meant to run models that do not fit in a Mac's memory. The repository is published as t8/hypura.",
+  "key_points": [
+    "Hypura targets LLM inference scheduling on Apple Silicon",
+    "The scheduler accounts for storage tiers when placing model data",
+    "It aims to run models larger than Mac memory allows"
+  ],
+  "why_it_matters": "Mac users can try larger local models without fitting them entirely in RAM.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Open tool helps run larger local models on Apple Silicon",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/t8/hypura",
@@ -33,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

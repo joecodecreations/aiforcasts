@@ -1,13 +1,25 @@
 {
   "id": "s-c1870d8a21df",
   "slug": "show-hn-i-quit-coding-years-ago-ai-brought-me-back",
-  "title": "Show HN: I quit coding years ago. AI brought me back",
+  "title": "Former developer returns to coding with AI to build Calquio",
   "date": "2026-01-19T00:50:20Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "calquio",
+    "hacker news"
+  ],
+  "summary": "A developer who stopped programming years ago shared on Hacker News that AI tools helped them return to coding, according to a post linked to Calquio. The resulting project is a free compound interest calculator that models investment growth using interest rates, compounding frequencies, and monthly contributions.",
+  "key_points": [
+    "A former programmer returned to coding years later using AI tools",
+    "The project, Calquio, offers a free compound interest calculator for tracking investment growth"
+  ],
+  "why_it_matters": "AI coding tools are lowering the barrier for former or occasional programmers to build and ship web software again.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "AI coding tools help more people build software and return to technical work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://calquio.com/finance/compound-interest",
@@ -26,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:17Z"
 }

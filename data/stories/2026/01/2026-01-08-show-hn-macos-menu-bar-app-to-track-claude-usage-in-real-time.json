@@ -1,16 +1,29 @@
 {
   "id": "s-911a5b27eb03",
   "slug": "show-hn-macos-menu-bar-app-to-track-claude-usage-in-real-time",
-  "title": "Show HN: macOS menu bar app to track Claude usage in real time",
+  "title": "Open-source macOS menu bar app tracks Claude Code usage in real time",
   "date": "2026-01-08T18:24:17Z",
   "category": "open-source",
   "tags": [
     "claude",
-    "claude-code"
+    "claude code",
+    "macos",
+    "github",
+    "richhickson"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called richhickson/claudecodeusage offers a macOS menu bar utility for monitoring Claude Code usage in real time. According to its GitHub page, the tool displays session, weekly, per-model, and overage caps, notifies users with alerts, and lets them click to jump straight to an active session requiring input.",
+  "key_points": [
+    "The open-source macOS utility tracks session, weekly, per-model, and overage limits for Claude Code",
+    "Users receive alerts and can click to jump directly to sessions that require attention",
+    "The project is published on GitHub under the repository richhickson/claudecodeusage"
+  ],
+  "why_it_matters": "Developers using Claude Code gain a lightweight way to monitor rate limits and manage active coding sessions from the macOS menu bar.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open-source developer utilities make AI coding tools easier to monitor and manage.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/richhickson/claudecodeusage",
@@ -33,6 +46,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:49Z"
 }

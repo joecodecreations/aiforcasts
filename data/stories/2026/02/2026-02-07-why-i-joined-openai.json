@@ -7,9 +7,18 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on brendangregg.com explains the author's decision to join OpenAI. According to the site, the article lays out personal reasons behind that career move.",
+  "key_points": [
+    "brendangregg.com published a personal account of joining OpenAI",
+    "The post focuses on the author's reasons for the move"
+  ],
+  "why_it_matters": "Hiring moves at major AI labs show where skilled talent is choosing to work.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A personal hiring account shows continued interest in joining a major AI lab",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.brendangregg.com/blog/2026-02-07/why-i-joined-openai.html",
@@ -28,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:41Z"
 }

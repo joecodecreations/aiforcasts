@@ -10,9 +10,19 @@
     "broadcom",
     "tpu"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic deepened its work with Google and Broadcom, locking in multiple gigawatts of next-generation TPU capacity that begins in 2027. The company said the arrangement is the biggest compute commitment it has made to date.",
+  "key_points": [
+    "Deal with Google and Broadcom covers next-generation TPU capacity",
+    "Multiple gigawatts of capacity are set to start in 2027",
+    "Anthropic calls it its largest compute commitment so far"
+  ],
+  "why_it_matters": "Reserved TPU supply shapes how much Anthropic can train and serve models in the coming years.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Larger reserved compute supports scaling of training and deployment",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
@@ -31,6 +41,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:48Z"
 }

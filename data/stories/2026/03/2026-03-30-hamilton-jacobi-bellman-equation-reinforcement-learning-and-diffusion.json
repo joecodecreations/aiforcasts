@@ -1,13 +1,27 @@
 {
   "id": "s-eddf830c30f9",
   "slug": "hamilton-jacobi-bellman-equation-reinforcement-learning-and-diffusion",
-  "title": "Hamilton-Jacobi-Bellman Equation: Reinforcement Learning and Diffusion Models",
+  "title": "Hamilton-Jacobi-Bellman equation for reinforcement learning and diffusion models",
   "date": "2026-03-30T07:34:04Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hamilton-jacobi-bellman",
+    "reinforcement learning",
+    "diffusion models"
+  ],
+  "summary": "Daniel López Montero discusses the Hamilton-Jacobi-Bellman equation as Bellman's rule in continuous time, why that setting matters, and how neural policy iteration can tackle the related control task. The piece connects the HJB framing to reinforcement learning and diffusion models.",
+  "key_points": [
+    "HJB is framed as Bellman's equation in continuous time",
+    "Continuous-time control is treated as an important setting",
+    "Neural policy iteration is proposed for the control problem"
+  ],
+  "why_it_matters": "Builders linking reinforcement learning and diffusion models get a continuous-time control approach.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Explainer strengthens continuous-time methods for RL and diffusion",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dani2442.github.io/posts/continuous-rl/",
@@ -30,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

@@ -5,12 +5,22 @@
   "date": "2026-03-03T13:51:34Z",
   "category": "policy",
   "tags": [
-    "copyright",
-    "aws"
+    "supreme court",
+    "the verge"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Verge, the Supreme Court declined to review a dispute over copyright in art made by AI. A lower court had already held that copyright still depends on a human author.",
+  "key_points": [
+    "Supreme Court declined review of AI-generated art copyright",
+    "Lower court required human authorship for copyright",
+    "The Verge reported the decision"
+  ],
+  "why_it_matters": "People who create works with AI alone still lack copyright under the standing lower-court rule.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Keeps copyright tied to human authorship for AI-made works",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theverge.com/policy/887678/supreme-court-ai-art-copyright",
@@ -33,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-2315d0ec68c2",
   "slug": "after-two-years-of-vibecoding-i-m-back-to-writing-by-hand",
-  "title": "After two years of vibecoding, I'm back to writing by hand",
+  "title": "Developer returns to writing code by hand after two years of vibecoding",
   "date": "2026-01-26T13:36:22Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "substack"
+  ],
+  "summary": "In a Substack post, a developer explains returning to manual coding after 2 years of relying on AI agents. The author argues that while agents produce isolated changes that match a prompt and appear internally consistent, they fail to maintain coherence across an entire codebase.",
+  "key_points": [
+    "The author stopped vibecoding and returned to writing code manually after 2 years",
+    "AI agents generate isolated edits that fit prompts but lack awareness of the broader system"
+  ],
+  "why_it_matters": "Engineering teams adopting coding agents may still need human oversight to preserve overall software architecture and long-term maintainability.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Coding agents still struggle to maintain whole-system coherence over long-term software development.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://atmoio.substack.com/p/after-two-years-of-vibecoding-im",
@@ -30,6 +41,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:18Z"
 }

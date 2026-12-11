@@ -1,20 +1,26 @@
 {
   "id": "s-a284cf977428",
   "slug": "zaya1-8b-matches-deepseek-r1-on-math-with-less-than-1b-active-parameters",
-  "title": "ZAYA1-8B matches DeepSeek-R1 on math with less than 1B active parameters",
+  "title": "ZAYA1-8B matches DeepSeek-R1 in math with 760M active parameters",
   "date": "2026-05-07T08:56:51Z",
   "category": "math",
   "tags": [
+    "zaya1-8b",
     "deepseek-r1",
-    "deepseek"
+    "firethering"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ZAYA1-8B matches DeepSeek-R1 on math benchmarks while activating 760M parameters, under the 1B mark, according to Firethering. The report highlights the model for math, science, and complex coding workloads where developers want low-cost API use or local deployment. It also notes that a Markovian RSA technique allows the model's performance to scale with additional compute rather than plateauing at a fixed limit.",
+  "key_points": [
+    "ZAYA1-8B equals DeepSeek-R1 on math tasks using 760M active parameters",
+    "Firethering notes the model targets math, science, and complex coding tasks",
+    "Its small active footprint makes it suitable for local use or low-cost APIs",
+    "A Markovian RSA boost lets performance scale with the available compute budget"
+  ],
+  "why_it_matters": "Strong math and coding performance at 760M active parameters lowers the hardware and API costs required for capable AI models.",
   "outlook": {
     "side": "good",
-    "score": 58,
-    "why": "Small efficient model matching strong math baselines advances cheaper capability",
+    "score": 30,
+    "why": "Smaller models matching top math performance make capable AI cheaper and easier to run locally.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:54Z"
 }

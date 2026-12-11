@@ -1,16 +1,26 @@
 {
   "id": "s-cd191bced4ca",
   "slug": "sam-altman-may-control-our-future-can-he-be-trusted",
-  "title": "Sam Altman may control our future – can he be trusted?",
+  "title": "New Yorker report examines ongoing doubts about OpenAI head Sam Altman",
   "date": "2026-04-06T10:36:57Z",
   "category": "companies",
   "tags": [
-    "sam-altman",
-    "openai"
+    "sam altman",
+    "openai",
+    "the new yorker"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from The New Yorker examines longstanding questions about whether OpenAI head Sam Altman can be trusted. According to the publication, the investigation draws on newly conducted interviews and private documents.",
+  "key_points": [
+    "The New Yorker published an investigation into ongoing doubts surrounding OpenAI head Sam Altman",
+    "The report cites new interviews alongside closely held documents"
+  ],
+  "why_it_matters": "Questions about leadership trustworthiness at a leading AI lab affect how regulators, partners and the public evaluate its governance.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Persistent doubts about leadership trustworthiness at a major AI lab raise governance and concentration-of-power concerns.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted",
@@ -33,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:50Z"
 }

@@ -13,7 +13,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Shows a coding assistant producing off-task outputs instead of intended code",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dagshub.com/blog/github-copilot-not-code/",

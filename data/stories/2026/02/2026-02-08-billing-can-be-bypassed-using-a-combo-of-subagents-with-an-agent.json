@@ -1,15 +1,26 @@
 {
   "id": "s-76226a2741e1",
   "slug": "billing-can-be-bypassed-using-a-combo-of-subagents-with-an-agent",
-  "title": "Billing can be bypassed using a combo of subagents with an agent definition",
+  "title": "Billing bypass in Copilot via subagents and agent definitions",
   "date": "2026-02-08T16:56:08Z",
-  "category": "open-source",
+  "category": "hacking",
   "tags": [
+    "github",
     "copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report says Copilot billing and premium-request usage can be avoided by combining subagents with an agent definition. Subagent runs and tool calls skip the request meter, and how request cost is calculated leaves a gap users can exploit.",
+  "key_points": [
+    "Copilot subagents and tool calls skip the premium request meter",
+    "Pairing them with an agent definition can avoid billing limits",
+    "Issue reported on GitHub"
+  ],
+  "why_it_matters": "Users and GitHub face a usage-metering hole that can undercut paid Copilot request limits.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Billing bypass undermines paid usage controls in Copilot",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/microsoft/vscode/issues/292452",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:35Z"
 }

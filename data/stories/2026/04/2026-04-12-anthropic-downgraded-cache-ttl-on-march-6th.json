@@ -1,21 +1,25 @@
 {
   "id": "s-24c1748ed104",
   "slug": "anthropic-downgraded-cache-ttl-on-march-6th",
-  "title": "Anthropic downgraded cache TTL on March 6th",
+  "title": "Anthropic downgraded cache TTL on March 6",
   "date": "2026-04-12T05:45:52Z",
-  "category": "open-source",
+  "category": "companies",
   "tags": [
     "anthropic",
-    "claude",
-    "claude-code"
+    "claude code",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub analysis of raw Claude Code session JSONL files reports that Anthropic reduced its cache TTL from 1 hour to 5 minutes around March 6, 2026. According to the post, the unannounced change led to higher quota usage and inflated costs for users.",
+  "key_points": [
+    "A GitHub post says Anthropic cut cache TTL from 1 hour to 5 minutes around March 6, 2026",
+    "The findings are based on an analysis of raw Claude Code session JSONL files",
+    "The shorter cache duration reportedly increased user quota consumption and costs"
+  ],
+  "why_it_matters": "Silent reductions in prompt caching duration can unexpectedly raise operating expenses and consume usage limits faster for developers.",
   "outlook": {
     "side": "bad",
-    "score": -12,
-    "why": "Shorter cache TTL reduces efficiency and raises cost for developers using Anthropic",
+    "score": -10,
+    "why": "Unannounced cache reductions increase costs and reduce predictability for developers using AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:10Z"
 }

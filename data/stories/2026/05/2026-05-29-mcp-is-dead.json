@@ -1,19 +1,22 @@
 {
   "id": "s-35504e70d16f",
   "slug": "mcp-is-dead",
-  "title": "MCP is dead?",
+  "title": "Developer critiques MCP over context usage and reliability",
   "date": "2026-05-29T22:56:49Z",
   "category": "products",
   "tags": [
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on quandri.io questions the viability of MCP, arguing that the protocol consumes too much context and suffers from low reliability. The author also contends that MCP duplicates capabilities already handled by existing command-line interfaces and APIs.",
+  "key_points": [
+    "A quandri.io post criticizes MCP for high context consumption and low reliability",
+    "The author argues MCP overlaps with existing CLI tools and APIs"
+  ],
+  "why_it_matters": "Criticism over context overhead and reliability may push developers to favor standard APIs and CLIs over MCP.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Questions whether MCP interoperability standard is failing",
+    "side": "good",
+    "score": 5,
+    "why": "Open critique of developer protocols helps teams choose simpler, more reliable tooling.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:45Z"
 }

@@ -1,17 +1,29 @@
 {
   "id": "s-158ca9419173",
   "slug": "tell-hn-anthropic-no-longer-allowing-claude-code-subscriptions-to-use",
-  "title": "Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw",
+  "title": "Anthropic stops allowing Claude subscriptions to cover OpenClaw usage",
   "date": "2026-04-03T22:55:24Z",
   "category": "companies",
   "tags": [
     "anthropic",
     "claude",
-    "claude-code"
+    "claude code",
+    "openclaw",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic notified users that Claude subscription limits will no longer apply to third-party harnesses such as OpenClaw starting April 4 at 12pm PT, according to an email shared on Hacker News. Users can still connect those tools to their Claude accounts, but doing so will require separate pay-as-you-go billing. Subscriptions will continue to cover Anthropic's own Claude products.",
+  "key_points": [
+    "The policy change takes effect April 4 at 12pm PT, or 8pm BST",
+    "Third-party harnesses including OpenClaw will require separate pay-as-you-go extra usage billing",
+    "Existing Claude subscriptions continue to cover all first-party Claude products"
+  ],
+  "why_it_matters": "Developers who rely on third-party coding harnesses with Claude subscriptions face higher or separate usage costs and tighter platform boundaries.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Restricting subscription limits to first-party products raises costs and friction for third-party AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/item?id=47633396",
@@ -30,6 +42,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:08Z"
 }

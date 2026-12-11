@@ -5,12 +5,24 @@
   "date": "2026-04-05T15:58:08Z",
   "category": "products",
   "tags": [
+    "openai",
     "codex",
-    "chatgpt"
+    "chatgpt",
+    "business"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is shifting Codex charges to match API token metering rather than a per-message fee. Its guidance covers credit pricing on ChatGPT Chat, Work, and Codex for Business and Enterprise/Edu customers.",
+  "key_points": [
+    "Codex billing moves from per-message fees to API token metering",
+    "ChatGPT Chat, Work, and Codex credit rates are documented",
+    "Business and Enterprise/Edu plans are included in the change"
+  ],
+  "why_it_matters": "Buyers of Codex and ChatGPT business tiers get costs tied more closely to actual token use.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Token-based billing links Codex cost more closely to actual usage.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://help.openai.com/en/articles/20001106-codex-rate-card",
@@ -29,6 +41,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:56Z"
 }

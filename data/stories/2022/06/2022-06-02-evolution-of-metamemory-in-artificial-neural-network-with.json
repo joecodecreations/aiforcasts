@@ -3,12 +3,25 @@
   "slug": "evolution-of-metamemory-in-artificial-neural-network-with",
   "title": "Evolution of metamemory in artificial neural network with neuromodulation",
   "date": "2022-06-02T15:57:47Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "research",
+  "tags": [
+    "nature",
+    "metamemory",
+    "neuromodulation"
+  ],
+  "summary": "A Nature paper describes evolving artificial neural networks with neuromodulation so they show metamemory. That capacity—monitoring and directing one's own memory—has long been studied in cognitive psychology as part of metacognition, and has also been examined in non-human animals.",
+  "key_points": [
+    "Nature reports neural networks evolved to display metamemory via neuromodulation",
+    "Metamemory covers monitoring and control of one's own memory",
+    "The trait has been studied in people and more recently in animals"
+  ],
+  "why_it_matters": "Evolving metamemory in networks could help builders design AI that better monitors and manages its own memory.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Self-monitoring memory in evolved networks advances cognitive-style AI research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nature.com/articles/s41598-022-10173-4",
@@ -31,6 +44,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:30Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-23bb3c97730a",
   "slug": "go-hard-on-agents-not-on-your-filesystem",
-  "title": "Go hard on agents, not on your filesystem",
+  "title": "A lightweight Linux sandbox for AI agents",
   "date": "2026-03-28T00:39:54Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stanford",
+    "linux"
+  ],
+  "summary": "A Stanford-linked post describes a very light Linux sandbox meant for AI agents. The aim is to let agents run aggressively without putting the host filesystem at risk.",
+  "key_points": [
+    "Stanford-linked work offers a light Linux sandbox for AI agents",
+    "Goal is strong agent use without harming the host filesystem"
+  ],
+  "why_it_matters": "Developers can push capable agents harder with less risk to local files.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Sandboxing lets agents act strongly while protecting host filesystems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jai.scs.stanford.edu/",
@@ -26,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:59Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-6886ecefa41c",
   "slug": "porting-100k-lines-from-typescript-to-rust-using-claude-code-in-a-month",
-  "title": "Porting 100k lines from TypeScript to Rust using Claude Code in a month",
+  "title": "Developer ports 100k lines from TypeScript to Rust using Claude Code in a month",
   "date": "2026-01-26T13:58:27Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "typescript",
+    "rust"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on blog.vjeux.com describes porting 100,000 lines of code from TypeScript to Rust in a single month using Claude Code. The write-up documents a large-scale language migration assisted by the coding tool.",
+  "key_points": [
+    "A developer used Claude Code to migrate 100,000 lines from TypeScript to Rust",
+    "The porting project was completed over the course of 1 month"
+  ],
+  "why_it_matters": "Large codebase migrations handled with coding agents could lower the time and cost of rewriting legacy software in newer languages.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "AI coding tools can help developers complete large software migrations faster.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.vjeux.com/2026/analysis/porting-100k-lines-from-typescript-to-rust-using-claude-code-in-a-month.html",
@@ -29,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:18Z"
 }

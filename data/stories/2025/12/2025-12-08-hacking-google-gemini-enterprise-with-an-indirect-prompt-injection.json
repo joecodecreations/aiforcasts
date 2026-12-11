@@ -12,7 +12,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "Shows indirect prompt injection compromising Gemini Enterprise, enabling AI-powered attacks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://noma.security/noma-labs/geminijack",

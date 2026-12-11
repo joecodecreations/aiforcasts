@@ -3,11 +3,22 @@
   "slug": "wikipedia-wikiproject-ai-cleanup",
   "title": "Wikipedia: WikiProject AI Cleanup",
   "date": "2026-01-19T10:09:38Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "wikipedia",
+    "wikiproject ai cleanup"
+  ],
+  "summary": "According to en.wikipedia.org, Wikipedia hosts WikiProject AI Cleanup, a project organized around AI cleanup on the site.",
+  "key_points": [
+    "Wikipedia hosts a WikiProject named AI Cleanup"
+  ],
+  "why_it_matters": "A dedicated Wikipedia project gives editors a place to coordinate AI-related cleanup work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Organized AI content cleanup supports more reliable public reference material.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup",
@@ -26,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:19Z"
 }

@@ -1,16 +1,25 @@
 {
   "id": "s-4b8907876899",
   "slug": "opus-4-5-is-not-the-normal-ai-agent-experience-that-i-have-had-thus-far",
-  "title": "Opus 4.5 is not the normal AI agent experience that I have had thus far",
+  "title": "Developer says Claude Opus 4.5 changed his view on AI coding agents",
   "date": "2026-01-06T17:45:37Z",
   "category": "models",
   "tags": [
-    "claude-opus-4.5",
-    "claude"
+    "claude opus 4.5",
+    "burke holland"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post by Burke Holland, the author says his experience with Claude Opus 4.5 differed sharply from earlier AI agents. He wrote that while he would have dismissed the idea 3 months earlier, he now believes AI coding agents can replace developers.",
+  "key_points": [
+    "Burke Holland described Claude Opus 4.5 as distinct from his prior AI agent experiences",
+    "After using the model, he reversed his earlier skepticism about AI replacing software developers"
+  ],
+  "why_it_matters": "Growing confidence among experienced programmers in autonomous coding agents signals accelerating disruption for software engineering workflows and jobs.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Coding agents capable of replacing developers point to potential job displacement in software engineering.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://burkeholland.github.io/posts/opus-4-5-change-everything/",
@@ -33,6 +42,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:35Z"
 }

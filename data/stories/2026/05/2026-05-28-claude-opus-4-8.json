@@ -5,16 +5,20 @@
   "date": "2026-05-28T16:49:14Z",
   "category": "models",
   "tags": [
-    "claude-opus-4.8",
-    "claude"
+    "anthropic",
+    "claude opus 4.8"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic released Claude Opus 4.8, saying it improves results on coding, agent-style jobs, and professional workloads. The company also highlights steadier behavior on assignments that run for a long time.",
+  "key_points": [
+    "Anthropic released Claude Opus 4.8",
+    "Claimed gains cover coding, agentic tasks, and professional work",
+    "Pitched for more consistent long-running assignments"
+  ],
+  "why_it_matters": "Teams that rely on Claude for coding and agents get a newer Opus tier to evaluate.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "A new frontier model release represents routine progress in AI capability and tooling",
+    "why": "Routine frontier model upgrade with claimed coding and agent gains",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:57Z"
 }

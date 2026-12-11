@@ -1,19 +1,25 @@
 {
   "id": "s-1f428d83c00e",
   "slug": "grok-build",
-  "title": "Grok Build",
+  "title": "xAI opens Grok Build coding agent in early beta",
   "date": "2026-05-14T18:17:55Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "grok"
+    "xai",
+    "grok-build",
+    "supergrok",
+    "x-premium-plus"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "xAI has launched Grok Build, a coding agent that runs from the terminal, in early beta. Access is available to all SuperGrok and X Premium Plus subscribers.",
+  "key_points": [
+    "Grok Build is a terminal-based coding agent from xAI",
+    "Early beta is open to SuperGrok and X Premium Plus subscribers"
+  ],
+  "why_it_matters": "Paid xAI and X subscribers can try a coding agent without leaving the terminal.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Routine model or product launch for developer tooling and productivity",
+    "score": 18,
+    "why": "New terminal coding agent expands practical developer tooling",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:37Z"
 }

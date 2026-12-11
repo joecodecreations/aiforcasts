@@ -1,15 +1,25 @@
 {
   "id": "s-f152007b902f",
   "slug": "i-tried-to-prove-i-m-not-ai-my-aunt-wasn-t-convinced",
-  "title": "I tried to prove I'm not AI. My aunt wasn't convinced",
+  "title": "BBC reporter examines the growing difficulty of proving you are not AI",
   "date": "2026-03-25T10:28:49Z",
   "category": "security",
   "tags": [
-    "deepfakes"
+    "bbc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A BBC report examines how realistic AI media has made it harder for people to prove they are real. The reporter consulted experts and noted that even a sitting prime minister had trouble proving he was alive, while the reporter's own aunt questioned whether the reporter was a deepfake.",
+  "key_points": [
+    "A BBC reporter consulted experts on how to verify that a person is real",
+    "The report notes a sitting prime minister struggled to prove he was alive",
+    "Realistic deepfakes are making even family members doubt whether someone is genuine"
+  ],
+  "why_it_matters": "Increasingly convincing deepfakes erode public trust and create new verification challenges for both public officials and ordinary people.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Convincing deepfakes undermine trust and make it harder for people to verify identity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bbc.com/future/article/20260324-i-tried-to-prove-im-not-an-ai-deepfake",
@@ -32,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:15Z"
 }

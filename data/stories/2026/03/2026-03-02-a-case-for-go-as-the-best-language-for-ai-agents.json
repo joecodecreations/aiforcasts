@@ -4,10 +4,22 @@
   "title": "A case for Go as the best language for AI agents",
   "date": "2026-03-02T18:48:36Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "go",
+    "bruin"
+  ],
+  "summary": "According to Bruin, Go is the strongest language choice for building AI agents. The piece sets out an argument aimed at developers picking a stack for agent work.",
+  "key_points": [
+    "Bruin argues Go suits AI agent development",
+    "Piece targets developers choosing an agent language"
+  ],
+  "why_it_matters": "Language choice shapes how teams build and run production AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical language guidance can improve how agents are built",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://getbruin.com/blog/go-is-the-best-language-for-agents/",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

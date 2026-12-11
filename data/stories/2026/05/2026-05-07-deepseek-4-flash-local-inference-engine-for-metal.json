@@ -1,19 +1,27 @@
 {
   "id": "s-5b3937b8361e",
   "slug": "deepseek-4-flash-local-inference-engine-for-metal",
-  "title": "DeepSeek 4 Flash local inference engine for Metal",
+  "title": "Open-source local inference engine supports DeepSeek 4 Flash and PRO",
   "date": "2026-05-07T15:40:24Z",
   "category": "open-source",
   "tags": [
-    "deepseek"
+    "deepseek 4 flash",
+    "deepseek 4 pro",
+    "metal",
+    "cuda",
+    "rocm",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository named antirez/ds4 provides a local inference engine for DeepSeek 4 Flash and DeepSeek 4 PRO. According to the repository listing, the software runs on Metal, CUDA, and ROCm.",
+  "key_points": [
+    "The antirez/ds4 project on GitHub runs DeepSeek 4 Flash and PRO locally",
+    "The inference engine supports Metal, CUDA, and ROCm backends"
+  ],
+  "why_it_matters": "Cross-platform local inference tools make it easier for developers and users to run newer models on their own hardware.",
   "outlook": {
     "side": "good",
-    "score": 42,
-    "why": "Local Metal inference for DeepSeek expands open, on-device model access",
+    "score": 25,
+    "why": "Open local inference engines broaden access to running AI models on personal hardware.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:54Z"
 }

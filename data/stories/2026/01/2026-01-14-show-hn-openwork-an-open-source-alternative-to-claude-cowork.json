@@ -1,15 +1,28 @@
 {
   "id": "s-a7aeb4c8ba49",
   "slug": "show-hn-openwork-an-open-source-alternative-to-claude-cowork",
-  "title": "Show HN: OpenWork – An open-source alternative to Claude Cowork",
+  "title": "OpenWork launches as an open-source alternative to Claude Cowork",
   "date": "2026-01-14T04:55:04Z",
   "category": "open-source",
   "tags": [
-    "claude"
+    "openwork",
+    "claude cowork",
+    "opencode",
+    "different-ai",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub repository from different-ai, OpenWork is a new open-source tool built on opencode that serves as a substitute for Claude Cowork.",
+  "key_points": [
+    "GitHub hosts the OpenWork project under the different-ai organization",
+    "OpenWork uses opencode to provide an open-source option in place of Claude Cowork"
+  ],
+  "why_it_matters": "Developers and users seeking Claude Cowork capabilities now have an open-source option they can inspect and run via GitHub.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "An open-source alternative expands public access to AI agent tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/different-ai/openwork",
@@ -32,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:04Z"
 }

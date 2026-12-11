@@ -1,14 +1,23 @@
 {
   "id": "s-e6c4cd8e1edd",
   "slug": "reinforcement-learning-as-one-big-sequence-modeling-problem",
-  "title": "Reinforcement Learning as One Big Sequence Modeling Problem",
+  "title": "Reinforcement learning framed as a sequence modeling problem",
   "date": "2022-06-05T02:54:41Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "trajectory transformer"
+  ],
+  "summary": "A project published on trajectory-transformer.github.io presents reinforcement learning as a single sequence modeling problem. The work explores treating reinforcement learning tasks through a sequence modeling framework.",
+  "key_points": [
+    "The project on trajectory-transformer.github.io frames reinforcement learning as one sequence modeling problem"
+  ],
+  "why_it_matters": "Framing reinforcement learning as sequence modeling lets researchers apply sequence architectures to control and decision-making tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Unifying reinforcement learning with sequence modeling represents steady progress in machine learning methods.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://trajectory-transformer.github.io/",
@@ -31,6 +40,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:39Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:00Z"
 }

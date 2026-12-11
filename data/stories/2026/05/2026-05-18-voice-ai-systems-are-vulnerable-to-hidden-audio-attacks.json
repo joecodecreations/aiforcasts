@@ -1,17 +1,22 @@
 {
   "id": "s-933a996aba76",
   "slug": "voice-ai-systems-are-vulnerable-to-hidden-audio-attacks",
-  "title": "Voice AI Systems Are Vulnerable to Hidden Audio Attacks",
+  "title": "Voice AI systems are vulnerable to hidden audio attacks",
   "date": "2026-05-18T11:51:05Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "Voice AI systems can be compromised by hidden audio attacks, according to IEEE Spectrum. The report cites research showing that sounds inaudible to humans can hijack how these models behave.",
+  "key_points": [
+    "Research shows hidden audio can hijack voice AI model behavior",
+    "The attack sounds cannot be heard by human ears, according to IEEE Spectrum"
+  ],
+  "why_it_matters": "Inaudible audio exploits create security risks for products and services that rely on voice-controlled AI systems.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Security report shows voice AI systems open to hidden audio attacks",
+    "score": -45,
+    "why": "Hidden audio exploits allow attackers to secretly hijack voice AI systems without humans noticing.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

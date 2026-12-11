@@ -1,13 +1,26 @@
 {
   "id": "s-f9598ec8b765",
   "slug": "blocking-internet-archive-won-t-stop-ai-but-will-erase-web-s-historical",
-  "title": "Blocking Internet Archive Won't Stop AI, but Will Erase Web's Historical Record",
+  "title": "EFF warns blocking Internet Archive hurts web history without stopping AI",
   "date": "2026-03-21T07:30:16Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "electronic frontier foundation",
+    "internet archive"
+  ],
+  "summary": "The Electronic Frontier Foundation argues that blocking the Internet Archive will not stop AI development, but will damage the web's historical record. According to the organization, publishers restricting the digital library over recent months resembles newspapers barring libraries from keeping copies, threatening an archive that has preserved newspapers since the mid-1990s.",
+  "key_points": [
+    "The Electronic Frontier Foundation warns that blocking the Internet Archive erases online history",
+    "Publishers have begun restricting the digital library in recent months",
+    "The Internet Archive has preserved newspapers online since the mid-1990s"
+  ],
+  "why_it_matters": "Efforts to block AI scraping by restricting digital libraries risk shrinking public access to historical journalism and web records.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Anti-AI restrictions on digital libraries threaten public access to the web's historical record.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.eff.org/deeplinks/2026/03/blocking-internet-archive-wont-stop-ai-it-will-erase-webs-historical-record",
@@ -30,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:51Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-6e597177b4c7",
   "slug": "claude-code-on-the-go",
-  "title": "Claude Code On-the-Go",
+  "title": "Developer runs 6 Claude Code agents in parallel from an iPhone",
   "date": "2026-01-04T19:48:20Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "iphone",
+    "tailscale",
+    "mosh"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on Granda | Ideas & Code, a developer set up 6 Claude Code agents to run simultaneously from an iPhone. The workflow combines a cloud virtual machine, Tailscale, mosh, and push notifications to support asynchronous software development from any location.",
+  "key_points": [
+    "Six Claude Code agents operate concurrently using a setup controlled from an iPhone",
+    "The workflow relies on a cloud VM, Tailscale, mosh, and push notifications for remote access"
+  ],
+  "why_it_matters": "Developers can manage multiple coding agents asynchronously from mobile devices without being tied to a desktop workstation.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Mobile workflows for coding agents expand developer flexibility and asynchronous productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://granda.org/en/2026/01/02/claude-code-on-the-go/",
@@ -33,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:40Z"
 }

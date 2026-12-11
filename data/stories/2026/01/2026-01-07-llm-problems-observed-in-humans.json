@@ -1,13 +1,23 @@
 {
   "id": "s-18846c0a140f",
   "slug": "llm-problems-observed-in-humans",
-  "title": "LLM Problems Observed in Humans",
+  "title": "LLM problems observed in humans",
   "date": "2026-01-07T15:36:25Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "embd.cc"
+  ],
+  "summary": "A post published on embd.cc examines how issues commonly associated with large language models are also observed in humans.",
+  "key_points": [
+    "A post on embd.cc compares problems seen in large language models to human behavior"
+  ],
+  "why_it_matters": "Comparing language model flaws with human cognition can help researchers and users better evaluate where automated systems fall short.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Studying parallels between human and model errors can improve how people understand and evaluate AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://embd.cc/llm-problems-observed-in-humans",
@@ -26,6 +36,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:35Z"
 }

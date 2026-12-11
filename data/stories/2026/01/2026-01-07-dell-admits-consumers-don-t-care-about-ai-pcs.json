@@ -1,13 +1,25 @@
 {
   "id": "s-8b0c47f7b66f",
   "slug": "dell-admits-consumers-don-t-care-about-ai-pcs",
-  "title": "Dell admits consumers don't care about AI PCs",
+  "title": "Dell says consumers are not buying PCs for AI features",
   "date": "2026-01-07T15:46:07Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "dell",
+    "pc gamer"
+  ],
+  "summary": "Dell acknowledged that consumers are not making PC purchasing decisions based on AI capabilities, according to PC Gamer. The company noted this takeaway reflects what it observed over the past year from consumer buying behavior.",
+  "key_points": [
+    "Dell stated that consumers are not buying PCs based on AI features",
+    "The observation comes from Dell's review of consumer demand over the past year"
+  ],
+  "why_it_matters": "Weak consumer interest in AI PCs could force hardware makers to rethink how they market and price new computers.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Consumer skepticism may push hardware makers to focus on practical utility rather than marketing hype.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.pcgamer.com/hardware/dells-ces-2026-chat-was-the-most-pleasingly-un-ai-briefing-ive-had-in-maybe-5-years/",
@@ -30,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:35Z"
 }

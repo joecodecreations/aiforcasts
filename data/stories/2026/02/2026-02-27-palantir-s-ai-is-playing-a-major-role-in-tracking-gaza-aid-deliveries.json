@@ -1,15 +1,27 @@
 {
   "id": "s-64332d8f7a41",
   "slug": "palantir-s-ai-is-playing-a-major-role-in-tracking-gaza-aid-deliveries",
-  "title": "Palantir's AI Is Playing a Major Role in Tracking Gaza Aid Deliveries",
+  "title": "Palantir AI plays a major role in tracking Gaza aid deliveries",
   "date": "2026-02-27T00:53:57Z",
   "category": "policy",
   "tags": [
-    "palantir"
+    "palantir",
+    "gaza",
+    "israel"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Palantir's AI is playing a central part in tracking aid deliveries in Gaza, dropsitenews.com reports. As Israel bans NGOs, the outlet says the U.S. is shifting Gaza aid delivery to private companies pursuing their own agendas.",
+  "key_points": [
+    "Palantir AI is used to track Gaza aid deliveries",
+    "Israel is banning NGOs from the aid role",
+    "U.S. is shifting delivery work to private companies"
+  ],
+  "why_it_matters": "Private AI firms gaining control of wartime aid logistics raises accountability and agenda risks.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Private AI tracking wartime aid as NGOs are barred concentrates opaque power",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.dropsitenews.com/p/palantir-ai-gaza-humanitarian-aid-cmcc-srs-ngos-banned-israel",
@@ -32,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:26Z"
 }

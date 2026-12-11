@@ -1,17 +1,25 @@
 {
   "id": "s-e2d6ea22ae2e",
   "slug": "show-hn-i-wrote-a-c-ray-tracer-from-scratch-without-ai",
-  "title": "Show HN: I wrote a C++ ray tracer from scratch without AI",
+  "title": "C++ path tracer built without AI or third-party libraries",
   "date": "2026-06-15T09:34:10Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "luz",
+    "themartiano",
+    "c++",
+    "github"
+  ],
+  "summary": "According to a GitHub project by themartiano, a C++ path tracer named luz was built entirely by hand. The codebase depends on no outside libraries and was made without AI help.",
+  "key_points": [
+    "themartiano/luz is a hand-built C++ path tracer on GitHub",
+    "The project uses no outside libraries and no AI tools"
+  ],
+  "why_it_matters": "It shows complex graphics software can still ship as open code without AI assistance.",
   "outlook": {
     "side": "good",
-    "score": 5,
-    "why": "Human-built ray tracer without AI shows non-AI craft still viable",
+    "score": 12,
+    "why": "Open graphics code released without depending on AI tools",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:54Z"
 }

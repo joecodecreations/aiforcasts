@@ -1,15 +1,27 @@
 {
   "id": "s-a99b9ce74e52",
   "slug": "ex-github-ceo-launches-a-new-developer-platform-for-ai-agents",
-  "title": "Ex-GitHub CEO launches a new developer platform for AI agents",
+  "title": "Former GitHub CEO launches Entire with $60 million seed round",
   "date": "2026-02-10T15:44:47Z",
-  "category": "open-source",
+  "category": "funding",
   "tags": [
+    "entire",
+    "checkpoints",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A former GitHub CEO has launched Entire, a developer platform built for AI agents, according to an announcement from the company. Entire raised a $60 million seed round and released its initial product, named Checkpoints.",
+  "key_points": [
+    "Entire is a new developer platform created by a former GitHub CEO",
+    "The company announced a $60 million seed funding round",
+    "Entire shipped its first product, called Checkpoints"
+  ],
+  "why_it_matters": "Substantial early funding for agent-focused developer infrastructure signals growing investment in tools designed specifically for building and managing AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New developer tooling for AI agents supports more structured and reliable software workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://entire.io/blog/hello-entire-world/",
@@ -32,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:13Z"
 }

@@ -3,18 +3,24 @@
   "slug": "s-p-500-rejects-spacex-also-blocking-entry-for-openai-and-anthropic",
   "title": "S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic",
   "date": "2026-06-06T04:38:36Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
+    "spacex",
     "openai",
-    "anthropic"
+    "anthropic",
+    "s&p 500"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The S&P 500 has rejected SpaceX, a move that also blocks OpenAI and Anthropic from the index, Ars Technica reports. SpaceX will not gain simple access to billions of dollars from passive investors through that listing.",
+  "key_points": [
+    "S&P 500 rejected SpaceX for index inclusion",
+    "The decision also blocks OpenAI and Anthropic",
+    "SpaceX loses easy access to passive investor billions"
+  ],
+  "why_it_matters": "Major AI-linked firms stay outside an index that channels large passive investment flows.",
   "outlook": {
-    "side": "good",
-    "score": 5,
-    "why": "S&P 500 index decision limits immediate passive-fund concentration into major AI companies",
+    "side": "bad",
+    "score": -10,
+    "why": "Major AI firms blocked from easy passive index capital",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

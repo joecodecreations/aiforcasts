@@ -10,9 +10,19 @@
     "nvidia",
     "softbank"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has raised $110 billion at a $730 billion pre-money valuation, TechCrunch reports. Amazon is investing $50 billion, and Nvidia and SoftBank are each putting in $30 billion.",
+  "key_points": [
+    "OpenAI raised $110 billion in new funding",
+    "Pre-money valuation stands at $730 billion",
+    "Amazon invested $50 billion; Nvidia and SoftBank $30 billion each"
+  ],
+  "why_it_matters": "The round concentrates vast capital and cloud-chip influence around one leading AI lab.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Large funding expands AI capacity while further concentrating industry power",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/",
@@ -35,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:26Z"
 }

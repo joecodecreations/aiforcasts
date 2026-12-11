@@ -3,11 +3,22 @@
   "slug": "what-ai-coding-costs-you",
   "title": "What AI coding costs you",
   "date": "2026-02-28T13:05:03Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tom wojcik"
+  ],
+  "summary": "According to Tom Wojcik, prolonged use of AI by programmers carries costs that may not be measured well. The piece asks how that usage affects coders and whether those effects are tracked at all.",
+  "key_points": [
+    "Tom Wojcik examines long-term AI use among programmers",
+    "Focus is on effects on coders and whether costs are tracked"
+  ],
+  "why_it_matters": "Teams that rely on AI coding tools need a clearer picture of hidden costs to developers.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Untracked costs of AI coding may harm developer wellbeing and productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tomwojcik.com/posts/2026-02-15/finding-the-right-amount-of-ai/",
@@ -26,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:37Z"
 }

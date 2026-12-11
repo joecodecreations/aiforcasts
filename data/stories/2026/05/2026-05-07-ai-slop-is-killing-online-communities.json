@@ -5,13 +5,15 @@
   "date": "2026-05-07T18:46:25Z",
   "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post titled AI Slop is Killing Online Communities argues that AI slop is undermining online communities. The publication highlights the negative effect of this content on online groups.",
+  "key_points": [
+    "A published piece argues that AI slop is killing online communities"
+  ],
+  "why_it_matters": "Widespread AI slop threatens the health of online spaces where users and AI developers rely on human discussion.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "AI-generated slop degrades online communities and information quality",
+    "score": -25,
+    "why": "AI-generated slop degrades online communities and weakens spaces for human interaction.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +38,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:54Z"
 }

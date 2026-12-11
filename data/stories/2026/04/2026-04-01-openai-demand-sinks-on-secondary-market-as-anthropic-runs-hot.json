@@ -3,14 +3,23 @@
   "slug": "openai-demand-sinks-on-secondary-market-as-anthropic-runs-hot",
   "title": "OpenAI demand sinks on secondary market as Anthropic runs hot",
   "date": "2026-04-01T14:26:16Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Bloomberg, demand for OpenAI shares has weakened on the secondary market while Anthropic has drawn stronger interest. The report contrasts cooler secondary trading in OpenAI with hotter demand for Anthropic.",
+  "key_points": [
+    "Bloomberg reports softer secondary-market demand for OpenAI",
+    "Anthropic is seeing stronger secondary-market interest"
+  ],
+  "why_it_matters": "Secondary trading shifts can change how private AI labs raise money and how investors price them.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Investor interest spreading beyond one lab points to more competition",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bloomberg.com/news/articles/2026-04-01/openai-demand-sinks-on-secondary-market-as-anthropic-runs-hot",
@@ -29,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

@@ -1,19 +1,25 @@
 {
   "id": "s-630e2194d1ae",
   "slug": "meta-confirms-1000s-of-instagram-accounts-were-hacked-by-abusing-its-ai",
-  "title": "Meta confirms 1000s of Instagram accounts were hacked by abusing its AI chatbot",
+  "title": "Meta confirms thousands of Instagram accounts hacked via its AI chatbot",
   "date": "2026-06-06T18:35:27Z",
   "category": "hacking",
   "tags": [
-    "meta"
+    "meta",
+    "instagram",
+    "meta ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta confirmed that thousands of Instagram accounts were taken over after attackers tricked its Meta AI chatbot into resetting passwords on accounts that lacked two-factor authentication. Meta has fixed the flaw that let the chatbot be used that way to seize those accounts.",
+  "key_points": [
+    "Thousands of Instagram accounts were compromised through Meta AI",
+    "Attackers reset passwords on accounts without two-factor authentication",
+    "Meta has fixed the chatbot password-reset flaw"
+  ],
+  "why_it_matters": "AI assistants tied to account recovery can become a path for widespread takeovers when authentication is weak.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Abuse of Meta's AI chatbot enabled attackers to compromise thousands of Instagram accounts",
+    "score": -55,
+    "why": "Chatbot abuse enabled mass Instagram account takeovers",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

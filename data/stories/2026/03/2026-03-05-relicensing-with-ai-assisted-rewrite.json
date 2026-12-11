@@ -1,13 +1,27 @@
 {
   "id": "s-56eefd10236e",
   "slug": "relicensing-with-ai-assisted-rewrite",
-  "title": "Relicensing with AI-Assisted Rewrite",
+  "title": "Relicensing chardet v7.0.0 with an AI-assisted rewrite sparks legal debate",
   "date": "2026-03-05T05:07:33Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "chardet",
+    "lgpl",
+    "mit",
+    "tuan-anh tran"
+  ],
+  "summary": "A post by Tuan-Anh Tran examines the controversy surrounding chardet v7.0.0 and the practice of relicensing software through AI-assisted rewrites. The analysis focuses on whether rewriting a codebase with AI can legally shift a library from the LGPL license to the MIT license.",
+  "key_points": [
+    "Tuan-Anh Tran analyzed the controversy over relicensing chardet v7.0.0",
+    "The debate centers on whether AI-assisted rewrites can legally change a library from LGPL to MIT"
+  ],
+  "why_it_matters": "Clarifying whether AI rewrites can alter open-source licenses will affect legal compliance and licensing enforcement across the software ecosystem.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Using AI rewrites to bypass open-source licenses threatens legal clarity and trust in software licensing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tuananh.net/2026/03/05/relicensing-with-ai-assisted-rewrite/",
@@ -30,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:41Z"
 }

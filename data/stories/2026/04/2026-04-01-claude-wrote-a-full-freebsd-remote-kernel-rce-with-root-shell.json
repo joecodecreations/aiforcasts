@@ -3,14 +3,25 @@
   "slug": "claude-wrote-a-full-freebsd-remote-kernel-rce-with-root-shell",
   "title": "Claude wrote a full FreeBSD remote kernel RCE with root shell",
   "date": "2026-04-01T05:21:48Z",
-  "category": "security",
+  "category": "hacking",
   "tags": [
     "claude",
+    "freebsd",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub publication, Claude produced a full FreeBSD remote kernel RCE that yields a root shell. The write-up presents the exploit as authored by the model.",
+  "key_points": [
+    "Claude generated a FreeBSD remote kernel RCE",
+    "The exploit is described as delivering a root shell",
+    "Account appears on GitHub under a publications project"
+  ],
+  "why_it_matters": "Models that can write kernel-level remote exploits raise the bar for defenders securing critical systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "AI-authored kernel RCE with root access enables serious system compromise",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/califio/publications/blob/main/MADBugs/CVE-2026-4747/write-up.md",
@@ -33,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

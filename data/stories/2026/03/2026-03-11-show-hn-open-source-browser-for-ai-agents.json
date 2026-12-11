@@ -1,16 +1,29 @@
 {
   "id": "s-9c955a5476a8",
   "slug": "show-hn-open-source-browser-for-ai-agents",
-  "title": "Show HN: Open-source browser for AI agents",
+  "title": "Open-source browser for AI agents",
   "date": "2026-03-11T14:39:30Z",
   "category": "open-source",
   "tags": [
+    "theredsix",
+    "agent-browser-protocol",
     "claude",
-    "codex"
+    "codex",
+    "opencode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "theredsix/agent-browser-protocol is an open-source browser built for AI agents, with deterministic automation. It works with Claude, Codex, and OpenCode.",
+  "key_points": [
+    "theredsix/agent-browser-protocol is open-source agent browser tooling",
+    "It offers deterministic browser automation for agents",
+    "It works with Claude, Codex, and OpenCode"
+  ],
+  "why_it_matters": "Builders get a shared open browser layer for agents instead of ad hoc automation stacks.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Open agent browser tooling widens access to deterministic automation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/theredsix/agent-browser-protocol",
@@ -33,6 +46,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:03Z"
 }

@@ -6,16 +6,20 @@
   "category": "companies",
   "tags": [
     "openai",
-    "codex",
-    "aws"
+    "aws",
+    "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has put its frontier models and Codex on Amazon Web Services for general use. Companies can build with OpenAI inside the cloud setup, governance tools, and purchasing paths they already run on AWS. The firm says that path should help teams leave early trials behind and reach production sooner.",
+  "key_points": [
+    "OpenAI frontier models and Codex are generally available on AWS",
+    "Enterprises can pair OpenAI with existing AWS controls and buying paths",
+    "The launch aims to speed the move from trials to live use"
+  ],
+  "why_it_matters": "Enterprise teams already on AWS gain a simpler route to deploy OpenAI models and Codex under familiar cloud controls.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Availability of frontier models and Codex on AWS widens developer access",
+    "score": 20,
+    "why": "Broader cloud access lets more enterprises adopt OpenAI tools",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:20Z"
 }

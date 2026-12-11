@@ -5,11 +5,21 @@
   "date": "2026-01-09T10:27:11Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "mcp",
+    "model context protocol"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on tombedor.dev says Model Context Protocol has become a popular standard for wiring AI tools together, yet argues that surge will not last. The author expects MCP's moment as the default integration layer to fade.",
+  "key_points": [
+    "Model Context Protocol has become a common AI integration standard",
+    "tombedor.dev argues that popularity will not last"
+  ],
+  "why_it_matters": "Teams adopting MCP as core infrastructure may need fallback plans if the standard loses momentum.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Opinion piece on whether a popular AI integration standard will endure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tombedor.dev/mcp-is-a-fad/",
@@ -32,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:53Z"
 }

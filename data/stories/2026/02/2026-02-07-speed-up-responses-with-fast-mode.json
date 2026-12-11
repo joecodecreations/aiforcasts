@@ -1,16 +1,27 @@
 {
   "id": "s-b1c5d419198e",
   "slug": "speed-up-responses-with-fast-mode",
-  "title": "Speed up responses with fast mode",
+  "title": "Claude Code adds fast mode for Opus and Fable",
   "date": "2026-02-07T18:08:23Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code",
+    "opus",
+    "fable"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude Code can return quicker Opus and Fable replies when users turn on fast mode with the /fast toggle.",
+  "key_points": [
+    "Anthropic added a fast mode option inside Claude Code",
+    "The /fast toggle targets quicker Opus and Fable replies"
+  ],
+  "why_it_matters": "Developers using Claude Code can spend less time waiting on Opus and Fable replies.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Faster assistant replies mildly improve day-to-day coding productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/fast-mode",
@@ -33,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:41Z"
 }

@@ -5,15 +5,19 @@
   "date": "2026-06-01T16:00:40Z",
   "category": "funding",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "sec"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has confidentially filed a draft S-1 registration statement with the Securities and Exchange Commission, according to an announcement from the company.",
+  "key_points": [
+    "Anthropic submitted a draft S-1 registration statement",
+    "The filing with the Securities and Exchange Commission was made confidentially"
+  ],
+  "why_it_matters": "A confidential SEC registration filing signals a formal regulatory step for one of the leading AI companies.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "IPO filing step brings greater financial transparency to a major AI developer",
+    "why": "Formal SEC filings move a major AI lab toward greater financial transparency.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

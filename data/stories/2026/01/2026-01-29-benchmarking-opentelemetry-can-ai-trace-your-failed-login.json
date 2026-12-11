@@ -1,13 +1,25 @@
 {
   "id": "s-a1a560c0255c",
   "slug": "benchmarking-opentelemetry-can-ai-trace-your-failed-login",
-  "title": "Benchmarking OpenTelemetry: Can AI trace your failed login?",
+  "title": "AI models struggle to instrument code with OpenTelemetry in benchmark",
   "date": "2026-01-29T15:37:21Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "quesma",
+    "opentelemetry"
+  ],
+  "summary": "Quesma evaluated 14 AI models across 11 programming languages to test how well they instrument code using OpenTelemetry, a widely used open-source observability standard. Despite vendor claims around AI site reliability engineering, even the top-performing models had difficulty completing the task.",
+  "key_points": [
+    "Quesma benchmarked 14 AI models across 11 different programming languages",
+    "Top models struggled to add OpenTelemetry instrumentation to code"
+  ],
+  "why_it_matters": "Teams evaluating AI site reliability tools may find that current models still fall short on standard observability tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Independent benchmarks clarify real-world model limits and help engineering teams avoid premature reliance.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://quesma.com/blog/introducing-otel-bench/",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:40Z"
 }

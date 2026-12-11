@@ -4,10 +4,21 @@
   "title": "AI is going to kill app subscriptions",
   "date": "2026-02-15T15:21:08Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nichehunt"
+  ],
+  "summary": "According to nichehunt.app, artificial intelligence is poised to undermine the app subscription model. The piece frames AI as a force that could replace or reduce the need for paid recurring app access.",
+  "key_points": [
+    "nichehunt.app argues AI will undermine app subscription businesses",
+    "The claim centers on AI reducing demand for paid recurring apps"
+  ],
+  "why_it_matters": "Builders and buyers of consumer apps may face pressure as AI tools compete with subscription products.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Cheaper or less locked-in access to software would favor everyday users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nichehunt.app/blog/ai-going-to-kill-app-subscriptions",
@@ -26,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:55Z"
 }

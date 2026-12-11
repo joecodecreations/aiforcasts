@@ -1,13 +1,27 @@
 {
   "id": "s-16425bb1024e",
   "slug": "ai-should-not-replace-people-at-atlassian-says-ceo",
-  "title": "AI should not replace people at Atlassian, says CEO",
+  "title": "Atlassian CEO says AI should not replace people amid 1,600 layoffs",
   "date": "2026-03-12T15:36:53Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "atlassian",
+    "cannon-brookes",
+    "ix magazin"
+  ],
+  "summary": "According to iX Magazin, Atlassian CEO Cannon-Brookes says AI should not replace people at the company. The same report says Atlassian is still cutting 1,600 jobs to fund AI investments.",
+  "key_points": [
+    "CEO Cannon-Brookes says AI should not replace Atlassian staff",
+    "Atlassian is laying off 1,600 people",
+    "The cuts are tied to funding AI investments"
+  ],
+  "why_it_matters": "Large AI spending paired with layoffs shows how automation budgets can shrink headcount.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Thousands of layoffs tied to AI investment point to job displacement",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.heise.de/en/news/Atlassian-CEO-AI-doesn-t-replace-people-here-but-we-re-firing-them-anyway-11208758.html",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:46Z"
 }

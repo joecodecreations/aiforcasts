@@ -1,14 +1,24 @@
 {
   "id": "s-a5a8d1b66733",
   "slug": "planting-undetectable-backdoors-in-machine-learning-models",
-  "title": "Planting Undetectable Backdoors in Machine Learning Models",
+  "title": "Planting undetectable backdoors in machine learning models",
   "date": "2022-04-17T21:46:48Z",
   "category": "hacking",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "An arXiv paper shows a malicious training provider can insert a hidden backdoor into a classifier. The compromised model looks normal in ordinary use, yet the attacker keeps a way to change any classification. High training cost and expertise, the authors note, often lead users to outsource learning.",
+  "key_points": [
+    "A malicious learner can plant a hidden backdoor in a classifier",
+    "The backdoored model appears normal in ordinary use",
+    "The attacker retains a way to flip any classification",
+    "Outsourced training is a setting the paper highlights"
+  ],
+  "why_it_matters": "Anyone who outsources model training faces a risk that a provider could hide remote control of outputs.",
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "Undetectable training backdoors enable secret control of classifiers after outsourcing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2204.06974",
@@ -27,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:55Z"
 }

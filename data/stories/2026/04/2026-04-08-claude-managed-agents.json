@@ -1,16 +1,25 @@
 {
   "id": "s-7d87eee20208",
   "slug": "claude-managed-agents",
-  "title": "Claude Managed Agents",
+  "title": "Anthropic introduces Claude Managed Agents",
   "date": "2026-04-08T17:04:40Z",
   "category": "products",
   "tags": [
-    "claude",
-    "anthropic"
+    "anthropic",
+    "claude managed agents"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic released Claude Managed Agents, APIs for creating and running cloud-hosted agents. The company frames the suite as composable pieces meant for large-scale deployment.",
+  "key_points": [
+    "Claude Managed Agents is Anthropic's API suite for cloud-hosted agents",
+    "The tools are described as composable and built for scale"
+  ],
+  "why_it_matters": "Developers get Anthropic APIs to build and host agent systems in the cloud.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New agent APIs expand what builders can ship with Anthropic",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/claude-managed-agents",
@@ -33,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:45Z"
 }

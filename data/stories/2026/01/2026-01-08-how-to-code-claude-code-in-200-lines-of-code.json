@@ -1,17 +1,27 @@
 {
   "id": "s-00596ba02ca2",
   "slug": "how-to-code-claude-code-in-200-lines-of-code",
-  "title": "How to code Claude Code in 200 lines of code",
+  "title": "Guide shows how to build a Claude Code style tool in 200 lines of Python",
   "date": "2026-01-08T19:54:26Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "cursor"
+    "claude code",
+    "cursor",
+    "warp",
+    "python"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A guide published on mihaileric.com walks through building a coding assistant similar to Claude Code, Cursor, and Warp from scratch. The author writes that the core functionality of these tools can be implemented in about 200 lines of Python.",
+  "key_points": [
+    "The mihaileric.com guide builds a basic coding agent from scratch in roughly 200 lines of Python",
+    "The walkthrough compares its core architecture to tools such as Claude Code, Cursor, and Warp"
+  ],
+  "why_it_matters": "Simple open walkthroughs demystify coding agents and make it easier for developers to customize their own workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Accessible educational guides help developers understand and build coding tools themselves.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mihaileric.com/The-Emperor-Has-No-Clothes/",
@@ -34,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:49Z"
 }

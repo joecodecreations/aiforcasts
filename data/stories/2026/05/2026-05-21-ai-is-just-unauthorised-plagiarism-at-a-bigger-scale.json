@@ -1,17 +1,22 @@
 {
   "id": "s-d9480214bfc7",
   "slug": "ai-is-just-unauthorised-plagiarism-at-a-bigger-scale",
-  "title": "AI is just unauthorised plagiarism at a bigger scale",
+  "title": "Blog post argues AI amounts to large-scale unauthorized plagiarism",
   "date": "2026-05-21T13:38:12Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "axel's blog"
+  ],
+  "summary": "An essay on Axel's blog argues that artificial intelligence functions as unauthorized plagiarism on a larger scale. According to the post, AI companies ingest work without the consent of original authors, train systems on that material, and then sell the resulting outputs.",
+  "key_points": [
+    "Axel's blog describes AI training as unauthorized plagiarism at a larger scale",
+    "The author criticizes AI companies for using unconsented work and selling the learned results"
+  ],
+  "why_it_matters": "Ongoing criticism over unconsented training data keeps copyright and creator compensation at the center of debates over commercial AI systems.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Criticizes AI systems as large-scale unauthorized plagiarism harming creators",
+    "score": -20,
+    "why": "Using creators' work without consent for commercial systems raises ongoing fairness and copyright concerns.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:05Z"
 }

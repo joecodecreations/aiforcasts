@@ -5,18 +5,23 @@
   "date": "2026-06-12T17:34:55Z",
   "category": "products",
   "tags": [
-    "gemma-4",
-    "gemma",
-    "qwen3.6",
-    "llama-cpp"
+    "macos",
+    "llama.cpp",
+    "gemma 4 26b-a4b",
+    "qwen3.6 35b-a3b",
+    "pi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kyle Howells Blog published a guide on configuring PI as a local coding agent on macOS using llama.cpp. The setup runs Qwen3.6 35B-A3B alongside Gemma 4 26B-A4B on local hardware, incorporating multimodal capabilities and MTP speculative decoding.",
+  "key_points": [
+    "Kyle Howells Blog details a macOS workflow that pairs llama.cpp with the PI coding agent",
+    "The local configuration supports Qwen3.6 35B-A3B as well as Gemma 4 26B-A4B",
+    "It also covers multimodal features and MTP speculative decoding"
+  ],
+  "why_it_matters": "Practical guides for running local coding agents help developers use open models on personal macOS machines without relying on cloud services.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Shows how to run a local coding agent, expanding private, accessible developer tooling",
+    "score": 15,
+    "why": "Local coding agents give developers more privacy and control over their tools on personal hardware.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:55Z"
 }

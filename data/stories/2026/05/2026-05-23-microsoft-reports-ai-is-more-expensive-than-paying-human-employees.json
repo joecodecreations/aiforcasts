@@ -1,19 +1,23 @@
 {
   "id": "s-b7eec699a3f0",
   "slug": "microsoft-reports-ai-is-more-expensive-than-paying-human-employees",
-  "title": "Microsoft reports AI is more expensive than paying human employees",
+  "title": "Microsoft finds AI can cost more than human employees",
   "date": "2026-05-23T03:44:16Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
     "microsoft"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Fortune report says Microsoft has found AI can cost more than paying people. Companies are pushing staff to adopt the tools, and heavier usage is raising the overall bill.",
+  "key_points": [
+    "Microsoft reportedly finds AI pricier than human payroll in some cases",
+    "Firms push workers to use AI while broader use raises costs",
+    "Fortune covered the rising bill tied to wider adoption"
+  ],
+  "why_it_matters": "Employers planning AI rollouts must budget for usage costs that can exceed labor savings.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Microsoft finds AI costlier than human employees, weakening deployment economics",
+    "score": -20,
+    "why": "AI bills exceeding human pay undercut expected savings from adoption",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:57Z"
 }

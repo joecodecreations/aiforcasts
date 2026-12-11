@@ -1,13 +1,24 @@
 {
   "id": "s-edf81d86ace2",
   "slug": "are-llm-merge-rates-not-getting-better",
-  "title": "Are LLM merge rates not getting better?",
+  "title": "Post questions whether LLM pull request merge rates are improving",
   "date": "2026-03-12T11:49:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "swe-bench"
+  ],
+  "summary": "A post on entropicthoughts.com examines whether pull request merge rates for LLMs are failing to improve. The piece also references a March 2026 discussion with 149 comments noting that many pull requests passing SWE-bench would not be merged.",
+  "key_points": [
+    "An entropicthoughts.com post questions whether LLM merge rates are improving",
+    "A related March 2026 discussion with 149 comments notes many SWE-bench-passing pull requests would not be merged"
+  ],
+  "why_it_matters": "If benchmark-passing code still fails real-world review, engineering teams cannot rely on SWE-bench scores alone to judge coding models.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Stagnant merge rates suggest coding benchmarks may overstate real-world software engineering reliability.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://entropicthoughts.com/no-swe-bench-improvement",
@@ -26,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

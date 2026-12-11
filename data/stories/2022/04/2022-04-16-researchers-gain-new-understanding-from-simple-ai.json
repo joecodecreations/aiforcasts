@@ -1,14 +1,22 @@
 {
   "id": "s-9959d2e7ca8c",
   "slug": "researchers-gain-new-understanding-from-simple-ai",
-  "title": "Researchers Gain New Understanding from Simple AI",
+  "title": "Researchers gain new understanding from simple AI",
   "date": "2022-04-16T15:22:43Z",
-  "category": "science",
+  "category": "safety",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Quanta Magazine reports that researchers are drawing useful lessons from smaller language systems. Large language-processing programs remain difficult to interpret, and the simpler models help reveal how those systems operate.",
+  "key_points": [
+    "Smaller language models can clarify how larger systems work",
+    "Full-scale language programs remain difficult to interpret"
+  ],
+  "why_it_matters": "Interpretability gains help builders and auditors explain how language models reach their outputs.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Progress on interpreting language models supports safer, more transparent systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.quantamagazine.org/researchers-glimpse-how-ai-gets-so-good-at-language-processing-20220414/",
@@ -31,6 +39,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:55Z"
 }

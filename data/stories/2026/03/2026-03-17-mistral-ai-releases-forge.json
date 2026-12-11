@@ -1,15 +1,25 @@
 {
   "id": "s-5245fa05dc47",
   "slug": "mistral-ai-releases-forge",
-  "title": "Mistral AI Releases Forge",
+  "title": "Mistral AI releases Forge for enterprise model building",
   "date": "2026-03-17T21:04:26Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "forge"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI has released Forge, according to an announcement from the company. The new system is designed to let enterprises build frontier-grade AI models grounded in their own proprietary knowledge.",
+  "key_points": [
+    "Mistral AI launched a new enterprise system called Forge",
+    "Forge lets companies build frontier-grade models using proprietary internal knowledge"
+  ],
+  "why_it_matters": "Enterprises gain a dedicated path to tailor high-capability models around private organizational data.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Tools for custom enterprise models can improve workplace productivity and domain accuracy.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/forge",
@@ -32,6 +42,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:10Z"
 }

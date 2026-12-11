@@ -1,18 +1,27 @@
 {
   "id": "s-796493bb5d81",
   "slug": "something-is-afoot-in-the-land-of-qwen",
-  "title": "Something is afoot in the land of Qwen",
+  "title": "Alibaba's Qwen team releases Qwen 3.5 open-weight models",
   "date": "2026-03-04T15:55:34Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
     "qwen",
-    "qwen3.5",
-    "open-weights",
-    "alibaba"
+    "qwen 3.5",
+    "alibaba",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Simon Willison writes about Qwen 3.5, a family of open-weight models from Alibaba's Qwen team issued over recent weeks. He says he has been slow to cover the line and aims to write more on the 3.5 release.",
+  "key_points": [
+    "Qwen 3.5 is an open-weight model family from Alibaba",
+    "Simon Willison is covering the recent Qwen releases"
+  ],
+  "why_it_matters": "Strong open-weight releases give builders capable models without closed-API lock-in.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open-weight Qwen 3.5 models widen accessible model choice",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Mar/4/qwen/",
@@ -31,6 +40,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:56Z"
 }

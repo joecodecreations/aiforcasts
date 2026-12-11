@@ -1,14 +1,25 @@
 {
   "id": "s-e7c316f3a228",
   "slug": "deep-learning-poised-to-blow-up-famed-fluid-equations",
-  "title": "Deep Learning Poised to ‘Blow Up’ Famed Fluid Equations",
+  "title": "Deep learning could help prove blowup in Euler's fluid equations",
   "date": "2022-04-13T08:41:13Z",
-  "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "math",
+  "tags": [
+    "euler's fluid equations",
+    "quanta magazine"
+  ],
+  "summary": "Researchers are using a new machine learning approach to tackle a centuries-old problem in Euler's fluid equations, according to Quanta Magazine. Mathematicians have long tried to prove that the equations can yield nonsensical results, and some now expect a proof of blowup soon.",
+  "key_points": [
+    "Mathematicians have spent centuries trying to prove blowup in Euler's fluid equations",
+    "A new machine learning method has researchers expecting a breakthrough soon, Quanta Magazine reports"
+  ],
+  "why_it_matters": "Machine learning is emerging as a practical tool for tackling long-standing theoretical problems in mathematics and physics.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Using deep learning to advance centuries-old math problems expands human scientific knowledge.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.quantamagazine.org/deep-learning-poised-to-blow-up-famed-fluid-equations-20220412/",
@@ -31,6 +42,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:15Z"
 }

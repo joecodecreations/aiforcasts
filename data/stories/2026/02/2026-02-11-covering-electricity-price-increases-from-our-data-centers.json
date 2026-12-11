@@ -1,16 +1,25 @@
 {
   "id": "s-b1e4f3630bea",
   "slug": "covering-electricity-price-increases-from-our-data-centers",
-  "title": "Covering electricity price increases from our data centers",
+  "title": "Anthropic to cover electricity price rises tied to its data centers",
   "date": "2026-02-11T21:12:59Z",
   "category": "hardware",
   "tags": [
-    "data-centers",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says it will absorb higher household power bills linked to its facilities. The pledge also covers spending on grid upgrades and new generation capacity, according to the company.",
+  "key_points": [
+    "Anthropic will pay for household power bill rises linked to its facilities",
+    "Pledge includes grid upgrades and new power generation",
+    "Company published the commitment on its own site"
+  ],
+  "why_it_matters": "Data-center power demand can raise local bills, so who pays those costs shapes public acceptance of AI buildouts.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Company absorbs household power-cost burdens tied to its facilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
@@ -29,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:21Z"
 }

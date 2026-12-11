@@ -3,11 +3,25 @@
   "slug": "ai-can-10x-developers-in-creating-tech-debt",
   "title": "AI can 10x developers in creating tech debt",
   "date": "2026-01-24T02:40:40Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "turintech",
+    "michael parker",
+    "stack overflow"
+  ],
+  "summary": "Michael Parker, VP of Engineering at TurinTech, spoke with Ryan on stackoverflow.blog about AI-generated technical debt. The discussion covers how AI coding tools can multiply technical debt by 10x while delivering uneven productivity gains. Parker and Ryan also examine how engineering teams are adapting their roles to these shifts and how concerned developers can keep enjoying their work.",
+  "key_points": [
+    "TurinTech engineering leader Michael Parker discussed AI-generated technical debt on stackoverflow.blog",
+    "The conversation highlighted uneven productivity results from current AI development tools",
+    "Engineering teams are adjusting their roles and workflows in response to AI adoption"
+  ],
+  "why_it_matters": "Software teams adopting AI tools face faster accumulation of technical debt alongside shifting developer roles and uneven productivity gains.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Faster accumulation of technical debt and uneven productivity gains can strain software engineering teams.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stackoverflow.blog/2026/01/23/ai-can-10x-developers-in-creating-tech-debt/",
@@ -30,6 +44,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:33Z"
 }

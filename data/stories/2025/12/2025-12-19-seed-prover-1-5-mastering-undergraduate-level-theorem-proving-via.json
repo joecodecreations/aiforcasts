@@ -4,10 +4,25 @@
   "title": "Seed-Prover 1.5: Mastering Undergraduate-Level Theorem Proving via Learning from Experience",
   "date": "2025-12-19T00:00:00Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "seed-prover 1.5",
+    "lean",
+    "arxiv"
+  ],
+  "summary": "Researchers introduce Seed-Prover 1.5, a model built for formal theorem proving in languages such as Lean. An arXiv paper says large language models now write stronger informal math proofs, yet formal proving at undergraduate level and above is still hard and costly. Seed-Prover 1.5 aims to close that gap by learning from experience.",
+  "key_points": [
+    "Seed-Prover 1.5 targets formal proofs in systems such as Lean",
+    "Undergraduate-level formal proving with LLMs remains hard and costly",
+    "The approach relies on learning from experience",
+    "The work appears in an arXiv paper"
+  ],
+  "why_it_matters": "Stronger formal provers can help mathematicians and engineers verify undergraduate-level and harder proofs with less compute waste.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Formal math proving progress aids reliable science and verification tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.17260",
@@ -26,6 +41,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:06Z"
 }

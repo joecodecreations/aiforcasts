@@ -1,0 +1,32 @@
+{
+  "id": "s-258d1a4cace4",
+  "slug": "pmet-precise-model-editing-in-a-transformer",
+  "title": "PMET: Precise Model Editing in a Transformer",
+  "date": "2023-08-27T18:35:14Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2308.08742",
+      "title": "PMET: Precise Model Editing in a Transformer",
+      "publisher": "arXiv",
+      "date": "2023-08-27T18:35:14Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37285396",
+    "hn_points": 119,
+    "hn_comments": 13,
+    "feed_ids": [],
+    "description": "Model editing techniques modify a minor proportion of knowledge in Large Language Models (LLMs) at a relatively low cost, which have demonstrated notable success. Existing methods assume Transformer Layer (TL) hidden states are values of key-value memories of the Feed-Forward Network (FFN). They usually optimize the TL hidden states to memorize target knowledge and use it to update the weights…"
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:09:40Z"
+}

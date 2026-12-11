@@ -1,16 +1,27 @@
 {
   "id": "s-05818c9ca9c5",
   "slug": "health-nz-staff-told-to-stop-using-chatgpt-to-write-clinical-notes",
-  "title": "Health NZ staff told to stop using ChatGPT to write clinical notes",
+  "title": "Health NZ staff told to stop using ChatGPT for clinical notes",
   "date": "2026-03-25T20:58:43Z",
   "category": "biology",
   "tags": [
+    "health nz",
     "chatgpt",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Health NZ has told staff to stop drafting clinical notes with free AI tools such as ChatGPT and Gemini, RNZ reports. The agency says workers were found doing so and that the practice could bring formal disciplinary action.",
+  "key_points": [
+    "Health NZ barred free AI tools for writing clinical notes",
+    "ChatGPT and Gemini were among tools staff had used",
+    "Agency warns the practice can bring disciplinary action"
+  ],
+  "why_it_matters": "Bars unapproved chatbots from clinical documentation where patient safety and privacy are at stake.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Health system curbs risky unapproved AI use in clinical notes",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.rnz.co.nz/news/national/590645/health-nz-staff-told-to-stop-using-chatgpt-to-write-clinical-notes",
@@ -33,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:01Z"
 }

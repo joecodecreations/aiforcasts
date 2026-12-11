@@ -1,20 +1,25 @@
 {
   "id": "s-2b0d9d89718d",
   "slug": "anthropic-please-ship-an-official-claude-desktop-for-linux",
-  "title": "Anthropic, please ship an official Claude Desktop for Linux",
+  "title": "GitHub feature request asks Anthropic for official Claude Desktop on Linux",
   "date": "2026-06-07T13:06:52Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "anthropic",
-    "claude"
+    "claude desktop",
+    "linux",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A feature request posted on GitHub asks Anthropic to release an official version of Claude Desktop for Linux. The submission indicates that users are seeking native Linux support from the company.",
+  "key_points": [
+    "A GitHub user filed a single-feature request asking Anthropic for Claude Desktop on Linux",
+    "The request notes that no identical official feature request was found beforehand"
+  ],
+  "why_it_matters": "Official Linux support would let developers and desktop users on open-source operating systems run Claude Desktop natively.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "User demand for official Linux support points to wider cross-platform AI accessibility",
+    "score": 5,
+    "why": "User demand for official Linux support reflects interest in broader cross-platform access to AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:04Z"
 }

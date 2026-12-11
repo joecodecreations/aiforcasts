@@ -5,13 +5,23 @@
   "date": "2026-03-20T00:22:08Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "anthropic",
+    "claude code",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says Claude Code can take live inputs through channels, including messages, alerts, and webhooks from an MCP server. CI outcomes, chat traffic, and monitoring signals can be forwarded so Claude can respond while the user is away.",
+  "key_points": [
+    "Channels feed live inputs into active Claude Code sessions",
+    "MCP servers can send messages, alerts, and webhooks",
+    "CI, chat, and monitoring events can reach Claude remotely"
+  ],
+  "why_it_matters": "Coding agents can keep working from CI and monitoring signals when developers are offline.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Agents can act on CI and alerts without constant supervision",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/channels",
@@ -34,6 +44,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:42Z"
 }

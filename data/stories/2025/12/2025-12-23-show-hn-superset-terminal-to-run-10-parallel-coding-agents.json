@@ -1,17 +1,28 @@
 {
   "id": "s-46350d59aef1",
   "slug": "show-hn-superset-terminal-to-run-10-parallel-coding-agents",
-  "title": "Show HN: Superset – Terminal to run 10 parallel coding agents",
+  "title": "Paradev, formerly Superset, runs 10 parallel coding agents in a terminal",
   "date": "2025-12-23T19:52:30Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "paradev",
+    "superset",
+    "claude code",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Paradev, formerly known as Superset, is an open-source terminal workspace for running up to 10 coding agents in parallel. According to Paradev, the tool supports Claude Code, Codex, and other agents on separate branches either locally or in the cloud.",
+  "key_points": [
+    "Paradev was formerly called Superset and is an open-source workspace",
+    "It runs up to 10 coding agents in parallel on separate branches",
+    "Supported tools include Claude Code, Codex, and other agents locally or in the cloud"
+  ],
+  "why_it_matters": "Parallel agent workspaces let software developers run multiple coding tasks at once without branch conflicts.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source tools for managing parallel coding agents improve developer productivity and workflow control.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://superset.sh/",
@@ -34,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:44Z"
 }

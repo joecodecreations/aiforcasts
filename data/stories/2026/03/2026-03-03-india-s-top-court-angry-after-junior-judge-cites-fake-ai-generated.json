@@ -4,10 +4,21 @@
   "title": "India's top court angry after junior judge cites fake AI-generated orders",
   "date": "2026-03-03T12:13:40Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "india"
+  ],
+  "summary": "According to the BBC, India's highest court reacted with anger when a junior judge relied on fabricated rulings produced by AI. The broadcaster says similar problems have lately interfered with legal hearings in India and in other countries.",
+  "key_points": [
+    "India's top court faulted a junior judge for citing fabricated AI orders",
+    "BBC reports AI-related disruptions in courtrooms in India and other countries"
+  ],
+  "why_it_matters": "Courts and lawyers face concrete risk when AI invents false rulings that enter judicial work.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Fabricated AI court orders entering judicial work point toward deception and institutional harm.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bbc.com/news/articles/c178zzw780xo",
@@ -30,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

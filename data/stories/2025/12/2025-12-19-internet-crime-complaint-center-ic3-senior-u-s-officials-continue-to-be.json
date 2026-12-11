@@ -1,13 +1,25 @@
 {
   "id": "s-99a616e587ce",
   "slug": "internet-crime-complaint-center-ic3-senior-u-s-officials-continue-to-be",
-  "title": "Internet Crime Complaint Center (IC3) | Senior U.S. Officials Continue to be Impersonated in Malicious Messaging Campaign",
+  "title": "IC3 warns of ongoing impersonation of senior U.S. officials in malicious messages",
   "date": "2025-12-19T00:00:00Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "ic3",
+    "internet crime complaint center"
+  ],
+  "summary": "The Internet Crime Complaint Center reported on ic3.gov that senior U.S. officials continue to be impersonated as part of a malicious messaging campaign.",
+  "key_points": [
+    "IC3 issued a notice on ic3.gov about impersonation of senior U.S. officials",
+    "The impersonation is occurring through an ongoing malicious messaging campaign"
+  ],
+  "why_it_matters": "Ongoing impersonation campaigns targeting government figures highlight persistent security risks in digital communications.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Malicious campaigns impersonating senior U.S. officials pose ongoing fraud and security risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ic3.gov/PSA/2025/PSA251219",
@@ -26,6 +38,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:07Z"
 }

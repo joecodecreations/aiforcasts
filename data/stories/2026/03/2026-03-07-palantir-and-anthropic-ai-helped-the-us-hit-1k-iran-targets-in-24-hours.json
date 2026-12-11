@@ -3,14 +3,25 @@
   "slug": "palantir-and-anthropic-ai-helped-the-us-hit-1k-iran-targets-in-24-hours",
   "title": "Palantir and Anthropic AI helped the US hit 1k Iran targets in 24 hours",
   "date": "2026-03-07T13:28:48Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "palantir",
-    "anthropic"
+    "anthropic",
+    "us",
+    "iran"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from moneycontrol.com, AI systems from Palantir and Anthropic assisted the US in striking 1,000 targets in Iran within 24 hours.",
+  "key_points": [
+    "A moneycontrol.com report links Palantir and Anthropic AI to US military strikes in Iran",
+    "The report says the systems helped hit 1,000 targets in 24 hours"
+  ],
+  "why_it_matters": "The reported use of commercial AI in rapid military targeting raises stakes around defense contracts and autonomous warfare oversight.",
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "Using commercial AI to accelerate large-scale military targeting points toward weapons escalation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/world/how-palantir-and-anthropic-ai-helped-the-us-hit-1-000-iran-targets-in-24-hours-article-13853331.html",
@@ -29,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:27Z"
 }

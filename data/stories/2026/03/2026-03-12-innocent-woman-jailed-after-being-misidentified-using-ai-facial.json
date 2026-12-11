@@ -4,10 +4,25 @@
   "title": "Innocent woman jailed after being misidentified using AI facial recognition",
   "date": "2026-03-12T20:55:51Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "angela lipps",
+    "fargo",
+    "tennessee",
+    "north dakota"
+  ],
+  "summary": "Angela Lipps remained behind bars for nearly 6 months across Tennessee and North Dakota after Fargo police linked her to a bank fraud case through AI facial recognition, the Grand Forks Herald reports. She was later shown to be innocent of the offense.",
+  "key_points": [
+    "Fargo police used AI facial recognition in a bank fraud probe",
+    "Angela Lipps was wrongly matched and held nearly 6 months",
+    "She was jailed in Tennessee and North Dakota while innocent"
+  ],
+  "why_it_matters": "Wrongful jail time from AI face matching shows biometric errors can strip people of liberty.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "Innocent person jailed after an AI facial recognition police error",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.grandforksherald.com/news/north-dakota/ai-error-jails-innocent-grandmother-for-months-in-north-dakota-fraud-case",
@@ -30,6 +45,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:46Z"
 }

@@ -1,15 +1,27 @@
 {
   "id": "s-a99d0f54f798",
   "slug": "show-hn-1-bit-bonsai-the-first-commercially-viable-1-bit-llms",
-  "title": "Show HN: 1-Bit Bonsai, the First Commercially Viable 1-Bit LLMs",
+  "title": "Show HN: 1-Bit Bonsai, commercially viable 1-bit LLMs",
   "date": "2026-03-31T21:01:18Z",
   "category": "models",
   "tags": [
-    "data-centers"
+    "prismml",
+    "1-bit bonsai",
+    "bonsai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "PrismML is promoting 1-Bit Bonsai as commercially viable 1-bit LLMs. The company says its 1-bit and ternary Bonsai models bring reasoning, tool use, and multimodal features to phones, laptops, and efficient data centers.",
+  "key_points": [
+    "PrismML launched 1-Bit Bonsai as a commercial 1-bit LLM line",
+    "Models also include ternary Bonsai variants",
+    "Target devices include phones, laptops, and efficient data centers"
+  ],
+  "why_it_matters": "Smaller on-device models can cut cloud costs and let more apps run local AI.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Efficient 1-bit models widen access on phones and leaner servers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://prismml.com/",
@@ -32,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-208c90dc02fd",
   "slug": "ai-helps-ship-faster-but-it-produces-1-7-more-bugs",
-  "title": "AI helps ship faster but it produces 1.7× more bugs",
+  "title": "AI helps ship faster but it produces 1.7x more bugs",
   "date": "2025-12-18T13:06:51Z",
   "category": "open-source",
   "tags": [
+    "coderabbit",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "CodeRabbit reviewed 470 open-source pull requests on GitHub to measure the defect rate of AI-generated code. Applying its own issue classification, the company reported that AI-written code introduces 1.7x more issues even though it helps teams ship faster.",
+  "key_points": [
+    "CodeRabbit evaluated 470 open-source pull requests hosted on GitHub",
+    "The analysis used CodeRabbit's structured taxonomy to classify code defects",
+    "AI-generated code resulted in 1.7x more issues despite faster shipping"
+  ],
+  "why_it_matters": "Engineering teams adopting AI coding tools may need stronger automated testing and code review to offset higher defect rates.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Higher bug rates in AI-written code can degrade software reliability if teams prioritize speed over review.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report",
@@ -32,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:52Z"
 }

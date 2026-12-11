@@ -1,17 +1,28 @@
 {
   "id": "s-fa1413087456",
   "slug": "show-hn-paca-lightweight-jira-alternative-for-human-ai-collaboration",
-  "title": "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
+  "title": "Paca launches as open-source Jira alternative for human-AI teams",
   "date": "2026-06-13T09:44:25Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "paca",
+    "jira",
+    "trello",
+    "clickup",
+    "monday",
+    "github"
+  ],
+  "summary": "Paca is a non-profit, community-owned project pitched on GitHub as a free, AI-native open-source substitute for Jira, Trello, ClickUp, and Monday. Humans and AI agents share the same Scrum board as equals.",
+  "key_points": [
+    "Non-profit, community-owned tool billed as free forever",
+    "Open-source alternative to Jira, Trello, ClickUp, and Monday",
+    "Humans and AI agents collaborate as equals on one Scrum board"
+  ],
+  "why_it_matters": "Teams get a free, agent-aware project board instead of renting closed work tools.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Open tool for human–AI collaboration aims to boost productivity",
+    "score": 25,
+    "why": "Free community-owned tooling expands open human-AI collaboration",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:58Z"
 }

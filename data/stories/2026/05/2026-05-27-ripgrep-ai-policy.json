@@ -1,17 +1,24 @@
 {
   "id": "s-f11060999316",
   "slug": "ripgrep-ai-policy",
-  "title": "Ripgrep AI Policy",
+  "title": "Ripgrep publishes an AI policy on GitHub",
   "date": "2026-05-27T11:40:49Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ripgrep",
+    "burntsushi",
+    "github"
+  ],
+  "summary": "The BurntSushi/ripgrep project on GitHub has published a Ripgrep AI Policy. Ripgrep is a tool that recursively searches directories for regular expression patterns while respecting gitignore rules.",
+  "key_points": [
+    "BurntSushi/ripgrep posted an AI policy on GitHub",
+    "Ripgrep is a regex directory search tool that respects gitignore rules"
+  ],
+  "why_it_matters": "Open-source maintainers are increasingly setting explicit AI policies to govern code contributions and project standards.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Establishing a clear project AI policy helps open-source maintainers manage code quality and governance",
+    "score": 5,
+    "why": "Clear AI contribution policies help open-source maintainers manage code quality and expectations.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:13Z"
 }

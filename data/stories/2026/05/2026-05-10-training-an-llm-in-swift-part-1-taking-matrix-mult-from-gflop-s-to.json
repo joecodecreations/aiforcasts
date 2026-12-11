@@ -3,15 +3,24 @@
   "slug": "training-an-llm-in-swift-part-1-taking-matrix-mult-from-gflop-s-to",
   "title": "Training an LLM in Swift, Part 1: Taking matrix mult from Gflop/s to Tflop/s",
   "date": "2026-05-10T17:05:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "swift",
+    "metal",
+    "cocoa with love",
+    "llm"
+  ],
+  "summary": "Cocoa with Love walks through training work in Swift by speeding up matrix multiplication from Gflop/s to Tflop/s. The first part covers 10 handwritten matrix-multiplication implementations, spanning plain C and Swift up through Metal.",
+  "key_points": [
+    "Cocoa with Love covers training an LLM in Swift in a multi-part series",
+    "Part 1 lifts matrix multiplication from Gflop/s to Tflop/s",
+    "It presents 10 handwritten implementations from C and Swift through Metal"
+  ],
+  "why_it_matters": "Developers on Apple platforms get concrete paths to faster on-device matrix math for LLM training.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Shares low-level optimization techniques that make LLM training more efficient and accessible",
+    "score": 15,
+    "why": "Open technical work speeds matrix math for training LLMs in Swift.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

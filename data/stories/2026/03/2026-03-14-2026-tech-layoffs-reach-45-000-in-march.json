@@ -1,13 +1,26 @@
 {
   "id": "s-b4d3008d9510",
   "slug": "2026-tech-layoffs-reach-45-000-in-march",
-  "title": "2026 tech layoffs reach 45,000 in March",
+  "title": "2026 tech layoffs reach about 45,000 by March",
   "date": "2026-03-14T19:46:49Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "rationalfx",
+    "tnglobal"
+  ],
+  "summary": "About 45,363 tech jobs have been cut worldwide since the start of 2026, TNGlobal reports, citing RationalFX. Roughly 9,238 of those cuts, or about 20 percent, were linked to AI implementation and organizational restructuring, RationalFX said.",
+  "key_points": [
+    "Worldwide 2026 tech layoffs total about 45,363 by March",
+    "About 9,238 cuts, roughly 20%, tied to AI and restructuring",
+    "TNGlobal cites RationalFX for the figures"
+  ],
+  "why_it_matters": "Workers and employers see AI-linked restructuring already driving a large share of tech job cuts.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Tens of thousands of tech cuts, many AI-linked, signal clear labor harm.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://technode.global/2026/03/09/2026-tech-layoffs-reach-45000-in-march-more-than-9200-due-to-ai-and-automation-rationalfx/",
@@ -30,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:49Z"
 }

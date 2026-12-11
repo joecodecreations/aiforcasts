@@ -1,13 +1,25 @@
 {
   "id": "s-81559eb8e6b2",
   "slug": "learnings-from-paying-artists-royalties-for-ai-generated-art",
-  "title": "Learnings from paying artists royalties for AI-generated art",
+  "title": "Kapwing reflects on shutting down royalty-paying AI art marketplace Tess.Design",
   "date": "2026-03-10T02:24:52Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kapwing",
+    "tess.design"
+  ],
+  "summary": "Kapwing published a retrospective on its blog about Tess.Design, an ethical, artist-friendly AI art marketplace that paid royalties to creators. According to Kapwing, the platform launched in May 2024 and closed in January 2026.",
+  "key_points": [
+    "Kapwing operated Tess.Design as an AI art marketplace that paid royalties to artists",
+    "The platform launched in May 2024 and shut down in January 2026"
+  ],
+  "why_it_matters": "The closure shows the practical difficulty of running commercial AI art platforms built around artist royalty payments.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "The shutdown of a royalty-paying AI art marketplace suggests ethical creator compensation models remain hard to sustain.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.kapwing.com/blog/learnings-from-paying-artists-royalties-for-ai-generated-art/",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:42Z"
 }

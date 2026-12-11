@@ -1,20 +1,26 @@
 {
   "id": "s-1387c0d4a74e",
   "slug": "the-ways-we-contain-claude-across-products",
-  "title": "The ways we contain Claude across products",
+  "title": "Anthropic outlines how it contains Claude across its products",
   "date": "2026-06-04T00:27:52Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
+    "anthropic",
     "claude",
-    "claude-code"
+    "claude.ai",
+    "claude code",
+    "cowork"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published an overview of its containment work covering claude.ai, Claude Code, and Cowork. According to the company, more capable agents carry a wider potential blast radius, prompting it to share lessons from its product safeguards.",
+  "key_points": [
+    "Anthropic detailed its containment practices for claude.ai, Cowork, and Claude Code",
+    "The company linked rising agent capabilities to a larger potential blast radius"
+  ],
+  "why_it_matters": "Sharing practical containment methods helps developers and users understand how Anthropic limits the risks of increasingly capable AI agents across everyday tools.",
   "outlook": {
     "side": "good",
-    "score": 50,
-    "why": "Describes containment methods for Claude, advancing product safety controls",
+    "score": 20,
+    "why": "Publishing practical containment lessons supports safer deployment of increasingly capable AI agents across consumer and developer products.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

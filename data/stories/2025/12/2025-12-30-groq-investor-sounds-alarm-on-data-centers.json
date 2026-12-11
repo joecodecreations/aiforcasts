@@ -5,12 +5,20 @@
   "date": "2025-12-30T12:47:41Z",
   "category": "hardware",
   "tags": [
-    "groq",
-    "data-centers"
+    "groq"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Axios, a Groq backer has raised a warning about data centers. The report points to concern over the facilities that support AI computing infrastructure.",
+  "key_points": [
+    "Axios says a Groq investor voiced alarm about data centers",
+    "Coverage focuses on facilities that support AI computing"
+  ],
+  "why_it_matters": "Investor warnings about data centers may flag infrastructure risk for teams that build and buy AI compute.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Investor alarm on data centers signals strain in AI infrastructure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.axios.com/2025/12/29/groq-alex-davis-data-center-concerns",
@@ -29,6 +37,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

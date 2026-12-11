@@ -3,11 +3,20 @@
   "slug": "book-the-emerging-science-of-machine-learning-benchmarks",
   "title": "Book: The Emerging Science of Machine Learning Benchmarks",
   "date": "2026-03-14T20:15:03Z",
-  "category": "models",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to mlbenchmarks.org, a book titled The Emerging Science of Machine Learning Benchmarks is now available. The volume looks at how researchers measure and compare machine learning systems.",
+  "key_points": [
+    "mlbenchmarks.org highlights a book on machine learning benchmarks",
+    "The title frames benchmarks as an emerging scientific field"
+  ],
+  "why_it_matters": "Clearer benchmark science helps builders and buyers judge model quality with stronger methods.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Stronger benchmark science supports fairer model comparison",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mlbenchmarks.org/00-preface.html",
@@ -26,6 +35,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:49Z"
 }

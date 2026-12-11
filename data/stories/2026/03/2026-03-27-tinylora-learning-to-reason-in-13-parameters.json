@@ -1,13 +1,27 @@
 {
   "id": "s-e67a2a919307",
   "slug": "tinylora-learning-to-reason-in-13-parameters",
-  "title": "TinyLoRA – Learning to Reason in 13 Parameters",
+  "title": "TinyLoRA trains language models to reason using 13 parameters",
   "date": "2026-03-27T12:11:12Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tinylora",
+    "lora",
+    "arxiv"
+  ],
+  "summary": "Researchers on arXiv introduced TinyLoRA, a method that scales low-rank adapters far below standard LoRA limits to teach language models to reason in 13 parameters. Earlier work used reinforcement learning and low-rank parameterizations for reasoning, but standard LoRA cannot shrink below the model dimension. The authors challenge whether rank-1 LoRA is even needed for reasoning.",
+  "key_points": [
+    "TinyLoRA scales low-rank adapters to train reasoning in as few as 13 parameters",
+    "Standard LoRA cannot scale below the model dimension when adapting language models",
+    "The arXiv paper questions whether rank-1 LoRA is necessary for learning reasoning"
+  ],
+  "why_it_matters": "Much smaller adapters could make training and customizing reasoning capabilities in language models far more efficient.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Smaller reasoning adapters could lower training costs and broaden access to capable models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2602.04118",
@@ -26,6 +40,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:20Z"
 }

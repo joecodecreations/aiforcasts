@@ -1,19 +1,27 @@
 {
   "id": "s-aa77a916b0f0",
   "slug": "qwen-robot-suite-a-foundation-model-suite-for-physical-world",
-  "title": "Qwen-Robot Suite: A Foundation Model Suite for Physical World Intelligence",
+  "title": "Qwen-Robot Suite: A foundation model suite for physical world intelligence",
   "date": "2026-06-16T13:15:15Z",
   "category": "robotics",
   "tags": [
-    "qwen"
+    "qwen",
+    "qwen-robot suite",
+    "qwen-robotnav",
+    "qwen-robotmanip",
+    "qwen-robotworld"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen introduced Qwen-Robot Suite, a set of three foundation models designed to connect visual-language understanding with physical robot control. The suite combines Qwen-RobotNav for unified navigation via adaptive visual allocation, Qwen-RobotManip for cross-embodiment training across heterogeneous robot data, and Qwen-RobotWorld as a shared world model. Using natural language as an action interface, Qwen-RobotWorld jointly trains across more than 20 robot bodies so general intelligence can directly drive physical actions.",
+  "key_points": [
+    "Qwen-RobotNav unifies several navigation tasks in one model using an adaptive visual allocation strategy",
+    "Qwen-RobotManip aligns heterogeneous robot data into a shared space for large-scale cross-model training",
+    "Qwen-RobotWorld uses natural language as an action interface across more than 20 robot embodiments"
+  ],
+  "why_it_matters": "Bridging perception and physical control across diverse hardware could make it easier for robotics developers to deploy general-purpose models on different machines.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "New robotics foundation model suite advances general physical-world AI capabilities",
+    "why": "Foundation models that unify navigation, manipulation, and world modeling could accelerate capable general-purpose robotics.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +42,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

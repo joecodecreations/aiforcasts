@@ -1,15 +1,26 @@
 {
   "id": "s-164e984cf638",
   "slug": "chatgpt-health",
-  "title": "ChatGPT Health",
+  "title": "ChatGPT Health links medical records and apps under privacy safeguards",
   "date": "2026-01-07T19:29:39Z",
   "category": "biology",
   "tags": [
-    "chatgpt"
+    "openai",
+    "chatgpt-health"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to OpenAI, ChatGPT Health offers a separate workspace for tying medical records and wellness tools together. Privacy controls and physician-informed design are part of the offering, the company says.",
+  "key_points": [
+    "OpenAI presented ChatGPT Health as a health-focused workspace",
+    "It ties medical records and wellness tools together securely",
+    "Privacy controls and clinician input shape the design"
+  ],
+  "why_it_matters": "Users can bring medical records into ChatGPT under stated privacy controls shaped with clinicians.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Health data access with privacy controls and clinician-informed design",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-chatgpt-health/",
@@ -38,6 +49,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:45Z"
 }

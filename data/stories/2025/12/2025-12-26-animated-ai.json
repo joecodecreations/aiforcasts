@@ -3,11 +3,21 @@
   "slug": "animated-ai",
   "title": "Animated AI",
   "date": "2025-12-26T09:34:57Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "animated ai"
+  ],
+  "summary": "Animated AI is a web resource hosted on animatedai.github.io, according to the publisher's page, which carries the title Animated AI.",
+  "key_points": [
+    "Animated AI is published at animatedai.github.io"
+  ],
+  "why_it_matters": "Web-based AI resources hosted on GitHub Pages can make technical concepts easier for readers to access.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Publicly hosted AI resources support open access to technical material.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://animatedai.github.io/",
@@ -18,14 +28,19 @@
   ],
   "image": null,
   "signals": {
-    "hn_id": "46390621",
-    "hn_points": 302,
-    "hn_comments": 28,
+    "hn_id": "37999035",
+    "hn_points": 706,
+    "hn_comments": 63,
     "feed_ids": [],
     "description": ""
   },
-  "importance": 40,
+  "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:22Z"
 }

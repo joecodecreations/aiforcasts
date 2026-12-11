@@ -6,11 +6,20 @@
   "category": "companies",
   "tags": [
     "openai",
-    "sam-altman"
+    "sam altman"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI could run out of cash by mid-2027, according to Tom's Hardware. The report frames the company's financing as a circular economy that could tighten around Sam Altman.",
+  "key_points": [
+    "Tom's Hardware says OpenAI may exhaust cash by mid-2027",
+    "The report links the risk to circular financing around Sam Altman"
+  ],
+  "why_it_matters": "A cash crunch at OpenAI would hit builders and users who depend on its products.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Reported mid-2027 cash shortfall signals strain at a major AI lab",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tomshardware.com/tech-industry/big-tech/openai-could-reportedly-run-out-of-cash-by-mid-2027-nyt-analyst-paints-grim-picture-after-examining-companys-finances",
@@ -33,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:18Z"
 }

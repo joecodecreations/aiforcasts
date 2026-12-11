@@ -1,14 +1,25 @@
 {
   "id": "s-13c14b2ae039",
   "slug": "employers-use-of-ai-tools-can-violate-the-americans-with-disabilities",
-  "title": "Employers’ Use of AI Tools Can Violate the Americans with Disabilities Act",
+  "title": "Employers’ use of AI tools can violate the Americans with Disabilities Act",
   "date": "2022-05-13T09:15:22Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "americans with disabilities act",
+    "justice.gov"
+  ],
+  "summary": "According to justice.gov, companies that rely on automated hiring or workplace systems risk breaking federal disability law when those systems screen out people with disabilities.",
+  "key_points": [
+    "justice.gov warns workplace AI may breach disability protections",
+    "Automated screening can unlawfully exclude people with disabilities"
+  ],
+  "why_it_matters": "Hiring and workplace AI must meet Americans with Disabilities Act rules or face enforcement.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Federal guidance aims to stop discriminatory AI screening of disabled workers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.justice.gov/opa/pr/justice-department-and-eeoc-warn-against-disability-discrimination",
@@ -27,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:19Z"
 }

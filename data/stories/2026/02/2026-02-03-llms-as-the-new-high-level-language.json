@@ -1,13 +1,21 @@
 {
   "id": "s-132bde5f2775",
   "slug": "llms-as-the-new-high-level-language",
-  "title": "LLMs as the new high level language",
+  "title": "LLMs as the new high-level language",
   "date": "2026-02-03T10:00:03Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on federicopereiro.com examines large language models as a new high-level programming language. The piece frames LLMs as an emerging abstraction layer for software development.",
+  "key_points": [
+    "A post on federicopereiro.com compares large language models to high-level languages"
+  ],
+  "why_it_matters": "Viewing language models as a programming abstraction reflects how developers are rethinking the way software is written.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Treating language models as a higher-level abstraction could make software development more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://federicopereiro.com/llm-high/",
@@ -26,6 +34,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:18Z"
 }

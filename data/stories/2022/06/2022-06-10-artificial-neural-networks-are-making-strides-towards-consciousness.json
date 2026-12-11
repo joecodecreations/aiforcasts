@@ -1,14 +1,24 @@
 {
   "id": "s-e13f1e1ba5e6",
   "slug": "artificial-neural-networks-are-making-strides-towards-consciousness",
-  "title": "Artificial neural networks are making strides towards consciousness?",
+  "title": "Artificial neural networks make strides toward consciousness",
   "date": "2022-06-10T15:26:34Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "safety",
+  "tags": [
+    "the economist"
+  ],
+  "summary": "A report from The Economist says artificial neural networks are advancing in ways that point toward consciousness as researchers study the systems.",
+  "key_points": [
+    "The Economist covers progress linking artificial neural networks and consciousness",
+    "The piece frames the systems as moving closer to conscious behavior"
+  ],
+  "why_it_matters": "Builders and regulators watching machine consciousness claims need clear reporting on what current networks can and cannot do.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public attention on machine consciousness keeps capability claims under scrutiny.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.economist.com/by-invitation/2022/06/09/artificial-neural-networks-are-making-strides-towards-consciousness-according-to-blaise-aguera-y-arcas",
@@ -27,6 +37,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:36Z"
 }

@@ -1,19 +1,27 @@
 {
   "id": "s-293a344334cb",
   "slug": "architect-reduce-fable-tokens-by-80-fable-orchestrates-reviews-codex",
-  "title": "/architect: Reduce Fable tokens by 80%, Fable orchestrates/reviews, Codex builds",
+  "title": "Architect-loop cuts Fable tokens 80% with Codex doing the builds",
   "date": "2026-06-12T20:33:22Z",
   "category": "open-source",
   "tags": [
-    "codex"
+    "architect-loop",
+    "fable",
+    "codex",
+    "github",
+    "danmcinerney"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The GitHub project DanMcInerney/architect-loop describes an /architect workflow that cuts Fable token use by 80%. Fable handles orchestration and review while Codex performs the builds in an optimized /goal loop aimed at lower cost and stronger output.",
+  "key_points": [
+    "Reports 80% fewer Fable tokens in the architect workflow",
+    "Fable orchestrates and reviews while Codex builds",
+    "Framed as an optimized /goal loop for cost and quality"
+  ],
+  "why_it_matters": "Coding-agent users can spend far fewer premium tokens on design and review steps.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Workflow cuts tokens while AI orchestrates and coding agents build",
+    "why": "Cheaper orchestration with strong models improves builder productivity",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:58Z"
 }

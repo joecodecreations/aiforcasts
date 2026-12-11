@@ -1,13 +1,27 @@
 {
   "id": "s-de4bd89c4808",
   "slug": "show-hn-hippo-biologically-inspired-memory-for-ai-agents",
-  "title": "Show HN: Hippo, biologically inspired memory for AI agents",
+  "title": "Hippo brings biologically inspired memory for AI agents",
   "date": "2026-04-06T21:49:34Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "hippo",
+    "hippo-memory",
+    "kitfunso"
+  ],
+  "summary": "Hippo is a GitHub project from kitfunso/hippo-memory that stores what you teach a coding agent inside your repository so other agents can read the same store. The aim is a single shared memory across every agent you use.",
+  "key_points": [
+    "Memory lives as a store inside the user's repository",
+    "Lessons taught to one coding agent become available to others",
+    "Listed on GitHub as kitfunso/hippo-memory"
+  ],
+  "why_it_matters": "Shared agent memory can cut repeated teaching when people move between coding tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open shared memory makes multi-agent coding setups more reusable",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/kitfunso/hippo-memory",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:48Z"
 }

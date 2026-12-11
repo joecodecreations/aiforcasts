@@ -1,20 +1,27 @@
 {
   "id": "s-8ec7d033c94a",
   "slug": "eden-ai-european-alternative-to-openrouter",
-  "title": "Eden AI – European Alternative to OpenRouter",
+  "title": "Eden AI offers a European alternative to OpenRouter",
   "date": "2026-04-26T08:18:09Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "eden ai",
     "openrouter",
-    "openai"
+    "openai",
+    "soc 2",
+    "iso 27001"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Eden AI provides a European gateway that connects to roughly 1,000 models through a single OpenAI-compatible API, according to edenai.co. The service includes cost-based routing, team-level budgets, and per-team model access controls, and holds SOC 2 and ISO 27001 certifications.",
+  "key_points": [
+    "Eden AI routes requests to about 1,000 models via one OpenAI-compatible API",
+    "The platform supports cost-based routing, team budgets, and per-team access controls",
+    "Eden AI holds SOC 2 and ISO 27001 compliance certifications"
+  ],
+  "why_it_matters": "Organizations seeking European infrastructure can manage multi-model access, spending limits, and compliance through one gateway.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Adds regional competition and wider access to AI model routing",
+    "score": 10,
+    "why": "Regional API gateways with budget controls and compliance certifications broaden access to AI models.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +46,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:54Z"
 }

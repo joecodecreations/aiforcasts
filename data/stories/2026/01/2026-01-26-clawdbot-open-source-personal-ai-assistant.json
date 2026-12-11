@@ -1,13 +1,26 @@
 {
   "id": "s-9e1b6c45d6b4",
   "slug": "clawdbot-open-source-personal-ai-assistant",
-  "title": "Clawdbot - open source personal AI assistant",
+  "title": "Clawdbot launches as an open-source personal AI assistant",
   "date": "2026-01-26T00:27:41Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "clawdbot",
+    "openclaw",
+    "github"
+  ],
+  "summary": "Clawdbot is an open-source personal AI assistant published on GitHub under the openclaw/openclaw repository. According to the project page, the tool is designed to perform tasks for users across any operating system and platform.",
+  "key_points": [
+    "Clawdbot is hosted on GitHub under the openclaw/openclaw repository",
+    "The open-source personal assistant targets cross-platform use across any operating system"
+  ],
+  "why_it_matters": "Cross-platform open-source assistants give users and developers more control over how personal AI tools run on their own devices.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source personal assistants expand user choice and cross-platform access to AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/clawdbot/clawdbot",
@@ -30,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:18Z"
 }

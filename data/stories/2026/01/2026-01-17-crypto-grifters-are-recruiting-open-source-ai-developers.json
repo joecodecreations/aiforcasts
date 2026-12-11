@@ -1,13 +1,27 @@
 {
   "id": "s-86125c31d474",
   "slug": "crypto-grifters-are-recruiting-open-source-ai-developers",
-  "title": "Crypto grifters are recruiting open-source AI developers",
+  "title": "Crypto promoters recruit open-source AI developers",
   "date": "2026-01-17T03:07:08Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "geoff huntley",
+    "steve yegge",
+    "ralph wiggum loop",
+    "gas town"
+  ],
+  "summary": "According to seangoedecke.com, cryptocurrency promoters are recruiting developers who work on open-source AI. The article connects that outreach to two much-discussed engineering ideas: the Ralph Wiggum loop tied to Geoff Huntley, and Gas Town from Steve Yegge.",
+  "key_points": [
+    "Crypto promoters target open-source AI developers for recruitment",
+    "Piece cites Huntley's Ralph Wiggum loop and Yegge's Gas Town"
+  ],
+  "why_it_matters": "Open-source AI contributors face recruiting pressure from crypto schemes pitched as engineering work.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Crypto promoters target open-source AI talent for dubious schemes",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.seangoedecke.com/gas-and-ralph/",
@@ -26,6 +40,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:18Z"
 }

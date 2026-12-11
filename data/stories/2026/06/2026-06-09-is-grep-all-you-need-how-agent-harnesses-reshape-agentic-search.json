@@ -1,17 +1,25 @@
 {
   "id": "s-a1b66dff9723",
   "slug": "is-grep-all-you-need-how-agent-harnesses-reshape-agentic-search",
-  "title": "Is grep all you need? How agent harnesses reshape agentic search",
+  "title": "Paper examines how agent harnesses reshape agentic search",
   "date": "2026-06-09T13:27:03Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "grep",
+    "rag"
+  ],
+  "summary": "A paper on arXiv investigates how agent harnesses influence agentic search, asking whether tools like grep can rival more complex retrieval setups. The authors note that LLM agents increasingly retrieve information, call tools, and reason over large text collections autonomously. Although retrieval-augmented generation is widely used in these systems, the paper addresses a gap in systematically comparing how retrieval strategies affect performance.",
+  "key_points": [
+    "The arXiv paper studies how agent harnesses shape agentic search workflows",
+    "It examines simple tools like grep alongside retrieval-augmented generation",
+    "The authors note a lack of systematic comparisons across retrieval strategies"
+  ],
+  "why_it_matters": "Understanding how retrieval choices affect agent performance can help engineers build simpler, more reliable search workflows.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Research on agent search harnesses aims to improve useful agent tooling",
+    "score": 10,
+    "why": "Systematic evaluation of retrieval strategies can make AI agent workflows simpler and more reliable.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +40,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:15Z"
 }

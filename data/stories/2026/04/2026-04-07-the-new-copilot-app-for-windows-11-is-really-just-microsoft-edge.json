@@ -1,16 +1,28 @@
 {
   "id": "s-bc62da9d38fa",
   "slug": "the-new-copilot-app-for-windows-11-is-really-just-microsoft-edge",
-  "title": "\"The new Copilot app for Windows 11 is really just Microsoft Edge\"",
+  "title": "New Copilot app for Windows 11 launches Microsoft Edge when renamed",
   "date": "2026-04-07T12:27:59Z",
   "category": "products",
   "tags": [
     "copilot",
-    "microsoft"
+    "windows 11",
+    "microsoft edge",
+    "edge webview2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X claims the new Copilot app for Windows 11 is effectively Microsoft Edge. According to the post, renaming mscopilot.exe to msedge.exe and changing its Copilot folder name to Edge opens the Microsoft Edge browser, even after Edge and Edge WebView2 have been uninstalled.",
+  "key_points": [
+    "A post on X says the Windows 11 Copilot app is based on Microsoft Edge",
+    "Renaming mscopilot.exe and its folder reportedly launches Microsoft Edge",
+    "The post says this occurred with Microsoft Edge and Edge WebView2 already uninstalled"
+  ],
+  "why_it_matters": "Bundling a full browser binary inside a desktop AI app affects disk usage and user control over what software stays installed on Windows 11.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Packaging a removed browser inside an AI app reduces user control over installed software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/TheBobPony/status/2041112541909205001",
@@ -33,6 +45,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:39Z"
 }

@@ -5,12 +5,23 @@
   "date": "2026-02-27T21:49:11Z",
   "category": "policy",
   "tags": [
-    "donald-trump",
-    "anthropic"
+    "anthropic",
+    "trump",
+    "pete hegseth",
+    "us government"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "President Trump has directed the US Government to end its relationship with Anthropic, according to ABC News. The move follows Defense Secretary Pete Hegseth declaring the company a supply chain risk.",
+  "key_points": [
+    "Trump instructed the US Government to end its ties with Anthropic",
+    "Defense Secretary Pete Hegseth designated Anthropic as a supply chain risk"
+  ],
+  "why_it_matters": "Cutting federal ties with a leading AI lab could block government agencies from using its tools and alter public-sector AI procurement.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Government bans and supply-chain designations signal escalating conflict between federal authorities and AI developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://abcnews.com/Politics/anthropic-latest-pentagon-contract-bar-ai-autonomous-weapons/story?id=130558898",
@@ -33,6 +44,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:30Z"
 }

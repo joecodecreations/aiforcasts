@@ -5,12 +5,22 @@
   "date": "2026-02-05T17:49:54Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic describes a way to run several Claude Code sessions together as one team. The setup covers shared tasks, messaging between agents, and centralized management.",
+  "key_points": [
+    "Anthropic supports coordinating multiple Claude Code sessions",
+    "Sessions can share tasks and message each other",
+    "Centralized management is part of the team workflow"
+  ],
+  "why_it_matters": "Builders can split coding work across linked Claude Code agents instead of one session.",
+  "outlook": {
+    "side": "good",
+    "score": 16,
+    "why": "Team orchestration can raise coding productivity for multi-agent workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/agent-teams",
@@ -33,6 +43,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:53Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-8c8e5214e172",
   "slug": "yann-lecun-raises-1b-to-build-ai-that-understands-the-physical-world",
-  "title": "Yann LeCun raises $1B to build AI that understands the physical world",
+  "title": "Yann LeCun raises $1B for AMI to model the physical world",
   "date": "2026-03-10T08:46:53Z",
   "category": "funding",
   "tags": [
-    "yann-lecun",
+    "yann lecun",
+    "ami",
     "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "WIRED reports that Yann LeCun raised $1B for AMI, a new startup. The former Meta chief AI scientist holds that human-level systems will need mastery of the physical world rather than language alone, and AMI is meant to test that view.",
+  "key_points": [
+    "Yann LeCun raised $1B for startup AMI",
+    "He previously served as Meta's chief AI scientist",
+    "AMI targets AI that grasps the physical world over language-only approaches"
+  ],
+  "why_it_matters": "Major funding shifts research bets toward world-model AI beyond chat-centric systems.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Funding for physical-world understanding supports broader AI science goals.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world/",
@@ -33,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:56Z"
 }

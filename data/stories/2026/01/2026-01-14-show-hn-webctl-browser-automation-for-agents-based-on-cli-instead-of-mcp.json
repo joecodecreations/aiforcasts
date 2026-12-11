@@ -1,15 +1,27 @@
 {
   "id": "s-4fee53e9ff2f",
   "slug": "show-hn-webctl-browser-automation-for-agents-based-on-cli-instead-of-mcp",
-  "title": "Show HN: Webctl – Browser automation for agents based on CLI instead of MCP",
+  "title": "Webctl offers browser automation for agents via CLI instead of MCP",
   "date": "2026-01-14T14:34:40Z",
   "category": "open-source",
   "tags": [
-    "mcp"
+    "webctl",
+    "mcp",
+    "cosinusalpha"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Webctl is a GitHub project that drives the browser through a CLI for both people and agents. A Show HN post presents it as an alternative to MCP-based browser automation for agent workflows.",
+  "key_points": [
+    "Webctl automates browsers through a CLI for humans and agents",
+    "Positioned as an alternative to MCP-based agent browser control",
+    "Project appears on GitHub under cosinusalpha/webctl"
+  ],
+  "why_it_matters": "CLI-based browser control gives agent builders another way to automate the web without MCP.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open CLI tooling expands options for agent browser automation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/cosinusalpha/webctl",
@@ -32,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

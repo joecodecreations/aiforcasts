@@ -1,16 +1,24 @@
 {
   "id": "s-bab52ea147e7",
   "slug": "the-claude-code-leak",
-  "title": "The Claude Code Leak",
+  "title": "The Claude Code leak",
   "date": "2026-04-02T02:26:05Z",
   "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An accidental leak exposed the source code for Claude Code, according to an analysis on build.ms. The piece examines what the incident shows about the value of source code, product-market fit, and the role of integration in building strong software.",
+  "key_points": [
+    "Claude Code source code was exposed in an accidental leak",
+    "Build.ms argues that product-market fit and integration matter more than raw code alone"
+  ],
+  "why_it_matters": "Accidental source code leaks highlight operational security risks for AI toolmakers while testing how much competitive advantage rests on proprietary code.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "An accidental source code leak points to operational security gaps in AI software development.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://build.ms/2026/4/1/the-claude-code-leak/",
@@ -33,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

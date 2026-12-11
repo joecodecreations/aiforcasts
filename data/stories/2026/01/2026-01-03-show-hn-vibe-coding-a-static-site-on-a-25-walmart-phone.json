@@ -1,17 +1,30 @@
 {
   "id": "s-f25ba0d554d1",
   "slug": "show-hn-vibe-coding-a-static-site-on-a-25-walmart-phone",
-  "title": "Show HN: Vibe Coding a static site on a $25 Walmart Phone",
+  "title": "Developer uses Claude Code to host static website on $25 Walmart phone",
   "date": "2026-01-03T19:39:46Z",
   "category": "products",
   "tags": [
-    "vibe-coding",
-    "claude",
-    "claude-code"
+    "claude code",
+    "walmart",
+    "termux",
+    "andronix",
+    "nginx",
+    "cloudflared"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on stetsonblake.com describes a weekend project that turned a $25 Walmart phone into a static web server, relying on Claude Code for most of the setup. The low-cost device runs Termux, Andronix, nginx, cloudflared, and a Prometheus node exporter to host and monitor the site.",
+  "key_points": [
+    "A developer configured a $25 Walmart phone as a static web server for a weekend project",
+    "Claude Code handled most of the software setup on the budget handset",
+    "The phone runs Termux, Andronix, nginx, cloudflared, and a Prometheus node exporter"
+  ],
+  "why_it_matters": "Coding agents lower the barrier to configuring complex server software even on inexpensive consumer hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Accessible coding tools help individuals build and host software on very low-cost hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stetsonblake.com/%2425+Walmart+Phone+for+Hackers",
@@ -30,6 +43,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:40Z"
 }

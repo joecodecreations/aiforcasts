@@ -1,13 +1,27 @@
 {
   "id": "s-7812076bf246",
   "slug": "many-swe-bench-passing-prs-would-not-be-merged",
-  "title": "Many SWE-bench-Passing PRs would not be merged",
+  "title": "Many SWE-bench-passing PRs would not be merged",
   "date": "2026-03-11T20:56:52Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "metr",
+    "swe-bench",
+    "swe-bench verified"
+  ],
+  "summary": "metr.org finds that about half of SWE-bench Verified pull requests from recent AI agents pass tests yet would still be refused for main by maintainers. Reading benchmark scores alone can overstate how useful those agents are without more elicitation or human feedback.",
+  "key_points": [
+    "About half of passing SWE-bench Verified agent PRs would not reach main",
+    "Maintainers would reject many test-passing patches from recent agents",
+    "Raw benchmark scores can overstate agent usefulness without human feedback"
+  ],
+  "why_it_matters": "Builders risk overrating coding agents if they treat SWE-bench pass rates as merge readiness.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Clearer evaluation of agent PRs reduces overconfidence in benchmark scores.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/",
@@ -30,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:03Z"
 }

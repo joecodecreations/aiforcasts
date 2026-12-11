@@ -1,19 +1,24 @@
 {
   "id": "s-09dd7672836b",
   "slug": "i-cancelled-claude-token-issues-declining-quality-and-poor-support",
-  "title": "I cancelled Claude: Token issues, declining quality, and poor support",
+  "title": "Author cancels Claude over token issues, quality, and support",
   "date": "2026-04-24T15:59:19Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "nicky reinert"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Nicky Reinert, the author cancelled a Claude subscription after problems with tokens, falling quality, and weak customer support. Reinert stresses the main concerns are support performance and token handling rather than Claude quality alone, while recognizing challenges for a firm of that scale.",
+  "key_points": [
+    "Nicky Reinert cancelled Claude citing tokens, quality, and support",
+    "Author focuses on support performance and token problems",
+    "Post notes challenges facing a company of Claude's scale"
+  ],
+  "why_it_matters": "User complaints about tokens, quality, and support affect trust in paid AI assistants.",
   "outlook": {
     "side": "bad",
     "score": -20,
-    "why": "Reports declining model quality, token issues, and poor customer support",
+    "why": "Reported token, quality, and support problems undermine paid assistant reliability",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:52Z"
 }

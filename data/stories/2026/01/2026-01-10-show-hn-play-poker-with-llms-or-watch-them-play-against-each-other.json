@@ -1,13 +1,24 @@
 {
   "id": "s-3fab64d3f6f9",
   "slug": "show-hn-play-poker-with-llms-or-watch-them-play-against-each-other",
-  "title": "Show HN: Play poker with LLMs, or watch them play against each other",
+  "title": "Play poker with LLMs, or watch them play against each other",
   "date": "2026-01-10T19:27:39Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "texas hold'em"
+  ],
+  "summary": "According to llmholdem.com, a site lets people play Texas Hold'em against language models or observe those models compete. Visitors can compare how different LLMs handle bluffing and betting in live matches.",
+  "key_points": [
+    "A site hosts Texas Hold'em games involving language models",
+    "Users can play against LLMs or watch models face one another"
+  ],
+  "why_it_matters": "It gives a public way to compare how language models reason and bluff under competitive pressure.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Public demo comparing how language models compete and bluff in poker",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://llmholdem.com/",
@@ -26,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:53Z"
 }

@@ -5,15 +5,19 @@
   "date": "2026-04-09T18:09:19Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "chatgpt pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ChatGPT Pro now has a starting price of $100 per month, according to chatgpt.com. The site lists Plus, Pro, Business, and Enterprise tiers with both monthly and annual billing.",
+  "key_points": [
+    "ChatGPT Pro starts at $100 per month on chatgpt.com",
+    "Available tiers include Plus, Pro, Business, and Enterprise with monthly or annual billing"
+  ],
+  "why_it_matters": "Lower entry pricing for ChatGPT Pro changes the cost calculus for individuals and teams evaluating paid AI subscriptions.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Pro tier at $100/month raises cost barrier and concentrates access among high spenders",
+    "side": "good",
+    "score": 15,
+    "why": "More accessible pricing tiers can broaden access to paid AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:23Z"
 }

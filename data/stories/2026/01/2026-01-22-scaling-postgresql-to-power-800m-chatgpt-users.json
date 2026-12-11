@@ -5,12 +5,23 @@
   "date": "2026-01-22T21:24:23Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
-    "openai"
+    "postgresql"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI explains how it grew PostgreSQL to support 800 million ChatGPT users. It says the stack reaches millions of queries per second with database replicas, caching, rate limits, and isolated workloads.",
+  "key_points": [
+    "PostgreSQL stack serves 800 million ChatGPT users",
+    "Load reaches millions of queries per second",
+    "Design uses replicas, caching, rate limits, and isolation"
+  ],
+  "why_it_matters": "Large consumer AI apps depend on this kind of database scaling to stay reliable.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Engineering detail shows how a major AI product stays available at scale",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/scaling-postgresql/",
@@ -33,6 +44,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

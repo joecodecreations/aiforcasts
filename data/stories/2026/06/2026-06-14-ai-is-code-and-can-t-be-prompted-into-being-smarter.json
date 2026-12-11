@@ -1,17 +1,25 @@
 {
   "id": "s-9f956749290e",
   "slug": "ai-is-code-and-can-t-be-prompted-into-being-smarter",
-  "title": "AI is code – and can't be prompted into being smarter",
+  "title": "The Register argues AI systems still swallow unsafe inputs",
   "date": "2026-06-14T20:17:54Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "the register",
+    "shai-hulud",
+    "java"
+  ],
+  "summary": "The Register argues that AI remains software that cannot be made smarter by prompting alone. From Java tests to Shai-Hulud, the piece says bots keep accepting whatever they are fed.",
+  "key_points": [
+    "The Register says prompting alone cannot make AI smarter",
+    "Examples cited range from Java tests to Shai-Hulud",
+    "Bots are described as accepting unsafe material they are given"
+  ],
+  "why_it_matters": "Builders and defenders must treat model inputs as attack surface, not as self-correcting judgment.",
   "outlook": {
-    "side": "good",
-    "score": 10,
-    "why": "Argues AI limits are code-bound, tempering overclaim and hype",
+    "side": "bad",
+    "score": -30,
+    "why": "Models that accept harmful inputs raise malware and software-supply-chain risk.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:54Z"
 }

@@ -3,11 +3,21 @@
   "slug": "neural-networks-zero-to-hero",
   "title": "Neural Networks: Zero to Hero",
   "date": "2026-01-04T05:02:16Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "karpathy.ai"
+  ],
+  "summary": "The website karpathy.ai features a resource titled Neural Networks: Zero to Hero, according to the publisher's page on neural networks.",
+  "key_points": [
+    "Neural Networks: Zero to Hero is published on karpathy.ai"
+  ],
+  "why_it_matters": "Educational materials on neural networks help more people understand how modern AI systems work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Accessible educational resources on neural networks broaden technical understanding of AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://karpathy.ai/zero-to-hero.html",
@@ -26,6 +36,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:40Z"
 }

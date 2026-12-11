@@ -5,12 +5,20 @@
   "date": "2026-03-31T09:00:40Z",
   "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "npm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The source code for Claude Code was exposed through a map file published in its npm registry, according to a post on X.",
+  "key_points": [
+    "A map file in the npm registry exposed Claude Code's source code"
+  ],
+  "why_it_matters": "Leaked source maps can inadvertently expose proprietary AI software code to the public.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Unintended source code exposure points to weak release safeguards in AI software distribution.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/Fried_rice/status/2038894956459290963",
@@ -33,6 +41,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

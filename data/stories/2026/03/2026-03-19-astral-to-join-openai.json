@@ -1,16 +1,26 @@
 {
   "id": "s-1d1ea57a253c",
   "slug": "astral-to-join-openai",
-  "title": "Astral to Join OpenAI",
+  "title": "Astral to join OpenAI",
   "date": "2026-03-19T13:05:50Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
+    "astral",
     "openai",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Astral has agreed to join OpenAI, according to an announcement on astral.sh. Under the agreement, the company will become part of OpenAI's Codex team.",
+  "key_points": [
+    "Astral announced an agreement to join OpenAI",
+    "The Astral team will be integrated into OpenAI's Codex group"
+  ],
+  "why_it_matters": "Bringing Astral into the Codex team expands OpenAI's talent and focus on developer tooling.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Combining developer toolmakers with coding AI teams can improve software productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://astral.sh/blog/openai",
@@ -33,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:20Z"
 }

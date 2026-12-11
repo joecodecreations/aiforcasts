@@ -5,15 +5,19 @@
   "date": "2026-05-27T00:36:03Z",
   "category": "hardware",
   "tags": [
-    "data-centers"
+    "erin brockovich"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Erin Brockovich has built a nationwide map of data centers and a reporting form so residents can flag facilities and their local impacts, Nieman Lab reports. The environmental activist links the project to the race to expand AI infrastructure.",
+  "key_points": [
+    "Erin Brockovich launched a map of data centers across the country",
+    "Residents can report facilities and community impacts through a form",
+    "Nieman Lab covered the activist's data center tracking project"
+  ],
+  "why_it_matters": "Communities gain a public way to document data center growth and local effects from AI buildout.",
   "outlook": {
-    "side": "bad",
-    "score": -30,
-    "why": "Environmental tracking of data centers highlights growing community concern over energy and water strain",
+    "side": "good",
+    "score": 25,
+    "why": "Public mapping and resident reports raise transparency on data center impacts",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:48Z"
 }

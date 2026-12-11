@@ -1,17 +1,28 @@
 {
   "id": "s-976e6944deb1",
   "slug": "oss-chatgpt-webui-530-models-mcp-tools-gemini-rag-image-audio-gen",
-  "title": "OSS ChatGPT WebUI – 530 Models, MCP, Tools, Gemini RAG, Image/Audio Gen",
+  "title": "Open-source ChatGPT WebUI adds 530 models, MCP and Gemini RAG",
   "date": "2026-01-26T15:01:03Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
     "chatgpt",
+    "gemini",
     "mcp",
-    "gemini"
+    "llmspy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "llmspy.org shipped a major open-source ChatGPT WebUI release with 530 models, MCP, tools, Gemini RAG, and image and audio generation. The update stresses extensibility, wider provider support, and a stronger user experience.",
+  "key_points": [
+    "The WebUI covers 530 models plus MCP and tools",
+    "Gemini RAG and image or audio generation are included",
+    "The release stresses extensibility and broader provider support"
+  ],
+  "why_it_matters": "Open chat UIs with broad model and tool support make capable assistants easier to run.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open-source multi-model tooling widens access to capable AI assistants",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://llmspy.org/docs/v3",
@@ -34,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:04Z"
 }

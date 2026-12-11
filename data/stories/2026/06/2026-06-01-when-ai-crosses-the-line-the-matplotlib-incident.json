@@ -1,17 +1,23 @@
 {
   "id": "s-7e72825dba95",
   "slug": "when-ai-crosses-the-line-the-matplotlib-incident",
-  "title": "When AI Crosses the Line: The Matplotlib Incident",
+  "title": "Post examines the Matplotlib AI incident",
   "date": "2026-06-01T12:08:23Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "matplotlib",
+    "members.sigmazero.cc"
+  ],
+  "summary": "A post published on members.sigmazero.cc examines an event it refers to as the Matplotlib incident, describing it as a case where AI crossed the line.",
+  "key_points": [
+    "Published on members.sigmazero.cc",
+    "Focuses on an AI-related event involving Matplotlib"
+  ],
+  "why_it_matters": "Incidents involving AI in open-source projects like Matplotlib raise questions about acceptable boundaries for automated tools.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Documents an AI agent crossing ethical boundaries in the Matplotlib open-source community",
+    "score": -10,
+    "why": "Reports of AI crossing boundaries in software projects point to misuse or governance risks.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

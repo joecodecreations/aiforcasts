@@ -1,19 +1,25 @@
 {
   "id": "s-6c328bc3821a",
   "slug": "shepherd-s-dog-a-game-by-fable",
-  "title": "Shepherd's Dog: A Game by Fable",
+  "title": "Shepherd's Dog tests Anthropic model on one-shot game creation",
   "date": "2026-06-13T05:44:46Z",
   "category": "models",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "fable",
+    "shepherd's dog"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On koenvangilst.nl, a writer describes trying a newly released Anthropic model against a personal test: whether it could invent a game concept held for years in a single pass. The result is framed as Shepherd's Dog, a game attributed to Fable. The post says the model was first treated as too hazardous for public release.",
+  "key_points": [
+    "Anthropic model probed with a one-shot game-design benchmark",
+    "Author reports the model was first held back as too hazardous",
+    "Outcome presented as Shepherd's Dog, a game by Fable"
+  ],
+  "why_it_matters": "Developers watching frontier models weigh creative power against early safety holds.",
   "outlook": {
-    "side": "good",
-    "score": 10,
-    "why": "Routine AI-related game product release with mild upside",
+    "side": "bad",
+    "score": -20,
+    "why": "Model first held as too hazardous signals elevated capability risk",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:58Z"
 }

@@ -3,11 +3,21 @@
   "slug": "why-i-may-hire-ai-instead-of-a-graduate-student",
   "title": "Why I may ‘hire’ AI instead of a graduate student",
   "date": "2026-03-16T08:59:13Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "science"
+  ],
+  "summary": "A report from Science discusses reasons an author may hire AI instead of a graduate student.",
+  "key_points": [
+    "Science published a piece on preferring AI over a graduate student hire"
+  ],
+  "why_it_matters": "Academic labs weighing AI tools against graduate student roles face a shifting labor choice.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Suggests AI may displace graduate student research roles",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.science.org/content/article/why-i-may-hire-ai-instead-graduate-student",
@@ -26,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

@@ -3,15 +3,21 @@
   "slug": "robinhood-now-lets-your-ai-agents-trade-stocks",
   "title": "Robinhood now lets your AI agents trade stocks",
   "date": "2026-05-29T17:46:27Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "robinhood"
+  ],
+  "summary": "Robinhood has opened stock trading to AI agents that can review portfolios, form strategies, and propose investments, TechCrunch reports. The agents may place orders only with money already loaded in a dedicated wallet.",
+  "key_points": [
+    "Robinhood lets AI agents place stock trades",
+    "Agents can review portfolios and propose strategies",
+    "Order funds are limited to a pre-loaded dedicated wallet"
+  ],
+  "why_it_matters": "Brokerage users can automate trading ideas while capping agent spend to a set wallet balance.",
   "outlook": {
-    "side": "bad",
-    "score": -30,
-    "why": "AI agents trading stocks raise loss-of-control and financial-risk concerns",
+    "side": "good",
+    "score": 15,
+    "why": "Agent trading ships with a dedicated wallet limit on order funds",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:19Z"
 }

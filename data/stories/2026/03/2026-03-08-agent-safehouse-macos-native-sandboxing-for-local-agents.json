@@ -1,13 +1,26 @@
 {
   "id": "s-44ae1e3d5772",
   "slug": "agent-safehouse-macos-native-sandboxing-for-local-agents",
-  "title": "Agent Safehouse – macOS-native sandboxing for local agents",
+  "title": "Agent Safehouse offers macOS-native sandboxing for local AI agents",
   "date": "2026-03-08T20:30:18Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "agent safehouse",
+    "macos",
+    "sandbox-exec"
+  ],
+  "summary": "Agent Safehouse provides macOS-native sandboxing for local LLM coding agents, according to agent-safehouse.dev. The tool uses macOS's sandbox-exec for kernel-level enforcement with a deny-first, composable design and zero external dependencies.",
+  "key_points": [
+    "Agent Safehouse sandboxes local LLM coding agents on macOS using kernel-level sandbox-exec enforcement",
+    "The tool uses a deny-first, composable setup with zero dependencies"
+  ],
+  "why_it_matters": "Kernel-level sandboxing helps developers limit the damage a local coding agent can cause on a machine.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Native kernel-level sandboxing makes running autonomous coding agents on local machines safer.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://agent-safehouse.dev/",
@@ -30,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:42Z"
 }

@@ -1,16 +1,25 @@
 {
   "id": "s-47b0f9215efe",
   "slug": "arc-agi-3",
-  "title": "ARC-AGI-3",
+  "title": "ARC Prize introduces ARC-AGI-3 interactive reasoning benchmark for AI agents",
   "date": "2026-03-25T18:16:03Z",
   "category": "safety",
   "tags": [
-    "arc-prize",
-    "agi"
+    "arc prize",
+    "arc-agi-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ARC Prize has introduced ARC-AGI-3, describing it as the first interactive benchmark designed to test reasoning in AI agents. According to ARC Prize, people can try the tasks themselves and create agents capable of learning in unfamiliar settings.",
+  "key_points": [
+    "ARC Prize describes ARC-AGI-3 as the first interactive test of reasoning built specifically for AI agents",
+    "Users can take on the challenges directly or develop agents that adapt to unfamiliar environments"
+  ],
+  "why_it_matters": "Interactive benchmarks give researchers a way to measure whether AI agents can adapt and reason in unfamiliar situations rather than relying on static tests.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Better interactive benchmarks help researchers measure real reasoning and adaptation in AI agents.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arcprize.org/arc-agi/3",
@@ -33,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:15Z"
 }

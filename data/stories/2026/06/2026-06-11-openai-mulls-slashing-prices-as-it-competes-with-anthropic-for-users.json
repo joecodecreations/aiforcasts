@@ -8,13 +8,16 @@
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is considering steep price reductions for its AI models to attract users away from rival Anthropic, according to a Wall Street Journal report cited by CNBC. The reported move reflects growing competition between the two labs for consumer adoption.",
+  "key_points": [
+    "OpenAI is reportedly weighing major price cuts across its AI models",
+    "The potential reductions aim to draw consumers from rival Anthropic"
+  ],
+  "why_it_matters": "Lower model prices would reduce costs for consumers and developers while pressuring competing AI labs to adjust their pricing.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Competition between AI labs could lower prices, making advanced models more affordable and accessible",
+    "score": 20,
+    "why": "Price competition between major AI labs could make AI models cheaper and more accessible for users.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

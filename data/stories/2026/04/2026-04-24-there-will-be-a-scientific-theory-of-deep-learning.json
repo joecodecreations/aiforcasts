@@ -1,17 +1,23 @@
 {
   "id": "s-52560c7988e5",
   "slug": "there-will-be-a-scientific-theory-of-deep-learning",
-  "title": "There Will Be a Scientific Theory of Deep Learning",
+  "title": "There will be a scientific theory of deep learning",
   "date": "2026-04-24T18:06:05Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv paper contends that deep learning is gaining a scientific theory. That theory would describe key traits of training, hidden representations, final weights, and how networks perform. The authors gather major lines of deep learning theory research and flag five expanding bodies of work that support the claim.",
+  "key_points": [
+    "Paper says a scientific theory of deep learning is taking shape",
+    "Theory would cover training, representations, weights, and performance",
+    "Authors identify five growing research strands that support the case"
+  ],
+  "why_it_matters": "A clearer theory of deep learning would help researchers predict and control how neural networks behave.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Pursues rigorous scientific theory to better understand deep learning systems",
+    "score": 30,
+    "why": "Emerging theory would better characterize how neural networks train and perform",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:52Z"
 }

@@ -1,17 +1,25 @@
 {
   "id": "s-f0306115ca6c",
   "slug": "show-hn-forge-guardrails-take-an-8b-model-from-53-to-99-on-agentic-tasks",
-  "title": "Show HN: Forge – Guardrails take an 8B model from 53% to 99% on agentic tasks",
+  "title": "Forge claims guardrails lift 8B agent scores from 53% to 99%",
   "date": "2026-05-19T12:23:07Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "forge",
+    "github",
+    "antoinezambelli"
+  ],
+  "summary": "According to a Show HN listing on GitHub, Forge is a Python toolkit for running tool-calling and multi-step agent workflows on self-hosted models. The project claims guardrails raise success for an 8B-parameter system from 53% to 99% on agent-style work. The repository is listed under antoinezambelli/forge.",
+  "key_points": [
+    "Forge targets self-hosted LLM tool calling and multi-step agents",
+    "Reported scores move from 53% to 99% with guardrails on an 8B model",
+    "Code is published at antoinezambelli/forge on GitHub"
+  ],
+  "why_it_matters": "Smaller open models that hit high agent success rates can cut cost for builders who self-host.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Open guardrails sharply raise small-model reliability on agent tasks",
+    "score": 20,
+    "why": "Open guardrails that boost small-model agents widen self-hosted options.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

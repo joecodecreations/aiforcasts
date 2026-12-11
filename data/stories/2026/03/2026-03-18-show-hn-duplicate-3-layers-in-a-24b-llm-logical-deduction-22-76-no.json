@@ -7,9 +7,15 @@
   "tags": [
     "qwen2.5"
   ],
-  "summary": null,
+  "summary": "I replicated Ng's RYS method and found that duplicating 3 specific layers in Qwen2.5-32B boosts reasoning by 17% and duplicating layers 12-14 in Devstral-24B improves logical deduction from 0.2...",
   "key_points": [],
   "why_it_matters": null,
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Open method lifts logical deduction sharply without training, advancing model capability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/alainnothere/llm-circuit-finder",
@@ -33,5 +39,5 @@
   "importance": 41,
   "origin": "hn",
   "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "updated": "2026-12-11T08:11:20Z"
 }

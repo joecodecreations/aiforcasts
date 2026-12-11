@@ -3,14 +3,24 @@
   "slug": "boston-dynamics-and-deepmind-form-new-ai-partnership",
   "title": "Boston Dynamics and DeepMind form new AI partnership",
   "date": "2026-01-05T21:06:13Z",
-  "category": "companies",
+  "category": "robotics",
   "tags": [
+    "boston dynamics",
     "deepmind",
-    "google"
+    "google deepmind"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Boston Dynamics and Google DeepMind have formed a new AI partnership focused on robotics. Boston Dynamics says the work aims to bring together its robots' athletic intelligence and DeepMind's foundational capabilities.",
+  "key_points": [
+    "Boston Dynamics and Google DeepMind announced a robotics AI partnership",
+    "The plan pairs athletic robot skills with DeepMind foundational models"
+  ],
+  "why_it_matters": "Robotics teams gain a path to put strong foundation models into highly capable physical machines.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Pairs capable robots with foundational AI from DeepMind",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bostondynamics.com/blog/boston-dynamics-google-deepmind-form-new-ai-partnership/",
@@ -33,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:26Z"
 }

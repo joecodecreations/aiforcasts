@@ -1,17 +1,27 @@
 {
   "id": "s-067c8850fe8d",
   "slug": "remove-ai-watermarks-cli-and-library-for-removing-ai-watermarks-from",
-  "title": "Remove-AI-Watermarks – CLI and library for removing AI watermarks from images",
+  "title": "Remove-AI-Watermarks tool strips AI watermarks from media",
   "date": "2026-05-19T22:30:31Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "remove-ai-watermarks",
+    "synthid",
+    "c2pa",
+    "github",
+    "python"
+  ],
+  "summary": "A GitHub project called Remove-AI-Watermarks offers a Python library, command-line tool, and agent skill for stripping AI watermarks and provenance metadata. According to its GitHub repository, the software targets visible and invisible marks in images and video, supported audio watermarks, and formats including SynthID and C2PA.",
+  "key_points": [
+    "Targets visible and invisible AI watermarks across images, video, and supported audio files",
+    "Strips AI provenance metadata including SynthID and C2PA formats",
+    "Ships as a Python library, command-line interface, and agent skill on GitHub"
+  ],
+  "why_it_matters": "Publicly available watermark-removal tools weaken provenance signals and make it harder for platforms and viewers to verify AI-generated media.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Tool to strip AI image watermarks weakens provenance and deepfake detection",
+    "score": -25,
+    "why": "Tools that strip watermarks and provenance metadata make it easier to pass off synthetic media as authentic.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +46,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

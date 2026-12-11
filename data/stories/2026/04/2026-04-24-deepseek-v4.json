@@ -1,20 +1,23 @@
 {
   "id": "s-827bb56b9dd6",
   "slug": "deepseek-v4",
-  "title": "DeepSeek v4",
+  "title": "DeepSeek releases open-source DeepSeek-V4 Preview with 1M context length",
   "date": "2026-04-24T03:01:21Z",
   "category": "models",
   "tags": [
-    "deepseek-v4",
-    "deepseek"
+    "deepseek",
+    "deepseek-v4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek has released DeepSeek-V4 Preview as an open-source model, according to an announcement from the company. DeepSeek says the release focuses on delivering a cost-effective 1M context length.",
+  "key_points": [
+    "DeepSeek-V4 Preview is now live and released as open source",
+    "DeepSeek highlights cost-effective support for a 1M context length"
+  ],
+  "why_it_matters": "Open-source models with lower-cost 1M context windows make long-document processing more affordable for developers.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "New DeepSeek v4 model release expands available AI capabilities",
+    "score": 25,
+    "why": "An open-source, cost-effective 1M context model broadens access to capable AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:04Z"
 }

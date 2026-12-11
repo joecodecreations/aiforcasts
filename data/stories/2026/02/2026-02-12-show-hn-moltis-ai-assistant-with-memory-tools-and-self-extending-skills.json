@@ -1,15 +1,30 @@
 {
   "id": "s-cec0d86b376f",
   "slug": "show-hn-moltis-ai-assistant-with-memory-tools-and-self-extending-skills",
-  "title": "Show HN: Moltis – AI assistant with memory, tools, and self-extending skills",
+  "title": "Moltis offers a local AI assistant with memory and tools",
   "date": "2026-02-12T19:15:21Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "moltis",
+    "rust",
+    "mcp",
+    "telegram",
+    "whatsapp",
+    "discord"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Moltis is a personal agent server written in Rust that runs as one binary on the user's own hardware. It offers sandboxed execution, multi-provider LLMs, voice, memory, MCP tools, and hooks into Telegram, WhatsApp, Discord, Slack, Matrix, Nostr, and Teams.",
+  "key_points": [
+    "Single Rust binary with sandboxed execution on local hardware",
+    "Supports multi-provider LLMs, voice, memory, and MCP tools",
+    "Connects to Telegram, WhatsApp, Discord, Slack, Matrix, Nostr, and Teams"
+  ],
+  "why_it_matters": "Users can run a capable personal agent locally with messaging and tool integrations under their control.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Local sandboxed personal agents favor user control and privacy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.moltis.org",
@@ -32,6 +47,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:56Z"
 }

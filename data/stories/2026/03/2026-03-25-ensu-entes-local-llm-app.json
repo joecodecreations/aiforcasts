@@ -1,13 +1,25 @@
 {
   "id": "s-66debe97016e",
   "slug": "ensu-entes-local-llm-app",
-  "title": "Ensu – Ente’s Local LLM app",
+  "title": "Ente introduces Ensu, a local LLM app",
   "date": "2026-03-25T12:49:14Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ente",
+    "ensu"
+  ],
+  "summary": "Ente announced Ensu, a local large language model app designed to run directly on a user's device. According to ente, the release is its initial move toward a private, personal AI app that adapts over time.",
+  "key_points": [
+    "Ente released Ensu as a local LLM application that runs on users' devices",
+    "The company describes Ensu as a private, personal assistant that adapts over time"
+  ],
+  "why_it_matters": "On-device LLM apps allow people to use AI assistants while keeping their personal data off cloud servers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Local on-device AI apps give users more privacy and control over their personal data.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ente.com/blog/ensu/",
@@ -30,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:15Z"
 }

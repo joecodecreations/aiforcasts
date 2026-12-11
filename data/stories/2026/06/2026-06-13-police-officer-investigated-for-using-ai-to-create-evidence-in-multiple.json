@@ -5,13 +5,16 @@
   "date": "2026-06-13T19:54:55Z",
   "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A police officer is under investigation for allegedly using AI to create evidence across multiple cases, according to a report from news.sky.com.",
+  "key_points": [
+    "A police officer is being investigated over alleged AI-generated evidence",
+    "The allegations involve multiple cases according to news.sky.com"
+  ],
+  "why_it_matters": "Fabricating evidence with AI threatens the integrity of criminal investigations and increases the risk of wrongful prosecutions.",
   "outlook": {
     "side": "bad",
-    "score": -90,
-    "why": "Officer probed for using AI to fabricate evidence in cases",
+    "score": -65,
+    "why": "Using AI to fabricate police evidence directly threatens due process and risks wrongful convictions.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:26Z"
 }

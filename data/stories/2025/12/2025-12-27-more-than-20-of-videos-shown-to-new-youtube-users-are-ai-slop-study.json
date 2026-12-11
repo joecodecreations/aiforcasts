@@ -1,13 +1,25 @@
 {
   "id": "s-edf4e8abda67",
   "slug": "more-than-20-of-videos-shown-to-new-youtube-users-are-ai-slop-study",
-  "title": "More than 20% of videos shown to new YouTube users are 'AI slop', study finds",
+  "title": "Study finds over 20% of YouTube clips for new users are AI slop",
   "date": "2025-12-27T18:10:49Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "youtube"
+  ],
+  "summary": "A study covered by The Guardian reports that over 20% of what YouTube serves to first-time viewers consists of low-grade AI-made video. Cheap synthetic posts are crowding social platforms, the paper says. That material brings in about $117m each year, according to the data cited.",
+  "key_points": [
+    "Over 20% of YouTube's feed for newcomers is AI slop, a study found",
+    "Low-grade AI content on social media earns about $117m yearly",
+    "The Guardian reported that synthetic posts are crowding social platforms"
+  ],
+  "why_it_matters": "New users may see large amounts of low-quality AI video, shaping what they learn and trust online.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Low-quality AI video crowding new-user feeds erodes media trust",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2025/dec/27/more-than-20-of-videos-shown-to-new-youtube-users-are-ai-slop-study-finds",
@@ -30,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

@@ -1,17 +1,25 @@
 {
   "id": "s-92f970f177a9",
   "slug": "claude-code-cheat-sheet",
-  "title": "Claude Code Cheat Sheet",
+  "title": "Claude Code Cheat Sheet compiles commands and settings on one page",
   "date": "2026-03-23T21:44:20Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "claude code",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A single-page reference called Claude Code Cheat Sheet collects shortcuts, commands, flags, MCP configuration, memory files, and environment variables for Claude Code. According to the site, the guide updates automatically every day.",
+  "key_points": [
+    "The reference gathers Claude Code shortcuts, commands, flags, and environment variables on one page",
+    "It also covers MCP configuration and memory files, with automatic daily updates"
+  ],
+  "why_it_matters": "Consolidated, daily-updated documentation helps developers navigate Claude Code features and configuration options faster.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clear, up-to-date developer documentation makes AI coding tools easier to use effectively.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cc.storyfox.cz",
@@ -30,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:27Z"
 }

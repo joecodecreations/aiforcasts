@@ -4,14 +4,21 @@
   "title": "SANA-WM, a 2.6B open-source world model for 1-minute 720p video",
   "date": "2026-05-16T12:06:21Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sana-wm",
+    "nvlabs"
+  ],
+  "summary": "According to nvlabs.github.io, SANA-WM is a 2.6B open-source world model for about one minute of 720p video with camera control. The project frames it as a compact system for that minute-scale generation task.",
+  "key_points": [
+    "SANA-WM is a 2.6B open-source world model",
+    "It targets about 1 minute of 720p video",
+    "Generation supports camera control"
+  ],
+  "why_it_matters": "Open weights for minute-scale 720p video give builders a reusable world-model baseline.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Compact open-source world model broadens access to long-form video generation and simulation",
+    "score": 20,
+    "why": "An open 2.6B world model widens access to video generation research.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:20Z"
 }

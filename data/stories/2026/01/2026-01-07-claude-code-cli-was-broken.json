@@ -3,14 +3,23 @@
   "slug": "claude-code-cli-was-broken",
   "title": "Claude Code CLI was broken",
   "date": "2026-01-07T20:25:51Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub issue reports that the Claude Code CLI was broken. The filer said they were on the latest version and had checked for earlier reports before opening the issue.",
+  "key_points": [
+    "A GitHub report says the Claude Code CLI was broken",
+    "The filer said they used the latest version"
+  ],
+  "why_it_matters": "Outages in Claude Code CLI can stall developers who rely on it for coding tasks.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "A broken CLI interrupts workflows that depend on the coding tool",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/16673",
@@ -33,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:45Z"
 }

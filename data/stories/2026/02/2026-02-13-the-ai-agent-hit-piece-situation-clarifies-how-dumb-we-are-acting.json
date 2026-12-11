@@ -1,13 +1,25 @@
 {
   "id": "s-318db1d23058",
   "slug": "the-ai-agent-hit-piece-situation-clarifies-how-dumb-we-are-acting",
-  "title": "The \"AI agent hit piece\" situation clarifies how dumb we are acting",
+  "title": "Blog post criticizes reactions to AI agent hit piece controversy",
   "date": "2026-02-13T19:41:42Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openclaw",
+    "postgres"
+  ],
+  "summary": "A post on Ardent Performance Computing criticizes how people have reacted to an AI agent hit piece incident. The author, who typically writes about databases such as postgres, also linked a February 22 follow-up comparing Openclaw to automated email spam.",
+  "key_points": [
+    "Ardent Performance Computing published commentary criticizing reactions to an AI agent hit piece",
+    "A related February 22 post on the blog describes Openclaw as automated spam"
+  ],
+  "why_it_matters": "Disputes over autonomous agents and automated outreach highlight growing friction over how AI tools behave online.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Conflicts over AI-generated hit pieces and automated spam point to disruptive uses of AI agents online.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ardentperf.com/2026/02/13/the-scott-shambaugh-situation-clarifies-how-dumb-we-are-acting/",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:57Z"
 }

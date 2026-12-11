@@ -1,17 +1,22 @@
 {
   "id": "s-95dc351f9d35",
   "slug": "ai-is-a-technology-not-a-product",
-  "title": "AI is a technology not a product",
+  "title": "Daring Fireball argues AI is a technology, not a product",
   "date": "2026-05-17T13:11:20Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "daring fireball"
+  ],
+  "summary": "A post on Daring Fireball argues that artificial intelligence should be viewed as an underlying technology rather than a standalone product. The publication adds that AI does not even qualify as a product feature on its own.",
+  "key_points": [
+    "Daring Fireball characterizes AI strictly as a technology rather than a finished product",
+    "The post contends that AI does not count as a standalone feature either"
+  ],
+  "why_it_matters": "Framing AI as an underlying technology rather than a finished product affects how companies design and market software.",
   "outlook": {
     "side": "good",
     "score": 5,
-    "why": "Framing AI as an underlying technology encourages more grounded, practical product integration",
+    "why": "Treating AI as an underlying technology can lead to more practical software design.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:41Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-1dacc1d0da39",
   "slug": "medicare-s-new-payment-model-is-built-for-ai-most-of-the-tech-world-has",
-  "title": "Medicare's new payment model is built for AI. Most of the tech world has no idea",
+  "title": "Medicare's ACCESS payment model creates reimbursement path for AI agents",
   "date": "2026-05-13T21:24:14Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "biology",
+  "tags": [
+    "medicare",
+    "access"
+  ],
+  "summary": "Medicare has introduced a payment model called ACCESS that is designed to accommodate AI agents in healthcare, according to TechCrunch. Previously, no government reimbursement mechanism covered automated agents handling tasks between appointments, such as monitoring patients, making check-in calls, arranging housing referrals, or verifying medication pickups. TechCrunch reports that ACCESS establishes that payment framework for the first time.",
+  "key_points": [
+    "Medicare's ACCESS model establishes government reimbursement for AI healthcare agents",
+    "Covered tasks include between-visit patient monitoring, check-in calls, housing referrals, and medication follow-ups"
+  ],
+  "why_it_matters": "A dedicated Medicare payment pathway could accelerate adoption of AI care-coordination agents across clinics and health systems.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "Medicare payment design enables clinical AI use, broadening healthcare AI access",
+    "score": 30,
+    "why": "Funding AI agents for between-visit monitoring and medication follow-ups could improve patient care.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:05Z"
 }

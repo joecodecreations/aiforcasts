@@ -1,13 +1,26 @@
 {
   "id": "s-29f2d85e16ed",
   "slug": "redox-os-has-adopted-a-certificate-of-origin-policy-and-a-strict-no-llm",
-  "title": "Redox OS has adopted a Certificate of Origin policy and a strict no-LLM policy",
+  "title": "Redox OS adopts Certificate of Origin and a strict no-LLM policy",
   "date": "2026-03-10T08:54:53Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "redox os",
+    "gitlab"
+  ],
+  "summary": "According to GitLab, Redox OS, a Rust operating system, has put in place a Certificate of Origin policy along with a strict ban on LLM-generated contributions.",
+  "key_points": [
+    "Redox OS added a Certificate of Origin policy",
+    "The project also set a strict no-LLM contribution rule",
+    "Redox is a Rust operating system"
+  ],
+  "why_it_matters": "Open-source maintainers setting no-LLM rules reshapes how AI tools may be used in core system code.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Origin rules and LLM bans favor provenance and human-authored code.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gitlab.redox-os.org/redox-os/redox/-/blob/master/CONTRIBUTING.md",
@@ -26,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:56Z"
 }

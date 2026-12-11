@@ -3,11 +3,23 @@
   "slug": "ai-coding-is-gambling",
   "title": "AI coding is gambling",
   "date": "2026-03-18T17:22:02Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "gambleai",
+    "vs"
+  ],
+  "summary": "According to VS, a GambleAI piece says the author has coded extensively with AI since November and likens that work to gambling. The writer says the tools became much more capable then and can quickly produce usable output.",
+  "key_points": [
+    "VS essay compares heavy AI-assisted coding to gambling",
+    "Author says the tools improved sharply around November"
+  ],
+  "why_it_matters": "Developers relying on AI coding tools face unpredictable outcomes that can feel like high-stakes bets.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Frames AI coding as unreliable gambling that risks wasted effort",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://notes.visaint.space/ai-coding-is-gambling/",
@@ -26,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:02Z"
 }

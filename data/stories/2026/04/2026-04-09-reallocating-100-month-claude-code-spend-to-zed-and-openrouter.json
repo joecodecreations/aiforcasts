@@ -1,22 +1,25 @@
 {
   "id": "s-933f71590a40",
   "slug": "reallocating-100-month-claude-code-spend-to-zed-and-openrouter",
-  "title": "Reallocating $100/Month Claude Code Spend to Zed and OpenRouter",
+  "title": "Developer shifts $100/month Claude Code budget to Zed and OpenRouter",
   "date": "2026-04-09T08:55:18Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "openrouter",
-    "anthropic"
+    "anthropic",
+    "claude code",
+    "zed",
+    "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Following changes to Anthropic's rate limits, a developer writing on braw.dev moved a $100 monthly Claude Code budget to the Zed editor paired with OpenRouter. The author cited greater flexibility as the reason for switching tools.",
+  "key_points": [
+    "Anthropic's rate limit changes prompted the switch away from Claude Code, according to braw.dev",
+    "The author redirected $100 per month to Zed and OpenRouter for more flexibility"
+  ],
+  "why_it_matters": "Rate-limit adjustments can push paying developers toward modular editors and multi-model routers rather than single-vendor coding tools.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Shift to open router and editor spend diversifies access away from single vendor",
+    "score": 5,
+    "why": "Competition from modular tools and routers gives developers alternatives when vendor limits tighten.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:23Z"
 }

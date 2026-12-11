@@ -1,17 +1,22 @@
 {
   "id": "s-2bcae80e8029",
   "slug": "uber-president-says-ai-spending-is-getting-harder-to-justify",
-  "title": "Uber president says AI spending is getting 'harder to justify'",
+  "title": "Uber president says AI spending is getting harder to justify",
   "date": "2026-05-26T10:01:39Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "uber"
+  ],
+  "summary": "Uber’s president says AI spending is growing harder to justify, according to The Verge. The report notes there is no clear link between AI usage and productivity.",
+  "key_points": [
+    "Uber’s president says AI spending is harder to justify",
+    "The Verge cites no clear link between AI use and productivity"
+  ],
+  "why_it_matters": "Buyers may trim AI budgets when usage fails to show clear productivity gains.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "Executive skepticism over AI spending signals weak return on investment and commercial strain",
+    "why": "Missing productivity gains make heavy AI spend harder to defend",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:48Z"
 }

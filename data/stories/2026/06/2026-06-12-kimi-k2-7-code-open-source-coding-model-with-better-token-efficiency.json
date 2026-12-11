@@ -5,17 +5,19 @@
   "date": "2026-06-12T10:42:50Z",
   "category": "open-source",
   "tags": [
-    "kimi-k2.7",
-    "kimi",
-    "hugging-face"
+    "kimi k2.7-code",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kimi K2.7-Code is an open-source coding model available to download and run on Hugging Face, according to Hugging Face. The Image-Text-to-Text model features 1T parameters and is built for better token efficiency. Developers can also inspect its files directly on the platform.",
+  "key_points": [
+    "Kimi K2.7-Code is a 1T-parameter Image-Text-to-Text open-source coding model",
+    "The model emphasizes better token efficiency and is available to download and run on Hugging Face"
+  ],
+  "why_it_matters": "An open-source coding model with improved token efficiency gives developers more options for running large multimodal coding tools.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Open-source coding model with improved token efficiency lowers costs and widens developer access",
+    "score": 20,
+    "why": "Open-source models with better token efficiency broaden developer access and lower resource use.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +42,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:55Z"
 }

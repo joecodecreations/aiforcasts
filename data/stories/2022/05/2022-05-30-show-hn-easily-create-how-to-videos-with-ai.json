@@ -1,14 +1,26 @@
 {
   "id": "s-e14d975b9ae5",
   "slug": "show-hn-easily-create-how-to-videos-with-ai",
-  "title": "Show HN: Easily create How-to videos with AI",
+  "title": "WowTo uses AI to help create how-to videos",
   "date": "2022-05-30T06:12:29Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "wowto",
+    "wowto.ai"
+  ],
+  "summary": "WowTo.ai offers an AI-assisted video editor for building and hosting a video knowledge base on a website. The tool targets support, training and educational how-to clips, and was shared as a Show HN launch.",
+  "key_points": [
+    "WowTo editor targets support, training and educational videos",
+    "Users can build and host a website video knowledge base",
+    "The product appeared as a Show HN launch"
+  ],
+  "why_it_matters": "AI how-to video tools can speed documentation and training content for product teams.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical AI video tool aids support and training content creation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wowto.ai/",
@@ -31,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:30Z"
 }

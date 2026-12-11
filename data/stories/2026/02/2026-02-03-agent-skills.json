@@ -1,15 +1,24 @@
 {
   "id": "s-1fd9ddd7d658",
   "slug": "agent-skills",
-  "title": "Agent Skills",
+  "title": "Agent Skills outlines a shared format for extending AI agents",
   "date": "2026-02-03T14:09:54Z",
   "category": "products",
   "tags": [
-    "agent-skills"
+    "agent skills"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Agent Skills, the project defines a common format for extending what AI agents can do and what they know. The aim is a reusable approach for adding abilities and specialist knowledge.",
+  "key_points": [
+    "Agent Skills defines a shared format for agent extensions",
+    "Focuses on adding abilities and specialist knowledge"
+  ],
+  "why_it_matters": "Builders can plug new expertise into agents through one shared approach.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Shared agent extensions make new capabilities easier to add",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://agentskills.io/home",
@@ -32,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:06Z"
 }

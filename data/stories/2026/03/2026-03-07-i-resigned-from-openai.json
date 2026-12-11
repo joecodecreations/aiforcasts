@@ -1,15 +1,28 @@
 {
   "id": "s-d2347bddab8f",
   "slug": "i-resigned-from-openai",
-  "title": "I resigned from OpenAI",
+  "title": "OpenAI staffer resigns over monitoring and lethal autonomy concerns",
   "date": "2026-03-07T23:09:51Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "robotics",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post on X, an OpenAI employee said they left the company after difficult deliberation, while praising colleagues on the Robotics team. The writer said AI still matters for national security, but drew hard limits against U.S. domestic monitoring that skips court review and against kill decisions made by machines with no human approval.",
+  "key_points": [
+    "An OpenAI employee announced a resignation in a post on X",
+    "They praised the Robotics team and called the exit a hard decision",
+    "They objected to domestic monitoring without court review",
+    "They also opposed lethal systems acting without human authorization"
+  ],
+  "why_it_matters": "Highlights internal pushback at a major lab on domestic monitoring and weapons autonomy.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Flags domestic monitoring without courts and lethal systems without human approval",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/kalinowski007/status/2030320074121478618",
@@ -32,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

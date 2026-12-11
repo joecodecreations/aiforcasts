@@ -5,15 +5,19 @@
   "date": "2026-05-14T14:49:48Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "bitcoin"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Bitcoin trader regained access to a locked wallet using Claude, according to Tom's Hardware. The publication reports that the trader had altered the wallet password while under the influence.",
+  "key_points": [
+    "A Bitcoin trader used Claude to regain access to a wallet",
+    "Tom's Hardware reports the password was changed while the user was stoned"
+  ],
+  "why_it_matters": "Everyday users are turning to general-purpose AI assistants to troubleshoot personal technical and account recovery problems.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Claude helps a trader recover a Bitcoin wallet, concrete personal productivity aid",
+    "score": 10,
+    "why": "An AI assistant helped an individual solve a practical personal recovery problem.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:05Z"
 }

@@ -1,16 +1,25 @@
 {
   "id": "s-0a5c0ed62b2f",
   "slug": "google-workers-seek-red-lines-on-military-a-i-echoing-anthropic",
-  "title": "Google workers seek 'red lines' on military A.I., echoing Anthropic",
+  "title": "Google workers seek red lines on military A.I., echoing Anthropic",
   "date": "2026-02-27T03:08:09Z",
   "category": "society",
   "tags": [
     "google",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The New York Times, Google workers are seeking red lines on military A.I. The push echoes Anthropic's position on the issue.",
+  "key_points": [
+    "Google workers want red lines on military A.I",
+    "The New York Times links the push to Anthropic's stance"
+  ],
+  "why_it_matters": "Employee pressure at Google could constrain how major labs supply AI for military uses.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Worker demands for military AI limits push toward stronger use boundaries",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/02/26/technology/google-deepmind-letter-pentagon.html",
@@ -29,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:26Z"
 }

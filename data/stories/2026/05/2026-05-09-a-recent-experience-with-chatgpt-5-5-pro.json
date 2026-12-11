@@ -1,19 +1,23 @@
 {
   "id": "s-ce52222f93a7",
   "slug": "a-recent-experience-with-chatgpt-5-5-pro",
-  "title": "A recent experience with ChatGPT 5.5 Pro",
+  "title": "Mathematician revises view of LLM math ability after using ChatGPT 5.5 Pro",
   "date": "2026-05-09T02:41:42Z",
-  "category": "products",
+  "category": "math",
   "tags": [
-    "chatgpt"
+    "chatgpt 5.5 pro",
+    "gowers's weblog"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post on Gowers's Weblog, the author writes that people have repeatedly had to raise their estimates of what large language models can do in mathematics. The author reports making a substantial upward revision after a recent experience using ChatGPT 5.5 Pro.",
+  "key_points": [
+    "Gowers's Weblog describes a recent experience testing ChatGPT 5.5 Pro on mathematics",
+    "The author made a significant upward revision to their assessment of LLM mathematical capabilities"
+  ],
+  "why_it_matters": "Stronger mathematical performance in models like ChatGPT 5.5 Pro signals faster progress in AI reasoning and formal problem-solving.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Routine user report on a newer ChatGPT Pro model experience",
+    "score": 30,
+    "why": "Improving mathematical capabilities in large language models points to stronger scientific and analytical tools.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:24Z"
 }

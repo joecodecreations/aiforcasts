@@ -4,11 +4,21 @@
   "title": "AI recognition of patient race in medical imaging: a modelling study",
   "date": "2022-05-17T12:33:28Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "the lancet"
+  ],
+  "summary": "According to thelancet.com, a modelling study examines AI recognition of patient race in medical imaging. The work tests whether imaging models can identify race from scans.",
+  "key_points": [
+    "Lancet modelling study tests AI race recognition in medical imaging",
+    "Research centers on patient race signals in scans"
+  ],
+  "why_it_matters": "Hospitals and regulators must weigh bias risks when imaging AI can infer race.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Inferring race from medical scans raises bias and fairness risks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(22)00063-2/fulltext",
@@ -27,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:19Z"
 }

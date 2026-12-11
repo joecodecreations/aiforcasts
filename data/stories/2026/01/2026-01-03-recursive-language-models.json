@@ -4,10 +4,24 @@
   "title": "Recursive Language Models",
   "date": "2026-01-03T11:29:33Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "recursive language models",
+    "rlms",
+    "arxiv"
+  ],
+  "summary": "Researchers describe Recursive Language Models, or RLMs, a general inference approach that aims to handle arbitrarily long prompts by scaling at inference time. Under the paradigm, a long prompt is treated as an external environment the model can inspect, break into pieces, and process by recursively calling itself on snippets. The paper is posted on arXiv.",
+  "key_points": [
+    "RLMs target arbitrarily long prompts via inference-time scaling",
+    "Long prompts are handled as an external environment",
+    "The model recursively calls itself on prompt snippets"
+  ],
+  "why_it_matters": "Builders facing context limits get a method to process much longer inputs at inference.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Research offers a path for models to handle much longer prompts",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.24601",
@@ -26,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:47Z"
 }

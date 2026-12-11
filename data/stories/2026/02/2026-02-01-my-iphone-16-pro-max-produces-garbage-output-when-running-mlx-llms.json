@@ -1,13 +1,28 @@
 {
   "id": "s-8c5e70d0e340",
   "slug": "my-iphone-16-pro-max-produces-garbage-output-when-running-mlx-llms",
-  "title": "My iPhone 16 Pro Max produces garbage output when running MLX LLMs",
+  "title": "iPhone 16 Pro Max reportedly fails on MLX LLM runs",
   "date": "2026-02-01T20:51:56Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "iphone 16 pro max",
+    "iphone 15 pro",
+    "mlx",
+    "macbook pro"
+  ],
+  "summary": "According to Rafael's Journal, an iPhone 16 Pro Max produced unusable output when running MLX large language models. The same code worked on an iPhone 15 Pro and a MacBook Pro, while tensor values on the 16 were roughly an order of magnitude off.",
+  "key_points": [
+    "MLX LLM runs on an iPhone 16 Pro Max returned garbage output",
+    "An iPhone 15 Pro and a MacBook Pro ran the same code correctly",
+    "Tensor numbers on the 16 were about an order of magnitude wrong"
+  ],
+  "why_it_matters": "Broken on-device inference on a flagship phone blocks local LLM use for developers and users.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Faulty on-device model runs undermine reliable local AI on new phones",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://journal.rafaelcosta.me/my-thousand-dollar-iphone-cant-do-math/",
@@ -30,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:05Z"
 }

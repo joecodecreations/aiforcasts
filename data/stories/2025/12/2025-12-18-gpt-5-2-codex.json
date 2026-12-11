@@ -5,13 +5,22 @@
   "date": "2025-12-18T18:14:48Z",
   "category": "models",
   "tags": [
-    "gpt-5.2",
-    "codex",
+    "gpt-5.2-codex",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI released GPT-5.2-Codex, which it describes as its strongest coding model. The company says the model handles extended coding reasoning, large code rewrites, and stronger cybersecurity work.",
+  "key_points": [
+    "OpenAI launched GPT-5.2-Codex as its top coding model",
+    "It targets extended reasoning on coding tasks",
+    "OpenAI cites large code rewrites and stronger cybersecurity skills"
+  ],
+  "why_it_matters": "Stronger coding models change how developers automate refactors and security-related code work.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "A stronger coding model can raise developer productivity and cyber defenses.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-gpt-5-2-codex/",
@@ -34,6 +43,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:06Z"
 }

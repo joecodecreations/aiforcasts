@@ -1,13 +1,25 @@
 {
   "id": "s-127f08b44f8a",
   "slug": "document-poisoning-in-rag-systems-how-attackers-corrupt-ai-s-sources",
-  "title": "Document poisoning in RAG systems: How attackers corrupt AI's sources",
+  "title": "Walkthrough demonstrates local document poisoning attacks on RAG systems",
   "date": "2026-03-12T13:40:36Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "chromadb",
+    "amine raji"
+  ],
+  "summary": "A walkthrough by Amine Raji, PhD demonstrates how attackers can corrupt retrieval-augmented generation systems through document poisoning. In the reproducible local demonstration, fabricated documents injected into a ChromaDB knowledge base cause an LLM to present false financial figures as fact without requiring a GPU.",
+  "key_points": [
+    "Injecting fabricated documents into a ChromaDB knowledge base causes an LLM to report false financials",
+    "The demonstration runs 100% locally and requires no GPU"
+  ],
+  "why_it_matters": "Teams deploying RAG systems must secure their document stores because corrupted source data can make LLMs state fabricated information as fact.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Document poisoning shows how easily attackers can corrupt RAG knowledge bases and manipulate AI outputs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aminrj.com/posts/rag-document-poisoning/",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

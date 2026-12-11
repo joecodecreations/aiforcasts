@@ -1,19 +1,23 @@
 {
   "id": "s-6e6cdaf0d601",
   "slug": "gpt-5-5",
-  "title": "GPT-5.5",
+  "title": "OpenAI introduces GPT-5.5 for coding, research, and data analysis",
   "date": "2026-04-23T18:01:39Z",
   "category": "models",
   "tags": [
+    "openai",
     "gpt-5.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced GPT-5.5, a model designed to handle complex work across multiple tools, according to the company. OpenAI said the model targets tasks including coding, research, and data analysis.",
+  "key_points": [
+    "OpenAI introduced GPT-5.5 for complex multi-tool workflows",
+    "The model is built for coding, research, and data analysis"
+  ],
+  "why_it_matters": "Models tailored for multi-tool coding, research, and analysis expand what users can delegate to AI systems.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Routine frontier model release advances general AI capabilities",
+    "why": "A new model built for coding, research, and data analysis can boost everyday technical productivity.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:04Z"
 }

@@ -1,17 +1,28 @@
 {
   "id": "s-fe713b3e6853",
   "slug": "a-chinese-officials-use-of-chatgpt-revealed-an-intimidation-operation",
-  "title": "A Chinese official’s use of ChatGPT revealed an intimidation operation",
+  "title": "Chinese official's ChatGPT use exposed an intimidation operation",
   "date": "2026-02-27T15:52:27Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "china",
+    "openai",
     "chatgpt",
-    "openai"
+    "china",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published a report detailing a broad Chinese influence campaign aimed at intimidating Chinese dissidents living abroad, according to CNN. The operation was uncovered unintentionally through a Chinese law enforcement official's use of ChatGPT. Tactics in the campaign included impersonating US immigration officials.",
+  "key_points": [
+    "A Chinese law enforcement official's ChatGPT use inadvertently exposed an influence operation",
+    "The campaign targeted Chinese dissidents abroad and included impersonating US immigration officials",
+    "OpenAI documented the findings in a new report covered by CNN"
+  ],
+  "why_it_matters": "State actors using consumer AI tools for harassment shows how platforms can be abused for transnational repression and why monitoring matters.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "AI tools were linked to a state-backed campaign intimidating dissidents abroad.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnn.com/2026/02/25/politics/chatgpt-china-intimidation-operation",
@@ -34,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:30Z"
 }

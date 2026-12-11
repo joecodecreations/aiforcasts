@@ -1,14 +1,25 @@
 {
   "id": "s-1859509a05c2",
   "slug": "physics-informed-machine-learning-for-modeling-turbulence-in-supernovae",
-  "title": "Physics-Informed Machine Learning For Modeling Turbulence In Supernovae",
+  "title": "Physics-informed machine learning models turbulence in supernovae",
   "date": "2022-05-19T13:01:09Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper published on arXiv examines physics-informed machine learning for modeling turbulence in core-collapse supernovae. Astrophysical simulations currently depend on subgrid models because direct numerical simulation is too costly, yet existing subgrid approaches lack sufficient accuracy. The research builds on recent evidence that machine learning can predict turbulence effectively.",
+  "key_points": [
+    "Direct numerical simulation of turbulence in core-collapse supernovae is too computationally expensive",
+    "Current astrophysical simulations rely on subgrid models that lack sufficient accuracy",
+    "The arXiv paper applies physics-informed machine learning to calculate supernova turbulence"
+  ],
+  "why_it_matters": "More accurate turbulence models could help astrophysicists simulate core-collapse supernovae without the high cost of direct numerical methods.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Machine learning methods that improve astrophysical simulations advance scientific research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2205.08663",
@@ -27,6 +38,11 @@
   },
   "importance": 22,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:26Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:08Z"
 }

@@ -1,14 +1,22 @@
 {
   "id": "s-cc4c62bbccc8",
   "slug": "extract-sentiment-relations-from-mass-media-texts-with-language-models",
-  "title": "Extract sentiment relations from mass-media texts with language models",
+  "title": "Language models extract sentiment relations from mass-media texts",
   "date": "2022-05-18T20:19:24Z",
-  "category": "models",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A project posted on nicolay-r.github.io demonstrates using language models to extract sentiment relations from mass-media texts. The published example shows automatic extraction of sentiment links between named entities mentioned in Russian-language media.",
+  "key_points": [
+    "The project applies language models to extract sentiment relations between named entities",
+    "Demonstrated results focus on mass-media texts written in Russian"
+  ],
+  "why_it_matters": "Automated sentiment relation extraction helps researchers and analysts map how media outlets portray connections between public entities.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Automated text analysis tools help researchers study patterns in large media datasets.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nicolay-r.github.io/blog/articles/2022-05/extract-sentiment-relations-with-arekit-and-deeppavlov",
@@ -27,6 +35,11 @@
   },
   "importance": 22,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:26Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:08Z"
 }

@@ -1,22 +1,28 @@
 {
   "id": "s-149f23a41b94",
   "slug": "google-chrome-silently-installs-a-4-gb-ai-model-on-your-device-without",
-  "title": "Google Chrome silently installs a 4 GB AI model on your device without consent",
+  "title": "Google Chrome installs a 4 GB Gemini Nano model without user consent",
   "date": "2026-05-05T07:34:55Z",
-  "category": "models",
+  "category": "security",
   "tags": [
     "google",
-    "gemini",
+    "chrome",
+    "gemini-nano",
     "anthropic",
-    "claude"
+    "claude-desktop"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to That Privacy Guy, Google Chrome is placing a 4 GB Gemini Nano model on users computers with neither an opt-in prompt nor a consumer opt-out. Removal triggers an automatic fresh download, and only enterprise tooling can block the behavior. The report says the footprint is two to three orders of magnitude larger than a similar Anthropic Claude Desktop episode.",
+  "key_points": [
+    "Chrome downloads a 4 GB Gemini Nano model onto devices without consent",
+    "Consumer users lack an opt-out outside enterprise tooling",
+    "Deleting the model causes Chrome to fetch it again automatically",
+    "Scale exceeds a prior Anthropic Claude Desktop case by two to three orders of magnitude"
+  ],
+  "why_it_matters": "Users lose control over large on-device AI payloads that reinstall themselves and lack a simple consumer opt-out.",
   "outlook": {
     "side": "bad",
     "score": -45,
-    "why": "Silently installing a 4 GB model without user consent undermines user control and trust",
+    "why": "Forced on-device model install without consent or a consumer opt-out",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:01Z"
 }

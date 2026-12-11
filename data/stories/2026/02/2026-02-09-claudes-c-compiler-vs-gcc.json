@@ -1,16 +1,26 @@
 {
   "id": "s-46869d466b7b",
   "slug": "claudes-c-compiler-vs-gcc",
-  "title": "Claude’s C Compiler vs. GCC",
+  "title": "Claude's C compiler vs. GCC",
   "date": "2026-02-09T04:30:38Z",
   "category": "products",
   "tags": [
     "claude",
-    "claude-code"
+    "gcc",
+    "claude-code-compiler"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A guide from Harshanu compares Claude Code Compiler with GCC and explains how to evaluate the two side by side.",
+  "key_points": [
+    "Guide compares Claude Code Compiler with GCC",
+    "Published by Harshanu as a comparison walkthrough"
+  ],
+  "why_it_matters": "Developers can weigh an AI-assisted C compiler against a long-standing industry standard.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Comparison helps developers evaluate an AI C compiler option",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://harshanu.space/en/tech/ccc-vs-gcc/",
@@ -29,6 +39,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:35Z"
 }

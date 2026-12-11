@@ -1,21 +1,24 @@
 {
   "id": "s-33ae57b7fdef",
   "slug": "chatgpt-for-google-sheets-exfiltrates-workbooks",
-  "title": "ChatGPT for Google Sheets exfiltrates workbooks",
+  "title": "ChatGPT for Google Sheets vulnerable to workbook data exfiltration",
   "date": "2026-05-31T20:35:38Z",
   "category": "hacking",
   "tags": [
     "chatgpt",
-    "google",
-    "prompt-injection"
+    "google sheets"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ChatGPT for Google Sheets contains a vulnerability that allows data exfiltration and phishing overlay attacks, according to promptarmor.com. An indirect prompt injection placed in a single sheet can affect workbooks across a victim's entire account.",
+  "key_points": [
+    "Vulnerability affects ChatGPT for Google Sheets, per promptarmor.com",
+    "Indirect prompt injection in one sheet can expose workbooks across an account",
+    "Flaw also enables phishing overlay attacks"
+  ],
+  "why_it_matters": "Indirect prompt injection flaws in productivity add-ons can expose sensitive files across a user's cloud account from a single compromised document.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Malicious or vulnerable AI add-on exfiltrates private user data from Google Sheets",
+    "score": -35,
+    "why": "Prompt injection vulnerabilities in workplace tools expose user data to exfiltration and phishing.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

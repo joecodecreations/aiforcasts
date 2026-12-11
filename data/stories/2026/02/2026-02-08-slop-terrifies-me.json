@@ -1,13 +1,24 @@
 {
   "id": "s-60b3a65dbc13",
   "slug": "slop-terrifies-me",
-  "title": "Slop Terrifies Me",
+  "title": "Essay warns of software quality stagnation and AI slop",
   "date": "2026-02-08T10:31:35Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ezhik.jp"
+  ],
+  "summary": "An essay published on ezhik.jp titled Slop Terrifies Me expresses concern that software quality may have peaked. The author raises the possibility that AI progress could stall while users stop caring about declining standards.",
+  "key_points": [
+    "The post on ezhik.jp questions whether software has reached its peak quality",
+    "The author worries about AI improvement stalling alongside public indifference to low-quality output"
+  ],
+  "why_it_matters": "Growing frustration with low-quality AI output could erode user trust in software products and slow adoption.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Widespread low-quality output and declining software standards could degrade everyday digital tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ezhik.jp/ai-slop-terrifies-me/",
@@ -30,6 +41,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:45Z"
 }

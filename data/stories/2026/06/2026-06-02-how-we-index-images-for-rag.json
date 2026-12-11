@@ -1,17 +1,23 @@
 {
   "id": "s-676b5aa5913c",
   "slug": "how-we-index-images-for-rag",
-  "title": "How we index images for RAG",
+  "title": "How kapa.ai indexes images for RAG",
   "date": "2026-06-02T16:13:41Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "kapa.ai",
+    "rag"
+  ],
+  "summary": "In a post on kapa.ai, the company explains its approach to indexing images for retrieval-augmented generation. The method focuses on extracting information from screenshots, diagrams, and tables found in technical documentation so large language models can use them.",
+  "key_points": [
+    "kapa.ai detailed how it indexes visual content for retrieval-augmented generation",
+    "The process reads screenshots, diagrams, and tables from technical documentation for LLMs"
+  ],
+  "why_it_matters": "Indexing visual elements in technical docs helps AI assistants answer questions that rely on diagrams and tables rather than plain text.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Technical sharing improves practical retrieval-augmented generation workflows for images",
+    "why": "Better handling of diagrams and tables makes AI technical documentation tools more accurate.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:49Z"
 }

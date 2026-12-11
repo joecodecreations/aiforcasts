@@ -3,13 +3,22 @@
   "slug": "gpt-5-outperforms-federal-judges-in-legal-reasoning-experiment",
   "title": "GPT-5 outperforms federal judges in legal reasoning experiment",
   "date": "2026-02-11T23:37:11Z",
-  "category": "policy",
+  "category": "research",
   "tags": [
     "gpt-5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to papers.ssrn.com, GPT-5 beat federal judges on a legal reasoning experiment. The comparison is reported in a paper posted on that site.",
+  "key_points": [
+    "GPT-5 scored above federal judges on a legal reasoning test",
+    "The result is reported in a paper on papers.ssrn.com"
+  ],
+  "why_it_matters": "Stronger model scores on legal reasoning may change how lawyers and courts use AI in case analysis.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Better legal reasoning skill can support lawyers and case analysis work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6155012",
@@ -28,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:21Z"
 }

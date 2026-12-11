@@ -1,14 +1,25 @@
 {
   "id": "s-951858757fb8",
   "slug": "show-hn-catchy-melodies-made-with-a-diffusion-based-neural-net-assistant",
-  "title": "Show HN: Catchy melodies made with a diffusion-based neural net assistant",
+  "title": "Developer builds diffusion-based neural net assistant for creating melodies",
   "date": "2022-05-11T18:30:38Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "youtube"
+  ],
+  "summary": "A developer shared a diffusion-based neural network assistant on YouTube designed to help people generate new song melodies, including users without musical training. The tool focuses on producing short, catchy hook sections rather than complete tracks. According to the creator, turning those hooks into finished songs still requires additional work, though existing music plugins already assist with tasks such as suggesting chord progressions.",
+  "key_points": [
+    "A diffusion-based neural network assistant generates short, catchy melody hooks",
+    "The creator built the tool to make melody creation easier for non-musicians",
+    "Turning generated hooks into complete songs still requires additional work and existing plugins"
+  ],
+  "why_it_matters": "Generative audio tools lower the barrier for non-musicians to experiment with songwriting ideas.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Creative AI assistants can help non-musicians draft musical ideas more easily.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLoCzMRqh5SkFwkumE578YO4qa1NTkmMi4",
@@ -27,6 +38,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

@@ -3,15 +3,22 @@
   "slug": "disagreement-among-frontier-llms-on-real-world-fact-checks",
   "title": "Disagreement among frontier LLMs on real-world fact-checks",
   "date": "2026-05-28T12:20:19Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "lenz",
+    "frontier llms"
+  ],
+  "summary": "A Lenz analysis finds that 63% of real-world claims produce disagreement among five top frontier LLMs. The release includes methodology notes, breakdowns, and a data CSV.",
+  "key_points": [
+    "63% of real-world claims spark disagreement among five frontier LLMs",
+    "Study covers top frontier models on fact-checks",
+    "Lenz published methodology, breakdowns, and a data CSV"
+  ],
+  "why_it_matters": "Builders and buyers relying on model answers face clear evidence of conflicting frontier outputs.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Frontier models disagreeing on real-world fact-checks underscores persistent unreliability and misinformation risks",
+    "score": -20,
+    "why": "Frequent model disagreement on facts weakens trust in AI answers",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:57Z"
 }

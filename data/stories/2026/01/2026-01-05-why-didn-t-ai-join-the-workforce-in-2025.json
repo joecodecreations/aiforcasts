@@ -1,15 +1,26 @@
 {
   "id": "s-efb84d670579",
   "slug": "why-didn-t-ai-join-the-workforce-in-2025",
-  "title": "Why didn't AI “join the workforce” in 2025?",
+  "title": "Cal Newport on why AI agents did not join the workforce in 2025",
   "date": "2026-01-05T22:10:15Z",
   "category": "society",
   "tags": [
-    "sam-altman"
+    "sam altman",
+    "cal newport"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cal Newport examines why AI agents did not enter the workforce in 2025. Exactly one year earlier, Sam Altman had predicted that 2025 might bring the first AI agents joining the workforce.",
+  "key_points": [
+    "Sam Altman forecast AI agents might join the workforce in 2025",
+    "Cal Newport argues that forecast did not materialize",
+    "The essay marks one year after Altman's prediction"
+  ],
+  "why_it_matters": "Employers and builders weighing agent automation get a check on how workforce-ready those systems proved in 2025.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Forecast that AI agents would join the workforce in 2025 did not hold",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://calnewport.com/why-didnt-ai-join-the-workforce-in-2025/",
@@ -32,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:26Z"
 }

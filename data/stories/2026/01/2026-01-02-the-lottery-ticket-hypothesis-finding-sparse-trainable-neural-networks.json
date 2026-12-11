@@ -1,13 +1,26 @@
 {
   "id": "s-4e43774ca71b",
   "slug": "the-lottery-ticket-hypothesis-finding-sparse-trainable-neural-networks",
-  "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks (2018)",
+  "title": "The Lottery Ticket Hypothesis: finding sparse, trainable neural networks",
   "date": "2026-01-02T22:53:53Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "lottery ticket hypothesis",
+    "arxiv"
+  ],
+  "summary": "A 2018 arXiv paper on the Lottery Ticket Hypothesis studies sparse, trainable neural networks. It notes that pruning can cut parameter counts in trained networks by over 90%, lowering storage needs and speeding inference while holding accuracy. The authors also address why sparse architectures from pruning have been hard to train from scratch.",
+  "key_points": [
+    "Pruning can cut trained network parameters by over 90%",
+    "Sparse nets can keep accuracy while improving inference cost",
+    "The paper studies training sparse architectures from the start"
+  ],
+  "why_it_matters": "Smaller trainable networks can lower storage and compute costs for people who train and deploy models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Sparse trainable networks point to cheaper, more efficient model training",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/1803.03635",
@@ -26,6 +39,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:47Z"
 }

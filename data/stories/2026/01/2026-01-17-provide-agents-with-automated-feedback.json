@@ -1,13 +1,23 @@
 {
   "id": "s-cbccbc9fc21f",
   "slug": "provide-agents-with-automated-feedback",
-  "title": "Provide agents with automated feedback",
+  "title": "Automated feedback helps agents tackle longer-horizon work",
   "date": "2026-01-17T10:26:18Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Successful agent projects over the past year often wrap the agent in systems that score its output for quality and correctness automatically, according to banay.me. That feedback loop, sometimes called back pressure, lets the agent catch errors as it works and tackle tasks that stretch over longer time spans. The post argues this pattern separates agents that stall from ones that keep improving on extended work.",
+  "key_points": [
+    "Strong agent apps add automated checks on quality and correctness",
+    "Back pressure helps agents spot mistakes while they work",
+    "Structured feedback supports tasks that run over longer horizons"
+  ],
+  "why_it_matters": "Builders shipping agents need feedback loops if they want reliable long-running automation.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Automated feedback makes agent workflows more reliable on long tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://banay.me/dont-waste-your-backpressure/",
@@ -26,6 +36,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:18Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-e5b6cf324144",
   "slug": "finrl-the-first-open-source-project-for-financial-reinforcement-learning",
-  "title": "FinRL: The first open-source project for financial reinforcement learning",
+  "title": "FinRL launches as an open-source project for financial reinforcement learning",
   "date": "2022-03-27T11:28:24Z",
   "category": "open-source",
   "tags": [
+    "finrl",
+    "ai4finance-foundation",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "FinRL is an open-source project focused on financial reinforcement learning, according to its GitHub page. Developed by AI4Finance-Foundation, the repository describes itself as the first open-source initiative in this area.",
+  "key_points": [
+    "AI4Finance-Foundation hosts the FinRL project on GitHub",
+    "The repository focuses on open-source financial reinforcement learning"
+  ],
+  "why_it_matters": "Open-source financial reinforcement learning tools give researchers and practitioners a shared codebase for quantitative modeling.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open-source financial modeling tools broaden research access beyond proprietary trading firms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/AI4Finance-Foundation/FinRL",
@@ -33,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:33Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:28Z"
 }

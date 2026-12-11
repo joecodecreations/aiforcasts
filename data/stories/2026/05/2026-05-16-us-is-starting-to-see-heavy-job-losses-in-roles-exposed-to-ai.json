@@ -4,14 +4,20 @@
   "title": "US is starting to see heavy job losses in roles exposed to AI",
   "date": "2026-05-16T17:59:45Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "bloomberg",
+    "united states"
+  ],
+  "summary": "According to Bloomberg, the United States has begun recording heavy employment declines in jobs exposed to AI.",
+  "key_points": [
+    "Bloomberg reports heavy US job losses in AI-exposed roles",
+    "The losses are tied to roles exposed to AI"
+  ],
+  "why_it_matters": "Workers in AI-exposed jobs face rising displacement as those roles are cut.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Reports significant job losses in AI-exposed roles, pointing to economic displacement",
+    "score": -55,
+    "why": "Job losses in AI-exposed roles point to workforce displacement.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:20Z"
 }

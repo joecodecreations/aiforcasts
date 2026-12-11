@@ -1,17 +1,27 @@
 {
   "id": "s-df71a2c1c937",
   "slug": "launch-hn-runtime-yc-p26-sandboxed-coding-agents-for-everyone-on-a-team",
-  "title": "Launch HN: Runtime (YC P26) – Sandboxed coding agents for everyone on a team",
+  "title": "Runtime launches sandboxed coding agents for payment teams",
   "date": "2026-05-21T16:07:13Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "runtime",
+    "yc p26",
+    "slack",
+    "teams"
+  ],
+  "summary": "Runtime, a YC P26 startup, has launched an AI agent harness designed for payment teams. According to Runtime, staff across payment operations, risk, compliance, and support can create and run sandboxed coding agents on dedicated cloud computers. Users can trigger these workflow agents through Slack, Teams, email, SMS, or voice, while maintaining human approvals and a complete audit trail.",
+  "key_points": [
+    "Runtime is a YC P26 company offering sandboxed coding agents for payment teams",
+    "Agents run on isolated computers inside a customer's own cloud environment",
+    "Teams can invoke agents via Slack, Teams, email, SMS, or voice",
+    "The platform includes built-in approval controls and a full audit trail"
+  ],
+  "why_it_matters": "Sandboxed cloud execution with approvals and audit trails gives regulated payment teams a safer way to let non-engineering staff automate workflows.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Launches sandboxed coding agents designed for safer, wider team adoption",
+    "score": 15,
+    "why": "Sandboxed agents with approvals and audit trails help teams automate workflows with clearer oversight.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +46,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:05Z"
 }

@@ -1,16 +1,25 @@
 {
   "id": "s-1973863cd664",
   "slug": "openai-says-its-new-model-gpt-2-is-too-dangerous-to-release-2019",
-  "title": "OpenAI says its new model GPT-2 is too dangerous to release (2019)",
+  "title": "OpenAI once said GPT-2 was too dangerous to release",
   "date": "2026-04-08T02:41:12Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
     "openai",
     "gpt-2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Slate Magazine piece revisits OpenAI's 2019 claim that GPT-2 was too dangerous to release. The article says efforts to hold back AI tools have often failed to stop their spread.",
+  "key_points": [
+    "In 2019 OpenAI said GPT-2 was too dangerous to release",
+    "Slate argues controlling AI tool spread has often failed"
+  ],
+  "why_it_matters": "Early release choices still shape debates over when labs should withhold capable models.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "OpenAI cited danger when deciding whether to release GPT-2",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://slate.com/technology/2019/02/openai-gpt2-text-generating-algorithm-ai-dangerous.html",
@@ -33,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:45Z"
 }

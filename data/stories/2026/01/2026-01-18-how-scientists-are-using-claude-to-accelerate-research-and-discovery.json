@@ -3,13 +3,26 @@
   "slug": "how-scientists-are-using-claude-to-accelerate-research-and-discovery",
   "title": "How scientists are using Claude to accelerate research and discovery",
   "date": "2026-01-18T03:22:52Z",
-  "category": "products",
+  "category": "biology",
   "tags": [
-    "claude"
+    "claude",
+    "anthropic",
+    "stanford",
+    "mit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Stanford and MIT laboratories created Claude-based tools that finish genome-scale analyses within minutes and take over interpretation of gene clusters. The systems are meant to speed scientific research and discovery.",
+  "key_points": [
+    "Stanford and MIT labs built research tools powered by Claude",
+    "Genome-scale analyses finish within minutes on the new systems",
+    "Gene-cluster interpretation runs without manual review"
+  ],
+  "why_it_matters": "Biology teams can run larger genomics studies faster with less manual interpretation work.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Claude tools speed genome analysis and discovery at major labs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/accelerating-scientific-research",
@@ -32,6 +45,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:18Z"
 }

@@ -1,13 +1,27 @@
 {
   "id": "s-86d08c7630da",
   "slug": "ai-on-australian-travel-company-website-sent-tourists-to-nonexistent",
-  "title": "AI on Australian travel company website sent tourists to nonexistent hot springs",
+  "title": "AI travel blog sent tourists to nonexistent Tasmania hot springs",
   "date": "2026-01-29T10:15:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "cnn",
+    "tasmania",
+    "australia"
+  ],
+  "summary": "An AI-written blog on an Australian tour company’s site pointed travelers to hot springs in northern Tasmania that do not exist, CNN reports. People who trusted the post found no such destination waiting for them.",
+  "key_points": [
+    "CNN reports an Australian travel site used an AI-generated blog",
+    "The post pitched hot springs in northern Tasmania",
+    "Those springs are not real destinations"
+  ],
+  "why_it_matters": "Travelers and tourism firms face real harm when AI content invents places people then try to visit.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "AI fabrications misled tourists and damaged trust in travel advice",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnn.com/2026/01/28/travel/ai-tourism-nonexistent-hotsprings-intl-scli",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:41Z"
 }

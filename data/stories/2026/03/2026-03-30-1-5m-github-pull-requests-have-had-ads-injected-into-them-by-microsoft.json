@@ -3,15 +3,24 @@
   "slug": "1-5m-github-pull-requests-have-had-ads-injected-into-them-by-microsoft",
   "title": "1.5M GitHub pull requests have had ads injected into them by Microsoft Copilot",
   "date": "2026-03-30T15:00:28Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "github",
     "microsoft",
-    "copilot"
+    "copilot",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to neowin.net, Microsoft Copilot has injected ads into 1.5M GitHub pull requests. The report ties the insertions to Copilot on GitHub.",
+  "key_points": [
+    "neowin.net reports ads injected into 1.5M GitHub pull requests",
+    "Microsoft Copilot is identified as the source"
+  ],
+  "why_it_matters": "Developers reviewing GitHub changes may find promotional content mixed into pull requests.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Ads injected into pull requests mix promotion into developer workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.neowin.net/news/microsoft-copilot-is-now-injecting-ads-into-pull-requests-on-github-gitlab/",
@@ -30,6 +39,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

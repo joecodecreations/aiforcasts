@@ -1,13 +1,23 @@
 {
   "id": "s-6d9d552d7192",
   "slug": "scaling-llms-to-larger-codebases",
-  "title": "Scaling LLMs to Larger Codebases",
+  "title": "Scaling LLMs to larger codebases",
   "date": "2025-12-22T15:38:37Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "llms"
+  ],
+  "summary": "According to a post on blog.kierangill.xyz, the author discusses scaling LLMs to larger codebases.",
+  "key_points": [
+    "Blog post examines scaling LLMs for larger codebases"
+  ],
+  "why_it_matters": "How LLMs handle large codebases shapes their usefulness in real software projects.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Focus on larger codebases supports practical LLM use in software work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.kierangill.xyz/oversight-and-guidance",
@@ -26,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:57Z"
 }

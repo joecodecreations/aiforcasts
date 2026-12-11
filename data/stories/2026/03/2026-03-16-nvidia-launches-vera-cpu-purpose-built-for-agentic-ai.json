@@ -5,11 +5,22 @@
   "date": "2026-03-16T20:01:02Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "vera cpu"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA has released the Vera CPU, which it calls the first processor designed for agentic AI and reinforcement learning. The company says the chip delivers twice the efficiency of traditional rack-scale CPUs and runs 50% faster.",
+  "key_points": [
+    "NVIDIA released the Vera CPU for agentic AI and reinforcement learning",
+    "It claims twice the efficiency of traditional rack-scale CPUs",
+    "Performance is said to be 50% faster than those CPUs"
+  ],
+  "why_it_matters": "Teams building agentic and reinforcement-learning systems gain a CPU option aimed at higher rack-scale efficiency.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Efficiency-focused CPU aims to speed agentic AI workloads",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-cpu-purpose-built-for-agentic-ai",
@@ -32,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

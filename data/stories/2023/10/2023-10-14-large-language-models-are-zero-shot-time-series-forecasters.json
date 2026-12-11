@@ -1,0 +1,34 @@
+{
+  "id": "s-ff51d9d1c945",
+  "slug": "large-language-models-are-zero-shot-time-series-forecasters",
+  "title": "Large Language Models Are Zero-Shot Time Series Forecasters",
+  "date": "2023-10-14T00:46:59Z",
+  "category": "research",
+  "tags": [
+    "gpt-3"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2310.07820",
+      "title": "Large Language Models Are Zero-Shot Time Series Forecasters",
+      "publisher": "arXiv",
+      "date": "2023-10-14T00:46:59Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37877125",
+    "hn_points": 141,
+    "hn_comments": 29,
+    "feed_ids": [],
+    "description": "By encoding time series as a string of numerical digits, we can frame time series forecasting as next-token prediction in text. Developing this approach, we find that large language models (LLMs) such as GPT-3 and LLaMA-2 can surprisingly zero-shot extrapolate time series at a level comparable to or exceeding the performance of purpose-built time series models trained on the downstream tasks. To…"
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:12:04Z"
+}

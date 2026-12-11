@@ -1,20 +1,23 @@
 {
   "id": "s-24b146d66f87",
   "slug": "gemma-4-qat-models-optimizing-compression-for-mobile-and-laptop",
-  "title": "Gemma 4 QAT models: Optimizing compression for mobile and laptop efficiency",
+  "title": "Google releases Gemma 4 QAT models for mobile and laptop efficiency",
   "date": "2026-06-05T16:18:48Z",
   "category": "models",
   "tags": [
-    "gemma-4",
-    "gemma"
+    "google",
+    "gemma 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google released quantization-aware training checkpoints for Gemma 4, according to the company. The compressed models lower memory requirements and improve on-device performance on laptops and mobile devices.",
+  "key_points": [
+    "Google published Gemma 4 quantization-aware training checkpoints",
+    "The compressed models cut memory needs and boost on-device speed on phones and laptops"
+  ],
+  "why_it_matters": "Lower memory requirements make it easier for developers and users to run Gemma 4 models directly on consumer laptops and phones.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Compressed open Gemma 4 models enable efficient local AI on laptops and mobile devices",
+    "score": 20,
+    "why": "More efficient on-device models broaden local access and reduce hardware demands.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:11Z"
 }

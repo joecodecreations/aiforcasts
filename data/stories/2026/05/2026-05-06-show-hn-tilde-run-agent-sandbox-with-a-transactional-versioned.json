@@ -1,17 +1,24 @@
 {
   "id": "s-378d0b1bcf88",
   "slug": "show-hn-tilde-run-agent-sandbox-with-a-transactional-versioned",
-  "title": "Show HN: Tilde.run – Agent sandbox with a transactional, versioned filesystem",
+  "title": "Tilde.run offers an agent sandbox with a transactional, versioned filesystem",
   "date": "2026-05-06T15:58:34Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tilde.run",
+    "lakefs"
+  ],
+  "summary": "Tilde.run is an agent sandbox built around a transactional, versioned filesystem, introduced in a Show HN post. According to lakeFS, the project focuses on giving agents files, credentials, tools, and a safe, repeatable execution environment rather than a prompt alone.",
+  "key_points": [
+    "Tilde.run is an agent sandbox with versioned transactional storage",
+    "It aims to supply files, tools, and credentials safely and repeatably",
+    "lakeFS presented the project in a Show HN post"
+  ],
+  "why_it_matters": "Controlled sandboxes help teams run agents without losing grip on files, credentials, and execution.",
   "outlook": {
     "side": "good",
-    "score": 38,
-    "why": "Transactional versioned agent sandbox improves safer controlled agent execution",
+    "score": 18,
+    "why": "Safer agent environments support useful automation with clearer control",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:13Z"
 }

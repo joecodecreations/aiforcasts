@@ -1,13 +1,25 @@
 {
   "id": "s-92acf1957a3d",
   "slug": "you-need-to-rewrite-your-cli-for-ai-agents",
-  "title": "You need to rewrite your CLI for AI agents",
+  "title": "CLI tools should be redesigned for AI agents",
   "date": "2026-03-04T19:20:03Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "justin poehnelt",
+    "cli"
+  ],
+  "summary": "Command-line tools built for AI agents need different design choices than tools built for people, Justin Poehnelt writes. Interfaces for people tend to emphasize discoverability, while interfaces for agents emphasize predictability.",
+  "key_points": [
+    "Agent-first CLIs favor predictability over discoverability",
+    "Poehnelt argues CLIs should be redesigned for agents"
+  ],
+  "why_it_matters": "Developers shipping agent workflows need interfaces agents can call reliably.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clearer agent tooling can make assistants more reliable to run",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://justin.poehnelt.com/posts/rewrite-your-cli-for-ai-agents/",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:56Z"
 }

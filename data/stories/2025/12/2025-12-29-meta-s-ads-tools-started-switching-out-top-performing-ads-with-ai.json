@@ -5,11 +5,21 @@
   "date": "2025-12-29T19:51:47Z",
   "category": "companies",
   "tags": [
-    "meta"
+    "meta",
+    "business insider"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Business Insider, advertising tools from Meta have begun replacing successful campaigns with AI-created alternatives. The report notes that Meta's generative AI recently produced unusual ad imagery, including flying vehicles, an elderly woman, and a twisted leg.",
+  "key_points": [
+    "Business Insider reports that Meta's ad software swapped out strong ads for AI versions",
+    "Meta's generative tools created strange ad visuals featuring flying cars and distorted limbs"
+  ],
+  "why_it_matters": "Automated ad replacement can undermine brand control and campaign performance when generative tools produce odd imagery.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Automated systems are overriding effective human campaigns with erratic AI-generated ads.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.businessinsider.com/meta-ai-generating-bizarre-ads-advantage-plus-2025-10",
@@ -32,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

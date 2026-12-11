@@ -1,13 +1,28 @@
 {
   "id": "s-1c107a054f66",
   "slug": "a-new-bill-in-new-york-would-require-disclaimers-on-ai-generated-news",
-  "title": "A new bill in New York would require disclaimers on AI-generated news content",
+  "title": "New York bill would require disclaimers on AI-generated news content",
   "date": "2026-02-06T09:56:55Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "new york",
+    "patricia fahy",
+    "nily rozic",
+    "nieman lab"
+  ],
+  "summary": "New York lawmakers introduced legislation that would require news outlets to attach disclaimers to AI-generated content, according to Nieman Lab. The proposal would also mandate human review of any AI-generated material before it is published. Senator Patricia Fahy of Albany and Assemblymember Nily Rozic of New York City introduced the bill in the state legislature.",
+  "key_points": [
+    "Senator Patricia Fahy and Assemblymember Nily Rozic introduced the New York bill",
+    "News organizations would be required to label AI-generated material",
+    "The legislation mandates human review of AI-generated news content before publication"
+  ],
+  "why_it_matters": "State-level disclosure and human-review mandates could set compliance standards for how newsrooms deploy generative AI.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Mandatory labels and human review aim to preserve transparency and accuracy in news reporting.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.niemanlab.org/2026/02/a-new-bill-in-new-york-would-require-disclaimers-on-ai-generated-news-content/",
@@ -30,6 +45,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:01Z"
 }

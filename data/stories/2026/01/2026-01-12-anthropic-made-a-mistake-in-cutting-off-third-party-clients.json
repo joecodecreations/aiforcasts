@@ -7,9 +7,18 @@
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on archaeologist.dev argues that Anthropic erred when it blocked third-party clients from accessing its service. The piece criticizes the company's decision to restrict external client access.",
+  "key_points": [
+    "Anthropic cut off access for third-party clients",
+    "A post on archaeologist.dev criticizes the move as a mistake"
+  ],
+  "why_it_matters": "Restricting third-party clients limits how developers and users can connect to Anthropic's tools and integrate them into existing workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Cutting off third-party clients reduces openness and user choice in the AI ecosystem.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://archaeologist.dev/artifacts/anthropic",
@@ -28,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

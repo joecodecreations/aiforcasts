@@ -1,17 +1,23 @@
 {
   "id": "s-5bea6ff791e9",
   "slug": "letting-ai-play-my-game-building-an-agentic-test-harness-to-help-play",
-  "title": "Letting AI play my game – building an agentic test harness to help play-testing",
+  "title": "Agentic test harness helps AI play-test a game",
   "date": "2026-04-29T12:43:12Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jeff schomay"
+  ],
+  "summary": "Jeff Schomay describes building an agentic test harness so AI can help play-test a game. He already uses AI while making the game, yet each iteration still needs heavy manual play-testing.",
+  "key_points": [
+    "Harness aims to let AI take on play-testing work",
+    "Author already uses AI in the game-making workflow",
+    "Manual play-testing remains a heavy cost each iteration"
+  ],
+  "why_it_matters": "Game makers can cut repetitive verification by letting agents exercise builds between releases.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Practical use of AI agents to automate game testing and boost developer productivity",
+    "score": 15,
+    "why": "Agentic play-testing can raise quality and free creators’ time",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:10Z"
 }

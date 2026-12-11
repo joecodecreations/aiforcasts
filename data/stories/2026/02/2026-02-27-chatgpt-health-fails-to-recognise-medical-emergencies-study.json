@@ -1,15 +1,24 @@
 {
   "id": "s-ea158f569b11",
   "slug": "chatgpt-health-fails-to-recognise-medical-emergencies-study",
-  "title": "ChatGPT Health fails to recognise medical emergencies – study",
+  "title": "Study finds ChatGPT Health fails to recognize medical emergencies",
   "date": "2026-02-27T15:44:33Z",
   "category": "biology",
   "tags": [
-    "chatgpt"
+    "chatgpt health"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ChatGPT Health failed to recommend a hospital visit in more than half of medically necessary emergency cases, according to a study reported by The Guardian.",
+  "key_points": [
+    "A study found ChatGPT Health missed medical emergencies in over half of cases",
+    "The system did not advise a hospital visit when one was medically required"
+  ],
+  "why_it_matters": "Unreliable emergency guidance from consumer health tools can delay urgent care and put patients at risk.",
+  "outlook": {
+    "side": "bad",
+    "score": -50,
+    "why": "Failing to recognize medical emergencies more than half the time poses direct risks to patient safety.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/feb/26/chatgpt-health-fails-recognise-medical-emergencies",
@@ -32,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:30Z"
 }

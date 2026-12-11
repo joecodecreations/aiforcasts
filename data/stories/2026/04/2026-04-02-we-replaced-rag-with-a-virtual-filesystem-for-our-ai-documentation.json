@@ -1,13 +1,28 @@
 {
   "id": "s-afc11f0abe1b",
   "slug": "we-replaced-rag-with-a-virtual-filesystem-for-our-ai-documentation",
-  "title": "We replaced RAG with a virtual filesystem for our AI documentation assistant",
+  "title": "Mintlify replaced RAG with a virtual filesystem for its docs AI assistant",
   "date": "2026-04-02T18:24:29Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mintlify",
+    "chromafs",
+    "chroma",
+    "rag"
+  ],
+  "summary": "Mintlify says it replaced RAG with ChromaFs, a virtual filesystem over Chroma, for its AI documentation assistant. The shift replaced expensive sandboxes and lets the assistant explore docs the way a developer would.",
+  "key_points": [
+    "Mintlify moved its docs AI assistant off RAG",
+    "ChromaFs is a virtual filesystem built over Chroma",
+    "Change replaced expensive sandboxes for documentation exploration"
+  ],
+  "why_it_matters": "Teams building docs assistants get a concrete alternative to RAG for navigating technical material.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Cheaper doc exploration for AI assistants improves builder productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mintlify.com/blog/how-we-built-a-virtual-filesystem-for-our-assistant",
@@ -30,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:21Z"
 }

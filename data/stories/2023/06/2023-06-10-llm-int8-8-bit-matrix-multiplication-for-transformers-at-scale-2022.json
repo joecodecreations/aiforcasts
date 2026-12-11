@@ -1,0 +1,32 @@
+{
+  "id": "s-e8e0b19af13d",
+  "slug": "llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale-2022",
+  "title": "LLM.int8(): 8-Bit Matrix Multiplication for Transformers at Scale (2022)",
+  "date": "2023-06-10T15:03:01Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2208.07339",
+      "title": "LLM.int8(): 8-Bit Matrix Multiplication for Transformers at Scale (2022)",
+      "publisher": "arXiv",
+      "date": "2023-06-10T15:03:01Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "36271112",
+    "hn_points": 135,
+    "hn_comments": 23,
+    "feed_ids": [],
+    "description": "Large language models have been widely adopted but require significant GPU memory for inference. We develop a procedure for Int8 matrix multiplication for feed-forward and attention projection layers in transformers, which cut the memory needed for inference by half while retaining full precision performance. With our method, a 175B parameter 16/32-bit checkpoint can be loaded, converted to…"
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:06:38Z"
+}

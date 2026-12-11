@@ -1,17 +1,24 @@
 {
   "id": "s-16ba9db36f22",
   "slug": "replies-to-comments-on-my-llms-are-eroding-my-career-post",
-  "title": "Replies to comments on my \"LLMs are eroding my career\" post",
+  "title": "Author replies after viral post on LLMs eroding careers",
   "date": "2026-06-08T09:52:03Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "llms",
+    "hn",
+    "reddit"
+  ],
+  "summary": "A writer at the human in the loop posted replies after an essay on LLMs eroding a career went viral. The follow-up addresses a large volume of reader comments. The author prefers not to answer separately on HN, Reddit, or similar sites.",
+  "key_points": [
+    "Follow-up answers comments on a viral essay about LLMs and careers",
+    "Author avoids scattered replies on HN, Reddit, and similar forums"
+  ],
+  "why_it_matters": "Workers tracking how language models affect careers get the author's responses in one place.",
   "outlook": {
     "side": "bad",
-    "score": -42,
-    "why": "Career-erosion follow-up centers on LLMs displacing professional livelihoods",
+    "score": -25,
+    "why": "Thread centers on language models undermining professional careers",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:13Z"
 }

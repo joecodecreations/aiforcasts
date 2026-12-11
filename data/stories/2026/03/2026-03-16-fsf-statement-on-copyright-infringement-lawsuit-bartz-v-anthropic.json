@@ -1,16 +1,25 @@
 {
   "id": "s-85b2d452a252",
   "slug": "fsf-statement-on-copyright-infringement-lawsuit-bartz-v-anthropic",
-  "title": "FSF statement on copyright infringement lawsuit Bartz v. Anthropic",
+  "title": "FSF issues statement on Bartz v. Anthropic copyright case",
   "date": "2026-03-16T19:49:20Z",
   "category": "policy",
   "tags": [
-    "copyright",
-    "anthropic"
+    "fsf",
+    "anthropic",
+    "bartz v. anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to fsf.org, the Free Software Foundation has issued a statement on the copyright infringement lawsuit Bartz v. Anthropic.",
+  "key_points": [
+    "FSF released a statement on the Bartz v. Anthropic copyright suit"
+  ],
+  "why_it_matters": "The suit and FSF response may shape how copyright rules apply to AI training.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Copyright suit against Anthropic tightens pressure on training data use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.fsf.org/blogs/licensing/2026-anthropic-settlement",
@@ -29,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

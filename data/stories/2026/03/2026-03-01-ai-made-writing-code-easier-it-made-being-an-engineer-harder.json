@@ -1,13 +1,23 @@
 {
   "id": "s-52bb973aca07",
   "slug": "ai-made-writing-code-easier-it-made-being-an-engineer-harder",
-  "title": "AI Made Writing Code Easier. It Made Being an Engineer Harder",
+  "title": "AI made writing code easier and made engineering harder",
   "date": "2026-03-01T14:09:24Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Signal Through the Noise essay argues that AI has simplified writing code while making the software engineer role more demanding. It also sketches what engineers and leaders should do about that gap.",
+  "key_points": [
+    "AI has lowered the effort of producing code",
+    "The software engineer role has grown more demanding",
+    "The essay offers guidance for engineers and leaders"
+  ],
+  "why_it_matters": "Engineering teams must rethink hiring, mentoring, and review as coding work gets automated.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Easier coding paired with harder engineering raises pressure on working developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ivanturkovic.com/2026/02/25/ai-made-writing-code-easier-engineering-harder/",
@@ -30,6 +40,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

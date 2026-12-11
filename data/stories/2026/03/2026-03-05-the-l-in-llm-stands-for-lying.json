@@ -1,13 +1,24 @@
 {
   "id": "s-74b79714c44f",
   "slug": "the-l-in-llm-stands-for-lying",
-  "title": "The L in \"LLM\" Stands for Lying",
+  "title": "The L in \"LLM\" stands for lying",
   "date": "2026-03-05T04:02:32Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "llm"
+  ],
+  "summary": "According to Acko.net, an essay argues that the L in LLM stands for lying. It also challenges the sense that AI use is inevitable and beyond question.",
+  "key_points": [
+    "Acko.net piece ties LLMs to lying and deception",
+    "Essay challenges the frame that AI adoption is inevitable"
+  ],
+  "why_it_matters": "It presses builders and users to treat model outputs as fallible rather than inevitable.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Casts LLMs as deceptive and rejects inevitable AI adoption",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://acko.net/blog/the-l-in-llm-stands-for-lying/",
@@ -30,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:56Z"
 }

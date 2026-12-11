@@ -1,15 +1,30 @@
 {
   "id": "s-c408740cf8f6",
   "slug": "skills-for-organizations-partners-the-ecosystem",
-  "title": "Skills for organizations, partners, the ecosystem",
+  "title": "Anthropic expands Claude skills with admin controls and an open standard",
   "date": "2025-12-18T17:04:32Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "notion",
+    "canva",
+    "figma",
+    "atlassian"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic expanded its skills feature for Claude, which lets users define repeatable workflows, after first launching it in October. The update adds organization-wide management tools for administrators and a directory of partner-built skills from companies including Notion, Canva, Figma, and Atlassian. Anthropic also introduced an open standard intended to let skills operate across different AI platforms.",
+  "key_points": [
+    "Administrators can now manage Claude skills across an entire organization",
+    "A new directory lists partner-built skills from Notion, Canva, Figma, and Atlassian",
+    "Anthropic published an open standard so skills can run across multiple AI platforms"
+  ],
+  "why_it_matters": "Shared workflow standards and admin controls make it easier for enterprises to deploy reusable AI routines without locking into a single platform.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open standards and reusable workflows improve productivity and reduce lock-in across AI platforms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/organization-skills-and-directory",
@@ -32,6 +47,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:52Z"
 }

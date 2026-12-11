@@ -4,14 +4,18 @@
   "title": "Talkie: a 13B vintage language model from 1930",
   "date": "2026-04-27T21:55:48Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "talkie"
+  ],
+  "summary": "A project published on talkie-lm.com introduces Talkie, a 13B vintage language model themed around 1930. The release highlights a 13-billion-parameter language model styled after that era, according to the project site.",
+  "key_points": [
+    "Talkie is a 13B language model described as a vintage model from 1930"
+  ],
+  "why_it_matters": "Specialized historical language models show how developers are experimenting with era-specific training and smaller 13B architectures.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Playful open model release adds accessible research and experimentation options",
+    "score": 10,
+    "why": "Creative, domain-specific models expand experimentation and accessible uses of language technology.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:36Z"
 }

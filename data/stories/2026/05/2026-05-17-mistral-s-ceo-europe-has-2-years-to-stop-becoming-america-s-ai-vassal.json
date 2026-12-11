@@ -1,19 +1,26 @@
 {
   "id": "s-48bcee6710d0",
   "slug": "mistral-s-ceo-europe-has-2-years-to-stop-becoming-america-s-ai-vassal",
-  "title": "Mistral's CEO: Europe has 2 years to stop becoming America's AI 'vassal state'",
+  "title": "Mistral's CEO: Europe has 2 years to stop becoming America's AI vassal state",
   "date": "2026-05-17T16:04:28Z",
-  "category": "models",
+  "category": "policy",
   "tags": [
-    "mistral"
+    "mistral",
+    "arthur mensch",
+    "europe",
+    "america"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral CEO Arthur Mensch said Europe has 2 years to avoid becoming America's AI vassal state, Business Insider reports. He argued that lead in AI will hinge on who controls chips, energy, and computing infrastructure.",
+  "key_points": [
+    "Arthur Mensch gave Europe a 2-year window on AI dependence",
+    "He tied AI lead to chips, energy, and computing infrastructure",
+    "Business Insider reported the vassal-state warning"
+  ],
+  "why_it_matters": "European firms and governments face a short clock to secure chips, power, and compute.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Warning of geopolitical AI dependency highlights concentration of power in a few dominant nations",
+    "score": -25,
+    "why": "Warns Europe may become dependent on U.S. AI infrastructure",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:46Z"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "s-b05a4c88ee2a",
+  "slug": "mistral-7b",
+  "title": "Mistral 7B",
+  "date": "2023-10-11T09:56:39Z",
+  "category": "research",
+  "tags": [
+    "mistral",
+    "llama-2",
+    "llama",
+    "llama-1"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2310.06825",
+      "title": "Mistral 7B",
+      "publisher": "arXiv",
+      "date": "2023-10-11T09:56:39Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37842618",
+    "hn_points": 267,
+    "hn_comments": 123,
+    "feed_ids": [],
+    "description": "We introduce Mistral 7B v0.1, a 7-billion-parameter language model engineered for superior performance and efficiency. Mistral 7B outperforms Llama 2 13B across all evaluated benchmarks, and Llama 1 34B in reasoning, mathematics, and code generation. Our model leverages grouped-query attention (GQA) for faster inference, coupled with sliding window attention (SWA) to effectively handle sequences…"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:11:47Z"
+}

@@ -1,13 +1,27 @@
 {
   "id": "s-d5e2397a7da0",
   "slug": "ublockorigin-and-ublacklist-ai-blocklist",
-  "title": "UBlockOrigin and UBlacklist AI Blocklist",
+  "title": "uBlock Origin and uBlacklist get an AI imagery blocklist",
   "date": "2025-12-25T20:14:36Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ublock origin",
+    "ublacklist",
+    "laylavish",
+    "github"
+  ],
+  "summary": "On GitHub, laylavish published a hand-picked list of sites that host AI-made images, meant for uBlock Origin and uBlacklist. The filter set lets users block those destinations in supported browsers.",
+  "key_points": [
+    "laylavish shipped an AI-imagery site blocklist on GitHub",
+    "It is built for uBlock Origin and uBlacklist"
+  ],
+  "why_it_matters": "People can filter browsing away from sites dominated by AI-generated images.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "User-run filters restore choice over AI-generated image sites",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist",
@@ -30,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:15Z"
 }

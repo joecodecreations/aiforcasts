@@ -1,16 +1,25 @@
 {
   "id": "s-e72c61e4ca95",
   "slug": "my-spicy-take-on-vibe-coding-for-pms",
-  "title": "My spicy take on vibe coding for PMs",
+  "title": "Meta employee argues product managers should avoid vibe coding",
   "date": "2026-03-03T23:38:21Z",
-  "category": "products",
+  "category": "society",
   "tags": [
-    "vibe-coding",
-    "meta"
+    "meta",
+    "daniel d. mckinnon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Daniel D. McKinnon published an essay arguing that product managers should not spend their time shipping production code through vibe coding. The piece was originally shared internally at Meta in reaction to posts praising product managers for landing production diffs.",
+  "key_points": [
+    "Daniel D. McKinnon originally shared the critique internally at Meta",
+    "The essay pushes back against posts celebrating product managers landing production code"
+  ],
+  "why_it_matters": "Debates over AI-assisted coding are reshaping expectations around role boundaries between product managers and software engineers.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Candid workplace debate helps teams set realistic boundaries for AI coding tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ddmckinnon.com/2026/02/11/my-%f0%9f%8c%b6-take-on-vibe-coding-for-pms/",
@@ -29,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:54Z"
 }

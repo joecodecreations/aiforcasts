@@ -3,15 +3,26 @@
   "slug": "chatgpt-won-t-let-you-type-until-cloudflare-reads-your-react-state",
   "title": "ChatGPT won't let you type until Cloudflare reads your React state",
   "date": "2026-03-29T20:21:05Z",
-  "category": "products",
+  "category": "security",
   "tags": [
     "chatgpt",
-    "mcp",
-    "claude"
+    "cloudflare",
+    "react",
+    "claude",
+    "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from Buchodi's Threat Intel, ChatGPT blocks users from typing until Cloudflare reads their React state. In an April 2, 2026 update, the author also noted researcher interest in an MCP integration used to analyze live mobile telemetry from real devices via Claude.",
+  "key_points": [
+    "Buchodi's Threat Intel reported that ChatGPT delays typing until Cloudflare reads React state",
+    "The author uses an MCP integration with Claude to analyze live mobile telemetry"
+  ],
+  "why_it_matters": "Client-side inspection by security layers affects how users interact with AI web apps and raises questions about browser telemetry.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Opaque client-side state checks before typing add friction and privacy concerns to widely used AI apps.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.buchodi.com/chatgpt-wont-let-you-type-until-cloudflare-reads-your-react-state-i-decrypted-the-program-that-does-it/",
@@ -30,6 +41,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

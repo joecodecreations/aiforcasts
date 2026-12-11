@@ -1,17 +1,24 @@
 {
   "id": "s-78bb01468914",
   "slug": "an-automated-a-i-wwe-news-channel-on-youtube-tries-to-pronounce-wwe",
-  "title": "An automated A.I. WWE news channel on YouTube tries to pronounce \"WWE\"",
+  "title": "AI YouTube WWE outlet bungles speaking the league acronym",
   "date": "2026-05-23T16:31:44Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "youtube",
+    "wwe",
+    "x"
+  ],
+  "summary": "A clip shared on X shows a hands-off YouTube feed about WWE mangling how it says the league name. According to the post, the voice treats the initials as one spoken word and the audio spirals into nonsense.",
+  "key_points": [
+    "X post captures an AI YouTube WWE feed misreading the brand",
+    "Voiceover says WWE as one word and the audio breaks down"
+  ],
+  "why_it_matters": "Viewers of automated sports channels may hear garbled brand names and lower-quality narration.",
   "outlook": {
     "side": "bad",
     "score": -12,
-    "why": "Automated AI news channel produces low-quality content and pronunciation fails",
+    "why": "Automated media fails basic pronunciation and delivery quality checks",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:57Z"
 }

@@ -5,12 +5,23 @@
   "date": "2026-03-13T17:19:01Z",
   "category": "models",
   "tags": [
-    "claude-opus-4.6",
-    "claude-sonnet-4.6"
+    "anthropic",
+    "opus 4.6",
+    "sonnet 4.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has made a 1 million-token context window generally available for its Opus 4.6 and Sonnet 4.6 models. Both models now use standard pricing across the full window without a long-context surcharge, and media limits have increased to 600 images or PDF pages.",
+  "key_points": [
+    "Opus 4.6 and Sonnet 4.6 now offer general access to a 1M context window",
+    "Anthropic removed the long-context premium and applied standard pricing across the full window",
+    "Both models now support up to 600 images or PDF pages per request"
+  ],
+  "why_it_matters": "Developers and businesses can process much larger documents and media batches with Anthropic's models without paying higher long-context rates.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lower pricing and higher limits for large context windows make capable AI models more affordable to use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/1m-context-ga",
@@ -33,6 +44,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:37Z"
 }

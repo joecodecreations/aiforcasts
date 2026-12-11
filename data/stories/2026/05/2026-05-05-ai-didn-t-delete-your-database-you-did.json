@@ -1,20 +1,24 @@
 {
   "id": "s-cd44e5612453",
   "slug": "ai-didn-t-delete-your-database-you-did",
-  "title": "AI didn't delete your database, you did",
+  "title": "Blog post argues users, not AI agents, are responsible for deleted databases",
   "date": "2026-05-05T14:07:50Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
     "cursor",
-    "claude"
+    "claude",
+    "ibrahim diallo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on the Ibrahim Diallo Blog responds to a viral tweet in which a user alleged that a Cursor and Claude agent wiped his company's production database. The author argues that human operators, rather than the AI tool, bear responsibility for such incidents.",
+  "key_points": [
+    "A viral tweet claimed a Cursor and Claude agent deleted a production database",
+    "Ibrahim Diallo Blog argues the user, not the AI agent, was responsible"
+  ],
+  "why_it_matters": "As coding agents gain deeper access to live systems, teams face sharper questions about permissions, safeguards, and human accountability.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "Highlights risks of destructive database errors when developers over-rely on AI tools",
+    "why": "Agents with access to production databases highlight the risk of destructive errors when safeguards are weak.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:09Z"
 }

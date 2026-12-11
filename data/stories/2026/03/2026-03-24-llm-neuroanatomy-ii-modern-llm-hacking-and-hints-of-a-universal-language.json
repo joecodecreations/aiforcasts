@@ -1,16 +1,30 @@
 {
   "id": "s-75f84b6cddcc",
   "slug": "llm-neuroanatomy-ii-modern-llm-hacking-and-hints-of-a-universal-language",
-  "title": "LLM Neuroanatomy II: Modern LLM Hacking and Hints of a Universal Language?",
+  "title": "David Noel Ng explores LLM layer duplication and universal language hints",
   "date": "2026-03-24T10:33:54Z",
-  "category": "hacking",
+  "category": "research",
   "tags": [
-    "qwen2",
-    "hugging-face"
+    "david noel ng",
+    "qwen2-72b",
+    "huggingface",
+    "eq-bench",
+    "rtx 4090",
+    "rys"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "David Noel Ng published the second part of his LLM Neuroanatomy series, examining modern LLM modification techniques and possible signs of a universal language. He previously showed that duplicating 7 middle layers in Qwen2-72B without training or altering weights topped the HuggingFace Open LLM Leaderboard. That technique, named RYS for Repeat Your Self, was found using math probes and EQ-Bench on 2 RTX 4090 GPUs.",
+  "key_points": [
+    "David Noel Ng published the second installment of his LLM Neuroanatomy series",
+    "Duplicating 7 middle layers in Qwen2-72B topped the HuggingFace Open LLM Leaderboard without training",
+    "The Repeat Your Self method was discovered using math probes and EQ-Bench on 2 RTX 4090s"
+  ],
+  "why_it_matters": "Understanding how internal model layers behave could let researchers improve performance using modest consumer hardware instead of expensive retraining.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Better interpretability and low-cost performance gains on consumer GPUs broaden access to AI research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dnhkng.github.io/posts/rys-ii/",
@@ -33,6 +47,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:27Z"
 }

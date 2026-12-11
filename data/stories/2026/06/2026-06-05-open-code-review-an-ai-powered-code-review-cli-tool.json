@@ -1,19 +1,26 @@
 {
   "id": "s-f7cfdfd7bcc3",
   "slug": "open-code-review-an-ai-powered-code-review-cli-tool",
-  "title": "Open Code Review – An AI-powered code review CLI tool",
+  "title": "Open Code Review, an AI-powered code review CLI tool",
   "date": "2026-06-05T00:04:29Z",
   "category": "open-source",
   "tags": [
-    "alibaba"
+    "open code review",
+    "alibaba",
+    "github",
+    "llm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Open Code Review is an AI-powered command-line tool for reviewing code, posted on GitHub. It pairs deterministic pipelines with an LLM agent, adds precise line-level comments, and includes multi-language rules after use at Alibaba's scale.",
+  "key_points": [
+    "GitHub hosts Open Code Review as an AI code-review CLI",
+    "Design mixes deterministic pipelines with an LLM agent",
+    "Supports line-level comments and multi-language rules at Alibaba scale"
+  ],
+  "why_it_matters": "Developers gain another open tooling option for faster, more consistent automated code review.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open-source CLI tool uses AI to assist developers with automated code reviews",
+    "score": 18,
+    "why": "Open coding tool can raise developer productivity and review quality",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:55Z"
 }

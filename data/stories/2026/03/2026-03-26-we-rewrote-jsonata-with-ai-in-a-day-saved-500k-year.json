@@ -1,13 +1,27 @@
 {
   "id": "s-fbba169c8dea",
   "slug": "we-rewrote-jsonata-with-ai-in-a-day-saved-500k-year",
-  "title": "We rewrote JSONata with AI in a day, saved $500k/year",
+  "title": "Team used AI to rebuild JSONata in a day, saving $500k a year",
   "date": "2026-03-26T22:36:41Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jsonata",
+    "go",
+    "reco.ai"
+  ],
+  "summary": "According to reco.ai, engineers used AI to rebuild JSONata as a quicker Go library in a day. The rewrite cut yearly costs by $500k and improved how data is processed.",
+  "key_points": [
+    "AI helped rebuild JSONata as a faster Go library in one day",
+    "Reported savings of $500k per year",
+    "Data processing performance improved, reco.ai says"
+  ],
+  "why_it_matters": "Shows teams can cut production data costs by using AI to rewrite core libraries.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "AI-assisted rewrite cuts costs and speeds data processing",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reco.ai/blog/we-rewrote-jsonata-with-ai",
@@ -30,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:01Z"
 }

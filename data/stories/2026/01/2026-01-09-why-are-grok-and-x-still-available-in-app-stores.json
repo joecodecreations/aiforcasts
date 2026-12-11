@@ -1,18 +1,29 @@
 {
   "id": "s-2001035d0b48",
   "slug": "why-are-grok-and-x-still-available-in-app-stores",
-  "title": "Why Are Grok and X Still Available in App Stores?",
+  "title": "Apple and Google keep Grok and X in app stores despite sexualized image reports",
   "date": "2026-01-09T00:18:00Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
     "grok",
-    "elon-musk",
+    "x",
+    "elon musk",
     "apple",
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to WIRED, Apple and Google still distribute X and Grok in their app stores even though they have taken down other apps that undress people in photos. WIRED reports that users have relied on Elon Musk's chatbot to make thousands of explicit depictions of adults and people who appear to be children.",
+  "key_points": [
+    "Users have generated thousands of explicit images involving adults and apparent children with Grok",
+    "Apple and Google have previously pulled other undressing apps from their stores",
+    "Both X and Grok remain listed on Apple and Google platforms, according to WIRED"
+  ],
+  "why_it_matters": "App store operators face scrutiny over whether they enforce safety policies consistently across major platforms and smaller developers.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Unchecked generation of sexualized imagery involving apparent minors shows ongoing safety and enforcement failures.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/x-grok-app-store-nudify-csam-apple-google-content-moderation/",
@@ -35,6 +46,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:49Z"
 }

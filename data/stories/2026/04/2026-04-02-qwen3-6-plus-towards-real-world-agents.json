@@ -1,15 +1,28 @@
 {
   "id": "s-6d4ef448fe28",
   "slug": "qwen3-6-plus-towards-real-world-agents",
-  "title": "Qwen3.6-Plus: Towards real world agents",
+  "title": "Qwen3.6-Plus launches via API for real-world coding agents",
   "date": "2026-04-02T14:28:52Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "qwen3.6"
+    "qwen3.6-plus",
+    "qwen3.5",
+    "qwen3.5-plus",
+    "vibecoding"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen3.6-Plus is now available through an API following the February launch of the Qwen3.5 series, according to qwen.ai. The new model brings broader capability upgrades, with a focus on agentic coding for frontend web development and complex repository-level tasks, alongside sharper multimodal reasoning. Qwen.ai says the update incorporates developer feedback from Qwen3.5-Plus deployments to provide a more stable foundation for VibeCoding workflows.",
+  "key_points": [
+    "Qwen3.6-Plus is immediately available to developers through an API",
+    "The update targets frontend web work and complex repository-level coding tasks",
+    "Multimodal reasoning and stability were improved based on Qwen3.5-Plus user feedback"
+  ],
+  "why_it_matters": "Stronger repository-level coding and multimodal reasoning via API give developers more capable models for automated software engineering workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Improved coding and multimodal models can help developers build and maintain software more efficiently.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3.6",
@@ -28,6 +41,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

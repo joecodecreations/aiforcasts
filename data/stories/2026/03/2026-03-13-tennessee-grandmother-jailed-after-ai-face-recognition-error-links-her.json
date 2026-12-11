@@ -4,10 +4,25 @@
   "title": "Tennessee grandmother jailed after AI face recognition error links her to fraud",
   "date": "2026-03-13T00:17:34Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "angela lipps",
+    "tennessee",
+    "north dakota",
+    "the guardian"
+  ],
+  "summary": "According to The Guardian, Angela Lipps was held for nearly six months after facial recognition software tied her to a bank fraud case in North Dakota. The report says an AI face-matching error linked the Tennessee grandmother to the crime.",
+  "key_points": [
+    "Angela Lipps was jailed for nearly six months",
+    "AI face recognition linked her to North Dakota bank fraud",
+    "The Guardian reported the mistaken identification"
+  ],
+  "why_it_matters": "Faulty face-matching can put innocent people in jail when police rely on it.",
+  "outlook": {
+    "side": "bad",
+    "score": -80,
+    "why": "Wrongful jail time from a facial recognition error harms civil liberty",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/us-news/2026/mar/12/tennessee-grandmother-ai-fraud",
@@ -30,6 +45,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:46Z"
 }

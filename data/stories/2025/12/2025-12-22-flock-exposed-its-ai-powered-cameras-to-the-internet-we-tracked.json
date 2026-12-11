@@ -1,13 +1,27 @@
 {
   "id": "s-3d68b056a018",
   "slug": "flock-exposed-its-ai-powered-cameras-to-the-internet-we-tracked",
-  "title": "Flock Exposed Its AI-Powered Cameras to the Internet. We Tracked Ourselves",
+  "title": "Flock Condor PTZ cameras found live-streaming on the open internet",
   "date": "2025-12-22T16:31:40Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "flock",
+    "condor ptz",
+    "404 media"
+  ],
+  "summary": "At least 60 Condor PTZ units from Flock streamed publicly on the open internet, 404 Media reports. The AI-powered cameras are built for people tracking, and the outlet said reporters could follow their own movements through the feeds. The exposure put live Condor streams within reach of anyone online.",
+  "key_points": [
+    "At least 60 Flock Condor PTZ cameras streamed on the open internet",
+    "The units are AI-powered cameras used for people tracking",
+    "404 Media reported tracking its own activity via the feeds"
+  ],
+  "why_it_matters": "Public exposure of people-tracking cameras raises privacy risks for anyone caught in those feeds.",
+  "outlook": {
+    "side": "bad",
+    "score": -60,
+    "why": "People-tracking cameras streamed publicly, enabling unauthorized monitoring",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.404media.co/flock-exposed-its-ai-powered-cameras-to-the-internet-we-tracked-ourselves/",
@@ -30,6 +44,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:57Z"
 }

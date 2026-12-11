@@ -5,15 +5,20 @@
   "date": "2026-05-20T19:05:30Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "unit distance problem"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An OpenAI model has resolved the unit distance problem after 80 years and overturned a major discrete geometry conjecture, OpenAI reports. The lab presents the result as a milestone for mathematics advanced by AI systems.",
+  "key_points": [
+    "OpenAI says a model solved the unit distance problem after 80 years",
+    "The result overturns a major conjecture in discrete geometry",
+    "OpenAI calls the outcome a milestone for AI in mathematics"
+  ],
+  "why_it_matters": "It shows AI can settle long-open math questions that steer research agendas.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "An AI model disproves a central conjecture in discrete geometry, advancing mathematics",
+    "score": 70,
+    "why": "AI settles a long-open math conjecture and advances discovery",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:43Z"
 }

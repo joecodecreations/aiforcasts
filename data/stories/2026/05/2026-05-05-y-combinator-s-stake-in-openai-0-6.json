@@ -1,20 +1,27 @@
 {
   "id": "s-43c8bd744ad2",
   "slug": "y-combinator-s-stake-in-openai-0-6",
-  "title": "Y Combinator's Stake in OpenAI (0.6%?)",
+  "title": "Y Combinator's reported stake in OpenAI",
   "date": "2026-05-05T00:09:01Z",
   "category": "funding",
   "tags": [
+    "y combinator",
     "openai",
-    "sam-altman"
+    "paul graham",
+    "sam altman",
+    "daring fireball"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Daring Fireball notes a possible Y Combinator stake in OpenAI of about 0.6% and says Paul Graham personally has billions of dollars tied to the company. The piece argues that interest should be disclosed when Graham is cited on Sam Altman's trustworthiness and leadership.",
+  "key_points": [
+    "Possible Y Combinator OpenAI stake cited near 0.6%",
+    "Paul Graham said to hold billions tied to OpenAI",
+    "Calls for disclosure when Graham is quoted on Altman"
+  ],
+  "why_it_matters": "Readers weighing Altman commentary need clear disclosure of financial ties to OpenAI.",
   "outlook": {
-    "side": "good",
-    "score": 0,
-    "why": "Routine discussion of investor equity stakes with no direct societal benefit or harm",
+    "side": "bad",
+    "score": -20,
+    "why": "Undisclosed financial stakes can skew public trust in leadership commentary.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:01Z"
 }

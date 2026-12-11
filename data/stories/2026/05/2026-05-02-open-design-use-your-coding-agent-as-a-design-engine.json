@@ -1,17 +1,24 @@
 {
   "id": "s-e681a03f0b39",
   "slug": "open-design-use-your-coding-agent-as-a-design-engine",
-  "title": "Open Design: Use Your Coding Agent as a Design Engine",
+  "title": "Open Design lets teams use coding agents as a design engine",
   "date": "2026-05-02T12:16:16Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "open design",
+    "github"
+  ],
+  "summary": "Open Design is an open-source, local-first workspace listed on GitHub that lets teams use coding agents as a design engine. According to the GitHub project, users and AI agents can collaborate to build prototypes, websites, apps, dashboards, presentations, motion graphics, images, and videos.",
+  "key_points": [
+    "Open Design is a local-first, open-source collaborative workspace hosted on GitHub",
+    "It allows teams to use coding agents to create websites, apps, prototypes, and dashboards",
+    "The tool also supports generating motion, presentations, images, and videos with AI agents"
+  ],
+  "why_it_matters": "Open-source design workspaces give developers and teams local control when combining coding agents with visual creation tools.",
   "outlook": {
     "side": "good",
-    "score": 16,
-    "why": "Open tool turns coding agents into design engines for builders",
+    "score": 20,
+    "why": "Open-source, local-first tools expand accessible AI productivity for design and development teams.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:50Z"
 }

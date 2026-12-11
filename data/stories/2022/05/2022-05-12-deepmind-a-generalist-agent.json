@@ -1,16 +1,25 @@
 {
   "id": "s-5e3463903d70",
   "slug": "deepmind-a-generalist-agent",
-  "title": "DeepMind: A Generalist Agent",
+  "title": "DeepMind publishes research on a generalist AI agent",
   "date": "2022-05-12T15:31:57Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
-    "deepmind"
+    "deepmind",
+    "google deepmind"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Google DeepMind published research titled A Generalist Agent, according to the lab. The work is part of the group's recent research on complex challenges in artificial intelligence.",
+  "key_points": [
+    "Google DeepMind published research focused on a generalist agent",
+    "The project is part of the lab's work on complex artificial intelligence challenges"
+  ],
+  "why_it_matters": "Research into generalist agents explores whether a single AI system can handle a wider range of complex tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Research into more capable generalist agents advances core artificial intelligence methods.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.deepmind.com/publications/a-generalist-agent",
@@ -39,6 +48,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

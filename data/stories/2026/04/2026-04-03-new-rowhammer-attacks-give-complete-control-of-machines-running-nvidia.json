@@ -3,13 +3,26 @@
   "slug": "new-rowhammer-attacks-give-complete-control-of-machines-running-nvidia",
   "title": "New Rowhammer attacks give complete control of machines running Nvidia GPUs",
   "date": "2026-04-03T08:15:12Z",
-  "category": "hardware",
+  "category": "security",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "gddrhammer",
+    "geforge",
+    "gpubreach",
+    "rowhammer"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ars Technica reports that three new Rowhammer techniques named GDDRHammer, GeForge and GPUBreach flip bits in Nvidia graphics memory, enabling attackers to take over the host CPU and the whole machine.",
+  "key_points": [
+    "GDDRHammer, GeForge and GPUBreach are Rowhammer methods aimed at Nvidia GPU memory",
+    "Ars Technica says the attacks can yield full control of affected machines"
+  ],
+  "why_it_matters": "Builders and operators of Nvidia GPU systems now face memory attacks that can hand an adversary full machine control.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "GPU Rowhammer exploits can grant attackers full control of Nvidia systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/security/2026/04/new-rowhammer-attacks-give-complete-control-of-machines-running-nvidia-gpus/",
@@ -32,6 +45,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:21Z"
 }

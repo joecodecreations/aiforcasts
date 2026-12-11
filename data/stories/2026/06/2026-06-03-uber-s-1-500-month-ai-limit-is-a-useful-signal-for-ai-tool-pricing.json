@@ -1,17 +1,24 @@
 {
   "id": "s-18c4e38f9bb7",
   "slug": "uber-s-1-500-month-ai-limit-is-a-useful-signal-for-ai-tool-pricing",
-  "title": "Uber's $1,500/month AI limit is a useful signal for AI tool pricing",
+  "title": "Uber's $1,500/month AI limit offers a signal on AI tool pricing",
   "date": "2026-06-03T12:25:14Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "uber",
+    "simon willison"
+  ],
+  "summary": "Simon Willison says Uber's $1,500 per month AI spending cap is a useful clue for AI tool pricing. He notes Uber spent through its 2026 AI budget in four months after that budget was set in 2025.",
+  "key_points": [
+    "Uber set a $1,500 per month limit on AI spending",
+    "Simon Willison treats the cap as a signal for AI tool pricing",
+    "Uber used up its 2026 AI budget within four months"
+  ],
+  "why_it_matters": "Enterprise buyers get a concrete monthly benchmark when planning AI tool budgets.",
   "outlook": {
-    "side": "good",
-    "score": 10,
-    "why": "Pricing signal from AI spend limits clarifies real costs of productive tools",
+    "side": "bad",
+    "score": -10,
+    "why": "Fast budget burn shows AI tool costs straining company spending plans.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:53Z"
 }

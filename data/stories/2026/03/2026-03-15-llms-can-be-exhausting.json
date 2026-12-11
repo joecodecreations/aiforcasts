@@ -5,12 +5,22 @@
   "date": "2026-03-15T20:56:21Z",
   "category": "products",
   "tags": [
+    "tom johnell",
     "claude",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post titled LLMs can be exhausting, Tom Johnell describes the fatigue that can follow difficult 4 to 5 hour sessions using Claude or Codex. Johnell notes that while it is easy to blame the model, the experience can leave developers drained.",
+  "key_points": [
+    "Tom Johnell writes about mental fatigue after 4 to 5 hour sessions with Claude or Codex",
+    "He notes that users often blame the model when long sessions go poorly"
+  ],
+  "why_it_matters": "Reports of developer fatigue highlight the human effort still required to steer coding models during long work sessions.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Long, frustrating sessions with coding models can increase mental fatigue for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tomjohnell.com/llms-can-be-absolutely-exhausting/",
@@ -33,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

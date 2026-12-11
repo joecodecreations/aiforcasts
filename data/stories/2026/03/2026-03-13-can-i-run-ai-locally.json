@@ -1,13 +1,25 @@
 {
   "id": "s-5dfcf0712ed0",
   "slug": "can-i-run-ai-locally",
-  "title": "Can I run AI locally?",
+  "title": "CanIRun.ai checks which open AI models run on local hardware",
   "date": "2026-03-13T12:46:10Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "canirun.ai",
+    "mac"
+  ],
+  "summary": "CanIRun.ai is a tool that detects a user's GPU or Mac hardware to show which open-source language, coding, image, and video models can run locally, according to CanIRun.ai. It provides VRAM requirements, speed estimates, and compatibility grades for each model.",
+  "key_points": [
+    "CanIRun.ai detects local GPU and Mac hardware to match users with compatible open AI models",
+    "The tool covers language, coding, image, and video models with VRAM requirements, speed estimates, and grades"
+  ],
+  "why_it_matters": "Clear hardware compatibility checks lower the barrier for individuals and developers who want to run open AI models on their own machines.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Helping people run open AI models locally expands affordable, private access to AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.canirun.ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:37Z"
 }

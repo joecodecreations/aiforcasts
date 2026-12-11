@@ -3,11 +3,22 @@
   "slug": "llms-predict-my-coffee",
   "title": "LLMs predict my coffee",
   "date": "2026-03-18T13:56:37Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "dynomight"
+  ],
+  "summary": "According to DYNOMIGHT, a writer tests whether large language models can forecast personal coffee choices. The piece argues for benchmarking models with physical experiments.",
+  "key_points": [
+    "DYNOMIGHT post tests LLMs on predicting coffee choices",
+    "Author urges physical experiments as a benchmark method"
+  ],
+  "why_it_matters": "Unusual real-world tests can show whether model benchmarks match everyday prediction tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Physical experiments offer a concrete way to probe model prediction skill",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dynomight.net/coffee/",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:02Z"
 }

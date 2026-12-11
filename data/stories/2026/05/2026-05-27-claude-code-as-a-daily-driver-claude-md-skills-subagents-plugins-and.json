@@ -1,21 +1,26 @@
 {
   "id": "s-1f01e3c3ecc4",
   "slug": "claude-code-as-a-daily-driver-claude-md-skills-subagents-plugins-and",
-  "title": "Claude Code as a Daily Driver: Claude.md, Skills, Subagents, Plugins, and MCPs",
+  "title": "Guide details daily workflows for Claude Code",
   "date": "2026-05-27T05:13:39Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "anthropic"
+    "claude code",
+    "anthropic",
+    "arpan patel",
+    "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Arpan Patel published a detailed guide on using Anthropic's Claude Code as a daily tool. The write-up examines configuration files including CLAUDE.md, CLAUDE.local.md, and the .claude directory, alongside Skills, custom subagents, plugins, and MCPs. It also highlights lesser-used commands such as /goal and /insights and outlines workflow patterns used by the Anthropic team.",
+  "key_points": [
+    "Arpan Patel's guide covers daily use of Claude Code",
+    "Topics include CLAUDE.md, CLAUDE.local.md, the .claude directory, Skills, subagents, plugins, and MCPs",
+    "The post highlights /goal and /insights commands alongside Anthropic team workflow patterns"
+  ],
+  "why_it_matters": "Practical documentation of agent configurations helps developers get more consistent results from AI coding tools.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Detailed daily-driver workflows show AI coding tools delivering practical developer productivity",
+    "score": 15,
+    "why": "Better coding agent workflows can boost developer productivity and software quality.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:13Z"
 }

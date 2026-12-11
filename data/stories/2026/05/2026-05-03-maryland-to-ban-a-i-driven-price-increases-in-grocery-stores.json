@@ -1,17 +1,22 @@
 {
   "id": "s-4217043e8355",
   "slug": "maryland-to-ban-a-i-driven-price-increases-in-grocery-stores",
-  "title": "Maryland to ban A.I.-driven price increases in grocery stores",
+  "title": "Maryland to ban AI-driven price increases in grocery stores",
   "date": "2026-05-03T01:24:09Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "maryland"
+  ],
+  "summary": "According to The New York Times, Maryland plans to ban AI-driven price increases in grocery stores.",
+  "key_points": [
+    "Maryland plans to ban AI-driven grocery price increases",
+    "The New York Times reported the planned ban"
+  ],
+  "why_it_matters": "Shoppers and grocers in Maryland face new limits on algorithmic price hikes.",
   "outlook": {
     "side": "good",
     "score": 35,
-    "why": "State ban targets AI-driven grocery price hikes to protect consumers",
+    "why": "State curb on AI grocery price hikes protects consumers from algorithmic markups",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:43Z"
 }

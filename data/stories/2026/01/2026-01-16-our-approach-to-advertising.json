@@ -1,16 +1,27 @@
 {
   "id": "s-61959f22e780",
   "slug": "our-approach-to-advertising",
-  "title": "Our approach to advertising",
+  "title": "OpenAI plans to test ads in ChatGPT free and Go tiers",
   "date": "2026-01-16T18:02:19Z",
   "category": "products",
   "tags": [
     "openai",
-    "chatgpt"
+    "chatgpt",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced plans to test advertising in the US on the free and Go tiers of ChatGPT. The company says the move is meant to broaden affordable global access to AI while maintaining user privacy, trust, and response quality.",
+  "key_points": [
+    "OpenAI will test ads in the US for ChatGPT free and Go tier users",
+    "The company aims to widen affordable global access to its AI services",
+    "OpenAI says it intends to safeguard privacy, trust, and answer quality during testing"
+  ],
+  "why_it_matters": "Advertising could help fund lower-cost ChatGPT tiers, though users and businesses will watch how it affects privacy and responses.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Ad-supported assistants can expand access but introduce commercial incentives that risk privacy and trust.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
@@ -33,6 +44,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:25Z"
 }

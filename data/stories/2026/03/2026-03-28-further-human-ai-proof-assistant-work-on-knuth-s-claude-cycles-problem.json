@@ -5,11 +5,23 @@
   "date": "2026-03-28T18:38:59Z",
   "category": "math",
   "tags": [
-    "claude"
+    "claude",
+    "donald knuth",
+    "claude cycles"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X says Claude, under human guidance, produced an odd-m construction for Prof. Donald Knuth's Hamiltonian decomposition question in roughly sixty minutes. Knuth later named the paper Claude's Cycles. An updated paper continues collaboration among researchers, AI systems and proof assistants.",
+  "key_points": [
+    "Claude produced an odd-m construction for Knuth's Hamiltonian decomposition question",
+    "Knuth named the related paper Claude's Cycles",
+    "Updated paper continues human, AI and proof-assistant collaboration"
+  ],
+  "why_it_matters": "Mathematicians and AI builders see a concrete case of models helping resolve hard open problems with expert oversight.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "AI helped advance an open math problem with human and proof-assistant support",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/BoWang87/status/2037648937453232504",
@@ -32,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:59Z"
 }

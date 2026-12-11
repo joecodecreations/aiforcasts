@@ -1,17 +1,22 @@
 {
   "id": "s-0af806717a7b",
   "slug": "if-ai-writes-your-code-why-use-python",
-  "title": "If AI writes your code, why use Python?",
+  "title": "Essay questions the case for using Python when AI writes code",
   "date": "2026-05-11T20:45:55Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "python",
+    "medium"
+  ],
+  "summary": "A post published on Medium questions whether developers still need to choose Python as their programming language when AI systems are generating the code.",
+  "key_points": [
+    "A Medium article examines whether Python remains necessary when AI writes software code"
+  ],
+  "why_it_matters": "AI code generation may prompt software teams to reconsider traditional trade-offs when choosing programming languages.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Examines how AI-assisted coding may shift programming language choices and developer productivity",
+    "score": 5,
+    "why": "AI coding tools may give developers more flexibility in choosing programming languages.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:16Z"
 }

@@ -1,16 +1,25 @@
 {
   "id": "s-40863fe70bad",
   "slug": "i-built-a-programming-language-using-claude-code",
-  "title": "I built a programming language using Claude Code",
+  "title": "Developer builds a programming language using Claude Code",
   "date": "2026-03-10T16:37:29Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "ankur sethi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer documented building a programming language with the assistance of Claude Code, according to a post on Ankur Sethi's Lab Notebook.",
+  "key_points": [
+    "The project used Claude Code to create a programming language",
+    "The work was shared on Ankur Sethi's Lab Notebook"
+  ],
+  "why_it_matters": "Using coding agents to build complex software like programming languages shows how developers are testing these tools on ambitious tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "AI coding tools can help individual developers tackle complex software engineering projects.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ankursethi.com/blog/programming-language-claude-code/",
@@ -29,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:26Z"
 }

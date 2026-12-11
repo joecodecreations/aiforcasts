@@ -1,17 +1,22 @@
 {
   "id": "s-e12527f8da80",
   "slug": "i-m-tired-of-talking-to-ai",
-  "title": "I'm Tired of Talking to AI",
+  "title": "Writer expresses fatigue with AI-mediated conversations",
   "date": "2026-05-27T10:43:25Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "orchid files"
+  ],
+  "summary": "An essay on Orchid Files describes growing frustration with interacting with AI instead of real people. The author writes that even when reaching out to humans, recipients often pass questions to AI and send back AI-generated replies.",
+  "key_points": [
+    "An Orchid Files writer says they are tired of talking to AI",
+    "The author notes that people frequently relay questions to AI and forward its responses"
+  ],
+  "why_it_matters": "Widespread reliance on AI-generated replies risks eroding direct human communication and trust in everyday exchanges.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "Growing user fatigue with AI interactions points to degrading everyday human communication experiences",
+    "why": "Relying on AI to answer for people can weaken authentic human communication.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:13Z"
 }

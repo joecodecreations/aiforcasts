@@ -5,9 +5,18 @@
   "date": "2025-12-28T22:52:21Z",
   "category": "hardware",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to NPR, AI demand for chips may push prices higher for devices. The report ties possible device cost increases to AI absorbing chip supply.",
+  "key_points": [
+    "NPR links AI chip demand to possible device price rises",
+    "Consumer devices could cost more as chips go to AI"
+  ],
+  "why_it_matters": "People buying phones, PCs, and other gadgets may pay more as AI competes for chips.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "AI chip demand may raise prices people pay for everyday devices",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.npr.org/2025/12/28/nx-s1-5656190/ai-chips-memory-prices-ram",
@@ -26,6 +35,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

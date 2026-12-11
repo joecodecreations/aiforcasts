@@ -1,16 +1,24 @@
 {
   "id": "s-42dbda69f337",
   "slug": "claude-code-users-hitting-usage-limits-way-faster-than-expected",
-  "title": "Claude Code users hitting usage limits 'way faster than expected'",
+  "title": "Claude Code users hit usage limits faster than expected",
   "date": "2026-03-31T12:11:29Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Users of Claude Code are running into usage limits much sooner than anticipated, according to The Register. The rapid quota depletion has drawn complaints and disrupted automated workflows.",
+  "key_points": [
+    "Claude Code users reported reaching usage limits sooner than expected",
+    "Unexpected quota drain has disrupted automated workflows and drawn user complaints"
+  ],
+  "why_it_matters": "Unpredictable usage limits make it harder for developers to rely on AI coding tools in automated workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Unexpected usage limits disrupt developer workflows and reduce reliability of AI coding tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2026/03/31/anthropic_claude_code_limits/",
@@ -33,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

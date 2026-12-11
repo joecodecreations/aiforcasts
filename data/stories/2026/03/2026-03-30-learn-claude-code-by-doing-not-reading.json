@@ -1,16 +1,24 @@
 {
   "id": "s-81c37e36d95a",
   "slug": "learn-claude-code-by-doing-not-reading",
-  "title": "Learn Claude Code by doing, not reading",
+  "title": "Interactive course teaches Claude Code through 12 hands-on modules",
   "date": "2026-03-30T20:19:43Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A hands-on learning site at claude.nagdy.me teaches Claude Code through 12 interactive modules. The curriculum covers topics from initial slash commands to plugin development using terminal simulators, config builders and quizzes.",
+  "key_points": [
+    "The course includes 12 interactive modules from first slash command to building plugins",
+    "Lessons use terminal simulators, config builders and quizzes"
+  ],
+  "why_it_matters": "Interactive training tools help developers learn AI coding assistants faster through direct practice.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical educational resources help more people build skills with AI developer tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.nagdy.me/",
@@ -33,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

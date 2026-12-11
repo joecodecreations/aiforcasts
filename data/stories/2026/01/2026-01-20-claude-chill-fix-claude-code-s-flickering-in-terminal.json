@@ -1,16 +1,26 @@
 {
   "id": "s-0c0202844bbf",
   "slug": "claude-chill-fix-claude-code-s-flickering-in-terminal",
-  "title": "Claude Chill: Fix Claude Code's flickering in terminal",
+  "title": "Claude Chill aims to fix Claude Code terminal flicker",
   "date": "2026-01-20T23:26:06Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "claude chill",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, a project called Claude Chill targets flickering when Claude Code runs in the terminal.",
+  "key_points": [
+    "Claude Chill targets Claude Code terminal flicker",
+    "Project listed on GitHub"
+  ],
+  "why_it_matters": "Terminal flicker fixes make Claude Code smoother for developers who live in the shell.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Tooling fix aims to improve Claude Code terminal stability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/davidbeesley/claude-chill",
@@ -33,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:50Z"
 }

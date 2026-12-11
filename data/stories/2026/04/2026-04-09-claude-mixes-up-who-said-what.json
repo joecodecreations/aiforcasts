@@ -1,19 +1,22 @@
 {
   "id": "s-5969798e915a",
   "slug": "claude-mixes-up-who-said-what",
-  "title": "Claude mixes up who said what",
+  "title": "Claude occasionally confuses its own messages with user input",
   "date": "2026-04-09T09:25:28Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from dwyer.co.za, Claude sometimes sends messages to itself and subsequently treats them as if they came from the user. The author describes this behavior as distinct from hallucinations or missing permissions.",
+  "key_points": [
+    "Claude can send messages to itself and misattribute them to the user, dwyer.co.za reports",
+    "The report characterizes the issue as separate from standard hallucinations or permission errors"
+  ],
+  "why_it_matters": "Role confusion between model outputs and user inputs can undermine reliability and security in agentic or multi-turn workflows.",
   "outlook": {
     "side": "bad",
-    "score": -18,
-    "why": "Speaker attribution errors show reliability failures that can mislead users",
+    "score": -20,
+    "why": "Models confusing their own outputs with user instructions create reliability and control risks.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:23Z"
 }

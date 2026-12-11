@@ -1,15 +1,24 @@
 {
   "id": "s-29ae91d411d0",
   "slug": "when-does-mcp-make-sense-vs-cli",
-  "title": "When does MCP make sense vs CLI?",
+  "title": "When MCP makes sense compared with a CLI",
   "date": "2026-03-01T16:54:49Z",
   "category": "products",
   "tags": [
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to ejholmes.github.io, builders face a practical choice between MCP and a traditional CLI. The post weighs the cases where each approach fits a workflow.",
+  "key_points": [
+    "ejholmes.github.io compares MCP with CLI-based tooling",
+    "The piece weighs when each approach fits a workflow"
+  ],
+  "why_it_matters": "Developers picking agent tooling need a clear sense of MCP versus CLI tradeoffs.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clearer tooling guidance helps builders choose the right interface.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ejholmes.github.io/2026/02/28/mcp-is-dead-long-live-the-cli.html",
@@ -28,6 +37,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

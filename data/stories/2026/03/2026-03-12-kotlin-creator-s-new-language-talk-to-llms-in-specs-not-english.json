@@ -1,13 +1,25 @@
 {
   "id": "s-badabb7c8a66",
   "slug": "kotlin-creator-s-new-language-talk-to-llms-in-specs-not-english",
-  "title": "Kotlin creator's new language: talk to LLMs in specs, not English",
+  "title": "Kotlin creator introduces CodeSpeak for writing LLM specifications",
   "date": "2026-03-12T14:22:43Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "codespeak",
+    "kotlin"
+  ],
+  "summary": "CodeSpeak is a new agentic engineering toolkit built by the creator of Kotlin, according to CodeSpeak. The language lets developers write programs in structured human language and specifications rather than plain English when working with LLMs.",
+  "key_points": [
+    "CodeSpeak comes from the creator of Kotlin",
+    "The toolkit lets developers instruct LLMs using structured human language specifications"
+  ],
+  "why_it_matters": "Structured specifications could give software engineers a more predictable way to direct LLMs than informal English prompts.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Structured specification tools can make AI-assisted software development more reliable.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://codespeak.dev/",
@@ -30,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

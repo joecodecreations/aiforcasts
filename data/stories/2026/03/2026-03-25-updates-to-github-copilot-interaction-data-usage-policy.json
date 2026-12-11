@@ -1,16 +1,27 @@
 {
   "id": "s-b421def96e56",
   "slug": "updates-to-github-copilot-interaction-data-usage-policy",
-  "title": "Updates to GitHub Copilot interaction data usage policy",
+  "title": "GitHub updates Copilot interaction data usage policy",
   "date": "2026-03-25T19:09:16Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
     "github",
-    "copilot"
+    "github copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub announced that starting April 24, it will use interaction data from Copilot Free, Pro, and Pro+ users to train and improve its AI models by default. The policy covers inputs, outputs, code snippets, and related context unless users choose to opt out.",
+  "key_points": [
+    "The updated data usage policy takes effect on April 24",
+    "Affected tiers include Copilot Free, Pro, and Pro+",
+    "Collected data includes user inputs, outputs, code snippets, and related context",
+    "Users must opt out to prevent their data from training AI models"
+  ],
+  "why_it_matters": "Developers on individual Copilot tiers must actively opt out if they do not want their code snippets and prompts used for AI model training.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Default opt-in model training on user code raises privacy concerns for individual developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/",
@@ -29,6 +40,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:15Z"
 }

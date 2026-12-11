@@ -3,13 +3,23 @@
   "slug": "auto-compact-not-triggering-on-claude-ai-despite-being-marked-as-fixed",
   "title": "Auto-compact not triggering on Claude.ai despite being marked as fixed",
   "date": "2026-01-23T18:42:38Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude"
+    "claude.ai",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A bug report filed on GitHub states that the auto-compact feature is not triggering on Claude.ai even though it was previously marked as fixed. The reporter noted that they were running the latest version.",
+  "key_points": [
+    "A GitHub user reported that auto-compact is failing to trigger on Claude.ai",
+    "The issue persists on the latest version despite being marked as fixed"
+  ],
+  "why_it_matters": "Unresolved bugs in conversation management features like auto-compact can disrupt long sessions for people relying on Claude.ai.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Recurring software bugs reduce reliability for everyday users of AI assistants.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/18866",
@@ -32,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:33Z"
 }

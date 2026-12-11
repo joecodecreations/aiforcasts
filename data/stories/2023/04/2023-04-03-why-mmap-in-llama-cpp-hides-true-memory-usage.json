@@ -1,0 +1,39 @@
+{
+  "id": "s-0da275262b4b",
+  "slug": "why-mmap-in-llama-cpp-hides-true-memory-usage",
+  "title": "Why MMAP in llama.cpp hides true memory usage",
+  "date": "2023-04-03T16:27:09Z",
+  "category": "open-source",
+  "tags": [
+    "llama-cpp",
+    "github"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://twitter.com/jeremyphoward/status/1642726595436883969",
+      "title": "Why MMAP in llama.cpp hides true memory usage",
+      "publisher": "X",
+      "date": "2023-04-03T16:27:09Z"
+    }
+  ],
+  "image": {
+    "url": "https://pbs.twimg.com/card_img/2130434461460279296/KI2tUjwC?format=jpg&name=medium",
+    "alt": "Why MMAP in llama.cpp hides true memory usage",
+    "credit": "X"
+  },
+  "signals": {
+    "hn_id": "35426679",
+    "hn_points": 136,
+    "hn_comments": 98,
+    "feed_ids": [],
+    "description": "There's a lot of folks under the misunderstanding that it's now possible to run a 30B param LLM in <6GB, based on this GitHub discussion. This is not the case. Understanding why gives us a chance to learn a lot of interesting stuff! 🧵 https://t.co/9xOfNyLUFr"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:03:23Z"
+}

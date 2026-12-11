@@ -1,15 +1,28 @@
 {
   "id": "s-b460cfe39b58",
   "slug": "labor-market-impacts-of-ai-a-new-measure-and-early-evidence",
-  "title": "Labor market impacts of AI: A new measure and early evidence",
+  "title": "Anthropic proposes ‘observed exposure’ to track AI labor effects",
   "date": "2026-03-05T22:55:01Z",
   "category": "society",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "observed exposure",
+    "labor market"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced a measure it calls observed exposure, which combines LLM capability with real Claude usage data. The company also shared early evidence on how AI may be affecting employment. The work aims to ground labor-market claims in actual product use.",
+  "key_points": [
+    "Anthropic defines observed exposure using capability plus Claude usage data",
+    "The release includes early evidence on employment effects",
+    "The measure is meant to track labor market impacts of AI"
+  ],
+  "why_it_matters": "Workers, employers, and policymakers get an early usage-based signal on where AI may change jobs.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Transparent measure of AI job exposure helps track employment effects early",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/labor-market-impacts",
@@ -32,6 +45,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:25Z"
 }

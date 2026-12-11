@@ -1,17 +1,25 @@
 {
   "id": "s-b94e308a1d3a",
   "slug": "codex-vs-claude-code-today",
-  "title": "Codex vs. Claude Code (today)",
+  "title": "Comparison examines Codex and Claude Code in practical use",
   "date": "2025-12-26T12:22:26Z",
   "category": "products",
   "tags": [
     "codex",
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on build.ms compares Codex and Claude Code based on hands-on experience. The author notes that each AI coding tool carries distinct strengths and weaknesses that become clear only through direct use.",
+  "key_points": [
+    "A build.ms article evaluates Codex alongside Claude Code",
+    "The author emphasizes testing AI tools directly to identify their strengths and limits"
+  ],
+  "why_it_matters": "Hands-on comparisons help developers choose between competing AI coding agents for their daily workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Competition and practical testing among coding tools help developers work more effectively.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://build.ms/2025/12/22/codex-vs-claude-code-today/",
@@ -34,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:22Z"
 }

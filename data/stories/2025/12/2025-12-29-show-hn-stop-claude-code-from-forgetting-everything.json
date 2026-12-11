@@ -1,17 +1,26 @@
 {
   "id": "s-e02b95238269",
   "slug": "show-hn-stop-claude-code-from-forgetting-everything",
-  "title": "Show HN: Stop Claude Code from forgetting everything",
+  "title": "Open-source skill aims to stop Claude Code from forgetting",
   "date": "2025-12-29T22:30:25Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
-    "github"
+    "claude code",
+    "github",
+    "ensue-skill"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Show HN project on GitHub, mutable-state-inc/ensue-skill, aims to stop Claude Code from forgetting everything. The repository invites others to contribute.",
+  "key_points": [
+    "Open-source skill targets Claude Code memory loss",
+    "Project hosted at mutable-state-inc/ensue-skill on GitHub"
+  ],
+  "why_it_matters": "Developers using Claude Code get a community tool meant to keep context across work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open tool seeks to fix context loss in Claude Code workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/mutable-state-inc/ensue-skill",
@@ -34,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

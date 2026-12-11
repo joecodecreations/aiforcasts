@@ -1,15 +1,27 @@
 {
   "id": "s-9f916b7ca7a9",
   "slug": "chrome-devtools-mcp-2025",
-  "title": "Chrome DevTools MCP (2025)",
+  "title": "Chrome DevTools MCP server adds browser session debugging for coding agents",
   "date": "2026-03-15T19:12:53Z",
   "category": "products",
   "tags": [
+    "chrome",
+    "chrome devtools",
+    "chrome for developers",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Chrome for Developers announced a new feature for the Chrome DevTools MCP server. According to the post, the update simplifies how coding agents debug active browser sessions.",
+  "key_points": [
+    "Chrome for Developers updated the Chrome DevTools MCP server",
+    "The new feature helps coding agents debug active browser sessions more easily"
+  ],
+  "why_it_matters": "Direct browser debugging access lets coding agents inspect and fix web application issues with less manual setup.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Better debugging tools make coding agents more useful for web developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
@@ -32,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

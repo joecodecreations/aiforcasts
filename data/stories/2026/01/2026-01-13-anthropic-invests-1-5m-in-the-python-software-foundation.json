@@ -5,11 +5,23 @@
   "date": "2026-01-13T15:03:58Z",
   "category": "funding",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "python software foundation",
+    "psf"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic is directing $1.5 million toward the Python Software Foundation across a two-year span, according to a post on Discussions on Python.org. The gift targets security work across the Python ecosystem. PSF organizers shared the news on their blog and social channels after announcing the donation that morning.",
+  "key_points": [
+    "Anthropic commits $1.5 million to the Python Software Foundation",
+    "Funding spans two years and emphasizes ecosystem security",
+    "News shared via PSF blog and Discussions on Python.org"
+  ],
+  "why_it_matters": "Security funding for Python's core foundation strengthens the language stack many AI tools rely on.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Paid support for Python security helps protect a core AI software stack.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://discuss.python.org/t/anthropic-has-made-a-large-contribution-to-the-python-software-foundation-and-open-source-security/105694",
@@ -32,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:06Z"
 }

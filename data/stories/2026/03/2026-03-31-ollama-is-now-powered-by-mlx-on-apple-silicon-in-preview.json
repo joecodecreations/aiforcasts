@@ -1,16 +1,27 @@
 {
   "id": "s-23d29d28da8b",
   "slug": "ollama-is-now-powered-by-mlx-on-apple-silicon-in-preview",
-  "title": "Ollama is now powered by MLX on Apple Silicon in preview",
+  "title": "Ollama previews MLX support on Apple Silicon",
   "date": "2026-03-31T03:40:45Z",
   "category": "open-source",
   "tags": [
     "ollama",
-    "apple"
+    "mlx",
+    "apple",
+    "apple silicon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ollama has introduced a preview version powered by MLX, Apple's machine learning framework, according to ollama.com. The company describes the integration as its fastest option for running Ollama on Apple Silicon.",
+  "key_points": [
+    "Ollama preview now runs on Apple's MLX machine learning framework",
+    "Ollama calls the MLX preview its fastest way to run on Apple Silicon"
+  ],
+  "why_it_matters": "Faster local execution on consumer hardware lowers the barrier to running open AI models privately.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Faster local model execution makes open AI more accessible and less dependent on cloud providers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ollama.com/blog/mlx",
@@ -33,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

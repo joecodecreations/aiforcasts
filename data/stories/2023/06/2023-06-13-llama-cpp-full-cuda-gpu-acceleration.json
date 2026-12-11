@@ -1,0 +1,39 @@
+{
+  "id": "s-fdbce6b17393",
+  "slug": "llama-cpp-full-cuda-gpu-acceleration",
+  "title": "Llama.cpp: Full CUDA GPU Acceleration",
+  "date": "2023-06-13T01:55:08Z",
+  "category": "hardware",
+  "tags": [
+    "llama-cpp",
+    "llama"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/ggerganov/llama.cpp/pull/1827",
+      "title": "Llama.cpp: Full CUDA GPU Acceleration",
+      "publisher": "GitHub",
+      "date": "2023-06-13T01:55:08Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/ec7fcac9e4c5a6b57294e9519f0c94542ad98c25b96797ba38ecacd9192e627e/ggml-org/llama.cpp/pull/1827",
+    "alt": "This PR adds GPU acceleration for all remaining ggml tensors that didn't yet have it. Especially for long generations this makes a large difference because the KV cache is still CPU only on mas...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "36304143",
+    "hn_points": 728,
+    "hn_comments": 310,
+    "feed_ids": [],
+    "description": "This PR adds GPU acceleration for all remaining ggml tensors that didn't yet have it. Especially for long generations this makes a large difference because the KV cache is still CPU only on mas..."
+  },
+  "importance": 49,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:06:38Z"
+}

@@ -1,17 +1,29 @@
 {
   "id": "s-e0abf53608f0",
   "slug": "show-hn-claude-code-skills-that-build-complete-godot-games",
-  "title": "Show HN: Claude Code skills that build complete Godot games",
+  "title": "Claude Code skills that build complete Godot games",
   "date": "2026-03-16T16:07:29Z",
   "category": "open-source",
   "tags": [
-    "claude",
+    "godogen",
+    "godot",
     "claude-code",
-    "codex"
+    "codex",
+    "antigravity",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named godogen offers reusable skills for Claude Code, Codex, and Antigravity that target full Godot games. The same package, according to GitHub, also covers other tasks a game engine handles well.",
+  "key_points": [
+    "godogen on GitHub targets complete Godot game creation",
+    "Works with Claude Code, Codex, and Antigravity"
+  ],
+  "why_it_matters": "Game developers get ready agent skills for shipping Godot projects faster.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open skills help coding agents ship Godot games",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/htdt/godogen",
@@ -34,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

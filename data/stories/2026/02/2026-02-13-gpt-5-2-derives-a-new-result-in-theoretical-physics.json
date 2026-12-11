@@ -5,12 +5,21 @@
   "date": "2026-02-13T19:20:12Z",
   "category": "science",
   "tags": [
-    "gpt-5.2",
-    "openai"
+    "openai",
+    "gpt-5.2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GPT-5.2 proposed a new formula for a gluon amplitude in theoretical physics, according to OpenAI. A preprint documents the result, which OpenAI researchers and academic collaborators subsequently proved formally and verified.",
+  "key_points": [
+    "GPT-5.2 generated a new formula for a gluon amplitude",
+    "OpenAI and academic collaborators formally proved and verified the formula in a preprint"
+  ],
+  "why_it_matters": "Formal verification of a model-derived physics formula shows AI systems can contribute original, checkable results to scientific research.",
+  "outlook": {
+    "side": "good",
+    "score": 55,
+    "why": "An AI model contributed a verified, original result in theoretical physics alongside human researchers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/new-result-theoretical-physics/",
@@ -33,6 +42,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:57Z"
 }

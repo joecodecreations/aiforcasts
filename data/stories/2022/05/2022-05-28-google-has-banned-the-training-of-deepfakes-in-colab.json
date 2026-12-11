@@ -6,12 +6,20 @@
   "category": "security",
   "tags": [
     "google",
-    "deepfakes"
+    "colab"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Google updated the terms of service for its Colab platform to prohibit users from training deepfakes, according to Unite.AI. The policy change was introduced within the two weeks prior to the report.",
+  "key_points": [
+    "Google revised its Colab terms of service to ban deepfake training",
+    "Unite.AI reported that the rule change took effect within the previous two weeks"
+  ],
+  "why_it_matters": "Restricting deepfake training on a widely used cloud notebook service reduces easy access to compute for synthetic media abuse.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Blocking deepfake training on Google Colab limits easy access to tools for synthetic media abuse.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.unite.ai/google-has-banned-the-training-of-deepfakes-in-colab/",
@@ -34,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:28Z"
 }

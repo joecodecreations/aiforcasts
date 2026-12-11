@@ -1,15 +1,24 @@
 {
   "id": "s-2b3a13cf2e0d",
   "slug": "systematically-generating-tests-that-would-have-caught-anthropic-s-topk",
-  "title": "Systematically generating tests that would have caught Anthropic's top‑K bug",
+  "title": "Generating tests that would have caught Anthropic's top-K bug",
   "date": "2026-01-11T20:02:21Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on theorem.dev describes a systematic method for generating tests capable of catching Anthropic's top-K bug. According to the post, using fractional proofs allows testing compute to scale logarithmically with how rare a bug is, rather than linearly.",
+  "key_points": [
+    "The theorem.dev post targets systematic test generation for Anthropic's top-K bug",
+    "Fractional proofs let testing compute scale logarithmically instead of linearly with bug rarity"
+  ],
+  "why_it_matters": "More efficient test generation can help AI labs detect rare inference bugs without spending linear amounts of extra compute.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Better testing methods make it cheaper to catch rare bugs in AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://theorem.dev/blog/anthropic-bug-test/",
@@ -28,6 +37,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

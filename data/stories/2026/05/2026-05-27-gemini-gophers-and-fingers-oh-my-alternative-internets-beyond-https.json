@@ -1,19 +1,26 @@
 {
   "id": "s-f53af320c21f",
   "slug": "gemini-gophers-and-fingers-oh-my-alternative-internets-beyond-https",
-  "title": "Gemini, Gophers, and Fingers. Oh My Alternative Internets Beyond HTTPS",
+  "title": "Alternative internet protocols beyond HTTPS: Finger, Gopher, and Gemini",
   "date": "2026-05-27T17:24:25Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "gemini"
+    "finger",
+    "gopher",
+    "gemini",
+    "https",
+    "brennan.day"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on brennan.day examines three decentralized, terminal-based protocols that serve as alternatives to HTTPS and the modern web. The piece highlights Finger, introduced in 1971, alongside Gopher from 1991 and the Gemini protocol launched in 2019.",
+  "key_points": [
+    "The article covers Finger (1971), Gopher (1991), and Gemini (2019) as small-web protocols",
+    "Each protocol provides a decentralized, terminal-based way to access information outside HTTPS"
+  ],
+  "why_it_matters": "Lightweight, decentralized protocols give developers and users simpler, terminal-based options for publishing and reading content beyond the standard HTTPS web.",
   "outlook": {
     "side": "good",
-    "score": 5,
-    "why": "Exploring lightweight alternative internet protocols supports open access, though only tangentially tied to AI",
+    "score": 10,
+    "why": "Open, decentralized protocols expand accessible alternatives for publishing and reading information online.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:13Z"
 }

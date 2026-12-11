@@ -1,13 +1,27 @@
 {
   "id": "s-07331f5ca95f",
   "slug": "mira-an-open-source-persistent-ai-entity-with-memory",
-  "title": "MIRA – An open-source persistent AI entity with memory",
+  "title": "MIRA: an open-source persistent AI entity with memory",
   "date": "2025-12-20T20:50:43Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mira",
+    "github",
+    "taylorsatula"
+  ],
+  "summary": "MIRA is an open-source GitHub project from taylorsatula that aims to approximate a synthetic entity built for long-horizon persistence, with memory and related primitives included. The project presents itself as a batteries-included stack for that goal.",
+  "key_points": [
+    "MIRA is open-source and targets long-horizon persistence with memory",
+    "GitHub project is credited to taylorsatula/mira",
+    "Framed as a batteries-included synthetic entity approximation"
+  ],
+  "why_it_matters": "Gives developers a ready open stack for agents that keep state over long periods.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open persistent-agent tooling widens access to long-horizon systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/taylorsatula/mira-OSS",
@@ -30,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:46Z"
 }

@@ -5,18 +5,23 @@
   "date": "2026-05-05T15:05:47Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "microsoft",
+    "anthropic",
+    "cowork",
+    "claude code",
+    "microsoft 365",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced AI agents built for the financial services and insurance sectors. According to Anthropic, the release includes 10 plugins for Cowork and Claude Code, alongside connectors, an MCP app, and support for Microsoft 365.",
+  "key_points": [
+    "Anthropic released 10 plugins designed for Cowork and Claude Code",
+    "The package connects with Microsoft 365 and includes an MCP app",
+    "Additional connectors are included to support financial services and insurance workflows"
+  ],
+  "why_it_matters": "Financial and insurance firms gain specialized agent plugins and workplace integrations to automate tasks within existing tools like Microsoft 365.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Routine product launch applying AI agents to automate financial and insurance workflows",
+    "why": "Specialized agent tools and workplace integrations can help financial and insurance teams work more efficiently.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:09Z"
 }

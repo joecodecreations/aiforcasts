@@ -1,0 +1,32 @@
+{
+  "id": "s-0875b5da6cf3",
+  "slug": "a-theory-on-adam-instability-in-large-scale-machine-learning",
+  "title": "A Theory on Adam Instability in Large-Scale Machine Learning",
+  "date": "2023-07-18T13:02:25Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2304.09871",
+      "title": "A Theory on Adam Instability in Large-Scale Machine Learning",
+      "publisher": "arXiv",
+      "date": "2023-07-18T13:02:25Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "36771484",
+    "hn_points": 140,
+    "hn_comments": 51,
+    "feed_ids": [],
+    "description": "We present a theory for the previously unexplained divergent behavior noticed in the training of large language models. We argue that the phenomenon is an artifact of the dominant optimization algorithm used for training, called Adam. We observe that Adam can enter a state in which the parameter update vector has a relatively large norm and is essentially uncorrelated with the direction of…"
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:08:13Z"
+}

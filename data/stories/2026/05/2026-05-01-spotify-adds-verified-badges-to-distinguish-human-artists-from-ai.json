@@ -4,14 +4,20 @@
   "title": "Spotify adds 'Verified' badges to distinguish human artists from AI",
   "date": "2026-05-01T16:42:41Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "spotify",
+    "bbc"
+  ],
+  "summary": "Spotify is introducing \"Verified\" badges to help listeners tell human musicians apart from AI-generated acts, according to the BBC. The music streaming service plans to evaluate factors such as an artist's live performance dates and social media presence when granting the badge.",
+  "key_points": [
+    "Spotify is rolling out Verified badges to identify human artists on its platform",
+    "The BBC reports Spotify will check live dates and social media presence for verification"
+  ],
+  "why_it_matters": "Clearer labeling of human versus AI-generated music helps listeners make informed choices and protects transparency for working artists.",
   "outlook": {
     "side": "good",
-    "score": 32,
-    "why": "Spotify verified badges help separate human artists from AI content",
+    "score": 20,
+    "why": "Labeling human artists improves transparency as AI-generated content grows on streaming platforms.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:50Z"
 }

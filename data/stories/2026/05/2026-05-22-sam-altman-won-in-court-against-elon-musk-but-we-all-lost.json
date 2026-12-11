@@ -1,21 +1,26 @@
 {
   "id": "s-de75acc2aba7",
   "slug": "sam-altman-won-in-court-against-elon-musk-but-we-all-lost",
-  "title": "Sam Altman Won in Court Against Elon Musk. But, We All Lost",
+  "title": "Sam Altman wins Musk suit as New Yorker faults OpenAI's path",
   "date": "2026-05-22T13:07:16Z",
   "category": "policy",
   "tags": [
-    "sam-altman",
-    "elon-musk",
-    "openai"
+    "sam altman",
+    "elon musk",
+    "openai",
+    "the new yorker"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The New Yorker reports that Sam Altman prevailed in court against Elon Musk in a suit aimed at OpenAI. The piece centers on whether OpenAI's corporate shift was cynical by design or only in its results, and says the trial still counted as a loss for humanity.",
+  "key_points": [
+    "Sam Altman won Elon Musk's court fight over OpenAI",
+    "The New Yorker questions the intent behind OpenAI's corporate shift",
+    "The magazine calls the trial a loss for humanity despite Musk's defeat"
+  ],
+  "why_it_matters": "Rulings on OpenAI's structure affect how the public judges AI-company governance and accountability.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Argues the OpenAI court ruling leaves the public worse off regarding AI governance and power concentration",
+    "score": -35,
+    "why": "Frames OpenAI's corporate shift and the trial as harmful despite Altman's win",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:07Z"
 }

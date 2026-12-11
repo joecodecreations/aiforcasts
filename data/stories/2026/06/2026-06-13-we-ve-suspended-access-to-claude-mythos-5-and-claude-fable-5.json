@@ -1,20 +1,24 @@
 {
   "id": "s-183b5cdb8df6",
   "slug": "we-ve-suspended-access-to-claude-mythos-5-and-claude-fable-5",
-  "title": "We've suspended access to Claude Mythos 5 and Claude Fable 5",
+  "title": "Anthropic suspends Claude Mythos 5 and Claude Fable 5",
   "date": "2026-06-13T00:58:06Z",
   "category": "models",
   "tags": [
-    "claude-mythos-5",
-    "claude"
+    "anthropic",
+    "claude mythos 5",
+    "claude fable 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Claude's Status Page reports that Anthropic has taken Claude Mythos 5 and Claude Fable 5 offline. Both models are currently unavailable to users.",
+  "key_points": [
+    "Anthropic reports Claude Mythos 5 is offline via its status page",
+    "Claude Fable 5 is likewise unavailable to users"
+  ],
+  "why_it_matters": "Builders and users relying on these two Claude models face an abrupt service interruption.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Access to Claude Mythos 5 and Fable 5 models suspended",
+    "score": -15,
+    "why": "Sudden model outages cut off people who depend on those Claude tools",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:58Z"
 }

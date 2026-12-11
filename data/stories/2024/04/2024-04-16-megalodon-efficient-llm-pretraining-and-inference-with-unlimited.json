@@ -1,0 +1,32 @@
+{
+  "id": "s-1ce414c4f9e7",
+  "slug": "megalodon-efficient-llm-pretraining-and-inference-with-unlimited",
+  "title": "Megalodon: Efficient LLM Pretraining and Inference with Unlimited Context Length",
+  "date": "2024-04-16T17:40:47Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2404.08801",
+      "title": "Megalodon: Efficient LLM Pretraining and Inference with Unlimited Context Length",
+      "publisher": "arXiv",
+      "date": "2024-04-16T17:40:47Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "40054901",
+    "hn_points": 168,
+    "hn_comments": 28,
+    "feed_ids": [],
+    "description": "The quadratic complexity and weak length extrapolation of Transformers limits their ability to scale to long sequences, and while sub-quadratic solutions like linear attention and state space models exist, they empirically underperform Transformers in pretraining efficiency and downstream task accuracy. We introduce Megalodon, a neural architecture for efficient sequence modeling with unlimited…"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:19:24Z"
+}

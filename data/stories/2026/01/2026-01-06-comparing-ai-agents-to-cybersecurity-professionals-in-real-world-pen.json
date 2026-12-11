@@ -4,10 +4,23 @@
   "title": "Comparing AI agents to cybersecurity professionals in real-world pen testing",
   "date": "2026-01-06T21:23:07Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "artemis",
+    "arxiv"
+  ],
+  "summary": "Researchers published an arXiv study comparing AI agents with human cybersecurity professionals in a live enterprise penetration-testing environment. The evaluation tested 10 human professionals alongside 6 existing AI agents and a new multi-agent framework called ARTEMIS, which uses dynamic prompt generation. All participants operated on a university network spanning about 8,000 hosts across 12 subnets.",
+  "key_points": [
+    "The arXiv study tested 10 cybersecurity professionals against 6 existing AI agents and ARTEMIS",
+    "ARTEMIS is a new multi-agent scaffold that uses dynamic prompt generation",
+    "Testing took place on a live university network with about 8,000 hosts across 12 subnets"
+  ],
+  "why_it_matters": "Benchmarking autonomous agents against human penetration testers on live networks clarifies both their defensive utility and potential offensive security risks.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Rigorous real-world evaluations help defenders understand where autonomous security agents match or trail human testers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.09882",
@@ -26,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:35Z"
 }

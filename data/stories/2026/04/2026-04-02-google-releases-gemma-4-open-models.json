@@ -6,14 +6,22 @@
   "category": "models",
   "tags": [
     "google",
-    "gemma-4",
-    "gemma",
-    "gemini-3",
-    "gemini"
+    "google deepmind",
+    "gemma 4",
+    "gemini 3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has released its Gemma 4 open models, according to Google DeepMind. The lab describes Gemma 4 as its most capable open model family to date, developed using research from Gemini 3.",
+  "key_points": [
+    "Google DeepMind published the Gemma 4 family of open models",
+    "The release draws on research from Gemini 3"
+  ],
+  "why_it_matters": "Open models built on newer lab research give developers more capable options they can run and adapt outside closed APIs.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open models based on newer research broaden access to capable AI tools for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://deepmind.google/models/gemma/gemma-4/",
@@ -36,6 +44,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

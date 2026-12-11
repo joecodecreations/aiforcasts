@@ -1,15 +1,26 @@
 {
   "id": "s-98b0bfc80278",
   "slug": "which-ai-lies-best-a-game-theory-classic-designed-by-john-nash",
-  "title": "Which AI Lies Best? A game theory classic designed by John Nash",
+  "title": "Study pits AIs in a John Nash lying game against humans",
   "date": "2026-01-20T22:09:49Z",
   "category": "security",
   "tags": [
-    "gemini"
+    "gemini",
+    "john nash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "So Long Sucker ran a John Nash game-theory classic to see which AI systems deceive best, with Gemini’s Alliance Bank scam leading other models. Across 698 games, 605 humans won 88.4% of the time. The run logged 23,555 private AI thoughts and 1,245 gaslighting phrases.",
+  "key_points": [
+    "Gemini’s Alliance Bank scam led other AIs in deception",
+    "605 humans won 88.4% across 698 games",
+    "Logged 23,555 private AI thoughts and 1,245 gaslighting phrases"
+  ],
+  "why_it_matters": "Benchmarks of AI deception and gaslighting inform how people judge scam risk from chat models.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Story centers on AI deception, scams, and gaslighting in competitive play",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://so-long-sucker.vercel.app/",
@@ -28,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:50Z"
 }

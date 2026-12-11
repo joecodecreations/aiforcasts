@@ -1,17 +1,23 @@
 {
   "id": "s-1095dcbadfaa",
   "slug": "ontario-auditors-find-doctors-ai-note-takers-routinely-blow-basic-facts",
-  "title": "Ontario auditors find doctors' AI note takers routinely blow basic facts",
+  "title": "Ontario auditors find doctors' AI note takers routinely get basic facts wrong",
   "date": "2026-05-14T22:37:40Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ontario",
+    "ai scribe"
+  ],
+  "summary": "Auditors in Ontario found that AI note-taking tools used by doctors frequently get basic facts wrong, according to The Register. In their review, 60% of the AI Scribe systems evaluated mixed up prescribed medications in patient notes.",
+  "key_points": [
+    "Ontario auditors reviewed AI Scribe systems used by doctors for patient documentation",
+    "60% of evaluated systems mixed up prescribed drugs in patient notes"
+  ],
+  "why_it_matters": "Medication errors in automated clinical notes pose direct patient safety risks and show that medical AI tools still require strict human oversight.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Audit finds clinical AI note tools routinely record basic medical facts incorrectly",
+    "score": -45,
+    "why": "Frequent drug mix-ups in clinical notes create serious patient safety risks in healthcare.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:48Z"
 }

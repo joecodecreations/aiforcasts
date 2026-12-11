@@ -4,14 +4,19 @@
   "title": "Agentic AI systems violate the implicit assumptions of database design",
   "date": "2026-04-24T23:41:38Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arpit bhayani"
+  ],
+  "summary": "According to Arpit Bhayani, agentic AI systems clash with unspoken assumptions behind how databases are designed. He argues that every architecture choice rests on an implicit contract that was never written down, yet has long shaped those decisions.",
+  "key_points": [
+    "Arpit Bhayani says agentic AI breaks implicit database design assumptions",
+    "Database architecture choices rest on an unwritten contract"
+  ],
+  "why_it_matters": "Teams building agentic systems may need to rethink database designs that assumed more predictable access patterns.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Agentic AI workloads strain and break core database design assumptions",
+    "side": "good",
+    "score": 10,
+    "why": "Surfacing design mismatches helps builders adapt databases for agentic systems",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:52Z"
 }

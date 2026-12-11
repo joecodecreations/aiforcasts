@@ -1,13 +1,25 @@
 {
   "id": "s-6896f8cfbf9e",
   "slug": "show-hn-i-put-an-ai-agent-on-a-7-month-vps-with-irc-as-its-transport",
-  "title": "Show HN: I put an AI agent on a $7/month VPS with IRC as its transport layer",
+  "title": "Developer runs lightweight AI coding agent over IRC on $7/month VPS",
   "date": "2026-03-26T22:41:25Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "irc"
+  ],
+  "summary": "A post on georgelarson.me describes running a lightweight AI agent on a $7/month VPS using IRC as its transport layer. The agent answers questions about the author's work by reading actual code, and the write-up covers architecture, security, and model selection.",
+  "key_points": [
+    "The author deployed a lightweight AI agent on a $7/month VPS using IRC",
+    "The agent reads actual source code to answer questions about the author's work",
+    "The post on georgelarson.me details architecture, security, and model selection choices"
+  ],
+  "why_it_matters": "Running a code-reading agent on a low-cost server shows developers can build simple, self-hosted AI tools cheaply.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Low-cost, self-hosted AI agents make practical developer tools more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://georgelarson.me/writing/2026-03-23-nullclaw-doorman/",
@@ -26,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:20Z"
 }

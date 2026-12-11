@@ -1,13 +1,26 @@
 {
   "id": "s-3ee8c562423b",
   "slug": "rob-pike-got-spammed-with-an-ai-slop-act-of-kindness",
-  "title": "Rob Pike got spammed with an AI slop \"act of kindness\"",
+  "title": "Rob Pike criticizes unsolicited AI-generated message sent to him",
   "date": "2025-12-26T18:42:13Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "rob pike",
+    "simon willison",
+    "bluesky"
+  ],
+  "summary": "According to a post by Simon Willison, Rob Pike reacted angrily after receiving unsolicited AI-generated spam framed as an act of kindness. Willison linked to Pike's response on Bluesky along with a thread viewer for readers without an account.",
+  "key_points": [
+    "Rob Pike expressed anger on Bluesky over an unsolicited AI-generated message",
+    "Simon Willison documented the incident and shared links to Pike's thread"
+  ],
+  "why_it_matters": "Unsolicited AI-generated outreach can frustrate recipients and erode trust in automated messaging tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Automated low-quality spam degrades online communication and frustrates recipients.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2025/Dec/26/slop-acts-of-kindness/",
@@ -30,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:22Z"
 }

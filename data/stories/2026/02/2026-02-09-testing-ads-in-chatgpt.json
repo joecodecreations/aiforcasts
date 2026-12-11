@@ -1,16 +1,25 @@
 {
   "id": "s-de2ca3d7578d",
   "slug": "testing-ads-in-chatgpt",
-  "title": "Testing Ads in ChatGPT",
+  "title": "OpenAI begins testing ads in ChatGPT",
   "date": "2026-02-09T19:04:16Z",
   "category": "products",
   "tags": [
-    "chatgpt",
-    "openai"
+    "openai",
+    "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has started testing advertisements in ChatGPT to help fund free access to the service, according to the company. OpenAI says the test includes clear ad labeling, independent answers, privacy protections, and controls for users.",
+  "key_points": [
+    "OpenAI is testing ads in ChatGPT to support free user access",
+    "The company promises clear labeling, answer independence, privacy protections, and user controls"
+  ],
+  "why_it_matters": "Introducing ads to ChatGPT marks a shift in how major AI assistants fund free tiers while testing user trust in response neutrality.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Ad-supported tiers can sustain free AI access, though commercial incentives require careful oversight.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/testing-ads-in-chatgpt/",
@@ -33,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:13Z"
 }

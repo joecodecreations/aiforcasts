@@ -3,18 +3,22 @@
   "slug": "github-copilot-code-review-will-start-consuming-github-actions-minutes",
   "title": "GitHub Copilot code review will start consuming GitHub Actions minutes",
   "date": "2026-04-28T09:01:05Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "github",
-    "copilot"
+    "github copilot",
+    "github actions"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub announced that its Copilot code review feature will begin using GitHub Actions minutes. According to GitHub, developers and engineering teams rely on the agent-powered tool to review pull requests, and the company acknowledged that the billing change is significant for customers.",
+  "key_points": [
+    "GitHub Copilot code reviews will begin drawing from GitHub Actions minutes",
+    "The feature provides agent-powered reviews for pull requests across engineering teams"
+  ],
+  "why_it_matters": "Engineering teams using Copilot for automated pull request reviews will need to factor Actions minute consumption into their development budgets.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Copilot reviews billing Actions minutes raises cost barriers for automated code review",
+    "score": -5,
+    "why": "Adding compute minute charges raises costs for teams using automated code review tools.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:36Z"
 }

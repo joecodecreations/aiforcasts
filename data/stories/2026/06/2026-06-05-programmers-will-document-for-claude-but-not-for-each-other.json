@@ -3,17 +3,19 @@
   "slug": "programmers-will-document-for-claude-but-not-for-each-other",
   "title": "Programmers will document for Claude, but not for each other",
   "date": "2026-06-05T12:30:17Z",
-  "category": "products",
+  "category": "society",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A blog post on blog.plover.com argues that software developers are willing to write documentation for Claude even when they do not write it for fellow programmers.",
+  "key_points": [
+    "The post on blog.plover.com discusses how programmers write documentation for Claude rather than peers"
+  ],
+  "why_it_matters": "Changes in how developers write documentation could reshape team collaboration habits around AI coding tools.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Notes developers prioritizing AI-readable documentation over communicating with human teammates",
+    "side": "good",
+    "score": 5,
+    "why": "Writing documentation for AI tools may indirectly encourage clearer project records.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:11Z"
 }

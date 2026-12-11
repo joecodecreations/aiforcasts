@@ -1,13 +1,28 @@
 {
   "id": "s-6886a767fa7b",
   "slug": "show-hn-autoshorts-local-gpu-accelerated-ai-video-pipeline-for-creators",
-  "title": "Show HN: AutoShorts – Local, GPU-accelerated AI video pipeline for creators",
+  "title": "AutoShorts: local AI pipeline turns gameplay into short clips",
   "date": "2026-01-25T07:36:20Z",
-  "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "autoshorts",
+    "github",
+    "gpu"
+  ],
+  "summary": "AutoShorts is a local software pipeline that turns long gameplay recordings into vertical shorts ready for social platforms. According to its GitHub listing, the tool uses AI to pick scenes, renders on the GPU, and can add synthetic narration. Creators run the workflow on their own machines rather than sending footage to a cloud service.",
+  "key_points": [
+    "AutoShorts converts long gameplay footage into vertical short videos",
+    "Processing runs locally with GPU support for faster rendering",
+    "Synthetic narration can be layered on during the workflow",
+    "The project appeared as a Show HN listing on GitHub"
+  ],
+  "why_it_matters": "Creators can cut short-form video from gameplay on their own hardware without uploading raw footage elsewhere.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Local creator tool expands AI video editing without requiring cloud upload",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/divyaprakash0426/autoshorts",
@@ -30,6 +45,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

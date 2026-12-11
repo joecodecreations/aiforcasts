@@ -5,13 +5,23 @@
   "date": "2026-01-29T20:35:43Z",
   "category": "policy",
   "tags": [
-    "white-house",
-    "donald-trump",
+    "white house",
+    "donald trump",
     "deepfakes"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Guardian reports that under Donald Trump the White House has stocked its social channels with memes, nostalgic imagery, wishcasting and deepfakes. The article labels that mix slopaganda and explains how readers can navigate the trolling.",
+  "key_points": [
+    "White House social posts under Donald Trump include AI images and deepfakes",
+    "The mix also includes memes, nostalgia and wishcasting",
+    "The Guardian calls the pattern slopaganda and offers navigation tips"
+  ],
+  "why_it_matters": "Official deepfakes and AI imagery can blur what the public should treat as real.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Government social channels posting deepfakes erodes trust in official media.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/us-news/2026/jan/29/the-slopaganda-era-10-ai-images-posted-by-the-white-house-and-what-they-teach-us",
@@ -34,6 +44,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:39Z"
 }

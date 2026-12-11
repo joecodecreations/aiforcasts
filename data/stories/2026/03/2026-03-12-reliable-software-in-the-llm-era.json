@@ -1,13 +1,24 @@
 {
   "id": "s-b8c2396a2912",
   "slug": "reliable-software-in-the-llm-era",
-  "title": "Reliable Software in the LLM Era",
+  "title": "Quint discusses building reliable software in the LLM era",
   "date": "2026-03-12T08:19:46Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "quint"
+  ],
+  "summary": "A post on quint-lang.org examines how to build reliable software in the LLM era. The publication highlights Quint as a way for developers to stay in command by focusing on what matters.",
+  "key_points": [
+    "quint-lang.org published a piece on maintaining software reliability alongside LLMs",
+    "The post centers on Quint and helping developers stay in command of their systems"
+  ],
+  "why_it_matters": "As developers adopt LLMs to write code, tools like Quint aim to keep software dependable and under human control.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Focus on software reliability supports safer engineering practices alongside LLMs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://quint-lang.org/posts/llm_era",
@@ -30,6 +41,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

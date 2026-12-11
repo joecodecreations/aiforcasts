@@ -1,0 +1,32 @@
+{
+  "id": "s-03851de6dae7",
+  "slug": "qlora-efficient-finetuning-of-quantized-llms",
+  "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+  "date": "2023-05-24T22:19:39Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2305.14314",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "publisher": "arXiv",
+      "date": "2023-05-24T22:19:39Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "36064568",
+    "hn_points": 315,
+    "hn_comments": 107,
+    "feed_ids": [],
+    "description": "We present QLoRA, an efficient finetuning approach that reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance. QLoRA backpropagates gradients through a frozen, 4-bit quantized pretrained language model into Low Rank Adapters~(LoRA). Our best model family, which we name Guanaco, outperforms all previous openly…"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:05:53Z"
+}

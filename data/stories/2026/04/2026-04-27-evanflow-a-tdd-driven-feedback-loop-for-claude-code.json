@@ -1,20 +1,25 @@
 {
   "id": "s-4ced3567cd82",
   "slug": "evanflow-a-tdd-driven-feedback-loop-for-claude-code",
-  "title": "EvanFlow – A TDD driven feedback loop for Claude Code",
+  "title": "EvanFlow adds a TDD feedback loop for Claude Code",
   "date": "2026-04-27T01:56:39Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "evanflow",
+    "claude code",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "EvanFlow is a test-driven development feedback loop for Claude Code, published on GitHub as evanklem/evanflow. Sixteen Claude Code skills take a project from brainstorm through plan, execute, and iterate, with checkpoints along the way.",
+  "key_points": [
+    "EvanFlow is a TDD-style loop built for Claude Code",
+    "It ships 16 Claude Code skills on GitHub as evanklem/evanflow",
+    "The flow covers brainstorm, plan, execute, and iterate with checkpoints"
+  ],
+  "why_it_matters": "Developers using Claude Code get a structured, test-first path from idea to working software.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "TDD feedback loop for Claude Code improves safer, more reliable AI-assisted coding",
+    "why": "Open tooling that structures coding agents can raise software quality.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:29Z"
 }

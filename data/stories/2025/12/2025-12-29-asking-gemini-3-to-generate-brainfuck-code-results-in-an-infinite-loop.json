@@ -5,12 +5,21 @@
   "date": "2025-12-29T09:40:09Z",
   "category": "models",
   "tags": [
-    "gemini-3",
-    "gemini"
+    "gemini 3",
+    "brainfuck"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on teodordyakov.github.io reports that prompting Gemini 3 to write Brainfuck code produces an infinite loop. The finding highlights a failure mode when the model generates code in the esoteric language.",
+  "key_points": [
+    "Prompting Gemini 3 to generate Brainfuck code triggered an infinite loop",
+    "The behavior was documented in a post on teodordyakov.github.io"
+  ],
+  "why_it_matters": "Edge-case coding failures show that frontier models can still get stuck on unusual programming languages.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Infinite loops in code generation show lingering reliability gaps in language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://teodordyakov.github.io/brainfuck-agi/",
@@ -29,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

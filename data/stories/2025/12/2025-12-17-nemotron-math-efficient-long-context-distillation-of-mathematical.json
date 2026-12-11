@@ -1,15 +1,26 @@
 {
   "id": "s-0dc2567b67bc",
   "slug": "nemotron-math-efficient-long-context-distillation-of-mathematical",
-  "title": "Nemotron-Math: Efficient Long-Context Distillation of Mathematical Reasoning from Multi-Mode Supervision",
+  "title": "Researchers introduce Nemotron-Math dataset with 7.5 million solution traces",
   "date": "2025-12-17T00:00:00Z",
   "category": "math",
   "tags": [
-    "gpt-oss"
+    "nemotron-math",
+    "gpt-oss-120b",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers posted a paper on arXiv introducing Nemotron-Math, a mathematical reasoning dataset built with 7.5 million solution traces. The dataset uses the multi-mode generation capabilities of gpt-oss-120b to provide long-form traces, diverse reasoning styles, and tool integration for long-context distillation. The authors said existing datasets offer those features only in limited form.",
+  "key_points": [
+    "Nemotron-Math contains 7.5 million mathematical solution traces generated using gpt-oss-120b",
+    "The dataset targets long-context distillation with diverse reasoning styles, long-form traces, and tool integration"
+  ],
+  "why_it_matters": "Larger, more varied math reasoning datasets help researchers train smaller or more efficient models to solve complex multi-step problems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open research datasets for mathematical reasoning advance scientific and technical AI capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.15489",
@@ -28,6 +39,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:52Z"
 }

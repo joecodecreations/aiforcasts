@@ -1,16 +1,25 @@
 {
   "id": "s-11be3d136dce",
   "slug": "jax-vs-julia-vs-pytorch",
-  "title": "Jax vs. Julia (Vs PyTorch)",
+  "title": "Jax vs. Julia vs. PyTorch",
   "date": "2022-05-04T17:36:49Z",
-  "category": "companies",
+  "category": "open-source",
   "tags": [
+    "jax",
+    "julia",
     "pytorch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to a May 2022 post published on kidger.site, the author compares Jax with Julia and also weighs them against PyTorch.",
+  "key_points": [
+    "A post on kidger.site compares Jax, Julia, and PyTorch"
+  ],
+  "why_it_matters": "Comparisons of Jax, Julia, and PyTorch help developers evaluate which frameworks fit their AI workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Public comparisons of open development tools help engineers choose better software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://kidger.site/thoughts/jax-vs-julia/",
@@ -29,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:30Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

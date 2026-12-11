@@ -1,19 +1,24 @@
 {
   "id": "s-106ca0e771c3",
   "slug": "openais-webrtc-problem",
-  "title": "OpenAI’s WebRTC problem",
+  "title": "Media over QUIC critiques OpenAI's use of WebRTC for voice AI",
   "date": "2026-05-07T17:11:59Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "openai"
+    "openai",
+    "webrtc",
+    "media over quic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post from Media over QUIC examines what it describes as OpenAI's WebRTC problem. According to the publication, alternative methods exist for building voice AI systems without relying on WebRTC.",
+  "key_points": [
+    "Media over QUIC published a critique focusing on OpenAI and WebRTC",
+    "The post argues that voice AI can be built without using WebRTC"
+  ],
+  "why_it_matters": "Developers building voice AI applications may weigh alternatives to WebRTC to avoid technical friction.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "OpenAI WebRTC issues highlight product reliability and infrastructure friction",
+    "side": "good",
+    "score": 5,
+    "why": "Exploring alternatives to WebRTC could lead to smoother voice AI development.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:54Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-48b0f30b2a88",
   "slug": "software-factories-and-the-agentic-moment",
-  "title": "Software factories and the agentic moment",
+  "title": "StrongDM field notes on software factories and agents",
   "date": "2026-02-07T15:05:56Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "strongdm"
+  ],
+  "summary": "StrongDM published field notes on non-interactive agentic development. The write-up covers specs and scenarios, validation harnesses, feedback loops, and the components that support that workflow.",
+  "key_points": [
+    "StrongDM shares notes on non-interactive agentic development",
+    "Topics include specs, scenarios, validation harnesses and feedback loops"
+  ],
+  "why_it_matters": "Teams building with coding agents get a concrete pattern for specs, checks and loops.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Practical patterns help teams run agent-based development more reliably",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://factory.strongdm.ai/",
@@ -30,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:41Z"
 }

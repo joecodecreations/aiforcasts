@@ -5,11 +5,21 @@
   "date": "2026-02-02T21:51:22Z",
   "category": "companies",
   "tags": [
-    "xai"
+    "xai",
+    "spacex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SpaceX announced that xAI is joining the rocket and spacecraft company. SpaceX designs, builds, and launches rockets and spacecraft, and the announcement brings the AI company under its umbrella.",
+  "key_points": [
+    "SpaceX announced that xAI is joining the company",
+    "SpaceX designs, builds, and launches rockets and spacecraft"
+  ],
+  "why_it_matters": "Combining xAI with SpaceX consolidates an AI developer inside a major aerospace company.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Merging an AI company into a major aerospace firm increases corporate concentration.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.spacex.com/updates#xai-joins-spacex",
@@ -32,6 +42,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:18Z"
 }

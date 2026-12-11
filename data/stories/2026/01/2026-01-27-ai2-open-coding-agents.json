@@ -1,15 +1,25 @@
 {
   "id": "s-027ab5c88053",
   "slug": "ai2-open-coding-agents",
-  "title": "AI2: Open Coding Agents",
+  "title": "AI2 introduces SERA, its first Open Coding Agent",
   "date": "2026-01-27T17:17:54Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
-    "ai2"
+    "ai2",
+    "sera"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AI2 announced SERA, the first release in its new family of Open Coding Agents, according to allenai.org. The organization says SERA reaches state-of-the-art performance while operating at low cost.",
+  "key_points": [
+    "SERA is the first release in AI2's family of Open Coding Agents",
+    "AI2 says SERA achieves state-of-the-art performance at low cost"
+  ],
+  "why_it_matters": "Low-cost, open coding agents give developers and organizations more accessible alternatives for automated software engineering.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open, low-cost coding agents broaden access to software development tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://allenai.org/blog/open-coding-agents",
@@ -32,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:21Z"
 }

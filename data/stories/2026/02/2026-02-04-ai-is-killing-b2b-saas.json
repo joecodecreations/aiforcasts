@@ -1,13 +1,27 @@
 {
   "id": "s-5d3935da7195",
   "slug": "ai-is-killing-b2b-saas",
-  "title": "AI is killing B2B SaaS",
+  "title": "AI poses an existential threat to B2B SaaS, essay argues",
   "date": "2026-02-04T17:09:28Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "companies",
+  "tags": [
+    "b2b saas",
+    "saas",
+    "san francisco"
+  ],
+  "summary": "An essay on N’s Blog argues that artificial intelligence threatens the core business model of B2B SaaS. The author notes that software-as-a-service has long been highly profitable because companies can build a product once and sell it repeatedly without marginal costs. Based on conversations over the past year with hundreds of San Francisco founders and operators from preseed to Series E startups, the post contends that AI is now undermining that model.",
+  "key_points": [
+    "Traditional SaaS profits rely on building software once and selling it repeatedly with zero marginal costs",
+    "The author spoke with hundreds of San Francisco founders and operators from preseed to Series E firms",
+    "The essay characterizes artificial intelligence as an existential threat to the B2B SaaS business model"
+  ],
+  "why_it_matters": "Software vendors and investors face pressure to rethink pricing and product strategies if AI erodes traditional SaaS margins.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Disruption to B2B SaaS threatens established software businesses and could drive layoffs across the sector.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nmn.gl/blog/ai-killing-b2b-saas",
@@ -30,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:47Z"
 }

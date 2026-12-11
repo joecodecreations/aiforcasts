@@ -5,12 +5,22 @@
   "date": "2026-02-05T17:38:53Z",
   "category": "models",
   "tags": [
-    "claude-opus-4.6",
-    "claude"
+    "anthropic",
+    "claude-opus-4.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says it is upgrading its smartest model to Claude Opus 4.6. The company positions the release as a top performer for coding agents, desktop automation, tool calling, search tasks, and finance. Anthropic also highlighted finance workflows and an extra usage promo.",
+  "key_points": [
+    "Anthropic is releasing Claude Opus 4.6 as its smartest model upgrade",
+    "Company cites strength in coding agents, tools, search, and finance",
+    "Anthropic promoted finance workflows and an extra usage offer"
+  ],
+  "why_it_matters": "Builders get a stronger Anthropic model for agents, tooling, search, and finance tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Capable model upgrade expands agent, search, and finance tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-opus-4-6",
@@ -45,6 +55,11 @@
   },
   "importance": 83,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:53Z"
 }

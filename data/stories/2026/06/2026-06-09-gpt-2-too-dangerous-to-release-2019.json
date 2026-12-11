@@ -3,17 +3,19 @@
   "slug": "gpt-2-too-dangerous-to-release-2019",
   "title": "GPT-2: Too Dangerous To Release (2019)",
   "date": "2026-06-09T18:21:43Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
     "gpt-2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on naokishibuya.github.io revisits the 2019 claim that GPT-2 was too dangerous to release.",
+  "key_points": [
+    "Looks back at the 2019 GPT-2 release-safety debate"
+  ],
+  "why_it_matters": "It reminds builders and policymakers how earlier model-release risk arguments were framed.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Historical release restraint reflects safety caution over unchecked deployment",
+    "score": 0,
+    "why": "Revisits early model-release safety debate around GPT-2",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

@@ -1,15 +1,24 @@
 {
   "id": "s-548aab9ccbed",
   "slug": "anthropic-subprocessor-changes",
-  "title": "Anthropic Subprocessor Changes",
+  "title": "Anthropic announces subprocessor changes",
   "date": "2026-03-26T21:37:15Z",
   "category": "companies",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has announced changes to its subprocessors, according to the company. The AI safety and research firm says it values transparency and secure practices in a fast-changing industry.",
+  "key_points": [
+    "Anthropic published an update on subprocessor changes",
+    "Firm stresses transparency and secure industry practices"
+  ],
+  "why_it_matters": "Subprocessor updates shape how customers judge Anthropic’s data handling and vendor risk.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Vendor transparency on subprocessors supports safer data practices",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://trust.anthropic.com",
@@ -32,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:01Z"
 }

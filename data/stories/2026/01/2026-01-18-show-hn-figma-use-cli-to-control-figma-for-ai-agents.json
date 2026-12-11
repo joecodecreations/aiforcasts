@@ -1,13 +1,28 @@
 {
   "id": "s-318c74b06ce2",
   "slug": "show-hn-figma-use-cli-to-control-figma-for-ai-agents",
-  "title": "Show HN: Figma-use – CLI to control Figma for AI agents",
+  "title": "Figma-use CLI gives AI agents command-line control of Figma",
   "date": "2026-01-18T05:55:48Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "figma",
+    "figma-use",
+    "github",
+    "dannote"
+  ],
+  "summary": "An open-source command-line tool called Figma-use, published on GitHub under dannote/figma-use, allows AI agents to control Figma. According to the repository, the tool offers more than 100 commands with full read and write access to create shapes, text, and components, adjust styles, and export images.",
+  "key_points": [
+    "Figma-use is a GitHub command-line tool that lets AI agents control Figma",
+    "It provides over 100 commands with full read and write access for design tasks",
+    "Agents can create shapes, text, and components, set styles, and export images"
+  ],
+  "why_it_matters": "Command-line interfaces for design software let AI agents automate visual layout and asset workflows directly.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source tools that connect AI agents to design software expand practical automation for creators.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/dannote/figma-use",
@@ -30,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:17Z"
 }

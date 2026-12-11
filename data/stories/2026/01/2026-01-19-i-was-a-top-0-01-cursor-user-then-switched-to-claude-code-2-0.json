@@ -1,17 +1,27 @@
 {
   "id": "s-b1dd373a6fbe",
   "slug": "i-was-a-top-0-01-cursor-user-then-switched-to-claude-code-2-0",
-  "title": "I was a top 0.01% Cursor user, then switched to Claude Code 2.0",
+  "title": "A top 0.01% Cursor user switched to Claude Code 2.0",
   "date": "2026-01-19T09:00:14Z",
   "category": "products",
   "tags": [
     "cursor",
-    "claude",
-    "claude-code"
+    "claude code 2.0"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on blog.silennai.com describes a move from Cursor to Claude Code 2.0 by a writer who ranked in the top 0.01% of Cursor users. It covers five pillars for agentic coding, custom commands, and advanced workflows, from someone using coding AI since 2021.",
+  "key_points": [
+    "Author ranked among the top 0.01% of Cursor users",
+    "The post covers switching to Claude Code 2.0",
+    "It discusses agentic coding pillars, custom commands, and workflows",
+    "The author has used coding AI since 2021"
+  ],
+  "why_it_matters": "Developers comparing Cursor and Claude Code 2.0 get concrete guidance on agentic coding workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical coding-agent guidance helps developers use assistants more effectively.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.silennai.com/claude-code",
@@ -34,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:19Z"
 }

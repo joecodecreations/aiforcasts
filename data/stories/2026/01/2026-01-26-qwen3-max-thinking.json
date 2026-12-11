@@ -1,16 +1,29 @@
 {
   "id": "s-2ae63d7cabe0",
   "slug": "qwen3-max-thinking",
-  "title": "Qwen3-Max-Thinking",
+  "title": "Qwen3-Max-Thinking launches as Qwen’s flagship reasoning model",
   "date": "2026-01-26T15:23:00Z",
   "category": "models",
   "tags": [
-    "qwen3",
-    "claude"
+    "qwen3-max-thinking",
+    "qwen",
+    "gpt-5.2-thinking",
+    "claude-opus-4.5",
+    "gemini3pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen.ai has launched Qwen3-Max-Thinking as its latest flagship reasoning model. The release cites a larger parameter scale and heavy reinforcement learning compute, with gains in factual knowledge, complex reasoning, instruction following, human preference alignment, and agent ability. On 19 benchmarks, the lab says performance is comparable to GPT-5.2-Thinking, Claude-Opus-4.5, and Gemini3Pro.",
+  "key_points": [
+    "Qwen3-Max-Thinking is the new flagship reasoning model",
+    "Training stressed larger scale and reinforcement learning compute",
+    "On 19 benchmarks it is said to match GPT-5.2-Thinking, Claude-Opus-4.5, and Gemini3Pro"
+  ],
+  "why_it_matters": "Builders gain another flagship reasoning option alongside GPT-5.2-Thinking and Claude-Opus-4.5.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "A new competitive reasoning model expands capable options for users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3-max-thinking",
@@ -29,6 +42,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:04Z"
 }

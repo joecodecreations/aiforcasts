@@ -1,16 +1,28 @@
 {
   "id": "s-df87e5c9bf46",
   "slug": "show-hn-fine-tuned-qwen2-5-7b-on-100-films-for-probabilistic-story",
-  "title": "Show HN: Fine-tuned Qwen2.5-7B on 100 films for probabilistic story graphs",
+  "title": "Student fine-tunes Qwen2.5-7B on 100 films for probabilistic story graphs",
   "date": "2026-02-08T12:00:02Z",
-  "category": "society",
+  "category": "products",
   "tags": [
-    "qwen2.5",
-    "chatgpt"
+    "cinegraphs",
+    "qwen2.5-7b",
+    "chatgpt",
+    "mexico"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A computer systems engineering student in Mexico who previously attended film school built CineGraphs by fine-tuning Qwen2.5-7B on 100 films to generate probabilistic story graphs, according to cinegraphs.ai. The creator designed the tool for filmmakers who want a structured way to explore early film ideas after finding existing AI writing tools produced generic, formulaic output. Rather than building a ChatGPT wrapper, the developer trained a dedicated model.",
+  "key_points": [
+    "CineGraphs uses a Qwen2.5-7B model fine-tuned on 100 films",
+    "A computer systems engineering student in Mexico created the tool after leaving film school",
+    "The project aims to help filmmakers map out early story ideas without generic AI prose"
+  ],
+  "why_it_matters": "Domain-specific fine-tuning on smaller open models offers creative professionals structured alternatives to general-purpose chatbots.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Specialized creative tools built on smaller fine-tuned models expand practical options for filmmakers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cinegraphs.ai/",
@@ -29,6 +41,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:45Z"
 }

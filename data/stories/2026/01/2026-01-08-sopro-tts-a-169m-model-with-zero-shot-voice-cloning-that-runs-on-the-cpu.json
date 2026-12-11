@@ -1,13 +1,26 @@
 {
   "id": "s-72d824ccf23f",
   "slug": "sopro-tts-a-169m-model-with-zero-shot-voice-cloning-that-runs-on-the-cpu",
-  "title": "Sopro TTS: A 169M model with zero-shot voice cloning that runs on the CPU",
+  "title": "Sopro TTS releases a 169M CPU-capable model with zero-shot voice cloning",
   "date": "2026-01-08T20:37:07Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sopro tts",
+    "github",
+    "samuel-vitorino"
+  ],
+  "summary": "A GitHub repository from developer samuel-vitorino introduces Sopro TTS, a lightweight text-to-speech model with 169 million parameters. According to the project page, it supports zero-shot voice cloning and is designed to run on a CPU.",
+  "key_points": [
+    "Sopro TTS is a 169 million parameter text-to-speech model hosted on GitHub",
+    "The lightweight model supports zero-shot voice cloning and runs directly on CPUs"
+  ],
+  "why_it_matters": "CPU-capable open voice models lower hardware barriers for developers building local speech tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Lightweight open-source speech models expand local access without requiring specialized hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/samuel-vitorino/sopro",
@@ -30,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:49Z"
 }

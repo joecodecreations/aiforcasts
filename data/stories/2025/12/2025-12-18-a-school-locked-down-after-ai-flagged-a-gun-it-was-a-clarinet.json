@@ -1,13 +1,24 @@
 {
   "id": "s-7ce512948a62",
   "slug": "a-school-locked-down-after-ai-flagged-a-gun-it-was-a-clarinet",
-  "title": "A school locked down after AI flagged a gun. It was a clarinet",
+  "title": "School locks down after AI mistakes a clarinet for a gun",
   "date": "2025-12-18T11:50:06Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "the washington post"
+  ],
+  "summary": "A school went into lockdown after an AI system mistakenly identified a clarinet as a firearm, according to a report from The Washington Post.",
+  "key_points": [
+    "An AI system flagged a clarinet as a gun at a school, according to The Washington Post",
+    "The false alert triggered a school lockdown"
+  ],
+  "why_it_matters": "False positives in automated weapons detection can disrupt schools and show the risks of relying on unverified AI alerts.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Unreliable AI surveillance in schools causes false alarms and unnecessary lockdowns.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.washingtonpost.com/nation/2025/12/17/ai-gun-school-detection/",
@@ -26,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:52Z"
 }

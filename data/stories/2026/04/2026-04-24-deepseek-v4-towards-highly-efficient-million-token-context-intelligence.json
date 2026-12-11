@@ -1,21 +1,24 @@
 {
   "id": "s-76ae5fab3137",
   "slug": "deepseek-v4-towards-highly-efficient-million-token-context-intelligence",
-  "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+  "title": "DeepSeek-V4 launches on Hugging Face with 1.6T parameters and million-token context",
   "date": "2026-04-24T03:07:54Z",
   "category": "open-source",
   "tags": [
     "deepseek-v4",
     "deepseek",
-    "hugging-face"
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek-V4, a text generation model with 1.6T parameters designed for efficient million-token context, is available on Hugging Face. Users can download the model, inspect its files, and run it through the platform, according to Hugging Face.",
+  "key_points": [
+    "DeepSeek-V4 is a 1.6T-parameter text generation model built for million-token context",
+    "Users can download, inspect, and run the model files on Hugging Face"
+  ],
+  "why_it_matters": "Releasing a 1.6T-parameter model with million-token context on Hugging Face expands open access to long-context AI.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Open-source model advances efficient million-token context processing",
+    "score": 25,
+    "why": "Open access to an efficient million-token context model lowers barriers for developers and researchers.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:04Z"
 }

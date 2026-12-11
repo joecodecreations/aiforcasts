@@ -3,19 +3,20 @@
   "slug": "who-owns-the-code-claude-code-wrote",
   "title": "Who owns the code Claude Code wrote?",
   "date": "2026-04-28T11:24:52Z",
-  "category": "products",
+  "category": "policy",
   "tags": [
-    "claude",
-    "claude-code",
-    "copyright"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Substack explainer walks builders through copyright questions for code produced by Claude Code. It focuses on who holds rights to AI-generated code.",
+  "key_points": [
+    "Substack piece covers Claude Code copyright for builders",
+    "Focus is ownership of AI-generated code"
+  ],
+  "why_it_matters": "Developers shipping Claude Code output need clearer guidance on who owns that software.",
   "outlook": {
-    "side": "bad",
-    "score": -12,
-    "why": "Unresolved ownership of AI-generated code creates legal uncertainty for developers",
+    "side": "good",
+    "score": 10,
+    "why": "Copyright guidance helps builders handle ownership of AI-written code.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:33Z"
 }

@@ -1,17 +1,25 @@
 {
   "id": "s-bc452852cb20",
   "slug": "can-llms-model-real-world-systems-in-tla",
-  "title": "Can LLMs model real-world systems in TLA+?",
+  "title": "Specula team evaluates LLMs on modeling systems in TLA+",
   "date": "2026-05-08T16:21:56Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "specula",
+    "tla+",
+    "acm sigops"
+  ],
+  "summary": "The Specula team reports on testing large language models at modeling system code in TLA+, a specification language used in formal methods. Writing for ACM SIGOPS, they treat that skill as a core requirement for agentic model checking.",
+  "key_points": [
+    "Specula tested LLMs on modeling system code in TLA+",
+    "The work targets a core skill for agentic model checking",
+    "ACM SIGOPS published the Specula team account"
+  ],
+  "why_it_matters": "Better LLM help with formal specs could make system design and verification more reliable.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "Research testing LLMs on TLA+ formal modeling aids reliable systems science",
+    "score": 25,
+    "why": "LLM aid for formal system modeling can improve software reliability",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:29Z"
 }

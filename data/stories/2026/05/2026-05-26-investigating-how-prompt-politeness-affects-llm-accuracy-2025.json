@@ -1,17 +1,21 @@
 {
   "id": "s-fae8e06c4279",
   "slug": "investigating-how-prompt-politeness-affects-llm-accuracy-2025",
-  "title": "Investigating how prompt politeness affects LLM accuracy (2025)",
+  "title": "Investigating how prompt politeness affects LLM accuracy",
   "date": "2026-05-26T07:43:22Z",
   "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An arXiv study tests whether polite or blunt prompt wording changes large language model accuracy on multiple-choice items. Researchers built a set of 50 core questions in math, science, and history, then rewrote each at different politeness levels.",
+  "key_points": [
+    "Study varies prompt politeness on multiple-choice questions",
+    "Researchers used 50 core questions in math, science, and history",
+    "Work measures how tone changes LLM accuracy"
+  ],
+  "why_it_matters": "Prompt tone may shift measured accuracy, affecting how teams evaluate and deploy models.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Empirical research on prompt sensitivity helps users and researchers understand and improve model reliability",
+    "why": "Clearer prompt effects help teams measure and use models more carefully",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:48Z"
 }

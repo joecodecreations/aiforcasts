@@ -4,11 +4,21 @@
   "title": "Imagen, a text-to-image diffusion model",
   "date": "2022-05-23T20:44:36Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "imagen"
+  ],
+  "summary": "A research page on gweb-research-imagen.appspot.com introduces Imagen as a diffusion system built to create pictures from written prompts. The material frames the release around generating images directly from natural-language descriptions.",
+  "key_points": [
+    "Imagen is framed as a diffusion system that turns prompts into pictures",
+    "Coverage appears on gweb-research-imagen.appspot.com"
+  ],
+  "why_it_matters": "Builders and users gain another text-driven image model to study and compare with other generators.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New generative image model expands available creative tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gweb-research-imagen.appspot.com/",
@@ -27,6 +37,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:05Z"
 }

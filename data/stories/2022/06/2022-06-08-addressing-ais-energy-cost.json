@@ -1,14 +1,24 @@
 {
   "id": "s-26d8f3d72a72",
   "slug": "addressing-ais-energy-cost",
-  "title": "Addressing AI’s energy cost",
+  "title": "Addressing AI's energy cost",
   "date": "2022-06-08T02:34:28Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "hardware",
+  "tags": [
+    "numenta"
+  ],
+  "summary": "According to numenta.com, the energy cost of AI is a problem that needs addressing by the field.",
+  "key_points": [
+    "numenta.com focuses on the energy cost of AI",
+    "The piece centers on addressing that cost"
+  ],
+  "why_it_matters": "Energy use shapes how costly and sustainable it is to train and run AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Focusing on AI energy cost targets a known strain on power use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://numenta.com/blog/2022/05/24/ai-is-harming-our-planet",
@@ -27,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:36Z"
 }

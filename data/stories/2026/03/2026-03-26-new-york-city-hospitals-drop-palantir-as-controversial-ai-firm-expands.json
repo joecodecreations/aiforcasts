@@ -1,15 +1,28 @@
 {
   "id": "s-b2b162766e2b",
   "slug": "new-york-city-hospitals-drop-palantir-as-controversial-ai-firm-expands",
-  "title": "New York City hospitals drop Palantir as controversial AI firm expands in UK",
+  "title": "New York City hospitals drop Palantir as firm expands in UK",
   "date": "2026-03-26T20:35:04Z",
-  "category": "biology",
+  "category": "policy",
   "tags": [
-    "palantir"
+    "palantir",
+    "new york city",
+    "nhs",
+    "uk"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "New York City hospitals have stopped using Palantir, The Guardian reports, after activist pressure. The company faces rising scrutiny over NHS and UK government deals while expanding in the UK.",
+  "key_points": [
+    "New York City hospitals ended their Palantir relationship",
+    "Activist pressure preceded the hospitals’ decision",
+    "Palantir’s NHS and UK government deals draw scrutiny"
+  ],
+  "why_it_matters": "Public health buyers are reassessing AI vendors amid activism over government contracts.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Hospitals cut ties amid scrutiny of contested public AI deals",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/mar/26/new-york-hospitals-palantir-ai",
@@ -32,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:01Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-7ba3d7901a3a",
   "slug": "claude-corps",
-  "title": "Claude Corps",
+  "title": "Anthropic launches Claude Corps national fellowship",
   "date": "2026-06-15T17:41:24Z",
-  "category": "products",
+  "category": "companies",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude corps",
+    "america"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced Claude Corps, a national fellowship program aimed at early-career participants who want to bring the benefits of AI to communities across the United States.",
+  "key_points": [
+    "Anthropic created Claude Corps as a national fellowship for early-career individuals",
+    "The program focuses on bringing AI benefits to communities across America"
+  ],
+  "why_it_matters": "Fellowships like this could broaden local adoption of AI tools and train a new group of community-focused practitioners.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Routine AI product or community initiative announcement",
+    "score": 15,
+    "why": "A national fellowship aims to spread AI benefits more broadly across local communities.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

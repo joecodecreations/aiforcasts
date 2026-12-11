@@ -4,14 +4,19 @@
   "title": "Stack Overflow’s forum is dead but the company’s still kicking",
   "date": "2026-05-26T17:17:12Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stack overflow"
+  ],
+  "summary": "Stack Overflow’s discussion forum has faded, yet the company still earns millions of dollars, Sherwood News reports. AI has become an unexpected new revenue stream for the business.",
+  "key_points": [
+    "Stack Overflow still earns millions of dollars despite a faded forum",
+    "AI has become a new revenue source for the company"
+  ],
+  "why_it_matters": "A major developer community’s decline shows AI reshaping both Q&A habits and company income.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "The decline of Stack Overflow's forum reflects AI eroding public human knowledge communities",
+    "score": -20,
+    "why": "Forum decline with AI-driven revenue weakens shared community knowledge",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:48Z"
 }

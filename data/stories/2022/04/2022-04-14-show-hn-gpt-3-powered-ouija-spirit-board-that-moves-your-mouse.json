@@ -1,16 +1,25 @@
 {
   "id": "s-2eca22c2a5db",
   "slug": "show-hn-gpt-3-powered-ouija-spirit-board-that-moves-your-mouse",
-  "title": "Show HN: GPT-3 powered Ouija spirit board that moves your mouse",
+  "title": "GPT-3 powers an online Ouija board that moves your mouse",
   "date": "2022-04-14T17:43:01Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "gpt-3"
+    "gpt-3",
+    "ouija online"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A web horror project called Ouija Online uses GPT-3 to run a digital Ouija spirit board that moves a user's mouse cursor. According to the site, the experience simulates communicating with spirits through chatbots described as evil.",
+  "key_points": [
+    "Ouija Online is a web horror experience powered by GPT-3",
+    "The digital spirit board moves the user's mouse to simulate spirit messages"
+  ],
+  "why_it_matters": "Developers are using large language models like GPT-3 to build interactive web entertainment and novelty apps.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Playful language model apps show accessible creative uses without serious real-world harm.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ouija.attejuvonen.fi/",
@@ -33,6 +42,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:15Z"
 }

@@ -1,0 +1,38 @@
+{
+  "id": "s-781721ba15e3",
+  "slug": "a-baby-gpt",
+  "title": "A Baby GPT",
+  "date": "2023-04-09T20:17:10Z",
+  "category": "research",
+  "tags": [
+    "gpt"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://twitter.com/karpathy/status/1645115622517542913",
+      "title": "A Baby GPT",
+      "publisher": "X",
+      "date": "2023-04-09T20:17:10Z"
+    }
+  ],
+  "image": {
+    "url": "https://pbs.twimg.com/media/FtSa2CGacAAVphm?format=webp&name=large",
+    "alt": "A Baby GPT",
+    "credit": "X"
+  },
+  "signals": {
+    "hn_id": "35506069",
+    "hn_points": 461,
+    "hn_comments": 165,
+    "feed_ids": [],
+    "description": "This is a baby GPT with two tokens 0/1 and context length of 3, viewing it as a finite state markov chain. It was trained on the sequence \"111101111011110\" for 50 iterations. The parameters and the architecture of the Transformer modifies the probabilities on the arrows. E.g. we can see that: - st…"
+  },
+  "importance": 45,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:03:41Z"
+}

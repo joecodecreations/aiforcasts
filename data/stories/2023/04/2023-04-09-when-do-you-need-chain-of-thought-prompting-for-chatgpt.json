@@ -1,0 +1,35 @@
+{
+  "id": "s-e087b5f6108d",
+  "slug": "when-do-you-need-chain-of-thought-prompting-for-chatgpt",
+  "title": "When do you need chain-of-thought prompting for ChatGPT?",
+  "date": "2023-04-09T14:30:13Z",
+  "category": "research",
+  "tags": [
+    "chatgpt",
+    "gpt-3"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2304.03262",
+      "title": "When do you need chain-of-thought prompting for ChatGPT?",
+      "publisher": "arXiv",
+      "date": "2023-04-09T14:30:13Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "35503044",
+    "hn_points": 107,
+    "hn_comments": 26,
+    "feed_ids": [],
+    "description": "Chain-of-Thought (CoT) prompting can effectively elicit complex multi-step reasoning from Large Language Models~(LLMs). For example, by simply adding CoT instruction ``Let's think step-by-step'' to each input query of MultiArith dataset, GPT-3's accuracy can be improved from 17.7\\% to 78.7\\%. However, it is not clear whether CoT is still effective on more recent instruction finetuned (IFT) LLMs…"
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:03:41Z"
+}

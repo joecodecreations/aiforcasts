@@ -5,16 +5,21 @@
   "date": "2026-04-28T23:54:14Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
-    "openai"
+    "oaiq"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from Buchodi's Threat Intel breaks down the two-part architecture behind OpenAI's advertising system. During a ChatGPT response, the backend inserts structured objects named single_advertiser_ad_unit directly into the conversation's SSE stream. For merchants, a browser-based tracking SDK known as OAIQ monitors and sends back data on product views.",
+  "key_points": [
+    "OpenAI splits its advertising platform into a ChatGPT backend component and a merchant tracking component",
+    "The backend sends single_advertiser_ad_unit data through the SSE stream while ChatGPT generates replies",
+    "Merchants run a browser SDK called OAIQ that reports visitor product views"
+  ],
+  "why_it_matters": "Revealing how ads and browser tracking work inside ChatGPT clarifies how OpenAI monetizes conversations and collects merchant activity data.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Introducing advertising into AI assistants raises concerns about commercial bias and user experience",
+    "score": -10,
+    "why": "Browser-based ad tracking and in-stream ad injection raise privacy concerns for chatbot users.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +40,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:43Z"
 }

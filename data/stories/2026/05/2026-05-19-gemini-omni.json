@@ -1,19 +1,23 @@
 {
   "id": "s-2fc2775d8754",
   "slug": "gemini-omni",
-  "title": "Gemini Omni",
+  "title": "Google DeepMind introduces Gemini Omni",
   "date": "2026-05-19T17:46:19Z",
   "category": "models",
   "tags": [
-    "gemini"
+    "google deepmind",
+    "gemini omni"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind introduced Gemini Omni, according to a post from the lab. Google DeepMind describes the system as a way to create outputs from any input, beginning with video.",
+  "key_points": [
+    "Google DeepMind announced a new system called Gemini Omni",
+    "Gemini Omni is designed to generate content from any input, starting with video"
+  ],
+  "why_it_matters": "Broader multimodal generation starting with video expands what creators and developers can build from mixed media inputs.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Routine new Gemini multimodal model launch expands capabilities",
+    "why": "New multimodal capabilities expand creative and technical tooling for users and developers.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

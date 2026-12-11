@@ -1,23 +1,28 @@
 {
   "id": "s-16961d9379c6",
   "slug": "openai-models-coming-to-amazon-bedrock-interview-with-openai-and-aws",
-  "title": "OpenAI models coming to Amazon Bedrock: Interview with OpenAI and AWS CEOs",
+  "title": "OpenAI models coming to Amazon Bedrock",
   "date": "2026-04-28T19:24:43Z",
   "category": "companies",
   "tags": [
     "openai",
-    "amazon",
+    "amazon bedrock",
     "aws",
-    "sam-altman",
+    "sam altman",
+    "matt garman",
     "microsoft"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI models are coming to Amazon Bedrock under a new partnership, according to Stratechery by Ben Thompson. The publication interviewed Sam Altman, who leads OpenAI, and Matt Garman, head of AWS, regarding the agreement, alongside commentary on a new deal between OpenAI and Microsoft.",
+  "key_points": [
+    "OpenAI is bringing its models to Amazon Bedrock through a new partnership with AWS",
+    "Stratechery by Ben Thompson interviewed Sam Altman of OpenAI and Matt Garman of AWS",
+    "The coverage also discusses a new agreement between OpenAI and Microsoft"
+  ],
+  "why_it_matters": "Adding OpenAI models to Amazon Bedrock gives AWS cloud customers another major platform for deploying OpenAI technology.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Broader cloud distribution increases enterprise access to AI models",
+    "why": "Expanding model availability across competing cloud platforms gives enterprise developers more choice.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +47,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:43Z"
 }

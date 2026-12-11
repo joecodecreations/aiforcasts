@@ -1,14 +1,24 @@
 {
   "id": "s-35e001389205",
   "slug": "ai-is-ushering-in-a-new-scientific-revolution",
-  "title": "AI Is Ushering in a New Scientific Revolution",
+  "title": "The Gradient examines how AI is accelerating scientific research",
   "date": "2022-06-06T16:50:18Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "science",
+  "tags": [
+    "the gradient"
+  ],
+  "summary": "An article from The Gradient argues that artificial intelligence is driving a major shift in scientific research. According to The Gradient, AI is producing breakthroughs across multiple fields, opening new methods for researchers, and speeding up the pace of innovation.",
+  "key_points": [
+    "The Gradient reports that AI is producing breakthroughs across multiple scientific fields",
+    "The publication says AI is introducing new research methods and speeding up innovation"
+  ],
+  "why_it_matters": "Faster discovery and new research methods could shorten the time needed to solve complex problems across scientific disciplines.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Faster scientific discovery and new research methods point toward broader benefits from AI in science.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thegradient.pub/ai-scientific-revolution/",
@@ -31,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:00Z"
 }

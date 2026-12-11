@@ -1,16 +1,27 @@
 {
   "id": "s-ace34ca9e146",
   "slug": "andrew-ng-unbiggen-ai",
-  "title": "Andrew Ng: Unbiggen AI",
+  "title": "Andrew Ng promotes data-centric AI over collecting more data",
   "date": "2022-04-07T00:41:57Z",
-  "category": "biology",
+  "category": "research",
   "tags": [
-    "google"
+    "andrew ng",
+    "google brain",
+    "landing ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Andrew Ng, co-founder of Google Brain and founder of Landing AI, is advocating for a data-centric AI approach, according to IEEE Spectrum. While gathering additional data can improve results, Ng noted that trying to collect more data for every problem can become very costly.",
+  "key_points": [
+    "Andrew Ng co-founded Google Brain and founded Landing AI",
+    "Ng is championing what he terms the data-centric AI movement",
+    "He warned that collecting more data for everything can be expensive"
+  ],
+  "why_it_matters": "Focusing on data quality rather than sheer volume could lower the cost of building effective AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Data-centric approaches can make AI development more efficient and accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/andrew-ng-data-centric-ai",
@@ -33,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:20Z"
 }

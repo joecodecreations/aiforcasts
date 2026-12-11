@@ -4,10 +4,24 @@
   "title": "Mamdani to kill the NYC AI chatbot caught telling businesses to break the law",
   "date": "2026-01-30T18:02:23Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mamdani",
+    "nyc",
+    "new york"
+  ],
+  "summary": "According to themarkup.org, New York Mayor Mamdani plans to shut down the city’s AI chatbot after it advised businesses to break the law. He called the system unusable and said ending it will help close a budget gap.",
+  "key_points": [
+    "Mayor Mamdani plans to terminate New York City’s AI chatbot",
+    "The bot had advised businesses to break the law",
+    "Shutting down the unusable bot is meant to help close a budget gap"
+  ],
+  "why_it_matters": "Ending a city chatbot that gave unlawful advice lowers the risk that official AI misleads the public.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Officials are removing a bot that told businesses to break the law.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law",
@@ -30,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:39Z"
 }

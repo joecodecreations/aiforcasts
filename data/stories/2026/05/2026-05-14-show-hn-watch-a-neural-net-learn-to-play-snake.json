@@ -1,17 +1,26 @@
 {
   "id": "s-1ba9f72c19f8",
   "slug": "show-hn-watch-a-neural-net-learn-to-play-snake",
-  "title": "Show HN: Watch a neural net learn to play Snake",
+  "title": "Browser demo shows a neural net learning Snake with PPO",
   "date": "2026-05-14T15:35:14Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "ppo",
+    "tinygrad",
+    "webgpu",
+    "snake"
+  ],
+  "summary": "A Show HN demo lets viewers watch a neural network learn Snake in the browser using PPO training. Built with tinygrad, it turns TinyJit into WebGPU kernels and requires WebGPU support.",
+  "key_points": [
+    "Demo trains a neural net on Snake in the browser with PPO",
+    "Implementation uses tinygrad with TinyJit compiling to WebGPU kernels",
+    "WebGPU support is required to run the demo"
+  ],
+  "why_it_matters": "Anyone with WebGPU can see reinforcement learning train live without a local setup.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Educational demo visualizes a neural net learning a simple game",
+    "score": 15,
+    "why": "Interactive PPO demo makes reinforcement learning easier to observe",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:37Z"
 }

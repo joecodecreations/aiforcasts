@@ -1,14 +1,24 @@
 {
   "id": "s-044b4f7b202e",
   "slug": "naturalspeech-end-to-end-text-to-speech-synthesis-with-human-level",
-  "title": "NaturalSpeech: End-to-end text to speech synthesis with human-level quality",
+  "title": "NaturalSpeech presents end-to-end text-to-speech synthesis",
   "date": "2022-05-17T20:46:46Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "research",
+  "tags": [
+    "naturalspeech"
+  ],
+  "summary": "Researchers have presented NaturalSpeech, an end-to-end text-to-speech synthesis system reported to reach human-level quality, according to a project page on speechresearch.github.io.",
+  "key_points": [
+    "NaturalSpeech is an end-to-end text-to-speech synthesis system",
+    "The project page on speechresearch.github.io reports human-level speech quality"
+  ],
+  "why_it_matters": "End-to-end speech synthesis approaching human-level quality could improve voice interfaces while raising verification concerns for audio.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Higher-quality speech synthesis improves accessibility and voice tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://speechresearch.github.io/naturalspeech/",
@@ -27,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:08Z"
 }

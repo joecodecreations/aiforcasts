@@ -1,17 +1,26 @@
 {
   "id": "s-8d97784878a3",
   "slug": "mcp-server-that-reduces-claude-code-context-consumption-by-98",
-  "title": "MCP server that reduces Claude Code context consumption by 98%",
+  "title": "MCP server cuts Claude Code context use by 98%",
   "date": "2026-02-28T10:01:20Z",
   "category": "products",
   "tags": [
+    "claude code",
     "mcp",
-    "claude",
-    "claude-code"
+    "mksg.lu"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An MCP server highlighted by mksg.lu reduces Claude Code context consumption by 98%. The write-up says 315 KB of context becomes 5.4 KB.",
+  "key_points": [
+    "MCP server cuts Claude Code context use by 98%",
+    "Context size drops from 315 KB to 5.4 KB"
+  ],
+  "why_it_matters": "Developers using Claude Code can keep far more headroom in limited context windows.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Large context savings make coding agents cheaper and more practical to run.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mksg.lu/blog/context-mode",
@@ -30,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:37Z"
 }

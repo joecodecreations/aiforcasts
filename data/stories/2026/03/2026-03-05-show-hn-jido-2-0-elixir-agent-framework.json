@@ -1,13 +1,29 @@
 {
   "id": "s-f2be41d20342",
   "slug": "show-hn-jido-2-0-elixir-agent-framework",
-  "title": "Show HN: Jido 2.0, Elixir Agent Framework",
+  "title": "Jido 2.0 ships as an Elixir agent framework",
   "date": "2026-03-05T15:48:52Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "jido",
+    "jido 2.0",
+    "elixir",
+    "beam",
+    "agent jido"
+  ],
+  "summary": "Agent Jido has released Jido 2.0, an updated version of its Elixir agent framework, following 18 months of development and redesign. According to Agent Jido, the release introduces a simpler BEAM-first agent core alongside production-ready AI strategies and an expanding ecosystem.",
+  "key_points": [
+    "Jido 2.0 arrives after 18 months of development and architectural redesign",
+    "The Elixir framework features a simpler BEAM-first agent core",
+    "The release includes production-ready AI strategies and an expanding ecosystem"
+  ],
+  "why_it_matters": "Elixir developers gain a dedicated, updated framework for building and running production AI agents on the BEAM runtime.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A redesigned open agent framework gives developers more reliable tools for building software on Elixir.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jido.run/blog/jido-2-0-is-here",
@@ -30,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:41Z"
 }

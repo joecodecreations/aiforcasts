@@ -1,13 +1,26 @@
 {
   "id": "s-dbec8834ca73",
   "slug": "show-hn-my-not-for-profit-search-engine-with-no-ads-no-ai-all-ddg-bangs",
-  "title": "Show HN: My not-for-profit search engine with no ads, no AI, & all DDG bangs",
+  "title": "Nilch launches as a not-for-profit search engine with no ads or AI",
   "date": "2025-12-29T05:25:25Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nilch",
+    "ddg"
+  ],
+  "summary": "An open-source search engine called nilch is being offered as a not-for-profit project. According to nilch.org, it skips ads and paid commercial models common among search products, includes DDG bangs, and leaves AI out of the design.",
+  "key_points": [
+    "nilch is an open-source, not-for-profit search engine",
+    "It ships with no ads, no AI, and all DDG bangs",
+    "Its builder argues search should stay non-commercial"
+  ],
+  "why_it_matters": "Users and builders get a non-commercial search option that rejects ads, fees, and AI features.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open non-commercial search expands access without ads or AI monetization",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nilch.org",
@@ -26,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

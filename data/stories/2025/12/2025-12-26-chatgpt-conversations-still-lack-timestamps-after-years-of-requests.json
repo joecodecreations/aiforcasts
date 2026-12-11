@@ -5,11 +5,22 @@
   "date": "2025-12-26T12:39:32Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ChatGPT conversations remain without message timestamps despite years of user requests, according to a post on an OpenAI forum. One user reported working inside a single thread for 9 to 10 months, alongside occasional separate chats, and finding no way to build a chronological record of that work. The user expressed frustration that basic date and time metadata is still missing from the interface.",
+  "key_points": [
+    "ChatGPT still does not display timestamps on messages in user conversations",
+    "A user tracking 9 to 10 months of work could not assemble a chronological overview",
+    "Requests for conversation timestamps have persisted for years without implementation"
+  ],
+  "why_it_matters": "Missing timestamps make it harder for people who rely on ChatGPT for long-term projects to audit and organize their work.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Lacking basic metadata like timestamps limits reliability for long-term AI workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://community.openai.com/t/timestamps-for-chats-in-chatgpt/440107?page=3",
@@ -32,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:22Z"
 }

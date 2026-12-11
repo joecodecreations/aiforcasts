@@ -1,14 +1,26 @@
 {
   "id": "s-a34c058d748e",
   "slug": "are-you-the-asshole-ai-powered-answer-bot",
-  "title": "Are you the asshole? – AI powered answer bot",
+  "title": "WTTDOTM and Alex Petros build an AI bot that argues both sides",
   "date": "2022-04-20T16:45:00Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "wttdotm",
+    "alex petros"
+  ],
+  "summary": "WTTDOTM and Alex Petros created an AI-powered answer bot that explains both why someone is at fault in a personal dispute and why they may be justified. The project is offered as a tool for judging everyday conflicts from two angles.",
+  "key_points": [
+    "Creators are WTTDOTM and Alex Petros",
+    "The bot argues both fault and justification in a dispute",
+    "Presented as an AI-powered answer bot for personal situations"
+  ],
+  "why_it_matters": "People can get an automated two-sided take on everyday moral disputes without a human moderator.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Playful consumer AI tool that frames personal conflicts from both sides.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://areyoutheasshole.com/",
@@ -31,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:16Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:55Z"
 }

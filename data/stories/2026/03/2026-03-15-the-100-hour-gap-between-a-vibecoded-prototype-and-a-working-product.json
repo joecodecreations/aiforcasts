@@ -4,10 +4,22 @@
   "title": "The 100 hour gap between a vibecoded prototype and a working product",
   "date": "2026-03-15T12:09:30Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mac budkowski",
+    "kanfa"
+  ],
+  "summary": "Mac Budkowski wrote on kanfa about spending 100 hours vibecoding an application. The post argues that turning a vibecoded prototype into a working product is harder than commonly portrayed.",
+  "key_points": [
+    "Mac Budkowski documented spending 100 hours vibecoding an app on kanfa",
+    "He says moving from a vibecoded prototype to a working product is more difficult than claimed"
+  ],
+  "why_it_matters": "Real-world accounts temper expectations for builders deciding how much time AI-assisted coding still requires to ship production software.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Candid accounts of development effort help builders set realistic expectations for AI-assisted coding.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://kanfa.macbudkowski.com/vibecoding-cryptosaurus",
@@ -30,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

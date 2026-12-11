@@ -1,17 +1,25 @@
 {
   "id": "s-1c712cad4f64",
   "slug": "show-hn-drive-any-macos-app-in-the-background-without-stealing-the",
-  "title": "Show HN: Drive any macOS app in the background without stealing the cursor",
+  "title": "Open-source cua drives macOS apps without taking the cursor",
   "date": "2026-04-28T16:03:34Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cua",
+    "trycua",
+    "macos"
+  ],
+  "summary": "A GitHub Show HN for trycua/cua describes open-source drivers that can run macOS apps in the background without taking over the cursor. The project also offers cross-OS sandboxes plus benchmarks aimed at training, evaluation, and data generation for computer-use 2.0.",
+  "key_points": [
+    "cua can control macOS apps without stealing the cursor",
+    "The stack includes open-source drivers and cross-OS sandboxes",
+    "Benchmarks target training, evaluation, and data generation"
+  ],
+  "why_it_matters": "Developers gain open tooling to automate desktop apps and generate computer-use training data at scale.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Open tool for background macOS automation raises developer productivity without UI takeover",
+    "score": 20,
+    "why": "Open drivers and benchmarks expand accessible computer-use agent development.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:33Z"
 }

@@ -1,13 +1,29 @@
 {
   "id": "s-288aa7c3041a",
   "slug": "launch-hn-spine-swarm-yc-s23-ai-agents-that-collaborate-on-a-visual",
-  "title": "Launch HN: Spine Swarm (YC S23) – AI agents that collaborate on a visual canvas",
+  "title": "Spine Swarm launches visual canvas for collaborating AI agents",
   "date": "2026-03-13T13:22:40Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "spine ai",
+    "spine swarm",
+    "yc s23",
+    "canvas",
+    "medley"
+  ],
+  "summary": "Spine AI, a YC S23 company, has launched Spine Swarm, a platform where AI agents collaborate on a visual canvas, according to Spine. The company develops Canvas for cloud-based multi-agent tasks and Medley for local-first agent orchestration, supported by research on adaptive agent systems.",
+  "key_points": [
+    "Spine AI launched Spine Swarm for multi-agent collaboration on a visual canvas",
+    "The company offers Canvas for cloud-based workflows and Medley for local-first agent orchestration",
+    "Spine's products are backed by research into adaptive agent systems"
+  ],
+  "why_it_matters": "Visual and local-first orchestration tools give teams more flexible ways to coordinate multiple AI agents across cloud and local environments.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Tools for visual and local-first multi-agent coordination can improve user productivity and control.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.getspine.ai/",
@@ -30,6 +46,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:37Z"
 }

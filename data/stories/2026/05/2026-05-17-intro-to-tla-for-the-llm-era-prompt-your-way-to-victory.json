@@ -1,17 +1,23 @@
 {
   "id": "s-790d25e3ccbf",
   "slug": "intro-to-tla-for-the-llm-era-prompt-your-way-to-victory",
-  "title": "Intro to TLA+ for the LLM Era: Prompt Your Way to Victory",
+  "title": "Intro to TLA+ for the LLM era: prompt your way to victory",
   "date": "2026-05-17T15:52:21Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "tla+",
+    "llm"
+  ],
+  "summary": "A guide on emptysqua.re argues that people can now get far with TLA+ without hand-writing its syntax, thanks to large language models. Readers still need a solid grasp of temporal logic.",
+  "key_points": [
+    "LLMs can reduce the need to hand-write TLA+ syntax",
+    "A grasp of temporal logic remains required"
+  ],
+  "why_it_matters": "Formal verification becomes easier to reach for engineers who still know the underlying logic.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Combining LLMs with formal verification tools like TLA+ improves software reliability and correctness",
+    "score": 20,
+    "why": "LLMs ease TLA+ use while temporal logic skills still matter",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:46Z"
 }

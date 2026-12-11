@@ -1,13 +1,26 @@
 {
   "id": "s-570dcd224893",
   "slug": "show-hn-a-mitm-proxy-to-see-what-your-llm-tools-are-sending",
-  "title": "Show HN: A MitM proxy to see what your LLM tools are sending",
+  "title": "MitM proxy shows what LLM tools send over the API",
   "date": "2026-01-28T18:52:24Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "github",
+    "llm"
+  ],
+  "summary": "A GitHub project offers a man-in-the-middle proxy that intercepts LLM API traffic and shows token usage in a real-time terminal dashboard. Developers can track costs, debug prompts, and watch context-window use across AI coding sessions.",
+  "key_points": [
+    "GitHub hosts a MitM proxy for LLM API traffic",
+    "A live terminal dashboard visualizes token usage",
+    "Users can track costs, prompts, and context windows"
+  ],
+  "why_it_matters": "Builders can see and control what local LLM tools transmit and spend in real time.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Transparency into LLM traffic helps debug, cut costs, and monitor data sent",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/jmuncor/sherlock",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:41Z"
 }

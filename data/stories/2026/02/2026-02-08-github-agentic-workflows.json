@@ -3,16 +3,26 @@
   "slug": "github-agentic-workflows",
   "title": "GitHub Agentic Workflows",
   "date": "2026-02-08T13:40:56Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "github",
     "copilot",
     "claude",
-    "codex"
+    "codex",
+    "antigravity"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub Agentic Workflows brings AI-driven automation to GitHub using Copilot, Claude, Codex, or Antigravity, according to GitHub Agentic Workflows. Developers can set up agents to assist with issue triage, failure investigation, and proposing code changes.",
+  "key_points": [
+    "The system supports Copilot, Claude, Codex, and Antigravity",
+    "Configured agents can triage issues, look into failures, and suggest changes"
+  ],
+  "why_it_matters": "Integrating multiple AI agents directly into GitHub workflows can reduce manual maintenance work for software teams.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Automated issue triage and debugging workflows can improve developer productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.github.io/gh-aw/",
@@ -35,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:45Z"
 }

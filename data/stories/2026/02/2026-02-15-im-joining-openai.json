@@ -1,15 +1,26 @@
 {
   "id": "s-d14db014f4e9",
   "slug": "im-joining-openai",
-  "title": "I’m joining OpenAI",
+  "title": "Peter Steinberger joins OpenAI as OpenClaw moves to a foundation",
   "date": "2026-02-15T21:54:15Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "peter steinberger",
+    "openclaw"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Peter Steinberger announced that he is joining OpenAI to work on making AI agents widely accessible. According to Steinberger, the OpenClaw project will transition to a foundation and remain open and independent.",
+  "key_points": [
+    "Peter Steinberger is joining OpenAI to focus on bringing agents to a broader audience",
+    "OpenClaw will move under a foundation to remain open and independent"
+  ],
+  "why_it_matters": "Moving OpenClaw to an independent foundation preserves open access while OpenAI adds engineering talent for consumer agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Keeping OpenClaw open and independent under a foundation supports open-source agent development.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://steipete.me/posts/2026/openclaw",
@@ -32,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:35Z"
 }

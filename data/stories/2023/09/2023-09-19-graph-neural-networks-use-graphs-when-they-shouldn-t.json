@@ -1,0 +1,32 @@
+{
+  "id": "s-17d0df679435",
+  "slug": "graph-neural-networks-use-graphs-when-they-shouldn-t",
+  "title": "Graph Neural Networks use graphs when they shouldn't",
+  "date": "2023-09-19T15:40:38Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2309.04332",
+      "title": "Graph Neural Networks use graphs when they shouldn't",
+      "publisher": "arXiv",
+      "date": "2023-09-19T15:40:38Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37571535",
+    "hn_points": 130,
+    "hn_comments": 22,
+    "feed_ids": [],
+    "description": "Predictions over graphs play a crucial role in various domains, including social networks and medicine. Graph Neural Networks (GNNs) have emerged as the dominant approach for learning on graph data. Although a graph-structure is provided as input to the GNN, in some cases the best solution can be obtained by ignoring it. While GNNs have the ability to ignore the graph- structure in such cases…"
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:11:03Z"
+}

@@ -1,13 +1,25 @@
 {
   "id": "s-cd6540583914",
   "slug": "why-we-built-our-own-background-agent",
-  "title": "Why we built our own background agent",
+  "title": "Ramp opens Inspect coding agent to outside teams",
   "date": "2026-01-12T15:36:36Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ramp",
+    "inspect"
+  ],
+  "summary": "Ramp built its own background coding agent as software engineering practice shifts. According to Ramp Builders, that agent, called Inspect, is now available to teams outside Ramp through early access.",
+  "key_points": [
+    "Ramp developed an in-house background coding agent named Inspect",
+    "Inspect early access is open to teams beyond Ramp"
+  ],
+  "why_it_matters": "Outside engineering teams can try Ramp’s coding agent as AI tools reshape software work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Company coding agent expands from internal use into wider early access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://builders.ramp.com/post/why-we-built-our-background-agent",
@@ -30,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:01Z"
 }

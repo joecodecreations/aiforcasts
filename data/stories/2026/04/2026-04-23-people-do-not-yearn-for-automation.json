@@ -1,17 +1,20 @@
 {
   "id": "s-0207638531a0",
   "slug": "people-do-not-yearn-for-automation",
-  "title": "People Do Not Yearn for Automation",
+  "title": "People do not yearn for automation",
   "date": "2026-04-23T17:36:23Z",
-  "category": "biology",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Verge, software-based AI continues to reshape everyday life while most people remain unwilling to buy into automation.",
+  "key_points": [
+    "The Verge says most people still are not buying into automation",
+    "Software-based AI keeps reshaping daily life despite weak demand"
+  ],
+  "why_it_matters": "Weak public appetite for automation can slow everyday adoption of AI tools that replace routine work.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Argues that widespread automation conflicts with human desires and agency",
+    "score": -10,
+    "why": "Limited public demand for automation slows everyday AI uptake.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:08Z"
 }

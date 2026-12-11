@@ -6,12 +6,21 @@
   "category": "open-source",
   "tags": [
     "openai",
-    "codex"
+    "openai codex",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A GitHub project, alxschwrz/codex_py2cpp, converts Python code into C++ using OpenAI Codex. According to the repository, OpenAI Codex powers the translation.",
+  "key_points": [
+    "codex_py2cpp on GitHub turns Python into C++",
+    "Tool is built on OpenAI Codex"
+  ],
+  "why_it_matters": "Developers can speed language ports with an open Codex-based converter.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open converter makes Codex code translation easier to reuse",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/alxschwrz/codex_py2cpp",
@@ -34,6 +43,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:26Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:19Z"
 }

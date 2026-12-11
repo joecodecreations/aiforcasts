@@ -1,0 +1,39 @@
+{
+  "id": "s-2bef0c3a966b",
+  "slug": "openai-api-keys-leaking-through-app-binaries",
+  "title": "OpenAI API keys leaking through app binaries",
+  "date": "2023-04-13T15:47:25Z",
+  "category": "products",
+  "tags": [
+    "openai",
+    "chatgpt"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://twitter.com/cyrilzakka/status/1646532570597982208",
+      "title": "OpenAI API keys leaking through app binaries",
+      "publisher": "X",
+      "date": "2023-04-13T15:47:25Z"
+    }
+  ],
+  "image": {
+    "url": "https://pbs.twimg.com/media/FtkpKm5aYAI5FIT?format=webp&name=large",
+    "alt": "OpenAI API keys leaking through app binaries",
+    "credit": "X"
+  },
+  "signals": {
+    "hn_id": "35557256",
+    "hn_points": 140,
+    "hn_comments": 78,
+    "feed_ids": [],
+    "description": "I know iOS/macOS ChatGPT apps are all the rage at the moment but looks like at least 50% of them are leaking their private @OpenAI API keys through their property lists/app binaries. (n=10) I've sent emails to the developers, but here's a quick thread: 👇🏻"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:03:41Z"
+}

@@ -1,13 +1,27 @@
 {
   "id": "s-f5bfb81d0760",
   "slug": "coding-agent-vms-on-nixos-with-microvm-nix",
-  "title": "Coding Agent VMs on NixOS with Microvm.nix",
+  "title": "Running coding agent VMs on NixOS with Microvm.nix",
   "date": "2026-02-01T08:02:46Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nixos",
+    "microvm.nix",
+    "michael stapelberg"
+  ],
+  "summary": "Michael Stapelberg outlines a setup for running coding agents inside virtual machines on NixOS using Microvm.nix. Stapelberg notes that while coding agents help with understanding program architecture, diagnosing bugs, and building proofs of concept, manually reviewing every command they request quickly becomes tedious. Isolating agents in virtual machines is intended to let them run safely without constant command-by-command approval.",
+  "key_points": [
+    "Michael Stapelberg uses Microvm.nix on NixOS to run coding agents in virtual machines",
+    "Coding agents assist with architecture exploration, bug diagnosis, and proof-of-concept development",
+    "Virtual machine isolation aims to allow safe execution without reviewing every command"
+  ],
+  "why_it_matters": "Sandboxing coding agents in lightweight virtual machines gives developers a safer way to grant autonomy without manual approval fatigue.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Isolating coding agents in virtual machines improves safety while keeping developer workflows productive.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://michael.stapelberg.ch/posts/2026-02-01-coding-agent-microvm-nix/",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:43Z"
 }

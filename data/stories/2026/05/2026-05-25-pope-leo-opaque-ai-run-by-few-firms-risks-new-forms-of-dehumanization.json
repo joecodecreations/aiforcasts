@@ -1,17 +1,22 @@
 {
   "id": "s-2d94cbe8ead2",
   "slug": "pope-leo-opaque-ai-run-by-few-firms-risks-new-forms-of-dehumanization",
-  "title": "Pope Leo: opaque AI run by few firms risks \"New Forms of Dehumanization\"",
+  "title": "Pope Leo warns opaque AI run by few firms risks new forms of dehumanization",
   "date": "2026-05-25T13:12:40Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pope leo"
+  ],
+  "summary": "Pope Leo has issued an encyclical on artificial intelligence, according to Variety. The document warns that opaque algorithms controlled by a small number of companies could lead to new forms of dehumanization.",
+  "key_points": [
+    "Pope Leo released an encyclical focused on artificial intelligence",
+    "The encyclical warns against opaque algorithms controlled by a few companies"
+  ],
+  "why_it_matters": "High-profile warnings about corporate concentration and algorithmic opacity could bolster calls for stronger AI oversight and transparency.",
   "outlook": {
     "side": "bad",
-    "score": -48,
-    "why": "Warns opaque AI controlled by few firms risks new dehumanization",
+    "score": -25,
+    "why": "Opaque algorithms controlled by a few companies raise risks of power concentration and dehumanization.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:56Z"
 }

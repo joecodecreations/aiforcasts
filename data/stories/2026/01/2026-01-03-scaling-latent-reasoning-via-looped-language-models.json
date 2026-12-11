@@ -1,13 +1,27 @@
 {
   "id": "s-c70be2d65817",
   "slug": "scaling-latent-reasoning-via-looped-language-models",
-  "title": "Scaling Latent Reasoning via Looped Language Models",
+  "title": "Researchers open-source Ouro looped language models for latent reasoning",
   "date": "2026-01-03T21:34:33Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ouro",
+    "arxiv",
+    "looplm"
+  ],
+  "summary": "An arXiv paper introduces Ouro, an open-source family of pre-trained Looped Language Models named after the Ouroboros. Rather than relying on explicit text generation such as chain-of-thought, which pushes reasoning to post-training and underuses pre-training data, the models embed iterative reasoning directly into the pre-training stage.",
+  "key_points": [
+    "Researchers released Ouro as an open-source family of pre-trained Looped Language Models",
+    "Standard language models typically defer reasoning to post-training using explicit chain-of-thought text generation",
+    "Ouro integrates iterative latent reasoning directly into the pre-training phase"
+  ],
+  "why_it_matters": "Building reasoning into pre-training could help developers extract more capability from training data than post-training chain-of-thought methods alone.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source research into pre-training reasoning methods advances model efficiency and scientific transparency.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2510.25741",
@@ -26,6 +40,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:40Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-dd56ac563b15",
   "slug": "minimax-m2-5-released-80-2-in-swe-bench-verified",
-  "title": "MiniMax M2.5 released: 80.2% in SWE-bench Verified",
+  "title": "MiniMax releases M2.5 with 80.2% on SWE-bench Verified",
   "date": "2026-02-12T16:51:37Z",
   "category": "models",
   "tags": [
-    "minimax"
+    "minimax",
+    "minimax m2.5",
+    "swe-bench verified"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "MiniMax has released its M2.5 model, according to the company. MiniMax reports that the model scored 80.2% on the SWE-bench Verified benchmark and says it is built for real-world productivity.",
+  "key_points": [
+    "MiniMax M2.5 achieved a score of 80.2% on SWE-bench Verified",
+    "The company positions the release around real-world productivity"
+  ],
+  "why_it_matters": "Strong scores on SWE-bench Verified indicate growing competition among model makers targeting automated software engineering.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Higher coding benchmark scores point to more capable software development assistants.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.minimax.io/news/minimax-m25",
@@ -32,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:33Z"
 }

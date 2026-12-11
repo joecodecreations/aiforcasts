@@ -1,19 +1,27 @@
 {
   "id": "s-f5105735d1ca",
   "slug": "claude-for-creative-work",
-  "title": "Claude for Creative Work",
+  "title": "Anthropic introduces Claude connectors for creative software",
   "date": "2026-04-28T23:46:56Z",
-  "category": "society",
+  "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "adobe creative cloud",
+    "blender",
+    "autodesk fusion",
+    "sketchup"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced new connectors that bring Claude into creative software, including SketchUp, Blender, Autodesk Fusion, Adobe Creative Cloud, and music production applications. The integrations are designed to assist users with creative workflows across these tools.",
+  "key_points": [
+    "Anthropic released connectors linking Claude with design, modeling, and music production applications",
+    "Supported software includes Blender, SketchUp, Autodesk Fusion, and Adobe Creative Cloud"
+  ],
+  "why_it_matters": "Direct integrations let designers, engineers, and musicians use AI assistance inside their existing creative applications without switching tools.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Product offering aims to assist users with creative productivity",
+    "score": 15,
+    "why": "Integrating AI assistants into established design and music tools can help creators work more efficiently.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:43Z"
 }

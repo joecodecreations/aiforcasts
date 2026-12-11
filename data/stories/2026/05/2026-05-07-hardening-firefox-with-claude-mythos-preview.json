@@ -1,20 +1,24 @@
 {
   "id": "s-0ee2947879bb",
   "slug": "hardening-firefox-with-claude-mythos-preview",
-  "title": "Hardening Firefox with Claude Mythos Preview",
+  "title": "Mozilla shares details on hardening Firefox with Claude Mythos Preview",
   "date": "2026-05-07T16:05:33Z",
-  "category": "models",
+  "category": "security",
   "tags": [
-    "claude-mythos",
-    "claude"
+    "mozilla",
+    "firefox",
+    "claude mythos preview"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mozilla Hacks published new details on using Claude Mythos Preview to harden the Firefox browser. According to the post, agentic harnesses can now reproduce genuine software bugs while filtering out false positives.",
+  "key_points": [
+    "Mozilla used Claude Mythos Preview to find and address issues in Firefox",
+    "Agentic harnesses reproduced real bugs and dismissed false positives during testing"
+  ],
+  "why_it_matters": "Automated bug reproduction with fewer false positives can help software teams strengthen security and reliability more efficiently.",
   "outlook": {
     "side": "good",
-    "score": 48,
-    "why": "Using Claude to harden Firefox is AI-assisted defensive security progress",
+    "score": 35,
+    "why": "Using AI agents to find real browser bugs improves software security.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:54Z"
 }

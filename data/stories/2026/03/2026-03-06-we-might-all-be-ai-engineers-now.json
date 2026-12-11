@@ -3,11 +3,20 @@
   "slug": "we-might-all-be-ai-engineers-now",
   "title": "We might all be AI engineers now",
   "date": "2026-03-06T09:13:30Z",
-  "category": "models",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to yasint.dev, an essay argues that today’s models are strong enough that many people can work like AI engineers. The piece says most readers still miss what that shift actually requires.",
+  "key_points": [
+    "yasint.dev says current models are already strong enough for broad use",
+    "The essay argues most people still miss the practical point of that shift"
+  ],
+  "why_it_matters": "Wider access to capable models changes who can build software and what skills matter at work.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Capable models may let more people do engineering-style work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://yasint.dev/we-might-all-be-ai-engineers-now/",
@@ -30,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:25Z"
 }

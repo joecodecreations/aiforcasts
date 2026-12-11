@@ -1,13 +1,26 @@
 {
   "id": "s-9be51a23ac70",
   "slug": "like-digging-your-own-grave-the-translators-grappling-with-losing-work",
-  "title": "Like digging 'your own grave': The translators grappling with losing work to AI",
+  "title": "Translators grapple with losing work and pay to AI",
   "date": "2026-01-25T08:08:43Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cnn",
+    "machine translation"
+  ],
+  "summary": "A CNN report says machine translation has cut work for human translators and interpreters and lowered their earnings. For that field, AI’s effect on livelihoods is already underway rather than speculative.",
+  "key_points": [
+    "CNN covers translators and interpreters facing AI-driven job loss",
+    "Machine translation has reduced available work in the field",
+    "Earnings for human translators have been pushed down"
+  ],
+  "why_it_matters": "People who earn from language work already face less demand and lower pay from AI.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Documents real job loss and depressed pay for translators and interpreters",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnn.com/2026/01/23/tech/translation-language-jobs-ai-automation-intl",
@@ -30,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

@@ -1,17 +1,26 @@
 {
   "id": "s-b2767399fd78",
   "slug": "schedule-tasks-on-the-web",
-  "title": "Schedule tasks on the web",
+  "title": "Anthropic adds web-based scheduled tasks to Claude Code",
   "date": "2026-03-27T04:47:15Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
+    "anthropic",
+    "claude code",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced scheduled tasks on the web for Claude Code, replacing the feature previously called routines. Users can configure automated cloud tasks that trigger on a set schedule, through API calls, or in response to GitHub events.",
+  "key_points": [
+    "Anthropic renamed Claude Code routines to scheduled tasks on the web",
+    "Cloud tasks can run on a schedule, via API calls, or on GitHub events"
+  ],
+  "why_it_matters": "Automated triggers let developers run Claude Code workflows in the cloud without manual supervision.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Cloud scheduling automates routine software work and improves developer productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/web-scheduled-tasks",
@@ -34,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:20Z"
 }

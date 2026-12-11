@@ -4,10 +4,25 @@
   "title": "Asterisk AI Voice Agent",
   "date": "2025-12-24T23:25:37Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "asterisk",
+    "freepbx",
+    "github",
+    "hkjarral"
+  ],
+  "summary": "An open-source AI voice agent for Asterisk and FreePBX has been published on GitHub under the repository hkjarral/AVA-AI-Voice-Agent-for-Asterisk. According to the GitHub repository, the project connects to those phone systems using Audiosocket, RTP, and Websocket protocols.",
+  "key_points": [
+    "The open-source voice agent integrates with Asterisk and FreePBX phone systems",
+    "It supports Audiosocket, RTP, and Websocket connections",
+    "The project is hosted on GitHub by hkjarral"
+  ],
+  "why_it_matters": "Open-source telephony integrations let organizations add AI voice agents to existing Asterisk and FreePBX phone infrastructure without proprietary platforms.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source voice agent tooling expands accessible telephony automation for developers and businesses.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/hkjarral/Asterisk-AI-Voice-Agent",
@@ -30,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:44Z"
 }

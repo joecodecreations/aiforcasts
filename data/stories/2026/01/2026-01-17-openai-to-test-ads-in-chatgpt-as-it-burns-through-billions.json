@@ -1,16 +1,27 @@
 {
   "id": "s-4c9fdf075e60",
   "slug": "openai-to-test-ads-in-chatgpt-as-it-burns-through-billions",
-  "title": "OpenAI to test ads in ChatGPT as it burns through billions",
+  "title": "OpenAI to test ads in ChatGPT and offer ChatGPT Go",
   "date": "2026-01-17T19:31:15Z",
   "category": "products",
   "tags": [
     "openai",
-    "chatgpt"
+    "chatgpt",
+    "chatgpt go"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI will test ads on ChatGPT's free tier and introduce ChatGPT Go at $8 per month in the US, Ars Technica reports. The monetization push comes as the company burns through billions.",
+  "key_points": [
+    "Ads will be tested on ChatGPT's free tier",
+    "ChatGPT Go is priced at $8 per month in the US",
+    "OpenAI is adding ads while spending billions"
+  ],
+  "why_it_matters": "Free ChatGPT users may see ads, and a cheaper plan changes how people pay for access.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Ads on free ChatGPT trade user experience for revenue under cost pressure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/information-technology/2026/01/openai-to-test-ads-in-chatgpt-as-it-burns-through-billions/",
@@ -33,6 +44,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:18Z"
 }

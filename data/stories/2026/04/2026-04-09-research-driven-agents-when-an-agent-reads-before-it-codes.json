@@ -1,19 +1,25 @@
 {
   "id": "s-1cdf8515aada",
   "slug": "research-driven-agents-when-an-agent-reads-before-it-codes",
-  "title": "Research-Driven Agents: When an agent reads before it codes",
+  "title": "Research-driven coding agents speed up llama.cpp CPU inference by 15%",
   "date": "2026-04-09T16:58:49Z",
   "category": "research",
   "tags": [
-    "llama-cpp"
+    "skypilot",
+    "llama.cpp",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SkyPilot reports that giving coding agents a research phase before writing code improves their optimization results. By reviewing arXiv papers, competing forks, and alternative backends rather than relying solely on existing code, the agents created 5 kernel fusions that increased llama.cpp CPU inference speed by 15%.",
+  "key_points": [
+    "Coding agents that inspect only existing code tend to produce shallow hypotheses",
+    "A research phase incorporating arXiv papers, forks, and other backends yielded 5 kernel fusions",
+    "The resulting optimizations accelerated llama.cpp CPU inference by 15%"
+  ],
+  "why_it_matters": "Pairing coding agents with external research could help developers achieve deeper performance gains on complex systems software.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "Agents that research before coding improve reliability and useful productivity",
+    "score": 25,
+    "why": "Faster open-source CPU inference lowers compute barriers and improves software efficiency.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:23Z"
 }

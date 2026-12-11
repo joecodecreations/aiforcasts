@@ -1,13 +1,24 @@
 {
   "id": "s-3f1cd1c7ea78",
   "slug": "2-of-icml-papers-desk-rejected-because-the-authors-used-llm-in-their",
-  "title": "2% of ICML papers desk rejected because the authors used LLM in their reviews",
+  "title": "ICML desk rejects 2% of papers over LLM use in reviews",
   "date": "2026-03-19T10:17:46Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "icml"
+  ],
+  "summary": "ICML desk rejected 2% of submitted papers after determining that their authors used large language models to write peer reviews, according to a post on blog.icml.cc.",
+  "key_points": [
+    "ICML desk rejected 2% of its paper submissions",
+    "The rejections targeted authors who used LLMs during peer review"
+  ],
+  "why_it_matters": "Enforcing penalties for AI-written reviews shows major research conferences are tightening rules to protect peer-review integrity.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Authors using AI to write peer reviews undermines trust in scientific evaluation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.icml.cc/2026/03/18/on-violations-of-llm-review-policies/",
@@ -26,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:20Z"
 }

@@ -1,17 +1,24 @@
 {
   "id": "s-20c3cefbedfb",
   "slug": "agora-1-the-multi-agent-world-model",
-  "title": "Agora-1: The Multi-Agent World Model",
+  "title": "Agora-1: the multi-agent world model",
   "date": "2026-05-18T18:43:30Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "agora-1",
+    "odyssey"
+  ],
+  "summary": "Agora-1 is a multi-agent world model published by odyssey.ml. The system lets several human or AI participants occupy one shared world simulation and interact there live.",
+  "key_points": [
+    "Agora-1 is presented as a multi-agent world model",
+    "Humans and AIs can share one simulation",
+    "Shared interaction is designed to run in real time"
+  ],
+  "why_it_matters": "Teams can test mixed human and AI interaction inside one live simulated world.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "New multi-agent world model launch is a routine capability release",
+    "why": "A new shared world model expands multi-agent simulation options.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

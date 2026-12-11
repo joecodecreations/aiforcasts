@@ -1,20 +1,23 @@
 {
   "id": "s-ee7f504eb2e5",
   "slug": "how-claude-code-works-in-large-codebases",
-  "title": "How Claude Code works in large codebases",
+  "title": "Anthropic details how Claude Code works in large codebases",
   "date": "2026-05-15T04:15:31Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published an article examining how engineering teams deploy Claude Code across large codebases. The post launches a series called Claude Code at scale, which outlines best practices for enterprise engineering organizations. According to Anthropic, effective deployments tend to follow consistent patterns in configuration, tooling, and organizational structure.",
+  "key_points": [
+    "Anthropic started a series titled Claude Code at scale for enterprise engineering teams",
+    "Successful deployments share common patterns across configuration, tooling, and organizational structure"
+  ],
+  "why_it_matters": "Engineering leaders adopting coding agents get concrete guidance on structuring tools and teams for large repositories.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Product explainer on coding agents aiding work in large software codebases",
+    "why": "Sharing enterprise deployment practices helps software teams use coding tools more reliably at scale.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:48Z"
 }

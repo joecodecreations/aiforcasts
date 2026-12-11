@@ -1,20 +1,25 @@
 {
   "id": "s-3e12c6920827",
   "slug": "codex-is-now-in-the-chatgpt-mobile-app",
-  "title": "Codex is now in the ChatGPT mobile app",
+  "title": "Codex arrives in the ChatGPT mobile app",
   "date": "2026-05-14T20:06:14Z",
   "category": "products",
   "tags": [
+    "openai",
     "codex",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has brought Codex into the ChatGPT mobile app, letting people use the coding agent away from a desktop. Users can watch progress, guide work, and approve coding tasks live across phones, other devices, and remote environments.",
+  "key_points": [
+    "Codex is available inside the ChatGPT mobile app",
+    "Users can guide and approve coding tasks from mobile devices",
+    "Support covers live work across devices and remote environments"
+  ],
+  "why_it_matters": "Developers can manage coding agents from their phones without returning to a desktop.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Coding agent reaches ChatGPT mobile users, a routine productivity product expansion",
+    "score": 20,
+    "why": "Mobile access makes coding agents easier to use day to day",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:37Z"
 }

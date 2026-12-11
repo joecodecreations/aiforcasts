@@ -3,17 +3,20 @@
   "slug": "americans-don-t-know-how-to-fight-ai-so-they-re-fighting-data-centers",
   "title": "Americans don't know how to fight AI so they're fighting data centers",
   "date": "2026-06-02T15:32:06Z",
-  "category": "hardware",
+  "category": "society",
   "tags": [
-    "data-centers"
+    "vox"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Vox reports that U.S. residents are opposing data centers as a stand-in for pushback on AI. The outlet casts that backlash as a sign of political failure around the technology.",
+  "key_points": [
+    "Vox links U.S. data-center protests to weak political handling of AI",
+    "Public opposition is aimed at facilities rather than the technology itself"
+  ],
+  "why_it_matters": "Builders and operators of AI infrastructure face local resistance when policy offers few other outlets for public concern.",
   "outlook": {
     "side": "bad",
     "score": -25,
-    "why": "Highlights public frustration with AI and local opposition to data center expansion",
+    "why": "Public revolt and political failure around AI point to deeper social conflict.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:20Z"
 }

@@ -1,17 +1,24 @@
 {
   "id": "s-2e2fdb27c066",
   "slug": "show-hn-fata-spaced-repetition-to-fight-skill-rot-from-ai-coding",
-  "title": "Show HN: Fata – Spaced repetition to fight skill rot from AI coding",
+  "title": "Fata uses spaced repetition to counter AI coding skill rot",
   "date": "2026-06-11T11:57:03Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "fata",
+    "show hn"
+  ],
+  "summary": "Fata, shown on HN, applies spaced repetition so developers keep full-stack basics sharp while directing coding agents. The tool targets frontend, backend, and production-ready technical design skills that fade when AI does the coding.",
+  "key_points": [
+    "Fata uses spaced repetition against skill rot from AI coding",
+    "It covers frontend, backend, and production technical design",
+    "The project was shared as a Show HN launch"
+  ],
+  "why_it_matters": "Engineers who lean on coding agents get a way to keep the fundamentals needed to steer those tools.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Offers a spaced-repetition tool to help developers retain coding skills alongside AI assistance",
+    "score": 18,
+    "why": "Tool aims to preserve human coding skill alongside AI agents",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

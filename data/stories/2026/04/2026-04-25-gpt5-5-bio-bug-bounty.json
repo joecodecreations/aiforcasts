@@ -1,20 +1,22 @@
 {
   "id": "s-c366c2c39bd5",
   "slug": "gpt5-5-bio-bug-bounty",
-  "title": "GPT‑5.5 Bio Bug Bounty",
+  "title": "OpenAI details GPT‑5.5 Bio Bug Bounty program",
   "date": "2026-04-25T14:17:31Z",
-  "category": "hacking",
+  "category": "safety",
   "tags": [
-    "gpt",
-    "openai"
+    "openai",
+    "bio bounty"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has published information about its GPT‑5.5 Bio Bug Bounty program. According to OpenAI, the initiative outlines details for its bio-focused bounty effort.",
+  "key_points": [
+    "OpenAI released details on the GPT‑5.5 Bio Bug Bounty program"
+  ],
+  "why_it_matters": "Targeted bug bounty programs help labs identify biological safety risks in new frontier models before misuse occurs.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Bug bounty program proactively identifies and mitigates biological safety risks",
+    "score": 25,
+    "why": "Running a bio-focused bug bounty program helps uncover and mitigate biological risks in frontier models.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +41,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:54Z"
 }

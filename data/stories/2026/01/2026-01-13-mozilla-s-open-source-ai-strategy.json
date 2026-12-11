@@ -1,13 +1,24 @@
 {
   "id": "s-7373fc27e50f",
   "slug": "mozilla-s-open-source-ai-strategy",
-  "title": "Mozilla's open source AI strategy",
+  "title": "Mozilla outlines its open source AI strategy",
   "date": "2026-01-13T12:00:12Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mozilla"
+  ],
+  "summary": "Mozilla published a post on blog.mozilla.org outlining its open source AI strategy. The organization expressed concern about the current direction of artificial intelligence development and said it wants an alternative path.",
+  "key_points": [
+    "Mozilla shared a blog post detailing its open source AI strategy",
+    "The organization raised concerns about the current trajectory of AI development"
+  ],
+  "why_it_matters": "Open source strategies from established software organizations can influence how accessible and decentralized AI tools become for developers and users.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Mozilla is advocating for open source approaches to AI development.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.mozilla.org/en/mozilla/mozilla-open-source-ai-strategy/",
@@ -30,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

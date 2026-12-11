@@ -1,15 +1,27 @@
 {
   "id": "s-c5725ed10e96",
   "slug": "x-for-you-feed-algorithm",
-  "title": "X For You Feed Algorithm",
+  "title": "xai-org publishes X For You algorithm on GitHub",
   "date": "2026-01-20T05:16:14Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "x",
+    "xai-org",
+    "github",
+    "x-algorithm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Code for the algorithm behind X's For You recommendations is available on GitHub under the xai-org/x-algorithm repository, according to GitHub. Developers with a GitHub account can contribute to the project's development.",
+  "key_points": [
+    "The xai-org/x-algorithm repository on GitHub hosts code powering X's For You recommendations",
+    "Users can sign up on GitHub to contribute to the algorithm's development"
+  ],
+  "why_it_matters": "Publishing the code on GitHub lets outside developers inspect and contribute to the recommendation system behind X's For You experience.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Sharing recommendation code openly on GitHub supports transparency and community contributions.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/xai-org/x-algorithm",
@@ -32,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:57Z"
 }

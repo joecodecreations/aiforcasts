@@ -1,17 +1,20 @@
 {
   "id": "s-1b5061c025e8",
   "slug": "policy-on-the-ai-exponential",
-  "title": "Policy on the AI Exponential",
+  "title": "Policy on the AI exponential",
   "date": "2026-06-10T18:36:04Z",
   "category": "policy",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on darioamodei.com argues that artificial intelligence is progressing much more rapidly than government regulation. It outlines immediate steps policymakers need to take across economic, scientific, and safety domains, while also addressing democratic governance and civil liberties.",
+  "key_points": [
+    "A piece on darioamodei.com says AI progress is outpacing current government policy",
+    "The post calls for government action on democratic leadership, civil liberties, economic impacts, science, and public safety"
+  ],
+  "why_it_matters": "Lawmakers face growing pressure to update regulations quickly enough to address rapid AI advances across public safety, science, and civic life.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Examines governance and policy approaches for managing rapid, exponential progress in AI",
+    "score": 10,
+    "why": "Calls for proactive government policy to protect public safety, civil liberties, and democratic leadership as AI advances.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

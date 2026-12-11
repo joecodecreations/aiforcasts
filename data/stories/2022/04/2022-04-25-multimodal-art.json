@@ -1,14 +1,24 @@
 {
   "id": "s-502efb0d5130",
   "slug": "multimodal-art",
-  "title": "Multimodal Art",
+  "title": "Multimodal Art explores custom AI interfaces and art",
   "date": "2022-04-25T18:13:27Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "society",
+  "tags": [
+    "multimodal art"
+  ],
+  "summary": "According to multimodal.art, Multimodal Art explores custom AI interfaces along with related research and art.",
+  "key_points": [
+    "Multimodal Art focuses on custom AI interfaces",
+    "The project also covers related research and art"
+  ],
+  "why_it_matters": "Custom AI interfaces for art change how creators experiment with generative tools.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Creative AI interfaces expand how artists and researchers experiment",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://multimodal.art/",
@@ -31,6 +41,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:15Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

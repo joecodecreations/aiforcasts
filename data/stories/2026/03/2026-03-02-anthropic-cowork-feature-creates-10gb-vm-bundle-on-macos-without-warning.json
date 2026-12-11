@@ -3,14 +3,27 @@
   "slug": "anthropic-cowork-feature-creates-10gb-vm-bundle-on-macos-without-warning",
   "title": "Anthropic Cowork feature creates 10GB VM bundle on macOS without warning",
   "date": "2026-03-02T14:21:19Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "anthropic",
-    "claude"
+    "cowork",
+    "claude desktop",
+    "macos",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report says Anthropic's Cowork feature creates a 10GB virtual machine bundle on macOS without alerting users. According to the report, using the feature causes Claude Desktop to suffer from sluggish startup, interface lag, and delayed replies, with performance worsening over the course of a single session.",
+  "key_points": [
+    "Anthropic's Cowork feature generates a 10GB VM bundle on macOS without warning",
+    "Claude Desktop experiences slow startup, UI lag, and delayed responses after using Cowork",
+    "Reported performance continues to decline during a single session"
+  ],
+  "why_it_matters": "Unexpected storage use and degrading app responsiveness can frustrate desktop users and complicate local deployment of AI assistants.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Unannounced disk usage and worsening desktop performance hurt user trust and reliability in local AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/22543",
@@ -33,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:27Z"
 }

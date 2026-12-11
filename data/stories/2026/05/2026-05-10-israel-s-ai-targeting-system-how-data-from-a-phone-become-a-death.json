@@ -1,17 +1,25 @@
 {
   "id": "s-70c7d3fdd03a",
   "slug": "israel-s-ai-targeting-system-how-data-from-a-phone-become-a-death",
-  "title": "Israel's AI targeting system: how data from a phone become a death sentence",
+  "title": "Israel uses AI targeting system for strikes in Lebanon",
   "date": "2026-05-10T10:51:47Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "israel",
+    "hezbollah",
+    "lebanon"
+  ],
+  "summary": "The Israeli military has deployed an artificial intelligence targeting system that relies on phone data to conduct strikes it describes as attacks against Hezbollah in Lebanon, according to a report from the Los Angeles Times.",
+  "key_points": [
+    "The Israeli military uses an AI-powered system to select targets in Lebanon",
+    "Phone data feeds into the targeting process, according to the Los Angeles Times",
+    "The military says the strikes are directed at Hezbollah"
+  ],
+  "why_it_matters": "Military reliance on automated targeting systems raises urgent questions about oversight, data accuracy, and accountability in armed conflict.",
   "outlook": {
     "side": "bad",
-    "score": -85,
-    "why": "Describes an AI military targeting system using phone data to select lethal strike targets",
+    "score": -70,
+    "why": "Using AI and phone data to select lethal military targets increases the risk of automated warfare.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:24Z"
 }

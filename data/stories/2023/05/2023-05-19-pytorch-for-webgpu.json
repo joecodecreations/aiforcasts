@@ -1,0 +1,38 @@
+{
+  "id": "s-700250ce7dc9",
+  "slug": "pytorch-for-webgpu",
+  "title": "PyTorch for WebGPU",
+  "date": "2023-05-19T20:42:43Z",
+  "category": "products",
+  "tags": [
+    "pytorch"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://praeclarum.org/2023/05/19/webgpu-torch.html",
+      "title": "PyTorch for WebGPU",
+      "publisher": "praeclarum",
+      "date": "2023-05-19T20:42:43Z"
+    }
+  ],
+  "image": {
+    "url": "https://praeclarum.org/images/2023/webgpu-torch_thumb.png",
+    "alt": "PyTorch for WebGPU",
+    "credit": "praeclarum"
+  },
+  "signals": {
+    "hn_id": "36006626",
+    "hn_points": 313,
+    "hn_comments": 74,
+    "feed_ids": [],
+    "description": "TL;DR I’ve been working on a WebGPU optimized inference and autograd library called webgpu-torch with an API that matches PyTorch. The goal is to run neural networks in the browser at speeds comparable to a Linux workstation. Many kernels have been implemented and its design is easily extensible. It’s available on NPM now and works in both the browser and Node.js!"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:05:43Z"
+}

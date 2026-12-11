@@ -1,15 +1,25 @@
 {
   "id": "s-ba18881f151b",
   "slug": "i-was-banned-from-claude-for-scaffolding-a-claude-md-file",
-  "title": "I was banned from Claude for scaffolding a Claude.md file?",
+  "title": "Banned from Claude after scaffolding a Claude.md file",
   "date": "2026-01-22T18:38:27Z",
   "category": "policy",
   "tags": [
-    "claude"
+    "claude",
+    "hugo daniel"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Hugo Daniel, he was banned from Claude after scaffolding a Claude.md file. His site focuses on ideas and software experiments.",
+  "key_points": [
+    "Hugo Daniel reports a Claude ban after Claude.md scaffolding",
+    "His writing covers software experiments and related ideas"
+  ],
+  "why_it_matters": "Developers need predictable rules when project setup files trigger Claude account bans.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Reported ban over scaffolding raises access and enforcement concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hugodaniel.com/posts/claude-code-banned-me/",
@@ -28,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

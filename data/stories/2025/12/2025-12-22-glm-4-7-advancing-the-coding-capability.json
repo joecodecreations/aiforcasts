@@ -5,11 +5,21 @@
   "date": "2025-12-22T18:46:32Z",
   "category": "models",
   "tags": [
-    "glm-4.7"
+    "glm-4.7",
+    "z.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to z.ai, GLM-4.7 has been released with an emphasis on coding capability. The publisher presents the model as a step forward for software development work. Coverage names the release GLM-4.7 and ties it to stronger coding performance.",
+  "key_points": [
+    "z.ai announces the GLM-4.7 model release",
+    "The release is framed around stronger coding capability"
+  ],
+  "why_it_matters": "A coding-focused model gives developers another option for AI-assisted software work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New coding-oriented model expands tools available to developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://z.ai/blog/glm-4.7",
@@ -28,6 +38,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:57Z"
 }

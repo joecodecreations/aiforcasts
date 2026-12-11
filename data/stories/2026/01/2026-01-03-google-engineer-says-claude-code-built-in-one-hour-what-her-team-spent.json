@@ -3,16 +3,25 @@
   "slug": "google-engineer-says-claude-code-built-in-one-hour-what-her-team-spent",
   "title": "Google engineer says Claude Code built in one hour what her team spent a year on",
   "date": "2026-01-03T15:47:00Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "google",
-    "claude",
-    "claude-code",
-    "anthropic"
+    "anthropic",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A senior Google engineer publicly praised Anthropic's Claude Code, saying it produced in one hour what her team had spent a year developing. She said the quality and efficiency improvements went beyond what anyone expected. Claude Code's creator also shared tips on his preferred workflow.",
+  "key_points": [
+    "A senior Google engineer publicly praised Anthropic's Claude Code",
+    "The tool did in one hour work her team spent a year on",
+    "Claude Code's creator shared tips on his workflow"
+  ],
+  "why_it_matters": "Coding agents may compress long engineering projects into far shorter sessions for builders.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "A coding agent reportedly turned a year of team work into one hour",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://the-decoder.com/google-engineer-says-claude-code-built-in-one-hour-what-her-team-spent-a-year-on/",
@@ -35,6 +44,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:47Z"
 }

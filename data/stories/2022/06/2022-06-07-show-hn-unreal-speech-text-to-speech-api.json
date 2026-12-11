@@ -1,14 +1,26 @@
 {
   "id": "s-b1c6327eee2f",
   "slug": "show-hn-unreal-speech-text-to-speech-api",
-  "title": "Show HN: Unreal Speech – Text-to-Speech API",
+  "title": "Unreal Speech launches a text-to-speech API",
   "date": "2022-06-07T12:06:46Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "unreal speech",
+    "11labs"
+  ],
+  "summary": "Unreal Speech offers a text-to-speech API priced 11x cheaper than 11Labs. It streams in 300ms, can generate 10-hr audio, provides 48 voices in 8 languages with per-word timestamps, and includes 250K chars free.",
+  "key_points": [
+    "Unreal Speech is a production text-to-speech API",
+    "Pricing is 11x cheaper than 11Labs with 250K chars free",
+    "Streaming starts in 300ms with 48 voices across 8 languages"
+  ],
+  "why_it_matters": "Cheaper TTS with free character allowance lowers the cost for apps that need spoken audio.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lower TTS prices and a free tier expand access to speech APIs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://unrealspeech.com/",
@@ -31,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:36Z"
 }

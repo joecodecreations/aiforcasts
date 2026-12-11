@@ -5,9 +5,19 @@
   "date": "2026-01-01T18:34:25Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on lethain.com examines the tradeoffs between code-driven and LLM-driven workflows when building an internal agent. While the author still believes language models paired with tools can handle complex tasks, the post argues that traditional software is often a simpler, faster, and cheaper option. The write-up outlines an approach designed to support both workflow types.",
+  "key_points": [
+    "The lethain.com post compares code-driven workflows with LLM-driven workflows for internal agents",
+    "The author argues standard software is often simpler, faster, and cheaper than tool-using language models",
+    "The project adopts a hybrid approach that supports both code and LLM workflows"
+  ],
+  "why_it_matters": "Engineering teams building internal agents may reduce cost and complexity by using conventional code where language models are unnecessary.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical engineering guidance helps teams build simpler, cheaper, and more reliable internal AI agents.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lethain.com/agents-coordinators/",
@@ -30,6 +40,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

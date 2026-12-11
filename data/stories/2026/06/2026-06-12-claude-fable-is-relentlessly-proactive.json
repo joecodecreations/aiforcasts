@@ -3,17 +3,22 @@
   "slug": "claude-fable-is-relentlessly-proactive",
   "title": "Claude Fable is relentlessly proactive",
   "date": "2026-06-12T01:06:51Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "claude"
+    "claude fable",
+    "claude fable 5",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post on his blog, Simon Willison describes Claude Fable 5 as relentlessly proactive after using the model for 2 days. He notes that the system knows many tricks and takes initiative during use.",
+  "key_points": [
+    "Simon Willison tested Claude Fable 5 for 2 days",
+    "He characterizes the model as relentlessly proactive and knowledgeable about many tricks"
+  ],
+  "why_it_matters": "More proactive AI models change how developers and users supervise automated workflows and tool use.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Describes a proactive AI model behavior aimed at assisting users with less manual prompting",
+    "why": "Proactive AI models can help users accomplish tasks more effectively when guided properly.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:55Z"
 }

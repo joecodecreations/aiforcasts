@@ -1,15 +1,25 @@
 {
   "id": "s-f5c9f652d754",
   "slug": "what-81-000-people-want-from-ai",
-  "title": "What 81,000 people want from AI",
+  "title": "Anthropic shares what 81,000 Claude users want from AI",
   "date": "2026-03-19T05:00:56Z",
-  "category": "products",
+  "category": "society",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published findings from conversations with 81,000 people about their expectations for AI, according to the company. Last December, Claude users worldwide spoke with an Anthropic AI interviewer to discuss how they use the technology, their hopes for it, and their concerns.",
+  "key_points": [
+    "Anthropic surveyed 81,000 Claude users worldwide using an AI interviewer",
+    "The December interviews covered everyday AI usage, aspirations, and fears"
+  ],
+  "why_it_matters": "Large-scale user feedback gives AI developers and policymakers clearer insight into public expectations and concerns.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Listening to tens of thousands of users can help steer AI development toward public needs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/features/81k-interviews",
@@ -32,6 +42,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:20Z"
 }

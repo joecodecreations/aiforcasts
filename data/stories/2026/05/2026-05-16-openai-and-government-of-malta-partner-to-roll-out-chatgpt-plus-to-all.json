@@ -6,15 +6,19 @@
   "category": "policy",
   "tags": [
     "openai",
-    "chatgpt"
+    "malta",
+    "chatgpt plus"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced a partnership with the Government of Malta to provide ChatGPT Plus to all citizens. According to OpenAI, the initiative combines broader access to the subscription service with training programs designed to help residents develop practical skills and use AI responsibly.",
+  "key_points": [
+    "OpenAI and the Government of Malta are rolling out ChatGPT Plus to every citizen",
+    "The partnership includes training to help residents build practical skills and use AI responsibly"
+  ],
+  "why_it_matters": "Nationwide partnerships between governments and AI labs expand public access to paid AI tools and structured literacy training.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Nationwide partnership expands broad public access to advanced AI tools for all citizens",
+    "score": 25,
+    "why": "Expanding public AI access and responsible-use training helps citizens benefit from new technology.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:41Z"
 }

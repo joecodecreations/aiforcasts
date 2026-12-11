@@ -1,16 +1,30 @@
 {
   "id": "s-1ae51a289cf6",
   "slug": "ai-first-company-memos",
-  "title": "AI-First Company Memos",
+  "title": "Collection of CEO memos pushing firms to put AI first",
   "date": "2026-02-11T15:41:18Z",
   "category": "companies",
   "tags": [
     "meta",
-    "alibaba"
+    "klarna",
+    "notion",
+    "alibaba",
+    "shopify",
+    "duolingo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A roundup gathers major chief-executive notes and orders that tell staff to make AI central to how work gets done. Entries include Meta, Klarna, Notion, Alibaba, Shopify, Box, Duolingo, Fiverr and other firms, according to the-ai-native.company.",
+  "key_points": [
+    "Roundup collects CEO memos and mandates that prioritize AI at work",
+    "Named firms include Meta, Klarna, Notion, Alibaba and Shopify",
+    "Box, Duolingo, Fiverr and more also appear in the set"
+  ],
+  "why_it_matters": "These directives show how large employers expect staff to adopt AI tools across day-to-day work.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Employer mandates push wider workplace adoption of AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://the-ai-native.company/",
@@ -29,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:21Z"
 }

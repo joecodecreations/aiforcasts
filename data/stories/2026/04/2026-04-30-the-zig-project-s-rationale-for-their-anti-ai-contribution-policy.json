@@ -1,17 +1,23 @@
 {
   "id": "s-98c5a1329cd3",
   "slug": "the-zig-project-s-rationale-for-their-anti-ai-contribution-policy",
-  "title": "The Zig project's rationale for their anti-AI contribution policy",
+  "title": "Zig project explains rationale behind its strict anti-AI contribution policy",
   "date": "2026-04-30T02:15:47Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "zig",
+    "simon willison"
+  ],
+  "summary": "Simon Willison highlighted the reasoning behind the Zig open-source project's strict policy against AI-generated contributions. According to Simon Willison, Zig prohibits using large language models to write issues, pull requests, and comments.",
+  "key_points": [
+    "Zig bars contributors from using LLMs for issues, pull requests, and comments",
+    "Simon Willison described the policy as among the strictest in major open-source projects"
+  ],
+  "why_it_matters": "Strict bans on AI-generated contributions show how open-source maintainers are setting boundaries to manage automated code and discussion.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Open-source project bans AI contributions due to quality and maintenance concerns",
+    "score": -5,
+    "why": "Strict anti-LLM bans reflect growing friction between AI-generated output and open-source software maintenance.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:59Z"
 }

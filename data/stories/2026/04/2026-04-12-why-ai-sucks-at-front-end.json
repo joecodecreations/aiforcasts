@@ -1,17 +1,20 @@
 {
   "id": "s-b5326e5419e1",
   "slug": "why-ai-sucks-at-front-end",
-  "title": "Why AI Sucks at Front End",
+  "title": "Why AI struggles with front-end development",
   "date": "2026-04-12T12:26:09Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on nerdy.dev examines why AI systems perform poorly at front-end development despite being able to produce 3D worlds, videos, images, and full web pages.",
+  "key_points": [
+    "An article on nerdy.dev questions AI performance in front-end work",
+    "The post contrasts front-end weaknesses with AI generation of 3D worlds, images, videos, and web pages"
+  ],
+  "why_it_matters": "Developers relying on AI for web interfaces may still face quality gaps compared with other generative tasks.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Critique of weak front-end capability highlights current reliability and usefulness gaps",
+    "side": "good",
+    "score": 0,
+    "why": "The commentary highlights a current technical limitation in AI front-end tools without pointing to broader harm.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:10Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-fb16fe59bac4",
   "slug": "show-hn-smooth-cli-token-efficient-browser-for-ai-agents",
-  "title": "Show HN: Smooth CLI – Token-efficient browser for AI agents",
+  "title": "Smooth CLI is a token-efficient browser for AI agents",
   "date": "2026-02-05T16:13:33Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "smooth",
+    "smooth cli"
+  ],
+  "summary": "According to Smooth, Smooth CLI is a token-efficient browser made for AI agents. A Show HN post presents it as a browser option that works for agent-driven use.",
+  "key_points": [
+    "Smooth CLI is pitched as a browser for AI agents",
+    "The project emphasizes token-efficient browsing",
+    "It was shared in a Show HN post"
+  ],
+  "why_it_matters": "Agent builders get a browser tool meant to cut token use while browsing the web.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Token-efficient agent browsing lowers cost and friction for automation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://docs.smooth.sh/cli/overview",
@@ -30,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:53Z"
 }

@@ -1,15 +1,24 @@
 {
   "id": "s-7cfdc2eacf3e",
   "slug": "show-hn-agent-skills-leaderboard",
-  "title": "Show HN: Agent Skills Leaderboard",
+  "title": "Agent Skills Leaderboard lists installable agent skills",
   "date": "2026-01-20T21:22:19Z",
   "category": "products",
   "tags": [
-    "agent-skills"
+    "agent skills leaderboard"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Show HN project called Agent Skills Leaderboard helps people discover and install skills for AI agents, according to Skills.",
+  "key_points": [
+    "Leaderboard for discovering and installing agent skills",
+    "Presented as a Show HN project"
+  ],
+  "why_it_matters": "A shared skills catalog makes it easier to extend agents without building every capability from scratch.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Catalog of installable agent skills supports easier agent extension",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://skills.sh",
@@ -32,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:50Z"
 }

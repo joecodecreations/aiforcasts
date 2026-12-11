@@ -4,10 +4,23 @@
   "title": "MegaTrain: Full Precision Training of 100B+ Parameter LLMs on a Single GPU",
   "date": "2026-04-08T12:19:00Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "megatrain",
+    "arxiv"
+  ],
+  "summary": "Researchers on arXiv describe MegaTrain, a memory-focused approach that can train language models with over 100 billion parameters at full precision using one GPU. The system keeps weights and optimizer state in CPU host memory and uses the GPU only as a temporary compute unit. For every layer, it streams parameters onto the device, produces gradients, and limits what must stay resident on the accelerator.",
+  "key_points": [
+    "Trains models above 100 billion parameters at full precision on one GPU",
+    "Keeps parameters and optimizer states in host CPU memory",
+    "Streams each layer onto the GPU for transient compute"
+  ],
+  "why_it_matters": "Researchers with limited GPU fleets may train far larger full-precision models than before.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Makes training 100B+ models feasible on single-GPU setups",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2604.05091",
@@ -26,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:45Z"
 }

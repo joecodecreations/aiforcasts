@@ -1,21 +1,27 @@
 {
   "id": "s-e41aa3570e68",
   "slug": "show-hn-boxes-dev-ditch-localhost-run-claude-code-and-codex-in-the-cloud",
-  "title": "Show HN: Boxes.dev: ditch localhost; run Claude Code and Codex in the cloud",
+  "title": "Boxes.dev launches cloud environments for running Claude Code and Codex",
   "date": "2026-06-04T14:38:35Z",
   "category": "products",
   "tags": [
+    "claude code",
+    "codex",
     "claude",
-    "claude-code",
-    "codex"
+    "slack",
+    "linear"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Boxes.dev launched a service that assigns each coding agent a dedicated cloud computer instead of running locally, according to its announcement. Developers can connect an existing Claude or Codex subscription, trigger agents through Slack or Linear, and control them from a desktop, phone, or terminal.",
+  "key_points": [
+    "Boxes.dev provides individual cloud computers for running Claude Code and Codex agents",
+    "Users bring their own Claude or Codex subscriptions to the platform",
+    "Agents can be launched from Slack and Linear and managed across desktop, phone, or terminal"
+  ],
+  "why_it_matters": "Offloading coding agents to cloud machines lets developers run and monitor automated tasks without tying up local hardware.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Cloud product launch eases running coding agents without local setup",
+    "why": "Cloud-hosted coding agents improve developer workflow flexibility and remote management.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

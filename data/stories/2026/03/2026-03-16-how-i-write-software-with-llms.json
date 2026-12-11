@@ -1,13 +1,21 @@
 {
   "id": "s-cce137e46a89",
   "slug": "how-i-write-software-with-llms",
-  "title": "How I write software with LLMs",
+  "title": "Developer outlines workflow for writing software with LLMs",
   "date": "2026-03-16T01:24:09Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on stavros.io outlines how its author uses large language models to write software. The article focuses on practical software development workflows built around LLMs.",
+  "key_points": [
+    "A post on stavros.io details a personal approach to writing software with LLMs"
+  ],
+  "why_it_matters": "Developer write-ups help software teams compare practical methods for using language models in daily coding work.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Sharing practical coding workflows helps developers use language models more effectively.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.stavros.io/posts/how-i-write-software-with-llms/",
@@ -26,6 +34,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

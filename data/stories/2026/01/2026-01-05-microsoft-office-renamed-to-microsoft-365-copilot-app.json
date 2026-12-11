@@ -1,16 +1,28 @@
 {
   "id": "s-9c176273c4df",
   "slug": "microsoft-office-renamed-to-microsoft-365-copilot-app",
-  "title": "Microsoft Office renamed to “Microsoft 365 Copilot app”",
+  "title": "Microsoft Office renamed to Microsoft 365 Copilot app",
   "date": "2026-01-05T08:24:06Z",
   "category": "products",
   "tags": [
     "microsoft",
-    "copilot"
+    "microsoft 365",
+    "copilot",
+    "office"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft has renamed Office to the Microsoft 365 Copilot app, according to office.com. The suite still bundles Word, Excel, PowerPoint, Outlook, Teams and OneDrive, and embeds Microsoft Copilot for drafting, messaging and summaries. The product was previously called Office 365.",
+  "key_points": [
+    "Office branding shifts to the Microsoft 365 Copilot app",
+    "Word, Excel, PowerPoint, Outlook, Teams and OneDrive remain included",
+    "Microsoft Copilot is built into the suite"
+  ],
+  "why_it_matters": "Everyday Office users will see Copilot framed as the core of the productivity app brand.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Office apps deepen built-in Copilot in the default productivity suite",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.office.com",
@@ -33,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:26Z"
 }

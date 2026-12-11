@@ -1,15 +1,24 @@
 {
   "id": "s-becd71d52401",
   "slug": "ai-didn-t-break-copyright-law-it-just-exposed-how-broken-it-was",
-  "title": "AI didn't break copyright law, it just exposed how broken it was",
+  "title": "Generative AI highlights gaps in copyright law and enforcement",
   "date": "2026-02-03T15:52:42Z",
   "category": "policy",
   "tags": [
     "copyright"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay by Jason Willems argues generative AI has made plain how copyright law and everyday enforcement diverge. It looks at fan art, private creation, and commercial competition as places where that gap appears.",
+  "key_points": [
+    "Willems says generative AI exposed existing copyright enforcement gaps",
+    "The essay covers fan art, private creation, and commercial competition"
+  ],
+  "why_it_matters": "Creators, platforms, and regulators face clearer pressure to align copyright rules with real practice.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Spotlighting copyright gaps may push clearer rules for AI use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.jasonwillems.com/technology/2026/02/02/AI-Copyright/",
@@ -32,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:06Z"
 }

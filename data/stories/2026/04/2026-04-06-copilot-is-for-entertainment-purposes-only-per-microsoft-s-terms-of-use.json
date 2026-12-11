@@ -1,16 +1,26 @@
 {
   "id": "s-f2c87bf1535a",
   "slug": "copilot-is-for-entertainment-purposes-only-per-microsoft-s-terms-of-use",
-  "title": "Copilot is 'for entertainment purposes only', per Microsoft's terms of use",
+  "title": "Microsoft's terms of use label Copilot as for entertainment purposes only",
   "date": "2026-04-06T00:07:54Z",
   "category": "companies",
   "tags": [
+    "microsoft",
     "copilot",
-    "microsoft"
+    "techcrunch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft's terms of use state that Copilot is intended for entertainment purposes only, according to a report from TechCrunch. The outlet notes that AI companies themselves include warnings in their terms of service advising users not to blindly rely on model outputs.",
+  "key_points": [
+    "Microsoft's terms of use describe Copilot as being for entertainment purposes only",
+    "TechCrunch reports that AI firms caution against trusting model outputs in their own service terms"
+  ],
+  "why_it_matters": "Contractual disclaimers shift liability away from AI providers and highlight the limits of relying on assistant outputs for serious work.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Disclaimers limiting liability underscore ongoing reliability gaps in widely deployed AI assistants.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/04/05/copilot-is-for-entertainment-purposes-only-according-to-microsofts-terms-of-service/",
@@ -33,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:50Z"
 }

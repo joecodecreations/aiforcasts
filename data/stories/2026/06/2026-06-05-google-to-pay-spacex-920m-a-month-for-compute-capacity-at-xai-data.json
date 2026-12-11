@@ -6,17 +6,20 @@
   "category": "hardware",
   "tags": [
     "google",
-    "xai",
-    "data-centers",
-    "ipo"
+    "spacex",
+    "xai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SpaceX agreed to supply Google with computing capacity hosted at xAI facilities, CNBC reports. Google will spend $920 million each month under the arrangement, which runs for 32 months and comes as SpaceX prepares for a planned IPO.",
+  "key_points": [
+    "Google will pay SpaceX $920 million monthly for 32 months",
+    "Capacity sits at xAI data centers according to CNBC",
+    "The pact comes ahead of a planned SpaceX IPO"
+  ],
+  "why_it_matters": "Ties Google's AI compute needs to SpaceX and xAI infrastructure in a large multi-year contract.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Massive $920M monthly compute deal highlights extreme capital and infrastructure concentration among tech giants",
+    "side": "good",
+    "score": 12,
+    "why": "Long commercial pact expands available AI compute among major firms",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

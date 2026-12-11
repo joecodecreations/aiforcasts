@@ -1,15 +1,27 @@
 {
   "id": "s-2c97344d1f84",
   "slug": "prism",
-  "title": "Prism",
+  "title": "OpenAI introduces Prism, a free LaTeX workspace with GPT-5.2",
   "date": "2026-01-27T18:03:10Z",
-  "category": "research",
+  "category": "products",
   "tags": [
-    "gpt-5.2"
+    "openai",
+    "prism",
+    "gpt-5.2",
+    "latex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI introduced Prism, a free LaTeX-native workspace that integrates GPT-5.2 directly into the writing environment. According to OpenAI, the tool is designed to help researchers draft, collaborate, and reason within a single platform.",
+  "key_points": [
+    "OpenAI launched Prism as a free LaTeX-native workspace for researchers",
+    "The platform includes GPT-5.2 built in to support writing, collaboration, and reasoning"
+  ],
+  "why_it_matters": "Offering a free, integrated LaTeX and AI workspace lowers the barrier for researchers to use frontier models in academic writing.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Free AI-assisted research tools can help scientists write and collaborate more efficiently.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-prism",
@@ -32,6 +44,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:21Z"
 }

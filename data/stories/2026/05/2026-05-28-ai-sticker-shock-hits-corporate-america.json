@@ -5,13 +5,16 @@
   "date": "2026-05-28T10:39:32Z",
   "category": "companies",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Axios, AI sticker shock is hitting corporate America as companies confront the cost of deploying the technology.",
+  "key_points": [
+    "Axios reports AI cost shock for corporate America",
+    "Coverage centers on pricing pressure for U.S. firms"
+  ],
+  "why_it_matters": "Companies planning AI budgets may slow or rethink spending as reported costs bite.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "Rising AI costs creating corporate sticker shock suggests poor cost-efficiency and adoption friction",
+    "why": "Rising AI costs strain corporate adoption and budgets",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:57Z"
 }

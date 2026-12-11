@@ -3,14 +3,27 @@
   "slug": "malicious-skills-targeting-claude-code-and-moltbot-users",
   "title": "Malicious skills targeting Claude Code and Moltbot users",
   "date": "2026-01-30T18:07:02Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "moltbot",
+    "clawdbot",
+    "openclaw",
+    "bybit",
+    "polymarket"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to opensourcemalware.com, attackers are using malicious ClawdBot skills to deliver malware to machines running OpenClaw. The campaign targets users of Claude Code and Moltbot, focusing on platforms such as LinkedIn, Reddit, ByBit, Polymarket and Axiom.",
+  "key_points": [
+    "Harmful ClawdBot skills install malware on systems used by OpenClaw users",
+    "The campaign aims at people using Claude Code and Moltbot alongside services like Reddit, LinkedIn and ByBit"
+  ],
+  "why_it_matters": "Developers and users who rely on third-party AI agent skills face growing malware risks when installing unverified extensions.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Malware distributed through AI agent skills shows how extensions can be abused to compromise user machines.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://opensourcemalware.com/blog/clawdbot-skills-ganked-your-crypto",
@@ -33,6 +46,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:43Z"
 }

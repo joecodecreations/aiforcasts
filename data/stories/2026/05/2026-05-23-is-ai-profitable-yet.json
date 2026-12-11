@@ -1,17 +1,21 @@
 {
   "id": "s-24f1d8ed90d8",
   "slug": "is-ai-profitable-yet",
-  "title": "Is AI Profitable Yet?",
+  "title": "Monthly tracker finds AI revenue still trails cumulative AI spend",
   "date": "2026-05-23T02:10:38Z",
-  "category": "hardware",
+  "category": "funding",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A public dashboard comparing cumulative AI spending with AI revenue at major labs, large technology firms, and chip makers reports that the sector remains unprofitable. Totals are refreshed each month and backed by cited sources.",
+  "key_points": [
+    "Dashboard concludes overall AI outlays still top AI revenue",
+    "Scope covers major labs, large technology firms, and chip makers",
+    "Numbers update monthly and list supporting sources"
+  ],
+  "why_it_matters": "Buyers and investors can track whether leading AI labs and chip suppliers earn more than they spend.",
   "outlook": {
     "side": "bad",
-    "score": -14,
-    "why": "Questions whether AI businesses are profitable yet amid heavy spend",
+    "score": -18,
+    "why": "Cumulative AI outlays still exceed revenue across labs and chip firms",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:57Z"
 }

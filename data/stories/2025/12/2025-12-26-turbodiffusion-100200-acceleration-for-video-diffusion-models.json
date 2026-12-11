@@ -1,13 +1,26 @@
 {
   "id": "s-f001b772cf74",
   "slug": "turbodiffusion-100200-acceleration-for-video-diffusion-models",
-  "title": "TurboDiffusion: 100–200× Acceleration for Video Diffusion Models",
+  "title": "TurboDiffusion offers 100–200× acceleration for video diffusion models",
   "date": "2025-12-26T03:19:49Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "turbodiffusion",
+    "thu-ml",
+    "github"
+  ],
+  "summary": "TurboDiffusion, published on GitHub by thu-ml, aims to speed up video diffusion models by 100–200×. The open-source project focuses on faster video generation with diffusion methods.",
+  "key_points": [
+    "TurboDiffusion targets 100–200× speedups for video diffusion models",
+    "thu-ml released the project on GitHub"
+  ],
+  "why_it_matters": "Faster video diffusion can lower compute costs for teams building generative video systems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open speedups make generative video cheaper and easier to run",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/thu-ml/TurboDiffusion",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:15Z"
 }

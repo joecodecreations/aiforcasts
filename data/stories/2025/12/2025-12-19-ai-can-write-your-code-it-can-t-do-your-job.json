@@ -1,13 +1,24 @@
 {
   "id": "s-1e57597c2cf1",
   "slug": "ai-can-write-your-code-it-can-t-do-your-job",
-  "title": "AI Can Write Your Code. It Can't Do Your Job",
+  "title": "AI can write code but cannot replace software engineers, essay argues",
   "date": "2025-12-19T13:18:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "terrible software"
+  ],
+  "summary": "An article from Terrible Software argues that while AI can write code, it cannot replace software engineers. The piece notes that AI companies are spending billions to hire engineers rather than eliminate their roles.",
+  "key_points": [
+    "Terrible Software argues AI can generate code without replacing the broader engineering job",
+    "AI builders are spending billions to acquire engineering talent"
+  ],
+  "why_it_matters": "Hiring trends at AI companies offer a counterweight to fears that coding tools will immediately replace software engineers.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Heavy investment in hiring engineers suggests AI coding tools augment rather than replace developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://terriblesoftware.org/2025/12/11/ai-can-write-your-code-it-cant-do-your-job/",
@@ -30,6 +41,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:07Z"
 }

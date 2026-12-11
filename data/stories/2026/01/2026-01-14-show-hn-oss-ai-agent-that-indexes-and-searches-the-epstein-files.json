@@ -1,13 +1,26 @@
 {
   "id": "s-963c8ecb4ee3",
   "slug": "show-hn-oss-ai-agent-that-indexes-and-searches-the-epstein-files",
-  "title": "Show HN: OSS AI agent that indexes and searches the Epstein files",
+  "title": "Open-source AI agent indexes and searches the Epstein files",
   "date": "2026-01-14T01:56:52Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "epstein files",
+    "epstein.trynia.ai"
+  ],
+  "summary": "A developer released an open-source AI agent on epstein.trynia.ai that indexes and searches roughly 100 million words of publicly released Epstein files. The tool aims to make a large collection of PDFs and text documents searchable with precision, avoiding basic keyword lookups or oversized prompts. According to the creator, the complete dataset is already indexed for natural-language queries.",
+  "key_points": [
+    "The open-source agent indexes roughly 100 million words from publicly released Epstein documents",
+    "Users can search PDFs and text files without relying on standard keyword lookups",
+    "The full document collection is pre-indexed on epstein.trynia.ai for immediate queries"
+  ],
+  "why_it_matters": "Open-source AI search agents can help researchers and journalists locate specific details across large public document archives more efficiently.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source search tools make large public document archives easier to examine.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://epstein.trynia.ai/",
@@ -26,6 +39,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:04Z"
 }

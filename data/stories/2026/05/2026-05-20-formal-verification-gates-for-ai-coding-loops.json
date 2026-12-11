@@ -1,17 +1,20 @@
 {
   "id": "s-e7df576b50f0",
   "slug": "formal-verification-gates-for-ai-coding-loops",
-  "title": "Formal Verification Gates for AI Coding Loops",
+  "title": "Formal verification gates for AI coding loops",
   "date": "2026-05-20T15:25:45Z",
   "category": "math",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to reubenbrooks.dev, formal verification gates can sit inside AI coding loops using languages teams already ship. The write-up presents the gates as checks that fit existing production stacks.",
+  "key_points": [
+    "Formal verification gates can run inside AI coding loops",
+    "The approach targets languages already used in production"
+  ],
+  "why_it_matters": "Stronger checks on AI-written code can catch errors before they reach production.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Applies formal verification gates to make AI coding loops safer and more reliable",
+    "score": 25,
+    "why": "Verification gates add safety checks to AI-generated production code",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:43Z"
 }

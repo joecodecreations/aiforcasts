@@ -3,11 +3,23 @@
   "slug": "how-ai-labs-are-solving-the-power-problem",
   "title": "How AI labs are solving the power problem",
   "date": "2025-12-31T13:50:41Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "semianalysis"
+  ],
+  "summary": "A report on newsletter.semianalysis.com examines how AI labs are addressing power constraints by bringing their own generation and moving away from the electric grid. The analysis compares turbines, recips, fuel cells, and CCGTs while evaluating the total cost of ownership for onsite power.",
+  "key_points": [
+    "SemiAnalysis examines how AI labs use onsite power generation to bypass electric grid limits",
+    "The report compares turbines, recips, fuel cells, and CCGTs for AI data center power",
+    "The analysis also evaluates the total cost of ownership for onsite power"
+  ],
+  "why_it_matters": "Power generation choices directly shape how quickly and affordably AI labs can expand compute capacity.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "AI labs building onsite power generation highlights growing energy strain from expanding compute infrastructure.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://newsletter.semianalysis.com/p/how-ai-labs-are-solving-the-power",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

@@ -1,14 +1,24 @@
 {
   "id": "s-80eaba5285e2",
   "slug": "friends-dont-let-friends-train-small-diffusion-models",
-  "title": "Friends don’t let friends train small diffusion models",
+  "title": "Developer warns against training small diffusion models for music generation",
   "date": "2022-05-26T02:41:06Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "tortoise"
+  ],
+  "summary": "A post on nonint.com cautions against training small diffusion models while describing a new project in music generation. The author plans to apply lessons from building Tortoise to music, starting with a model that serves as a musical equivalent of a vocoder.",
+  "key_points": [
+    "The nonint.com author is starting a music generation project informed by earlier work on Tortoise",
+    "The first stage involves building a model that acts as a musical equivalent of a vocoder"
+  ],
+  "why_it_matters": "Practical lessons from building audio and music diffusion models help developers avoid inefficient training choices on small-scale architectures.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Sharing practical lessons on training diffusion models helps developers build better audio generation tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nonint.com/2022/05/04/friends-dont-let-friends-train-small-diffusion-models/",
@@ -27,6 +37,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:28Z"
 }

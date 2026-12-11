@@ -1,18 +1,29 @@
 {
   "id": "s-87adc9adc9af",
   "slug": "show-hn-sllm-split-a-gpu-node-with-other-developers-unlimited-tokens",
-  "title": "Show HN: sllm – Split a GPU node with other developers, unlimited tokens",
+  "title": "sllm lets developers split a dedicated GPU node for unlimited tokens",
   "date": "2026-04-04T15:18:58Z",
   "category": "hardware",
   "tags": [
-    "deepseek-v3",
-    "deepseek",
+    "sllm",
+    "deepseek v3",
     "h100",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A service called sllm allows developers to share a dedicated GPU node for unlimited tokens, according to sllm.cloud. Rather than paying roughly $14,000 a month for 8 H100 GPUs to run DeepSeek V3 (685B), users join a cohort that only gets billed once full. Pricing starts at $5 per month for smaller models, with no traffic logging and an OpenAI-compatible API.",
+  "key_points": [
+    "Running DeepSeek V3 (685B) on 8 H100 GPUs costs about $14,000 per month",
+    "Developers reserve a cohort spot and pay only after the group fills",
+    "Smaller models start at $5 per month with an OpenAI-compatible API",
+    "The service states that it does not log user traffic"
+  ],
+  "why_it_matters": "Shared GPU cohorts lower the cost barrier for individual developers who want private access to large language models without renting a full server.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Sharing dedicated GPU nodes makes private access to large models much cheaper for independent developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sllm.cloud",
@@ -31,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:08Z"
 }

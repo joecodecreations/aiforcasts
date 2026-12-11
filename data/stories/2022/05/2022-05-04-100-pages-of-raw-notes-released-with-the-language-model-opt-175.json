@@ -1,14 +1,26 @@
 {
   "id": "s-b30e859ab57c",
   "slug": "100-pages-of-raw-notes-released-with-the-language-model-opt-175",
-  "title": "100 Pages of raw notes released with the language model OPT-175",
+  "title": "100 pages of raw training notes released with OPT-175",
   "date": "2022-05-04T14:10:19Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "opt-175",
+    "x"
+  ],
+  "summary": "A May 2022 post on X highlights the release of 100 pages of raw notes accompanying OPT-175, a 175 billion parameter large language model. According to the post, the documents offer a behind-the-scenes look at training a leading language model and show that modern AI development involves substantial trial and error.",
+  "key_points": [
+    "The release includes 100 pages of raw notes from training OPT-175",
+    "OPT-175 is a 175 billion parameter large language model",
+    "The notes document the trial and error involved in training large models"
+  ],
+  "why_it_matters": "Sharing raw training logs gives AI researchers practical insight into the challenges of building large language models.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Publishing raw training notes increases transparency and helps the broader research community.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/schrep/status/1521850083792154624",
@@ -31,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:30Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

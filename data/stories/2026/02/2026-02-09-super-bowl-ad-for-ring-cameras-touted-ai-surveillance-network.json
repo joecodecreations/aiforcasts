@@ -1,13 +1,26 @@
 {
   "id": "s-f6c244d899ce",
   "slug": "super-bowl-ad-for-ring-cameras-touted-ai-surveillance-network",
-  "title": "Super Bowl Ad for Ring Cameras Touted AI Surveillance Network",
+  "title": "Ring Super Bowl ad promotes AI camera surveillance network",
   "date": "2026-02-09T20:41:05Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ring",
+    "ice",
+    "super bowl"
+  ],
+  "summary": "A Super Bowl commercial for Ring cameras promoted an AI-powered surveillance network, according to Truthout. The report states that the network is likely to be used through Ring's partnerships with law enforcement and agencies such as ICE.",
+  "key_points": [
+    "Ring aired a Super Bowl ad highlighting its AI-powered camera network",
+    "Truthout reports the network will likely support partnerships with police and agencies like ICE"
+  ],
+  "why_it_matters": "Mainstream marketing of consumer camera networks tied to law enforcement deepens privacy and civil liberties concerns around AI surveillance.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Expanding AI-powered consumer camera surveillance linked to law enforcement raises major privacy risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://truthout.org/articles/super-bowl-ad-for-ring-cameras-touted-ai-surveillance-network/",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:13Z"
 }

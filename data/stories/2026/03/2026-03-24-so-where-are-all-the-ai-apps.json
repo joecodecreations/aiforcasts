@@ -1,13 +1,24 @@
 {
   "id": "s-ed93bcf1b9a0",
   "slug": "so-where-are-all-the-ai-apps",
-  "title": "So where are all the AI apps?",
+  "title": "Answer.AI examines the scarcity of AI apps",
   "date": "2026-03-24T14:19:59Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "answer.ai"
+  ],
+  "summary": "Answer.AI published an essay examining the apparent lack of AI applications in the market. The piece comes from the organization's practical AI research and development group, according to Answer.AI.",
+  "key_points": [
+    "Answer.AI published a post questioning the scarcity of AI apps",
+    "The publication focuses on practical AI research and development"
+  ],
+  "why_it_matters": "Developers and buyers are still watching whether current AI research translates into widely used everyday applications.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Critical discussion of practical AI development helps builders focus on useful applications.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.answer.ai/posts/2026-03-12-so-where-are-all-the-ai-apps.html",
@@ -30,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:27Z"
 }

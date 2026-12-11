@@ -1,17 +1,24 @@
 {
   "id": "s-08cc39d12ec9",
   "slug": "lessons-for-agentic-coding-what-should-we-do-when-code-is-cheap",
-  "title": "Lessons for Agentic Coding: What should we do when code is cheap?",
+  "title": "Lessons for agentic coding when generating code is cheap",
   "date": "2026-05-05T07:05:25Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "drew breunig",
+    "agentic coding"
+  ],
+  "summary": "Drew Breunig sets out ten lessons for coding with agents, from writing code in order to learn through to treating upkeep and security as costly even when generation is not. The piece focuses on how teams should work when agents make new code inexpensive.",
+  "key_points": [
+    "Offers ten lessons for working with coding agents",
+    "Urges implementing in order to learn",
+    "Warns that maintenance and security stay expensive"
+  ],
+  "why_it_matters": "Developers adopting agents need habits that keep cheap generated code maintainable and secure.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Explores practical engineering lessons as AI makes software creation cheaper and more accessible",
+    "why": "Practical guidance steers agent coding toward safer, more maintainable practice.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:01Z"
 }

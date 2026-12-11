@@ -1,13 +1,24 @@
 {
   "id": "s-56635f909c8c",
   "slug": "don-t-post-generated-ai-edited-comments-hn-is-for-conversation-between",
-  "title": "Don't post generated/AI-edited comments. HN is for conversation between humans",
+  "title": "Hacker News bars generated and AI-edited comments",
   "date": "2026-03-11T19:29:29Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "According to Hacker News, users should not post generated or AI-edited comments. The site says the forum is meant for conversation between humans.",
+  "key_points": [
+    "Hacker News discourages generated and AI-edited comments",
+    "The site says discussion should stay between humans"
+  ],
+  "why_it_matters": "Community rules like this shape where AI writing is allowed in public tech forums.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Keeping human-only comments supports clearer person-to-person discussion.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.ycombinator.com/newsguidelines.html#generated",
@@ -26,6 +37,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:03Z"
 }

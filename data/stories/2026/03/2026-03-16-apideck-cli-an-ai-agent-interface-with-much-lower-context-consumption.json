@@ -1,15 +1,28 @@
 {
   "id": "s-59b55315031b",
   "slug": "apideck-cli-an-ai-agent-interface-with-much-lower-context-consumption",
-  "title": "Apideck CLI – An AI-agent interface with much lower context consumption than MCP",
+  "title": "Apideck CLI cuts AI-agent context use versus MCP",
   "date": "2026-03-16T15:25:36Z",
   "category": "products",
   "tags": [
+    "apideck",
+    "apideck-cli",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apideck shipped a command-line tool meant to shrink how much context AI agents spend versus MCP. The company says MCP schemas can consume 55,000 or more tokens before a user request is handled. Its CLI uses a roughly 80-token prompt, exposes details via --help when needed, and puts structural safety in the binary so agents that execute shell commands need no extra protocol.",
+  "key_points": [
+    "Apideck CLI swaps heavy MCP schema loads for a short prompt",
+    "About 80 tokens stand in for tens of thousands of schema tokens",
+    "--help disclosure and binary-level structural safety are included",
+    "Shell-capable agents need no separate protocol support"
+  ],
+  "why_it_matters": "Agent builders can cut token waste and skip MCP overhead when calling tools.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lowers agent context cost while preserving tool access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.apideck.com/blog/mcp-server-eating-context-window-cli-alternative",
@@ -32,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

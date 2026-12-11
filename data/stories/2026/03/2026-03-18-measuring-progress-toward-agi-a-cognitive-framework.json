@@ -5,13 +5,22 @@
   "date": "2026-03-18T11:44:44Z",
   "category": "safety",
   "tags": [
+    "google deepmind",
     "agi",
-    "google",
-    "deepmind"
+    "kaggle"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind has outlined a cognitive framework for judging AGI-level systems and opened a Kaggle hackathon so participants can build capability benchmarks, according to Google. The effort aims to structure how progress toward AGI is measured.",
+  "key_points": [
+    "Google DeepMind offers a cognitive framework for AGI evaluation",
+    "A Kaggle hackathon will develop capability benchmarks"
+  ],
+  "why_it_matters": "Shared AGI benchmarks help builders, buyers and regulators compare systems on clearer capability criteria.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Structured AGI evaluation and public benchmarks support clearer measurement",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/measuring-agi-cognitive-framework/",
@@ -34,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:02Z"
 }

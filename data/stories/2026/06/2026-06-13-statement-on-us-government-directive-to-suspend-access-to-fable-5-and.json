@@ -1,20 +1,27 @@
 {
   "id": "s-00e9d8a44be5",
   "slug": "statement-on-us-government-directive-to-suspend-access-to-fable-5-and",
-  "title": "Statement on US government directive to suspend access to Fable 5 and Mythos 5",
+  "title": "US export controls halt foreign access to Fable 5 and Mythos 5",
   "date": "2026-06-13T00:51:30Z",
   "category": "policy",
   "tags": [
-    "claude-mythos-5",
-    "export-controls"
+    "anthropic",
+    "fable 5",
+    "mythos 5",
+    "united states",
+    "export control"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says a US government export-control directive suspends all access to Fable 5 and Mythos 5 for foreign nationals, whether they are inside or outside the United States. The company posted a statement on the order.",
+  "key_points": [
+    "US export-control directive covers Fable 5 and Mythos 5",
+    "Foreign nationals barred from access inside and outside the US",
+    "Anthropic issued a public statement on the directive"
+  ],
+  "why_it_matters": "Foreign developers and researchers lose legal access to these Anthropic models under US rules.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "US government directive forces suspension of Fable and Mythos",
+    "score": -15,
+    "why": "Export bans concentrate powerful model access and shut out foreign users",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +46,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:58Z"
 }

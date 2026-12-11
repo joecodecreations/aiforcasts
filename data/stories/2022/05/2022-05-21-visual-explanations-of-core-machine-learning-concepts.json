@@ -3,12 +3,21 @@
   "slug": "visual-explanations-of-core-machine-learning-concepts",
   "title": "Visual explanations of core machine learning concepts",
   "date": "2022-05-21T07:11:45Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "society",
+  "tags": [
+    "mlu-explain"
+  ],
+  "summary": "According to mlu-explain.github.io, a set of illustrated guides walks through foundational ideas in machine learning. The site presents the material as visual teaching aids for people learning those concepts.",
+  "key_points": [
+    "mlu-explain.github.io offers illustrated guides to foundational machine learning ideas"
+  ],
+  "why_it_matters": "Learners and practitioners get accessible visual teaching aids for core machine learning ideas.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open educational explainers lower barriers to understanding machine learning",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mlu-explain.github.io/",
@@ -31,6 +40,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:05Z"
 }

@@ -3,17 +3,21 @@
   "slug": "teaching-claude-why",
   "title": "Teaching Claude Why",
   "date": "2026-05-08T17:59:41Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published research titled Teaching Claude Why on reducing agentic misalignment. According to the company, the work covers how it has cut agentic misalignment in Claude.",
+  "key_points": [
+    "Anthropic released research titled Teaching Claude Why",
+    "The work focuses on reducing agentic misalignment"
+  ],
+  "why_it_matters": "Lower agentic misalignment makes Claude safer for people who build and deploy AI agents.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Teaching models clearer reasoning improves useful, controllable assistant behavior",
+    "score": 40,
+    "why": "Reducing agentic misalignment is concrete progress on safer AI agents",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:29Z"
 }

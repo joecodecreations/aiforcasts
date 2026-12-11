@@ -1,24 +1,28 @@
 {
   "id": "s-982d374eaca5",
   "slug": "open-source-kanban-desktop-app-that-runs-parallel-agents-on-every-card",
-  "title": "Open source Kanban desktop app that runs parallel agents on every card",
+  "title": "KanBots releases open-source Kanban desktop app for running parallel coding agents",
   "date": "2026-05-22T18:17:57Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "kanbots",
+    "claude code",
     "codex",
     "gemini",
     "cursor",
     "copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "KanBots introduced a free, MIT-licensed open-source Kanban desktop application that runs 11 agent command-line interfaces in parallel on each board card. Supported tools include Claude Code, Codex, Gemini, Cursor, and Copilot, and KanBots also offers a cloud option for teams.",
+  "key_points": [
+    "The desktop Kanban app runs 11 agent CLIs in parallel on every card",
+    "Supported agents include Claude Code, Codex, Gemini, Cursor, and Copilot",
+    "The desktop version is free and MIT-licensed, with a cloud offering for teams"
+  ],
+  "why_it_matters": "Running multiple coding agents side by side in a shared workflow can speed up software development for individuals and teams.",
   "outlook": {
     "side": "good",
-    "score": 32,
-    "why": "Open-source Kanban runs parallel agents per card for accessible productivity",
+    "score": 15,
+    "why": "Open-source tools for coordinating multiple agents expand developer productivity and choice.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:35Z"
 }

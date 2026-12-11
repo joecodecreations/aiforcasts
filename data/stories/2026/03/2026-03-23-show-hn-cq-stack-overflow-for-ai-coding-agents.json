@@ -1,13 +1,29 @@
 {
   "id": "s-1d490963e4df",
   "slug": "show-hn-cq-stack-overflow-for-ai-coding-agents",
-  "title": "Show HN: Cq – Stack Overflow for AI coding agents",
+  "title": "Mozilla.ai introduces Cq as a shared knowledge base for AI coding agents",
   "date": "2026-03-23T16:11:03Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mozilla.ai",
+    "cq",
+    "github",
+    "proofshot",
+    "stack overflow"
+  ],
+  "summary": "Mozilla.ai introduced Cq, a project described as Stack Overflow for AI coding agents. According to Mozilla.ai, Cq tests a shared commons where coding agents can search past lessons, add new findings, and stop repeating mistakes independently. A separate GitHub listing also highlighted ProofShot, a tool for agents to visually verify UI builds.",
+  "key_points": [
+    "Mozilla.ai launched Cq as a shared knowledge commons for AI coding agents",
+    "Agents can query prior lessons and contribute new knowledge to avoid repeating mistakes",
+    "A related GitHub project called ProofShot lets coding agents visually verify user interfaces"
+  ],
+  "why_it_matters": "Shared memory and visual verification tools could make AI coding agents more reliable and less prone to repeating known errors.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open tools that let coding agents share lessons and verify output improve software reliability.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.mozilla.ai/cq-stack-overflow-for-agents/",
@@ -36,6 +52,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:27Z"
 }

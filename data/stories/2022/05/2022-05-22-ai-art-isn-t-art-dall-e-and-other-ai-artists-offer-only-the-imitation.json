@@ -1,14 +1,25 @@
 {
   "id": "s-b04505a32123",
   "slug": "ai-art-isn-t-art-dall-e-and-other-ai-artists-offer-only-the-imitation",
-  "title": "AI-art isn't art: DALL-E and other AI artists offer only the imitation of art",
+  "title": "Essay argues DALL-E and similar tools only imitate art",
   "date": "2022-05-22T14:03:42Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "dall-e",
+    "substack"
+  ],
+  "summary": "A Substack essay argues that DALL-E and comparable AI image systems produce only imitations of art rather than art itself.",
+  "key_points": [
+    "Substack piece challenges whether AI image output counts as art",
+    "DALL-E and similar tools are cast as producing imitation only"
+  ],
+  "why_it_matters": "Artists, buyers and platforms face a sharper debate over authorship and value of AI-made images.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Frames AI image tools as hollow imitation, raising cultural and authorship concerns.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://erikhoel.substack.com/p/ai-art-isnt-art",
@@ -31,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:05Z"
 }

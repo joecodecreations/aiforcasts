@@ -1,13 +1,25 @@
 {
   "id": "s-9add9f998c99",
   "slug": "foss-in-times-of-war-scarcity-and-adversarial-ai",
-  "title": "FOSS in times of war, scarcity and (adversarial) AI",
+  "title": "FOSDEM session examines FOSS amid war, scarcity, and adversarial AI",
   "date": "2026-01-13T09:47:59Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "fosdem",
+    "foss"
+  ],
+  "summary": "FOSDEM is featuring a session examining free and open-source software in the context of war, resource scarcity, and adversarial AI, according to fosdem.org.",
+  "key_points": [
+    "The fosdem.org session addresses free and open-source software during war and scarcity",
+    "The talk also examines how adversarial AI affects open-source communities"
+  ],
+  "why_it_matters": "Discussions at major open-source conferences highlight the growing operational and security pressures that adversarial AI places on software maintainers.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Adversarial AI adds new pressures to free and open-source software communities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fosdem.org/2026/schedule/event/FE7ULY-foss-in-times-of-war-scarcity-and-ai/",
@@ -26,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

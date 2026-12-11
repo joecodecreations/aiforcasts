@@ -1,17 +1,23 @@
 {
   "id": "s-d7cfdb4c67e7",
   "slug": "ai-self-preferencing-in-algorithmic-hiring-empirical-evidence-and",
-  "title": "AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights",
+  "title": "AI self-preferencing in algorithmic hiring: empirical evidence and insights",
   "date": "2026-05-02T15:28:13Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv study examines self-preference bias when large language models take part in hiring decisions. The authors note LLMs now appear on both sides of choices such as hiring and content moderation, and ask whether models systematically prefer text that looks like their own. The paper presents empirical evidence on algorithmic hiring.",
+  "key_points": [
+    "Study tests whether LLMs favor text resembling their own outputs",
+    "Dual LLM use spans hiring and content moderation",
+    "Paper offers empirical evidence on bias in algorithmic hiring"
+  ],
+  "why_it_matters": "Hiring tools that prefer their own phrasing could skew who gets shortlisted for jobs.",
   "outlook": {
     "side": "bad",
-    "score": -48,
-    "why": "Empirical evidence of AI self-preferencing bias in algorithmic hiring",
+    "score": -40,
+    "why": "Documented self-preference bias in AI hiring risks unfair candidate screening",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:43Z"
 }

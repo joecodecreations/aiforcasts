@@ -3,13 +3,23 @@
   "slug": "pentagon-formally-labels-anthropic-supply-chain-risk",
   "title": "Pentagon formally labels Anthropic supply-chain risk",
   "date": "2026-03-05T19:24:35Z",
-  "category": "safety",
+  "category": "policy",
   "tags": [
+    "pentagon",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from The Wall Street Journal, the Pentagon has formally labeled Anthropic a supply-chain risk. The Wall Street Journal reported the designation on March 5, 2026.",
+  "key_points": [
+    "The Pentagon formally designated Anthropic as a supply-chain risk",
+    "The Wall Street Journal reported the formal designation"
+  ],
+  "why_it_matters": "A formal Pentagon supply-chain risk label can affect how government agencies and defense contractors evaluate and procure Anthropic products.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "A government supply-chain risk designation signals heightened national security and procurement friction around major AI labs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wsj.com/politics/national-security/pentagon-formally-labels-anthropic-supply-chain-risk-escalating-conflict-ebdf0523",
@@ -28,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:41Z"
 }

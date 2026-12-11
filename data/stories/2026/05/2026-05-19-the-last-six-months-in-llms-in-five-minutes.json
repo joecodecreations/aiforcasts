@@ -3,15 +3,22 @@
   "slug": "the-last-six-months-in-llms-in-five-minutes",
   "title": "The last six months in LLMs in five minutes",
   "date": "2026-05-19T01:30:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "simon-willison",
+    "pycon-us"
+  ],
+  "summary": "Simon Willison published annotated slides from a lightning talk at PyCon US 2026. The five-minute session reviewed the prior six months of LLM developments. He prepared the deck with an updated version of his annotated presentation tool.",
+  "key_points": [
+    "Willison summarized six months of LLM news in five minutes",
+    "The talk was given at PyCon US 2026",
+    "Slides used his annotated presentation tool"
+  ],
+  "why_it_matters": "Builders get a compact, sourced recap of recent LLM shifts without wading through months of posts.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Routine LLM progress roundup without centering a specific harm",
+    "score": 10,
+    "why": "A clear public recap helps more people follow LLM progress.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

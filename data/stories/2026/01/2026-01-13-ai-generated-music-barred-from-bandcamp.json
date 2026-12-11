@@ -4,10 +4,21 @@
   "title": "AI generated music barred from Bandcamp",
   "date": "2026-01-13T18:31:50Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "bandcamp"
+  ],
+  "summary": "According to a post on old.reddit.com, Bandcamp has barred AI-generated music from its platform. Coverage there says the marketplace will not accept tracks produced by artificial intelligence.",
+  "key_points": [
+    "Bandcamp bars AI-generated music according to Reddit coverage",
+    "Report circulated on old.reddit.com on January 13, 2026"
+  ],
+  "why_it_matters": "Artists and labels that rely on AI tools lose a major independent storefront for selling releases.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Limits AI music flooding a marketplace built for human artists.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://old.reddit.com/r/BandCamp/comments/1qbw8ba/ai_generated_music_on_bandcamp/",
@@ -26,6 +37,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:06Z"
 }

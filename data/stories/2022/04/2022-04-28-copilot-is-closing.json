@@ -7,10 +7,18 @@
   "tags": [
     "copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to a notice from meet.copilot.com, Copilot is shutting down. The site reported that Copilot will close, marking the end of the product.",
+  "key_points": [
+    "meet.copilot.com says Copilot is shutting down",
+    "The notice marks the end of the Copilot product"
+  ],
+  "why_it_matters": "People who use Copilot lose that product as the service shuts down.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "A product shutdown ends access for people who used Copilot",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://meet.copilot.com/closing/",
@@ -29,6 +37,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

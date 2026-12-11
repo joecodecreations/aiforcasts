@@ -3,11 +3,25 @@
   "slug": "ars-technica-fires-reporter-after-ai-controversy-involving-fabricated",
   "title": "Ars Technica fires reporter after AI controversy involving fabricated quotes",
   "date": "2026-03-03T01:12:30Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ars technica",
+    "benj edwards",
+    "futurism"
+  ],
+  "summary": "Futurism reports that Ars Technica fired senior AI reporter Benj Edwards after a controversy over quotes fabricated with AI.",
+  "key_points": [
+    "Ars Technica fired senior AI reporter Benj Edwards",
+    "Controversy involved AI-fabricated quotes",
+    "Futurism covered the dismissal"
+  ],
+  "why_it_matters": "Newsrooms face accountability when AI invents quotes that appear in reporting.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "AI-fabricated quotes in journalism spread deception and erode trust",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://futurism.com/artificial-intelligence/ars-technica-fires-reporter-ai-quotes",
@@ -30,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

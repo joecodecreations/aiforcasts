@@ -5,12 +5,22 @@
   "date": "2026-02-26T16:02:37Z",
   "category": "models",
   "tags": [
-    "nano-banana",
-    "google"
+    "google",
+    "nano banana 2",
+    "flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google introduced Nano Banana 2, its newest AI image generation model. According to Google, the model combines world knowledge, subject consistency, and production-ready specifications while operating at Flash speed.",
+  "key_points": [
+    "Google announced Nano Banana 2 for AI image generation",
+    "Google says the model delivers world knowledge, subject consistency, and production-ready specifications at Flash speed"
+  ],
+  "why_it_matters": "Faster image models with consistent subjects make AI-generated visuals more practical for commercial design and media workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Faster, more consistent image generation models expand creative and production tools for users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/",
@@ -33,6 +43,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:35Z"
 }

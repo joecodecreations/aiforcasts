@@ -1,15 +1,27 @@
 {
   "id": "s-309049b2f8f6",
   "slug": "claude-in-chrome",
-  "title": "Claude in Chrome",
+  "title": "Claude in Chrome generally available on paid plans",
   "date": "2025-12-20T21:26:14Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "chrome"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic’s Claude can now work inside Chrome, reading pages where the user is already signed in, then clicking, typing, and filling forms under user control. The feature is generally available on all paid plans.",
+  "key_points": [
+    "Claude in Chrome can read signed-in pages and act in the browser",
+    "It clicks, types, and fills forms while the user decides next steps",
+    "The feature is generally available on all paid plans"
+  ],
+  "why_it_matters": "Paid Claude users can automate browser chores on sites they already use.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Browser automation under user control expands everyday AI usefulness",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/chrome",
@@ -32,6 +44,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:46Z"
 }

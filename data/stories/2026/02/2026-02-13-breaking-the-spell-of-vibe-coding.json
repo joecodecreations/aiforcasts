@@ -1,15 +1,25 @@
 {
   "id": "s-1341106adaf1",
   "slug": "breaking-the-spell-of-vibe-coding",
-  "title": "Breaking the spell of vibe coding",
+  "title": "fast.ai examines the downsides of vibe coding",
   "date": "2026-02-13T19:22:18Z",
   "category": "products",
   "tags": [
-    "vibe-coding"
+    "fast.ai",
+    "vibe coding"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article published by fast.ai examines the practice of vibe coding and urges readers to break its spell. The piece characterizes the phenomenon as a negative twist on the productive mental state of flow.",
+  "key_points": [
+    "fast.ai published a critique of vibe coding",
+    "The article describes the practice as a darker variation of the flow state"
+  ],
+  "why_it_matters": "Critical scrutiny of vibe coding encourages software developers to evaluate whether AI-assisted workflows actually improve code quality and focus.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "The critique warns that AI-driven vibe coding can distort healthy developer focus into a counterproductive habit.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.fast.ai/posts/2026-01-28-dark-flow/",
@@ -32,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:57Z"
 }

@@ -5,12 +5,21 @@
   "date": "2026-03-08T17:16:38Z",
   "category": "safety",
   "tags": [
-    "agi",
-    "openai"
+    "openai",
+    "agi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Martin Lumiste, OpenAI's own charter implies it should quit the AGI race. The essay tracks how AGI definitions and expected timelines have shifted over time.",
+  "key_points": [
+    "Martin Lumiste argues OpenAI's charter implies exiting the AGI race",
+    "The piece examines shifting AGI definitions and timelines"
+  ],
+  "why_it_matters": "How labs define AGI shapes safety pledges and when they claim the race is over.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Charter-based case for leaving the AGI race stresses safety limits",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mlumiste.com/general/openai-charter/",
@@ -29,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

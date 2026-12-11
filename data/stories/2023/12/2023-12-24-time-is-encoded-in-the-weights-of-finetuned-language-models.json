@@ -1,0 +1,32 @@
+{
+  "id": "s-91d4ae9a90be",
+  "slug": "time-is-encoded-in-the-weights-of-finetuned-language-models",
+  "title": "Time is encoded in the weights of finetuned language models",
+  "date": "2023-12-24T21:53:03Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2312.13401",
+      "title": "Time is encoded in the weights of finetuned language models",
+      "publisher": "arXiv",
+      "date": "2023-12-24T21:53:03Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "38757269",
+    "hn_points": 124,
+    "hn_comments": 55,
+    "feed_ids": [],
+    "description": "We present time vectors, a simple tool to customize language models to new time periods. Time vectors are created by finetuning a language model on data from a single time (e.g., a year or month), and then subtracting the weights of the original pretrained model. This vector specifies a direction in weight space that, as our experiments show, improves performance on text from that time period.…"
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:15:02Z"
+}

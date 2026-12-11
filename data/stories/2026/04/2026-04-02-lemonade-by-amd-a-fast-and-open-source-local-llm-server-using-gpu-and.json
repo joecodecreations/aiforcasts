@@ -3,13 +3,23 @@
   "slug": "lemonade-by-amd-a-fast-and-open-source-local-llm-server-using-gpu-and",
   "title": "Lemonade by AMD: a fast and open source local LLM server using GPU and NPU",
   "date": "2026-04-02T11:04:51Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "amd"
+    "amd",
+    "lemonade"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AMD has introduced Lemonade, an open-source server for running large language models locally, according to lemonade-server.ai. The tool is designed for speed and uses both GPU and NPU hardware.",
+  "key_points": [
+    "Lemonade is an open-source local LLM server from AMD",
+    "The server runs models using both GPU and NPU hardware"
+  ],
+  "why_it_matters": "Open-source local servers that tap both GPUs and NPUs make it easier for users to run language models on personal hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source local model servers lower hardware barriers and give users more control over running AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lemonade-server.ai",
@@ -28,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

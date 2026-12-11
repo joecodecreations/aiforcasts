@@ -6,15 +6,20 @@
   "category": "funding",
   "tags": [
     "china",
-    "meta"
+    "meta",
+    "manus",
+    "singapore"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "China announced on Monday that it is blocking Meta's $2 billion deal to acquire Manus, according to CNBC. Manus is an AI startup based in Singapore with Chinese roots.",
+  "key_points": [
+    "China moved to block Meta's $2 billion acquisition of Manus",
+    "Manus is a Singaporean AI startup with Chinese roots"
+  ],
+  "why_it_matters": "Government intervention in cross-border AI deals shows how geopolitical scrutiny is shaping acquisitions and limiting big tech consolidation.",
   "outlook": {
     "side": "good",
-    "score": 14,
-    "why": "Blocking Meta’s Manus buy limits further consolidation of AI startups under Big Tech",
+    "score": 0,
+    "why": "Blocking the deal limits big tech consolidation but reflects rising geopolitical friction over AI.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:36Z"
 }

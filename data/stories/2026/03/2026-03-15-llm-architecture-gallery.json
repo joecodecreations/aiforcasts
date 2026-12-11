@@ -4,10 +4,23 @@
   "title": "LLM Architecture Gallery",
   "date": "2026-03-15T16:01:09Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sebastian raschka",
+    "llm architecture gallery"
+  ],
+  "summary": "Sebastian Raschka published the LLM Architecture Gallery, a visual reference gathering model diagrams alongside concise fact sheets. According to Sebastian Raschka, PhD, the collection draws its illustrations from The Big LLM Architecture Comparison as well as other essays, directing readers straight to each source section.",
+  "key_points": [
+    "The gallery pairs model architecture diagrams with summary fact sheets",
+    "Entries connect readers directly to source sections in The Big LLM Architecture Comparison and companion posts",
+    "Sebastian Raschka, PhD published the reference resource"
+  ],
+  "why_it_matters": "A central visual index with fact sheets makes it easier for engineers and researchers to compare how different large language models are built.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open visual references and fact sheets help more people understand how large language models work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sebastianraschka.com/llm-architecture-gallery/",
@@ -30,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

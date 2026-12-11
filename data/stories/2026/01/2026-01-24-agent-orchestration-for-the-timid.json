@@ -4,10 +4,22 @@
   "title": "Agent orchestration for the timid",
   "date": "2026-01-24T19:25:53Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "agent orchestration",
+    "substack"
+  ],
+  "summary": "A Substack post explores AI agent orchestrators, aimed at readers who are cautious about the topic.",
+  "key_points": [
+    "Substack piece surveys AI agent orchestrators",
+    "Framed as an accessible introduction for hesitant readers"
+  ],
+  "why_it_matters": "Builders new to multi-agent setups get a low-pressure overview of orchestrators.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Educational look at agent orchestration lowers the barrier for new builders",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://substack.com/inbox/post/185649875",
@@ -30,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

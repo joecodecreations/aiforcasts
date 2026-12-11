@@ -1,20 +1,23 @@
 {
   "id": "s-909362a326e6",
   "slug": "claude-code-refuses-requests-or-charges-extra-if-your-commits-mention",
-  "title": "Claude Code refuses requests or charges extra if your commits mention \"OpenClaw\"",
+  "title": "Claude Code may refuse or surcharge when commits mention OpenClaw",
   "date": "2026-04-30T14:36:58Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "openclaw"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X says Claude Code will refuse a request or bill extra if a recent commit mentions OpenClaw inside a JSON blob. The behavior was seen when calling Claude Code directly on an empty repository.",
+  "key_points": [
+    "OpenClaw mentions in commit JSON can trigger refusal or extra billing",
+    "Behavior observed calling Claude Code on an empty repo"
+  ],
+  "why_it_matters": "Surprise refusals or surcharges tied to commit text weaken trust in paid coding agents.",
   "outlook": {
     "side": "bad",
-    "score": -38,
-    "why": "Claude Code refuses or surcharges when commits mention rival OpenClaw",
+    "score": -30,
+    "why": "Opaque refusals and extra charges for commit text point to user harm.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:41Z"
 }

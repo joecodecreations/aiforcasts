@@ -1,13 +1,29 @@
 {
   "id": "s-69b2e43ea9de",
   "slug": "show-hn-an-interactive-map-of-tolkien-s-middle-earth",
-  "title": "Show HN: An interactive map of Tolkien's Middle-earth",
+  "title": "An interactive map of Tolkien's Middle-earth",
   "date": "2026-04-07T20:42:37Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tolkien",
+    "middle-earth",
+    "the lord of the rings",
+    "the hobbit",
+    "the rings of power"
+  ],
+  "summary": "An interactive Middle-earth map, shared as a Show HN post, charts 128 story beats across The Hobbit, The Lord of the Rings, and Second Age material tied to The Rings of Power. Travelers' routes and a satellite-style overlay are included.",
+  "key_points": [
+    "Plots 128 story beats spanning three Tolkien-related works",
+    "Offers journey paths and a satellite-style overlay",
+    "Shared publicly as a Show HN project"
+  ],
+  "why_it_matters": "Readers and educators get a visual way to follow Middle-earth timelines and journeys.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Organizes literary lore in an accessible interactive format",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://middle-earth-interactive-map.web.app/",
@@ -30,6 +46,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:45Z"
 }

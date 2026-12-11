@@ -1,16 +1,26 @@
 {
   "id": "s-93dec55bf30d",
   "slug": "all-ai-videos-are-harmful-2025",
-  "title": "All AI Videos Are Harmful (2025)",
+  "title": "Essay argues that all AI-generated videos are harmful",
   "date": "2026-01-05T13:44:59Z",
-  "category": "models",
+  "category": "society",
   "tags": [
     "openai",
-    "sora"
+    "sora",
+    "ibrahim diallo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A 2025 post on the Ibrahim Diallo Blog argues that AI-generated videos are harmful. The author ties the claim to OpenAI's first Sora release and earlier hopes of turning a short story into video.",
+  "key_points": [
+    "Ibrahim Diallo Blog essay calls AI videos harmful",
+    "The piece references OpenAI's first Sora release"
+  ],
+  "why_it_matters": "Creators weighing synthetic video tools get a strongly cautionary view of their harms.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Author argues AI-generated video is broadly harmful",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://idiallo.com/blog/all-ai-videos-are-harmful",
@@ -33,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:26Z"
 }

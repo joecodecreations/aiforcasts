@@ -1,0 +1,34 @@
+{
+  "id": "s-89014a838848",
+  "slug": "mixtral-8x7b-a-sparse-mixture-of-experts-language-model",
+  "title": "Mixtral 8x7B: A sparse Mixture of Experts language model",
+  "date": "2024-01-09T02:53:06Z",
+  "category": "research",
+  "tags": [
+    "mistral"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2401.04088",
+      "title": "Mixtral 8x7B: A sparse Mixture of Experts language model",
+      "publisher": "arXiv",
+      "date": "2024-01-09T02:53:06Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "38921668",
+    "hn_points": 359,
+    "hn_comments": 150,
+    "feed_ids": [],
+    "description": "We introduce Mixtral 8x7B, a Sparse Mixture of Experts (SMoE) language model. Mixtral has the same architecture as Mistral 7B, with the difference that each layer is composed of 8 feedforward blocks (i.e. experts). For every token, at each layer, a router network selects two experts to process the current state and combine their outputs. Even though each token only sees two experts, the selected…"
+  },
+  "importance": 44,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:15:46Z"
+}

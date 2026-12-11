@@ -1,24 +1,29 @@
 {
   "id": "s-b4dd257adc6d",
   "slug": "show-hn-zot-yet-another-coding-agent-harness",
-  "title": "Show HN: Zot – Yet another coding agent harness",
+  "title": "Zot launches as a single-binary Go coding agent harness",
   "date": "2026-05-29T05:48:21Z",
   "category": "products",
   "tags": [
+    "zot",
+    "go",
     "anthropic",
     "openai",
-    "kimi",
     "deepseek",
-    "google",
-    "gemini"
+    "google gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Zot is a lightweight coding agent harness written in Go and distributed as a single binary, according to its release listing. It supports models from Anthropic, OpenAI, Kimi, DeepSeek, Google Gemini, Ollama, and managed llama.cpp setups. The tool includes 5 built-in tools, 3 run modes, language-agnostic extensions, and a Telegram bridge.",
+  "key_points": [
+    "Written in Go and packaged as a single binary",
+    "Works with Anthropic, OpenAI, Kimi, DeepSeek, Google Gemini, Ollama, and llama.cpp",
+    "Includes 5 built-in tools, 3 run modes, and a Telegram bridge",
+    "Supports extensions written in any programming language"
+  ],
+  "why_it_matters": "Developers gain a lightweight, model-agnostic harness for running coding agents across both cloud APIs and local models.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "New open coding-agent harness improves developer AI tooling",
+    "why": "Lightweight, multi-provider coding tools give developers more flexibility and local model options.",
     "by": "ai"
   },
   "sources": [
@@ -43,6 +48,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:00Z"
 }

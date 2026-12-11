@@ -1,15 +1,25 @@
 {
   "id": "s-a20b0aefbb0a",
   "slug": "mistral-ocr-3",
-  "title": "Mistral OCR 3",
+  "title": "Mistral AI announces Mistral OCR 3",
   "date": "2025-12-18T15:01:10Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral ocr 3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI announced Mistral OCR 3, according to a post from the company. Mistral AI offers an enterprise platform for customizing, fine-tuning, and deploying AI assistants, autonomous agents, and multimodal systems built on open models.",
+  "key_points": [
+    "Mistral AI introduced Mistral OCR 3",
+    "The company's enterprise platform supports open models for assistants, autonomous agents, and multimodal systems"
+  ],
+  "why_it_matters": "Updates to Mistral AI's optical character recognition tools give enterprises another open-model option for processing documents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New open-model document tools expand accessible options for enterprise AI deployments.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/mistral-ocr-3",
@@ -32,6 +42,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:52Z"
 }

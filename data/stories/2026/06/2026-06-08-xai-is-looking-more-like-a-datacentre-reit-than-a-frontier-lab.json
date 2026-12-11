@@ -3,20 +3,25 @@
   "slug": "xai-is-looking-more-like-a-datacentre-reit-than-a-frontier-lab",
   "title": "xAI is looking more like a datacentre REIT than a frontier lab",
   "date": "2026-06-08T15:13:43Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
     "xai",
     "anthropic",
     "google",
-    "ipo"
+    "spacex",
+    "gpu"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Martin Alderson writes that xAI is starting to resemble a datacentre REIT rather than a frontier research lab. He reports the company is leasing substantial GPU capacity out to Anthropic and Google. He frames the move as a mix of pre-IPO financing around SpaceX, tight supply of compute, and a possible datacentre edge, saying all three likely play a role.",
+  "key_points": [
+    "xAI leases GPU capacity to Anthropic and Google per Martin Alderson",
+    "Piece compares xAI to a datacentre REIT versus a frontier lab",
+    "Cited factors include SpaceX IPO timing, compute scarcity, datacentre edge"
+  ],
+  "why_it_matters": "GPU rental deals between labs reshape who controls scarce training and inference capacity.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Datacentre-REIT framing stresses infra scale, energy load, and power concentration",
+    "score": -12,
+    "why": "Scarce GPU capacity concentrates through rental deals and financial structuring",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:13Z"
 }

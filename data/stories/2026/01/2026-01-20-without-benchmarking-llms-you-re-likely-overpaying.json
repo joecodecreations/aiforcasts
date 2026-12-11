@@ -1,13 +1,25 @@
 {
   "id": "s-a87b7cfd9b76",
   "slug": "without-benchmarking-llms-you-re-likely-overpaying",
-  "title": "Without benchmarking LLMs, you're likely overpaying",
+  "title": "Developer benchmarks over 100 LLMs to cut model costs",
   "date": "2026-01-20T19:03:25Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "karl lorey",
+    "llm"
+  ],
+  "summary": "In a post by Karl Lorey, the author reports benchmarking more than 100 language models on a real task. The evaluation identified a significantly lower-cost alternative that matched the performance of more expensive options.",
+  "key_points": [
+    "Karl Lorey tested over 100 language models against an actual workload",
+    "The benchmark found a cheaper model that performed equally well"
+  ],
+  "why_it_matters": "Evaluating multiple language models on specific tasks can help teams reduce inference spending without sacrificing output quality.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Task-specific benchmarking helps developers lower AI costs while maintaining performance.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://karllorey.com/posts/without-benchmarking-llms-youre-overpaying",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:57Z"
 }

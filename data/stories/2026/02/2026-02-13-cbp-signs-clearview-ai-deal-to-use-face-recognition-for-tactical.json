@@ -1,13 +1,28 @@
 {
   "id": "s-8c45a64ebcf8",
   "slug": "cbp-signs-clearview-ai-deal-to-use-face-recognition-for-tactical",
-  "title": "CBP signs Clearview AI deal to use face recognition for 'tactical targeting'",
+  "title": "CBP signs Clearview AI deal for face recognition in tactical targeting",
   "date": "2026-02-13T17:13:01Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "cbp",
+    "clearview ai",
+    "face recognition",
+    "us border patrol"
+  ],
+  "summary": "According to WIRED, CBP has contracted Clearview AI so US Border Patrol intelligence units can apply face recognition for tactical targeting. The system draws on billions of images gathered from across the open web.",
+  "key_points": [
+    "CBP contracted Clearview AI for face recognition access",
+    "Border Patrol intelligence units gain the tool for tactical targeting",
+    "The system draws on billions of images taken from the open web"
+  ],
+  "why_it_matters": "Border intelligence teams gain large-scale face search powered by scraped public photos.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Expands government face surveillance using scraped internet photos",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/cbp-signs-clearview-ai-deal-to-use-face-recognition-for-tactical-targeting/",
@@ -30,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:56Z"
 }

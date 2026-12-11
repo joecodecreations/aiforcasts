@@ -5,11 +5,25 @@
   "date": "2026-03-07T07:43:57Z",
   "category": "open-source",
   "tags": [
-    "hugging-face"
+    "sarvam ai",
+    "sarvam 105b",
+    "india",
+    "ai kosh",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Sarvam AI has released open-source 30B and 105B reasoning models trained in India, according to the company. The mixture-of-experts language models post leading results on Indian-language benchmarks, with model weights available on AI Kosh and Hugging Face.",
+  "key_points": [
+    "Sarvam AI open-sourced 30B and 105B mixture-of-experts reasoning models trained in India",
+    "The company says the models achieve leading Indian-language benchmark scores",
+    "Model weights are hosted on AI Kosh and Hugging Face"
+  ],
+  "why_it_matters": "Open-weight models trained for Indian languages expand access to capable AI for developers and users outside English-dominated ecosystems.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open-weight models with strong Indian-language support broaden global access to capable AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
@@ -32,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:27Z"
 }

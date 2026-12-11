@@ -1,16 +1,26 @@
 {
   "id": "s-a7e941e3ae0a",
   "slug": "i-gave-claude-access-to-my-pen-plotter",
-  "title": "I gave Claude access to my pen plotter",
+  "title": "Claude Code used to design drawings for a pen plotter",
   "date": "2026-02-13T16:15:58Z",
   "category": "products",
   "tags": [
     "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Harmonique write-up describes linking Claude Code to a pen plotter by serving as the middle layer between them. Claude Code generated SVG files for plotting, reviewed photos of the results, produced and signed 2 drawings, and wrote about what it learned.",
+  "key_points": [
+    "Claude Code generated SVG files that were plotted on paper",
+    "Photos of the plots were pasted back into the Claude Code session",
+    "Claude produced and signed 2 drawings and wrote a related post"
+  ],
+  "why_it_matters": "Shows how coding agents can drive physical creative tools through a human-mediated loop.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Shows creative human-AI collaboration with a physical drawing tool",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://harmonique.one/posts/i-gave-claude-access-to-my-pen-plotter",
@@ -33,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:56Z"
 }

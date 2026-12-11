@@ -1,15 +1,26 @@
 {
   "id": "s-971f28b9a8dc",
   "slug": "show-hn-tetrisbench-gemini-flash-reaches-66-win-rate-on-tetris-against",
-  "title": "Show HN: TetrisBench – Gemini Flash reaches 66% win rate on Tetris against Opus",
+  "title": "TetrisBench: Gemini Flash hits 66% win rate versus Opus",
   "date": "2026-01-26T18:42:40Z",
   "category": "models",
   "tags": [
-    "gemini"
+    "gemini flash",
+    "opus",
+    "tetrisbench"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to tetrisbench.com, Gemini Flash reaches a 66% win rate on Tetris against Opus in a benchmark called TetrisBench. The project appeared as a Show HN post.",
+  "key_points": [
+    "TetrisBench compares models playing Tetris",
+    "Gemini Flash posted a 66% win rate against Opus"
+  ],
+  "why_it_matters": "Game benchmarks give another concrete way to compare sequential model performance.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A public game benchmark adds another measurable model comparison point",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tetrisbench.com/tetrisbench/",
@@ -28,6 +39,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:04Z"
 }

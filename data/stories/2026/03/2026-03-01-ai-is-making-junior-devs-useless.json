@@ -1,15 +1,24 @@
 {
   "id": "s-b72931b19719",
   "slug": "ai-is-making-junior-devs-useless",
-  "title": "AI is making junior devs useless",
+  "title": "AI is leaving junior developers with little to do",
   "date": "2026-03-01T13:49:21Z",
-  "category": "research",
+  "category": "society",
   "tags": [
     "aws"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Be a Better Dev argues that AI is pushing junior developers toward irrelevance on software teams. The claim is framed around day-to-day engineering practice.",
+  "key_points": [
+    "Be a Better Dev says AI undercuts junior developer roles",
+    "The claim is cast in everyday software engineering terms"
+  ],
+  "why_it_matters": "Teams that rely on junior talent face pressure to rethink training and entry-level work.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "The story centers on junior developers losing useful work to AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://beabetterdev.com/2026/03/01/ai-is-making-junior-devs-useless/",
@@ -32,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

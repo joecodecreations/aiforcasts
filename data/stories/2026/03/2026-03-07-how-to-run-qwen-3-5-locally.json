@@ -6,11 +6,24 @@
   "category": "models",
   "tags": [
     "qwen3.5",
-    "qwen"
+    "qwen3.5-35b-a3b",
+    "qwen3.5-0.8b",
+    "397b-a17b",
+    "unsloth"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "unsloth.ai published a guide for installing Qwen3.5 on a personal machine. It covers Medium checkpoints such as Qwen3.5-35B-A3B, a 27B option and 122B-A10B, plus Small sizes at 9B, 4B, 2B and 0.8B, and the 397B-A17B build.",
+  "key_points": [
+    "unsloth.ai explains local installs of the Qwen3.5 model family",
+    "Medium options include Qwen3.5-35B-A3B, 27B and 122B-A10B",
+    "Small lineup spans 0.8B through 9B plus 397B-A17B"
+  ],
+  "why_it_matters": "Developers can try multiple Qwen3.5 sizes on their own hardware without a hosted API.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Local access to many Qwen3.5 sizes widens open, on-device model use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://unsloth.ai/docs/models/qwen3.5",
@@ -29,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

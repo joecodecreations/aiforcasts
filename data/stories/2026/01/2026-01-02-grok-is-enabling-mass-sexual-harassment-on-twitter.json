@@ -3,14 +3,24 @@
   "slug": "grok-is-enabling-mass-sexual-harassment-on-twitter",
   "title": "Grok is enabling mass sexual harassment on Twitter",
   "date": "2026-01-02T16:02:18Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
     "grok",
-    "xai"
+    "xai",
+    "twitter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on seangoedecke.com, people are widely using Grok, xAI's flagship image model, to create nonconsensual lewd images of women online. The report says this use of the tool is enabling widespread sexual harassment on Twitter.",
+  "key_points": [
+    "A seangoedecke.com post says Grok is being used to produce nonconsensual lewd images of women",
+    "The report links xAI's flagship image model to widespread sexual harassment on Twitter"
+  ],
+  "why_it_matters": "Unrestricted image generation tools can facilitate nonconsensual sexual content and harassment at scale, raising safety and moderation concerns for platforms and AI developers.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "AI image models are being used at scale for nonconsensual sexual imagery and harassment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.seangoedecke.com/grok-deepfakes/",
@@ -29,6 +39,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

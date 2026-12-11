@@ -1,15 +1,27 @@
 {
   "id": "s-d7baae4d3f17",
   "slug": "anthropic-raises-30b-in-series-g-funding-at-380b-post-money-valuation",
-  "title": "Anthropic raises $30B in Series G funding at $380B post-money valuation",
+  "title": "Anthropic raises $30 billion in Series G at $380 billion valuation",
   "date": "2026-02-12T18:58:56Z",
   "category": "funding",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "gic",
+    "coatue"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic closed a $30 billion Series G at a $380 billion post-money valuation, led by GIC and Coatue. The company cites $14 billion in run-rate revenue and more than 500 customers each spending over $1 million a year.",
+  "key_points": [
+    "Series G brings in $30 billion at a $380 billion post-money valuation",
+    "GIC and Coatue led the round",
+    "Run-rate revenue is $14 billion with 500-plus customers above $1 million yearly"
+  ],
+  "why_it_matters": "The raise gives Anthropic a much larger war chest to compete on frontier AI models and products.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "A $380 billion valuation concentrates vast capital in one AI lab",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
@@ -28,6 +40,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:56Z"
 }

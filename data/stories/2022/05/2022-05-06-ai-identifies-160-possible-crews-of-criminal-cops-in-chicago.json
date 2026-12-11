@@ -1,14 +1,25 @@
 {
   "id": "s-e19679af210a",
   "slug": "ai-identifies-160-possible-crews-of-criminal-cops-in-chicago",
-  "title": "AI Identifies 160 Possible 'Crews' of Criminal Cops in Chicago",
+  "title": "AI identifies 160 possible crews of criminal cops in Chicago",
   "date": "2022-05-06T03:35:05Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "chicago"
+  ],
+  "summary": "According to VICE, an AI system flagged 160 possible crews of criminal officers in Chicago. The flagged groups make up under 4 percent of the city's force while representing a quarter of complaints, settlements, and shootings.",
+  "key_points": [
+    "AI flagged 160 possible criminal officer crews in Chicago",
+    "Those groups are under 4 percent of the force",
+    "They account for a quarter of complaints, settlements, and shootings"
+  ],
+  "why_it_matters": "Police oversight bodies gain a data-driven way to focus on clusters tied to outsized harm.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Analysis targets officer groups linked to a large share of harm",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.vice.com/en/article/93bpb7/ai-identifies-160-possible-crews-of-criminal-cops-in-chicago",
@@ -31,6 +42,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:30Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:42Z"
 }

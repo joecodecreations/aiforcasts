@@ -4,10 +4,22 @@
   "title": "Atlassian to cut roughly 1,600 jobs in pivot to AI",
   "date": "2026-03-11T22:29:42Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "atlassian",
+    "reuters"
+  ],
+  "summary": "According to Reuters, Atlassian plans to cut roughly 1,600 jobs as it pivots to AI. The report frames the reductions as part of that strategic shift.",
+  "key_points": [
+    "Atlassian plans to cut roughly 1,600 jobs",
+    "Reuters links the cuts to a pivot toward AI"
+  ],
+  "why_it_matters": "Workers and buyers see how AI strategy can drive large staffing cuts at software firms.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Large AI-linked layoffs point to job losses for workers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/technology/atlassian-lay-off-about-1600-people-pivot-ai-2026-03-11/",
@@ -26,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:03Z"
 }

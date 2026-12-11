@@ -1,13 +1,25 @@
 {
   "id": "s-a641bbcb3eab",
   "slug": "what-is-agentic-engineering",
-  "title": "What is agentic engineering?",
+  "title": "Simon Willison explains agentic engineering",
   "date": "2026-03-16T01:07:47Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "simon willison",
+    "agentic engineering patterns"
+  ],
+  "summary": "Simon Willison published an entry in his Agentic Engineering Patterns series explaining the concept of agentic engineering. The piece defines the term for software practitioners.",
+  "key_points": [
+    "Simon Willison wrote an overview of agentic engineering",
+    "The piece is part of the Agentic Engineering Patterns series"
+  ],
+  "why_it_matters": "Clear definitions give engineers shared vocabulary as agent-driven software development practices become more common.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Documenting engineering patterns helps developers build and manage AI agents more reliably.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/",
@@ -26,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

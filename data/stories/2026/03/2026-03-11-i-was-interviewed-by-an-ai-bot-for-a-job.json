@@ -1,13 +1,26 @@
 {
   "id": "s-4628b3f3f4ef",
   "slug": "i-was-interviewed-by-an-ai-bot-for-a-job",
-  "title": "I was interviewed by an AI bot for a job",
+  "title": "Verge reporter sits through AI bot job interviews",
   "date": "2026-03-11T18:17:30Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "the verge",
+    "hayden field"
+  ],
+  "summary": "AI reporter Hayden Field of The Verge went through job interviews run by AI bots. Field tried three different systems to see how they work as AI-led hiring becomes more common.",
+  "key_points": [
+    "Hayden Field of The Verge tested AI-run job interviews",
+    "Field tried three different kinds of interview bots",
+    "AI-led hiring interviews are becoming more common"
+  ],
+  "why_it_matters": "Job seekers and employers need to know how automated interviews actually treat candidates.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "AI-run hiring interviews shift screening away from human judgment for applicants.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theverge.com/featured-video/892850/i-was-interviewed-by-an-ai-bot-for-a-job",
@@ -30,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:03Z"
 }

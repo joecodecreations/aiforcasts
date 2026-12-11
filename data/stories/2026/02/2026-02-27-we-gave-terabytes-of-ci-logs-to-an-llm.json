@@ -1,13 +1,24 @@
 {
   "id": "s-506fa53971bf",
   "slug": "we-gave-terabytes-of-ci-logs-to-an-llm",
-  "title": "We gave terabytes of CI logs to an LLM",
+  "title": "Engineering team connects AI agent to terabytes of CI logs",
   "date": "2026-02-27T15:41:13Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "clickhouse"
+  ],
+  "summary": "A post on mendral.com describes giving an AI agent a SQL interface to query billions of continuous integration log lines stored in ClickHouse. The system ingests, stores, and queries 1.5 billion log lines each week, making terabytes of CI logs accessible to an LLM.",
+  "key_points": [
+    "An AI agent was given a SQL interface to query CI logs in ClickHouse",
+    "The setup ingests, stores, and queries 1.5 billion log lines per week"
+  ],
+  "why_it_matters": "Connecting AI agents to large log databases through SQL shows a practical way engineering teams can analyze high-volume operational data.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Using AI agents to query large log volumes helps engineering teams inspect complex software systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.mendral.com/blog/llms-are-good-at-sql",
@@ -30,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:30Z"
 }

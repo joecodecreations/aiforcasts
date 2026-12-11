@@ -1,17 +1,25 @@
 {
   "id": "s-b59873d5231e",
   "slug": "show-hn-semble-code-search-for-agents-that-uses-98-fewer-tokens-than",
-  "title": "Show HN: Semble – Code search for agents that uses 98% fewer tokens than grep",
+  "title": "Semble trims token cost of agent code lookup by 98% versus grep",
   "date": "2026-05-17T15:37:07Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "semble",
+    "minishlab",
+    "github"
+  ],
+  "summary": "MinishLab released Semble, a tool aimed at helping software agents locate code while burning far fewer tokens. Versus a grep-plus-read workflow it claims a 99% cut in token use, and a Show HN post cites a 98% reduction against grep alone.",
+  "key_points": [
+    "MinishLab published Semble on GitHub for agent-oriented code lookup",
+    "Token use drops 99% versus grep combined with file reads",
+    "A Show HN listing cites a 98% savings against plain grep"
+  ],
+  "why_it_matters": "Lower token use can make agent coding workflows cheaper and faster for developers.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source code search tool drastically reduces token usage, making AI agents cheaper and more efficient",
+    "score": 20,
+    "why": "Open tool cuts agent search cost and widens practical coding use",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:46Z"
 }

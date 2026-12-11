@@ -1,16 +1,24 @@
 {
   "id": "s-cd1aa8fc5ba3",
   "slug": "the-100b-megadeal-between-openai-and-nvidia-is-on-ice",
-  "title": "The $100B megadeal between OpenAI and Nvidia is on ice",
+  "title": "OpenAI and Nvidia $100 billion deal is on ice",
   "date": "2026-01-31T00:02:30Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "openai",
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A $100 billion deal between OpenAI and Nvidia has been put on ice, according to a report from The Wall Street Journal.",
+  "key_points": [
+    "The Wall Street Journal reports a $100 billion OpenAI and Nvidia deal is on ice"
+  ],
+  "why_it_matters": "A pause in a $100 billion arrangement between a leading AI lab and its primary chip supplier could affect compute expansion plans.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "A paused corporate deal has unclear long-term effects on AI safety or access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wsj.com/tech/ai/the-100-billion-megadeal-between-openai-and-nvidia-is-on-ice-aa3025e3",
@@ -29,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:43Z"
 }

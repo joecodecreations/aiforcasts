@@ -1,15 +1,25 @@
 {
   "id": "s-0e1d07c06579",
   "slug": "your-brain-on-chatgpt-accumulation-of-cognitive-debt-when-using-an-ai",
-  "title": "Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant",
+  "title": "MIT Media Lab study examines cognitive debt from using ChatGPT",
   "date": "2026-01-21T22:41:45Z",
-  "category": "biology",
+  "category": "research",
   "tags": [
+    "mit media lab",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers at the MIT Media Lab studied the neural and behavioral effects of using large language models such as ChatGPT to write essays. The study divided participants into 3 groups, including an LLM group and a search engine group, to examine what the authors call cognitive debt.",
+  "key_points": [
+    "MIT Media Lab researchers examined neural and behavioral effects of LLM-assisted essay writing",
+    "Participants were split into 3 groups, including LLM and search engine users"
+  ],
+  "why_it_matters": "Measuring how AI writing assistants affect cognition helps educators and users weigh productivity against potential learning trade-offs.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Evidence of cognitive debt suggests heavy reliance on AI assistants could weaken human thinking skills.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.media.mit.edu/publications/your-brain-on-chatgpt/",
@@ -28,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:58Z"
 }

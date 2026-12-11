@@ -1,15 +1,28 @@
 {
   "id": "s-a0b0652627fc",
   "slug": "show-hn-anos-a-hand-written-100kib-microkernel-for-x86-64-and-risc-v",
-  "title": "Show HN: Anos – a hand-written ~100KiB microkernel for x86-64 and RISC-V",
+  "title": "Anos is a hand-written 100KiB microkernel for x86-64 and RISC-V",
   "date": "2026-04-04T06:58:03Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "anos",
+    "github",
+    "x86-64",
+    "risc-v",
+    "roscopeco"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer published Anos, a hand-written operating system microkernel of roughly 100KiB supporting x86-64 and RISC-V architectures, according to a GitHub repository under roscopeco/anos.",
+  "key_points": [
+    "Anos is a hand-written microkernel measuring roughly 100KiB",
+    "The open-source operating system targets x86-64 and RISC-V and is hosted on GitHub"
+  ],
+  "why_it_matters": "Compact open-source microkernels give systems developers a lightweight, readable codebase for experimenting on x86-64 and RISC-V hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open-source, lightweight microkernels expand transparent systems software for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/roscopeco/anos",
@@ -32,6 +45,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:08Z"
 }

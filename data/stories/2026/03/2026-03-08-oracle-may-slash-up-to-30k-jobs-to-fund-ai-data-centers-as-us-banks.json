@@ -1,15 +1,27 @@
 {
   "id": "s-d3c047e64d81",
   "slug": "oracle-may-slash-up-to-30k-jobs-to-fund-ai-data-centers-as-us-banks",
-  "title": "Oracle may slash up to 30k jobs to fund AI data-centers as US banks retreat",
+  "title": "Oracle may cut up to 30k jobs to fund AI data centers",
   "date": "2026-03-08T15:37:32Z",
   "category": "hardware",
   "tags": [
-    "oracle"
+    "oracle",
+    "cerner",
+    "td cowen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Oracle is weighing cuts of as many as 30,000 jobs and a sale of Cerner to ease money pressure and pay for AI data centers, investment bank TD Cowen warns, according to CIO. The same report notes US banks are pulling back.",
+  "key_points": [
+    "Oracle may cut as many as 30,000 jobs for AI data-center costs",
+    "A Cerner sale is under review to ease financial pressure",
+    "TD Cowen flagged the plan as US banks retreat"
+  ],
+  "why_it_matters": "AI data-center spending can push large employers into deep job cuts and asset sales.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Tens of thousands of possible job cuts to fund AI infrastructure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cio.com/article/4125103/oracle-may-slash-up-to-30000-jobs-to-fund-ai-data-center-expansion-as-us-banks-retreat.html",
@@ -32,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

@@ -1,16 +1,29 @@
 {
   "id": "s-b219e6953947",
   "slug": "advancing-science-and-math-with-gpt-5-2",
-  "title": "Advancing science and math with GPT-5.2",
+  "title": "OpenAI says GPT-5.2 reaches new highs on math and science tests",
   "date": "2025-12-11T00:00:00Z",
   "category": "math",
   "tags": [
+    "openai",
     "gpt-5.2",
-    "openai"
+    "gpqa diamond",
+    "frontiermath"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to OpenAI, GPT-5.2 now leads the company's lineup on mathematical and scientific tasks, with fresh peak scores on GPQA Diamond and FrontierMath. The lab says those gains show up in actual research work. Examples include cracking an open theoretical question and producing dependable mathematical proofs.",
+  "key_points": [
+    "OpenAI ranks GPT-5.2 as its top model for math and science work",
+    "Fresh peak scores reported on GPQA Diamond and FrontierMath",
+    "The model solved an open theoretical question, OpenAI says",
+    "It also produced dependable mathematical proofs in research settings"
+  ],
+  "why_it_matters": "Stronger math and science models can help researchers tackle open problems and check proofs more quickly.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Math and science gains plus an open theoretical problem solved",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/gpt-5-2-for-science-and-math/",
@@ -33,6 +46,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:33Z"
 }

@@ -1,13 +1,28 @@
 {
   "id": "s-17e09300af78",
   "slug": "show-hn-localgpt-a-local-first-ai-assistant-in-rust-with-persistent",
-  "title": "Show HN: LocalGPT – A local-first AI assistant in Rust with persistent memory",
+  "title": "LocalGPT is a local-first AI assistant in Rust with persistent memory",
   "date": "2026-02-08T01:26:38Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "localgpt",
+    "rust",
+    "open world format",
+    "github"
+  ],
+  "summary": "LocalGPT is a local-first AI assistant written in Rust with persistent memory, published on GitHub under localgpt-app/localgpt. According to GitHub, the desktop application uses the Open World Format to turn documents, songs, and screenplays into navigable 3D environments that users and coding agents can edit together.",
+  "key_points": [
+    "LocalGPT is a desktop app built in Rust with persistent memory",
+    "It converts documents, songs, and screenplays into walkable 3D worlds using the Open World Format",
+    "Users and coding agents can collaboratively edit the generated worlds"
+  ],
+  "why_it_matters": "Local-first assistants give users more control over their data while experimenting with new collaborative interfaces for AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Local-first open-source assistants expand user privacy and control over AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/localgpt-app/localgpt",
@@ -30,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:45Z"
 }

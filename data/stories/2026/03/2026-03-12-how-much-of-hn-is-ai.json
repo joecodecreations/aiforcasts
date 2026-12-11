@@ -1,13 +1,25 @@
 {
   "id": "s-7feb6b70eb8c",
   "slug": "how-much-of-hn-is-ai",
-  "title": "How much of HN is AI?",
+  "title": "AI accounts for 62% of HN as of September 2026",
   "date": "2026-03-12T01:15:40Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hn",
+    "substack"
+  ],
+  "summary": "AI represents 62% of HN as of September 2026, according to a Substack post. That share rose from roughly 40% in February.",
+  "key_points": [
+    "AI makes up 62% of HN as of September 2026, according to a Substack analysis",
+    "The share increased from about 40% in February"
+  ],
+  "why_it_matters": "The rising share of AI posts shows how heavily artificial intelligence dominates discussion in developer communities.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Growing developer attention reflects rapid adoption, though it also signals heavy concentration on one topic.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lcamtuf.substack.com/p/how-much-of-hn-is-ai",
@@ -30,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

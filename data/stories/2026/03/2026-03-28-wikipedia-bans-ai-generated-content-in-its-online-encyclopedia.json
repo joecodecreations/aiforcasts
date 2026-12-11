@@ -4,10 +4,21 @@
   "title": "Wikipedia bans AI-generated content in its online encyclopedia",
   "date": "2026-03-28T16:34:04Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wikipedia"
+  ],
+  "summary": "According to The Guardian, Wikipedia has banned AI-generated content from its online encyclopedia. Two exceptions remain: AI may still be used for translations and for minor copy edits.",
+  "key_points": [
+    "Wikipedia bans AI-generated content from its encyclopedia",
+    "Exceptions remain for translations and minor copy edits"
+  ],
+  "why_it_matters": "Editors and readers get clearer rules on when machine-written text may appear on Wikipedia.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Limits machine-written encyclopedia text while allowing narrow editing uses",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/mar/27/wikipedia-bans-ai",
@@ -30,6 +41,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:59Z"
 }

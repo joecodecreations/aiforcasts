@@ -1,15 +1,25 @@
 {
   "id": "s-64a003065548",
   "slug": "glm-5-1-towards-long-horizon-tasks",
-  "title": "GLM-5.1: Towards Long-Horizon Tasks",
+  "title": "z.ai introduces GLM-5.1 for long-horizon tasks",
   "date": "2026-04-07T16:32:15Z",
   "category": "models",
   "tags": [
+    "z.ai",
     "glm-5.1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "z.ai published an announcement on April 7, 2026 introducing GLM-5.1, with a focus on long-horizon tasks, according to the company's release.",
+  "key_points": [
+    "z.ai announced GLM-5.1 on April 7, 2026",
+    "The release focuses on long-horizon tasks"
+  ],
+  "why_it_matters": "Models aimed at long-horizon tasks are relevant to teams building agents that handle multi-step work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A new model targeting longer tasks represents routine progress in AI capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://z.ai/blog/glm-5.1",
@@ -28,6 +38,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:39Z"
 }

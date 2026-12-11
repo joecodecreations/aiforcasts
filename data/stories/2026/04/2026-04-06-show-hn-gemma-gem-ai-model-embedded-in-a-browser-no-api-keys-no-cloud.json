@@ -1,17 +1,30 @@
 {
   "id": "s-3c327702b564",
   "slug": "show-hn-gemma-gem-ai-model-embedded-in-a-browser-no-api-keys-no-cloud",
-  "title": "Show HN: Gemma Gem – AI model embedded in a browser – no API keys, no cloud",
+  "title": "Gemma Gem runs Google's Gemma 4 locally inside a web browser",
   "date": "2026-04-06T00:14:37Z",
   "category": "open-source",
   "tags": [
-    "gemma",
+    "gemma gem",
     "google",
-    "gemma-4"
+    "gemma 4",
+    "webgpu",
+    "github",
+    "kessler"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Gemma Gem embeds Google's Gemma 4 model directly in a web browser using WebGPU, according to its repository under kessler/gemma-gem. The software operates locally on a user's device without requiring cloud services or API keys, keeping user data on the machine.",
+  "key_points": [
+    "Gemma Gem runs Google's Gemma 4 model on-device through WebGPU",
+    "The browser-based tool requires no cloud connection or API keys",
+    "User data remains on the local machine rather than being sent externally"
+  ],
+  "why_it_matters": "Running models locally in a browser lowers barriers to private AI use without relying on cloud providers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Local browser execution improves user privacy and reduces reliance on centralized cloud services.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/kessler/gemma-gem",
@@ -34,6 +47,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:50Z"
 }

@@ -7,13 +7,17 @@
   "tags": [
     "samsung"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Samsung reached a last-minute agreement with its union that avoided an 18-day strike, Quartz reports. The South Korean chipmaker unlocked a $26.6 billion payout pool, with chip workers set for an average $340k bonus as AI-related profits climb.",
+  "key_points": [
+    "Chip workers are due an average $340k bonus",
+    "A $26.6 billion payout pool followed a last-minute union deal",
+    "The agreement averted an 18-day strike at Samsung"
+  ],
+  "why_it_matters": "AI-driven chip profits are translating into large worker bonuses and labor settlements at Samsung.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "AI hardware profits translate into large financial bonuses for semiconductor workers",
+    "score": 25,
+    "why": "AI chip profits fund large worker bonuses and help avert a strike",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:07Z"
 }

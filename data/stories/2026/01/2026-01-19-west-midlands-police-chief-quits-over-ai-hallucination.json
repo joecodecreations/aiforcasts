@@ -5,11 +5,23 @@
   "date": "2026-01-19T14:54:02Z",
   "category": "society",
   "tags": [
+    "west midlands",
+    "craig guildford",
     "microsoft"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Craig Guildford quit as West Midlands police chief after an AI hallucination, The Register reports. A ban on Israeli fans followed a Microsoft match report, and he had told MPs the force did not use AI before learning that it had.",
+  "key_points": [
+    "Craig Guildford quit as West Midlands police chief over an AI hallucination",
+    "A ban on Israeli fans followed a Microsoft match report",
+    "He told MPs the force did not use AI, then learned it had"
+  ],
+  "why_it_matters": "Flawed AI output in policing can drive wrongful decisions and weaken public trust.",
+  "outlook": {
+    "side": "bad",
+    "score": -60,
+    "why": "An AI hallucination shaped policing while officials denied AI use to lawmakers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2026/01/19/copper_chief_cops_it_after/",
@@ -32,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:19Z"
 }

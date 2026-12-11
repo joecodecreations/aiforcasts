@@ -1,18 +1,30 @@
 {
   "id": "s-41c9723e074e",
   "slug": "launch-hn-runanywhere-yc-w26-faster-ai-inference-on-apple-silicon",
-  "title": "Launch HN: RunAnywhere (YC W26) – Faster AI Inference on Apple Silicon",
+  "title": "RunAnywhere launches faster AI inference tool for Apple Silicon",
   "date": "2026-03-10T17:14:52Z",
   "category": "open-source",
   "tags": [
-    "apple",
-    "glm-5.3",
+    "runanywhere",
+    "apple silicon",
+    "glm-5.3-flash",
     "deepseek",
-    "gemma"
+    "gemma",
+    "yc w26"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Y Combinator Winter 2026 startup RunAnywhere has launched a tool for faster AI inference on Apple Silicon, according to its GitHub repository RunanywhereAI/wally. The software supports running open-source models including GLM-5.3-flash, DeepSeek, and Gemma.",
+  "key_points": [
+    "RunAnywhere is part of the YC W26 cohort",
+    "The RunanywhereAI/wally repository targets faster inference on Apple Silicon",
+    "Supported open-source models include GLM-5.3-flash, DeepSeek, and Gemma"
+  ],
+  "why_it_matters": "Faster local inference on Apple Silicon makes it easier for developers and users to run open-source models on personal hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Faster local inference for open-source models broadens access and reduces reliance on centralized cloud providers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/RunanywhereAI/rcli",
@@ -35,6 +47,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:26Z"
 }

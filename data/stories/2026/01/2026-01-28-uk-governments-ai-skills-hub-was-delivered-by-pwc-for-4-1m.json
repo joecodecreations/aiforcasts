@@ -1,13 +1,26 @@
 {
   "id": "s-bdd4d99417d0",
   "slug": "uk-governments-ai-skills-hub-was-delivered-by-pwc-for-4-1m",
-  "title": "UK Government’s ‘AI Skills Hub’ was delivered by PwC for £4.1M",
+  "title": "UK government paid PwC £4.1 million for the AI Skills Hub",
   "date": "2026-01-28T23:16:12Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pwc",
+    "ai skills hub",
+    "uk"
+  ],
+  "summary": "Consultancy firm PwC built Britain’s AI Skills Hub for the government, according to Mahad Kalam. The project cost £4.1 million.",
+  "key_points": [
+    "PwC built Britain’s government AI Skills Hub",
+    "The project cost £4.1 million"
+  ],
+  "why_it_matters": "Public money for AI workforce training is going to large consultancies such as PwC.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Public spending aims to expand AI skills through a named training hub",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mahadk.com/posts/ai-skills-hub",
@@ -30,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:41Z"
 }

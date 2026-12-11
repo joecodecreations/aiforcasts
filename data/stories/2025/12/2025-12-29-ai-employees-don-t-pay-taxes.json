@@ -3,11 +3,23 @@
   "slug": "ai-employees-don-t-pay-taxes",
   "title": "AI employees don't pay taxes",
   "date": "2025-12-29T22:28:53Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "alec.is",
+    "typescript"
+  ],
+  "summary": "A post published on alec.is examines the issue that AI workers do not pay taxes. The piece is written by a principal software engineer who specializes in TypeScript development, media systems, and building custom browsers.",
+  "key_points": [
+    "The article on alec.is argues that AI workers do not contribute tax revenue",
+    "The author is a principal software engineer experienced in TypeScript and browser engineering"
+  ],
+  "why_it_matters": "Shifting human jobs to automated systems could affect how governments collect tax revenue from labor.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Replacing human workers with untaxed AI systems could strain public tax revenue.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://alec.is/posts/ai-employees-dont-pay-taxes/",
@@ -26,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

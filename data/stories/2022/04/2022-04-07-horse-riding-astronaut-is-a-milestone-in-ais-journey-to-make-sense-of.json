@@ -1,16 +1,24 @@
 {
   "id": "s-89999126132b",
   "slug": "horse-riding-astronaut-is-a-milestone-in-ais-journey-to-make-sense-of",
-  "title": "Horse-riding astronaut is a milestone in AI’s journey to make sense of the world",
+  "title": "OpenAI image generator marks milestone and prompts questions on intelligence",
   "date": "2022-04-07T00:37:51Z",
-  "category": "funding",
+  "category": "models",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "OpenAI’s newest image-generating system, demonstrated with a picture of an astronaut riding a horse, marks a notable step in how AI interprets the world, according to MIT Technology Review. The publication noted that the system also prompts broader discussion about how intelligence is defined.",
+  "key_points": [
+    "OpenAI built a new image-generating AI highlighted by a horse-riding astronaut image",
+    "MIT Technology Review said the system raises questions about the meaning of intelligence"
+  ],
+  "why_it_matters": "Rapid progress in image generation is pushing researchers and the public to reconsider how machine intelligence is evaluated.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Improved visual generation shows steady progress in how AI systems represent concepts.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.technologyreview.com/2022/04/06/1049061/dalle-openai-gpt3-ai-agi-multimodal-image-generation/",
@@ -33,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:20Z"
 }

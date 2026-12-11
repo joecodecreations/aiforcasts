@@ -5,11 +5,22 @@
   "date": "2026-03-01T07:36:52Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic is offering a way to move to Claude without rebuilding an AI setup from scratch. Preferences, projects, and context from other providers can come along so prior work stays useful.",
+  "key_points": [
+    "Anthropic supports moving existing AI setups into Claude",
+    "Preferences, projects, and context can transfer over",
+    "Users keep prior work instead of rebuilding from zero"
+  ],
+  "why_it_matters": "Teams considering Claude can migrate with less loss of prompts, projects, and settings.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Easier provider switching lowers lock-in and migration cost for users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/import-memory",
@@ -32,6 +43,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

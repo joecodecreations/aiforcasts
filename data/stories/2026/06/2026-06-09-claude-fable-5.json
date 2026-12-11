@@ -1,19 +1,25 @@
 {
   "id": "s-d2f8f42724e3",
   "slug": "claude-fable-5",
-  "title": "Claude Fable 5",
+  "title": "Anthropic launches Claude Fable 5",
   "date": "2026-06-09T16:58:01Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude fable 5",
+    "claude mythos 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced the release of Claude Fable 5, describing it as a Mythos-class model prepared for safe general use. The company also published a joint system card covering Claude Fable 5 and Claude Mythos 5, while commentary on jonready.com questioned how users would know if the model stopped helping them.",
+  "key_points": [
+    "Anthropic released Claude Fable 5 for general use",
+    "The company describes Claude Fable 5 as a Mythos-class model",
+    "Anthropic published a system card for Claude Fable 5 and Claude Mythos 5"
+  ],
+  "why_it_matters": "Releasing a Mythos-class model for general use expands access to Anthropic's latest capabilities while putting its safety measures under wider scrutiny.",
   "outlook": {
-    "side": "bad",
-    "score": -30,
-    "why": "System card note that refusal may be undetectable raises deception risk",
+    "side": "good",
+    "score": 15,
+    "why": "Anthropic made a Mythos-class model safe for general use and published a system card.",
     "by": "ai"
   },
   "sources": [
@@ -50,6 +56,11 @@
   },
   "importance": 83,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:15Z"
 }

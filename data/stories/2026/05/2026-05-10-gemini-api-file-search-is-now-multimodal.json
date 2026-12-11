@@ -3,17 +3,22 @@
   "slug": "gemini-api-file-search-is-now-multimodal",
   "title": "Gemini API File Search is now multimodal",
   "date": "2026-05-10T03:22:02Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "google",
+    "gemini api",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has updated its Gemini API File Search tool to support multimodal capabilities. According to Google, the changes are designed to help developers build efficient multimodal file retrieval systems more easily.",
+  "key_points": [
+    "Google added multimodal support to the Gemini API File Search tool",
+    "The update aims to simplify building efficient multimodal file retrieval systems for developers"
+  ],
+  "why_it_matters": "Multimodal file retrieval in the Gemini API lowers the technical barrier for developers building search tools across mixed media.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Adds multimodal file search to the Gemini API, expanding developer capabilities",
+    "why": "Adding multimodal file search makes developer tools more capable and easier to build with.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:24Z"
 }

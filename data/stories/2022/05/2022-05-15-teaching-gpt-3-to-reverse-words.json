@@ -7,10 +7,19 @@
   "tags": [
     "gpt-3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "GPT-3 handles demanding work such as drafting prose and condensing text well, yet struggles when asked to flip the letters of a word. A post on X explains that the model processes language differently from people, which creates that blind spot. Training it to reason step by step lets it work around the weakness and reverse words far more reliably.",
+  "key_points": [
+    "GPT-3 drafts and summarizes well but fails at word reversal",
+    "The model processes text differently from human readers",
+    "Stepwise reasoning helps it overcome the reversal gap"
+  ],
+  "why_it_matters": "Builders can close surprising skill gaps in models by teaching them to reason.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Reasoning methods help GPT-3 fix a clear, concrete capability gap.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/npew/status/1525900849888866307",
@@ -33,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:19Z"
 }

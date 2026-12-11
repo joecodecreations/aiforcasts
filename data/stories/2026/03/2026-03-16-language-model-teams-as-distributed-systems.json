@@ -4,10 +4,23 @@
   "title": "Language model teams as distributed systems",
   "date": "2026-03-16T17:19:13Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "llm-teams"
+  ],
+  "summary": "An arXiv paper treats groups of large language models as distributed systems. Solo models still hit ceilings on reasoning, memory, and speed, which has pushed work on multi-model collaboration. The authors seek clearer rules for when collaboration helps, how large a group should be, and how organization changes outcomes.",
+  "key_points": [
+    "arXiv frames multi-model groups through a distributed-systems lens",
+    "Solo models face ceilings on reasoning, memory, and speed",
+    "Authors seek rules for team size and how layout shapes results"
+  ],
+  "why_it_matters": "Builders of multi-agent systems get firmer criteria for when adding models actually improves results.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clarifies when multi-model setups beat a single model",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2603.12229",
@@ -26,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

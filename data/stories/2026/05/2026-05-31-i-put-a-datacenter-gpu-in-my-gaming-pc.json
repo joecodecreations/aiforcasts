@@ -1,21 +1,25 @@
 {
   "id": "s-41167ca9bb22",
   "slug": "i-put-a-datacenter-gpu-in-my-gaming-pc",
-  "title": "I put a datacenter GPU in my gaming PC",
+  "title": "Hobbyist fits a datacenter GPU into a gaming PC for £200",
   "date": "2026-05-31T13:53:16Z",
   "category": "hardware",
   "tags": [
-    "data-centers",
-    "claude-sonnet-4.6",
-    "claude"
+    "claude sonnet 4.6",
+    "tymscar blog"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Tymscar Blog, a writer installed a server-class graphics card in a consumer gaming machine after improvising cooling with jumper wires because the board would not seat on a standard motherboard. The setup now hosts an AI system that matches Claude Sonnet 4.6 on published tests, at a cost of £200.",
+  "key_points": [
+    "A datacenter GPU was installed in a consumer gaming PC",
+    "Cooling used improvised jumper-wire fan wiring",
+    "Local model scores level with Claude Sonnet 4.6 on benchmarks",
+    "Total spend reported as £200"
+  ],
+  "why_it_matters": "Low-cost datacenter GPUs in home PCs can put strong local models within reach of individual builders.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Hobbyist datacenter GPU access expands personal AI compute capability",
+    "score": 20,
+    "why": "Cheap used datacenter GPUs enable strong local models for hobbyists",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:21Z"
 }

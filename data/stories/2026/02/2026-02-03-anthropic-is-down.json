@@ -1,15 +1,26 @@
 {
   "id": "s-0841ff869c90",
   "slug": "anthropic-is-down",
-  "title": "Anthropic is Down",
+  "title": "Datadog reports Anthropic service disruption via Updog",
   "date": "2026-02-03T15:48:03Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "datadog",
+    "updog"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Datadog’s Updog tool flags that Anthropic is down, based on impact seen across Datadog’s customer base. The alert is presented without relying on status page updates.",
+  "key_points": [
+    "Updog by Datadog signals an Anthropic outage",
+    "Detection draws on customer impact rather than status pages"
+  ],
+  "why_it_matters": "Teams that depend on Anthropic may face downtime without official status confirmation.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Reported Anthropic downtime disrupts users of its AI services",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://updog.ai/status/anthropic",
@@ -32,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:06Z"
 }

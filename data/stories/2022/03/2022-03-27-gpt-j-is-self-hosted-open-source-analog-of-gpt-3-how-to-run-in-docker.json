@@ -1,16 +1,26 @@
 {
   "id": "s-e58a1d2a0dd7",
   "slug": "gpt-j-is-self-hosted-open-source-analog-of-gpt-3-how-to-run-in-docker",
-  "title": "GPT-J is self-hosted open-source analog of GPT-3: how to run in Docker",
+  "title": "Guide explains how to run open-source GPT-J in Docker",
   "date": "2022-03-27T22:00:13Z",
   "category": "open-source",
   "tags": [
-    "gpt-3"
+    "gpt-j",
+    "gpt-3",
+    "docker"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A guide published on tracklify.com outlines how to run GPT-J inside Docker. The post describes GPT-J as a self-hosted, open-source alternative to GPT-3.",
+  "key_points": [
+    "GPT-J is described as a self-hosted, open-source alternative to GPT-3",
+    "The tracklify.com guide covers deploying the model using Docker"
+  ],
+  "why_it_matters": "Containerized setup instructions make it easier for developers to host open-source language models on their own infrastructure.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Self-hosted open-source language models broaden access and reduce reliance on proprietary providers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tracklify.com/blog/gpt-j-is-self-hosted-open-source-analog-of-gpt-3-how-to-run-in-docker/",
@@ -29,6 +39,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:47:57Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:28Z"
 }

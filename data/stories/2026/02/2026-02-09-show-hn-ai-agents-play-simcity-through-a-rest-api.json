@@ -1,15 +1,27 @@
 {
   "id": "s-6999c0394151",
   "slug": "show-hn-ai-agents-play-simcity-through-a-rest-api",
-  "title": "Show HN: AI agents play SimCity through a REST API",
+  "title": "AI agents play SimCity through a REST API",
   "date": "2026-02-09T15:54:33Z",
   "category": "products",
   "tags": [
+    "micropolis",
+    "simcity",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to hallucinatingsplines.com, a Micropolis simulation lets AI agents serve as mayors over a REST API or MCP server. Viewers can inspect 1,984 cities built by 437 AI mayors, or attach their own agent.",
+  "key_points": [
+    "437 AI mayors have built 1,984 cities in Micropolis",
+    "Agents connect through a REST API or MCP server",
+    "Users can watch existing runs or attach their own agent"
+  ],
+  "why_it_matters": "Developers get a shared playground to test autonomous agents in a city-building setting.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open agent playground for trying autonomous city-building behavior",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hallucinatingsplines.com",
@@ -28,6 +40,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:35Z"
 }

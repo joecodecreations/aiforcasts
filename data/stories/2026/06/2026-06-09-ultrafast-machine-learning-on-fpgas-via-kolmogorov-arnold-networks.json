@@ -3,15 +3,21 @@
   "slug": "ultrafast-machine-learning-on-fpgas-via-kolmogorov-arnold-networks",
   "title": "Ultrafast machine learning on FPGAs via Kolmogorov-Arnold Networks",
   "date": "2026-06-09T19:21:45Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "fpga",
+    "kolmogorov-arnold networks"
+  ],
+  "summary": "According to aarushgupta.io, machine learning can run ultrafast on FPGAs by using Kolmogorov-Arnold Networks.",
+  "key_points": [
+    "Report covers ultrafast machine learning on FPGAs",
+    "The approach uses Kolmogorov-Arnold Networks"
+  ],
+  "why_it_matters": "Faster FPGA-based models could change how specialized and edge AI systems are built.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "Faster FPGA machine learning advances efficient compute for science and apps",
+    "score": 20,
+    "why": "Points to faster machine learning on specialized FPGA hardware",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

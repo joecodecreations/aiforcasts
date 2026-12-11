@@ -1,19 +1,23 @@
 {
   "id": "s-6633908f65ea",
   "slug": "cursor-introduces-composer-2-5",
-  "title": "Cursor Introduces Composer 2.5",
+  "title": "Cursor introduces Composer 2.5",
   "date": "2026-05-18T17:20:43Z",
   "category": "products",
   "tags": [
-    "cursor"
+    "cursor",
+    "composer-2.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cursor launched Composer 2.5, calling it a clear step up from Composer 2. The update focuses on stronger reasoning and steadier conduct on extended agentic work.",
+  "key_points": [
+    "Cursor released Composer 2.5 after Composer 2",
+    "Gains target long-horizon agentic coding tasks"
+  ],
+  "why_it_matters": "Cursor users get a newer coding model aimed at longer multi-step agent jobs.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Coding assistant product update aims to boost developer productivity",
+    "score": 15,
+    "why": "A routine model upgrade improves agentic coding behavior.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

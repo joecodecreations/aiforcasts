@@ -4,14 +4,22 @@
   "title": "Liquid AI reveals 8B-A1B MoE trained on 38T",
   "date": "2026-05-29T16:19:54Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "liquid ai",
+    "lfm2.5-8b-a1b",
+    "moe"
+  ],
+  "summary": "Liquid AI has introduced LFM2.5-8B-A1B, a Mixture of Experts model meant to run on-device after training on 38T. It lists a 128K context window, quick tool calling, and solid scores on AI benchmarks.",
+  "key_points": [
+    "Liquid AI released LFM2.5-8B-A1B, an 8B-A1B MoE",
+    "The model was trained on 38T for on-device use",
+    "It offers 128K context and fast tool calling"
+  ],
+  "why_it_matters": "On-device MoE options let builders run capable agents without sending every request to the cloud.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "Efficient 8B MoE model launch advances capable, lighter open models",
+    "score": 25,
+    "why": "On-device MoE with long context expands capable local AI",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:19Z"
 }

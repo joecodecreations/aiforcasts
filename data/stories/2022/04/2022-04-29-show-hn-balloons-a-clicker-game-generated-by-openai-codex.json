@@ -6,12 +6,23 @@
   "category": "products",
   "tags": [
     "openai",
+    "openai codex",
+    "balloons",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A developer with beta access to OpenAI Codex used the engine to create Balloons, a working clicker game, and shared it as a Show HN project.",
+  "key_points": [
+    "Balloons is a clicker game produced with OpenAI Codex",
+    "The maker had beta access to the Codex engine",
+    "The project was posted as a Show HN demo"
+  ],
+  "why_it_matters": "Codex building a playable game shows how coding models change who can ship software.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Codex enabling a finished game demo widens access to software creation",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.shawnmatthewcrawford.com/balloons-the-balloon-clicker-game.html",
@@ -34,6 +45,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

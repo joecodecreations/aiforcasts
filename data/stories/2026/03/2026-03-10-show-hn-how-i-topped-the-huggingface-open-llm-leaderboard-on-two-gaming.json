@@ -1,15 +1,25 @@
 {
   "id": "s-f1892942d74f",
   "slug": "show-hn-how-i-topped-the-huggingface-open-llm-leaderboard-on-two-gaming",
-  "title": "Show HN: How I topped the HuggingFace open LLM leaderboard on two gaming GPUs",
+  "title": "HuggingFace open LLM leaderboard topped on two gaming GPUs",
   "date": "2026-03-10T13:18:55Z",
   "category": "hardware",
   "tags": [
-    "hugging-face"
+    "huggingface",
+    "david noel ng"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a Show HN post by David Noel Ng, the author reached the top of the HuggingFace open LLM leaderboard using two gaming GPUs.",
+  "key_points": [
+    "David Noel Ng reports topping the HuggingFace open LLM leaderboard",
+    "The run relied on two gaming GPUs"
+  ],
+  "why_it_matters": "Builders see that competitive open-model results can come from consumer-grade GPU setups.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open leaderboard win on consumer GPUs points to cheaper access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dnhkng.github.io/posts/rys/",
@@ -32,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:56Z"
 }

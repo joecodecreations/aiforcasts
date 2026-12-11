@@ -1,16 +1,25 @@
 {
   "id": "s-08b4a13d4c02",
   "slug": "github-backs-down-kills-copilot-pull-request-ads-after-backlash",
-  "title": "GitHub backs down, kills Copilot pull-request ads after backlash",
+  "title": "GitHub ends Copilot pull-request ads after backlash",
   "date": "2026-03-31T05:11:24Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "github",
     "copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub has discontinued Copilot pull-request advertisements following user criticism, according to The Register. A product manager acknowledged that allowing Copilot to modify other users' pull requests was a mistake.",
+  "key_points": [
+    "GitHub removed Copilot pull-request ads following user backlash",
+    "A GitHub product manager said letting Copilot alter others' pull requests was the wrong call"
+  ],
+  "why_it_matters": "Developer pushback shows that intrusive AI promotions inside collaborative code workflows face strong resistance.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "User pushback successfully stopped intrusive AI-driven changes to collaborative software workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2026/03/30/github_copilot_ads_pull_requests/",
@@ -33,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

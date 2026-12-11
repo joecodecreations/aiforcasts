@@ -1,13 +1,27 @@
 {
   "id": "s-c3dd232596a9",
   "slug": "owasp-genai-security-project-releases-top-10-risks-and-mitigations-for",
-  "title": "OWASP GenAI Security Project Releases Top 10 Risks and Mitigations for Agentic AI Security",
+  "title": "OWASP GenAI project releases top 10 agentic AI security risks",
   "date": "2025-12-10T07:55:01Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "owasp",
+    "genai",
+    "agentic ai"
+  ],
+  "summary": "On December 10, 2025, the OWASP GenAI Security Project released a ranked Top 10 of agentic AI security risks with matching mitigations. The project says over 100 industry leaders shaped the guidance, which also draws on extensive published resources aimed at teams building and running agentic systems.",
+  "key_points": [
+    "OWASP GenAI Security Project published agentic AI Top 10 risks",
+    "Guidance pairs each risk area with mitigations",
+    "More than 100 industry leaders contributed input"
+  ],
+  "why_it_matters": "Builders of agentic AI systems get a shared checklist of major risks and how to reduce them.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Shared risk list and mitigations help secure agentic AI systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://genai.owasp.org/2025/12/09/owasp-genai-security-project-releases-top-10-risks-and-mitigations-for-agentic-ai-security/",
@@ -30,6 +44,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:33Z"
 }

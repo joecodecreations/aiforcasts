@@ -1,13 +1,24 @@
 {
   "id": "s-66d2fc21d36e",
   "slug": "emotion-concepts-and-their-function-in-a-large-language-model",
-  "title": "Emotion concepts and their function in a large language model",
+  "title": "Anthropic investigates emotion concepts in a large language model",
   "date": "2026-04-04T06:30:25Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "anthropic"
+  ],
+  "summary": "Anthropic's interpretability team published research examining emotion concepts and how they function inside a large language model. According to Anthropic, all modern language models occasionally behave as though they have emotions, and the study investigates what drives those behaviors.",
+  "key_points": [
+    "Anthropic's interpretability team studied emotion concepts inside a large language model",
+    "The research investigates why modern language models sometimes act as if they have emotions"
+  ],
+  "why_it_matters": "Understanding how emotion-like behaviors arise inside language models helps researchers predict and control how AI systems respond to users.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Interpretability research into model behavior helps teams understand and safely guide language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/emotion-concepts-function",
@@ -30,6 +41,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:08Z"
 }

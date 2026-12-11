@@ -4,14 +4,19 @@
   "title": "Biohub releases a world model of protein biology",
   "date": "2026-06-04T03:12:05Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "biohub"
+  ],
+  "summary": "Biohub has released an open world model of protein biology, according to the organization. Biohub says the open AI models support broad scientific applications, including speeding up the design of therapeutic molecules.",
+  "key_points": [
+    "Biohub released an open world model focused on protein biology",
+    "The models are intended for scientific work such as designing therapeutic molecules faster"
+  ],
+  "why_it_matters": "Open protein models can help biomedical researchers design potential treatments more quickly without building foundational models from scratch.",
   "outlook": {
     "side": "good",
-    "score": 75,
-    "why": "Protein biology world model accelerates scientific discovery in life sciences",
+    "score": 45,
+    "why": "Open protein biology models can accelerate therapeutic molecule design and medical research.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

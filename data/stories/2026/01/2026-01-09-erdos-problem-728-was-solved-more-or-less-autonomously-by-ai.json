@@ -1,13 +1,26 @@
 {
   "id": "s-f5642c8b4925",
   "slug": "erdos-problem-728-was-solved-more-or-less-autonomously-by-ai",
-  "title": "“Erdos problem #728 was solved more or less autonomously by AI”",
+  "title": "Erdos problem #728 was solved more or less autonomously by AI",
   "date": "2026-01-09T22:39:15Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "erdos",
+    "mathstodon"
+  ],
+  "summary": "Mathstodon reports that AI tools largely solved Erdos problem #728 on their own, following feedback after a first try. The answer matched the problem's intent as the Erdos problem website community reconstructed it, and to available knowledge had not shown up in prior literature.",
+  "key_points": [
+    "Erdos problem #728 was largely solved by AI with limited human feedback",
+    "The solution matched the problem spirit reconstructed by the community",
+    "The result was not known to appear in existing literature"
+  ],
+  "why_it_matters": "It marks progress toward AI that can tackle open mathematics problems with little human guidance.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "AI largely solved an open Erdos problem with limited human feedback",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mathstodon.xyz/@tao/115855840223258103",
@@ -26,6 +39,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:53Z"
 }

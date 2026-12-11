@@ -4,10 +4,22 @@
   "title": "How AI impacts skill formation",
   "date": "2026-01-30T07:06:47Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv study finds AI help can raise productivity across professional work, especially for novices, while leaving unclear how that help shapes the skills needed to supervise AI. The authors use randomized experiments to test whether heavy reliance on AI for unfamiliar tasks weakens skill acquisition.",
+  "key_points": [
+    "AI assistance can boost productivity especially for novice workers",
+    "Effects on skills needed to supervise AI remain unclear",
+    "Randomized experiments test whether heavy AI reliance weakens learning"
+  ],
+  "why_it_matters": "If AI use undercuts skill building, workplaces and schools must rethink how novices learn oversight.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Heavy AI reliance for unfamiliar work may weaken skill acquisition.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2601.20245",
@@ -26,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:39Z"
 }

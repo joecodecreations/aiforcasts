@@ -1,13 +1,25 @@
 {
   "id": "s-fa83462e6745",
   "slug": "voxtral-transcribe-2",
-  "title": "Voxtral Transcribe 2",
+  "title": "Mistral AI introduces Voxtral Transcribe 2",
   "date": "2026-02-04T15:08:17Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mistral ai",
+    "voxtral transcribe 2"
+  ],
+  "summary": "Mistral AI has announced Voxtral Transcribe 2, according to the company. Mistral AI offers an enterprise platform for customizing, fine-tuning, and deploying AI assistants, autonomous agents, and multimodal systems using open models.",
+  "key_points": [
+    "Mistral AI announced Voxtral Transcribe 2",
+    "Mistral AI provides an enterprise platform for fine-tuning and deploying open multimodal models and agents"
+  ],
+  "why_it_matters": "New transcription models from open-model providers give enterprises more options for building customizable audio workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New open-model offerings broaden enterprise access to customizable transcription and multimodal tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/voxtral-transcribe-2",
@@ -30,6 +42,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:47Z"
 }

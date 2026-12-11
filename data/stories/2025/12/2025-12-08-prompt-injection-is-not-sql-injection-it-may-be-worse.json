@@ -5,11 +5,23 @@
   "date": "2025-12-08T00:00:00Z",
   "category": "hacking",
   "tags": [
-    "prompt-injection"
+    "national cyber security centre",
+    "prompt injection",
+    "sql injection"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The National Cyber Security Centre warns that prompt injection and SQL injection differ in important ways. Ignoring those differences can undermine mitigations, and the centre says prompt injection may be worse.",
+  "key_points": [
+    "National Cyber Security Centre compared prompt injection with SQL injection",
+    "Key differences can undermine mitigations if ignored",
+    "The centre says prompt injection may be worse"
+  ],
+  "why_it_matters": "Teams securing LLM apps must treat prompt injection as its own threat, not a SQL analogue.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Prompt injection may be harder to mitigate than SQL injection",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
@@ -32,6 +44,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:33Z"
 }

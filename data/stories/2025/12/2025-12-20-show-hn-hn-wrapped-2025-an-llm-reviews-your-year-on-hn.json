@@ -1,13 +1,26 @@
 {
   "id": "s-51002e61d7c4",
   "slug": "show-hn-hn-wrapped-2025-an-llm-reviews-your-year-on-hn",
-  "title": "Show HN: HN Wrapped 2025 - an LLM reviews your year on HN",
+  "title": "HN Wrapped 2025 uses an LLM to review your Hacker News year",
   "date": "2025-12-20T13:39:47Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "hacker news",
+    "hn wrapped",
+    "kadoa"
+  ],
+  "summary": "Kadoa’s HN Wrapped 2025 offers a Hacker News year in review generated with an LLM. The project was shared as a Show HN, summarizing a user’s year on the site.",
+  "key_points": [
+    "HN Wrapped 2025 summarizes a user’s Hacker News year with an LLM",
+    "Built by Kadoa and shared as a Show HN project"
+  ],
+  "why_it_matters": "Lets Hacker News users get an automated recap of their 2025 activity.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Light LLM year-in-review tool for a developer community",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://hn-wrapped.kadoa.com?year=2025",
@@ -30,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:46Z"
 }

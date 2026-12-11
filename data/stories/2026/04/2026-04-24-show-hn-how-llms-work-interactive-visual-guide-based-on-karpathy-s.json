@@ -1,21 +1,24 @@
 {
   "id": "s-b739e490450f",
   "slug": "show-hn-how-llms-work-interactive-visual-guide-based-on-karpathy-s",
-  "title": "Show HN: How LLMs Work – Interactive visual guide based on Karpathy's lecture",
+  "title": "Interactive visual guide explains large language models using Andrej Karpathy's lecture",
   "date": "2026-04-24T06:48:53Z",
   "category": "models",
   "tags": [
-    "andrej-karpathy",
-    "claude",
-    "claude-code"
+    "andrej karpathy",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer published a single-file interactive website on ynarwal.github.io that visually explains how large language models work. The creator downloaded the transcript from Andrej Karpathy's \"Intro to Large Language Models\" lecture and used Claude Code to build the entire HTML page. The site is intended as a reference for revisiting the lecture's concepts.",
+  "key_points": [
+    "The interactive guide is built as a single HTML file on ynarwal.github.io",
+    "Its material draws from Andrej Karpathy's Intro to Large Language Models lecture transcript",
+    "The creator used Claude Code to generate the complete website from the transcript"
+  ],
+  "why_it_matters": "Coding agents allow individual developers to quickly turn technical lectures into interactive educational tools.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Interactive visual guide makes language model mechanics accessible to learners",
+    "score": 20,
+    "why": "AI coding tools helped turn a technical lecture into an accessible educational guide.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:04Z"
 }

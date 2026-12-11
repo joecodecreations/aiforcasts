@@ -1,13 +1,26 @@
 {
   "id": "s-262150707add",
   "slug": "show-hn-amla-sandbox-wasm-bash-shell-sandbox-for-ai-agents",
-  "title": "Show HN: Amla Sandbox – WASM bash shell sandbox for AI agents",
+  "title": "Amla Sandbox: WASM bash shell sandbox for AI agents",
   "date": "2026-01-30T14:34:32Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "amla-sandbox",
+    "wasm"
+  ],
+  "summary": "Amla Sandbox runs model-generated code inside a WebAssembly environment with a bash-like shell. Agents may use only the tools and limits a developer defines. It installs with pip as amla-sandbox and needs no Docker, subprocess, or SaaS.",
+  "key_points": [
+    "WASM sandbox runs LLM-generated code with a bash-like shell",
+    "Agents may call only developer-supplied tools under set constraints",
+    "Installs via pip as amla-sandbox without Docker, subprocess, or SaaS"
+  ],
+  "why_it_matters": "Teams can confine agent-generated code locally without Docker or a hosted service.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Constrained local sandboxes make agent-run code safer to execute.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/amlalabs/amla-sandbox",
@@ -30,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:39Z"
 }

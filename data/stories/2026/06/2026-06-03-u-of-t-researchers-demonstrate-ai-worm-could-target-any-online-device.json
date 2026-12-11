@@ -3,15 +3,23 @@
   "slug": "u-of-t-researchers-demonstrate-ai-worm-could-target-any-online-device",
   "title": "U of T researchers demonstrate AI worm could target any online device",
   "date": "2026-06-03T03:47:21Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "university of toronto",
+    "ai worm"
+  ],
+  "summary": "Researchers at the University of Toronto have identified a new type of AI worm that lowers the cost and expands the reach of cyberattacks. According to the University of Toronto, attackers can create the threat using free AI models, and any internet-connected device could be vulnerable. The team noted that existing cybersecurity defenses are not prepared to stop it.",
+  "key_points": [
+    "University of Toronto researchers demonstrated a new type of AI-powered worm",
+    "Attackers can build the cyberthreat using free AI models at lower cost",
+    "Any device connected to the internet is a potential target",
+    "Existing cybersecurity defenses are not yet prepared to counter the threat"
+  ],
+  "why_it_matters": "Security teams and device makers face a cheaper, broader class of automated attacks that current defenses cannot yet block.",
   "outlook": {
     "side": "bad",
-    "score": -75,
-    "why": "Researchers show an AI worm that could target any online device",
+    "score": -45,
+    "why": "Free AI models enabling worms that bypass current defenses increase cybersecurity risks.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:49Z"
 }

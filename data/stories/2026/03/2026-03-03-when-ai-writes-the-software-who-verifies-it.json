@@ -1,13 +1,21 @@
 {
   "id": "s-010e830c3b24",
   "slug": "when-ai-writes-the-software-who-verifies-it",
-  "title": "When AI writes the software, who verifies it?",
+  "title": "Post examines software verification when AI writes code",
   "date": "2026-03-03T16:34:53Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on leodemoura.github.io on March 3, 2026 examines the question of who is responsible for verifying software written by AI.",
+  "key_points": [
+    "The post on leodemoura.github.io focuses on verifying AI-generated software"
+  ],
+  "why_it_matters": "As AI generates more code, reliable verification becomes essential to prevent bugs and security flaws in production systems.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Focusing on software verification addresses reliability risks in AI-generated code.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://leodemoura.github.io/blog/2026/02/28/when-ai-writes-the-worlds-software.html",
@@ -26,6 +34,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:54Z"
 }

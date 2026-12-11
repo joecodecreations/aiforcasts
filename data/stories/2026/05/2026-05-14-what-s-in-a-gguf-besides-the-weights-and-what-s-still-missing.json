@@ -1,17 +1,24 @@
 {
   "id": "s-860620b88a84",
   "slug": "what-s-in-a-gguf-besides-the-weights-and-what-s-still-missing",
-  "title": "What's in a GGUF, besides the weights – and what's still missing?",
+  "title": "Guide examines GGUF metadata beyond model weights",
   "date": "2026-05-14T17:21:49Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "gguf",
+    "nobodywho"
+  ],
+  "summary": "A NobodyWho article reviews the GGUF format pieces needed to run a language model besides the weights. It covers which metadata must be read and used, and which elements remain incomplete.",
+  "key_points": [
+    "GGUF files carry metadata beyond raw language-model weights",
+    "Proper model runs require parsing that metadata correctly",
+    "The piece also flags gaps still missing from the format"
+  ],
+  "why_it_matters": "Developers who ship or run open models need clear GGUF metadata to load them reliably.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Technical open-format GGUF analysis supports local open-model packaging and use",
+    "score": 12,
+    "why": "Clearer GGUF metadata helps people run open language models correctly",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:37Z"
 }

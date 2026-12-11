@@ -3,11 +3,22 @@
   "slug": "proton-spam-and-the-ai-consent-problem",
   "title": "Proton spam and the AI consent problem",
   "date": "2026-01-23T07:01:29Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "proton"
+  ],
+  "summary": "According to dbushell.com, the author criticizes Proton over spam and an AI consent dispute with the email service. The post frames the clash as a consent problem tied to how the provider handles AI-related practices.",
+  "key_points": [
+    "dbushell.com post ties Proton spam issues to AI consent",
+    "Author frames the dispute around the email provider’s practices"
+  ],
+  "why_it_matters": "Email users need clear consent when providers apply AI to messages and spam filtering.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "AI consent dispute with an email provider signals weak user control",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dbushell.com/2026/01/22/proton-spam/",
@@ -30,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

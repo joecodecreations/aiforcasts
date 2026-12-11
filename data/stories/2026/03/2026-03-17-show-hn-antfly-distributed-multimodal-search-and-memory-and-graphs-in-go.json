@@ -1,13 +1,29 @@
 {
   "id": "s-8bb1bed43d28",
   "slug": "show-hn-antfly-distributed-multimodal-search-and-memory-and-graphs-in-go",
-  "title": "Show HN: Antfly: Distributed, Multimodal Search and Memory and Graphs in Go",
+  "title": "Antfly introduces a Go database for distributed multimodal search and graphs",
   "date": "2026-03-17T15:45:15Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "antfly",
+    "go",
+    "termite",
+    "github"
+  ],
+  "summary": "A developer has released Antfly on GitHub as a Go-based database and search tool built for distributed workloads. The software unifies vector, graph, and full-text querying to support multimodal search and memory across local development setups or smaller deployments. It packages a single binary with Termite, an integrated service that provides native machine learning inference.",
+  "key_points": [
+    "Antfly is written in Go and published on GitHub for distributed document storage and querying",
+    "The system handles full-text, vector, and graph queries alongside multimodal search and memory tasks",
+    "Developers can run it as a single binary for local work or small-scale deployments",
+    "An integrated service named Termite handles built-in machine learning inference"
+  ],
+  "why_it_matters": "Combining multiple search modes and native inference into one Go binary simplifies building and deploying AI applications that need multimodal retrieval and memory.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source tools that bundle search, memory, and inference make AI infrastructure simpler and more accessible for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/antflydb/antfly",
@@ -30,6 +46,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:10Z"
 }

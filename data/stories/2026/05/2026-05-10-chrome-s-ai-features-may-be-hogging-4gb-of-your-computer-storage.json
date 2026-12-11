@@ -4,14 +4,22 @@
   "title": "Chrome's AI features may be hogging 4GB of your computer storage",
   "date": "2026-05-10T15:22:46Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "chrome",
+    "the verge",
+    "google"
+  ],
+  "summary": "According to The Verge, Chrome's AI features may be using about 4GB of local storage. The report says users can take steps to remove that data.",
+  "key_points": [
+    "The Verge reports Chrome AI features may use about 4GB of storage",
+    "Users can delete the related data",
+    "The storage impact is tied to built-in Chrome AI features"
+  ],
+  "why_it_matters": "People short on disk space may need to clear Chrome AI data or turn related features off.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "Built-in browser AI features consume substantial local storage without clear benefit to all users",
+    "why": "Built-in Chrome AI features may consume about 4GB of local storage.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

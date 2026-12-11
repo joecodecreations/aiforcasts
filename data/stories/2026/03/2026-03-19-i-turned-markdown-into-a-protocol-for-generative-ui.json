@@ -1,13 +1,25 @@
 {
   "id": "s-c1b9d756f36b",
   "slug": "i-turned-markdown-into-a-protocol-for-generative-ui",
-  "title": "I turned Markdown into a protocol for generative UI",
+  "title": "Developer turns Markdown into a protocol for generative UI",
   "date": "2026-03-19T13:42:14Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "markdown"
+  ],
+  "summary": "Fabian Kübler built a generative UI protocol using Markdown, according to a post by the developer. The setup lets an AI assistant create reactive interfaces such as forms, streaming data, and callbacks during a conversation by combining Markdown code fences with a mount() UI primitive.",
+  "key_points": [
+    "Fabian Kübler uses Markdown code fences to drive generative user interfaces",
+    "The system relies on a mount() UI primitive for reactive components",
+    "Supported elements include forms, callbacks, and streaming data inside conversations"
+  ],
+  "why_it_matters": "Lightweight Markdown protocols could make it easier for developers to embed interactive interfaces directly inside AI chat assistants.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Simpler interface protocols can make AI assistants more useful and accessible for everyday software tasks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fabian-kuebler.com/posts/markdown-agentic-ui/",
@@ -30,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:20Z"
 }

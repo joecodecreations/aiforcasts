@@ -1,16 +1,26 @@
 {
   "id": "s-e4c730fe6d15",
   "slug": "deepseek-v3-2-release",
-  "title": "DeepSeek-V3.2 Release",
+  "title": "DeepSeek releases DeepSeek-V3.2 and DeepSeek-V3.2-Speciale",
   "date": "2025-12-01T00:00:00Z",
   "category": "models",
   "tags": [
+    "deepseek",
     "deepseek-v3.2",
-    "deepseek"
+    "deepseek-v3.2-speciale"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek has released DeepSeek-V3.2 alongside DeepSeek-V3.2-Speciale, according to the company. Both are reasoning-first AI models designed specifically for agentic workflows.",
+  "key_points": [
+    "DeepSeek launched DeepSeek-V3.2 and DeepSeek-V3.2-Speciale",
+    "Both models are built with a reasoning-first focus for AI agents"
+  ],
+  "why_it_matters": "Developers building AI agents gain new reasoning-focused model options from DeepSeek.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New reasoning models expand options for developers building capable AI agents.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://api-docs.deepseek.com/news/news251201/",
@@ -29,6 +39,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:20Z"
 }

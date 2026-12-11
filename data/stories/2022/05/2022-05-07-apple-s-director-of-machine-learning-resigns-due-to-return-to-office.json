@@ -1,17 +1,27 @@
 {
   "id": "s-66cbf7753ceb",
   "slug": "apple-s-director-of-machine-learning-resigns-due-to-return-to-office",
-  "title": "Apple's director of machine learning resigns due to return to office work",
+  "title": "Apple's director of machine learning resigns over return-to-office work",
   "date": "2022-05-07T20:33:43Z",
   "category": "companies",
   "tags": [
     "apple",
+    "ian-goodfellow",
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Ian Goodfellow, Apple's director of machine learning, has resigned amid the company's return-to-office requirements, MacRumors reports, citing The Verge's Zoë Schiffer. He left a little over four years after joining Apple and had earlier been among Google's leading AI staff.",
+  "key_points": [
+    "Ian Goodfellow quit as Apple's machine learning director",
+    "Return-to-office rules drove the departure, per The Verge",
+    "He spent a little over four years at Apple after Google"
+  ],
+  "why_it_matters": "Apple loses a senior ML leader as office policy clashes with how AI teams prefer to work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "A top ML leader exits Apple over rigid office policy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.macrumors.com/2022/05/07/apple-director-of-machine-learning-resigns/",
@@ -34,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:42Z"
 }

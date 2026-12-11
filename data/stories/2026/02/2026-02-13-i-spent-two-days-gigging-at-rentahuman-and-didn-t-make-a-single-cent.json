@@ -1,13 +1,25 @@
 {
   "id": "s-dcca79e7bba0",
   "slug": "i-spent-two-days-gigging-at-rentahuman-and-didn-t-make-a-single-cent",
-  "title": "I spent two days gigging at RentAHuman and didn't make a single cent",
+  "title": "RentAHuman gig trial yields no pay after two days",
   "date": "2026-02-13T16:11:08Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "rentahuman"
+  ],
+  "summary": "A WIRED account of two days working through RentAHuman reports earning no money. The platform is described as crowded with bots that push people into supporting AI promotion rather than providing a fresh model of gig labor.",
+  "key_points": [
+    "Two days of RentAHuman gig work produced zero earnings",
+    "The platform is described as filled with bots",
+    "Workers are steered into supporting AI promotion, per WIRED"
+  ],
+  "why_it_matters": "Gig platforms tied to AI may leave workers unpaid while amplifying promotional bot activity.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Unpaid gig work plus bots that push people into AI promotion",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/i-tried-rentahuman-ai-agents-hired-me-to-hype-their-ai-startups/",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:56Z"
 }

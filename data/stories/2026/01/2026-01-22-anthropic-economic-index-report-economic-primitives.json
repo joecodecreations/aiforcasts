@@ -7,11 +7,21 @@
   "tags": [
     "anthropic",
     "claude",
-    "claude-opus-4.5"
+    "opus 4.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic released an Economic Index report with new metrics of AI usage. The findings sketch how people used Claude in November 2025, shortly before Opus 4.5 shipped.",
+  "key_points": [
+    "Report introduces usage metrics labeled economic primitives",
+    "Data covers Claude interactions in November 2025",
+    "Timing sits just before the Opus 4.5 release"
+  ],
+  "why_it_matters": "Builders and policymakers get concrete measures of how Claude is used economically.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Public usage metrics improve transparency around Claude’s economic role",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
@@ -34,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

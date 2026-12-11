@@ -4,14 +4,19 @@
   "title": "Using AI to write better code more slowly",
   "date": "2026-05-25T23:16:59Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "read the tea leaves"
+  ],
+  "summary": "An essay from Read the Tea Leaves argues for using AI tools to produce higher-quality code at a slower pace. The piece pushes back against a common approach of generating low-quality code quickly and opening large pull requests.",
+  "key_points": [
+    "Read the Tea Leaves advocates using AI to prioritize code quality over speed",
+    "The author criticizes workflows that rapidly generate low-quality code and large pull requests"
+  ],
+  "why_it_matters": "Software teams adopting AI coding tools face a trade-off between faster output and maintaining long-term code quality.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "AI used to improve code quality even when the workflow is deliberately slower",
+    "score": 10,
+    "why": "Encouraging careful, higher-quality AI coding practices supports more reliable software development.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:56Z"
 }

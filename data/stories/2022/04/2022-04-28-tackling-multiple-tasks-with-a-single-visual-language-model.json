@@ -1,14 +1,26 @@
 {
   "id": "s-80186ea5c3a7",
   "slug": "tackling-multiple-tasks-with-a-single-visual-language-model",
-  "title": "Tackling multiple tasks with a single visual language model",
+  "title": "Google DeepMind introduces Flamingo for many multimodal tasks",
   "date": "2022-04-28T15:17:00Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "google deepmind",
+    "flamingo"
+  ],
+  "summary": "Google DeepMind introduced Flamingo, a single visual language model aimed at many open-ended multimodal tasks. The lab reports leading few-shot learning results across that range of tasks.",
+  "key_points": [
+    "Flamingo is a visual language model from Google DeepMind",
+    "One model is meant to cover many open-ended multimodal tasks",
+    "DeepMind reports strong few-shot learning results with Flamingo"
+  ],
+  "why_it_matters": "One few-shot vision-language model can simplify building multimodal AI products.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "A stronger few-shot multimodal model expands practical vision-language use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.deepmind.com/blog/tackling-multiple-tasks-with-a-single-visual-language-model",
@@ -31,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

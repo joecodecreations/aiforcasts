@@ -1,13 +1,25 @@
 {
   "id": "s-eca43775800c",
   "slug": "mit-technology-review-has-confirmed-that-posts-on-moltbook-were-fake",
-  "title": "MIT Technology Review has confirmed that posts on Moltbook were fake",
+  "title": "MIT Technology Review confirms posts on Moltbook were fake",
   "date": "2026-02-08T09:58:31Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "mit technology review",
+    "moltbook"
+  ],
+  "summary": "MIT Technology Review confirmed that posts on Moltbook, a viral social network for bots, were fake. According to the publication, the incident reflects current public fascination with AI more than it demonstrates the trajectory of software agents.",
+  "key_points": [
+    "MIT Technology Review verified that posts on Moltbook were fabricated",
+    "Moltbook had gained viral attention as a social network for bots"
+  ],
+  "why_it_matters": "Fabricated bot activity can mislead observers and distort public understanding of what autonomous agents can currently do.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Fake bot activity fuels misinformation and distorts public perception of AI capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.technologyreview.com/2026/02/06/1132448/moltbook-was-peak-ai-theater/",
@@ -30,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:45Z"
 }

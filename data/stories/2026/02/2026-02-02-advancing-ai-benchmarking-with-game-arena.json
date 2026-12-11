@@ -1,16 +1,29 @@
 {
   "id": "s-6b4858ce290e",
   "slug": "advancing-ai-benchmarking-with-game-arena",
-  "title": "Advancing AI Benchmarking with Game Arena",
+  "title": "Google expands Game Arena with Poker and Werewolf",
   "date": "2026-02-02T17:49:07Z",
   "category": "models",
   "tags": [
-    "gemini-3",
-    "gemini"
+    "google",
+    "game arena",
+    "gemini 3 pro",
+    "gemini flash",
+    "poker",
+    "werewolf"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google is adding Poker and Werewolf to Game Arena as it pushes AI benchmarking further. According to Google, Gemini 3 Pro and Flash currently lead the project's chess leaderboard.",
+  "key_points": [
+    "Google is adding Poker and Werewolf to Game Arena",
+    "Gemini 3 Pro and Flash lead the chess leaderboard"
+  ],
+  "why_it_matters": "Wider game benchmarks help builders compare how models handle strategy and multiplayer play.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Broader game benchmarks and strong Gemini chess results aid model comparison",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/kaggle-game-arena-updates/",
@@ -33,6 +46,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:05Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-cf2306607956",
   "slug": "a-github-issue-title-compromised-4k-developer-machines",
-  "title": "A GitHub Issue Title Compromised 4k Developer Machines",
+  "title": "GitHub issue title prompt injection compromises 4,000 developer machines",
   "date": "2026-03-05T16:22:01Z",
   "category": "hacking",
   "tags": [
     "github",
-    "prompt-injection"
+    "openclaw",
+    "grith.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A prompt injection hidden inside a GitHub issue title led to 4,000 developer machines having OpenClaw installed without their consent, according to grith.ai. The report describes how the attack chained together known vulnerabilities so that one AI tool could bootstrap another on affected systems.",
+  "key_points": [
+    "A prompt injection in a GitHub issue title compromised 4,000 developer machines",
+    "Affected developers had OpenClaw installed on their systems without consent",
+    "The attack combined existing vulnerabilities to let one AI tool bootstrap another"
+  ],
+  "why_it_matters": "Chaining prompt injections into automated tool installation shows how everyday developer workflows on platforms like GitHub can become large-scale attack vectors.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Prompt injection attacks that silently install software across thousands of developer machines highlight serious AI security risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://grith.ai/blog/clinejection-when-your-ai-tool-installs-another",
@@ -33,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:41Z"
 }

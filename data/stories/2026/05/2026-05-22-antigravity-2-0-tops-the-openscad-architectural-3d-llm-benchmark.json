@@ -1,24 +1,29 @@
 {
   "id": "s-80d20b5bb703",
   "slug": "antigravity-2-0-tops-the-openscad-architectural-3d-llm-benchmark",
-  "title": "Antigravity 2.0 Tops the OpenSCAD Architectural 3D LLM Benchmark",
+  "title": "Antigravity 2.0 tops the OpenSCAD architectural 3D LLM benchmark",
   "date": "2026-05-22T10:38:26Z",
   "category": "models",
   "tags": [
-    "codex",
-    "claude-sonnet",
-    "claude",
-    "claude-opus",
-    "cursor",
-    "google"
+    "antigravity 2.0",
+    "google",
+    "openscad",
+    "modelrift",
+    "claude opus",
+    "codex 5.5 high"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to ModelRift, Google Antigravity 2.0 led a practical OpenSCAD LLM test built around a detailed Pantheon model. The field included Claude Opus, Claude Sonnet, Codex 5.5 High, Cursor Composer, and ModelRift itself.",
+  "key_points": [
+    "Google Antigravity 2.0 ranked first on the OpenSCAD architectural 3D LLM benchmark",
+    "Contenders included Claude Opus, Claude Sonnet, Codex 5.5 High, and Cursor Composer",
+    "The test used a detailed Pantheon model in OpenSCAD",
+    "ModelRift published the comparison"
+  ],
+  "why_it_matters": "Builders choosing coding agents for OpenSCAD and architectural 3D work gain a head-to-head ranking of leading models.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Model achieves top benchmark performance on 3D architectural CAD generation",
+    "score": 15,
+    "why": "A public benchmark helps builders pick stronger OpenSCAD coding agents",
     "by": "ai"
   },
   "sources": [
@@ -43,6 +48,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:07Z"
 }

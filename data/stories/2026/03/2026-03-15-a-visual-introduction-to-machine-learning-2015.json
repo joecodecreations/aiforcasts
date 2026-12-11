@@ -1,13 +1,23 @@
 {
   "id": "s-27d0897a82df",
   "slug": "a-visual-introduction-to-machine-learning-2015",
-  "title": "A Visual Introduction to Machine Learning (2015)",
+  "title": "A visual introduction to machine learning (2015)",
   "date": "2026-03-15T10:47:35Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "r2d3.us"
+  ],
+  "summary": "Published on r2d3.us, A Visual Introduction to Machine Learning uses animated data visualizations to explain how machine learning works. The 2015 guide introduces core concepts visually.",
+  "key_points": [
+    "The 2015 guide on r2d3.us explains machine learning through animated data visualizations"
+  ],
+  "why_it_matters": "Accessible visual explainers help non-specialists understand how machine learning systems make decisions.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clear visual explanations improve public understanding of how machine learning works.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://r2d3.us/visual-intro-to-machine-learning-part-1/",
@@ -30,6 +40,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

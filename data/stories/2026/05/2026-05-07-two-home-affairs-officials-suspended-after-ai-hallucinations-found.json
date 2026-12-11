@@ -1,17 +1,23 @@
 {
   "id": "s-64a84e7d6482",
   "slug": "two-home-affairs-officials-suspended-after-ai-hallucinations-found",
-  "title": "Two Home Affairs officials suspended after AI 'hallucinations' found",
+  "title": "Two Home Affairs officials suspended after AI hallucinations found",
   "date": "2026-05-07T19:38:36Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "department of home affairs"
+  ],
+  "summary": "Two Department of Home Affairs officials were suspended after AI hallucinations appeared in an updated white paper on citizenship, immigration, and refugee protection, according to The Citizen.",
+  "key_points": [
+    "AI hallucinations appeared in a Home Affairs white paper",
+    "The paper covered citizenship, immigration, and refugee protection",
+    "Two officials were suspended over the findings"
+  ],
+  "why_it_matters": "Faulty AI text in immigration policy drafts can mislead officials and the public.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "Officials suspended after AI hallucinations harmed government decision integrity",
+    "score": -45,
+    "why": "AI hallucinations in government policy papers risk real-world public harm",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:29Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-15315cc38e86",
   "slug": "the-codex-app",
-  "title": "The Codex App",
+  "title": "OpenAI introduces the Codex app for macOS",
   "date": "2026-02-02T18:02:48Z",
   "category": "products",
   "tags": [
-    "codex"
+    "openai",
+    "codex",
+    "macos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI introduced the Codex app for macOS, a dedicated workspace for AI-assisted coding and software development. According to OpenAI, the application supports multiple agents, parallel workflows, and long-running development tasks.",
+  "key_points": [
+    "OpenAI launched the Codex app for macOS",
+    "The app supports multiple coding agents, parallel workflows, and long-running tasks"
+  ],
+  "why_it_matters": "Dedicated multi-agent coding apps allow developers to run several automated software tasks at the same time.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Multi-agent coding tools can boost software developer productivity on complex projects.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-the-codex-app/",
@@ -32,6 +43,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:18Z"
 }

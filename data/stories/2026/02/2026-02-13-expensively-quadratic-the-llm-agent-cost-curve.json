@@ -1,13 +1,24 @@
 {
   "id": "s-7aa72ec9be83",
   "slug": "expensively-quadratic-the-llm-agent-cost-curve",
-  "title": "Expensively Quadratic: The LLM Agent Cost Curve",
+  "title": "LLM agent costs climb as cache reads grow quadratically",
   "date": "2026-02-13T07:44:50Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "llm"
+  ],
+  "summary": "An analysis on exe.dev argues that cache-read charges grow with the square of usage and overtake other expenses once agent chats run long. That cost curve is framed as a central problem for LLM agents.",
+  "key_points": [
+    "Cache reads scale quadratically in long agent sessions",
+    "Those reads dominate spending on extended agentic chats"
+  ],
+  "why_it_matters": "Builders of long-running agents face rapidly rising bills as conversation history grows.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Quadratic cache costs make long agent sessions increasingly expensive",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.exe.dev/expensively-quadratic",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:56Z"
 }

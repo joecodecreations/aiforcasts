@@ -1,13 +1,25 @@
 {
   "id": "s-4ac8052bd46f",
   "slug": "ai-got-the-blame-for-the-iran-school-bombing-the-truth-is-more-worrying",
-  "title": "AI got the blame for the Iran school bombing. The truth is more worrying",
+  "title": "Human decisions, not rogue LLMs, drove Iran school bombing targeting",
   "date": "2026-03-27T16:39:32Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "iran",
+    "the guardian"
+  ],
+  "summary": "According to The Guardian, rogue large language models played no role in the targeting of the Iran school bombing despite dominating news coverage. The report says human decisions made over many years led to the attack instead.",
+  "key_points": [
+    "The Guardian reports that rogue LLMs had no role in targeting the Iran school bombing",
+    "News coverage focused on AI even though human choices over many years drove the attack"
+  ],
+  "why_it_matters": "Misattributing military atrocities to AI can obscure human accountability in targeting and warfare decisions.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Blaming AI for military atrocities obscures human accountability in lethal targeting.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/news/2026/mar/26/ai-got-the-blame-for-the-iran-school-bombing-the-truth-is-far-more-worrying",
@@ -30,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:20Z"
 }

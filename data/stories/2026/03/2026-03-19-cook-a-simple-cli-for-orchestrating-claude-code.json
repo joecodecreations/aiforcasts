@@ -5,12 +5,20 @@
   "date": "2026-03-19T02:20:34Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "cook",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer has released Cook, a command-line interface designed to orchestrate Claude Code, according to a project page on rjcorwin.github.io.",
+  "key_points": [
+    "Cook is a lightweight command-line tool for managing Claude Code workflows"
+  ],
+  "why_it_matters": "Simple orchestration tools make it easier for developers to coordinate automated coding sessions with Claude Code.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Lightweight developer tools make coding assistants easier to manage and integrate.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rjcorwin.github.io/cook/",
@@ -29,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:20Z"
 }

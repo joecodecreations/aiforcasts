@@ -14,6 +14,12 @@
     "The tool now compares token counts for the same input across different models"
   ],
   "why_it_matters": "Developers building with Anthropic models can check how token counts vary across model versions before estimating usage or costs.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Developer utility adds side-by-side token comparison to help estimate model usage and costs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Apr/20/claude-token-counts/",

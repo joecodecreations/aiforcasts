@@ -1,16 +1,25 @@
 {
   "id": "s-0b542dff1f25",
   "slug": "show-hn-sweep-open-weights-1-5b-model-for-next-edit-autocomplete",
-  "title": "Show HN: Sweep, Open-weights 1.5B model for next-edit autocomplete",
+  "title": "Sweep releases open-weights 1.5B model for next-edit autocomplete",
   "date": "2026-01-21T23:22:40Z",
   "category": "open-source",
   "tags": [
-    "open-weights",
-    "hugging-face"
+    "sweep",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Sweep has released an open-weights 1.5B model built for next-edit autocomplete, according to Hugging Face. Developers can download the machine learning model, inspect its files, and run it directly through the platform.",
+  "key_points": [
+    "Sweep published an open-weights 1.5B model designed specifically for next-edit autocomplete",
+    "Model files are available to download, inspect, and run on Hugging Face"
+  ],
+  "why_it_matters": "A compact open-weights model for next-edit autocomplete gives developers a lightweight option they can download, inspect, and run.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-weights models expand developer access to compact coding tools without relying on closed platforms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/sweepai/sweep-next-edit-1.5B",
@@ -33,6 +42,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:58Z"
 }

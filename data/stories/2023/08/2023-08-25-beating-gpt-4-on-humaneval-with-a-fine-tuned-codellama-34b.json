@@ -1,0 +1,35 @@
+{
+  "id": "s-c996cbaf19da",
+  "slug": "beating-gpt-4-on-humaneval-with-a-fine-tuned-codellama-34b",
+  "title": "Beating GPT-4 on HumanEval with a fine-tuned CodeLlama-34B",
+  "date": "2023-08-25T22:08:23Z",
+  "category": "models",
+  "tags": [
+    "gpt-4",
+    "openai"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://www.phind.com/blog/code-llama-beats-gpt4",
+      "title": "Beating GPT-4 on HumanEval with a fine-tuned CodeLlama-34B",
+      "publisher": "phind.com",
+      "date": "2023-08-25T22:08:23Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37267597",
+    "hn_points": 813,
+    "hn_comments": 284,
+    "feed_ids": [],
+    "description": "Hi HN, We have fine-tuned CodeLlama-34B and CodeLlama-34B-Python on an internal Phind dataset that achieved 67.6% and 69.5% pass@1 on HumanEval, respectively. GPT-4 achieved 67%. To ensure result validity, we applied OpenAI's decontamination methodology to our dataset. The CodeLlama models released yesterday demonstrate impressive performance on HumanEval. - CodeLlama-34B achieved 48.8% pass@1…"
+  },
+  "importance": 50,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:09:22Z"
+}

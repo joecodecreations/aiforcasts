@@ -1,13 +1,24 @@
 {
   "id": "s-be91b475f05b",
   "slug": "ai-2014",
-  "title": "AI (2014)",
+  "title": "Sam Altman on naming AI as an overlooked tech trend",
   "date": "2026-03-20T11:10:17Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sam altman"
+  ],
+  "summary": "According to Sam Altman, a friend once asked which tech trend deserved attention yet was easy to overlook. Altman said he answered artificial intelligence with little hesitation at the time.",
+  "key_points": [
+    "Sam Altman recounts recommending artificial intelligence as a tech trend",
+    "The piece appears under the title AI (2014)"
+  ],
+  "why_it_matters": "Builders and investors still look to early Altman commentary for how AI was framed as a must-watch field.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Early focus on AI as a trend people should not ignore",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.samaltman.com/ai",
@@ -26,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:42Z"
 }

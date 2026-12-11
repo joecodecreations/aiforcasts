@@ -1,19 +1,24 @@
 {
   "id": "s-05299f9b7dcf",
   "slug": "google-and-pentagon-reportedly-agree-on-deal-for-any-lawful-use-of-ai",
-  "title": "Google and Pentagon reportedly agree on deal for 'any lawful' use of AI",
+  "title": "Google and Pentagon reportedly strike deal for any lawful AI use",
   "date": "2026-04-28T15:49:22Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "google"
+    "google",
+    "pentagon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Verge, Google and the Pentagon have reportedly agreed on a deal covering any lawful use of AI. A report from The Verge says the classified arrangement apparently gives Google no veto over how the government deploys its AI models.",
+  "key_points": [
+    "The Verge reports a Google-Pentagon AI deal",
+    "Terms reportedly cover any lawful AI use",
+    "Google apparently cannot veto government model use"
+  ],
+  "why_it_matters": "Defense access to commercial AI without a vendor veto shifts who controls high-stakes deployments.",
   "outlook": {
     "side": "bad",
-    "score": -72,
-    "why": "Pentagon deal for broad lawful AI use expands military and government AI deployment",
+    "score": -55,
+    "why": "Military AI access without vendor veto concentrates power and raises misuse risk.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:33Z"
 }

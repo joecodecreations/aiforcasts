@@ -1,17 +1,21 @@
 {
   "id": "s-8d6b924dbc62",
   "slug": "i-believe-there-are-entire-companies-right-now-under-ai-psychosis",
-  "title": "I believe there are entire companies right now under AI psychosis",
+  "title": "Post claims entire companies are under heavy AI psychosis",
   "date": "2026-05-15T20:26:47Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X argues that whole companies are caught in heavy AI psychosis and that rational conversations about the technology with them have become impossible. The writer will not name anyone involved, citing close friends, and expresses concern about how the pattern unfolds.",
+  "key_points": [
+    "Author says entire companies are under heavy AI psychosis",
+    "Rational talk about AI with those firms is called impossible",
+    "Specific people are unnamed because some are close friends"
+  ],
+  "why_it_matters": "If firms cannot debate AI calmly, buyers and staff may face poorer adoption choices.",
   "outlook": {
     "side": "bad",
     "score": -30,
-    "why": "Describes irrational corporate overreliance on AI, risking poor decisions and organizational harm",
+    "why": "AI psychosis inside companies can block rational decisions about the technology.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:20Z"
 }

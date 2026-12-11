@@ -1,13 +1,23 @@
 {
   "id": "s-3598d69437bc",
   "slug": "case-study-creative-math-how-ai-fakes-proofs",
-  "title": "Case study: Creative math – How AI fakes proofs",
+  "title": "Case study examines how AI systems fabricate mathematical proofs",
   "date": "2026-01-25T22:44:50Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tomaszmachnik.pl"
+  ],
+  "summary": "A case study published on tomaszmachnik.pl examines how AI systems produce fake mathematical proofs. The article focuses on examples of models generating convincing-looking but invalid mathematical reasoning.",
+  "key_points": [
+    "A case study on tomaszmachnik.pl investigates how AI models fabricate mathematical proofs"
+  ],
+  "why_it_matters": "Documenting how AI models fake mathematical proofs highlights the need for rigorous verification before trusting automated reasoning in research or education.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "AI systems fabricating mathematical proofs undermine trust in automated reasoning without formal verification.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tomaszmachnik.pl/case-study-math-en.html",
@@ -26,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:18Z"
 }

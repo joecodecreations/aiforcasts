@@ -4,14 +4,23 @@
   "title": "Different language models learn similar number representations",
   "date": "2026-04-24T14:34:23Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "transformers",
+    "lstms",
+    "linear rnns"
+  ],
+  "summary": "An arXiv study reports that language models trained on ordinary text encode numbers with periodic features, mainly at periods 2, 5, and 10. Transformers, Linear RNNs, LSTMs, and classical word embeddings all show period-T spikes in the Fourier domain, while only some of those systems learn a geometric version of the features. The authors describe this as a two-tiered hierarchy of number representations.",
+  "key_points": [
+    "Models learn number features with periods mainly at 2, 5, and 10",
+    "Transformers, Linear RNNs, LSTMs, and embeddings share period-T spikes",
+    "Only some architectures learn geometric forms of those features"
+  ],
+  "why_it_matters": "Shared number encodings across architectures help researchers interpret how language models handle numeric structure.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Interpretability research reveals shared internal number representations across language models",
+    "score": 25,
+    "why": "Cross-architecture findings clarify how models internally represent numbers",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:52Z"
 }

@@ -1,17 +1,27 @@
 {
   "id": "s-f4785204d6b8",
   "slug": "jellyfin-llm-ai-development-policy",
-  "title": "Jellyfin LLM/\"AI\" Development Policy",
+  "title": "Jellyfin publishes policy on LLM use in development",
   "date": "2026-01-28T21:42:03Z",
-  "category": "policy",
+  "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "jellyfin",
+    "claude code",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Jellyfin has posted a development policy on LLM and AI tooling, according to jellyfin.org. The note says assistants such as Claude Code and ChatGPT have become useful for newcomers and veterans alike, while warning that trade-offs remain.",
+  "key_points": [
+    "Jellyfin issued an official LLM and AI development policy",
+    "Claude Code and ChatGPT are cited as useful coding aids",
+    "The policy stresses trade-offs alongside the gains"
+  ],
+  "why_it_matters": "Open-source maintainers get a clear project stance on when AI coding tools are acceptable.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open project sets explicit rules for productive, cautious use of coding AIs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jellyfin.org/docs/general/contributing/llm-policies/",
@@ -34,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:41Z"
 }

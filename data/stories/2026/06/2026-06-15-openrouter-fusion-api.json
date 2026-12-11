@@ -1,19 +1,25 @@
 {
   "id": "s-28e6cc52c019",
   "slug": "openrouter-fusion-api",
-  "title": "Openrouter Fusion API",
+  "title": "Openrouter launches Fusion API for multi-model deliberation",
   "date": "2026-06-15T07:10:57Z",
-  "category": "science",
+  "category": "products",
   "tags": [
-    "openrouter"
+    "openrouter",
+    "fusion",
+    "fusion api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Openrouter’s Fusion API turns a prompt into a small multi-model deliberation, according to openrouter.ai. The model is free to use and offers a 1,000,000 token context window.",
+  "key_points": [
+    "Fusion converts a prompt into multi-model deliberation",
+    "The Fusion model is free to use",
+    "It supports a 1,000,000 token context window"
+  ],
+  "why_it_matters": "Developers get a free way to compare models on long-context prompts in one API call.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Routine Fusion API product launch widens model routing access",
+    "score": 20,
+    "why": "Free multi-model deliberation with a large context window widens access.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:54Z"
 }

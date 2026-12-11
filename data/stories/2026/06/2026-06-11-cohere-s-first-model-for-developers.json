@@ -1,19 +1,24 @@
 {
   "id": "s-3ee8b5417497",
   "slug": "cohere-s-first-model-for-developers",
-  "title": "Cohere's First Model for Developers",
+  "title": "Cohere releases North Mini Code, its first open-source coding model",
   "date": "2026-06-11T13:15:45Z",
   "category": "models",
   "tags": [
-    "cohere"
+    "cohere",
+    "north mini code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cohere introduced North Mini Code as its first open-source agentic coding model for developers. The company describes it as a 30B MoE system that codes strongly while running on minimal hardware.",
+  "key_points": [
+    "North Mini Code is Cohere's first open-source agentic coding model",
+    "The model is a 30B mixture-of-experts design",
+    "Cohere says it runs well on minimal hardware"
+  ],
+  "why_it_matters": "Developers gain an open agentic coding option sized for smaller machines rather than heavy cloud setups.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "New developer-focused model launch expands competition and tooling options for software builders",
+    "score": 22,
+    "why": "Open coding model on light hardware widens developer access",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

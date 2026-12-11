@@ -1,13 +1,24 @@
 {
   "id": "s-e628bab21b04",
   "slug": "rentahuman-the-meatspace-layer-for-ai",
-  "title": "Rentahuman – The Meatspace Layer for AI",
+  "title": "RentAHuman launches marketplace connecting AI with real-world human tasks",
   "date": "2026-02-03T09:30:07Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "rentahuman"
+  ],
+  "summary": "RentAHuman operates a marketplace that lets users hire people for physical, real-world tasks, according to the company. The platform features more than 787,000 profiles spanning over 100 countries to serve as a physical-world layer for AI.",
+  "key_points": [
+    "RentAHuman connects users with people who can complete real-world tasks",
+    "The marketplace lists more than 787,000 profiles across over 100 countries"
+  ],
+  "why_it_matters": "Services that pair software with human contractors show how AI systems still rely on people for physical tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Connecting AI workflows with human workers enables practical real-world task completion.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rentahuman.ai",
@@ -30,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:18Z"
 }

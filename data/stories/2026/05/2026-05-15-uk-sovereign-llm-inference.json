@@ -4,14 +4,19 @@
   "title": "UK sovereign LLM inference",
   "date": "2026-05-15T09:27:26Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "uk",
+    "relax.ai"
+  ],
+  "summary": "Relax.ai has published a page on UK sovereign LLM inference, highlighting efforts to run large language models under UK sovereign control.",
+  "key_points": [
+    "Relax.ai published material centered on UK sovereign LLM inference"
+  ],
+  "why_it_matters": "Organizations in the UK seeking local data governance are increasingly looking for domestic options to run large language models.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Sovereign national LLM inference expands local control and access to AI capacity",
+    "score": 10,
+    "why": "Sovereign inference options can give regional organizations more control over data and compliance.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:48Z"
 }

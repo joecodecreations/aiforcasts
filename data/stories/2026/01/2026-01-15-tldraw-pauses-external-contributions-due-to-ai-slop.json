@@ -4,10 +4,22 @@
   "title": "Tldraw pauses external contributions due to AI slop",
   "date": "2026-01-15T23:37:42Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tldraw",
+    "github"
+  ],
+  "summary": "Tldraw is pausing external contributions on GitHub because of low-quality AI-generated submissions, according to a project policy update. Maintainers said they will start automatically closing pull requests submitted by outside contributors.",
+  "key_points": [
+    "Tldraw will automatically close pull requests from external contributors on GitHub",
+    "The policy change responds to an influx of low-quality AI-generated submissions"
+  ],
+  "why_it_matters": "Open-source maintainers face growing review burdens from low-quality AI code, prompting some projects to restrict outside contributions.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Low-quality AI-generated submissions are straining open-source maintainers and closing off community participation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/tldraw/tldraw/issues/7695",
@@ -30,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:25Z"
 }

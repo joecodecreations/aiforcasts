@@ -5,15 +5,20 @@
   "date": "2026-04-28T16:07:58Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "blender",
+    "blender development fund"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to blender.org, Anthropic has become a corporate patron of the Blender Development Fund. The publisher reported the company among organizations supporting that fund.",
+  "key_points": [
+    "Anthropic is now a corporate patron of the Blender Development Fund",
+    "blender.org reported the company among the fund's institutional backers"
+  ],
+  "why_it_matters": "An AI lab backing Blender's development fund strengthens ties between AI firms and open creative software.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "Corporate patronage of open-source Blender funds shared creative tooling and access",
+    "score": 15,
+    "why": "An AI lab is funding open creative software development.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:33Z"
 }

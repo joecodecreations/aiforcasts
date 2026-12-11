@@ -1,16 +1,28 @@
 {
   "id": "s-6b93f67b24d2",
   "slug": "show-hn-gemini-can-now-natively-embed-video-so-i-built-sub-second-video",
-  "title": "Show HN: Gemini can now natively embed video, so I built sub-second video search",
+  "title": "Sub-second video search built on Gemini and Qwen embeddings",
   "date": "2026-03-24T14:58:27Z",
   "category": "open-source",
   "tags": [
     "gemini",
-    "qwen3"
+    "gemini embedding 2",
+    "qwen3-vl",
+    "sentrysearch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Show HN project called sentrysearch offers semantic search over videos with sub-second retrieval. It runs on Gemini Embedding 2 or Qwen3-VL, following Gemini's native video embedding support. The code is on GitHub under ssrajadh/sentrysearch.",
+  "key_points": [
+    "sentrysearch does semantic video search with sub-second results",
+    "Backends include Gemini Embedding 2 and Qwen3-VL",
+    "Built after Gemini added native video embedding support"
+  ],
+  "why_it_matters": "Developers can search video libraries by meaning rather than only by text labels.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Fast semantic video search improves practical media retrieval",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/ssrajadh/sentrysearch",
@@ -33,6 +45,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

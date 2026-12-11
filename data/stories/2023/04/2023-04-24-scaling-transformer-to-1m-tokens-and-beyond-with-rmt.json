@@ -1,0 +1,32 @@
+{
+  "id": "s-b784c401bece",
+  "slug": "scaling-transformer-to-1m-tokens-and-beyond-with-rmt",
+  "title": "Scaling Transformer to 1M tokens and beyond with RMT",
+  "date": "2023-04-24T00:54:00Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2304.11062",
+      "title": "Scaling Transformer to 1M tokens and beyond with RMT",
+      "publisher": "arXiv",
+      "date": "2023-04-24T00:54:00Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "35682424",
+    "hn_points": 277,
+    "hn_comments": 132,
+    "feed_ids": [],
+    "description": "A major limitation for the broader scope of problems solvable by transformers is the quadratic scaling of computational complexity with input size. In this study, we investigate the recurrent memory augmentation of pre-trained transformer models to extend input context length while linearly scaling compute. Our approach demonstrates the capability to store information in memory for sequences of…"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:04:49Z"
+}

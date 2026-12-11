@@ -1,15 +1,28 @@
 {
   "id": "s-bf92c64e9af0",
   "slug": "building-voice-agents-with-nvidia-open-models",
-  "title": "Building voice agents with Nvidia open models",
+  "title": "Building voice agents with NVIDIA open models",
   "date": "2026-01-07T16:08:36Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "nemotron speech asr",
+    "nemotron 3 nano",
+    "magpie tts"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A guide from daily.co details how to build low-latency voice agents using NVIDIA open models. It explains how Nemotron Speech ASR reaches sub-25ms transcription speeds and pairs with Nemotron 3 Nano LLM and Magpie TTS. The post also covers architectural optimization for deploying real-time voice systems.",
+  "key_points": [
+    "Nemotron Speech ASR provides transcription with latency under 25ms",
+    "The architecture combines Nemotron 3 Nano LLM with Magpie TTS for voice output",
+    "The daily.co guide focuses on optimizing open models for real-time deployment"
+  ],
+  "why_it_matters": "Open-weight speech and language models with low latency make it easier for developers to build responsive voice assistants without relying on proprietary APIs.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open models with low-latency speech processing broaden developer access to real-time voice tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.daily.co/blog/building-voice-agents-with-nvidia-open-models/",
@@ -32,6 +45,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:35Z"
 }

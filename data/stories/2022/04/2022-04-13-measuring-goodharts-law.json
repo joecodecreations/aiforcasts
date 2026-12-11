@@ -1,16 +1,26 @@
 {
   "id": "s-6ed2a53cf864",
   "slug": "measuring-goodharts-law",
-  "title": "Measuring Goodhart’s Law",
+  "title": "OpenAI examines how to measure Goodhart's law",
   "date": "2022-04-13T18:00:41Z",
-  "category": "policy",
+  "category": "safety",
   "tags": [
-    "openai"
+    "openai",
+    "goodhart's law"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "OpenAI published a post examining how to measure Goodhart's law in artificial intelligence development. Originating in economics, the principle warns that a metric stops being reliable once it becomes an optimization target. OpenAI notes that its researchers face this problem when optimizing objectives that are hard or expensive to measure directly.",
+  "key_points": [
+    "OpenAI published research on measuring Goodhart's law in AI optimization",
+    "Goodhart's law originates in economics and warns against turning metrics into targets",
+    "The issue arises when objectives are difficult or costly to measure directly"
+  ],
+  "why_it_matters": "Understanding when optimization breaks a metric helps AI labs build systems that stay aligned with intended goals.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Studying metric gaming helps labs prevent unintended behavior and improve AI alignment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/blog/measuring-goodharts-law/",
@@ -33,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:15Z"
 }

@@ -5,11 +5,25 @@
   "date": "2025-12-22T19:15:56Z",
   "category": "research",
   "tags": [
-    "china"
+    "transformer",
+    "mit",
+    "stanford",
+    "harvard",
+    "princeton"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Illustrated Transformer on jalammar.github.io has drawn 65 points and 4 comments on Hacker News and 29 points and 3 comments on Reddit's r/MachineLearning. It has translations in Arabic, Chinese, French, Italian, Japanese, Korean, Persian, Russian, Spanish and Vietnamese, and is used in courses at Stanford, Harvard, MIT and Princeton.",
+  "key_points": [
+    "Hacker News discussion reached 65 points and 4 comments",
+    "Reddit r/MachineLearning thread had 29 points and 3 comments",
+    "Referenced in an MIT deep learning lecture and major university courses"
+  ],
+  "why_it_matters": "The guide remains a common reference for people learning how Transformer models work.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Widely translated teaching resource spreads Transformer knowledge openly",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://jalammar.github.io/illustrated-transformer/",
@@ -28,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:57Z"
 }

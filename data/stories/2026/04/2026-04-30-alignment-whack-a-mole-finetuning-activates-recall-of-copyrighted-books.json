@@ -5,15 +5,19 @@
   "date": "2026-04-30T03:11:51Z",
   "category": "safety",
   "tags": [
-    "copyright"
+    "github",
+    "cauchy221"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository published under the account cauchy221 releases the official code for Alignment Whack-a-Mole, a project examining how finetuning triggers large language models to reproduce passages from copyrighted books word for word.",
+  "key_points": [
+    "The GitHub repository cauchy221/Alignment-Whack-a-Mole-Code provides the project's official code",
+    "The work examines how finetuning causes language models to output exact text from copyrighted books"
+  ],
+  "why_it_matters": "If finetuning can undo safeguards against reproducing copyrighted text, developers and regulators face harder challenges ensuring models respect intellectual property after deployment.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Finetuning undermines alignment safeguards, causing models to reproduce copyrighted books",
+    "score": -20,
+    "why": "Finetuning can bypass alignment safeguards and trigger models to reproduce copyrighted books word for word.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:59Z"
 }

@@ -3,11 +3,23 @@
   "slug": "how-ai-assistance-impacts-the-formation-of-coding-skills",
   "title": "How AI assistance impacts the formation of coding skills",
   "date": "2026-01-30T05:41:23Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "anthropic"
+  ],
+  "summary": "Anthropic reports that in a study of 52 developers, handing coding work to AI tools reduced comprehension scores. Understanding held up better when the tools were used to explain concepts rather than to take over the task.",
+  "key_points": [
+    "Anthropic studied 52 developers using AI while coding",
+    "Delegating work to AI linked to weaker comprehension",
+    "Using AI only to explain material preserved understanding better"
+  ],
+  "why_it_matters": "Teams that rely on coding assistants may need to protect how developers learn and retain skills.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Heavy AI delegation linked to weaker coding comprehension among developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
@@ -30,6 +42,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:39Z"
 }

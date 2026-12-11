@@ -1,13 +1,25 @@
 {
   "id": "s-8b26a7e27f53",
   "slug": "why-we-dont-use-ai",
-  "title": "Why we don’t use AI",
+  "title": "Yarn Spinner explains why it does not use AI",
   "date": "2026-01-13T22:30:53Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "yarn spinner"
+  ],
+  "summary": "In a post on yarnspinner.dev, the team behind Yarn Spinner explains why it does not use the technology currently called AI. Responding to frequent questions from users, the project states that it includes no generative AI features and does not rely on code generation tools during development. Yarn Spinner also says it does not accept contributions it knows were made with AI.",
+  "key_points": [
+    "Yarn Spinner states it does not use current AI technology in its product or development",
+    "The project includes no generative AI features and avoids code generation tools",
+    "Yarn Spinner does not accept outside contributions known to involve AI"
+  ],
+  "why_it_matters": "Explicit no-AI policies give software users and open-source contributors clear expectations about how a tool is built and maintained.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Clear policies on avoiding generative AI give users and contributors transparency about how software is built.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://yarnspinner.dev/blog/why-we-dont-use-ai/",
@@ -30,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:04Z"
 }

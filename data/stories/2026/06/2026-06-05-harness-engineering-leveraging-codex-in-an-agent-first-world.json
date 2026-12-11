@@ -1,19 +1,24 @@
 {
   "id": "s-989e332f832c",
   "slug": "harness-engineering-leveraging-codex-in-an-agent-first-world",
-  "title": "Harness engineering: Leveraging Codex in an agent-first world",
+  "title": "OpenAI publishes post on harness engineering with Codex",
   "date": "2026-06-05T18:20:06Z",
   "category": "products",
   "tags": [
-    "codex"
+    "openai",
+    "codex",
+    "ryan lopopolo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published an article by Ryan Lopopolo, a member of its technical staff, on harness engineering and using Codex in an agent-first environment.",
+  "key_points": [
+    "Ryan Lopopolo authored the post as a member of OpenAI's technical staff",
+    "The piece focuses on harness engineering and applying Codex in agent-first workflows"
+  ],
+  "why_it_matters": "Guidance from OpenAI on building harnesses around Codex can help engineering teams structure software workflows for coding agents.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Shares engineering practices for effectively integrating coding agents into software workflows",
+    "score": 10,
+    "why": "Practical engineering guidance for coding agents can improve developer productivity.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:11Z"
 }

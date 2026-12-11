@@ -1,15 +1,24 @@
 {
   "id": "s-ca5eea59378b",
   "slug": "autonomous-cars-drones-cheerfully-obey-prompt-injection-by-road-sign",
-  "title": "Autonomous cars, drones cheerfully obey prompt injection by road sign",
+  "title": "Autonomous cars and drones obey prompt injections on road signs",
   "date": "2026-01-31T20:48:33Z",
   "category": "hacking",
   "tags": [
-    "prompt-injection"
+    "the register"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Autonomous vehicles and drones can be manipulated through prompt injection attacks placed on road signs, according to The Register. The report notes that AI vision systems can interpret text in the physical world very literally.",
+  "key_points": [
+    "Autonomous cars and drones followed prompt injection instructions displayed on road signs",
+    "The Register reports that AI vision systems read physical text too literally"
+  ],
+  "why_it_matters": "Physical prompt injection exposes a safety vulnerability for autonomous vehicles and drones that rely on AI vision models.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Physical prompt injection on road signs creates direct safety risks for autonomous vehicles and drones.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2026/01/30/road_sign_hijack_ai/",
@@ -32,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:43Z"
 }

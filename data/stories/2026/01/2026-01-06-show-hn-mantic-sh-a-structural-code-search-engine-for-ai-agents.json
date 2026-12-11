@@ -1,15 +1,24 @@
 {
   "id": "s-768c8ed6b40d",
   "slug": "show-hn-mantic-sh-a-structural-code-search-engine-for-ai-agents",
-  "title": "Show HN: Mantic.sh – A structural code search engine for AI agents",
+  "title": "Mantic.sh is a structural code search engine for AI agents",
   "date": "2026-01-06T13:48:27Z",
   "category": "open-source",
   "tags": [
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mantic.sh is an open-source tool that searches code by structure for use by AI agents, according to its GitHub project page. The repository marcoaapfortes/Mantic.sh is listed for public contributions.",
+  "key_points": [
+    "Mantic.sh focuses on structure-aware code search for AI agents",
+    "The project is hosted on GitHub as marcoaapfortes/Mantic.sh"
+  ],
+  "why_it_matters": "Teams building coding agents get an open option for finding code by structure instead of plain text alone.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open tool that helps AI agents search code by structure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/marcoaapfortes/Mantic.sh",
@@ -32,6 +41,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:26Z"
 }

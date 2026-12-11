@@ -1,13 +1,28 @@
 {
   "id": "s-b7a1124c2f7a",
   "slug": "news-publishers-limit-internet-archive-access-due-to-ai-scraping",
-  "title": "News publishers limit Internet Archive access due to AI scraping concerns",
+  "title": "News publishers limit Internet Archive access over AI scraping",
   "date": "2026-02-14T18:46:32Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "internet archive",
+    "the guardian",
+    "the new york times",
+    "nieman lab"
+  ],
+  "summary": "News outlets including The Guardian and The New York Times are tightening how digital archives can be used, Nieman Lab reports. Publishers are treating those archives as possible entry points for AI crawlers and are restricting Internet Archive access as a result.",
+  "key_points": [
+    "The Guardian and The New York Times are reviewing archive access",
+    "Concern centers on AI crawlers using digital archives",
+    "Internet Archive access is being limited by publishers"
+  ],
+  "why_it_matters": "Tighter archive rules reshape what training data and historical news AI systems and researchers can reach.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Restricted archives shrink open access while publishers fight unwanted AI scraping.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.niemanlab.org/2026/01/news-publishers-limit-internet-archive-access-due-to-ai-scraping-concerns/",
@@ -30,6 +45,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:55Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-be25fd2ad71d",
   "slug": "interaction-models",
-  "title": "Interaction Models",
+  "title": "Thinking Machines Lab outlines real-time multimodal interaction models",
   "date": "2026-05-11T20:53:37Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "thinking machines lab"
+  ],
+  "summary": "Thinking Machines Lab published an overview of interaction models designed to go beyond traditional turn-based AI interfaces. According to the lab, these systems natively support live collaboration across audio, video, and text at the same time.",
+  "key_points": [
+    "Thinking Machines Lab described interaction models that move past turn-based AI interfaces",
+    "The approach natively handles real-time collaboration across audio, video, and text"
+  ],
+  "why_it_matters": "Native real-time multimodal models could change how developers design interactive AI assistants across voice, video, and text.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Explores frameworks for how users and systems interact with AI models",
+    "score": 15,
+    "why": "Real-time multimodal interfaces could make human-AI collaboration more natural and responsive.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:16Z"
 }

@@ -1,14 +1,25 @@
 {
   "id": "s-7b1dcf3afa8e",
   "slug": "photonic-chip-performs-image-recognition-at-the-speed-of-light",
-  "title": "Photonic Chip Performs Image Recognition at the Speed of Light",
+  "title": "Photonic chip performs image recognition at the speed of light",
   "date": "2022-06-07T13:45:51Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "IEEE Spectrum reports a photonic chip that carries out image recognition as quickly as light travels. The photonic deep neural network may also process audio, video and other kinds of data.",
+  "key_points": [
+    "A photonic chip handles image recognition at light speed",
+    "IEEE Spectrum covers the photonic deep neural network",
+    "The design may also process audio, video and other data"
+  ],
+  "why_it_matters": "Faster photonic hardware could change how builders run recognition workloads for images and other signals.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Light-speed photonic recognition points to faster, more efficient AI chips.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/photonic-neural-network",
@@ -31,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:36Z"
 }

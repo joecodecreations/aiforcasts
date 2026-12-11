@@ -1,17 +1,24 @@
 {
   "id": "s-4ae8b605218f",
   "slug": "mike-open-source-legal-ai",
-  "title": "Mike: open-source legal AI",
+  "title": "Mike launches as an open-source legal AI alternative to Harvey and Legora",
   "date": "2026-04-30T00:56:23Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mike",
+    "harvey",
+    "legora"
+  ],
+  "summary": "Mike is an open-source legal AI tool positioned as an alternative to Harvey and Legora. According to Mike, the software offers feature parity, is free to self-host, and is designed for law firms to own and extend.",
+  "key_points": [
+    "Mike is designed as an open-source alternative to Harvey and Legora",
+    "Law firms can self-host, own, and extend the software at no cost"
+  ],
+  "why_it_matters": "Open-source, self-hosted legal AI gives law firms more control over their tools without relying solely on proprietary platforms.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Open-source legal AI broadens access to legal assistance and open ecosystems",
+    "score": 20,
+    "why": "Free, self-hosted open-source legal AI expands access and gives organizations ownership over their software.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:59Z"
 }

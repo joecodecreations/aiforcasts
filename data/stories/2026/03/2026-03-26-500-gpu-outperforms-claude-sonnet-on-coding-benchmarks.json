@@ -5,12 +5,23 @@
   "date": "2026-03-26T17:31:24Z",
   "category": "hardware",
   "tags": [
-    "claude-sonnet",
-    "claude"
+    "claude sonnet",
+    "atlas",
+    "inferstep"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project from inferstep called ATLAS says a $500 GPU setup beats Claude Sonnet on coding benchmarks. The work is labeled Adaptive Test-time Learning and Autonomous Specialization.",
+  "key_points": [
+    "inferstep’s ATLAS project reports a $500 GPU beating Claude Sonnet",
+    "Claim centers on coding benchmark results",
+    "Method framed as adaptive test-time learning"
+  ],
+  "why_it_matters": "Cheaper local hardware competing with frontier coding models could change who can afford strong tools.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lower-cost GPU setup claims strong coding results versus Claude Sonnet",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/itigges22/ATLAS",
@@ -33,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:01Z"
 }

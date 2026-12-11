@@ -3,18 +3,21 @@
   "slug": "amazon-ceo-s-talks-with-u-s-officials-triggered-crackdown-on-anthropic",
   "title": "Amazon CEO's talks with U.S. officials triggered crackdown on Anthropic models",
   "date": "2026-06-13T16:57:49Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "amazon",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Discussions between Amazon's CEO and U.S. officials prompted a crackdown on Anthropic's AI models, according to a report from The Wall Street Journal.",
+  "key_points": [
+    "Amazon's CEO held talks with U.S. officials",
+    "Those discussions led to a crackdown on Anthropic models according to The Wall Street Journal"
+  ],
+  "why_it_matters": "Government actions influenced by corporate lobbying can restrict access to major AI models and reshape competition among labs.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "CEO talks with officials linked to crackdown on rival models",
+    "score": -25,
+    "why": "Corporate-triggered government crackdowns on competing AI models risk concentrating power and politicizing regulation.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:26Z"
 }

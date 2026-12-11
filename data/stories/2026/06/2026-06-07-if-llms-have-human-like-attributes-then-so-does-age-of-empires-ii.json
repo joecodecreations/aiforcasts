@@ -1,17 +1,24 @@
 {
   "id": "s-f94411610bec",
   "slug": "if-llms-have-human-like-attributes-then-so-does-age-of-empires-ii",
-  "title": "If LLMs Have Human-Like Attributes, Then So Does Age of Empires II",
+  "title": "Research paper compares human-like LLM claims to Age of Empires II",
   "date": "2026-06-07T18:54:55Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "age of empires ii"
+  ],
+  "summary": "A paper posted on arXiv examines how research on large language models and agentic workflows often attributes human-like traits such as morality or natural language understanding to those systems. Rather than arguing for or against the existence of such traits, the authors draw a comparison to the video game Age of Empires II to question how broadly those anthropomorphic claims are applied.",
+  "key_points": [
+    "The arXiv paper reviews studies that ascribe human traits like morality to language models",
+    "Authors avoid taking a stance on whether models possess those qualities",
+    "The study uses Age of Empires II to challenge assumptions about anthropomorphic attributes in AI"
+  ],
+  "why_it_matters": "Clearer standards for describing model capabilities can prevent researchers and users from overestimating what language models actually understand.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Critiques anthropomorphizing LLMs, promoting clearer technical understanding of AI capabilities",
+    "why": "Scrutinizing anthropomorphic claims encourages more rigorous evaluation of what AI systems can and cannot do.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:04Z"
 }

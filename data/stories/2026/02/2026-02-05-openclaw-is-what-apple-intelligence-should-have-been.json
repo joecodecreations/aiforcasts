@@ -1,16 +1,27 @@
 {
   "id": "s-29ae864fc087",
   "slug": "openclaw-is-what-apple-intelligence-should-have-been",
-  "title": "OpenClaw is what Apple intelligence should have been",
+  "title": "OpenClaw and Mac Mini demand for local AI agents",
   "date": "2026-02-05T00:28:06Z",
-  "category": "companies",
+  "category": "open-source",
   "tags": [
+    "openclaw",
     "apple",
-    "apple-intelligence"
+    "mac mini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Jake Quist, Mac Minis are selling out as people buy them to run AI agents with computer use. Buyers are standing up headless machines to automate workflows, and the piece highlights open-source OpenClaw.",
+  "key_points": [
+    "Mac Minis are selling out for AI agent workloads",
+    "Buyers run headless machines for workflow automation",
+    "OpenClaw is cited as an open-source option"
+  ],
+  "why_it_matters": "Open-source agent software is pushing people toward local Mac Mini setups for everyday automation.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source local agents widen access beyond closed Apple intelligence",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.jakequist.com/thoughts/openclaw-is-what-apple-intelligence-should-have-been",
@@ -29,6 +40,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:53Z"
 }

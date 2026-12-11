@@ -4,14 +4,21 @@
   "title": "How Terry Tao became an evangelist for AI in math",
   "date": "2026-06-08T15:30:09Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "terry tao",
+    "quanta magazine"
+  ],
+  "summary": "Quanta Magazine profiles how Terry Tao became an advocate for AI in mathematics. With automated proof-checkers, researchers can split a problem into smaller parts, solve them separately, and put the results back together while trusting each step, which some see as opening a new research direction.",
+  "key_points": [
+    "Terry Tao is profiled as an advocate for AI in mathematics",
+    "Automated proof-checkers support solving problems in verified pieces",
+    "Some mathematicians see this as a new research direction"
+  ],
+  "why_it_matters": "Verified, piece-by-piece proving tools can change how mathematicians tackle hard problems with AI help.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Leading mathematician champions AI for accelerating mathematical discovery",
+    "score": 45,
+    "why": "AI-assisted verified proofs point to faster, more reliable mathematical discovery",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:13Z"
 }

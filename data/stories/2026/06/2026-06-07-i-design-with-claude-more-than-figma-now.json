@@ -1,21 +1,26 @@
 {
   "id": "s-8e89a4acb26b",
   "slug": "i-design-with-claude-more-than-figma-now",
-  "title": "I design with Claude more than Figma now",
+  "title": "Jane Street Blog post describes designing with Claude more than Figma",
   "date": "2026-06-07T05:04:24Z",
   "category": "products",
   "tags": [
     "claude",
+    "figma",
+    "jane street",
     "copilot",
     "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An author on the Jane Street Blog writes that they now use Claude for design work more often than Figma. Previously skeptical of large language models after disappointing results, the writer began reconsidering them last year after using Copilot and Cursor to modify a game.",
+  "key_points": [
+    "The Jane Street Blog writer now relies on Claude more than Figma for design tasks",
+    "Earlier use of Copilot and Cursor on a game project helped overcome initial skepticism toward LLMs"
+  ],
+  "why_it_matters": "Adoption of conversational models over traditional design tools signals a shift in how technical teams prototype and build interfaces.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Shows AI tools increasing individual design productivity and streamlining creative workflows",
+    "why": "Designers and engineers are finding practical productivity gains by incorporating AI tools into creative workflows.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:04Z"
 }

@@ -1,14 +1,24 @@
 {
   "id": "s-46a8b640adb7",
   "slug": "i-made-an-ai-write-a-story-about-ai-then-i-made-another-ai-illustrate-it",
-  "title": "I made an AI write a story about AI then I made another AI illustrate it",
+  "title": "Writer uses one AI to draft a story and another to illustrate it",
   "date": "2022-05-24T00:31:08Z",
-  "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "society",
+  "tags": [
+    "medium"
+  ],
+  "summary": "According to Medium, an author had one AI draft a narrative about AI and used a second AI to illustrate that tale. The published piece begins with a lone robot standing in a street.",
+  "key_points": [
+    "One AI wrote a story about AI; another produced the art",
+    "Medium published the combined text-and-illustration experiment"
+  ],
+  "why_it_matters": "Creators see a concrete example of chaining generative tools for both prose and images.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Shows everyday creative use of generative writing and illustration tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tristrumtuttle.medium.com/the-day-i-became-friends-with-a-robot-86433f707fad",
@@ -31,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:05Z"
 }

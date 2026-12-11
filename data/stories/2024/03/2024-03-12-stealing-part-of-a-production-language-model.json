@@ -1,0 +1,42 @@
+{
+  "id": "s-4e06e33c0d73",
+  "slug": "stealing-part-of-a-production-language-model",
+  "title": "Stealing Part of a Production Language Model",
+  "date": "2024-03-12T03:01:03Z",
+  "category": "research",
+  "tags": [
+    "openai",
+    "chatgpt",
+    "google"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2403.06634",
+      "title": "Stealing Part of a Production Language Model",
+      "publisher": "arXiv",
+      "date": "2024-03-12T03:01:03Z"
+    },
+    {
+      "url": "https://twitter.com/_akhaliq/status/1767384751269150828",
+      "title": "Google Announces Stealing Part of a Production Language Model",
+      "publisher": "X",
+      "date": "2024-03-12T09:30:21Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "39675735",
+    "hn_points": 218,
+    "hn_comments": 51,
+    "feed_ids": [],
+    "description": "We introduce the first model-stealing attack that extracts precise, nontrivial information from black-box production language models like OpenAI's ChatGPT or Google's PaLM-2. Specifically, our attack recovers the embedding projection layer (up to symmetries) of a transformer model, given typical API access. For under \\$20 USD, our attack extracts the entire projection matrix of OpenAI's Ada and…"
+  },
+  "importance": 47,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:18:14Z"
+}

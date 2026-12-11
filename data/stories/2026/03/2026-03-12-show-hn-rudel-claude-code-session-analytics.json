@@ -1,16 +1,28 @@
 {
   "id": "s-a074f4f9262c",
   "slug": "show-hn-rudel-claude-code-session-analytics",
-  "title": "Show HN: Rudel – Claude Code Session Analytics",
+  "title": "Rudel and local Mac app Opaline provide Claude Code session analytics",
   "date": "2026-03-12T13:41:12Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "rudel",
+    "opaline",
+    "claude code",
+    "evrendom",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Rudel offers session analytics for Claude Code, according to a GitHub project by evrendom. The project pairs with Opaline, a local Mac application that lets users inspect their agent sessions.",
+  "key_points": [
+    "Rudel tracks analytics for Claude Code sessions",
+    "Opaline runs locally on Mac to display agent session details"
+  ],
+  "why_it_matters": "Local analytics tools help developers monitor and understand how coding agents behave during their sessions without relying on external services.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Local session analytics improve visibility into how coding agents operate.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/obsessiondb/rudel",
@@ -33,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:45Z"
 }

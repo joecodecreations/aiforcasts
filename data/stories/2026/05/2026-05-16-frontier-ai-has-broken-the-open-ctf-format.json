@@ -4,14 +4,20 @@
   "title": "Frontier AI has broken the open CTF format",
   "date": "2026-05-16T07:01:55Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ctf"
+  ],
+  "summary": "An essay on kabir.au argues that frontier AI has broken the open CTF format. The author says scoreboards have been hollowed out and that competitive CTF results are a weaker skill signal than they once were.",
+  "key_points": [
+    "Frontier AI is said to have broken open CTF contests",
+    "Scoreboards are described as hollowed out",
+    "CTF results are called a weaker skill signal"
+  ],
+  "why_it_matters": "Security teams may need new contests if CTF scores no longer track human skill well.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "AI models solving cybersecurity challenges autonomously signals rising offensive hacking capabilities",
+    "score": -25,
+    "why": "Broken CTF formats weaken a key public signal of security skill.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:20Z"
 }

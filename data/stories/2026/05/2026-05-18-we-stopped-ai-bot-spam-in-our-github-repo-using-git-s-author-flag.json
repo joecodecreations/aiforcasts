@@ -1,19 +1,24 @@
 {
   "id": "s-9656292eea00",
   "slug": "we-stopped-ai-bot-spam-in-our-github-repo-using-git-s-author-flag",
-  "title": "We stopped AI bot spam in our GitHub repo using Git's –author flag",
+  "title": "Developers block AI bot spam on GitHub using Git's author flag",
   "date": "2026-05-18T15:24:19Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "github",
+    "git",
+    "archestra.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on archestra.ai describes how maintainers stopped AI bot spam in a GitHub repository by using Git's --author flag. The piece also raises concerns about what automated spam means for open-source projects.",
+  "key_points": [
+    "Maintainers used Git's author flag to curb AI bot spam in a GitHub repository",
+    "The archestra.ai post questions how automated spam affects open-source collaboration"
+  ],
+  "why_it_matters": "Automated bot spam adds maintenance burden to open-source repositories, pushing maintainers to adopt technical filters.",
   "outlook": {
-    "side": "good",
-    "score": 35,
-    "why": "Defensive method stops AI bot spam abusing a GitHub repository",
+    "side": "bad",
+    "score": -20,
+    "why": "Automated AI bot spam strains open-source maintainers and disrupts collaborative software development.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

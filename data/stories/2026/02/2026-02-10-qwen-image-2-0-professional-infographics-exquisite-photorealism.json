@@ -1,15 +1,26 @@
 {
   "id": "s-2f98e85d6d28",
   "slug": "qwen-image-2-0-professional-infographics-exquisite-photorealism",
-  "title": "Qwen-Image-2.0: Professional infographics, exquisite photorealism",
+  "title": "Qwen-Image-2.0 launches with 2K photorealism and infographic generation",
   "date": "2026-02-10T09:19:00Z",
   "category": "models",
   "tags": [
-    "qwen"
+    "qwen",
+    "qwen-image-2.0"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen has introduced Qwen-Image-2.0, a next-generation foundational image generation model, according to qwen.ai. The model supports 1K-token prompts for text rendering in infographics, slides, posters, and comics, alongside 2K-resolution photorealistic imagery for people, nature, and architecture. It also combines image generation and editing in a smaller, unified architecture.",
+  "key_points": [
+    "Supports 1K-token instructions to render text for infographics, slides, posters, and comics",
+    "Generates 2K-resolution photorealistic images of people, nature, and architecture",
+    "Combines image understanding, generation, and editing in a single smaller model architecture"
+  ],
+  "why_it_matters": "Combining high-resolution generation, editing, and long-prompt text rendering in a lighter model makes visual creation tools more capable and efficient.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Lighter, more capable image models broaden access to creative and communication tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen-image-2.0",
@@ -28,6 +39,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:13Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-d3bb048b2ea1",
   "slug": "ai-oss-tool-repo-goes-archived-over-night-after-raising-7-3m-seed",
-  "title": "AI OSS tool repo goes archived over night after raising $7.3M Seed",
+  "title": "TensorZero open-source repo archived overnight after $7.3M seed round",
   "date": "2026-06-13T12:10:47Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tensorzero",
+    "github"
+  ],
+  "summary": "The GitHub repository for TensorZero, an open-source LLMOps platform combining an LLM gateway with tools for observability, evaluation, optimization, and experimentation, was archived overnight following a $7.3 million seed round, according to GitHub.",
+  "key_points": [
+    "TensorZero archived its open-source GitHub repository overnight after raising a $7.3 million seed round",
+    "The platform combines an LLM gateway with observability, evaluation, optimization, and experimentation tools"
+  ],
+  "why_it_matters": "Sudden archival of funded open-source repositories creates continuity risks for teams that depend on those tools in production.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "OSS AI repo archived overnight after large seed fundraising",
+    "score": -20,
+    "why": "Abruptly archiving an open-source AI tool after raising funding reduces open access and disrupts users.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:26Z"
 }

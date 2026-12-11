@@ -1,17 +1,22 @@
 {
   "id": "s-a4cb19a4379f",
   "slug": "train-your-own-llm-from-scratch",
-  "title": "Train Your Own LLM from Scratch",
+  "title": "Train your own LLM from scratch",
   "date": "2026-05-05T04:09:17Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "github",
+    "llm"
+  ],
+  "summary": "According to GitHub, a project titled Train Your Own LLM from Scratch shows how to train a language model independently.",
+  "key_points": [
+    "GitHub hosts a Train Your Own LLM from Scratch project"
+  ],
+  "why_it_matters": "Builders get a public path to train language models without relying only on closed vendors.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source guide helps developers train language models from scratch, widening technical access",
+    "score": 20,
+    "why": "Open materials for training an LLM widen access beyond closed labs.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:01Z"
 }

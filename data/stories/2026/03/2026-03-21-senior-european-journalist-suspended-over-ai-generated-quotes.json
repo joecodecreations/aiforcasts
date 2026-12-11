@@ -3,11 +3,25 @@
   "slug": "senior-european-journalist-suspended-over-ai-generated-quotes",
   "title": "Senior European journalist suspended over AI-generated quotes",
   "date": "2026-03-21T14:50:13Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "mediahuis",
+    "peter vandermeersch",
+    "the guardian"
+  ],
+  "summary": "Mediahuis has suspended senior European journalist Peter Vandermeersch over AI-generated quotes, according to The Guardian. The action followed an investigation by a newspaper where Vandermeersch previously served as editor-in-chief, and he said he fell into the trap of hallucinations.",
+  "key_points": [
+    "Mediahuis suspended senior European journalist Peter Vandermeersch",
+    "The suspension followed an investigation by a newspaper he once led as editor-in-chief",
+    "Vandermeersch attributed the AI-generated quotes to hallucinations"
+  ],
+  "why_it_matters": "Fabricated quotes from AI hallucinations undermine newsroom credibility and highlight the editorial risks of using unverified AI output in journalism.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI hallucinations entering published journalism erode public trust in news reporting.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/mar/20/mediahuis-suspends-senior-journalist-over-ai-generated-quotes",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:51Z"
 }

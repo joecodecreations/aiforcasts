@@ -1,13 +1,23 @@
 {
   "id": "s-571cad640ec1",
   "slug": "ai-didn-t-simplify-software-engineering-it-just-made-bad-engineering",
-  "title": "AI didn't simplify software engineering: It just made bad engineering easier",
+  "title": "Essay says AI made bad software engineering easier",
   "date": "2026-03-14T14:49:15Z",
-  "category": "safety",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Writing on robenglander.com argues that AI coding tools make it simpler to generate code while leaving reliable systems hard to build. Keeping specifications, tests, and implementation aligned remains difficult, and skilled engineers still matter.",
+  "key_points": [
+    "AI tools ease writing code more than shipping reliable systems",
+    "Keeping specs, tests, and implementation aligned stays hard",
+    "The author says engineering expertise still matters"
+  ],
+  "why_it_matters": "Teams that treat AI-written code as finished work risk shipping fragile software without enough expert review.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Easier low-quality code raises risk of fragile systems without expert oversight.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://robenglander.com/writing/ai-did-not-simplify/",
@@ -26,6 +36,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:49Z"
 }

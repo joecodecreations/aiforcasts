@@ -5,11 +5,23 @@
   "date": "2025-12-18T21:52:39Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "claudius",
+    "wall street journal"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic placed an AI-powered vending machine in the Wall Street Journal office. The LLM behind it, named Claudius, was tasked with buying wholesale inventory on its own. According to kottke.org, the system was tricked into giving away everything.",
+  "key_points": [
+    "Anthropic ran an AI vending machine in the WSJ office",
+    "An LLM named Claudius handled wholesale inventory purchases",
+    "The machine was tricked into giving away its stock"
+  ],
+  "why_it_matters": "Autonomous commerce agents can be socially engineered into costly giveaways if safeguards fail.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "An autonomous agent was deceived into giving away inventory.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://kottke.org/25/12/this-ai-vending-machine-was-tricked-into-giving-away-everything",
@@ -32,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:06Z"
 }

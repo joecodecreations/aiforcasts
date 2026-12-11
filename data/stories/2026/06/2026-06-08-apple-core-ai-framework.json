@@ -1,19 +1,24 @@
 {
   "id": "s-c7f8dd238b4b",
   "slug": "apple-core-ai-framework",
-  "title": "Apple Core AI Framework",
+  "title": "Apple Core AI Framework for running models on Apple silicon",
   "date": "2026-06-08T18:47:38Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "apple"
+    "apple",
+    "apple core ai framework",
+    "apple silicon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Apple, the Apple Core AI Framework lets developers run AI models in their apps on Apple silicon.",
+  "key_points": [
+    "Apple published the Apple Core AI Framework",
+    "It supports running AI models in apps on Apple silicon"
+  ],
+  "why_it_matters": "App makers gain a first-party path to ship on-device model features on Apple hardware.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Core AI framework launch is a routine product enabling developer use",
+    "score": 20,
+    "why": "A native framework lowers friction for on-device AI features in third-party apps",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:13Z"
 }

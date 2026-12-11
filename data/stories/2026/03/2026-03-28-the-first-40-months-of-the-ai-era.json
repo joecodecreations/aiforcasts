@@ -5,11 +5,21 @@
   "date": "2026-03-28T18:42:08Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "lzon.ca"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay published on lzon.ca reflects on the first 40 months of the modern AI era. The author gathers observations and ideas about artificial intelligence since ChatGPT launched in November 2022.",
+  "key_points": [
+    "An essay on lzon.ca reviews the first 40 months since ChatGPT launched",
+    "The piece collects the author's observations on AI since November 2022"
+  ],
+  "why_it_matters": "Long-term retrospectives help readers and practitioners assess how AI tools have evolved since ChatGPT entered mainstream use.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Reflective commentary on AI progress since 2022 supports informed public discussion.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lzon.ca/posts/other/thoughts-ai-era/",
@@ -32,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

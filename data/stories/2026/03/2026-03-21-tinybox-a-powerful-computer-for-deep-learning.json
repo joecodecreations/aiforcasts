@@ -1,13 +1,26 @@
 {
   "id": "s-37971b9cbfa1",
   "slug": "tinybox-a-powerful-computer-for-deep-learning",
-  "title": "Tinybox – A powerful computer for deep learning",
+  "title": "Tiny corp offers configurable tinybox computer for deep learning",
   "date": "2026-03-21T20:08:37Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tiny corp",
+    "tinybox"
+  ],
+  "summary": "Tiny corp has introduced a new tinybox computer built for deep learning workloads, according to tiny corp. Buyers can customize the machine's memory, storage, and GPUs, with pricing starting at $7,000.",
+  "key_points": [
+    "Tiny corp sells the tinybox as a dedicated deep learning computer",
+    "Configurations allow custom choices for memory, storage, and GPUs",
+    "Starting price for the system is $7,000"
+  ],
+  "why_it_matters": "Dedicated local machines give developers and researchers another option for running deep learning workloads without relying solely on cloud compute.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Configurable local deep learning hardware broadens direct access to AI compute.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tinygrad.org/#tinybox",
@@ -30,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:51Z"
 }

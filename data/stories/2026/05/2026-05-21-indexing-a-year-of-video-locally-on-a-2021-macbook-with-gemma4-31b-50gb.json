@@ -5,16 +5,22 @@
   "date": "2026-05-21T14:01:37Z",
   "category": "models",
   "tags": [
-    "gemma-4",
-    "gemma"
+    "gemma 4 31b",
+    "lm studio",
+    "macbook pro",
+    "simbastack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A SimbaStack post describes running Gemma 4 31B through LM Studio on an M1 Max MacBook Pro from 2021 to make a year of video searchable locally. The author also documents the build process, the system's 50GB swap usage, and 4 bugs that surfaced during the work.",
+  "key_points": [
+    "The local video archive runs Gemma 4 31B inside LM Studio on a 2021 MacBook Pro M1 Max",
+    "Indexing the full year of footage required 50GB of swap memory on the laptop",
+    "SimbaStack documented 4 bugs encountered while building the queryable local archive"
+  ],
+  "why_it_matters": "Running a 31B model locally for large video archives shows what consumer hardware can handle when paired with heavy swap memory.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Demonstrates running an open model locally on older consumer hardware for personal video indexing",
+    "score": 15,
+    "why": "Running large models locally on consumer laptops expands private, accessible AI workflows.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:05Z"
 }

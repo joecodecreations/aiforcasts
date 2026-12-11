@@ -7,9 +7,18 @@
   "tags": [
     "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta is preparing to cut jobs as the company faces rising artificial intelligence expenses, according to a report from Reuters.",
+  "key_points": [
+    "Meta is planning workforce reductions, according to Reuters",
+    "Rising artificial intelligence costs are driving the planned cuts"
+  ],
+  "why_it_matters": "Heavy spending on AI infrastructure and development is putting financial pressure on major tech employers and their workforces.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Rising AI expenses are contributing to planned job losses at a major technology employer.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/business/world-at-work/meta-planning-sweeping-layoffs-ai-costs-mount-2026-03-14/",
@@ -28,6 +37,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:37Z"
 }

@@ -3,14 +3,23 @@
   "slug": "radio-host-david-greene-says-google-s-notebooklm-tool-stole-his-voice",
   "title": "Radio host David Greene says Google's NotebookLM tool stole his voice",
   "date": "2026-02-15T18:05:24Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "google",
-    "notebooklm"
+    "notebooklm",
+    "david greene"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Radio host David Greene has alleged that Google's NotebookLM tool took his voice without permission, according to a report from The Washington Post.",
+  "key_points": [
+    "David Greene claims Google's NotebookLM tool stole his voice, according to The Washington Post"
+  ],
+  "why_it_matters": "Disputes over unauthorized voice cloning raise legal and ethical risks for AI audio tools and media creators.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Allegations of unauthorized voice cloning highlight consent and intellectual property harms in AI audio tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.washingtonpost.com/technology/2026/02/15/david-greene-google-ai-podcast/",
@@ -29,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:35Z"
 }

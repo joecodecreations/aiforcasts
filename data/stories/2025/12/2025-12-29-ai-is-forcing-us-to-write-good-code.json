@@ -1,13 +1,24 @@
 {
   "id": "s-e17fef9a60b4",
   "slug": "ai-is-forcing-us-to-write-good-code",
-  "title": "AI is forcing us to write good code",
+  "title": "AI is pushing developers to write good code",
   "date": "2025-12-29T19:11:26Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "bits.logic.inc"
+  ],
+  "summary": "A post on bits.logic.inc argues that AI is pushing software developers to write good code. The piece centers on the idea that established engineering best practices remain valuable when working with AI.",
+  "key_points": [
+    "A bits.logic.inc post argues AI encourages developers to write higher-quality code",
+    "The article emphasizes the value of following software engineering best practices"
+  ],
+  "why_it_matters": "Stronger coding standards may help software teams get more reliable results from AI development tools.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Using AI encourages stronger software engineering standards and better code quality.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bits.logic.inc/p/ai-is-forcing-us-to-write-good-code",
@@ -30,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

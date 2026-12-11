@@ -1,0 +1,197 @@
+{% extends "base.html" %}
+{% block meta %}<link rel="stylesheet" href="{{ u('/static/css/charts.css') }}?v={{ charts_css_v }}">{% endblock %}
+{% block main %}
+<script>document.documentElement.classList.add("viz-js")</script>
+<div class="viz-page">
+<section class="wrap si-hero">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> <span>/</span> <a href="{{ u('/data/') }}">Data</a> <span>/</span> <span>Superintelligence watch</span></nav>
+  <p class="kicker">Superintelligence watch</p>
+  <h1 class="page-title">Superintelligence watch: how fast is AI growing?</h1>
+  <p class="page-dek">Superintelligence would be AI that beats the best humans at nearly every kind of thinking. Nobody can measure it directly, but we can measure what feeds it (computing power, data, money, chips) and what it can already do (test scores, how long a task it can finish alone). Every number below comes from a public dataset, cited under its chart.</p>
+
+  {% if metrics %}
+  <h2 class="section-h">At a glance</h2>
+  <ul class="si-tiles">
+    {% for m in metrics %}
+    <li class="si-tile viz-card">
+      <a href="#m-{{ m.id }}">
+        <span class="si-tile-l">{{ m.title }}</span>
+        <span class="si-tile-v">{{ m._h.value }}</span>
+        {% if m._h.text %}<span class="si-tile-t">{{ m._h.text }}</span>{% endif %}
+        {% if m._g.chip %}<span class="si-tile-g">{{ m._g.chip }}</span>{% endif %}
+        {% if m._h.latest %}<span class="si-tile-t muted">Latest: {{ m._h.latest }}</span>{% endif %}
+        {% if m._spark %}<svg class="viz-spark" viewBox="0 0 {{ m._spark.w }} {{ m._spark.h }}" width="100%" height="{{ m._spark.h }}" preserveAspectRatio="none" aria-hidden="true"><path class="viz-spark-line" d="{{ m._spark.d }}" vector-effect="non-scaling-stroke"/></svg>{% endif %}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="viz-cap">Growth rates are the fitted trends in each dataset. Sparklines show the frontier over time{{ ' on a log scale' if metrics|selectattr('scale', 'equalto', 'log')|list else '' }}. Tap a card for its chart and sources.</p>
+  {% else %}
+  <div class="si-pending viz-card"><p>The growth datasets are being refreshed and will appear here after the next update. The news data below is current.</p></div>
+  {% endif %}
+</section>
+
+{% if eta_metric %}
+<section class="wrap" aria-labelledby="eta-h">
+  <h2 id="eta-h" class="section-h">If the trend holds</h2>
+  <p class="viz-lede">{{ eta_metric.title }}. {{ eta_metric._g.sentence }} Extending that line forward gives these dates. <span class="si-flag">Extrapolation, not a prediction</span></p>
+  <ul class="si-eta">
+    {% for x in eta_metric._eta %}
+    <li class="viz-card"><p class="si-eta-l">{{ x.label }}</p><p class="si-eta-v">{{ x.when }}</p><p class="si-eta-n">{{ x.note }}</p></li>
+    {% endfor %}
+  </ul>
+  {% if eta_metric.notes %}<p class="viz-cap">{{ eta_metric.notes }}</p>{% endif %}
+</section>
+{% endif %}
+
+{% for m in metrics %}{% set src = m._src %}
+<section class="wrap si-metric" id="m-{{ m.id }}" aria-labelledby="mh-{{ m.id }}">
+  <p class="kicker">{{ m.title }}</p>
+  <h2 class="si-metric-h" id="mh-{{ m.id }}">{{ m.question or m.title }}</h2>
+  {% if m.answer %}<p class="si-answer">{{ m.answer }}</p>{% endif %}
+  <figure class="viz viz-card">
+    <div class="viz-plot viz-plot-metric" data-metric="{{ m._url }}" data-label="{{ m._label }}"></div>
+    <noscript><p class="viz-empty">The interactive chart needs JavaScript. The data table below has the numbers.</p></noscript>
+    {% if m._g.sentence %}<figcaption class="viz-cap">{{ m._g.sentence }}{% if m.trend and m.trend.method %} Method: {{ m.trend.method }}.{% endif %} The dashed line extends the fitted trend past the latest data: an extrapolation, not a prediction.</figcaption>{% endif %}
+    {% if m._eta and not (eta_metric and eta_metric.id == m.id) %}
+    <ul class="si-eta si-eta-sm">
+      {% for x in m._eta %}<li class="viz-card"><p class="si-eta-l">{{ x.label }}</p><p class="si-eta-v">{{ x.when }}</p><p class="si-eta-n">{{ x.note }}</p></li>{% endfor %}
+    </ul>
+    {% endif %}
+    {% if m.notes %}<p class="si-notes"><b>Notes.</b> {{ m.notes }}</p>{% endif %}
+    {% if src %}<p class="si-src">Source: {% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.name }}{% if src.dataset %}, {{ src.dataset }}{% endif %}</a>{% else %}{{ src.name }}{% endif %}{% if src.license %} · License: {% if src.license_url %}<a href="{{ src.license_url }}" rel="license noopener">{{ src.license }}</a>{% else %}{{ src.license }}{% endif %}{% endif %}{% if m.fetched %} · Fetched {{ src_date(m.fetched) }}{% endif %} · <a href="{{ m._url }}">Data (JSON)</a>{% if src.citation %}<span class="si-cite">{{ src.citation }}</span>{% endif %}</p>{% endif %}
+    <details class="viz-data"><summary>Data table ({{ m._rows|length }} rows)</summary>
+      {% if m._table_note %}<p class="viz-cap">{{ m._table_note }}</p>{% endif %}
+      <div class="viz-table-wrap"><table class="viz-table">
+        <thead><tr>{% for h in m._head %}<th scope="col"{% if loop.last %} class="num"{% endif %}>{{ h }}</th>{% endfor %}</tr></thead>
+        <tbody>{% for r in m._rows %}<tr>{% for c in r %}{% if loop.first %}<th scope="row">{{ c }}</th>{% else %}<td{% if loop.last %} class="num"{% endif %}>{{ c }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody>
+      </table></div>
+    </details>
+  </figure>
+</section>
+{% endfor %}
+
+{% if milestones %}
+<section class="wrap si-metric" id="milestones" aria-labelledby="ms-h">
+  <h2 id="ms-h" class="section-h">Milestones so far</h2>
+  <p class="viz-lede">{{ milestones|length }} moments that changed what AI could do, newest first.</p>
+  {% set ms = milestones|reverse|list %}
+  <ol class="si-tl">
+    {% for x in ms[:14] %}
+    <li><time datetime="{{ x.d }}">{{ src_date(x.d) }}</time>{% if x.kind %}<span class="si-kind">{{ x.kind }}</span>{% endif %}
+      <span class="si-tl-t">{% if x.url %}<a href="{{ x.url }}" rel="noopener">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}</span>
+      {% if x.what %}<p>{{ x.what }}</p>{% endif %}</li>
+    {% endfor %}
+  </ol>
+  {% if ms|length > 14 %}
+  <details class="viz-data"><summary>{{ ms|length - 14 }} earlier milestones</summary>
+    <ol class="si-tl">
+      {% for x in ms[14:] %}
+      <li><time datetime="{{ x.d }}">{{ src_date(x.d) }}</time>{% if x.kind %}<span class="si-kind">{{ x.kind }}</span>{% endif %}
+        <span class="si-tl-t">{% if x.url %}<a href="{{ x.url }}" rel="noopener">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}</span>
+        {% if x.what %}<p>{{ x.what }}</p>{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </details>
+  {% endif %}
+</section>
+{% endif %}
+
+<section class="wrap si-metric" id="news" aria-labelledby="news-h">
+  <h2 id="news-h" class="section-h">Superintelligence in the news</h2>
+  <p class="viz-lede">Stories in our archive whose title, tags or summary mention AGI, superintelligence, ASI, recursive self-improvement, an intelligence explosion or AI alignment, by month, split into Good AI and Bad AI.</p>
+  <ul class="si-news-stats">
+    <li class="viz-card"><b>{{ '{:,}'.format(news.total) }}</b><span>stories mention it, all time</span></li>
+    <li class="viz-card"><b>{{ '{:,}'.format(news.year) }}</b><span>in the last 12 months{% if news.year_share is not none %}, {{ news.year_share }}% of all our AI stories{% endif %}</span></li>
+    <li class="viz-card"><b>{{ news.year_good_pct if news.year_good_pct is not none else '–' }}{% if news.year_good_pct is not none %}%{% endif %}</b><span>of those are Good AI (n = {{ news.year }})</span></li>
+  </ul>
+  <figure class="viz viz-card">
+    <ul class="viz-legend">
+      <li><i class="viz-key viz-key-rect" style="background:var(--viz-good)"></i><span>Good AI stories (bars up)</span></li>
+      <li><i class="viz-key viz-key-rect" style="background:var(--viz-bad)"></i><span>Bad AI stories (bars down)</span></li>
+      <li><i class="viz-key viz-key-line" style="background:var(--viz-good)"></i><span>Good share</span></li>
+    </ul>
+    <div class="viz-plot viz-plot-trend" id="chart-news"></div>
+    <figcaption class="viz-cap">Each month since {{ news.first_label }} (up to 24 months, starting where our archive has stories). Hover a month for its counts and the share of all our AI stories that month.</figcaption>
+    <details class="viz-data"><summary>Data table</summary><div class="viz-table-wrap"><table class="viz-table">
+      <thead><tr><th scope="col">Month</th><th scope="col" class="num">Good AI</th><th scope="col" class="num">Bad AI</th><th scope="col" class="num">All AI stories</th><th scope="col" class="num">Share of coverage</th></tr></thead>
+      <tbody>{% for r in news.rows %}<tr><th scope="row">{{ r.label }}</th><td class="num">{{ r.good }}</td><td class="num">{{ r.bad }}</td><td class="num">{{ r.all }}</td><td class="num">{{ r.share ~ '%' if r.share is not none else '–' }}</td></tr>{% endfor %}</tbody>
+    </table></div></details>
+  </figure>
+  {% if news.recent %}
+  <h3 class="side-h si-recent-h">Recent superintelligence stories</h3>
+  <ul class="si-recent">
+    {% for s in news.recent %}
+    <li><span class="si-side si-side-{{ s.side }}"><i class="viz-key viz-key-rect" style="background:var(--viz-{{ s.side }})"></i>{{ sides[s.side].label }} {{ signed(s.outlook.score, 0) }}</span>
+      <a href="{{ u(s.url) }}">{{ s.title }}</a> <time class="muted small" datetime="{{ iso(s.dt) }}">{{ fmt_date(s.dt) }}</time></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+<section class="wrap si-metric" id="explainer" aria-labelledby="ex-h">
+  <h2 id="ex-h" class="section-h">What would superintelligence look like, and how would we know?</h2>
+  <div class="si-explain">
+    <section class="viz-card">
+      <h3>What it means</h3>
+      <p>Superintelligence usually means an AI system that is far better than the best people at almost every intellectual task, from science and engineering to planning and persuasion. Artificial general intelligence (AGI) usually names the step before: systems about as capable as people across most tasks. There is no agreed test for either.</p>
+    </section>
+    <section class="viz-card">
+      <h3>Signs researchers watch</h3>
+      <ul>
+        <li>AI agents that work alone on tasks lasting days, weeks or longer (the task-length chart).</li>
+        <li>AI that speeds up AI research itself, sometimes called recursive self-improvement.</li>
+        <li>Hard tests that stop being useful because the best systems pass them (the benchmark chart).</li>
+        <li>New results that experts accept as genuine discoveries.</li>
+      </ul>
+    </section>
+    <section class="viz-card">
+      <h3>Why it splits Good AI from Bad AI</h3>
+      <p>Both futures on this site run through it. The hopeful case is faster science, cures and abundance; the worried case is systems that people cannot oversee or correct. That is why alignment research, the work of making AI do what people intend, is counted in the news chart above.</p>
+    </section>
+  </div>
+  <p class="viz-cap">The charts measure inputs and abilities. None of them alone says when, or whether, superintelligence arrives, and trends can slow.</p>
+</section>
+
+<section class="wrap faq dp-faq" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="section-h">Questions</h2>
+  {% for q, a in faq %}<details{% if loop.index <= 2 %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+  {% if metrics %}
+  <p class="dp-dl small"><span class="muted">Raw data (JSON):</span> {% for m in metrics %}<a href="{{ m._url }}">{{ m.id }}</a>{{ ' · ' if not loop.last }}{% endfor %}{% if milestones %} · <a href="{{ u('/data/metrics/milestones.json') }}">milestones</a>{% endif %}</p>
+  {% endif %}
+  <p class="dp-dl"><a class="btn" href="{{ u('/data/') }}">Good AI vs Bad AI, by the numbers →</a></p>
+</section>
+</div>
+<script type="application/json" id="si-data">{{ payload|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="{{ u('/static/js/charts.js') }}?v={{ charts_js_v }}" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var A = window.AIFC, el = document.getElementById("si-data");
+  if (!A || !el) return;
+  var P = JSON.parse(el.textContent);
+  var B = P.news.map(function (r) {
+    var t = A.pd(r[0]), d = new Date(t), n = r[1] + r[2];
+    return { t0: t, t1: Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1), good: r[1], bad: r[2], label: A.fd(t, "m"),
+      note: r[3] ? A.num(100 * n / r[3], 1) + "% of all " + A.num(r[3], 0) + " AI stories" : "" };
+  });
+  var tot = B.reduce(function (s, b) { return s + b.good + b.bad; }, 0);
+  A.trend(document.getElementById("chart-news"), { buckets: B, title1: "Stories per month: Good AI up, Bad AI down", title2: "Good AI share of these stories",
+    label: tot + " superintelligence-related stories over the last " + B.length + " months, by month, Good AI vs Bad AI." });
+  function load(box) {
+    if (box._loading) return; box._loading = 1;
+    fetch(box.getAttribute("data-metric")).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (m) {
+      m._today = P.today; m._label = box.getAttribute("data-label");
+      A.metric(box, m);
+    }).catch(function () { box.textContent = ""; var p = document.createElement("p"); p.className = "viz-empty"; p.textContent = "The chart could not load. The data table below has every number."; box.appendChild(p); });
+  }
+  var boxes = document.querySelectorAll("[data-metric]");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); load(e.target); } }); }, { rootMargin: "700px 0px" });
+    boxes.forEach(function (b) { io.observe(b); });
+  } else boxes.forEach(load);
+  A.tips(document);
+});
+</script>
+{% endblock %}

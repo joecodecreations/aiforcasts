@@ -4,11 +4,23 @@
   "title": "Memorizing Transformers",
   "date": "2022-05-20T14:58:29Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "transformers",
+    "arxiv"
+  ],
+  "summary": "An arXiv paper on Memorizing Transformers proposes language models that pick up new knowledge at inference by reading and storing data, without updating weights. The method extends models so they can retain internal representations of earlier inputs.",
+  "key_points": [
+    "Paper seeks inference-time memorization without weight updates",
+    "Models would store internal representations of past inputs",
+    "Work posted on arXiv under the title Memorizing Transformers"
+  ],
+  "why_it_matters": "If practical, models could absorb fresh facts immediately instead of costly retraining or finetuning.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Inference-time memory could make language models update knowledge more cheaply.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2203.08913",
@@ -27,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:05Z"
 }

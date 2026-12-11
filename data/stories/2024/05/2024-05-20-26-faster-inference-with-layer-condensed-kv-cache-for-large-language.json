@@ -1,0 +1,32 @@
+{
+  "id": "s-56f0d3e3b13e",
+  "slug": "26-faster-inference-with-layer-condensed-kv-cache-for-large-language",
+  "title": "26× Faster Inference with Layer-Condensed KV Cache for Large Language Models",
+  "date": "2024-05-20T15:33:44Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2405.10637",
+      "title": "26× Faster Inference with Layer-Condensed KV Cache for Large Language Models",
+      "publisher": "arXiv",
+      "date": "2024-05-20T15:33:44Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "40416657",
+    "hn_points": 127,
+    "hn_comments": 19,
+    "feed_ids": [],
+    "description": "Huge memory consumption has been a major bottleneck for deploying high-throughput large language models in real-world applications. In addition to the large number of parameters, the key-value (KV) cache for the attention mechanism in the transformer architecture consumes a significant amount of memory, especially when the number of layers is large for deep language models. In this paper, we…"
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:20:51Z"
+}

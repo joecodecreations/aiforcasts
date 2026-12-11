@@ -1,13 +1,26 @@
 {
   "id": "s-f89676ab40fd",
   "slug": "ai-slop-report-the-global-rise-of-low-quality-ai-videos",
-  "title": "AI Slop Report: The Global Rise of Low-Quality AI Videos",
+  "title": "Kapwing finds 21-33% of YouTube’s feed may be AI slop",
   "date": "2025-12-28T07:14:43Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kapwing",
+    "youtube"
+  ],
+  "summary": "Kapwing research estimates that AI-made low-quality videos may account for 21-33% of YouTube’s feed. The report reviews which countries and channels gain the most reach and how much money that material might earn.",
+  "key_points": [
+    "Kapwing puts AI slop at 21-33% of YouTube’s feed",
+    "The study tracks countries, channels, and possible earnings",
+    "Much of the material is labeled brainrot video"
+  ],
+  "why_it_matters": "Viewers, creators, and platforms face feeds crowded with low-quality AI video at scale.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Low-quality AI video may fill a large share of YouTube feeds",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/",
@@ -30,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

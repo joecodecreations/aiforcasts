@@ -1,13 +1,24 @@
 {
   "id": "s-a27e5618e9ad",
   "slug": "the-ai-industry-is-lying-to-you",
-  "title": "The AI Industry Is Lying to You",
+  "title": "The AI industry is lying to you",
   "date": "2026-03-24T17:30:55Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ed zitron"
+  ],
+  "summary": "According to Ed Zitron's Where's Your Ed At, an essay titled The AI Industry Is Lying to You charges the AI sector with misleading the public. The piece is presented as independent reporting and analysis from that publisher.",
+  "key_points": [
+    "Ed Zitron's Where's Your Ed At published the essay",
+    "The headline charges the AI industry with lying"
+  ],
+  "why_it_matters": "Readers get an independent critique of how AI companies present their industry.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Essay alleges industry deception in how AI is presented",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wheresyoured.at/the-ai-industry-is-lying-to-you/",
@@ -26,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

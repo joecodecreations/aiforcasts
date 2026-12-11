@@ -1,13 +1,26 @@
 {
   "id": "s-4089bdc073b2",
   "slug": "show-hn-gambit-an-open-source-agent-harness-for-building-reliable-ai",
-  "title": "Show HN: Gambit, an open-source agent harness for building reliable AI agents",
+  "title": "Gambit releases open-source agent harness for LLM workflows",
   "date": "2026-01-16T00:13:25Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "gambit",
+    "getworkloop",
+    "github"
+  ],
+  "summary": "According to a GitHub listing, Gambit is an open-source agent harness designed to help developers build reliable AI agents. Published under getworkloop/gambit, the framework supports creating, executing, and verifying workflows powered by large language models.",
+  "key_points": [
+    "Gambit is an open-source harness for building, running, and verifying LLM workflows",
+    "The project is hosted on GitHub under the getworkloop/gambit repository"
+  ],
+  "why_it_matters": "Open-source harnesses with built-in verification give engineering teams more structured ways to build dependable agent workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source tools for verifying agent workflows can improve software reliability and broaden developer access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/bolt-foundry/gambit",
@@ -30,6 +43,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:25Z"
 }

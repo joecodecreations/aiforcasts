@@ -1,13 +1,26 @@
 {
   "id": "s-750b18cc45f1",
   "slug": "improving-15-llms-at-coding-in-one-afternoon-only-the-harness-changed",
-  "title": "Improving 15 LLMs at Coding in One Afternoon. Only the Harness Changed",
+  "title": "Harness change with hashline boosts coding performance across 14 models",
   "date": "2026-02-12T13:30:20Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "stencil",
+    "hashline"
+  ],
+  "summary": "According to a post from Stencil, changing only the coding harness improved performance across multiple language models in one afternoon. In tests covering 16 coding models, hashline's content-hash line anchors outperformed patch on 14 models, with the weakest models seeing the largest gains.",
+  "key_points": [
+    "Stencil tested hashline's content-hash line anchors against patch across 16 coding models",
+    "Hashline outperformed patch on 14 of the 16 models tested",
+    "The weakest coding models recorded the biggest performance improvements"
+  ],
+  "why_it_matters": "Better editing harnesses can noticeably improve coding model accuracy without retraining or replacing the underlying models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Simple tooling improvements that lift weaker models make effective coding tools more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "http://blog.can.ac/2026/02/12/the-harness-problem/",
@@ -30,6 +43,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:33Z"
 }

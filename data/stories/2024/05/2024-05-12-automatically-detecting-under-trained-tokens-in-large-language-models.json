@@ -1,0 +1,32 @@
+{
+  "id": "s-ff7d3641a64b",
+  "slug": "automatically-detecting-under-trained-tokens-in-large-language-models",
+  "title": "Automatically Detecting Under-Trained Tokens in Large Language Models",
+  "date": "2024-05-12T06:46:08Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2405.05417",
+      "title": "Automatically Detecting Under-Trained Tokens in Large Language Models",
+      "publisher": "arXiv",
+      "date": "2024-05-12T06:46:08Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "40332651",
+    "hn_points": 182,
+    "hn_comments": 26,
+    "feed_ids": [],
+    "description": "The disconnect between tokenizer creation and model training in language models allows for specific inputs, such as the infamous SolidGoldMagikarp token, to induce unwanted model behaviour. Although such `glitch tokens', tokens present in the tokenizer vocabulary but that are nearly or entirely absent during model training, have been observed across various models, a reliable method to identify…"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:20:35Z"
+}

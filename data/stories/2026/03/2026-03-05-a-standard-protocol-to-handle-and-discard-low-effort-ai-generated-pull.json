@@ -1,13 +1,25 @@
 {
   "id": "s-a7641ba41b93",
   "slug": "a-standard-protocol-to-handle-and-discard-low-effort-ai-generated-pull",
-  "title": "A standard protocol to handle and discard low-effort, AI-Generated pull requests",
+  "title": "A protocol to discard low-effort AI-generated pull requests",
   "date": "2026-03-05T22:04:59Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "406.fail",
+    "pull requests"
+  ],
+  "summary": "According to 406.fail, a standard protocol has been proposed for handling and discarding low-effort pull requests produced by AI. The write-up focuses on rejecting such submissions in a consistent way.",
+  "key_points": [
+    "406.fail outlines a protocol for low-effort AI-generated pull requests",
+    "The approach centers on handling and discarding those submissions"
+  ],
+  "why_it_matters": "Open-source maintainers need shared rules to clear AI-generated noise without blocking real contributions.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "A shared process helps projects reject low-effort AI pull request spam",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://406.fail/",
@@ -26,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:25Z"
 }

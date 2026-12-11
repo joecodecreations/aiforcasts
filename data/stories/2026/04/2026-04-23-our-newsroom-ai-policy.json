@@ -1,17 +1,22 @@
 {
   "id": "s-f01db2d2d33f",
   "slug": "our-newsroom-ai-policy",
-  "title": "Our newsroom AI policy",
+  "title": "Ars Technica publishes its newsroom generative AI policy",
   "date": "2026-04-23T05:14:05Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ars technica"
+  ],
+  "summary": "Ars Technica has released a newsroom policy that spells out where generative AI is allowed in its work and where it is not. The outlet sets out its own limits on the technology.",
+  "key_points": [
+    "Ars Technica published a formal newsroom generative AI policy",
+    "The policy covers both permitted and prohibited AI uses"
+  ],
+  "why_it_matters": "Clear newsroom rules help readers judge when AI shaped coverage they rely on.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Newsroom AI policy signals norms for responsible editorial use of AI tools",
+    "score": 20,
+    "why": "Transparent newsroom AI rules support accountable journalism.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:08Z"
 }

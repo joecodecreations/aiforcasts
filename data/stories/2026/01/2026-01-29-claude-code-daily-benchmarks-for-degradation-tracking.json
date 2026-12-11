@@ -1,17 +1,27 @@
 {
   "id": "s-9682184dc414",
   "slug": "claude-code-daily-benchmarks-for-degradation-tracking",
-  "title": "Claude Code daily benchmarks for degradation tracking",
+  "title": "Marginlab.ai launches daily Claude Code benchmarks to track degradation",
   "date": "2026-01-29T13:59:07Z",
   "category": "models",
   "tags": [
-    "claude",
-    "claude-code",
-    "claude-opus-5.5"
+    "claude code",
+    "opus 5.5",
+    "swe-bench-pro",
+    "marginlab.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A tracker from marginlab.ai measures the daily performance of Claude Code running Opus 5.5 on SWE-Bench-Pro. The project uses statistical significance testing to detect potential performance degradation over time.",
+  "key_points": [
+    "The tracker evaluates Claude Code with Opus 5.5 on SWE-Bench-Pro each day",
+    "Statistical significance testing is used to identify performance drops"
+  ],
+  "why_it_matters": "Continuous third-party benchmarking helps developers verify whether coding agents maintain consistent quality after silent updates.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Independent daily monitoring improves transparency and accountability for coding model performance.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://marginlab.ai/trackers/claude-code/",
@@ -34,6 +44,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:40Z"
 }

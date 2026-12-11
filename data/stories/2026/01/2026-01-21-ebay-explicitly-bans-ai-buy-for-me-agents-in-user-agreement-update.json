@@ -1,13 +1,24 @@
 {
   "id": "s-9a80a5321af9",
   "slug": "ebay-explicitly-bans-ai-buy-for-me-agents-in-user-agreement-update",
-  "title": "eBay explicitly bans AI \"buy for me\" agents in user agreement update",
+  "title": "eBay bans AI shopping agents and LLM scrapers in user agreement update",
   "date": "2026-01-21T21:07:47Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ebay"
+  ],
+  "summary": "eBay is updating its User Agreement to explicitly ban AI \"buy for me\" shopping agents and LLM scrapers, according to Value Added Resource. The updated terms also revise eBay's arbitration and dispute resolution rules and take effect on Feb. 20, 2026.",
+  "key_points": [
+    "eBay's updated User Agreement prohibits AI \"buy for me\" agents and LLM scrapers",
+    "The update also changes arbitration and dispute resolution rules starting Feb. 20, 2026"
+  ],
+  "why_it_matters": "Major online marketplaces blocking automated purchasing agents creates legal and technical hurdles for consumer AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clear platform rules set boundaries on automated scraping and unauthorized purchasing agents.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.valueaddedresource.net/ebay-bans-ai-agents-updates-arbitration-user-agreement-feb-2026/",
@@ -30,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:58Z"
 }

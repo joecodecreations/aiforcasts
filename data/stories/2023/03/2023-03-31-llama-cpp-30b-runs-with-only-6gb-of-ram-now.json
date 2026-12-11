@@ -1,0 +1,39 @@
+{
+  "id": "s-983e7a4efc04",
+  "slug": "llama-cpp-30b-runs-with-only-6gb-of-ram-now",
+  "title": "Llama.cpp 30B runs with only 6GB of RAM now",
+  "date": "2023-03-31T20:37:50Z",
+  "category": "open-source",
+  "tags": [
+    "llama-cpp",
+    "llama"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/ggerganov/llama.cpp/pull/613",
+      "title": "Llama.cpp 30B runs with only 6GB of RAM now",
+      "publisher": "GitHub",
+      "date": "2023-03-31T20:37:50Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/b932184239fcd1c4a3d39732b99db6b69871ab8d1d0ff54d261722c487d90d60/ggml-org/llama.cpp/pull/613",
+    "alt": "This is a breaking change that's going to give us three benefits: Your inference commands should load 100x faster You may be able to safely load models 2x larger You can run many concurrent in...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "35393284",
+    "hn_points": 1311,
+    "hn_comments": 414,
+    "feed_ids": [],
+    "description": "This is a breaking change that's going to give us three benefits: Your inference commands should load 100x faster You may be able to safely load models 2x larger You can run many concurrent in..."
+  },
+  "importance": 53,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:03:05Z"
+}

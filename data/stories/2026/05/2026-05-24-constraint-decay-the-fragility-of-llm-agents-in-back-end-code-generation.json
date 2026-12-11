@@ -4,14 +4,21 @@
   "title": "Constraint Decay: The Fragility of LLM Agents in Back End Code Generation",
   "date": "2026-05-24T12:55:53Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "llm-agents"
+  ],
+  "summary": "An arXiv paper studies how LLM agents handle back-end software when rules get strict instead of open-ended. Production systems need firm compliance with architecture, data stores, and ORM layers, yet many tests still praise code that runs while skipping those demands. The authors label that drop-off Constraint Decay.",
+  "key_points": [
+    "arXiv paper finds LLM coding agents weaken under tight structural rules",
+    "Production back ends require architecture and data-layer compliance agents often miss",
+    "Common tests often score working code that skips non-functional constraints"
+  ],
+  "why_it_matters": "Teams using LLM agents for production back ends risk shipping code that fails architectural and data-layer rules.",
   "outlook": {
-    "side": "bad",
-    "score": -30,
-    "why": "Research shows LLM agents lose constraints and fail in backend generation",
+    "side": "good",
+    "score": 15,
+    "why": "Research flags agent reliability gaps builders can fix before shipping",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:57Z"
 }

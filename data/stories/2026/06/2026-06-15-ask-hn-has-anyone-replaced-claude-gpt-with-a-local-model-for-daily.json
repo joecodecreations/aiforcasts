@@ -1,20 +1,24 @@
 {
   "id": "s-610268223423",
   "slug": "ask-hn-has-anyone-replaced-claude-gpt-with-a-local-model-for-daily",
-  "title": "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+  "title": "Hacker News users discuss replacing Claude and GPT with local coding models",
   "date": "2026-06-15T14:46:53Z",
   "category": "open-source",
   "tags": [
+    "hacker news",
     "claude",
     "gpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Hacker News discussion asks developers whether anyone has completely replaced Claude or GPT with a local model for daily coding rather than side experiments. The post invites participants to share their hardware setups and speed metrics such as tokens per second.",
+  "key_points": [
+    "A Hacker News thread asks if developers use local models instead of Claude or GPT full time",
+    "The post requests details on setups and performance measured in tokens per second"
+  ],
+  "why_it_matters": "Developer interest in local coding models reflects growing demand for private, self-hosted alternatives to commercial cloud APIs.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Discussion of replacing cloud LLMs with local models for coding",
+    "score": 10,
+    "why": "Interest in local coding models points toward cheaper, more private open access to AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

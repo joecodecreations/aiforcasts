@@ -1,13 +1,25 @@
 {
   "id": "s-f1a38de46361",
   "slug": "my-article-on-why-ai-is-great-or-terrible-or-how-to-use-it",
-  "title": "My article on why AI is great (or terrible) or how to use it",
+  "title": "Senior engineers are best positioned to benefit from AI",
   "date": "2026-01-09T18:17:24Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "matthew rocklin"
+  ],
+  "summary": "Matthew Rocklin argues on matthewrocklin.com that senior engineers gain the most from AI because they can spot and reject low-quality output while getting more done. He says he would not return to working without it.",
+  "key_points": [
+    "Senior engineers are described as best placed to gain from AI",
+    "Experience helps them reject low-quality AI output",
+    "The author says he would not go back to working without it"
+  ],
+  "why_it_matters": "Experienced builders decide how AI enters workflows and whether quality holds as usage grows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Experienced engineers use AI to get more done while filtering weak output",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://matthewrocklin.com/ai-zealotry/",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:53Z"
 }

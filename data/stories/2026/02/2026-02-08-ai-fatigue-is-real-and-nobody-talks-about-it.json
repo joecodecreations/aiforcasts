@@ -1,13 +1,24 @@
 {
   "id": "s-be87645af011",
   "slug": "ai-fatigue-is-real-and-nobody-talks-about-it",
-  "title": "AI fatigue is real and nobody talks about it",
+  "title": "AI fatigue leaves engineers more exhausted despite productivity tools",
   "date": "2026-02-08T14:19:32Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "siddhant-khare"
+  ],
+  "summary": "Siddhant Khare argues that engineers using AI to raise productivity often end up more exhausted. The piece frames a paradox in which tools meant to save effort can leave people more drained than before.",
+  "key_points": [
+    "Engineers report greater exhaustion while using AI for productivity",
+    "Siddhant Khare frames this as an overlooked paradox"
+  ],
+  "why_it_matters": "Teams relying on AI assistants may need to watch for burnout alongside output gains.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Productivity tools linked to greater exhaustion among engineers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://siddhantkhare.com/writing/ai-fatigue-is-real",
@@ -30,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:35Z"
 }

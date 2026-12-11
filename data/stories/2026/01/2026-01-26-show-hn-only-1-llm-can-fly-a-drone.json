@@ -1,13 +1,26 @@
 {
   "id": "s-9f9c70bc09ff",
   "slug": "show-hn-only-1-llm-can-fly-a-drone",
-  "title": "Show HN: Only 1 LLM can fly a drone",
+  "title": "Snapbench spatial reasoning benchmark tests whether LLMs can fly a drone",
   "date": "2026-01-26T11:00:44Z",
   "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "snapbench",
+    "kxzk",
+    "github"
+  ],
+  "summary": "A GitHub project called snapbench, published by kxzk, introduces a spatial reasoning benchmark for large language models. According to the project's listing, only 1 tested language model was able to successfully fly a drone in the evaluation.",
+  "key_points": [
+    "The kxzk/snapbench repository on GitHub benchmarks spatial reasoning in large language models",
+    "Only 1 evaluated language model succeeded at flying a drone in the benchmark"
+  ],
+  "why_it_matters": "Spatial reasoning benchmarks help robotics developers measure whether current language models can handle physical navigation tasks reliably.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Open spatial reasoning benchmarks help measure and improve how language models handle real-world robotics tasks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/kxzk/snapbench",
@@ -30,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:18Z"
 }

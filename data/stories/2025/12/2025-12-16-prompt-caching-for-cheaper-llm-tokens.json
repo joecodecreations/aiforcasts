@@ -15,6 +15,12 @@
     "The technical guide covers how tokens, embeddings, and attention interact during caching"
   ],
   "why_it_matters": "Understanding how prompt caching works helps engineering teams lower LLM inference bills and speed up responses in production applications.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Prompt caching can make LLM token processing ten times cheaper and faster",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ngrok.com/blog/prompt-caching/",

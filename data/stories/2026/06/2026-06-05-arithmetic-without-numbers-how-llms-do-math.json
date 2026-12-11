@@ -1,17 +1,22 @@
 {
   "id": "s-83a76082178f",
   "slug": "arithmetic-without-numbers-how-llms-do-math",
-  "title": "Arithmetic Without Numbers – How LLMs Do Math",
+  "title": "Arithmetic without numbers and how LLMs perform math",
   "date": "2026-06-05T10:19:39Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "llm arithmetic internals"
+  ],
+  "summary": "A piece from LLM Arithmetic Internals explores how large language models carry out mathematical calculations internally using only matrices rather than standard numeric representations.",
+  "key_points": [
+    "LLM Arithmetic Internals examines the internal steps LLMs take during math calculations",
+    "The analysis focuses on how models compute using only matrices"
+  ],
+  "why_it_matters": "Understanding how language models handle arithmetic internally can help researchers improve model reliability on math tasks.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Explains mechanisms behind LLM arithmetic, advancing interpretability and mathematical reasoning research",
+    "score": 15,
+    "why": "Closer study of how models perform math supports interpretability and reliability.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:11Z"
 }

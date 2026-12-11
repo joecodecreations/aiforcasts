@@ -1,13 +1,26 @@
 {
   "id": "s-c15d28cba040",
   "slug": "launch-hn-cardboard-yc-w26-agentic-video-editor",
-  "title": "Launch HN: Cardboard (YC W26) – Agentic video editor",
+  "title": "Cardboard (YC W26) launches an agentic video editor",
   "date": "2026-02-26T18:38:38Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cardboard",
+    "yc w26"
+  ],
+  "summary": "Cardboard, a YC W26 startup, has launched an agentic video editor. Users describe the edit they want, and its AI trims clips, adds captions, adjusts framing, and assembles the piece in a browser or on a Mac.",
+  "key_points": [
+    "Cardboard is a YC W26 agentic video editor",
+    "AI trims, captions, reframes, and assembles from text prompts",
+    "Works in the browser or on a Mac"
+  ],
+  "why_it_matters": "Text-driven editing can speed video production for creators without traditional cutting skills.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New agentic editor product can boost creator productivity in video work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.usecardboard.com/",
@@ -30,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:26Z"
 }

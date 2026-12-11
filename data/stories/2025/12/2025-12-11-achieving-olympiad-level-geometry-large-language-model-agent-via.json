@@ -1,15 +1,27 @@
 {
   "id": "s-1a714f4b92fc",
   "slug": "achieving-olympiad-level-geometry-large-language-model-agent-via",
-  "title": "Achieving Olympiad-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning",
+  "title": "Olympiad-level geometry LLM agent via complexity boosting reinforcement learning",
   "date": "2025-12-11T00:00:00Z",
   "category": "math",
   "tags": [
-    "alphaproof"
+    "arxiv",
+    "alphageometry 2",
+    "imo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An arXiv paper presents an LLM agent for olympiad-level geometry that trains with complexity boosting reinforcement learning. Authors note that LLM agents already handle International Mathematical Olympiad problems when paired with formal proof systems, yet geometry work has stayed largely with specialist systems such as AlphaGeometry 2.",
+  "key_points": [
+    "arXiv paper targets olympiad-level geometry with an LLM agent",
+    "Training uses complexity boosting reinforcement learning",
+    "Geometry AI has been led by systems such as AlphaGeometry 2"
+  ],
+  "why_it_matters": "Better geometry agents could narrow the gap between general LLM solvers and specialized math systems.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Research aims to raise LLM agents to olympiad geometry performance",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.10534",
@@ -28,6 +40,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:33Z"
 }

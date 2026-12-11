@@ -1,19 +1,23 @@
 {
   "id": "s-2873c622cddf",
   "slug": "odysseus-self-hosted-ai-workspace",
-  "title": "Odysseus – self-hosted AI workspace",
+  "title": "Odysseus offers a self-hosted AI workspace",
   "date": "2026-05-31T15:50:34Z",
   "category": "open-source",
   "tags": [
+    "odysseus",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Odysseus is a self-hosted AI workspace available on GitHub from the odysseus-dev/odysseus project. Developers can contribute by joining the repository with a GitHub account.",
+  "key_points": [
+    "Odysseus is a self-hosted AI workspace",
+    "The project lives at odysseus-dev/odysseus on GitHub"
+  ],
+  "why_it_matters": "Self-hosted workspaces give teams a way to run AI tools under their own control.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source self-hosted workspace gives users local control and wider access to AI tools",
+    "score": 25,
+    "why": "Open self-hosted AI workspace expands user control over tools",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:21Z"
 }

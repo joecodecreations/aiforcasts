@@ -1,15 +1,27 @@
 {
   "id": "s-28dd3b77bf23",
   "slug": "google-s-200m-parameter-time-series-foundation-model-with-16k-context",
-  "title": "Google's 200M-parameter time-series foundation model with 16k context",
+  "title": "Google Research shares 200M-parameter TimesFM model with 16k context",
   "date": "2026-03-31T05:21:59Z",
   "category": "open-source",
   "tags": [
-    "google"
+    "google",
+    "google research",
+    "timesfm",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google Research has published TimesFM, a pretrained 200M-parameter foundation model built for time-series forecasting, on GitHub. The model supports a 16k context window.",
+  "key_points": [
+    "TimesFM is a pretrained time-series foundation model from Google Research",
+    "The model has 200M parameters and a 16k context window"
+  ],
+  "why_it_matters": "Open access to a dedicated time-series forecasting model gives researchers and developers a ready-made baseline for prediction tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source forecasting models expand accessible tools for research and practical prediction.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/google-research/timesfm",
@@ -32,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

@@ -1,13 +1,27 @@
 {
   "id": "s-9fa769955063",
   "slug": "aristotle-learns-to-code-achieving-new-state-of-the-art-of-96-8-on-code",
-  "title": "Aristotle Learns to Code, Achieving New State-of-the-Art of 96.8% on Code Verification Benchmark",
+  "title": "Aristotle reaches 96.8% on VERINA code verification benchmark",
   "date": "2025-12-03T00:00:00Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "harmonic",
+    "aristotle",
+    "verina"
+  ],
+  "summary": "Harmonic says its Aristotle model has set a new state-of-the-art score of 96.8% on the VERINA code verification benchmark. Across 189 formal specifications in the test, the API version of Aristotle proved 160 correct and 23 false.",
+  "key_points": [
+    "Harmonic's Aristotle model scored 96.8% on the VERINA code verification benchmark",
+    "Out of 189 formal specifications, Aristotle proved 160 true and 23 false",
+    "The tested version of Aristotle is available through Harmonic's API"
+  ],
+  "why_it_matters": "High accuracy in formal code verification could help software teams catch bugs and prove program correctness automatically.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Stronger automated code verification can make critical software more reliable and secure.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.harmonic.fun/news/verina-benchmark/",
@@ -30,6 +44,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:20Z"
 }

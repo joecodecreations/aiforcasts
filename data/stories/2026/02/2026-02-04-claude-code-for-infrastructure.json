@@ -5,12 +5,25 @@
   "date": "2026-02-04T18:34:08Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude-code",
+    "fluid",
+    "clusy-inc",
+    "python",
+    "gpus"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Fluid by Clusy Inc., Claude Code for Infrastructure lets users train models, fine-tune them, and run simulations on spot GPUs. A Python workload can be paused so the GPU is freed, then continued later from the same point.",
+  "key_points": [
+    "Fluid by Clusy Inc. offers Claude Code for Infrastructure",
+    "Spot GPUs support model training, fine-tuning, and simulations",
+    "Python jobs can pause, release the GPU, then resume later"
+  ],
+  "why_it_matters": "Teams can cut GPU spend by pausing jobs and using spot capacity for training.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Spot GPU pausing helps lower training costs for builders",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.fluid.sh/",
@@ -33,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:53Z"
 }

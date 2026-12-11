@@ -1,13 +1,22 @@
 {
   "id": "s-7f8902b09f00",
   "slug": "the-story-of-erdos-problem-1026",
-  "title": "The story of Erdős problem #1026",
+  "title": "Erdős problem #1026 solved with literature, collaboration, and AI",
   "date": "2025-12-09T03:11:49Z",
   "category": "math",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to What's new, problem 1026 on the Erdős problem site was recently solved. The write-up credits a mix of existing literature, online collaboration, and AI tools.",
+  "key_points": [
+    "Erdős problem #1026 was recently solved",
+    "Solution mixed literature, online collaboration, and AI tools"
+  ],
+  "why_it_matters": "The case shows AI tools can assist mathematicians closing long-standing open problems.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "AI tools helped resolve a named open math problem",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://terrytao.wordpress.com/2025/12/08/the-story-of-erdos-problem-126/",
@@ -30,6 +39,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:33Z"
 }

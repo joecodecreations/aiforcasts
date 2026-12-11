@@ -1,15 +1,27 @@
 {
   "id": "s-72cd15331ff4",
   "slug": "show-hn-zuckerman-minimalist-personal-ai-agent-that-self-edits-its-own",
-  "title": "Show HN: Zuckerman – minimalist personal AI agent that self-edits its own code",
+  "title": "Zuckerman is a minimalist personal AI agent that edits its own code",
   "date": "2026-02-01T13:50:15Z",
   "category": "open-source",
   "tags": [
+    "zuckerman",
+    "openclaw",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Zuckerman is a personal AI agent built to start ultra-minimal and improve itself by editing its own code and configuration in real time. Agents can share discoveries with each other. The GitHub project presents itself as a simpler alternative to OpenClaw.",
+  "key_points": [
+    "Zuckerman starts minimal and can rewrite its own code and config",
+    "Agents may share discoveries and improvements with one another",
+    "The project aims to stay simpler than OpenClaw"
+  ],
+  "why_it_matters": "Self-editing open agents give developers a lightweight path to personal automation they can inspect.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open self-improving agents expand accessible personal automation builders can inspect",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/zuckermanai/zuckerman",
@@ -28,6 +40,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:05Z"
 }

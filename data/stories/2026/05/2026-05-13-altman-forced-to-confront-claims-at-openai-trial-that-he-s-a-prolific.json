@@ -3,18 +3,23 @@
   "slug": "altman-forced-to-confront-claims-at-openai-trial-that-he-s-a-prolific",
   "title": "Altman forced to confront claims at OpenAI trial that he's a prolific liar",
   "date": "2026-05-13T18:46:51Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "sam-altman",
-    "openai"
+    "openai",
+    "altman",
+    "musk"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Ars Technica, Altman faced claims at an OpenAI trial that he is a prolific liar. Coverage says he revisited a painful, Musk-linked reaction to losing control over OpenAI.",
+  "key_points": [
+    "Altman confronted prolific-liar claims during an OpenAI trial",
+    "Ars Technica says he relived a painful reaction to losing control",
+    "That reaction is described as Muskian"
+  ],
+  "why_it_matters": "OpenAI leadership credibility is under courtroom scrutiny that can shape trust in the company.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "OpenAI trial testimony centers on claims Altman lied, trust and deception issues",
+    "score": -30,
+    "why": "Court airs deception claims against OpenAI’s leader",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:28Z"
 }

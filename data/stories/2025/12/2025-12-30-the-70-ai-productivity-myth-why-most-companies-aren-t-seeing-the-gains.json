@@ -3,14 +3,24 @@
   "slug": "the-70-ai-productivity-myth-why-most-companies-aren-t-seeing-the-gains",
   "title": "The 70% AI productivity myth: why most companies aren't seeing the gains",
   "date": "2025-12-30T14:29:22Z",
-  "category": "research",
+  "category": "society",
   "tags": [
-    "andrej-karpathy",
+    "andrej karpathy",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Substack analysis of a claimed 70% AI productivity boost says most companies are not seeing those gains. It cites Andrej Karpathy, an OpenAI co-founder, who wrote in December 2025 that he had never felt so far behind as a programmer.",
+  "key_points": [
+    "Substack piece questions a claimed 70% AI productivity boost",
+    "Most companies are said not to realize those gains",
+    "Andrej Karpathy wrote in December 2025 that he felt unusually behind as a programmer"
+  ],
+  "why_it_matters": "Teams banking on large AI productivity lifts may need to rethink how they adopt the tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Claimed productivity gains are not showing up for most companies",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sderosiaux.substack.com/p/the-70-ai-productivity-myth-why-most",
@@ -33,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

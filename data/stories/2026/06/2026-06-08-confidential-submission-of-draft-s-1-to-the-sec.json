@@ -1,19 +1,23 @@
 {
   "id": "s-41e74c1497e4",
   "slug": "confidential-submission-of-draft-s-1-to-the-sec",
-  "title": "Confidential submission of draft S-1 to the SEC",
+  "title": "OpenAI files a confidential draft S-1 with the SEC",
   "date": "2026-06-08T21:22:43Z",
   "category": "funding",
   "tags": [
-    "openai"
+    "openai",
+    "sec"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI confirms it has submitted a confidential draft S-1 to the SEC. The company says it has not yet decided when it will take any further action tied to that filing.",
+  "key_points": [
+    "OpenAI confirmed a confidential draft S-1 submission to the SEC",
+    "Timing for further steps has not been decided"
+  ],
+  "why_it_matters": "A confidential S-1 is an early formal step that can lead toward a public listing and wider investor access to OpenAI.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Routine SEC draft filing signals ordinary company growth, not a clear harm",
+    "score": 15,
+    "why": "An IPO path can widen capital access and disclosure for a major AI lab",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:13Z"
 }

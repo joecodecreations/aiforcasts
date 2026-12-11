@@ -1,19 +1,24 @@
 {
   "id": "s-bd493c6fb4be",
   "slug": "all-my-clients-wanted-a-carousel-now-it-s-an-ai-chatbot",
-  "title": "All my clients wanted a carousel, now it's an AI chatbot",
+  "title": "Web developer notes client demand shifting from carousels to AI chatbots",
   "date": "2026-05-09T07:23:40Z",
   "category": "products",
   "tags": [
-    "gemini"
+    "smolweb",
+    "gemini protocol",
+    "lowtech"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Adële's blog, which covers SmolWeb, the Gemini protocol, and LowTech topics, observes that client requests have shifted from website carousels to AI chatbots.",
+  "key_points": [
+    "Adële's blog notes that clients who previously asked for carousels now request AI chatbots",
+    "The blog focuses on SmolWeb, the Gemini protocol, and LowTech subjects"
+  ],
+  "why_it_matters": "The shift in client requests shows how quickly AI chatbots have become a default feature sought by web clients.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Client demand shifts toward AI chatbots as a useful product pattern",
+    "score": 5,
+    "why": "Growing client demand for AI chatbots reflects routine mainstream adoption on the web.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:24Z"
 }

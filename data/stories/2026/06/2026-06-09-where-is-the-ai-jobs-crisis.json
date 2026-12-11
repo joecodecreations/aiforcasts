@@ -1,17 +1,22 @@
 {
   "id": "s-745f37590652",
   "slug": "where-is-the-ai-jobs-crisis",
-  "title": "Where is the AI jobs crisis?",
+  "title": "Labor data undercut claims of an AI jobs crisis",
   "date": "2026-06-09T17:29:17Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "apollo"
+  ],
+  "summary": "An analysis on apollo.com questions talk of an AI-driven jobs crisis. It says that if AI were causing one, openings would fall and unemployment would rise, yet the reverse is happening.",
+  "key_points": [
+    "apollo.com finds little evidence of an AI jobs crisis",
+    "Job openings and unemployment are moving opposite a crisis pattern"
+  ],
+  "why_it_matters": "Labor-market evidence shapes how employers, workers, and policymakers judge AI's near-term job impact.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Questions claimed mass job crisis, softening dystopian labor panic framing",
+    "score": 40,
+    "why": "Reports labor data moving opposite an AI-driven jobs crisis",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

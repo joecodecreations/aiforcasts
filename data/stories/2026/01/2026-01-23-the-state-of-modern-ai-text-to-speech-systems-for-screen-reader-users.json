@@ -3,11 +3,24 @@
   "slug": "the-state-of-modern-ai-text-to-speech-systems-for-screen-reader-users",
   "title": "The state of modern AI text to speech systems for screen reader users",
   "date": "2026-01-23T09:24:27Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "sam's stuff",
+    "text to speech",
+    "screen readers"
+  ],
+  "summary": "Sam's Stuff published an article examining how current AI voice synthesis tools serve people who rely on screen readers. The piece reviews where speech generation stands today for assistive reading technology.",
+  "key_points": [
+    "Sam's Stuff examined how current AI voice synthesis tools work for people using screen readers",
+    "The report focuses on the current capabilities of speech generation in assistive reading software"
+  ],
+  "why_it_matters": "Evaluating AI voice tools for screen readers helps developers and users understand whether newer speech systems meet everyday accessibility needs.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Advances in AI voice synthesis can improve accessibility and everyday reading tools for screen reader users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stuff.interfree.ca/2026/01/05/ai-tts-for-screenreaders.html",
@@ -26,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:33Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-f9874a15844d",
   "slug": "extracting-books-from-production-language-models-2026",
-  "title": "Extracting books from production language models (2026)",
+  "title": "Extracting books from production language models",
   "date": "2026-01-10T20:50:29Z",
   "category": "research",
   "tags": [
-    "copyright"
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A 2026 paper on arXiv examines the extraction of books from production language models. The research addresses ongoing copyright debates over whether large language models encode specific training data in their weights and reproduce it in their outputs. Contrary to the common view that models memorize little training material, recent findings indicate that large portions of copyrighted text can be extracted.",
+  "key_points": [
+    "An arXiv paper investigates extracting books from production language models",
+    "Copyright disputes often hinge on whether models memorize and output training data",
+    "Recent research indicates substantial amounts of copyrighted text can be extracted from LLMs"
+  ],
+  "why_it_matters": "Evidence that production models can reproduce large stretches of copyrighted books directly affects ongoing AI copyright lawsuits and licensing negotiations.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Extracting copyrighted books from production models raises legal risks and concerns over unauthorized data use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2601.02671",
@@ -28,6 +38,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

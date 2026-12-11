@@ -1,0 +1,35 @@
+{
+  "id": "s-c750a599f552",
+  "slug": "better-and-faster-large-language-models-via-multi-token-prediction",
+  "title": "Better and Faster Large Language Models via Multi-Token Prediction",
+  "date": "2024-05-01T08:28:18Z",
+  "category": "research",
+  "tags": [
+    "gpt",
+    "llama"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2404.19737",
+      "title": "Better and Faster Large Language Models via Multi-Token Prediction",
+      "publisher": "arXiv",
+      "date": "2024-05-01T08:28:18Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "40220851",
+    "hn_points": 302,
+    "hn_comments": 128,
+    "feed_ids": [],
+    "description": "Large language models such as GPT and Llama are trained with a next-token prediction loss. In this work, we suggest that training language models to predict multiple future tokens at once results in higher sample efficiency. More specifically, at each position in the training corpus, we ask the model to predict the following n tokens using n independent output heads, operating on top of a shared…"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:19:53Z"
+}

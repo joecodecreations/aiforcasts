@@ -1,17 +1,23 @@
 {
   "id": "s-144fa744027c",
   "slug": "we-decreased-our-llm-costs-with-opus",
-  "title": "We decreased our LLM costs with Opus",
+  "title": "Mendral reports lower LLM costs after switching to Opus",
   "date": "2026-04-29T00:57:12Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "opus",
+    "mendral"
+  ],
+  "summary": "According to a post on mendral.com, switching to the frontier model Opus reduced the company's overall large language model expenses. The report outlines the system architecture that enabled the cost reduction after adopting the model.",
+  "key_points": [
+    "A mendral.com report says moving to Opus lowered total LLM spending",
+    "The team attributes the savings to a specific architecture built around the frontier model"
+  ],
+  "why_it_matters": "Lowering expenses with a frontier model suggests that system architecture can offset higher per-token pricing for production AI teams.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Demonstrates lower operational costs and improved efficiency when deploying frontier models",
+    "score": 15,
+    "why": "More cost-efficient architectures make frontier models easier for teams to afford and deploy.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:43Z"
 }

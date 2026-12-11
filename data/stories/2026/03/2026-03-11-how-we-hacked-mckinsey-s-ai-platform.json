@@ -1,13 +1,26 @@
 {
   "id": "s-521109547481",
   "slug": "how-we-hacked-mckinsey-s-ai-platform",
-  "title": "How we hacked McKinsey's AI platform",
+  "title": "Autonomous AI agent finds SQL injection in McKinsey's Lilli platform",
   "date": "2026-03-11T09:59:03Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mckinsey",
+    "lilli",
+    "codewall.ai"
+  ],
+  "summary": "An autonomous AI agent discovered a SQL injection vulnerability in McKinsey's Lilli AI platform, according to a report from codewall.ai. The researchers stated that the data the agent extracted was more severe than anticipated.",
+  "key_points": [
+    "The flaw was a SQL injection in McKinsey's Lilli AI platform",
+    "An autonomous AI agent identified the vulnerability and extracted data"
+  ],
+  "why_it_matters": "AI agents capable of finding and exploiting software flaws raise the security stakes for enterprise AI deployments.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Autonomous AI agents finding and exploiting real-world vulnerabilities increase cybersecurity and data breach risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform",
@@ -30,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:26Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-ba1aead30e6b",
   "slug": "we-put-claude-code-in-rollercoaster-tycoon",
-  "title": "We put Claude Code in Rollercoaster Tycoon",
+  "title": "Claude Code runs a RollerCoaster Tycoon theme park",
   "date": "2026-01-12T14:28:17Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "rollercoaster tycoon",
+    "ramp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to labs.ramp.com, Claude Code was put in charge of a theme park inside the classic game RollerCoaster Tycoon. The agent sites rides, repairs infrastructure, and drafts CFO reports, all through the command line.",
+  "key_points": [
+    "Claude Code manages a RollerCoaster Tycoon park on its own",
+    "Duties include rides, infrastructure repairs, and CFO reports",
+    "The whole loop runs through the command line"
+  ],
+  "why_it_matters": "The demo shows coding agents handling multi-step operations through simple CLI commands.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Agent demo shows multi-step game operations handled via CLI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://labs.ramp.com/rct",
@@ -33,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:01Z"
 }

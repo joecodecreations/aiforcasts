@@ -1,17 +1,24 @@
 {
   "id": "s-82b4b54c83a2",
   "slug": "1-bit-bonsai-image-4b-image-generation-for-local-devices",
-  "title": "1-Bit Bonsai Image 4B Image Generation for Local Devices",
+  "title": "Bonsai Image 4B brings 1-bit image generation to local devices",
   "date": "2026-05-31T15:04:52Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "bonsai image 4b",
+    "flux.2 klein 4b"
+  ],
+  "summary": "Prismml.com says Bonsai Image 4B is out as compact 1-bit and ternary diffusion models based on FLUX.2 Klein 4B. The release is built for image generation that runs on laptops and phones.",
+  "key_points": [
+    "Bonsai Image 4B uses 1-bit and ternary diffusion models",
+    "The models are built on FLUX.2 Klein 4B",
+    "Image generation is aimed at laptops and phones"
+  ],
+  "why_it_matters": "Compact local models let people generate images on personal devices without cloud GPUs.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "Local 1-bit image model widens access and cuts device compute needs",
+    "score": 30,
+    "why": "Local 1-bit image models expand on-device access and cut cloud need",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:21Z"
 }

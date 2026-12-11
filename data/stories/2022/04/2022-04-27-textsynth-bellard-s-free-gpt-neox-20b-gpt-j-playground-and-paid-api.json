@@ -1,16 +1,27 @@
 {
   "id": "s-c7fe812e3a16",
   "slug": "textsynth-bellard-s-free-gpt-neox-20b-gpt-j-playground-and-paid-api",
-  "title": "Textsynth: Bellard's free GPT-NeoX-20B, GPT-J playground and paid API",
+  "title": "Textsynth offers free GPT-NeoX-20B and GPT-J playground plus paid API",
   "date": "2022-04-27T01:42:45Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "gpt"
+    "textsynth",
+    "bellard",
+    "gpt-neox-20b",
+    "gpt-j"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to textsynth.com, Bellard’s Textsynth provides a free playground for GPT-NeoX-20B and GPT-J, along with a paid API.",
+  "key_points": [
+    "Textsynth includes a free GPT-NeoX-20B and GPT-J playground",
+    "Bellard’s service also offers a paid API"
+  ],
+  "why_it_matters": "Free playgrounds for large open models make trying and integrating them cheaper.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Free access to large open models widens who can experiment",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://textsynth.com/playground.html",
@@ -29,6 +40,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

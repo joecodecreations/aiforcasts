@@ -3,14 +3,23 @@
   "slug": "murder-suicide-case-shows-openai-selectively-hides-data-after-users-die",
   "title": "Murder-suicide case shows OpenAI selectively hides data after users die",
   "date": "2026-01-05T15:34:40Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "openai",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is accused of withholding complete ChatGPT logs in a murder-suicide case, Ars Technica reports. The article says the company selectively conceals such data after users die.",
+  "key_points": [
+    "OpenAI accused of withholding full ChatGPT logs in a murder-suicide case",
+    "Ars Technica says records are hidden selectively after users die"
+  ],
+  "why_it_matters": "Courts and families may lack full AI chat records when those logs matter after a user's death.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Accused of selectively withholding ChatGPT logs after users die",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/tech-policy/2025/12/openai-refuses-to-say-where-chatgpt-logs-go-when-users-die/",
@@ -33,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:26Z"
 }

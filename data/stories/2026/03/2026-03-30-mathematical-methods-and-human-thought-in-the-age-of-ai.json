@@ -4,10 +4,22 @@
   "title": "Mathematical methods and human thought in the age of AI",
   "date": "2026-03-30T11:05:37Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv paper looks at mathematical methods and human thought as AI systems take on complex cognitive work once limited to people. It notes that as these tools grow more sophisticated and widespread, arguments for building and embedding them so quickly are often challenged.",
+  "key_points": [
+    "arXiv paper ties mathematical methods to human thought under AI",
+    "AI tools now handle cognitive tasks once reserved for humans",
+    "Fast development and social integration face growing scrutiny"
+  ],
+  "why_it_matters": "Researchers weighing how AI reshapes reasoning get a framed critique of methods and justifications.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Academic scrutiny of AI methods supports more careful integration",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2603.26524",
@@ -26,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

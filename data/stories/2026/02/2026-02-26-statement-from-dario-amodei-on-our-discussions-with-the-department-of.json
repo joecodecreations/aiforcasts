@@ -1,16 +1,27 @@
 {
   "id": "s-8f3b0b466df5",
   "slug": "statement-from-dario-amodei-on-our-discussions-with-the-department-of",
-  "title": "Statement from Dario Amodei on our discussions with the Department of War",
+  "title": "Dario Amodei states Anthropic's position on Department of War talks",
   "date": "2026-02-26T22:42:47Z",
   "category": "companies",
   "tags": [
-    "dario-amodei",
-    "anthropic"
+    "dario amodei",
+    "anthropic",
+    "department of war"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic CEO Dario Amodei released a statement on the company's discussions with the Department of War. The statement addresses national security uses of AI, according to Anthropic.",
+  "key_points": [
+    "Dario Amodei issued a public statement for Anthropic",
+    "Talks involve the Department of War",
+    "Focus includes national security uses of AI"
+  ],
+  "why_it_matters": "How Anthropic sets terms with the Department of War will shape military access to frontier models.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public CEO statement adds transparency on national-security AI talks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/statement-department-of-war",
@@ -33,6 +44,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:26Z"
 }

@@ -1,20 +1,26 @@
 {
   "id": "s-4f1431164463",
   "slug": "openai-adopts-google-s-synthid-watermark-for-ai-images-with",
-  "title": "OpenAI Adopts Google's SynthID Watermark for AI Images with Verification Tool",
+  "title": "OpenAI adopts Google's SynthID watermark for AI images with verification tool",
   "date": "2026-05-19T19:34:30Z",
   "category": "companies",
   "tags": [
     "openai",
-    "google"
+    "google",
+    "synthid",
+    "content credentials"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced it is adopting Google's SynthID watermark for AI-generated images alongside Content Credentials. According to OpenAI, the company is also introducing a verification tool designed to help people identify synthetic media and assess content provenance.",
+  "key_points": [
+    "OpenAI is adding Google's SynthID watermarking to its AI-generated images",
+    "The effort pairs SynthID with Content Credentials for media provenance",
+    "A new verification tool helps users check whether media is AI-generated"
+  ],
+  "why_it_matters": "Cross-company adoption of shared watermarking and verification standards gives publishers and consumers a more reliable way to spot synthetic images.",
   "outlook": {
     "side": "good",
-    "score": 50,
-    "why": "Adopts SynthID watermarking plus verification to label AI images",
+    "score": 30,
+    "why": "Shared watermarking and verification tools across major labs improve transparency and help people identify synthetic media.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

@@ -1,18 +1,26 @@
 {
   "id": "s-a979f0ccd8e7",
   "slug": "openai-is-walking-away-from-expanding-its-stargate-data-center-with",
-  "title": "OpenAI is walking away from expanding its Stargate data center with Oracle",
+  "title": "OpenAI drops plans to expand Stargate data center with Oracle",
   "date": "2026-03-09T20:36:43Z",
   "category": "hardware",
   "tags": [
     "openai",
-    "stargate",
-    "data-centers",
-    "oracle"
+    "oracle",
+    "stargate"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is stepping back from a planned expansion of its Stargate data center project with Oracle, according to CNBC. The report notes that the deal's collapse highlights the financial risks of heavy leverage in AI infrastructure, where hardware generations advance faster than new facilities can be built.",
+  "key_points": [
+    "CNBC reported that OpenAI will not move forward with expanding Stargate alongside Oracle",
+    "Rapid chip cycles create financial risk for heavily leveraged data center builders"
+  ],
+  "why_it_matters": "Pullbacks on large infrastructure deals show how fast hardware turnover can complicate long-term compute commitments for AI labs and cloud providers.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "A pulled data center expansion points to financial strain and risk in rapid AI infrastructure buildouts.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/03/09/oracle-is-building-yesterdays-data-centers-with-tomorrows-debt.html",
@@ -35,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:42Z"
 }

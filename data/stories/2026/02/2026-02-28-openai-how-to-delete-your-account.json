@@ -1,15 +1,24 @@
 {
   "id": "s-ccd31ec69654",
   "slug": "openai-how-to-delete-your-account",
-  "title": "OpenAI – How to delete your account",
+  "title": "How to delete your OpenAI account",
   "date": "2026-02-28T10:41:55Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published guidance on permanently deleting an account. The page covers what deletion means for data, subscriptions, and continued account access.",
+  "key_points": [
+    "OpenAI documents permanent account deletion steps",
+    "Guidance covers data, subscriptions, and access effects"
+  ],
+  "why_it_matters": "Users get a clear path to leave the service and control what happens to their data.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clear account deletion options support user control over data and access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://help.openai.com/en/articles/6378407-how-to-delete-your-account",
@@ -28,6 +37,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:37Z"
 }

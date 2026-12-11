@@ -1,16 +1,25 @@
 {
   "id": "s-03a9a1e91b6e",
   "slug": "my-mom-and-dr-deepseek-2025",
-  "title": "My Mom and Dr. DeepSeek (2025)",
+  "title": "Sick and lonely people in China and globally turn to DeepSeek",
   "date": "2026-01-29T18:45:27Z",
-  "category": "models",
+  "category": "society",
   "tags": [
     "deepseek",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "People who are ill or isolated in China and other countries are increasingly relying on AI tools such as DeepSeek, according to a report from Rest of World.",
+  "key_points": [
+    "Rest of World examined how people dealing with illness and loneliness use AI",
+    "The trend spans China and other parts of the world, including users of DeepSeek"
+  ],
+  "why_it_matters": "Growing reliance on AI for health and companionship highlights the need for safe, reliable consumer systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Vulnerable people relying on general AI for health and loneliness raises safety and care concerns.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://restofworld.org/2025/ai-chatbot-china-sick/",
@@ -33,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:40Z"
 }

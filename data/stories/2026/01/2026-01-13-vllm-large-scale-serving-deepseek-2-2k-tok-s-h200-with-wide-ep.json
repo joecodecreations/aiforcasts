@@ -1,17 +1,29 @@
 {
   "id": "s-1e22e3801850",
   "slug": "vllm-large-scale-serving-deepseek-2-2k-tok-s-h200-with-wide-ep",
-  "title": "vLLM large scale serving: DeepSeek 2.2k tok/s/h200 with wide-ep",
+  "title": "vLLM hits 2.2k tok/s per H200 for DeepSeek-style MoE serving",
   "date": "2026-01-13T15:59:59Z",
   "category": "hardware",
   "tags": [
     "vllm",
     "deepseek",
-    "h100"
+    "h200",
+    "wide-ep",
+    "cuda"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on blog.vllm.ai details large-scale MoE inference for DeepSeek-style models at 2.2k tok/s/h200. The approach combines Wide-EP with async scheduling, dual-batch overlap, and disaggregated serving on CUDA. Authors frame the work as a guide to high-throughput serving.",
+  "key_points": [
+    "vLLM blog cites 2.2k tok/s/h200 on DeepSeek-style MoE",
+    "Wide-EP, async scheduling, and dual-batch overlap are used",
+    "Disaggregated serving and CUDA appear in the stack"
+  ],
+  "why_it_matters": "Faster tokens per second on H200 GPUs can lower cost to serve DeepSeek-style MoE models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Higher serving throughput makes large MoE inference cheaper to run.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.vllm.ai/2025/12/17/large-scale-serving.html",
@@ -34,6 +46,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:06Z"
 }

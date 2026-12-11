@@ -1,0 +1,32 @@
+{
+  "id": "s-b74f598ed4cd",
+  "slug": "large-language-models-for-compiler-optimization",
+  "title": "Large Language Models for Compiler Optimization",
+  "date": "2023-09-17T20:55:20Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2309.07062",
+      "title": "Large Language Models for Compiler Optimization",
+      "publisher": "arXiv",
+      "date": "2023-09-17T20:55:20Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37549216",
+    "hn_points": 212,
+    "hn_comments": 111,
+    "feed_ids": [],
+    "description": "We explore the novel application of Large Language Models to code optimization. We present a 7B-parameter transformer model trained from scratch to optimize LLVM assembly for code size. The model takes as input unoptimized assembly and outputs a list of compiler options to best optimize the program. Crucially, during training, we ask the model to predict the instruction counts before and after…"
+  },
+  "importance": 40,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:11:03Z"
+}

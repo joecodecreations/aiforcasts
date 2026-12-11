@@ -5,12 +5,24 @@
   "date": "2026-03-02T14:24:15Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "tmux",
+    "markdown",
+    "manuel schipper"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Manuel Schipper describes a workflow that runs 4 to 8 coding agents in parallel with Claude Code, tmux, and Markdown feature specs.",
+  "key_points": [
+    "Workflow runs 4 to 8 parallel coding agents",
+    "Uses Claude Code, tmux, and Markdown feature specs",
+    "Manuel Schipper published the practical guide"
+  ],
+  "why_it_matters": "Developers can coordinate several coding agents with a shared Markdown design process.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Parallel agent workflow boosts developer productivity with clear specs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://schipper.ai/posts/parallel-coding-agents/",
@@ -33,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

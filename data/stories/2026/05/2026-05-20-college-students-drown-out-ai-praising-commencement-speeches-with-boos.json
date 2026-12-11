@@ -5,15 +5,20 @@
   "date": "2026-05-20T11:51:32Z",
   "category": "society",
   "tags": [
-    "google"
+    "google",
+    "arizona"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Arizona college students booed commencement remarks that praised AI, according to Tom's Hardware. The speaker was a former Google executive whose upbeat comments on AI were rejected by the audience.",
+  "key_points": [
+    "Arizona students booed commencement remarks that praised AI",
+    "The speaker was a former Google executive",
+    "Tom's Hardware reported the campus reaction"
+  ],
+  "why_it_matters": "Campus pushback signals rising unease about how AI is sold to new graduates.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "College students boo AI-praising speeches, signaling strong public anxiety over AI",
+    "score": -20,
+    "why": "Public campus backlash shows growing distrust of AI messaging",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:43Z"
 }

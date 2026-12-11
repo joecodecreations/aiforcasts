@@ -1,13 +1,28 @@
 {
   "id": "s-ef1667dc578c",
   "slug": "vibe-reasoning-eliciting-frontier-ai-mathematical-capabilities-a-case",
-  "title": "Vibe Reasoning: Eliciting Frontier AI Mathematical Capabilities -- A Case Study on IMO 2025 Problem 6",
+  "title": "Vibe Reasoning pairs humans and AI to tackle IMO 2025 Problem 6",
   "date": "2025-12-22T00:00:00Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "vibe reasoning",
+    "arxiv",
+    "imo 2025"
+  ],
+  "summary": "Researchers publishing on arXiv introduced Vibe Reasoning, a collaborative method combining human guidance with frontier AI models to solve difficult math problems, using IMO 2025 Problem 6 as a case study. The authors argue that frontier models already hold the needed mathematical knowledge but lack guidance on when and how to apply it, using generic meta-prompts and agentic techniques to bring out those abilities.",
+  "key_points": [
+    "An arXiv paper introduces Vibe Reasoning for human-AI collaboration on complex math",
+    "The study evaluates the approach on IMO 2025 Problem 6",
+    "Authors say frontier models already have the knowledge but need guidance applying it",
+    "The method relies on generic meta-prompts and agentic techniques"
+  ],
+  "why_it_matters": "Structured prompting and human-AI collaboration could unlock stronger mathematical problem-solving from existing frontier models without retraining.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Human-AI collaboration that solves hard math problems advances scientific and mathematical capability.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.19287",
@@ -26,6 +41,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:47Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-00c1e90bd99a",
   "slug": "glm-ocr-a-multimodal-ocr-model-for-complex-document-understanding",
-  "title": "GLM-OCR – A multimodal OCR model for complex document understanding",
+  "title": "GLM-OCR offers multimodal reading of complex documents",
   "date": "2026-02-07T14:15:36Z",
   "category": "open-source",
   "tags": [
+    "glm-ocr",
+    "zai-org",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "zai-org published GLM-OCR on GitHub as a multimodal OCR model aimed at hard document layouts. The project presents the model as accurate, fast and comprehensive.",
+  "key_points": [
+    "GLM-OCR is a multimodal OCR model from zai-org on GitHub",
+    "The project targets complex document understanding tasks"
+  ],
+  "why_it_matters": "Builders get an open option for extracting text from difficult document layouts.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open multimodal OCR widens access to document understanding tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/zai-org/GLM-OCR",
@@ -32,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:41Z"
 }

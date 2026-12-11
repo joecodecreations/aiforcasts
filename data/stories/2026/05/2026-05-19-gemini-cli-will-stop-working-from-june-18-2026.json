@@ -5,16 +5,21 @@
   "date": "2026-05-19T18:03:10Z",
   "category": "products",
   "tags": [
-    "gemini",
-    "gemini-cli"
+    "google",
+    "gemini cli",
+    "antigravity cli"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google is retiring Gemini CLI, which will stop functioning on June 18, 2026, according to the Google Developers Blog. The company is replacing it with Antigravity CLI, an agent-first platform built to manage multi-agent workflows.",
+  "key_points": [
+    "Gemini CLI will stop working on June 18, 2026",
+    "Google is steering developers toward Antigravity CLI as its replacement",
+    "Antigravity CLI is built as an agent-first platform for multi-agent workflows"
+  ],
+  "why_it_matters": "Developers relying on Gemini CLI have a set deadline to migrate their command-line workflows to Antigravity CLI.",
   "outlook": {
-    "side": "bad",
-    "score": -12,
-    "why": "Product shutdown ends access to an existing Gemini CLI tool",
+    "side": "good",
+    "score": 10,
+    "why": "Transitioning to a dedicated multi-agent CLI platform reflects maturing developer tooling.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

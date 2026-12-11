@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Supports model reliability and safety by modeling prediction uncertainty",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://romainstrock.com/blog/modeling-uncertainty-with-pytorch.html",

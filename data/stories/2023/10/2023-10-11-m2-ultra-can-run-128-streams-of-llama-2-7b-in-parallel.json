@@ -1,0 +1,40 @@
+{
+  "id": "s-eae9ea9deee5",
+  "slug": "m2-ultra-can-run-128-streams-of-llama-2-7b-in-parallel",
+  "title": "M2 Ultra can run 128 streams of Llama 2 7B in parallel",
+  "date": "2023-10-11T16:15:02Z",
+  "category": "open-source",
+  "tags": [
+    "llama-2",
+    "llama",
+    "llama-cpp"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/ggerganov/llama.cpp/pull/3228",
+      "title": "M2 Ultra can run 128 streams of Llama 2 7B in parallel",
+      "publisher": "GitHub",
+      "date": "2023-10-11T16:15:02Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/f28c6c9bbb79062cd45ac196a0ee53bce6585d8e082470a2bd48f8d905e4af72/ggml-org/llama.cpp/pull/3228",
+    "alt": "close: #2060 #2813 ref: #3137 Merge ETA: ~ 27 - 30 Sep Here we will attempt to add batched (a.k.a. parallel, multi-sequence) decoding to llama.cpp. For a short summary of the plan, see #3137 (comme...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "37846387",
+    "hn_points": 268,
+    "hn_comments": 173,
+    "feed_ids": [],
+    "description": "close: #2060 #2813 ref: #3137 Merge ETA: ~ 27 - 30 Sep Here we will attempt to add batched (a.k.a. parallel, multi-sequence) decoding to llama.cpp. For a short summary of the plan, see #3137 (comme..."
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:11:47Z"
+}

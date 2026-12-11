@@ -1,15 +1,26 @@
 {
   "id": "s-7e6aa695e837",
   "slug": "we-do-not-think-anthropic-should-be-designated-as-a-supply-chain-risk",
-  "title": "We do not think Anthropic should be designated as a supply chain risk",
+  "title": "Post on X opposes designating Anthropic as a supply chain risk",
   "date": "2026-02-28T21:24:16Z",
-  "category": "safety",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "department of war",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A statement posted on X opposes designating Anthropic as a supply chain risk. According to the post, the author has communicated that position directly to the Department of War.",
+  "key_points": [
+    "A post on X argues against labeling Anthropic a supply chain risk",
+    "The statement says that position was conveyed to the Department of War"
+  ],
+  "why_it_matters": "A supply chain risk designation by the Department of War could restrict how government agencies and contractors use Anthropic's AI systems.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Disputes over classifying an AI lab as a supply chain risk highlight growing national security tensions around AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/OpenAI/status/2027846016423321831",
@@ -32,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:22Z"
 }

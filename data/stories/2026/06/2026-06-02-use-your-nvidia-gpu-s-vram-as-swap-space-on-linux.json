@@ -1,19 +1,26 @@
 {
   "id": "s-41c54ac09f0d",
   "slug": "use-your-nvidia-gpu-s-vram-as-swap-space-on-linux",
-  "title": "Use your Nvidia GPU's VRAM as swap space on Linux",
+  "title": "Linux tool uses NVIDIA GPU VRAM as swap space",
   "date": "2026-06-02T22:55:33Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "linux",
+    "rtx",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project published on GitHub lets Linux users allocate memory on an NVIDIA GPU as system swap space. The tool targets laptops that have soldered RAM and cannot be upgraded, allowing owners of RTX graphics cards with 8GB of VRAM to repurpose unused video memory.",
+  "key_points": [
+    "The GitHub project turns NVIDIA GPU VRAM into swap space on Linux",
+    "It is designed for laptops with non-upgradeable soldered memory",
+    "Users with an 8GB RTX card can repurpose idle video memory"
+  ],
+  "why_it_matters": "Developers and Linux users with memory-constrained laptops gain a way to extend usable memory using existing GPU hardware.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Practical Linux utility letting users repurpose GPU VRAM as swap space",
+    "why": "Repurposing idle GPU memory helps users get more utility out of existing hardware.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:49Z"
 }

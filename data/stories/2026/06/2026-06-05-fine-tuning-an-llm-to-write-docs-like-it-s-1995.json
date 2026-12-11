@@ -1,17 +1,22 @@
 {
   "id": "s-e1d6783d4505",
   "slug": "fine-tuning-an-llm-to-write-docs-like-it-s-1995",
-  "title": "Fine-tuning an LLM to write docs like it's 1995",
+  "title": "Fine-tuning an LLM to write documentation in a 1995 style",
   "date": "2026-06-05T05:46:06Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "passo.uno"
+  ],
+  "summary": "A post on passo.uno describes fine-tuning a language model to write technical documentation in the style of 1995. The author links the experiment to earlier 2030 predictions that technical writers would run specialized models locally on capable hardware.",
+  "key_points": [
+    "The passo.uno post details fine-tuning an LLM to produce 1995-style documentation",
+    "The author previously predicted technical writers would use local specialized models by 2030"
+  ],
+  "why_it_matters": "Local fine-tuned models offer technical writers a way to match specific documentation styles without relying on cloud services.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Demonstrates accessible custom fine-tuning for stylized technical documentation",
+    "why": "Local specialized models give writers more control over style and tooling.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:11Z"
 }

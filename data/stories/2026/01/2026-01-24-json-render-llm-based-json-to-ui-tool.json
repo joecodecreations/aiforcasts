@@ -4,10 +4,24 @@
   "title": "JSON-render: LLM-based JSON-to-UI tool",
   "date": "2026-01-24T19:12:56Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "json-render",
+    "generative ui",
+    "llm"
+  ],
+  "summary": "JSON-render is a generative UI framework that builds dashboards, widgets, and apps from prompts. Output stays limited to components the developer defines.",
+  "key_points": [
+    "Framework turns prompts into dashboards, widgets, and apps",
+    "UI generation is constrained to developer-defined components",
+    "Positioned as an LLM-based JSON-to-UI tool"
+  ],
+  "why_it_matters": "Developers can ship prompt-built interfaces while keeping control over allowed components.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Constrained generative UI helps ship interfaces faster with safer component bounds",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://json-render.dev/",
@@ -30,6 +44,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

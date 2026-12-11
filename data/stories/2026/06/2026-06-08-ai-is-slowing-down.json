@@ -3,19 +3,25 @@
   "slug": "ai-is-slowing-down",
   "title": "AI is slowing down",
   "date": "2026-06-08T15:46:37Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
     "nvidia",
     "anthropic",
-    "openai"
+    "openai",
+    "ed zitron"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ed Zitron's Where's Your Ed At published a piece titled AI is slowing down. The note promotes a premium newsletter priced at $70 a year or $7 a month. Subscribers get a weekly letter that often runs from 5,000 to 18,000 words, with long analyses that examine NVIDIA, Anthropic and OpenAI.",
+  "key_points": [
+    "Ed Zitron's Where's Your Ed At ran a piece titled AI is slowing down",
+    "Premium newsletter costs $70 a year or $7 a month",
+    "Weekly issues often span 5,000 to 18,000 words",
+    "Analyses examine NVIDIA, Anthropic and OpenAI"
+  ],
+  "why_it_matters": "Readers following major AI labs get a skeptical take on industry momentum from this writer.",
   "outlook": {
     "side": "bad",
-    "score": -12,
-    "why": "Claimed slowdown implies weaker near-term gains in science and productivity",
+    "score": -15,
+    "why": "Piece frames AI momentum as decelerating across major labs",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:13Z"
 }

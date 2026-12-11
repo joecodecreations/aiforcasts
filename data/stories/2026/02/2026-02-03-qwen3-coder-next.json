@@ -1,15 +1,28 @@
 {
   "id": "s-5059de01d104",
   "slug": "qwen3-coder-next",
-  "title": "Qwen3-Coder-Next",
+  "title": "Qwen releases Qwen3-Coder-Next open-weight coding model",
   "date": "2026-02-03T16:01:50Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "qwen3"
+    "qwen",
+    "qwen3-coder-next",
+    "qwen3-next-80b-a3b-base"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "qwen.ai has released Qwen3-Coder-Next, an open-weight language model built for coding agents and local development. It is based on Qwen3-Next-80B-A3B-Base, uses a hybrid attention and MoE architecture, and was trained with executable task synthesis, environment interaction, and reinforcement learning to strengthen coding and agent skills while cutting inference cost.",
+  "key_points": [
+    "Qwen3-Coder-Next is open-weight for coding agents and local use",
+    "It builds on Qwen3-Next-80B-A3B-Base with hybrid attention and MoE",
+    "Training used task synthesis, environment interaction, and reinforcement learning",
+    "The release targets lower inference cost with strong coding ability"
+  ],
+  "why_it_matters": "An open-weight coding-agent model gives developers a local, lower-cost option for agentic programming.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open weights and lower inference cost widen access to coding agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3-coder-next",
@@ -28,6 +41,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:06Z"
 }

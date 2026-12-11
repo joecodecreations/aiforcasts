@@ -5,11 +5,22 @@
   "date": "2026-03-12T15:59:00Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says Claude can answer requests to explain ideas or review data with interactive charts, diagrams, and visualizations. Those visuals appear inline in the chat as part of the reply.",
+  "key_points": [
+    "Claude can produce interactive charts and diagrams in chat",
+    "Visuals render inline during the conversation",
+    "Anthropic announced the feature for explanations and data analysis"
+  ],
+  "why_it_matters": "Inline visuals can make Claude answers easier to follow for analysis work.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "A routine product upgrade improves how people explore data with Claude",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/claude-builds-visuals",
@@ -32,6 +43,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:46Z"
 }

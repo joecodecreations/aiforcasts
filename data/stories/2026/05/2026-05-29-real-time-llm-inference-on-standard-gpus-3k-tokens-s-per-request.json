@@ -1,21 +1,28 @@
 {
   "id": "s-2c5355094aa9",
   "slug": "real-time-llm-inference-on-standard-gpus-3k-tokens-s-per-request",
-  "title": "Real-time LLM Inference on Standard GPUs: 3k tokens/s per request",
+  "title": "Kog AI launches tech preview of Kog Inference Engine",
   "date": "2026-05-29T09:47:23Z",
   "category": "hardware",
   "tags": [
-    "amd",
-    "nvidia",
-    "h100"
+    "kog ai",
+    "kog labs",
+    "kog inference engine",
+    "amd mi300x",
+    "nvidia h200"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kog AI has released a technical preview of the Kog Inference Engine, or KIE, designed for fast language model inference on standard hardware. Running a 2B model in FP16 without speculative decoding, the software reaches 3,000 output tokens per second per request across 8 AMD MI300X chips and 2,100 across 8 NVIDIA H200 chips. Kog Labs plans to add support for large third-party MoE models at comparable speeds next.",
+  "key_points": [
+    "KIE reaches 3,000 output tokens per second per request using 8 AMD MI300X GPUs",
+    "The engine achieves 2,100 tokens per second on 8 NVIDIA H200 GPUs",
+    "Both benchmarks use FP16 precision on a 2B model without speculative decoding",
+    "Kog AI intends to support large third-party MoE models next"
+  ],
+  "why_it_matters": "Faster inference on standard GPUs could lower latency for real-time AI applications without requiring specialized hardware or speculative decoding.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Real-time inference on standard GPUs lowers cost and widens access",
+    "score": 20,
+    "why": "Faster inference on standard GPUs improves efficiency and makes real-time AI tools more responsive.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:00Z"
 }

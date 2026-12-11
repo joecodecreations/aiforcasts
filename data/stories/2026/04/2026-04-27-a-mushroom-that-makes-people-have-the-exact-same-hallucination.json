@@ -1,17 +1,23 @@
 {
   "id": "s-95fb6ed05800",
   "slug": "a-mushroom-that-makes-people-have-the-exact-same-hallucination",
-  "title": "A mushroom that makes people have the exact same hallucination",
+  "title": "A mushroom that triggers the same shared hallucination",
   "date": "2026-04-27T07:21:17Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "vice"
+  ],
+  "summary": "VICE reports on a mushroom linked to people experiencing the same hallucination. Scientists call the effect lilliputian hallucinations, a rare pattern of miniature human or fantasy figures.",
+  "key_points": [
+    "VICE covers a mushroom tied to matching hallucinations",
+    "Researchers label the effect lilliputian hallucinations",
+    "The visions involve tiny human or fantasy figures"
+  ],
+  "why_it_matters": "Shared hallucination research may inform how brains and future AI systems model perception.",
   "outlook": {
     "side": "good",
-    "score": 0,
-    "why": "Non-AI biology curiosity; no clear signal about AI’s utopian or dystopian path",
+    "score": 5,
+    "why": "Basic perception research can inform safer models of human experience.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:29Z"
 }

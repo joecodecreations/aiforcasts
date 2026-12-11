@@ -4,14 +4,22 @@
   "title": "Use boring languages with LLMs",
   "date": "2026-05-22T15:10:22Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jacob young",
+    "go",
+    "javascript",
+    "python"
+  ],
+  "summary": "In a post titled Use boring languages with LLMs, Jacob Young argues that coding agents perform better in cohesive programming ecosystems such as Go than in more fragmented ecosystems like JavaScript or Python.",
+  "key_points": [
+    "Jacob Young argues coding agents work better in cohesive language ecosystems like Go",
+    "The post contrasts Go with more fragmented ecosystems such as JavaScript and Python"
+  ],
+  "why_it_matters": "Language and ecosystem choices may directly affect how reliably software teams can use AI coding agents.",
   "outlook": {
     "side": "good",
-    "score": 14,
-    "why": "Advice to pair LLMs with stable languages to write better code",
+    "score": 10,
+    "why": "Practical guidance helps developers get more reliable results from coding agents.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:35Z"
 }

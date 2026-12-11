@@ -1,16 +1,25 @@
 {
   "id": "s-704e6d645501",
   "slug": "sandboxing-ai-agents-in-linux",
-  "title": "Sandboxing AI Agents in Linux",
+  "title": "Sandboxing AI agents on Linux",
   "date": "2026-02-03T17:35:37Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Senko Rašić, developers are turning more often to AI agents such as Claude Code for software work. His piece covers how to sandbox those agents on Linux.",
+  "key_points": [
+    "Senko Rašić writes about isolating AI coding agents on Linux",
+    "Claude Code is among the agents he uses for development"
+  ],
+  "why_it_matters": "Sandboxing coding agents can limit what automated tools may touch on a developer machine.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Agent sandboxing reduces risk from automated coding tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.senko.net/sandboxing-ai-agents-in-linux",
@@ -33,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:06Z"
 }

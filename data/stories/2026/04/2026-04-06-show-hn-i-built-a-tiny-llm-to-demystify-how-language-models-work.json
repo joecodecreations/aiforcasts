@@ -1,15 +1,26 @@
 {
   "id": "s-19d1df82c445",
   "slug": "show-hn-i-built-a-tiny-llm-to-demystify-how-language-models-work",
-  "title": "Show HN: I built a tiny LLM to demystify how language models work",
+  "title": "Developer releases guppylm, a 9 million parameter open-source language model",
   "date": "2026-04-06T00:20:12Z",
   "category": "open-source",
   "tags": [
+    "guppylm",
+    "arman-bd",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer under the GitHub handle arman-bd has published guppylm, an open-source language model designed to help explain how language models function. According to the GitHub repository, the model contains about 9 million parameters and generates text in the persona of a small fish.",
+  "key_points": [
+    "The open-source guppylm project is hosted on GitHub by developer arman-bd",
+    "The model has roughly 9 million parameters and is built to illustrate language model mechanics"
+  ],
+  "why_it_matters": "Small, open-source models make it easier for students and developers to study how language models operate.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source educational tools make AI mechanics more transparent and accessible to learners.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/arman-bd/guppylm",
@@ -32,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:50Z"
 }

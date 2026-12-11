@@ -1,0 +1,32 @@
+{
+  "id": "s-58e0ba284172",
+  "slug": "colt5-faster-long-range-transformers-with-conditional-computation",
+  "title": "CoLT5: Faster Long-Range Transformers With Conditional Computation",
+  "date": "2023-03-20T19:54:19Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2303.09752",
+      "title": "CoLT5: Faster Long-Range Transformers With Conditional Computation",
+      "publisher": "arXiv",
+      "date": "2023-03-20T19:54:19Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "35237646",
+    "hn_points": 123,
+    "hn_comments": 17,
+    "feed_ids": [],
+    "description": "Many natural language processing tasks benefit from long inputs, but processing long documents with Transformers is expensive -- not only due to quadratic attention complexity but also from applying feedforward and projection layers to every token. However, not all tokens are equally important, especially for longer documents. We propose CoLT5, a long-input Transformer model that builds on this…"
+  },
+  "importance": 34,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:02:48Z"
+}

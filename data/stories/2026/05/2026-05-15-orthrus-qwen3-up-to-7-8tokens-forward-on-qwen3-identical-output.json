@@ -1,19 +1,25 @@
 {
   "id": "s-971741e9321e",
   "slug": "orthrus-qwen3-up-to-7-8tokens-forward-on-qwen3-identical-output",
-  "title": "Orthrus-Qwen3: up to 7.8×tokens/forward on Qwen3, identical output distribution",
+  "title": "Orthrus-Qwen3: up to 7.8× tokens/forward on Qwen3, identical output distribution",
   "date": "2026-05-15T22:38:58Z",
   "category": "open-source",
   "tags": [
-    "qwen3"
+    "orthrus-qwen3",
+    "qwen3",
+    "neurips-2026"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Orthrus-Qwen3 GitHub project reports up to 7.8× tokens per forward on Qwen3 while keeping an identical output distribution. The NeurIPS 2026 Spotlight work describes the speedup as fast, lossless inference through dual-view diffusion decoding.",
+  "key_points": [
+    "Up to 7.8× tokens per forward on Qwen3",
+    "Output distribution remains identical",
+    "Uses dual-view diffusion decoding; NeurIPS 2026 Spotlight"
+  ],
+  "why_it_matters": "Faster lossless decoding on Qwen3 can cut inference cost for builders who need matching outputs.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Open-source inference speedup cuts compute needs significantly while preserving exact model outputs",
+    "score": 22,
+    "why": "Lossless speedups make open LLM inference cheaper without changing outputs.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:20Z"
 }

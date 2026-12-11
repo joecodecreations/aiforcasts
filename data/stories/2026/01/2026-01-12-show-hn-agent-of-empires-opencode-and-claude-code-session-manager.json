@@ -1,20 +1,30 @@
 {
   "id": "s-085b8723d064",
   "slug": "show-hn-agent-of-empires-opencode-and-claude-code-session-manager",
-  "title": "Show HN: Agent-of-empires: OpenCode and Claude Code session manager",
+  "title": "Agent-of-empires manages OpenCode and Claude Code sessions",
   "date": "2026-01-12T14:23:07Z",
   "category": "open-source",
   "tags": [
-    "claude",
+    "agent-of-empires",
+    "opencode",
     "claude-code",
-    "mistral",
-    "codex",
-    "gemini",
+    "mistral-vibe",
+    "codex-cli",
     "gemini-cli"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The open-source Agent-of-empires project lets users run several Claude Code and OpenCode sessions through a terminal UI or a web front end aimed at phones. Its GitHub page also lists support for Mistral Vibe, Factory Droid Coding, and coding CLIs tied to Codex, Gemini, Pi.dev and Copilot.",
+  "key_points": [
+    "Agent-of-empires manages multiple Claude Code and OpenCode sessions",
+    "Control is available from a TUI or a mobile-friendly web UI",
+    "Also covers Mistral Vibe, Factory Droid Coding and several CLIs"
+  ],
+  "why_it_matters": "Developers running several coding agents get one place to watch and switch sessions.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open tooling helps developers orchestrate multiple coding agents in one place",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/njbrake/agent-of-empires",
@@ -37,6 +47,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:01Z"
 }

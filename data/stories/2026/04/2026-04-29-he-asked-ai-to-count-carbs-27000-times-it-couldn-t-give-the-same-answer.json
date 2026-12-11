@@ -1,19 +1,23 @@
 {
   "id": "s-c6623cdc520d",
   "slug": "he-asked-ai-to-count-carbs-27000-times-it-couldn-t-give-the-same-answer",
-  "title": "He asked AI to count carbs 27000 times. It couldn't give the same answer twice",
+  "title": "AI fails to give consistent carb counts across 27000 tests",
   "date": "2026-04-29T12:38:50Z",
   "category": "models",
   "tags": [
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A test published by diabettech.com found that asking AI to count carbohydrates 27000 times produced inconsistent results. Even when ChatGPT received the exact same lunch photo and question repeatedly, the model failed to return the same estimate twice. According to the report, the gap between answers was wide enough to be significant.",
+  "key_points": [
+    "A diabettech.com experiment ran 27000 carbohydrate-counting queries using AI",
+    "ChatGPT gave differing carb estimates even when given the same lunch photo and prompt",
+    "The report states that the variations between repeated estimates were wide"
+  ],
+  "why_it_matters": "Inconsistent answers to identical nutrition prompts show that relying on general-purpose chatbots for carb counting carries practical risks for users.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Shows severe inconsistency in AI outputs for health-related nutritional calculations",
+    "score": -20,
+    "why": "Inconsistent nutrition estimates from repeated identical prompts highlight reliability risks in health-related AI use.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:43Z"
 }

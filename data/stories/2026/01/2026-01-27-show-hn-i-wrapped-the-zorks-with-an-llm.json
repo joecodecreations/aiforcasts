@@ -1,15 +1,28 @@
 {
   "id": "s-0602bc02ab9b",
   "slug": "show-hn-i-wrapped-the-zorks-with-an-llm",
-  "title": "Show HN: I wrapped the Zorks with an LLM",
+  "title": "Developer wraps open-source Zork games with an LLM in the browser",
   "date": "2026-01-27T20:59:49Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "microsoft"
+    "zork",
+    "infocom",
+    "microsoft",
+    "tambo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer built a browser-based wrapper that pairs large language models with the open-sourced Infocom games Zork 1, Zork 2, and Zork 3, according to infocom.tambo.co. The project uses Tambo to run the classic game engine in a web browser while letting players enter free-form text instead of being limited by the original games' narrower command parsers. The creator noted the effort followed Microsoft open-sourcing the three titles.",
+  "key_points": [
+    "The project wraps Microsoft's open-sourced Zork 1, 2, and 3 with an LLM",
+    "It uses Tambo to run the classic Infocom game engine inside a web browser",
+    "The LLM layer lets players type free-form inputs beyond the original games' limited language parsing"
+  ],
+  "why_it_matters": "Wrapping legacy text engines with language models shows how developers can modernize classic interactive software with more flexible natural-language interfaces.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Using language models to make classic open-source games more playable is a benign creative application.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://infocom.tambo.co/",
@@ -28,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:21Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-5a0eb1602601",
   "slug": "small-models-also-found-the-vulnerabilities-that-mythos-found",
-  "title": "Small models also found the vulnerabilities that Mythos found",
+  "title": "Small open-weights models replicate Mythos vulnerability findings",
   "date": "2026-04-11T16:47:28Z",
   "category": "security",
   "tags": [
-    "open-weights"
+    "aisle",
+    "mythos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to AISLE, testing showed that most small, low-cost, open-weights models were able to discover the same showcase vulnerabilities previously identified by Mythos. AISLE examined what these results mean for cybersecurity.",
+  "key_points": [
+    "AISLE tested Mythos showcase vulnerabilities against small, inexpensive, open-weights models",
+    "Most of the smaller models identified the same software bugs as Mythos",
+    "AISLE noted the findings carry implications for cybersecurity"
+  ],
+  "why_it_matters": "If small, inexpensive open-weights models can find the same flaws as larger systems, vulnerability discovery becomes much more widely accessible.",
   "outlook": {
-    "side": "good",
-    "score": 40,
-    "why": "Smaller models also find security vulnerabilities, widening defensive discovery capacity",
+    "side": "bad",
+    "score": -10,
+    "why": "Cheap open-weights models finding software bugs lowers the barrier for both defenders and attackers.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:10Z"
 }

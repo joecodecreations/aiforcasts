@@ -1,15 +1,26 @@
 {
   "id": "s-188acc39308c",
   "slug": "miasma-a-tool-to-trap-ai-web-scrapers-in-an-endless-poison-pit",
-  "title": "Miasma: A tool to trap AI web scrapers in an endless poison pit",
+  "title": "Miasma is an open-source tool designed to trap AI web scrapers",
   "date": "2026-03-29T10:10:12Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "miasma",
+    "github",
+    "austin-weeks"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Miasma is an open-source project published on GitHub under the repository austin-weeks/miasma. According to GitHub, the tool is built to trap automated AI web scrapers in a continuous poison pit.",
+  "key_points": [
+    "Miasma is hosted as an open-source repository on GitHub under austin-weeks/miasma",
+    "The project aims to trap AI web scrapers in a continuous poison pit"
+  ],
+  "why_it_matters": "Anti-scraping tools give website operators a technical way to defend their content against unauthorized AI data collection.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Open-source defensive tools give site owners more control over automated AI scraping.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/austin-weeks/miasma",
@@ -32,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

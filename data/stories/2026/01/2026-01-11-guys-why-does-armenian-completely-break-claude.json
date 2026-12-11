@@ -1,15 +1,26 @@
 {
   "id": "s-f68036a087b9",
   "slug": "guys-why-does-armenian-completely-break-claude",
-  "title": "guys why does armenian completely break Claude",
+  "title": "User reports that Armenian text breaks Claude",
   "date": "2026-01-11T20:03:20Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "armenian",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X reports that input in the Armenian language causes Claude to malfunction completely. The user asks why Armenian text triggers the failure in the assistant.",
+  "key_points": [
+    "An X user reports that Armenian text breaks Claude",
+    "The post questions why the language causes the model to fail"
+  ],
+  "why_it_matters": "Language-specific failures highlight gaps in multilingual reliability for users relying on AI assistants outside major languages.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Severe bugs with non-English languages point to uneven reliability across global users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/dyushag/status/1993143599286886525",
@@ -32,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

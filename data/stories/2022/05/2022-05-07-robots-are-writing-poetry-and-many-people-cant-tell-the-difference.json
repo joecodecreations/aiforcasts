@@ -1,14 +1,22 @@
 {
   "id": "s-b99e5a1ac7ad",
   "slug": "robots-are-writing-poetry-and-many-people-cant-tell-the-difference",
-  "title": "Robots are writing poetry, and many people can’t tell the difference",
+  "title": "Robots are writing poetry, and many people can't tell the difference",
   "date": "2022-05-07T21:47:01Z",
-  "category": "robotics",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to The Walrus, machine-generated poetry and other writing often pass as human-made. The piece examines what that shift means for art going forward.",
+  "key_points": [
+    "Machine-written poetry often fools readers, The Walrus reports",
+    "The article links the trend to stakes for art's future"
+  ],
+  "why_it_matters": "Artists and audiences must weigh authenticity as synthetic writing becomes hard to spot.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Hard-to-spot machine writing blurs authorship and artistic authenticity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thewalrus.ca/ai-poetry/",
@@ -31,6 +39,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:42Z"
 }

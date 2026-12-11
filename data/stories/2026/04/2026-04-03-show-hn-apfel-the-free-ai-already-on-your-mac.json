@@ -1,15 +1,27 @@
 {
   "id": "s-b654ad99268b",
   "slug": "show-hn-apfel-the-free-ai-already-on-your-mac",
-  "title": "Show HN: Apfel – The free AI already on your Mac",
+  "title": "Apfel unlocks the free AI already on your Mac",
   "date": "2026-04-03T09:15:34Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "apple"
+    "apfel",
+    "apple",
+    "macos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apfel unlocks a language model Apple ships with macOS through a single brew install. Its authors say the tool needs no downloads, API keys, or configuration, aiming for the quickest path to local AI on a Mac.",
+  "key_points": [
+    "Apfel exposes the language model Apple ships with macOS",
+    "Installs with one brew command",
+    "Needs no downloads, API keys, or configuration"
+  ],
+  "why_it_matters": "Mac users can reach onboard Apple language-model AI without cloud accounts or extra model downloads.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Free local access to a shipped Mac model cuts cost and lock-in",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://apfel.franzai.com",
@@ -32,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:21Z"
 }

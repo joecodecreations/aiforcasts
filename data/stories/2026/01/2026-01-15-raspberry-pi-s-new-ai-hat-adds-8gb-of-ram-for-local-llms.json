@@ -1,13 +1,29 @@
 {
   "id": "s-aca2aad9695c",
   "slug": "raspberry-pi-s-new-ai-hat-adds-8gb-of-ram-for-local-llms",
-  "title": "Raspberry Pi's New AI Hat Adds 8GB of RAM for Local LLMs",
+  "title": "Raspberry Pi launches $130 AI HAT+ 2 with 8 GB RAM for local LLMs",
   "date": "2026-01-15T08:23:02Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "raspberry pi",
+    "ai hat+ 2",
+    "hailo 10h",
+    "jeff geerling"
+  ],
+  "summary": "Raspberry Pi has released the AI HAT+ 2, a $130 add-on board equipped with a Hailo 10H chip and 8 GB of LPDDR4X RAM, according to Jeff Geerling. The hardware lets the Hailo 10H run large language models on its own without using the Raspberry Pi CPU or system memory. Drawing up to 3W, the chip delivers 40 TOPS of INT8 NPU inference performance alongside 26 TOPS of INT4 machine vision performance.",
+  "key_points": [
+    "The Raspberry Pi AI HAT+ 2 costs $130 and includes a Hailo 10H processor",
+    "It adds 8 GB of LPDDR4X RAM so LLMs can run independently of host memory",
+    "The chip draws at most 3W of power during operation",
+    "It provides 40 TOPS of INT8 NPU inference and 26 TOPS of INT4 vision performance"
+  ],
+  "why_it_matters": "Low-power, affordable add-on boards make it easier for hobbyists and edge developers to run local language models offline.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Affordable, low-power hardware expands local access to AI models without relying on cloud services.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/",
@@ -26,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:25Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-059c6ac19c47",
   "slug": "functorch-jax-like-composable-function-transforms-for-pytorch",
-  "title": "Functorch: Jax-like composable function transforms for PyTorch",
+  "title": "Functorch brings JAX-like composable function transforms to PyTorch",
   "date": "2022-05-18T16:18:38Z",
   "category": "open-source",
   "tags": [
-    "pytorch"
+    "functorch",
+    "pytorch",
+    "jax",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A GitHub repository under the PyTorch organization introduces functorch, a library that adds JAX-like composable function transforms to PyTorch. The project is hosted at pytorch/functorch.",
+  "key_points": [
+    "Functorch adds JAX-like composable function transforms to PyTorch",
+    "The library is hosted on GitHub under pytorch/functorch"
+  ],
+  "why_it_matters": "PyTorch developers gain composable function transforms similar to JAX without switching frameworks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source developer libraries make machine learning frameworks more flexible and accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/pytorch/functorch",
@@ -33,6 +44,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:26Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:08Z"
 }

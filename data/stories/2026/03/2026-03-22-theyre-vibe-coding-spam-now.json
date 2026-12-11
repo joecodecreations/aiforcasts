@@ -1,15 +1,25 @@
 {
   "id": "s-667841cac9b1",
   "slug": "theyre-vibe-coding-spam-now",
-  "title": "They’re vibe-coding spam now",
+  "title": "Vibe coding is making spam easier to produce",
   "date": "2026-03-22T22:11:54Z",
-  "category": "products",
+  "category": "society",
   "tags": [
-    "vibe-coding"
+    "vibe coding",
+    "tedium"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Tedium report argues that AI-assisted coding lowers the barrier to writing spam. As coding help reaches more people, mass junk messaging becomes a more ordinary option, the piece says.",
+  "key_points": [
+    "Tedium ties easier AI coding to more spam",
+    "Broader coding access cuts the cost of junk campaigns"
+  ],
+  "why_it_matters": "Cheaper spam raises the burden on users and platforms that filter abuse.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Easier AI coding is framed as fueling more conventional spam",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tedium.co/2026/02/25/vibe-coded-email-spam/",
@@ -32,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

@@ -5,14 +5,26 @@
   "date": "2026-04-05T17:13:51Z",
   "category": "products",
   "tags": [
-    "gemma-4",
-    "gemma",
-    "claude",
-    "claude-code"
+    "lm studio",
+    "gemma 4",
+    "claude code",
+    "llmster",
+    "lms",
+    "macos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "LM Studio version 0.4.0 ships llmster plus an lms command-line tool, according to ai.georgeliu.com. The post explains loading the Gemma 4 26B model on a Mac for offline use alongside Claude Code.",
+  "key_points": [
+    "LM Studio 0.4.0 adds llmster and the lms CLI",
+    "Gemma 4 26B can run on macOS through the new headless tools",
+    "The local setup is meant to work with Claude Code"
+  ],
+  "why_it_matters": "Developers can pair a local Gemma 4 model with Claude Code without sending prompts to a remote host.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Local Gemma 4 access via CLI expands offline developer tooling options.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ai.georgeliu.com/p/running-google-gemma-4-locally-with",
@@ -35,6 +47,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:56Z"
 }

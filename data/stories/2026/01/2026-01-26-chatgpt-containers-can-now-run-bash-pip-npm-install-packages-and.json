@@ -1,15 +1,26 @@
 {
   "id": "s-e2032359d392",
   "slug": "chatgpt-containers-can-now-run-bash-pip-npm-install-packages-and",
-  "title": "ChatGPT Containers can now run bash, pip/npm install packages and download files",
+  "title": "ChatGPT Containers add bash, package installs and file downloads",
   "date": "2026-01-26T19:19:40Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "code interpreter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Simon Willison reports that ChatGPT Containers can run bash, install packages with pip or npm, and download files. The container code-running capability began as ChatGPT Code Interpreter nearly three years ago.",
+  "key_points": [
+    "Containers can run bash and install packages via pip or npm",
+    "File downloads are supported in the container environment",
+    "The feature began as ChatGPT Code Interpreter nearly three years ago"
+  ],
+  "why_it_matters": "Users can install dependencies and fetch files inside ChatGPT’s code-running containers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Richer container tools make ChatGPT more useful for real coding work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Jan/26/chatgpt-containers/",
@@ -32,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:04Z"
 }

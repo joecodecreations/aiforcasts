@@ -1,17 +1,25 @@
 {
   "id": "s-fb405a511749",
   "slug": "show-hn-skill-that-lets-claude-code-codex-spin-up-vms-and-gpus",
-  "title": "Show HN: Skill that lets Claude Code/Codex spin up VMs and GPUs",
+  "title": "Open-source skill lets Claude Code and Codex launch VMs and GPUs",
   "date": "2026-02-13T19:02:17Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "claude code",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source applied AI lab behind cloudrouter.dev released a skill that enables Claude Code and Codex to spin up virtual machines and GPUs. The project was shared in a Show HN post as part of the lab's developer tools work.",
+  "key_points": [
+    "The skill allows Claude Code and Codex to provision VMs and GPUs",
+    "cloudrouter.dev describes itself as an open-source applied AI lab building developer tools"
+  ],
+  "why_it_matters": "Giving coding agents direct access to virtual machines and GPUs expands the compute-heavy tasks developers can automate.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source developer tools make it easier for coding agents to provision compute resources.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cloudrouter.dev/",
@@ -30,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:57Z"
 }

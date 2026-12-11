@@ -1,16 +1,26 @@
 {
   "id": "s-d8bb976897ed",
   "slug": "sam-altman-demonstrates-dall-e-2-using-twitter-suggestions",
-  "title": "Sam Altman demonstrates Dall-E 2 using twitter suggestions",
+  "title": "Sam Altman demonstrates Dall-E 2 using Twitter suggestions",
   "date": "2022-04-06T15:45:54Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "sam-altman"
+    "sam altman",
+    "dall-e 2",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Sam Altman showcased Dall-E 2 by asking users on X to reply with caption ideas, according to a post on the platform. Altman said he would generate around 20 images based on the submitted prompts.",
+  "key_points": [
+    "Sam Altman invited X users to submit caption ideas for Dall-E 2",
+    "Altman offered to generate about 20 images from user suggestions"
+  ],
+  "why_it_matters": "Public demonstrations using crowdsourced prompts let users see how well new image models handle varied requests.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Public testing of image generation tools shows growing creative capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/sama/status/1511724264629678084",
@@ -33,6 +43,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:20Z"
 }

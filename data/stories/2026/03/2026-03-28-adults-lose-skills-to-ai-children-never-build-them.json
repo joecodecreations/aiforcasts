@@ -1,13 +1,23 @@
 {
   "id": "s-ff1d58c60c2b",
   "slug": "adults-lose-skills-to-ai-children-never-build-them",
-  "title": "Adults Lose Skills to AI. Children Never Build Them",
+  "title": "Adults lose skills to AI while children may never build them",
   "date": "2026-03-28T08:17:52Z",
   "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Psychology Today, debates over cognitive offloading often miss how AI affects adults and teenagers differently. The piece argues AI can strip practiced skills from a 45-year-old, while a 14-year-old may never form those skills.",
+  "key_points": [
+    "Psychology Today argues AI affects adult and child cognition differently",
+    "Adults may lose practiced skills through offloading to AI",
+    "Children risk never forming skills adults once built"
+  ],
+  "why_it_matters": "Parents and educators must weigh how early AI use shapes skill formation in young people.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "AI offloading may erase adult skills and block skill growth in children",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.psychologytoday.com/us/blog/the-algorithmic-mind/202603/adults-lose-skills-to-ai-children-never-build-them",
@@ -30,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:59Z"
 }

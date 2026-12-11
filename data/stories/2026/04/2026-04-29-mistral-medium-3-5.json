@@ -5,15 +5,22 @@
   "date": "2026-04-29T15:17:46Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral medium 3.5",
+    "vibe",
+    "le chat"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI has launched Mistral Medium 3.5. The firm also rolled out remote coding agents inside Vibe and a Le Chat feature called Work mode that targets demanding assignments.",
+  "key_points": [
+    "Mistral AI released the Mistral Medium 3.5 model",
+    "Remote coding agents are now available in Vibe",
+    "Le Chat adds Work mode for demanding assignments"
+  ],
+  "why_it_matters": "Builders get a new mid-tier model plus coding and chat tools for tougher workflows.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Routine release of a new AI model expands available options and capabilities",
+    "why": "New model and coding tools expand useful options for developers",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:10Z"
 }

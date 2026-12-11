@@ -1,13 +1,26 @@
 {
   "id": "s-daab347bac5e",
   "slug": "toad-is-a-unified-experience-for-ai-in-the-terminal",
-  "title": "Toad is a unified experience for AI in the terminal",
+  "title": "Toad offers a unified interface for AI in the terminal",
   "date": "2025-12-22T15:12:40Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "toad",
+    "will mcgugan"
+  ],
+  "summary": "Developer Will McGugan introduced Toad, a tool designed to provide a single interface for using AI inside the terminal. According to McGugan, the project follows the mid-2025 closure of his terminal startup after it ran out of funding, drawing on his background building graphical interfaces inside terminal environments.",
+  "key_points": [
+    "Will McGugan built Toad to unify AI workflows inside the terminal",
+    "McGugan previously shut down his terminal startup in mid-2025 after funding ran out",
+    "The project draws on his experience making terminals behave like graphical user interfaces"
+  ],
+  "why_it_matters": "Developers who work primarily in the command line get another option for bringing AI tools into a single terminal interface.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "New developer tooling can make command-line AI workflows easier to use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://willmcgugan.github.io/toad-released/",
@@ -30,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:47Z"
 }

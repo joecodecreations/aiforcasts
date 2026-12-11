@@ -1,16 +1,26 @@
 {
   "id": "s-d7cbcc56ef3b",
   "slug": "show-hn-similarity-cosine-your-github-stars-karpathy-client-side",
-  "title": "Show HN: Similarity = cosine(your_GitHub_stars, Karpathy) Client-side",
+  "title": "Client-side tool compares GitHub star embeddings to profiles like Karpathy",
   "date": "2026-01-06T13:23:39Z",
   "category": "open-source",
   "tags": [
-    "andrej-karpathy",
-    "github"
+    "github",
+    "karpathy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A client-side Show HN project builds an embedding from a user's GitHub stars and uses cosine similarity to compare that profile with people such as Karpathy. According to puzer.github.io, it also produces a Skill Radar and suggests repositories the user might like.",
+  "key_points": [
+    "Embeddings are built from a user's starred GitHub repositories",
+    "Cosine similarity ranks profiles such as Karpathy by shared interests",
+    "The app runs client-side and can recommend repositories"
+  ],
+  "why_it_matters": "Developers can map overlapping interests and find repos from their star history in the browser.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Client-side discovery of shared GitHub interests and repo ideas",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://puzer.github.io/github_recommender/",
@@ -29,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:26Z"
 }

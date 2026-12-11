@@ -5,11 +5,23 @@
   "date": "2026-02-13T23:43:27Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "simon-willison",
+    "irs",
+    "501c3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post by Simon Willison examines how OpenAI's public mission wording has shifted year to year. Because the group is organized as a U.S. 501(c)(3), it files an IRS return that includes a short purpose statement, which Willison uses as a historical record.",
+  "key_points": [
+    "Simon Willison compares OpenAI mission language across annual IRS filings",
+    "OpenAI's nonprofit status requires a yearly purpose statement to the IRS"
+  ],
+  "why_it_matters": "Public filings give outsiders a dated trail of how OpenAI frames its goals.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Tax filings offer a public record of how a major lab states its purpose",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Feb/13/openai-mission-statement/",
@@ -32,6 +44,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:55Z"
 }

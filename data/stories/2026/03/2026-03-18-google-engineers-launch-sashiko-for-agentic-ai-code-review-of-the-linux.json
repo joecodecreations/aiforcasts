@@ -1,15 +1,27 @@
 {
   "id": "s-7eb9c5d2fdcc",
   "slug": "google-engineers-launch-sashiko-for-agentic-ai-code-review-of-the-linux",
-  "title": "Google Engineers Launch \"Sashiko\" for Agentic AI Code Review of the Linux Kernel",
+  "title": "Google engineers launch Sashiko for agentic AI Linux kernel code review",
   "date": "2026-03-18T16:17:44Z",
   "category": "products",
   "tags": [
-    "google"
+    "google",
+    "sashiko",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to phoronix.com, Google engineers spent months building Sashiko, an agentic AI tool that reviews Linux kernel code. The system applies agent-style automation to kernel review work.",
+  "key_points": [
+    "Google engineers built Sashiko for Linux kernel review",
+    "Sashiko is an agentic AI code review system",
+    "phoronix.com reported the launch"
+  ],
+  "why_it_matters": "Automated agent review could change how maintainers vet changes in critical open-source kernels.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Agentic review may speed quality checks on a critical open codebase",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.phoronix.com/news/Sashiko-Linux-AI-Code-Review",
@@ -32,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:02Z"
 }

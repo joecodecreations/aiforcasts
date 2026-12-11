@@ -1,17 +1,23 @@
 {
   "id": "s-29b1005609c0",
   "slug": "llm-policy-for-rust-compiler",
-  "title": "LLM Policy for Rust Compiler",
+  "title": "Rust compiler project proposes LLM policy for contributors",
   "date": "2026-05-14T23:37:21Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rust",
+    "github"
+  ],
+  "summary": "A document posted on GitHub sets out a policy governing how contributors may use large language models when submitting work to the rust-lang/rust repository. The proposal also addresses how the rules apply to subtrees, submodules, and dependencies sourced from crates.io.",
+  "key_points": [
+    "The policy defines rules for using LLMs when contributing to rust-lang/rust",
+    "It specifically addresses subtrees, submodules, and crates.io dependencies"
+  ],
+  "why_it_matters": "Clear contributor policies help open-source maintainers manage code quality and expectations around AI-assisted submissions.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Compiler project sets policy for LLM use in critical open-source infrastructure",
+    "score": 10,
+    "why": "Explicit governance for AI-assisted contributions helps open-source projects maintain code standards.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:48Z"
 }

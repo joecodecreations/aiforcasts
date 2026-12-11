@@ -3,13 +3,26 @@
   "slug": "slightly-safer-vibecoding-by-adopting-old-hacker-habits",
   "title": "Slightly safer vibecoding by adopting old hacker habits",
   "date": "2026-04-03T01:53:15Z",
-  "category": "hacking",
+  "category": "security",
   "tags": [
-    "prompt-injection"
+    "python",
+    "prompt injection",
+    "coding agents",
+    "vibecoding"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on addxorrol.blogspot.com argues that classic hacker habits can make vibecoding a bit safer. It points to public debate on Python supply-chain attacks and prompt injection risks when people use coding agents.",
+  "key_points": [
+    "Post links safer vibecoding to older hacker habits",
+    "Flags supply-chain attacks on the Python ecosystem",
+    "Warns about prompt injection when using coding agents"
+  ],
+  "why_it_matters": "Developers using coding agents get practical habits against supply-chain and prompt-injection risks.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Practical habits aim to reduce agent and supply-chain attack exposure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "http://addxorrol.blogspot.com/2026/03/slightly-safer-vibecoding-by-adopting.html",
@@ -28,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:21Z"
 }

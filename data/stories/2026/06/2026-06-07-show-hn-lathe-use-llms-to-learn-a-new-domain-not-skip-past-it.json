@@ -1,17 +1,24 @@
 {
   "id": "s-9692b90c54ab",
   "slug": "show-hn-lathe-use-llms-to-learn-a-new-domain-not-skip-past-it",
-  "title": "Show HN: Lathe – Use LLMs to learn a new domain, not skip past it",
+  "title": "Lathe uses LLMs to generate hands-on technical tutorials on GitHub",
   "date": "2026-06-07T11:16:46Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "lathe",
+    "devenjarvis",
+    "github"
+  ],
+  "summary": "Lathe, an open-source project published on GitHub by devenjarvis, uses large language models to generate multi-part technical tutorials on demand. Designed to help people learn new domains rather than bypass them, the tool creates approachable lessons that users complete manually.",
+  "key_points": [
+    "The devenjarvis/lathe repository on GitHub generates multi-part technical tutorials on demand",
+    "Users work through the LLM-generated lessons by hand to build domain knowledge"
+  ],
+  "why_it_matters": "Tools that structure hands-on practice offer an alternative to using AI to skip learning technical fundamentals.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source tool uses LLMs to support deeper human learning rather than bypassing comprehension",
+    "score": 25,
+    "why": "Open-source tools that guide hands-on learning use AI to strengthen human skills rather than replace them.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:04Z"
 }

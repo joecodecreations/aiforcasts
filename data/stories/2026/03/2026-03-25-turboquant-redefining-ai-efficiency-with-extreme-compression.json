@@ -1,13 +1,24 @@
 {
   "id": "s-aae15c176dde",
   "slug": "turboquant-redefining-ai-efficiency-with-extreme-compression",
-  "title": "TurboQuant: Redefining AI efficiency with extreme compression",
+  "title": "Google Research presents TurboQuant for AI compression",
   "date": "2026-03-25T05:00:54Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "google research",
+    "turboquant"
+  ],
+  "summary": "Google Research published work on TurboQuant, a project focused on improving AI efficiency through extreme compression, according to a Google Research announcement.",
+  "key_points": [
+    "Google Research introduced TurboQuant to target AI efficiency using extreme compression"
+  ],
+  "why_it_matters": "Stronger model compression techniques can lower the compute and memory needed to run AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More efficient AI compression can reduce compute costs and energy use.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/",
@@ -26,6 +37,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:15Z"
 }

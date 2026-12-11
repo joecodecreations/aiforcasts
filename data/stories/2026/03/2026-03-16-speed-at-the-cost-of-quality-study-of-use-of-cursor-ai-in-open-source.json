@@ -1,15 +1,26 @@
 {
   "id": "s-25ceba7be3a1",
   "slug": "speed-at-the-cost-of-quality-study-of-use-of-cursor-ai-in-open-source",
-  "title": "Speed at the cost of quality: Study of use of Cursor AI in open source projects (2025)",
+  "title": "Speed at the cost of quality: Study of Cursor AI in open source projects",
   "date": "2026-03-16T17:07:37Z",
   "category": "research",
   "tags": [
-    "cursor"
+    "cursor ai",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An arXiv paper estimates the causal effect of adopting Cursor AI in open source projects in 2025. It notes that practitioners report multifold productivity gains from LLM agents in software work while empirical evidence for those claims has been thin, and frames a speed-versus-quality tradeoff.",
+  "key_points": [
+    "Study estimates causal effects of Cursor AI adoption in open source",
+    "Practitioners report multifold productivity gains from LLM coding agents",
+    "Paper frames a speed-versus-quality tradeoff for 2025 usage"
+  ],
+  "why_it_matters": "Open source teams weighing coding agents get evidence on productivity versus quality tradeoffs.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Coding-agent speed gains are tied to possible quality tradeoffs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2511.04427",
@@ -28,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:08Z"
 }

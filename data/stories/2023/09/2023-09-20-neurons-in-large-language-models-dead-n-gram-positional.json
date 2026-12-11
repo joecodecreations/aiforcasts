@@ -1,0 +1,32 @@
+{
+  "id": "s-d00b60736a0e",
+  "slug": "neurons-in-large-language-models-dead-n-gram-positional",
+  "title": "Neurons in Large Language Models: Dead, N-Gram, Positional",
+  "date": "2023-09-20T12:03:42Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2309.04827",
+      "title": "Neurons in Large Language Models: Dead, N-Gram, Positional",
+      "publisher": "arXiv",
+      "date": "2023-09-20T12:03:42Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37583136",
+    "hn_points": 106,
+    "hn_comments": 52,
+    "feed_ids": [],
+    "description": "We analyze a family of large language models in such a lightweight manner that can be done on a single GPU. Specifically, we focus on the OPT family of models ranging from 125m to 66b parameters and rely only on whether an FFN neuron is activated or not. First, we find that the early part of the network is sparse and represents many discrete features. Here, many neurons (more than 70% in some…"
+  },
+  "importance": 35,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:11:03Z"
+}

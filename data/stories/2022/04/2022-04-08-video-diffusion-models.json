@@ -4,11 +4,20 @@
   "title": "Video Diffusion Models",
   "date": "2022-04-08T05:49:13Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "video diffusion models"
+  ],
+  "summary": "A project published on video-diffusion.github.io presents work on Video Diffusion Models, according to the project page hosted on the site.",
+  "key_points": [
+    "A project on video-diffusion.github.io presents Video Diffusion Models"
+  ],
+  "why_it_matters": "Research into video diffusion models advances the methods available for generating and modeling video with AI.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "New generative modeling techniques expand capabilities for video research and creation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://video-diffusion.github.io/",
@@ -27,6 +36,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:20Z"
 }

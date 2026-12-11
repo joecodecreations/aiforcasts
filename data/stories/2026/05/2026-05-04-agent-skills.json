@@ -1,19 +1,24 @@
 {
   "id": "s-931e54b021be",
   "slug": "agent-skills",
-  "title": "Agent Skills",
+  "title": "Agent skills for more reliable AI coding",
   "date": "2026-05-04T21:40:42Z",
   "category": "products",
   "tags": [
-    "agent-skills"
+    "addyosmani",
+    "agent skills"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AddyOsmani.com says AI coding agents often take the shortest route to finishing work and skip specs, tests, and reviews that keep software reliable at scale. The piece frames Agent Skills as a way to counter that pattern.",
+  "key_points": [
+    "Agents often skip specs, tests, and reviews to finish faster",
+    "Reliability at scale depends on those skipped practices",
+    "Agent Skills framed as a response to that shortcut habit"
+  ],
+  "why_it_matters": "Teams using coding agents need shared skills so speed does not erase quality gates.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Routine tooling update focused on modular capabilities for AI agents",
+    "why": "Skill patterns aim to restore specs, tests, and reviews in agent workflows.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:01Z"
 }

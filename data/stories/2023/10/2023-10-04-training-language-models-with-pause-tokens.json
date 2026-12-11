@@ -1,0 +1,32 @@
+{
+  "id": "s-e18b02e7b9b7",
+  "slug": "training-language-models-with-pause-tokens",
+  "title": "Training language models with pause tokens",
+  "date": "2023-10-04T12:54:33Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2310.02226",
+      "title": "Training language models with pause tokens",
+      "publisher": "arXiv",
+      "date": "2023-10-04T12:54:33Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "37764382",
+    "hn_points": 154,
+    "hn_comments": 69,
+    "feed_ids": [],
+    "description": "Language models generate responses by producing a series of tokens in immediate succession: the $(K+1)^{th}$ token is an outcome of manipulating $K$ hidden vectors per layer, one vector per preceding token. What if instead we were to let the model manipulate say, $K+10$ hidden vectors, before it outputs the $(K+1)^{th}$ token? We operationalize this idea by performing training and inference on…"
+  },
+  "importance": 37,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:11:32Z"
+}

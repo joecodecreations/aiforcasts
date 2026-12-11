@@ -4,10 +4,23 @@
   "title": "Reinforcement Learning from Human Feedback",
   "date": "2026-02-07T12:53:39Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rlhf",
+    "rlvr"
+  ],
+  "summary": "According to RLHF Book, a free online book and course teaches Reinforcement Learning from Human Feedback. Topics include how reward models work, methods that learn from human preferences, RLVR, and techniques used when refining language models after initial training.",
+  "key_points": [
+    "Free book and course on RLHF published by RLHF Book",
+    "Material covers reward models, preference learning, and RLVR",
+    "Focuses on methods used after language-model pretraining"
+  ],
+  "why_it_matters": "Builders get a free path to learn alignment and post-training methods used on language models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Free teaching material widens access to alignment and post-training methods",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rlhfbook.com/",
@@ -30,6 +43,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:41Z"
 }

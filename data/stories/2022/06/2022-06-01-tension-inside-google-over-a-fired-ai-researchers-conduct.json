@@ -1,16 +1,26 @@
 {
   "id": "s-65fb4d57b5c1",
   "slug": "tension-inside-google-over-a-fired-ai-researchers-conduct",
-  "title": "Tension Inside Google over a Fired AI Researcher’s Conduct",
+  "title": "Tension inside Google over a fired AI researcher's conduct",
   "date": "2022-06-01T08:18:41Z",
   "category": "companies",
   "tags": [
-    "google"
+    "google",
+    "wired"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "WIRED reports tension at Google after a senior AI researcher was fired earlier this year. Employees say that researcher tried to undercut two junior colleagues, casting their findings as incorrect or fabricated.",
+  "key_points": [
+    "A senior Google AI researcher was fired earlier this year",
+    "Employees allege the researcher undercut two junior AI colleagues",
+    "Claims include saying those researchers' results were wrong or fabricated"
+  ],
+  "why_it_matters": "Conflict over research integrity affects how AI labs manage collaboration and trust.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Alleged undercutting of junior researchers signals harmful lab culture.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/google-brain-ai-researcher-fired-tension/",
@@ -33,6 +43,11 @@
   },
   "importance": 23,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:30Z"
 }

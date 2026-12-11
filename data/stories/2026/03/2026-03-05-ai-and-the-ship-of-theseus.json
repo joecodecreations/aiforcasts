@@ -1,13 +1,25 @@
 {
   "id": "s-0a60b5fd79af",
   "slug": "ai-and-the-ship-of-theseus",
-  "title": "AI and the Ship of Theseus",
+  "title": "Armin Ronacher examines AI-rewritten software libraries",
   "date": "2026-03-05T15:49:45Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "armin ronacher",
+    "slopforks"
+  ],
+  "summary": "In a post titled AI and the Ship of Theseus, Armin Ronacher examines what happens when developers use AI to rewrite existing software libraries. Writing on Armin Ronacher's Thoughts and Writings, he refers to these AI-rewritten projects as slopforks.",
+  "key_points": [
+    "Armin Ronacher published an essay examining software libraries rewritten with AI",
+    "The post uses the term slopforks to describe AI-rewritten libraries"
+  ],
+  "why_it_matters": "AI-assisted rewrites raise practical questions for open-source maintainers and developers about software authorship, maintenance, and provenance.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "AI-generated rewrites of existing libraries raise concerns about software quality and open-source authorship.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lucumr.pocoo.org/2026/3/5/theseus/",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:41Z"
 }

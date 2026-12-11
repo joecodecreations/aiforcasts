@@ -1,17 +1,22 @@
 {
   "id": "s-da52969a2c50",
   "slug": "my-agent-skill-for-test-driven-development",
-  "title": "My Agent Skill for Test-Driven Development",
+  "title": "SaturnCI publishes an agent skill for test-driven development",
   "date": "2026-06-04T14:10:40Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "saturnci"
+  ],
+  "summary": "A post on SaturnCI introduces an agent skill designed for test-driven development. The author writes that as of May 2026, AI agents generally struggle to write good software tests, often producing output that is vague, cryptic, overly complex, or hacky.",
+  "key_points": [
+    "SaturnCI shared an agent skill focused on test-driven development workflows",
+    "The post notes that AI agents in May 2026 frequently generate vague or overcomplicated tests"
+  ],
+  "why_it_matters": "Structured skills aim to help developers get more reliable automated tests from coding agents.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Agent skill for test-driven development boosts developer productivity practices",
+    "score": 10,
+    "why": "Better test-driven workflows could improve the reliability of AI-assisted software engineering.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

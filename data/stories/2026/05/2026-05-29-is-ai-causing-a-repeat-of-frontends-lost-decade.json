@@ -1,17 +1,22 @@
 {
   "id": "s-2d8d3f9cd0c5",
   "slug": "is-ai-causing-a-repeat-of-frontends-lost-decade",
-  "title": "Is AI causing a repeat of frontend’s lost decade?",
+  "title": "Essay compares AI coding to frontend framework dependence",
   "date": "2026-05-29T11:09:32Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "mastrojs"
+  ],
+  "summary": "A post on mastrojs.github.io compares the effect of AI on programming to the earlier era of heavy framework reliance in frontend development. The author asks whether the shift amounts to deskilling or simply operating at a higher abstraction layer.",
+  "key_points": [
+    "A mastrojs.github.io post draws parallels between AI coding and past frontend framework habits",
+    "The essay weighs whether AI tools cause developer deskilling or raise abstraction levels"
+  ],
+  "why_it_matters": "The debate reflects ongoing concern among software engineers over whether AI coding tools erode core programming skills.",
   "outlook": {
     "side": "bad",
-    "score": -22,
-    "why": "Warns AI may repeat a lost decade of shallow engineering craft",
+    "score": -10,
+    "why": "Raises concern that AI coding tools could deskill software developers.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:00Z"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "s-bdf2f86d8f0a",
+  "slug": "giving-llms-a-token",
+  "title": "Giving LLM’s a Token",
+  "date": "2023-06-21T22:10:35Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2306.05426",
+      "title": "Giving LLM’s a Token",
+      "publisher": "arXiv",
+      "date": "2023-06-21T22:10:35Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "36425375",
+    "hn_points": 82,
+    "hn_comments": 25,
+    "feed_ids": [],
+    "description": "In many domains, autoregressive models can attain high likelihood on the task of predicting the next observation. However, this maximum-likelihood (MLE) objective does not necessarily match a downstream use-case of autoregressively generating high-quality sequences. The MLE objective weights sequences proportionally to their frequency under the data distribution, with no guidance for the model's…"
+  },
+  "importance": 32,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:07:14Z"
+}

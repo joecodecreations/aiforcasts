@@ -16,6 +16,12 @@
     "The author suspects OpenAI monitors certificate transparency logs to identify new targets for web scraping"
   ],
   "why_it_matters": "Site operators who issue new TLS certificates may see automated AI crawlers visit newly registered domains almost immediately after publication.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Automated AI crawlers appear to monitor certificate logs to immediately scrape newly registered domains",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://benjojo.co.uk/u/benjojo/h/Gxy2qrCkn1Y327Y6D3",

@@ -1,13 +1,24 @@
 {
   "id": "s-510be81ee9d2",
   "slug": "logical-intelligence",
-  "title": "Logical Intelligence",
+  "title": "Logical Intelligence pitches AI designed to think beyond language",
   "date": "2025-12-22T00:00:00Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "logical intelligence"
+  ],
+  "summary": "Logical Intelligence is presenting an AI effort aimed at moving past language-based systems, according to logicalintelligence.com. The company describes its goal as overcoming barriers to discovery with AI that thinks beyond language.",
+  "key_points": [
+    "Logical Intelligence is building AI described as thinking beyond language",
+    "The company states its focus is overcoming barriers to discovery"
+  ],
+  "why_it_matters": "Efforts to build AI systems beyond standard language models could broaden the approaches available for research and reasoning.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Research into new AI paradigms beyond language could support future scientific discovery.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://logicalintelligence.com/aleph-prover-300.html",
@@ -30,6 +41,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:47Z"
 }

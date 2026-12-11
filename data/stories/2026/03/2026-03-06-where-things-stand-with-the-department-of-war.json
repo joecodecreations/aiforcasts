@@ -1,15 +1,26 @@
 {
   "id": "s-7edb73eb9c54",
   "slug": "where-things-stand-with-the-department-of-war",
-  "title": "Where things stand with the Department of War",
+  "title": "Dario Amodei states Anthropic’s position on the Department of War",
   "date": "2026-03-06T00:40:41Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "dario-amodei"
+    "anthropic",
+    "dario amodei",
+    "department of war"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, chief executive Dario Amodei issued a statement on where the company stands with the Department of War. The company published the note under that headline without further public detail in the coverage listed here.",
+  "key_points": [
+    "Dario Amodei released a statement for Anthropic",
+    "The statement addresses Anthropic’s stance toward the Department of War"
+  ],
+  "why_it_matters": "Anthropic’s posture toward defense work shapes how frontier AI may be used by government buyers.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Company statement ties a frontier AI lab to Department of War relations",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/where-stand-department-war",
@@ -32,6 +43,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:25Z"
 }

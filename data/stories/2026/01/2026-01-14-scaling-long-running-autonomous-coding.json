@@ -4,10 +4,21 @@
   "title": "Scaling long-running autonomous coding",
   "date": "2026-01-14T22:18:04Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cursor"
+  ],
+  "summary": "Cursor reports experiments with coding agents that keep working on their own for multi-week stretches. The company is exploring how to scale that style of long-running autonomous coding.",
+  "key_points": [
+    "Cursor is testing coding agents that run for weeks",
+    "Work focuses on scaling long-running autonomous coding"
+  ],
+  "why_it_matters": "Longer autonomous coding runs could change how teams assign and supervise software work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Longer autonomous coding agents may boost developer productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cursor.com/blog/scaling-agents",
@@ -30,6 +41,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

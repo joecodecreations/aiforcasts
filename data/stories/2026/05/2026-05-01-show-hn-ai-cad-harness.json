@@ -1,17 +1,25 @@
 {
   "id": "s-4ab9bbbd605b",
   "slug": "show-hn-ai-cad-harness",
-  "title": "Show HN: AI CAD Harness",
+  "title": "Adam releases AI CAD Harness desktop app for macOS and Windows",
   "date": "2026-05-01T17:43:53Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "adam",
+    "adam desktop",
+    "macos",
+    "windows"
+  ],
+  "summary": "Adam has released AI CAD Harness, a desktop application available for macOS and Windows. According to Adam, the Adam Desktop app brings users' tasks and local engineering applications together in one environment.",
+  "key_points": [
+    "Adam Desktop is available to download for both macOS and Windows",
+    "The AI CAD Harness connects user tasks with local engineering applications"
+  ],
+  "why_it_matters": "Integrating AI workflows with local engineering software could streamline computer-aided design tasks for hardware and mechanical engineers.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Show HN product harnesses AI for CAD productivity workflows",
+    "why": "Connecting AI tools with local engineering apps can improve everyday productivity for designers.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:50Z"
 }

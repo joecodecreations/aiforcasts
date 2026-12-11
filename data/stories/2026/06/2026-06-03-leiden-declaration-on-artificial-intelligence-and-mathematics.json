@@ -4,14 +4,19 @@
   "title": "Leiden Declaration on Artificial Intelligence and Mathematics",
   "date": "2026-06-03T06:33:27Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "leiden declaration"
+  ],
+  "summary": "The Leiden Declaration urges action on problems that AI creates for mathematics research. According to leidendeclaration.ai, it targets challenges from using artificial intelligence in mathematical work.",
+  "key_points": [
+    "The Leiden Declaration focuses on AI inside mathematics research",
+    "It calls for action on challenges AI raises for the field"
+  ],
+  "why_it_matters": "Mathematicians gain a shared agenda for handling AI's effects on research practice.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Field declaration promotes responsible norms for AI use in mathematics",
+    "score": 15,
+    "why": "A formal call to action supports careful AI use in math research.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:53Z"
 }

@@ -5,15 +5,23 @@
   "date": "2026-05-31T17:02:23Z",
   "category": "companies",
   "tags": [
-    "meta"
+    "meta",
+    "instagram",
+    "facebook",
+    "whatsapp",
+    "meta one"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TechCrunch reports that Meta has introduced paid plans for Instagram, Facebook, and WhatsApp on a global basis. The company is also trying AI, creator, and business options under a broader Meta One brand.",
+  "key_points": [
+    "Paid plans now cover Instagram, Facebook, and WhatsApp worldwide",
+    "Meta is testing AI, creator, and business offerings",
+    "The packages sit under the Meta One subscription brand"
+  ],
+  "why_it_matters": "Paid tiers and AI add-ons change how users and businesses buy access to Meta apps.",
   "outlook": {
     "side": "good",
-    "score": 5,
-    "why": "Routine subscription rollout across Meta platforms without reported AI-specific harm",
+    "score": 15,
+    "why": "New paid AI and creator plans expand how people buy Meta app features",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:21Z"
 }

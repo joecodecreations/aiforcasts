@@ -1,21 +1,22 @@
 {
   "id": "s-11394b243d92",
   "slug": "ive-joined-anthropic",
-  "title": "I’ve joined Anthropic",
+  "title": "Post on X announces joining Anthropic",
   "date": "2026-05-19T15:07:45Z",
   "category": "companies",
   "tags": [
-    "anthropic",
-    "andrej-karpathy",
-    "openai"
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, its author has joined Anthropic. The message names the AI company as the new employer.",
+  "key_points": [
+    "An X post states its author now works at Anthropic",
+    "Anthropic is named as the new employer"
+  ],
+  "why_it_matters": "Hiring into Anthropic can affect how the lab builds and ships its models.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Routine hiring announcement at a major AI safety-focused lab",
+    "score": 10,
+    "why": "Talent joining a major AI lab may support product work.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +37,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

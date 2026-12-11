@@ -1,17 +1,30 @@
 {
   "id": "s-5cdac1fef37f",
   "slug": "nanocode-the-best-claude-code-that-200-can-buy-in-pure-jax-on-tpus",
-  "title": "Nanocode: The best Claude Code that $200 can buy in pure JAX on TPUs",
+  "title": "Nanocode: a $200 Claude Code-style stack in pure JAX on TPUs",
   "date": "2026-04-05T14:21:17Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
-    "tpu"
+    "nanocode",
+    "claude code",
+    "jax",
+    "tpu",
+    "dpo",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nanocode is a GitHub library that shows how to build a Claude Code-like system end to end in pure JAX on TPUs for about $200. It covers pretraining, supervised fine-tuning, and RLHF with DPO.",
+  "key_points": [
+    "Nanocode targets a Claude Code-like stack for about $200",
+    "Built in pure JAX to run on TPUs",
+    "Pipeline spans pretraining, SFT, and RLHF with DPO"
+  ],
+  "why_it_matters": "Builders can reproduce a coding-agent training path on TPUs at a stated low cost.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Cheap open JAX training path widens access to coding-agent builds.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/salmanmohammadi/nanocode/discussions/1",
@@ -34,6 +47,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:56Z"
 }

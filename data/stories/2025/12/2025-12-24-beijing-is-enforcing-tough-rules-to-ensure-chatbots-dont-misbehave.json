@@ -1,15 +1,23 @@
 {
   "id": "s-e01952f33adc",
   "slug": "beijing-is-enforcing-tough-rules-to-ensure-chatbots-dont-misbehave",
-  "title": "Beijing is enforcing tough rules to ensure chatbots don’t misbehave",
+  "title": "Beijing is enforcing tough rules to ensure chatbots don't misbehave",
   "date": "2025-12-24T20:04:52Z",
-  "category": "products",
+  "category": "policy",
   "tags": [
-    "china"
+    "beijing"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Beijing is enforcing strict regulations aimed at preventing AI chatbots from misbehaving, according to a report from The Wall Street Journal.",
+  "key_points": [
+    "Beijing is enforcing strict rules on chatbot behavior, according to The Wall Street Journal"
+  ],
+  "why_it_matters": "Strict government enforcement in China sets compliance requirements for companies operating or deploying AI chatbots in that market.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Strict state-enforced chatbot rules can increase government control over AI speech and information.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wsj.com/tech/ai/china-is-worried-ai-threatens-party-ruleand-is-trying-to-tame-it-bfdcda2d",
@@ -28,6 +36,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:44Z"
 }

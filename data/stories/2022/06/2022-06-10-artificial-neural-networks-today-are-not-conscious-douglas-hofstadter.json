@@ -1,14 +1,25 @@
 {
   "id": "s-bd77d7d92fef",
   "slug": "artificial-neural-networks-today-are-not-conscious-douglas-hofstadter",
-  "title": "Artificial neural networks today are not conscious (Douglas Hofstadter)",
+  "title": "Artificial neural networks today are not conscious, Hofstadter says",
   "date": "2022-06-10T03:55:39Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "safety",
+  "tags": [
+    "the economist",
+    "douglas hofstadter"
+  ],
+  "summary": "A report from The Economist presents Douglas Hofstadter's view that artificial neural networks in use today are not conscious.",
+  "key_points": [
+    "Douglas Hofstadter says today's artificial neural networks are not conscious",
+    "The Economist published the assessment"
+  ],
+  "why_it_matters": "Clear limits on claims of machine consciousness help people who buy, build, or regulate AI set realistic expectations.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A noted thinker rejects consciousness claims about current networks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.economist.com/by-invitation/2022/06/09/artificial-neural-networks-today-are-not-conscious-according-to-douglas-hofstadter",
@@ -27,6 +38,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:36Z"
 }

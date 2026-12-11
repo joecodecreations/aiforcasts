@@ -1,0 +1,38 @@
+{
+  "id": "s-70928caeadee",
+  "slug": "what-every-user-should-know-about-mixed-precision-training-in-pytorch",
+  "title": "What Every User Should Know About Mixed Precision Training in PyTorch (2022)",
+  "date": "2024-03-15T08:16:47Z",
+  "category": "companies",
+  "tags": [
+    "pytorch"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://pytorch.org/blog/what-every-user-should-know-about-mixed-precision-training-in-pytorch/",
+      "title": "What Every User Should Know About Mixed Precision Training in PyTorch (2022)",
+      "publisher": "PyTorch",
+      "date": "2024-03-15T08:16:47Z"
+    }
+  ],
+  "image": {
+    "url": "https://pytorch.org/wp-content/uploads/2024/11/mixed-precision-training-figure1.png",
+    "alt": "What Every User Should Know About Mixed Precision Training in PyTorch (2022)",
+    "credit": "PyTorch"
+  },
+  "signals": {
+    "hn_id": "39713255",
+    "hn_points": 69,
+    "hn_comments": 24,
+    "feed_ids": [],
+    "description": "Efficient training of modern neural networks often relies on using lower precision data types. Peak float16 matrix multiplication and convolution performance is 16x faster than peak float32 performance on A100..."
+  },
+  "importance": 31,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:18:14Z"
+}

@@ -1,15 +1,26 @@
 {
   "id": "s-c97e1c81e1c8",
   "slug": "project-vend-phase-two",
-  "title": "Project Vend: Phase Two",
+  "title": "Anthropic details Project Vend phase two with Claude",
   "date": "2025-12-22T13:44:14Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "project vend"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published an update on Project Vend, describing a second phase of the experiment. According to Anthropic, the report covers how Claude improved the performance of its previously struggling vending machine business.",
+  "key_points": [
+    "Anthropic released an update covering the second phase of Project Vend",
+    "The update examines how Claude turned around a failing vending machine business"
+  ],
+  "why_it_matters": "Real-world business experiments help developers and buyers gauge how well AI agents handle ongoing operational tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Improved agent performance in a real-world test points to more capable AI assistants.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/project-vend-2",
@@ -32,6 +43,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:47Z"
 }

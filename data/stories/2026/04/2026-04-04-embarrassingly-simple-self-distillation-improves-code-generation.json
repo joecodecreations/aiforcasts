@@ -1,13 +1,26 @@
 {
   "id": "s-1313c7ba2e34",
   "slug": "embarrassingly-simple-self-distillation-improves-code-generation",
-  "title": "Embarrassingly simple self-distillation improves code generation",
+  "title": "Simple self-distillation improves code generation in language models",
   "date": "2026-04-04T10:26:21Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "simple self-distillation"
+  ],
+  "summary": "Researchers on arXiv introduced simple self-distillation, or SSD, a method that improves code generation in large language models using only their own raw outputs. The approach requires no verifier, teacher model, or reinforcement learning. Instead, it samples solutions under specific temperature and truncation settings and trains the model on those outputs using standard supervised fine-tuning.",
+  "key_points": [
+    "Simple self-distillation improves code generation using only a model's own raw outputs",
+    "The method avoids verifiers, teacher models, and reinforcement learning",
+    "Models sample solutions with set temperature and truncation settings before supervised fine-tuning"
+  ],
+  "why_it_matters": "If models can improve their coding ability without external verifiers or teacher models, training stronger coding systems could become simpler and cheaper.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Simpler self-training methods could lower the cost and complexity of improving code generation models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2604.01193",
@@ -26,6 +39,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:08Z"
 }

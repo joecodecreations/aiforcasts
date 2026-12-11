@@ -1,16 +1,25 @@
 {
   "id": "s-49c1e8a19183",
   "slug": "electricity-use-of-ai-coding-agents",
-  "title": "Electricity use of AI coding agents",
+  "title": "Electricity use of AI coding agents examined in Claude Code",
   "date": "2026-01-20T18:02:02Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "simon p. couch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Simon P. Couch published an analysis looking at the electricity consumption of AI coding agents. Couch notes that while environmental discussions around language models usually focus on a median query, his post examines the energy footprint of a Claude Code session.",
+  "key_points": [
+    "Simon P. Couch analyzed the power consumption of AI coding agents",
+    "The post shifts focus from median language model queries to Claude Code sessions"
+  ],
+  "why_it_matters": "Measuring energy use across full agent sessions gives developers and policymakers a clearer view of AI's environmental footprint.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Extended coding agent sessions raise concerns about higher electricity consumption than single queries.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.simonpcouch.com/blog/2026-01-20-cc-impact/",
@@ -33,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:57Z"
 }

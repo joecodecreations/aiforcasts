@@ -5,12 +5,23 @@
   "date": "2025-12-18T19:48:15Z",
   "category": "models",
   "tags": [
-    "gemma-3",
-    "gemma"
+    "t5gemma 2",
+    "gemma 3",
+    "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google released T5Gemma 2, the latest step in its encoder-decoder model family. According to Google, the line builds on Gemma 3.",
+  "key_points": [
+    "Google announced T5Gemma 2",
+    "It continues Google's encoder-decoder model family",
+    "The release is based on Gemma 3"
+  ],
+  "why_it_matters": "A new encoder-decoder option gives developers another Gemma-based path for sequence tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A routine Google model family update expands available encoder-decoder tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/technology/developers/t5gemma-2/",
@@ -33,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:06Z"
 }

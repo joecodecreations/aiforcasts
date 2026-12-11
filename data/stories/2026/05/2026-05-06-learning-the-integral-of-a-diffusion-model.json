@@ -1,17 +1,24 @@
 {
   "id": "s-da78e86547a6",
   "slug": "learning-the-integral-of-a-diffusion-model",
-  "title": "Learning the Integral of a Diffusion Model",
+  "title": "Learning the integral of a diffusion model",
   "date": "2026-05-06T18:46:27Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "sander dieleman",
+    "diffusion",
+    "flow maps"
+  ],
+  "summary": "According to Sander Dieleman, a new post looks at learning the integral of a diffusion model. The write-up is a detailed treatment of flow maps.",
+  "key_points": [
+    "Sander Dieleman published a technical post on flow maps",
+    "The piece centers on integrals of diffusion models"
+  ],
+  "why_it_matters": "Clearer explanations of flow maps help people who build and train diffusion-style generative models.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Diffusion-model integral research deepens generative modeling science",
+    "score": 10,
+    "why": "Deeper method explainers support better generative model practice",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:13Z"
 }

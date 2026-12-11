@@ -5,13 +5,24 @@
   "date": "2026-01-18T03:48:03Z",
   "category": "math",
   "tags": [
-    "chatgpt",
-    "gpt",
-    "terence-tao"
+    "chatgpt 5.2 pro",
+    "gpt 5.2 pro",
+    "terence tao",
+    "erdos 281",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, GPT 5.2 Pro was used on its own to resolve Erdos problem 281, marking a second such solution with no earlier answers located. Terence Tao described the result as possibly the clearest example of AI resolving an open problem.",
+  "key_points": [
+    "The X post claims ChatGPT 5.2 Pro independently produced a solution for Erdos problem 281",
+    "Terence Tao highlighted the result as a clear case of AI resolving an open problem"
+  ],
+  "why_it_matters": "Resolving an open Erdos problem without prior solutions shows that frontier models like GPT 5.2 Pro can contribute directly to mathematical research.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "AI systems solving open mathematical problems points to meaningful progress in scientific and mathematical research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/neelsomani/status/2012695714187325745",
@@ -34,6 +45,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:17Z"
 }

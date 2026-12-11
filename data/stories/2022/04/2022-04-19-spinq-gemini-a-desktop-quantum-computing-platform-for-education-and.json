@@ -5,12 +5,21 @@
   "date": "2022-04-19T14:40:31Z",
   "category": "science",
   "tags": [
-    "gemini"
+    "spinq",
+    "spinq gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A report from epjquantumtechnology.springeropen.com describes SpinQ Gemini as a desktop quantum computing platform built for education and research.",
+  "key_points": [
+    "SpinQ Gemini is a desktop quantum computing platform",
+    "The system targets education and research uses"
+  ],
+  "why_it_matters": "Educators and researchers gain a desktop quantum computing option aimed at teaching and lab work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Desktop quantum access for education and research widens who can experiment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://epjquantumtechnology.springeropen.com/track/pdf/10.1140/epjqt/s40507-021-00109-8.pdf",
@@ -29,6 +38,11 @@
   },
   "importance": 21,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:10Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:55Z"
 }

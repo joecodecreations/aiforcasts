@@ -3,18 +3,22 @@
   "slug": "github-copilot-is-moving-to-usage-based-billing",
   "title": "GitHub Copilot is moving to usage-based billing",
   "date": "2026-04-27T16:03:08Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "github",
-    "copilot"
+    "github copilot",
+    "github ai credits"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub announced that GitHub Copilot is transitioning to a usage-based billing model. Starting June 1, Copilot activity will draw from GitHub AI Credits, according to GitHub.",
+  "key_points": [
+    "GitHub Copilot will transition to usage-based billing starting June 1",
+    "Copilot usage will consume GitHub AI Credits under the new pricing structure"
+  ],
+  "why_it_matters": "Developers and organizations relying on Copilot will face variable costs tied directly to how much they use the coding assistant.",
   "outlook": {
     "side": "bad",
-    "score": -18,
-    "why": "Shift to usage-based Copilot billing can raise costs and constrain access for users",
+    "score": -5,
+    "why": "Shifting to usage-based credits can make AI coding tools less predictable and costlier for heavy users.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:36Z"
 }

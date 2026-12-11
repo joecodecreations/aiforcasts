@@ -3,15 +3,22 @@
   "slug": "swe-bench-verified-no-longer-measures-frontier-coding-capabilities",
   "title": "SWE-bench Verified no longer measures frontier coding capabilities",
   "date": "2026-04-26T13:58:13Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "openai",
+    "swe-bench verified",
+    "swe-bench pro"
+  ],
+  "summary": "OpenAI reports that SWE-bench Verified no longer accurately tracks leading coding performance. According to the company's analysis, the benchmark suffers from broken tests and training data leakage. OpenAI advises switching to SWE-bench Pro instead.",
+  "key_points": [
+    "OpenAI found flawed tests and training leakage in SWE-bench Verified",
+    "The company recommends using SWE-bench Pro to evaluate coding models"
+  ],
+  "why_it_matters": "Teams evaluating coding models need uncontaminated benchmarks to compare frontier systems accurately.",
   "outlook": {
-    "side": "bad",
-    "score": -16,
-    "why": "Top coding benchmark no longer discriminating implies evaluation gaps and hype risk",
+    "side": "good",
+    "score": 15,
+    "why": "Identifying flawed benchmarks and moving to cleaner evaluations improves measurement of coding progress.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:54Z"
 }

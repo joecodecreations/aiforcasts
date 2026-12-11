@@ -1,15 +1,25 @@
 {
   "id": "s-b8de43100312",
   "slug": "a-few-random-notes-from-claude-coding-quite-a-bit-last-few-weeks",
-  "title": "A few random notes from Claude coding quite a bit last few weeks",
+  "title": "Claude coding notes: agents now handle most of the work",
   "date": "2026-01-26T21:09:19Z",
   "category": "products",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer posting on X shares notes after weeks of heavy Claude coding. Gains in LLM coding ability flipped the mix from about 80% manual work with autocomplete and 20% agents in November to about 80% agent coding and 20% edits in December.",
+  "key_points": [
+    "Claude workflows shifted sharply toward agent-driven coding by December",
+    "Agent share rose from about 20% in November to about 80%",
+    "Remaining work is mostly edits and touchups"
+  ],
+  "why_it_matters": "Developers are handing most day-to-day coding to agents as LLM coding ability rises.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Higher agent coding share points to real developer productivity gains",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/karpathy/status/2015883857489522876",
@@ -28,6 +38,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:04Z"
 }

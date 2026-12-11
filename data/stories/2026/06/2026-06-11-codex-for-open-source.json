@@ -5,16 +5,20 @@
   "date": "2026-06-11T22:20:03Z",
   "category": "open-source",
   "tags": [
-    "codex",
-    "chatgpt"
+    "openai",
+    "codex for open source",
+    "chatgpt pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced Codex for Open Source, a program open to maintainers of critical open-source projects. According to OpenAI, accepted applicants receive security tools, automated code review powered by AI, and access to ChatGPT Pro.",
+  "key_points": [
+    "OpenAI opened applications for maintainers of critical open-source projects to join Codex for Open Source",
+    "Accepted maintainers get security tools alongside ChatGPT Pro and AI code review"
+  ],
+  "why_it_matters": "Giving maintainers free access to review and security tools could strengthen widely used open-source software.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Extends AI coding tools to support and accelerate open-source software development",
+    "score": 20,
+    "why": "Supporting open-source maintainers with security and code review tools helps protect widely used software.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:55Z"
 }

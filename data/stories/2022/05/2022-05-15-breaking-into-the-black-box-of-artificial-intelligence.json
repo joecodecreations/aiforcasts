@@ -3,12 +3,22 @@
   "slug": "breaking-into-the-black-box-of-artificial-intelligence",
   "title": "Breaking into the black box of artificial intelligence",
   "date": "2022-05-15T20:05:39Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "safety",
+  "tags": [
+    "nature"
+  ],
+  "summary": "Nature reports that scientists are developing methods to make complex machine-learning systems more understandable. The article covers efforts to explain how opaque models behave.",
+  "key_points": [
+    "Nature covers efforts to explain complex machine-learning models",
+    "Focus is opening opaque AI decision processes"
+  ],
+  "why_it_matters": "Better explanations help builders, users and regulators audit and trust AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Interpretability work supports safer, more accountable AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nature.com/articles/d41586-022-00858-1",
@@ -31,6 +41,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:19Z"
 }

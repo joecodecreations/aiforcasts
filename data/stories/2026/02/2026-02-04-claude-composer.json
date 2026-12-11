@@ -1,16 +1,26 @@
 {
   "id": "s-2132a08f8245",
   "slug": "claude-composer",
-  "title": "Claude Composer",
+  "title": "Claude Code used to compose songs and a full album",
   "date": "2026-02-04T20:59:29Z",
-  "category": "products",
+  "category": "society",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to josh.ing, experiments asking Claude Code to compose music produced original songs, music videos, and a full album. The work was built from scratch across five experiments.",
+  "key_points": [
+    "Claude Code was used in five music experiments",
+    "Outputs included original songs and music videos",
+    "A full album was built from scratch"
+  ],
+  "why_it_matters": "Creators see a concrete path to use Claude Code for songs, videos, and album-scale projects.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Creative tooling shows AI helping people make music and videos",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.josh.ing/blog/claude-composer",
@@ -33,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:53Z"
 }

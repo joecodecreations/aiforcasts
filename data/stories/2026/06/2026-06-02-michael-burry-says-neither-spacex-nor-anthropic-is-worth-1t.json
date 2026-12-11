@@ -3,18 +3,22 @@
   "slug": "michael-burry-says-neither-spacex-nor-anthropic-is-worth-1t",
   "title": "Michael Burry says neither SpaceX nor Anthropic is worth $1T",
   "date": "2026-06-02T10:09:21Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
-    "anthropic",
-    "ipo"
+    "michael-burry",
+    "spacex",
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Michael Burry argued that SpaceX's IPO paperwork offers no case for a $1 trillion valuation, Business Insider reported. He also said Anthropic may never reach that figure.",
+  "key_points": [
+    "Burry sees no basis for a $1 trillion SpaceX valuation in its IPO filing",
+    "He said Anthropic might never be worth $1 trillion"
+  ],
+  "why_it_matters": "Investors weighing AI and space listings face sharp skepticism on trillion-dollar price tags.",
   "outlook": {
     "side": "bad",
-    "score": -10,
-    "why": "Investor skepticism raises concerns about overvaluation and hype in major AI firms",
+    "score": -15,
+    "why": "High-profile doubt on trillion-dollar AI and space valuations signals bubble risk.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:20Z"
 }

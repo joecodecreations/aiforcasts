@@ -1,13 +1,25 @@
 {
   "id": "s-eff4553f3e69",
   "slug": "the-appalling-stupidity-of-spotify-s-ai-dj",
-  "title": "The Appalling Stupidity of Spotify's AI DJ",
+  "title": "Essay criticizes Spotify's AI DJ and asks who is to blame",
   "date": "2026-03-15T08:04:55Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "spotify",
+    "spotify ai dj"
+  ],
+  "summary": "According to charlespetzold.com, Spotify's AI DJ often acts in ways that look foolish rather than smart. The essay asks whether programmers or the AI system itself should answer for those failures, and whether that line still matters.",
+  "key_points": [
+    "charlespetzold.com faults Spotify's AI DJ for acting unintelligent",
+    "The essay questions whether programmers remain responsible for AI mistakes"
+  ],
+  "why_it_matters": "Weak music AI features can reduce trust among listeners who expect useful recommendations.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "A flawed consumer AI DJ points to weak product quality and fuzzy accountability.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.charlespetzold.com/blog/2026/02/The-Appalling-Stupidity-of-Spotifys-AI-DJ.html",
@@ -30,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:49Z"
 }

@@ -1,16 +1,25 @@
 {
   "id": "s-e4134576f17c",
   "slug": "running-claude-code-dangerously-safely",
-  "title": "Running Claude Code dangerously (safely)",
+  "title": "Guide outlines how to safely use Claude Code without permission prompts",
   "date": "2026-01-20T11:58:34Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "emil burzo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Emil Burzo published a guide explaining how to run Claude Code with its --dangerously-skip-permissions flag while maintaining safety. The post focuses on using the coding tool's unrestricted mode in a controlled manner.",
+  "key_points": [
+    "Emil Burzo shared a method for safely running Claude Code with permission checks disabled",
+    "The guide addresses the --dangerously-skip-permissions command-line flag"
+  ],
+  "why_it_matters": "Practical safeguards let developers automate coding workflows without exposing their systems to unchecked agent actions.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Safer practices for running autonomous coding agents reduce the risk of unintended system changes.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.emilburzo.com/2026/01/running-claude-code-dangerously-safely/",
@@ -29,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:57Z"
 }

@@ -4,10 +4,22 @@
   "title": "LLVM AI tool policy: human in the loop",
   "date": "2025-12-31T03:06:07Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "llvm"
+  ],
+  "summary": "According to the LLVM Discussion Forums, a revised draft AI contribution policy centers on keeping a human in the loop. That person must understand the change well enough to answer questions in review. The draft seeks to block contributors from offloading responsibility for AI-assisted work.",
+  "key_points": [
+    "LLVM revised its draft AI contribution policy after meeting feedback",
+    "The draft requires a human who can answer review questions about the work",
+    "Contributors may not fully offload responsibility for AI-aided changes"
+  ],
+  "why_it_matters": "Rules for AI-assisted patches in LLVM will set how open-source infrastructure accepts machine-written code.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Human oversight for AI-aided patches strengthens accountability in code review",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://discourse.llvm.org/t/rfc-llvm-ai-tool-policy-human-in-the-loop/89159",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

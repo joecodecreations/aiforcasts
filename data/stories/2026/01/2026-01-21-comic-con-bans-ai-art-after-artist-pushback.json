@@ -1,13 +1,24 @@
 {
   "id": "s-4f29c5298a82",
   "slug": "comic-con-bans-ai-art-after-artist-pushback",
-  "title": "Comic-Con Bans AI Art After Artist Pushback",
+  "title": "Comic-Con bans AI art after artist pushback",
   "date": "2026-01-21T14:12:32Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "comic-con"
+  ],
+  "summary": "Comic-Con has barred AI from its art show after artists objected, according to 404 Media. Organizers of the convention applied the ban to the art show itself.",
+  "key_points": [
+    "Comic-Con banned AI from its art show",
+    "404 Media reports the ban followed artist pushback"
+  ],
+  "why_it_matters": "Large fan conventions that set AI art rules shape how creators and attendees meet AI in cultural spaces.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Artist pressure led a major convention to keep AI out of its art show",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.404media.co/comic-con-bans-ai-art-after-artist-pushback/",
@@ -30,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:50Z"
 }

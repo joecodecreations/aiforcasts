@@ -1,20 +1,22 @@
 {
   "id": "s-0780ecbb273d",
   "slug": "anthropic-s-claude-desktop-app-installs-undisclosed-native-messaging",
-  "title": "Anthropic's Claude Desktop App Installs Undisclosed Native Messaging Bridge",
+  "title": "Anthropic's Claude Desktop app installs undisclosed native messaging bridge",
   "date": "2026-04-23T19:43:08Z",
-  "category": "products",
+  "category": "security",
   "tags": [
     "anthropic",
-    "claude"
+    "claude desktop"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic's Claude Desktop app installs a native messaging bridge without disclosing it to users, according to a report from letsdatascience.com.",
+  "key_points": [
+    "Anthropic's Claude Desktop app reportedly installs an undisclosed native messaging bridge"
+  ],
+  "why_it_matters": "Undisclosed local software bridges in desktop AI apps can raise transparency and security concerns for users and administrators.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Desktop app installed an undisclosed native messaging bridge without user transparency",
+    "score": -20,
+    "why": "Installing an undisclosed native messaging bridge reduces software transparency and may introduce security risks.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +37,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:04Z"
 }

@@ -3,11 +3,23 @@
   "slug": "the-bridge-to-wealth-is-being-pulled-up-with-ai",
   "title": "The bridge to wealth is being pulled up with AI",
   "date": "2026-03-24T14:39:20Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "daniel homola"
+  ],
+  "summary": "Daniel Homola argues that for about two centuries credentials helped turn intelligence into heritable capital, and that AI is shutting that path. The essay uses probability theory, interactive simulations, and a prediction precise enough to falsify, and puts a figure on how long the remaining window lasts.",
+  "key_points": [
+    "Essay says AI is closing the credentials path to lasting wealth",
+    "Argument draws on probability theory and interactive simulations",
+    "Includes a falsifiable prediction and a timed remaining window"
+  ],
+  "why_it_matters": "People who rely on cognitive credentials for mobility face a claimed narrowing path to wealth.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Argues AI is closing a long route from intellect to heritable wealth",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://danielhomola.com/m%20&%20e/ai/your-bridge-to-wealth-is-being-pulled-up/",
@@ -30,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

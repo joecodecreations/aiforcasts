@@ -4,14 +4,21 @@
   "title": "EY Canada published a cybersecurity report and most citations were hallucinated",
   "date": "2026-05-30T19:02:54Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ey canada",
+    "ey",
+    "points of attack"
+  ],
+  "summary": "An investigation by gptzero.me found that most citations in a cybersecurity report published by EY Canada were fabricated. The review examined broken references and invented sources inside EY's Points of Attack report, which focuses on loyalty system fraud.",
+  "key_points": [
+    "EY Canada released a cybersecurity report titled Points of Attack covering loyalty system fraud",
+    "An investigation from gptzero.me reported that most citations in the document were fabricated or broken"
+  ],
+  "why_it_matters": "Fabricated citations in professional cybersecurity reports undermine trust in advisory research and highlight the risks of unchecked AI-generated text.",
   "outlook": {
     "side": "bad",
-    "score": -62,
-    "why": "Major firm cybersecurity report filled with AI-hallucinated citations",
+    "score": -30,
+    "why": "Fabricated citations in professional security reports erode trust in research and show risks of unverified AI output.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:45Z"
 }

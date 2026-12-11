@@ -5,13 +5,17 @@
   "date": "2026-05-26T15:36:24Z",
   "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An arXiv paper studies a sleep-like consolidation method for transformer language models used on long-horizon tasks. The model periodically stores recent context as lasting fast weights, then empties its key-value cache. In that sleep phase it runs offline recurrent processing.",
+  "key_points": [
+    "Recent context is stored as persistent fast weights during sleep",
+    "The key-value cache is cleared after each consolidation cycle",
+    "The method targets long-horizon work where attention scales poorly"
+  ],
+  "why_it_matters": "Stronger long-context handling could help builders run extended tasks without attention costs exploding.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Research into sleep-like memory consolidation could improve model learning efficiency and capability",
+    "score": 20,
+    "why": "Research progress on long-context limits aids more capable model use",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:48Z"
 }

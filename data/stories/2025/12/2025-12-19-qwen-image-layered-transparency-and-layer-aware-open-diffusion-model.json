@@ -1,15 +1,25 @@
 {
   "id": "s-4a5d3ee019dd",
   "slug": "qwen-image-layered-transparency-and-layer-aware-open-diffusion-model",
-  "title": "Qwen-Image-Layered: transparency and layer aware open diffusion model",
+  "title": "Qwen-Image-Layered open diffusion model supports transparency and layers",
   "date": "2025-12-19T03:24:26Z",
   "category": "open-source",
   "tags": [
-    "qwen"
+    "qwen-image-layered",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A paper page on Hugging Face introduces Qwen-Image-Layered, an open diffusion model designed with awareness of image transparency and layers.",
+  "key_points": [
+    "Qwen-Image-Layered is an open diffusion model listed on Hugging Face",
+    "The model is aware of transparency and image layers"
+  ],
+  "why_it_matters": "Open models that handle layers and transparency give designers more control over generated images.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "An open diffusion model with layer and transparency support expands accessible creative tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/papers/2512.15603",
@@ -32,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:07Z"
 }

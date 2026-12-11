@@ -1,13 +1,22 @@
 {
   "id": "s-efaa9a0467d5",
   "slug": "i-built-a-demo-of-what-ai-chat-will-look-like-when-it-s-free-and-ad",
-  "title": "I built a demo of what AI chat will look like when it's “free” and ad-supported",
+  "title": "Demo shows free, ad-supported AI chat",
   "date": "2026-03-01T11:49:01Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to 99helpers.com, a developer built a demo of AI chat funded by ads instead of subscriptions. The piece sketches how a free, ad-supported chat product might feel to users.",
+  "key_points": [
+    "99helpers.com shows a demo of ad-funded AI chat",
+    "The concept trades subscription fees for advertising"
+  ],
+  "why_it_matters": "Product builders weighing free AI chat must design for ads as the funding model.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A free access path could widen who can use AI chat tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://99helpers.com/tools/ad-supported-chat",
@@ -26,6 +35,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

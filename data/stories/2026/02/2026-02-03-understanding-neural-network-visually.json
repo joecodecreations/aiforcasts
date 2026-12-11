@@ -1,13 +1,22 @@
 {
   "id": "s-64f23cfd6ff4",
   "slug": "understanding-neural-network-visually",
-  "title": "Understanding Neural Network, Visually",
+  "title": "Interactive visualization explains how neural networks work",
   "date": "2026-02-03T14:49:11Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to visualrambling.space, an interactive visualization shows how neural networks operate. The piece is meant to help people follow the mechanics visually.",
+  "key_points": [
+    "visualrambling.space published an interactive neural network explainer",
+    "The tool focuses on seeing how networks operate"
+  ],
+  "why_it_matters": "Visual teaching tools help more people grasp the basics behind modern AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Visual explainers make neural network concepts easier to learn",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://visualrambling.space/neural-network/",
@@ -30,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:06Z"
 }

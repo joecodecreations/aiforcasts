@@ -3,11 +3,24 @@
   "slug": "the-little-learner-a-straight-line-to-deep-learning-2023",
   "title": "The Little Learner: A Straight Line to Deep Learning (2023)",
   "date": "2026-02-08T14:01:11Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "mit press",
+    "the little learner",
+    "deep learning"
+  ],
+  "summary": "MIT Press publishes The Little Learner, a 2023 work focused on a direct path to deep learning, according to MIT Press. The publisher presents the 2023 title as a straightforward introduction to deep learning.",
+  "key_points": [
+    "MIT Press publishes The Little Learner, a 2023 deep learning title",
+    "The 2023 work focuses on a direct path to deep learning"
+  ],
+  "why_it_matters": "Structured educational resources from academic publishers help students and engineers build foundational skills in deep learning.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Educational materials from academic publishers broaden understanding of deep learning.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mitpress.mit.edu/9780262546379/the-little-learner/",
@@ -18,14 +31,19 @@
   ],
   "image": null,
   "signals": {
-    "hn_id": "46934248",
-    "hn_points": 204,
-    "hn_comments": 23,
+    "hn_id": "34810332",
+    "hn_points": 405,
+    "hn_comments": 96,
     "feed_ids": [],
-    "description": ""
+    "description": "A new book in the same series as The Little Schemer! Here's a preview of the first two chapters: https://mitpress.ublish.com/ebook/the-little-learner-a-strai..."
   },
-  "importance": 38,
+  "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:45Z"
 }

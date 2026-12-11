@@ -1,15 +1,25 @@
 {
   "id": "s-480b8c740742",
   "slug": "karpathy-on-programming-i-ve-never-felt-this-much-behind",
-  "title": "Karpathy on Programming: “I've never felt this much behind”",
+  "title": "Karpathy says he has never felt this far behind as a programmer",
   "date": "2025-12-26T20:12:09Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
-    "andrej-karpathy"
+    "karpathy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Karpathy wrote on X that he has never felt so far behind as a programmer. He described the profession as being heavily refactored, with human-written contributions growing sparse, and said he could be 10X more powerful by better linking recent tools.",
+  "key_points": [
+    "Karpathy said on X he feels unusually far behind as a programmer",
+    "He argues human-written coding bits are growing sparse",
+    "He sees possible 10X gains if new tools are wired well"
+  ],
+  "why_it_matters": "Working programmers must rethink skills as AI tools take a larger share of coding work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Human coding work shrinks as AI tools reshape what programmers contribute",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/karpathy/status/2004607146781278521",
@@ -28,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:36Z"
 }

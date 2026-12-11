@@ -5,15 +5,22 @@
   "date": "2026-06-10T01:44:13Z",
   "category": "policy",
   "tags": [
-    "google"
+    "google",
+    "germany",
+    "ai overviews"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A German regional court found Google responsible for inaccurate material shown in AI Overviews, saying the limited protections that usually shield search operators do not cover these generated summaries. In the dispute, the system wrongly tied two publishers to fraud and stated things absent from the cited pages. The Decoder reports the decision may establish a broader precedent.",
+  "key_points": [
+    "German regional court held Google accountable for AI Overviews errors",
+    "Usual search-operator liability shields do not cover these summaries",
+    "Overview wrongly tied two publishers to fraud",
+    "Generated claims were missing from the linked sources"
+  ],
+  "why_it_matters": "Search firms that ship AI summaries may face legal responsibility when those summaries invent harmful falsehoods about people or publishers.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "Court liability for false AI answers strengthens accountability for misinformation",
+    "score": 30,
+    "why": "Holding Google responsible for false AI summaries strengthens redress for harmed publishers",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

@@ -3,15 +3,18 @@
   "slug": "slightly-reducing-the-sloppiness-of-ai-generated-front-end",
   "title": "Slightly reducing the sloppiness of AI generated front end",
   "date": "2026-06-12T14:48:38Z",
-  "category": "companies",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article on envs.net examines ways to make front-end code produced by AI models less sloppy. The post focuses on modest improvements to the quality of automated interface output.",
+  "key_points": [
+    "A post on envs.net looks at improving front-end output created by AI",
+    "The write-up focuses on modest steps to cut down on sloppy interface code"
+  ],
+  "why_it_matters": "Developers using AI for interface work are looking for practical habits to improve code quality.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Focuses on incrementally improving the quality and reliability of AI-generated front-end code",
+    "score": 5,
+    "why": "Sharing practical techniques helps developers produce cleaner front-end code with AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:55Z"
 }

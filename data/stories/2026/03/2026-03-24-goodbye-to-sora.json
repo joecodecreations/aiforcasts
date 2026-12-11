@@ -3,13 +3,24 @@
   "slug": "goodbye-to-sora",
   "title": "Goodbye to Sora",
   "date": "2026-03-24T20:01:05Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "sora"
+    "sora",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X says Sora is ending and thanks people who created with it, shared it, and formed communities around the tool. The announcement calls the news disappointing and says more will follow soon on shutdown timing for the app and API, and on how creators can keep their work.",
+  "key_points": [
+    "Sora is being discontinued, according to a post on X",
+    "Creators are thanked for work made with the tool",
+    "Further details on the app, API, and saving creations are promised"
+  ],
+  "why_it_matters": "People who make video with Sora need clarity on when access ends and how to keep their work.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "A widely used creative AI product is ending, cutting off user access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/soraofficialapp/status/2036532795984715896",
@@ -32,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

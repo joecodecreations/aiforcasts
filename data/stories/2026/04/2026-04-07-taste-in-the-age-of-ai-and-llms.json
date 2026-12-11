@@ -1,13 +1,24 @@
 {
   "id": "s-ba7c405a6aa2",
   "slug": "taste-in-the-age-of-ai-and-llms",
-  "title": "Taste in the age of AI and LLMs",
+  "title": "Essay examines the role of taste and judgment alongside LLMs",
   "date": "2026-04-07T15:54:16Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "raj nandan sharma"
+  ],
+  "summary": "An essay by Raj Nandan Sharma argues that lower-cost competent output from AI increases the importance of taste while showing where taste alone falls short. According to the author, a lasting advantage comes from combining judgment with context, real stakes, and a commitment to building.",
+  "key_points": [
+    "Raj Nandan Sharma argues AI has made competent output inexpensive",
+    "The essay contends that judgment paired with context and stakes matters more than taste alone"
+  ],
+  "why_it_matters": "As AI lowers the cost of producing routine work, human judgment and decision-making become more central to building useful products.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Emphasizing human judgment and context highlights how people can steer AI output effectively.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://rajnandan.com/posts/taste-in-the-age-of-ai-and-llms/",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:39Z"
 }

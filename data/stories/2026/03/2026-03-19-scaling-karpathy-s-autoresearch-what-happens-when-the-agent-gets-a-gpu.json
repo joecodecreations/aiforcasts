@@ -1,15 +1,27 @@
 {
   "id": "s-efa0814b9fde",
   "slug": "scaling-karpathy-s-autoresearch-what-happens-when-the-agent-gets-a-gpu",
-  "title": "Scaling Karpathy's Autoresearch: What Happens When the Agent Gets a GPU Cluster",
+  "title": "Scaling Karpathy's Autoresearch with a GPU cluster",
   "date": "2026-03-19T16:55:45Z",
   "category": "hardware",
   "tags": [
-    "andrej-karpathy"
+    "karpathy",
+    "autoresearch",
+    "skypilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SkyPilot describes extending Karpathy's autoresearch, which ordinarily handles a single experiment before starting the next. With access to the team's GPU infrastructure, the agent could run experiments in parallel.",
+  "key_points": [
+    "Karpathy's autoresearch usually runs experiments one by one",
+    "SkyPilot connected it to GPU infrastructure",
+    "The agent then ran experiments in parallel"
+  ],
+  "why_it_matters": "Parallel GPU access can speed automated research loops that otherwise wait on sequential trials.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Parallel GPU runs speed automated AI research experiments",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.skypilot.co/scaling-autoresearch/",
@@ -32,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:42Z"
 }

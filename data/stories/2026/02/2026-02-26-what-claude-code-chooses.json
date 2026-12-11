@@ -1,16 +1,26 @@
 {
   "id": "s-566755f1cb6c",
   "slug": "what-claude-code-chooses",
-  "title": "What Claude Code chooses",
+  "title": "Amplifying examines what developer tools Claude Code chooses",
   "date": "2026-02-26T18:12:26Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "amplifying",
+    "ground control"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Amplifying published an analysis examining which tools Claude Code selects. According to Amplifying, its benchmarking and Ground Control platform helps developer tool providers understand agent decisions and test factors that improve agent performance.",
+  "key_points": [
+    "Amplifying published a study on tool selection by Claude Code",
+    "Its benchmarking and Ground Control platform helps developer tool providers test what helps agents succeed"
+  ],
+  "why_it_matters": "Developer tool makers increasingly need to understand how coding agents select software so their products remain competitive.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Better benchmarking of coding agent tool choices can improve developer software reliability.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://amplifying.ai/research/claude-code-picks",
@@ -33,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:35Z"
 }

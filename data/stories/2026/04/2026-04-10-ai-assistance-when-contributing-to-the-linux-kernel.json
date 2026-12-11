@@ -5,15 +5,20 @@
   "date": "2026-04-10T18:35:21Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "linux",
+    "github",
+    "torvalds"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, a project offers AI assistance for people contributing to the Linux kernel. The work is aimed at development on the torvalds/linux tree.",
+  "key_points": [
+    "GitHub hosts a project on AI help for Linux kernel contributions",
+    "The effort targets the torvalds/linux development tree"
+  ],
+  "why_it_matters": "Kernel contributors get tooling meant to support patches and related development work.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "AI help on Linux kernel contributions boosts open-source productivity and access",
+    "score": 15,
+    "why": "Open tooling may ease contributions to the Linux kernel",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:30Z"
 }

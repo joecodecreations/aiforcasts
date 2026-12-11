@@ -3,13 +3,22 @@
   "slug": "letting-claude-play-text-adventures",
   "title": "Letting Claude play text adventures",
   "date": "2026-01-16T21:02:25Z",
-  "category": "products",
+  "category": "research",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Fernando Borretti describes experiments that put Claude in text adventures to explore cognitive architecture.",
+  "key_points": [
+    "Claude is tested inside text adventure games",
+    "The experiments probe cognitive architecture through play"
+  ],
+  "why_it_matters": "Researchers get a sandbox for studying how Claude plans across long interactive sessions.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Game experiments probe Claude planning and cognitive architecture",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://borretti.me/article/letting-claude-play-text-adventures",
@@ -32,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:18Z"
 }

@@ -1,19 +1,30 @@
 {
   "id": "s-3a477e80772b",
   "slug": "show-hn-mysti-claude-codex-and-gemini-debate-your-code-then-synthesize",
-  "title": "Show HN: Mysti – Claude, Codex, and Gemini debate your code, then synthesize",
+  "title": "Mysti lets Claude, Codex, and Gemini debate and synthesize code in VS Code",
   "date": "2025-12-23T13:18:32Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "codex",
-    "gemini",
-    "claude-code",
-    "openai"
+    "mysti",
+    "deepmyst",
+    "vs code",
+    "claude code",
+    "openai codex",
+    "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepMyst has published Mysti on GitHub, an AI coding tool for VS Code that coordinates multiple models on programming tasks. According to the DeepMyst/Mysti repository, Claude Code, openai Codex, and Gemini brainstorm, debate proposed solutions, and synthesize an approach for a user's code.",
+  "key_points": [
+    "Mysti is a VS Code coding tool hosted on GitHub by DeepMyst",
+    "It coordinates Claude Code, openai Codex, and Gemini in a brainstorm mode",
+    "The agents debate competing coding solutions before synthesizing a single approach"
+  ],
+  "why_it_matters": "Multi-agent coding tools allow developers to compare outputs from different AI models inside VS Code before accepting changes.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Comparing and synthesizing outputs across multiple coding agents can improve code quality for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/DeepMyst/Mysti",
@@ -36,6 +47,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:44Z"
 }

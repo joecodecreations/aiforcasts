@@ -3,17 +3,21 @@
   "slug": "nvidia-cosmos-3",
   "title": "Nvidia Cosmos 3",
   "date": "2026-06-01T13:32:44Z",
-  "category": "hardware",
+  "category": "robotics",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "cosmos 3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA Developer published details on Nvidia Cosmos 3, which focuses on physical AI systems that interpret the real world before taking action. The post notes that robots, autonomous vehicles, and smart spaces rely on understanding their surroundings.",
+  "key_points": [
+    "Nvidia Cosmos 3 targets physical AI systems",
+    "Designed for robots, autonomous vehicles, and smart spaces to understand real-world environments"
+  ],
+  "why_it_matters": "Improved world-understanding tools could help developers build more capable robots, autonomous vehicles, and smart spaces.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "New Nvidia Cosmos release advances world-model and physical AI tooling",
+    "why": "Advances in physical AI help robots and autonomous vehicles interpret real-world environments.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

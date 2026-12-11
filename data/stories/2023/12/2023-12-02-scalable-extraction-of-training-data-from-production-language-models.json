@@ -1,0 +1,35 @@
+{
+  "id": "s-e9acf9fdfab9",
+  "slug": "scalable-extraction-of-training-data-from-production-language-models",
+  "title": "Scalable extraction of training data from (production) language models",
+  "date": "2023-12-02T07:32:54Z",
+  "category": "research",
+  "tags": [
+    "gpt",
+    "chatgpt"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2311.17035",
+      "title": "Scalable extraction of training data from (production) language models",
+      "publisher": "arXiv",
+      "date": "2023-12-02T07:32:54Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "38496715",
+    "hn_points": 105,
+    "hn_comments": 14,
+    "feed_ids": [],
+    "description": "This paper studies extractable memorization: training data that an adversary can efficiently extract by querying a machine learning model without prior knowledge of the training dataset. We show an adversary can extract gigabytes of training data from open-source language models like Pythia or GPT-Neo, semi-open models like LLaMA or Falcon, and closed models like ChatGPT. Existing techniques…"
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:14:03Z"
+}

@@ -1,19 +1,24 @@
 {
   "id": "s-4c2a33aa0b3b",
   "slug": "claude-for-small-business",
-  "title": "Claude for Small Business",
+  "title": "Anthropic launches Claude for Small Business",
   "date": "2026-05-14T03:59:35Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude for small business"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Claude for Small Business, a new offering built for smaller organizations. According to Anthropic, the release bundles software connectors with prebuilt workflows so companies can use Claude directly within their daily workplace tools.",
+  "key_points": [
+    "Anthropic launched Claude for Small Business for smaller organizations",
+    "The package bundles connectors and prebuilt workflows for daily business tools"
+  ],
+  "why_it_matters": "Packaged integrations lower the technical barrier for small businesses adopting AI assistants in everyday operations.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Small-business Claude product expands cheaper AI productivity to more firms",
+    "score": 15,
+    "why": "Ready-to-use workflows help smaller businesses gain productivity benefits from AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:05Z"
 }

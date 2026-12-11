@@ -4,10 +4,23 @@
   "title": "Firefox will have an option to disable all AI features",
   "date": "2025-12-18T18:18:30Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "firefox",
+    "mozilla"
+  ],
+  "summary": "According to a Mastodon.social post, Firefox will ship a setting that turns off every AI feature. Staff have called the control an AI kill switch internally and expect a milder public name when it ships.",
+  "key_points": [
+    "Firefox will let users turn off all AI features",
+    "Staff internally call the control an AI kill switch",
+    "A less severe public name is expected at ship time"
+  ],
+  "why_it_matters": "A full off switch lets users keep Firefox without any built-in AI features.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "User control to disable browser AI features strengthens choice and privacy.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mastodon.social/@firefoxwebdevs/115740500373677782",
@@ -26,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:06Z"
 }

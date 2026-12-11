@@ -1,16 +1,27 @@
 {
   "id": "s-984d5a6ce312",
   "slug": "cowork-claude-code-for-the-rest-of-your-work",
-  "title": "Cowork: Claude Code for the rest of your work",
+  "title": "Anthropic introduces Claude Cowork for everyday office tasks",
   "date": "2026-01-12T19:27:19Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude cowork",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Claude Cowork, an AI tool extending its Claude Code approach to general office work. Users can begin tasks on a desktop, monitor progress from a phone, and receive finished slide decks, documents, or spreadsheets for review. The product also supports connecting personal data sources and scheduling recurring daily, weekly, or monthly jobs in chosen formats.",
+  "key_points": [
+    "Claude Cowork brings Anthropic's agentic workflow to decks, documents, and spreadsheets",
+    "Users can start tasks on desktop and track them on mobile devices",
+    "The tool connects to user data and runs scheduled daily, weekly, or monthly tasks"
+  ],
+  "why_it_matters": "Expanding coding-style AI agents to routine office deliverables lets workers automate recurring documents and reports across desktop and mobile devices.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Automating recurring office documents and spreadsheets can improve everyday productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/cowork-research-preview",
@@ -33,6 +44,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

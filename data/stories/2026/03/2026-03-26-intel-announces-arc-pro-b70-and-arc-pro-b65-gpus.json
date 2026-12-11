@@ -1,16 +1,27 @@
 {
   "id": "s-92cd8ab0b37f",
   "slug": "intel-announces-arc-pro-b70-and-arc-pro-b65-gpus",
-  "title": "Intel Announces Arc Pro B70 and Arc Pro B65 GPUs",
+  "title": "Intel announces Arc Pro B70 and Arc Pro B65 GPUs",
   "date": "2026-03-26T14:36:04Z",
   "category": "hardware",
   "tags": [
     "intel",
-    "scale-ai"
+    "arc pro b70",
+    "arc pro b65"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Intel unveiled two professional GPUs, Arc Pro B70 and Arc Pro B65, built for workstation AI workloads and visualization tasks. TechPowerUp says the pair focuses on running inference locally, aiding developers, and stacking GPUs in rack-scale AI setups. Both cards expand Intel's Arc Pro lineup for advanced compute use.",
+  "key_points": [
+    "Intel launched Arc Pro B70 and Arc Pro B65 for workstation AI",
+    "Focus includes local inference, development, and multi-GPU racks",
+    "TechPowerUp covered the professional visualization and compute push"
+  ],
+  "why_it_matters": "Workstation teams get new Intel GPUs for local AI inference and multi-GPU rack deployments.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New workstation GPUs expand local AI compute options for professionals.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.techpowerup.com/347703/intel-announces-arc-pro-b70-and-arc-pro-b65-gpus-maxes-out-xe2-battlemage-architecture",
@@ -33,6 +44,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:01Z"
 }

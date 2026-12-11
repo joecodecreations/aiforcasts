@@ -1,19 +1,24 @@
 {
   "id": "s-1d1f603ddb94",
   "slug": "show-hn-statewright-visual-state-machines-that-make-ai-agents-reliable",
-  "title": "Show HN: Statewright – Visual state machines that make AI agents reliable",
+  "title": "Statewright uses visual state machines to make AI agents reliable",
   "date": "2026-05-12T14:24:55Z",
   "category": "open-source",
   "tags": [
+    "statewright",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Statewright is a GitHub project that applies visual state machines as guardrails for AI agents. The Show HN launch presents those state limits as a way to keep agent behavior more reliable.",
+  "key_points": [
+    "Statewright adds state-machine guardrails for AI agents",
+    "The project is open on GitHub as statewright/statewright",
+    "Visual state machines are the core reliability method"
+  ],
+  "why_it_matters": "Clear state limits can reduce erratic agent actions in production systems.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source visual state machines aim to make AI agent behavior more predictable and reliable",
+    "score": 25,
+    "why": "Open guardrails aim to make agents more predictable",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:28Z"
 }

@@ -1,13 +1,22 @@
 {
   "id": "s-9d422c18c8cf",
   "slug": "against-vibes-when-is-a-generative-model-useful",
-  "title": "Against vibes: When is a generative model useful",
+  "title": "Evaluating when generative models are useful beyond intuition",
   "date": "2026-03-10T19:59:39Z",
   "category": "models",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay published on williamjbowman.com examines how to determine whether a generative model is genuinely useful for a given task. Rather than relying on informal impressions, the author proposes a scientific approach that models both the properties of a tool and the requirements of the task.",
+  "key_points": [
+    "The essay argues for evaluating generative models scientifically rather than by intuition",
+    "It suggests modeling both a tool's properties and a task's requirements"
+  ],
+  "why_it_matters": "Structured evaluation methods help developers and buyers judge where generative models actually deliver value.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Rigorous evaluation methods help people deploy generative models where they are reliably useful.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.williamjbowman.com/blog/2026/03/05/against-vibes-when-is-a-generative-model-useful/",
@@ -26,6 +35,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:26Z"
 }

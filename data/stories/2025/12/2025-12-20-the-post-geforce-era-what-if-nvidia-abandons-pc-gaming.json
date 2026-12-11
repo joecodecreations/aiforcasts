@@ -1,15 +1,27 @@
 {
   "id": "s-74cf3b44cee6",
   "slug": "the-post-geforce-era-what-if-nvidia-abandons-pc-gaming",
-  "title": "The post-GeForce era: What if Nvidia abandons PC gaming?",
+  "title": "PCWorld explores a post-GeForce era if Nvidia exits PC gaming",
   "date": "2025-12-20T10:25:38Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "geforce",
+    "pcworld"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A PCWorld piece considers what happens if Nvidia steps away from PC gaming while AI demand stays strong. The article says gaming would change sharply unless the AI boom fades soon.",
+  "key_points": [
+    "PCWorld weighs a scenario where Nvidia exits PC gaming",
+    "Piece ties lasting gaming change to continued AI demand",
+    "GeForce-era consumer graphics sit at the center of the debate"
+  ],
+  "why_it_matters": "Gamers and PC builders face uncertainty if GPU makers prioritize AI over consumer cards.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Possible shift of GPU focus from consumer gaming toward AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.pcworld.com/article/3013044/the-post-geforce-era-what-if-nvidia-abandons-pc-gaming.html",
@@ -32,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:46Z"
 }

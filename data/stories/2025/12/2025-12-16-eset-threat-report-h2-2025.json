@@ -1,13 +1,24 @@
 {
   "id": "s-3fb8815f19a7",
   "slug": "eset-threat-report-h2-2025",
-  "title": "ESET Threat Report H2 2025",
+  "title": "ESET publishes H2 2025 threat report",
   "date": "2025-12-16T00:00:00Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "eset"
+  ],
+  "summary": "According to eset.com, ESET has released its Threat Report covering the second half of 2025. The report reflects ESET telemetry along with analysis from the firm's threat detection and research experts.",
+  "key_points": [
+    "ESET released its H2 2025 Threat Report",
+    "Findings draw on ESET telemetry and expert research"
+  ],
+  "why_it_matters": "Security teams can use the report to understand recent threats seen in ESET's monitoring.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Threat telemetry helps defenders track and prepare for attacks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.eset.com/blog/en/research/eset-threat-report-h2-2025/",
@@ -30,6 +41,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:33Z"
 }

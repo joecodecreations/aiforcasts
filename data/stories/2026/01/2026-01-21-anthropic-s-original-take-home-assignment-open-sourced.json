@@ -1,15 +1,26 @@
 {
   "id": "s-90e7a87996d5",
   "slug": "anthropic-s-original-take-home-assignment-open-sourced",
-  "title": "Anthropic's original take home assignment open sourced",
+  "title": "Anthropic open sources original performance take-home",
   "date": "2026-01-21T02:54:32Z",
   "category": "open-source",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has released its original performance take-home assignment on GitHub so others can try it. The repo is published as anthropics/original_performance_takehome.",
+  "key_points": [
+    "Anthropic open sourced its original performance take-home",
+    "Assignment hosted on GitHub for public use",
+    "Repo named anthropics/original_performance_takehome"
+  ],
+  "why_it_matters": "Opening a hiring exercise lets candidates and educators practice against Anthropic’s own task.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open release of a take-home widens access to Anthropic’s assessment",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/original_performance_takehome",
@@ -32,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:50Z"
 }

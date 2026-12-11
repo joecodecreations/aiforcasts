@@ -1,15 +1,25 @@
 {
   "id": "s-e98f19bbbde4",
   "slug": "aws-security-agent-preview-ai-agent-for-proactive-app-security",
-  "title": "AWS Security Agent (Preview): AI agent for proactive app security",
+  "title": "AWS Security Agent enters preview for proactive app security",
   "date": "2025-12-02T00:00:00Z",
   "category": "security",
   "tags": [
-    "aws"
+    "aws",
+    "aws security agent"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AWS has introduced a preview of AWS Security Agent, according to the company. The service is an AI agent designed for proactive application security.",
+  "key_points": [
+    "AWS launched AWS Security Agent in preview",
+    "The agent is built to support proactive application security"
+  ],
+  "why_it_matters": "Cloud teams can test automated security agents to identify and address application risks earlier.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Proactive AI security tools can help defenders find and fix software flaws sooner.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/aws-security-agent-preview/",
@@ -28,6 +38,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:20Z"
 }

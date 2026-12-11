@@ -1,17 +1,22 @@
 {
   "id": "s-f260eb40c24a",
   "slug": "most-americans-don-t-trust-ai-or-the-people-in-charge-of-it-2025",
-  "title": "Most Americans don't trust AI – or the people in charge of it (2025)",
+  "title": "Most Americans don't trust AI or the people in charge of it",
   "date": "2026-05-18T01:39:30Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "americans"
+  ],
+  "summary": "According to The Verge, new research finds most Americans do not trust artificial intelligence or the people who oversee it. The report examines how the public is thinking about AI.",
+  "key_points": [
+    "The Verge covers new research on American views of AI",
+    "Trust in AI and its leaders is low in the findings"
+  ],
+  "why_it_matters": "Weak public trust can slow adoption and raise pressure on firms and regulators.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Widespread public distrust in AI and its leadership signals social friction and governance concerns",
+    "score": -40,
+    "why": "Most Americans distrust AI and those who control it",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:46Z"
 }

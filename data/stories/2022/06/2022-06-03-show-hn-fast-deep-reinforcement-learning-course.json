@@ -1,14 +1,25 @@
 {
   "id": "s-e6139761559a",
   "slug": "show-hn-fast-deep-reinforcement-learning-course",
-  "title": "Show HN: Fast Deep Reinforcement Learning Course",
+  "title": "Fast Deep Reinforcement Learning Course teaches agent building in 4 hours",
   "date": "2022-06-03T15:00:03Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "dibya",
+    "deep rl"
+  ],
+  "summary": "A training program called Fast Deep Reinforcement Learning Course is available on courses.dibya.online. According to courses.dibya.online, the course is designed to teach participants how to build Deep RL agents in 4 hours.",
+  "key_points": [
+    "Fast Deep Reinforcement Learning Course is hosted on courses.dibya.online",
+    "The course aims to teach learners to build Deep RL agents in 4 hours"
+  ],
+  "why_it_matters": "Short, focused courses lower the barrier for developers and students who want to learn deep reinforcement learning.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Accessible educational courses help more people learn to build and understand AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://courses.dibya.online/p/fastdeeprl",
@@ -31,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:00Z"
 }

@@ -1,20 +1,26 @@
 {
   "id": "s-ab6bacc2dfd4",
   "slug": "show-hn-needle-we-distilled-gemini-tool-calling-into-a-26m-model",
-  "title": "Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model",
+  "title": "Needle distills Gemini tool calling into a 26M model",
   "date": "2026-05-12T18:03:11Z",
   "category": "open-source",
   "tags": [
+    "needle",
     "gemini",
+    "cactus",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Needle, posted as a Show HN project on GitHub, is a 26M-parameter model distilled for Gemini tool calling. Cactus Needle has moved toward cactus-compute/cactus, with development continuing at cactus-compute/needle.",
+  "key_points": [
+    "Needle packs Gemini tool-calling behavior into a 26M model",
+    "Code is hosted at cactus-compute/needle on GitHub",
+    "Cactus Needle relocated toward the cactus-compute/cactus effort"
+  ],
+  "why_it_matters": "A tiny open tool-calling model can cut the cost of building agent features.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Distilling tool calling into a tiny 26M open model makes AI capabilities cheaper and more accessible",
+    "score": 20,
+    "why": "Open distillation shrinks tool calling into a small model",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:28Z"
 }

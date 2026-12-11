@@ -3,11 +3,22 @@
   "slug": "local-ai-is-driving-the-biggest-change-in-laptops-in-decades",
   "title": "Local AI is driving the biggest change in laptops in decades",
   "date": "2025-12-23T00:12:16Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "According to IEEE Spectrum, the push to run large AI models on personal computers is reshaping laptop design more than any shift in decades. Hardware changes are aimed at letting people run those models locally on an individual's machine.",
+  "key_points": [
+    "IEEE Spectrum links laptop redesigns to on-device large AI models",
+    "Local inference goals are reshaping personal computer architecture"
+  ],
+  "why_it_matters": "Laptop buyers and builders face hardware shifts built around running AI models on-device.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "On-device local AI points to broader personal access to model inference",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/ai-models-locally",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:57Z"
 }

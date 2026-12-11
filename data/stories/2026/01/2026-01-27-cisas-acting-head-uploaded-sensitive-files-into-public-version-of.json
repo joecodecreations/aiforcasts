@@ -1,15 +1,24 @@
 {
   "id": "s-4a1dbc191f7b",
   "slug": "cisas-acting-head-uploaded-sensitive-files-into-public-version-of",
-  "title": "CISA’s acting head uploaded sensitive files into public version of ChatGPT",
+  "title": "CISA's acting head uploaded sensitive files into public version of ChatGPT",
   "date": "2026-01-27T21:02:36Z",
-  "category": "products",
+  "category": "security",
   "tags": [
+    "cisa",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from Politico, the acting head of CISA uploaded sensitive files into the public version of ChatGPT. Politico reported the incident on January 27, 2026.",
+  "key_points": [
+    "Politico reported that CISA's acting head uploaded sensitive files to the public version of ChatGPT"
+  ],
+  "why_it_matters": "Entering sensitive government material into public AI tools highlights ongoing data-security risks and policy gaps inside federal agencies.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Uploading sensitive government files to a public AI tool creates data exposure and security risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.politico.com/news/2026/01/27/cisa-madhu-gottumukkala-chatgpt-00749361",
@@ -28,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:21Z"
 }

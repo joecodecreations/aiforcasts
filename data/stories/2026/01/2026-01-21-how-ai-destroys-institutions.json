@@ -3,11 +3,23 @@
   "slug": "how-ai-destroys-institutions",
   "title": "How AI destroys institutions",
   "date": "2026-01-21T13:42:53Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "stanford cis"
+  ],
+  "summary": "According to Stanford CIS, artificial intelligence threatens core civic structures that underpin democracy, including legal order, higher education, and independent journalism. The piece argues these bodies let complex societies cooperate, stay stable, and adjust when conditions shift. It casts institutional strength as the capacity to evolve and adapt inside a hierarchy.",
+  "key_points": [
+    "Stanford CIS examines how artificial intelligence can undermine democratic civic structures",
+    "Legal order, campuses, and independent journalism sit at the center of the argument",
+    "Institutions help societies cooperate, stay stable, and adjust when conditions change"
+  ],
+  "why_it_matters": "People who build, buy, or regulate AI must weigh whether tools weaken civic bodies that keep democracies stable.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Warns AI can erode civic pillars that sustain democratic cooperation and stability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cyberlaw.stanford.edu/publications/how-ai-destroys-institutions/",
@@ -30,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:50Z"
 }

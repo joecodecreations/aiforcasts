@@ -1,13 +1,25 @@
 {
   "id": "s-d24536c63f98",
   "slug": "we-can-t-have-nice-things-because-of-ai-scrapers",
-  "title": "We can't have nice things because of AI scrapers",
+  "title": "MetaBrainz blog criticizes impact of AI scrapers",
   "date": "2026-01-13T21:57:32Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "metabrainz",
+    "ai scrapers"
+  ],
+  "summary": "A post on blog.metabrainz.org criticizes the impact of AI scrapers on online projects, arguing under its headline that the community cannot have nice things because of them.",
+  "key_points": [
+    "A blog.metabrainz.org post criticizes the effects of AI scrapers",
+    "The headline blames AI scrapers for undermining shared online resources"
+  ],
+  "why_it_matters": "Heavy traffic from AI scrapers can burden community-run websites and threaten the availability of open online data.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Aggressive AI web scraping strains community-run projects and can degrade open online resources.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.metabrainz.org/2025/12/11/we-cant-have-nice-things-because-of-ai-scrapers/",
@@ -26,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:04Z"
 }

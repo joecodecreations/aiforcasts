@@ -1,16 +1,30 @@
 {
   "id": "s-72f70a22fd7e",
   "slug": "introducing-the-developer-knowledge-api-and-mcp-server",
-  "title": "Introducing the Developer Knowledge API and MCP Server",
+  "title": "Google opens Developer Knowledge API and MCP server in public preview",
   "date": "2026-02-06T23:58:53Z",
   "category": "products",
   "tags": [
+    "google",
+    "developer knowledge api",
     "mcp",
-    "google"
+    "firebase",
+    "android",
+    "cloud"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has put a Developer Knowledge API and MCP server into public preview, the Google Developers Blog reports. The release lets AI tools and agents pull from Google's own docs covering Firebase, Cloud, Android, and other products.",
+  "key_points": [
+    "Developer Knowledge API and MCP server enter public preview",
+    "AI tools can query Google's own product documentation",
+    "Coverage includes Firebase, Cloud, Android, and more"
+  ],
+  "why_it_matters": "Developers can wire agents to trusted Google docs instead of scraping unofficial sources.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Official docs access helps AI tools give more accurate developer answers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developers.googleblog.com/introducing-the-developer-knowledge-api-and-mcp-server/",
@@ -33,6 +47,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:41Z"
 }

@@ -3,13 +3,24 @@
   "slug": "grok-turns-off-image-generator-for-most-after-outcry-over-sexualised-ai",
   "title": "Grok turns off image generator for most after outcry over sexualised AI imagery",
   "date": "2026-01-09T08:10:31Z",
-  "category": "models",
+  "category": "policy",
   "tags": [
-    "grok"
+    "grok",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Guardian, Grok has disabled its image generator for most users after backlash over sexualised AI imagery. Image editing will be limited to paying subscribers after X faced threats of fines and regulatory action.",
+  "key_points": [
+    "Grok disabled its image generator for most users",
+    "The move followed outcry over sexualised AI imagery",
+    "Editing will be limited to paying subscribers amid fine and regulatory threats against X"
+  ],
+  "why_it_matters": "Platforms may restrict generative image tools when sexualised outputs draw public and regulatory pressure.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Limits on sexualised AI imagery after public outcry and regulatory pressure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/jan/09/grok-image-generator-outcry-sexualised-ai-imagery",
@@ -32,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:53Z"
 }

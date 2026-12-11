@@ -4,10 +4,24 @@
   "title": "History LLMs: Models trained exclusively on pre-1913 texts",
   "date": "2025-12-18T22:39:47Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "history llms",
+    "github",
+    "dgoettlich"
+  ],
+  "summary": "According to a GitHub project by DGoettlich, History LLMs are language models trained only on texts from before 1913. The repository is an information hub for training the largest possible historical LLMs.",
+  "key_points": [
+    "Models train only on pre-1913 source texts",
+    "GitHub project DGoettlich/history-llms hosts the effort",
+    "Goal is the largest possible historical LLMs"
+  ],
+  "why_it_matters": "Open historical-only models give researchers period-limited language tools without modern-web contamination.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open historical models expand research access with a clear time cutoff.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/DGoettlich/history-llms",
@@ -30,6 +44,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:06Z"
 }

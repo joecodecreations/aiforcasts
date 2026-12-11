@@ -1,17 +1,24 @@
 {
   "id": "s-335efa0a6f72",
   "slug": "workers-are-spending-over-6-hours-a-week-botsitting-ai-fueling-job",
-  "title": "Workers are spending over 6 hours a week botsitting AI, fueling job frustration",
+  "title": "Workers spend 6.4 hours a week botsitting AI, researchers say",
   "date": "2026-06-11T13:26:59Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "business insider",
+    "botsitting"
+  ],
+  "summary": "Business Insider reports that employees spend 6.4 hours a week on average supervising AI, nearly a full working day. Researchers say that botsitting load is fueling job frustration and pushing some workers to seek an exit.",
+  "key_points": [
+    "Average botsitting time is 6.4 hours per week",
+    "That load is nearly a full working day",
+    "Researchers say frustration is pushing some workers to leave"
+  ],
+  "why_it_matters": "Heavy AI babysitting time can raise burnout and turnover for people who use these tools at work.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Workers spend over six hours weekly supervising AI tools, increasing workplace frustration and overhead",
+    "score": -45,
+    "why": "AI supervision load is driving worker frustration and exit pressure",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

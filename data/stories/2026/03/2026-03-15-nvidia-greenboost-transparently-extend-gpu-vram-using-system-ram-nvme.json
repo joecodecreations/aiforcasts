@@ -1,15 +1,26 @@
 {
   "id": "s-326a719511a7",
   "slug": "nvidia-greenboost-transparently-extend-gpu-vram-using-system-ram-nvme",
-  "title": "Nvidia greenboost: transparently extend GPU VRAM using system RAM/NVMe",
+  "title": "Nvidia greenboost extends GPU VRAM with system RAM and NVMe",
   "date": "2026-03-15T15:59:09Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "greenboost",
+    "gitlab"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project listed on gitlab.com, called Nvidia greenboost, aims to transparently expand GPU video memory by using system RAM and NVMe storage.",
+  "key_points": [
+    "Nvidia greenboost is hosted on gitlab.com",
+    "The project extends GPU VRAM using system RAM and NVMe storage"
+  ],
+  "why_it_matters": "Expanding effective GPU memory with system RAM and NVMe could let hardware owners run larger models without buying higher-VRAM GPUs.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Extending GPU memory with standard RAM and storage can lower hardware barriers for running AI models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gitlab.com/IsolatedOctopi/nvidia_greenboost",
@@ -28,6 +39,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:30Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-34e237c38439",
   "slug": "measuring-ai-ability-to-complete-long-tasks",
-  "title": "Measuring AI Ability to Complete Long Tasks",
+  "title": "Measuring AI ability to complete long tasks",
   "date": "2025-12-21T04:06:36Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "metr",
+    "ai agents"
+  ],
+  "summary": "Researchers at metr.org propose judging AI by how long a task an agent can finish. They report that this measure has grown exponentially for 6 years, roughly doubling every 7 months. Extrapolating the trend, they expect agents able to finish a large share of software work within under a decade.",
+  "key_points": [
+    "metr.org gauges AI by how long a task agents can complete",
+    "Task-length capability has roughly doubled every 7 months for 6 years",
+    "Trend points to agents handling much software work within under a decade"
+  ],
+  "why_it_matters": "Gives builders and regulators a concrete timeline for agent autonomy on software work.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Clearer agent metrics help plan for rising software autonomy",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
@@ -30,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:46Z"
 }

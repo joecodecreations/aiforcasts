@@ -3,14 +3,23 @@
   "slug": "claude-code-gets-native-lsp-support",
   "title": "Claude Code gets native LSP support",
   "date": "2025-12-22T15:59:01Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "lsp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub report, Claude Code now has native LSP support. The agentic coding tool runs in the terminal, works with a codebase, handles routine tasks, explains complex code and helps with git workflows.",
+  "key_points": [
+    "Claude Code adds native Language Server Protocol support",
+    "The terminal agent helps with codebase tasks, explanations and git work"
+  ],
+  "why_it_matters": "LSP support can improve how Claude Code reads and edits code inside real projects.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Coding agent feature upgrade mildly improves developer productivity tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
@@ -33,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:57Z"
 }

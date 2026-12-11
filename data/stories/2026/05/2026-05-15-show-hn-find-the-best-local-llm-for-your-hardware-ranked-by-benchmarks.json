@@ -1,17 +1,25 @@
 {
   "id": "s-4c3e2c823a85",
   "slug": "show-hn-find-the-best-local-llm-for-your-hardware-ranked-by-benchmarks",
-  "title": "Show HN: Find the best local LLM for your hardware, ranked by benchmarks",
+  "title": "Whichllm ranks local LLMs for user hardware using benchmarks",
   "date": "2026-05-15T09:19:24Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "whichllm",
+    "github",
+    "andyyyy64"
+  ],
+  "summary": "A GitHub project called whichllm, created by Andyyyy64, helps users identify which local large language models will run and perform best on their specific hardware. Rather than sorting models by parameter count, the tool ranks them using recency-aware benchmarks and can be run with a single command.",
+  "key_points": [
+    "Andyyyy64 published whichllm on GitHub to match local LLMs with a user's hardware",
+    "The tool ranks models by recency-aware benchmarks instead of parameter count",
+    "Users can run the hardware check with a single command"
+  ],
+  "why_it_matters": "Developers and hobbyists can pick effective local models faster without relying on misleading parameter counts.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Tool ranks local open models by hardware benchmarks, widening cheaper on-device access",
+    "score": 20,
+    "why": "Open tools that simplify local model selection broaden affordable, private access to AI.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:48Z"
 }

@@ -7,9 +7,17 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is compensating its employees at a higher level than any major technology startup in history, according to a report from The Wall Street Journal.",
+  "key_points": [
+    "The Wall Street Journal reports that OpenAI's employee pay exceeds that of any prior major tech startup"
+  ],
+  "why_it_matters": "Record compensation at OpenAI underscores intense competition for AI talent and raises hiring costs across the industry.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "High compensation reflects strong demand for AI engineering talent, though it may concentrate talent at top labs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wsj.com/tech/ai/openai-is-paying-employees-more-than-any-major-tech-startup-in-history-23472527",
@@ -28,6 +36,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

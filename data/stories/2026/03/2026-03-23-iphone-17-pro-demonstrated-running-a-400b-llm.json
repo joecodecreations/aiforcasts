@@ -1,13 +1,26 @@
 {
   "id": "s-82f5286a3cc2",
   "slug": "iphone-17-pro-demonstrated-running-a-400b-llm",
-  "title": "iPhone 17 Pro Demonstrated Running a 400B LLM",
+  "title": "iPhone 17 Pro demonstrated running a 400B LLM",
   "date": "2026-03-23T14:30:10Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "iphone 17 pro",
+    "anemll"
+  ],
+  "summary": "An iPhone 17 Pro was shown running a 400B language model at 0.6 t/s, according to a post on X. The demonstration credited danveloper, alexintosh, danpacary and anemll.",
+  "key_points": [
+    "iPhone 17 Pro ran a 400B language model",
+    "Reported speed was 0.6 t/s",
+    "Demo credited danveloper, alexintosh, danpacary and anemll"
+  ],
+  "why_it_matters": "Large models running on phones could expand what devices do without cloud servers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "On-device 400B model demo points to stronger local AI capability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/anemll/status/2035901335984611412",
@@ -30,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

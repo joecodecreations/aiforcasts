@@ -1,13 +1,25 @@
 {
   "id": "s-e95915337d25",
   "slug": "experts-have-world-models-llms-have-word-models",
-  "title": "Experts Have World Models. LLMs Have Word Models",
+  "title": "Experts have world models. LLMs have word models",
   "date": "2026-02-08T18:13:48Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "latent-space",
+    "llms"
+  ],
+  "summary": "A Latent Space piece contrasts expert world models with the word models behind large language models. It frames a shift from next-token prediction toward next-state prediction.",
+  "key_points": [
+    "Latent Space contrasts world models with LLM word models",
+    "Discussion moves from next-token to next-state prediction"
+  ],
+  "why_it_matters": "The framing shapes how researchers and builders think about moving beyond token prediction.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Points research toward richer next-state prediction approaches",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.latent.space/p/adversarial-reasoning",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:35Z"
 }

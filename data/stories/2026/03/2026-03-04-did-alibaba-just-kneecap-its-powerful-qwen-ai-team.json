@@ -1,16 +1,25 @@
 {
   "id": "s-37ffc793274b",
   "slug": "did-alibaba-just-kneecap-its-powerful-qwen-ai-team",
-  "title": "Did Alibaba just kneecap its powerful Qwen AI team?",
+  "title": "Alibaba may have undercut its Qwen AI team, VentureBeat reports",
   "date": "2026-03-04T12:54:04Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
     "alibaba",
     "qwen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to VentureBeat, Alibaba may have kneecapped its Qwen AI team. The report raises whether recent moves have weakened the group behind Qwen.",
+  "key_points": [
+    "VentureBeat says Alibaba may have kneecapped its Qwen team",
+    "Report questions whether the Qwen group was weakened"
+  ],
+  "why_it_matters": "Cuts to a major open-model group would reshape who can ship competitive open weights.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Weakening Qwen would hurt a major open-model supplier",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://venturebeat.com/technology/did-alibaba-just-kneecap-its-powerful-qwen-ai-team-key-figures-depart-in",
@@ -29,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:56Z"
 }

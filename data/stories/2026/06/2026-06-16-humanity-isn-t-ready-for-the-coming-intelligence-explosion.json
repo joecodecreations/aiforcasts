@@ -1,17 +1,21 @@
 {
   "id": "s-0da0c5d3bb96",
   "slug": "humanity-isn-t-ready-for-the-coming-intelligence-explosion",
-  "title": "Humanity isn't ready for the coming intelligence explosion",
+  "title": "Humanity is not ready for the coming intelligence explosion",
   "date": "2026-06-16T02:00:45Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "the economist"
+  ],
+  "summary": "An article published by The Economist argues that humanity is not prepared for what it describes as a coming intelligence explosion.",
+  "key_points": [
+    "The Economist published an article warning that humanity is unprepared for a coming intelligence explosion"
+  ],
+  "why_it_matters": "Growing concern from major publications reflects ongoing debate over whether institutions can keep pace with rapid AI progress.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Warns that society lacks preparedness for rapid, potentially destabilizing AI advances",
+    "score": -20,
+    "why": "Unpreparedness for a sudden intelligence explosion raises serious risks around control and societal stability.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

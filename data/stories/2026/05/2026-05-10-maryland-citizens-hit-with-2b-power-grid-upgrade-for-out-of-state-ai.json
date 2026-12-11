@@ -1,17 +1,24 @@
 {
   "id": "s-e5a11e3a361a",
   "slug": "maryland-citizens-hit-with-2b-power-grid-upgrade-for-out-of-state-ai",
-  "title": "Maryland citizens hit with $2B power grid upgrade for out-of-state AI",
+  "title": "Maryland residents face a $2 billion grid upgrade for out-of-state AI",
   "date": "2026-05-10T21:16:58Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "maryland",
+    "tom's hardware"
+  ],
+  "summary": "Tom's Hardware reports that Maryland citizens are being hit with a $2 billion power grid upgrade linked to out-of-state AI. The coverage questions whether AI hyperscalers, rather than residents, should cover those upgrade costs.",
+  "key_points": [
+    "Tom's Hardware says Maryland faces a $2 billion power grid upgrade",
+    "The upgrade is tied to out-of-state AI demand",
+    "The report asks whether AI hyperscalers should pay instead"
+  ],
+  "why_it_matters": "Ratepayers may fund grid work that serves AI compute located outside their state.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "Residents face $2 billion in power grid upgrade costs driven by energy-intensive AI data centers",
+    "score": -45,
+    "why": "Residents face a $2 billion grid bill tied to out-of-state AI power demand.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

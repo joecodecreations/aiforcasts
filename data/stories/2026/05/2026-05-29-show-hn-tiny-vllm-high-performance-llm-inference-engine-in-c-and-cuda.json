@@ -1,19 +1,26 @@
 {
   "id": "s-10952d2b3876",
   "slug": "show-hn-tiny-vllm-high-performance-llm-inference-engine-in-c-and-cuda",
-  "title": "Show HN: Tiny-vLLM – high performance LLM inference engine in C++ and CUDA",
+  "title": "Tiny-vLLM: a compact C++ and CUDA LLM inference engine",
   "date": "2026-05-29T19:38:27Z",
   "category": "open-source",
   "tags": [
-    "vllm"
+    "tiny-vllm",
+    "vllm",
+    "cuda",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Tiny-vLLM is an open project for building a compact LLM inference engine in C++ and CUDA, framed as a smaller take on vLLM. According to GitHub, the work is published under jmaczan/tiny-vllm.",
+  "key_points": [
+    "Tiny-vLLM targets LLM inference in C++ and CUDA",
+    "It is framed as a smaller version of vLLM",
+    "The project is listed on GitHub as jmaczan/tiny-vllm"
+  ],
+  "why_it_matters": "Builders get a lighter open codebase for running LLM inference without adopting a full vLLM stack.",
   "outlook": {
     "side": "good",
-    "score": 32,
-    "why": "Open-source C++/CUDA engine improves local high-performance LLM inference",
+    "score": 20,
+    "why": "Open inference tooling widens access to high-throughput LLM serving",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:19Z"
 }

@@ -4,10 +4,22 @@
   "title": "India's female workers watching hours of abusive content to train AI",
   "date": "2026-02-05T22:55:11Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "india",
+    "the guardian"
+  ],
+  "summary": "Female workers in rural India are spending hours reviewing abusive material to train AI systems for global technology companies, according to The Guardian. The women described experiencing trauma from moderating violent and pornographic content.",
+  "key_points": [
+    "Women in rural India review hours of abusive content to train AI systems",
+    "Workers report trauma from moderating violent and pornographic material for global tech firms"
+  ],
+  "why_it_matters": "The report highlights the human toll of content moderation and data labeling supply chains that underpin commercial AI models.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Exposing rural workers to traumatic violent and pornographic content highlights serious labor harms in AI training.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/global-development/2026/feb/05/in-the-end-you-feel-blank-indias-female-workers-watching-hours-of-abusive-content-to-train-ai",
@@ -30,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:01Z"
 }

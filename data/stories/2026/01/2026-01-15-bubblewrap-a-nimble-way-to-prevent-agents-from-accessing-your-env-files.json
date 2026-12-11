@@ -3,11 +3,22 @@
   "slug": "bubblewrap-a-nimble-way-to-prevent-agents-from-accessing-your-env-files",
   "title": "Bubblewrap: A nimble way to prevent agents from accessing your .env files",
   "date": "2026-01-15T01:45:22Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "bubblewrap"
+  ],
+  "summary": "According to patrickmccanna.net, Bubblewrap offers a way to keep AI agents from reading .env files. The post presents the tool as a lightweight safeguard for secret-laden environment files that agents might otherwise reach.",
+  "key_points": [
+    "Bubblewrap aims to stop agents from reading .env files",
+    "Coverage comes from patrickmccanna.net"
+  ],
+  "why_it_matters": "Developers running coding agents need ways to keep API keys and other secrets out of agent reach.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Limits agent access to secret-bearing .env files",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://patrickmccanna.net/a-better-way-to-limit-claude-code-and-other-coding-agents-access-to-secrets/",
@@ -26,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

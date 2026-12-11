@@ -1,16 +1,24 @@
 {
   "id": "s-8fb3bf3a2169",
   "slug": "issue-claude-code-is-unusable-for-complex-engineering-tasks-with-feb",
-  "title": "Issue: Claude Code is unusable for complex engineering tasks with Feb updates",
+  "title": "Claude Code called unusable for complex engineering after Feb updates",
   "date": "2026-04-06T13:50:35Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub issue claims Claude Code became unusable for complex engineering tasks after February updates. The product is a terminal-based agentic coding tool that works with a codebase and handles routine coding and git work.",
+  "key_points": [
+    "GitHub issue says February updates broke Claude Code for hard engineering work",
+    "Claude Code is a terminal-based agentic coding tool"
+  ],
+  "why_it_matters": "Regressions in agentic coding tools disrupt engineers who rely on them for large codebases.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Reported regressions reduce trust in agentic coding tools for hard tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/42796",
@@ -33,6 +41,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:48Z"
 }

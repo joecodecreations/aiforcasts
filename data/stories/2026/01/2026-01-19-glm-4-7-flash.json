@@ -3,14 +3,23 @@
   "slug": "glm-4-7-flash",
   "title": "GLM-4.7-Flash",
   "date": "2026-01-19T15:12:12Z",
-  "category": "open-source",
+  "category": "models",
   "tags": [
-    "glm-4.7",
-    "hugging-face"
+    "glm-4.7-flash",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GLM-4.7-Flash is a text generation model with 31B parameters. According to Hugging Face, users can download it, explore its files, and run it there.",
+  "key_points": [
+    "GLM-4.7-Flash is a 31B-parameter text generation model",
+    "It is available on Hugging Face to download and run"
+  ],
+  "why_it_matters": "A 31B downloadable model on Hugging Face gives builders another option for text generation.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "New downloadable text model expands access for builders and researchers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/zai-org/GLM-4.7-Flash",
@@ -33,6 +42,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:19Z"
 }

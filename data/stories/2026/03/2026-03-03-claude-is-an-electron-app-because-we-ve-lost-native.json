@@ -1,15 +1,25 @@
 {
   "id": "s-e48c89f643e8",
   "slug": "claude-is-an-electron-app-because-we-ve-lost-native",
-  "title": "Claude is an Electron App because we've lost native",
+  "title": "Essay argues Claude uses Electron because native apps lost advantages",
   "date": "2026-03-03T17:09:15Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "electron"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article on tonsky.me contends that Claude is built as an Electron application not due to any limitation of large language models, but because native desktop development no longer offers clear advantages.",
+  "key_points": [
+    "The essay on tonsky.me examines why Claude is built with Electron",
+    "The author argues native desktop apps have lost their former advantages"
+  ],
+  "why_it_matters": "Choices around desktop frameworks affect performance and user experience across widely used AI applications.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Debates over desktop app architecture reflect software trade-offs rather than AI risk.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tonsky.me/blog/fall-of-native/",
@@ -32,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:54Z"
 }

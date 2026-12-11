@@ -5,11 +5,21 @@
   "date": "2026-01-23T12:50:03Z",
   "category": "policy",
   "tags": [
-    "white-house"
+    "white house",
+    "bbc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The White House defended its decision to share an AI-generated image depicting a crying woman under arrest, according to a report from the BBC's fact-checking and disinformation team.",
+  "key_points": [
+    "The White House stood by sharing an AI-generated image of an arrested woman crying",
+    "The BBC's fact-checking and disinformation specialists covered the response"
+  ],
+  "why_it_matters": "Government use of synthetic images in public communications raises concerns about authenticity, public trust, and official standards for AI media.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Official sharing of synthetic images depicting arrests risks eroding public trust and normalizing political disinformation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/live/ce9yydgmzdvt",
@@ -32,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:33Z"
 }

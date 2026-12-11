@@ -1,13 +1,24 @@
 {
   "id": "s-ddb4a6dfa717",
   "slug": "from-300kb-to-69kb-per-token-how-llm-architectures-solve-the-kv-cache",
-  "title": "From 300KB to 69KB per Token: How LLM Architectures Solve the KV Cache Problem",
+  "title": "How LLM architectures cut KV cache size from 300KB to 69KB per token",
   "date": "2026-03-28T22:42:23Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "future shock newsletter"
+  ],
+  "summary": "Future Shock Newsletter examines how large language model architectures reduce KV cache memory use from 300KB to 69KB per token. The article explains how the KV cache creates physical memory demands in silicon for each conversation and what occurs when that memory is exhausted.",
+  "key_points": [
+    "LLM architectural changes can cut KV cache usage from 300KB to 69KB per token",
+    "Future Shock Newsletter details how KV cache memory limits affect AI conversations in silicon"
+  ],
+  "why_it_matters": "Shrinking per-token memory footprints lets developers serve longer conversations and more users on existing AI hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Reducing per-token memory usage improves AI efficiency and lowers hardware resource requirements.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://news.future-shock.ai/the-weight-of-remembering/",
@@ -30,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

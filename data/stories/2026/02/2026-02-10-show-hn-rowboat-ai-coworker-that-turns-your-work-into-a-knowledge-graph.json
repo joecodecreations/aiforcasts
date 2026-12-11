@@ -1,15 +1,27 @@
 {
   "id": "s-e2be33636230",
   "slug": "show-hn-rowboat-ai-coworker-that-turns-your-work-into-a-knowledge-graph",
-  "title": "Show HN: Rowboat – AI coworker that turns your work into a knowledge graph (OSS)",
+  "title": "Rowboat launches open-source AI coworker that builds a knowledge graph",
   "date": "2026-02-10T16:47:29Z",
   "category": "open-source",
   "tags": [
+    "rowboat",
+    "rowboatlabs",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Rowboat is an open-source AI coworker that converts a user's work into a knowledge graph, according to its GitHub repository. Developed under rowboatlabs/rowboat, the project brings a team of AI agents together in a single group chat.",
+  "key_points": [
+    "Rowboat is an open-source project hosted under rowboatlabs/rowboat on GitHub",
+    "The tool organizes a user's work into a knowledge graph",
+    "Multiple AI agents collaborate inside a single group chat interface"
+  ],
+  "why_it_matters": "Developers and teams gain an open-source option for coordinating multiple AI agents while structuring their work as a knowledge graph.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source agent tools expand accessible productivity software for developers and teams.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/rowboatlabs/rowboat",
@@ -32,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:50Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:13Z"
 }

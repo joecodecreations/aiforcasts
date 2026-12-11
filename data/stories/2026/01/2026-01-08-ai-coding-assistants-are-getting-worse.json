@@ -1,13 +1,24 @@
 {
   "id": "s-39308dad209d",
   "slug": "ai-coding-assistants-are-getting-worse",
-  "title": "AI coding assistants are getting worse?",
+  "title": "Power user says AI coding assistants are plateauing or declining",
   "date": "2026-01-08T15:20:15Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "A report from IEEE Spectrum says a heavy user of AI coding assistants believes the tools have leveled off, with some slipping. The piece looks at what may be driving that turn.",
+  "key_points": [
+    "IEEE Spectrum covers claims that coding assistants have plateaued",
+    "A power user says some assistants are declining in quality"
+  ],
+  "why_it_matters": "Developers who depend on coding assistants may see weaker or stalled help in daily work.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Plateauing or declining coding tools point to weaker support for builders",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spectrum.ieee.org/ai-coding-degrades",
@@ -30,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:45Z"
 }

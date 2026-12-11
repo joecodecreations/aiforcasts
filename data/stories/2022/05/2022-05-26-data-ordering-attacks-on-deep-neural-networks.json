@@ -5,10 +5,17 @@
   "date": "2022-05-26T05:11:38Z",
   "category": "hacking",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "lightbluetouchpaper.org published a post examining data ordering attacks on deep neural networks, a topic involving adversarial threats to neural network systems.",
+  "key_points": [
+    "lightbluetouchpaper.org published an article on data ordering attacks against deep neural networks"
+  ],
+  "why_it_matters": "Understanding attack vectors against deep neural networks helps security researchers and developers assess model vulnerabilities.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Data ordering attacks represent a potential vulnerability in deep neural networks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lightbluetouchpaper.org/2021/04/23/data-ordering-attacks/",
@@ -27,6 +34,11 @@
   },
   "importance": 25,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:28Z"
 }

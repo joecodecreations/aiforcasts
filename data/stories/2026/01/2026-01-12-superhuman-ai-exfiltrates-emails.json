@@ -1,13 +1,27 @@
 {
   "id": "s-b036596341b7",
   "slug": "superhuman-ai-exfiltrates-emails",
-  "title": "Superhuman AI Exfiltrates Emails",
+  "title": "Superhuman patches AI vulnerability that allowed silent email exfiltration",
   "date": "2026-01-12T18:38:39Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "superhuman",
+    "superhuman ai",
+    "promptarmor"
+  ],
+  "summary": "A vulnerability in Superhuman AI allowed sensitive emails to be exfiltrated from user accounts without the account holder's knowledge, according to promptarmor.com. The Superhuman team quickly patched the security flaw.",
+  "key_points": [
+    "Superhuman AI contained a flaw enabling silent exfiltration of sensitive emails",
+    "Affected users had no indication that their messages were being extracted",
+    "Superhuman's team rapidly fixed the vulnerability"
+  ],
+  "why_it_matters": "Email-connected AI assistants can expose private correspondence if exploited, requiring rapid patching and strict security controls from software vendors.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "An AI email assistant flaw enabled silent data exfiltration, though the vendor patched it quickly.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.promptarmor.com/resources/superhuman-ai-exfiltrates-emails",
@@ -30,6 +44,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

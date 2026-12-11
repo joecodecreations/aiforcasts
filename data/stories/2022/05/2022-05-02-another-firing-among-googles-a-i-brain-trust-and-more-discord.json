@@ -1,16 +1,24 @@
 {
   "id": "s-27ce699b0964",
   "slug": "another-firing-among-googles-a-i-brain-trust-and-more-discord",
-  "title": "Another Firing Among Google’s A.I. Brain Trust, and More Discord",
+  "title": "Another firing among Google’s A.I. brain trust, and more discord",
   "date": "2022-05-02T10:15:34Z",
-  "category": "biology",
+  "category": "companies",
   "tags": [
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to The New York Times, another member of Google’s A.I. brain trust has been fired amid more discord inside the group.",
+  "key_points": [
+    "The New York Times reports another firing in Google’s A.I. brain trust",
+    "Coverage also notes further discord within that Google A.I. circle"
+  ],
+  "why_it_matters": "Staff turmoil in Google’s A.I. ranks can slow or reshape how the company builds AI.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Firings and discord inside a major AI lab signal organizational strain",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2022/05/02/technology/google-fires-ai-researchers.html",
@@ -29,6 +37,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

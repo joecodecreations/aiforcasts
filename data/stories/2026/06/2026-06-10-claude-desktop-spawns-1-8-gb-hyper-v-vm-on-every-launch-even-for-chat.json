@@ -3,17 +3,22 @@
   "slug": "claude-desktop-spawns-1-8-gb-hyper-v-vm-on-every-launch-even-for-chat",
   "title": "Claude Desktop spawns 1.8 GB Hyper-V VM on every launch, even for chat-only use",
   "date": "2026-06-10T17:11:56Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude"
+    "claude desktop",
+    "hyper-v",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub bug report states that Claude Desktop starts a 1.8 GB Hyper-V virtual machine each time the app opens. According to the report, this happens even when the user only intends to use chat.",
+  "key_points": [
+    "Claude Desktop launches a 1.8 GB Hyper-V virtual machine at startup",
+    "The virtual machine starts even during chat-only sessions, per a GitHub issue"
+  ],
+  "why_it_matters": "Heavy background virtual machines can consume substantial memory and slow down everyday desktop use for AI app users.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Desktop AI app wastes substantial memory and system resources by spawning unnecessary virtual machines",
+    "score": -5,
+    "why": "Unnecessary resource overhead in desktop AI apps wastes memory and degrades user experience.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-ce6466d1d766",
   "slug": "grammarly-is-offering-expert-ai-reviews-from-famous-dead-and-living",
-  "title": "Grammarly is offering ‘expert’ AI reviews from famous dead and living writers",
+  "title": "Grammarly offers AI writing reviews modeled on famous authors without permission",
   "date": "2026-03-05T09:04:16Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "grammarly",
+    "superhuman"
+  ],
+  "summary": "Grammarly has launched a feature that generates AI writing feedback modeled on famous living and deceased authors without their permission, according to WIRED. The tool is offered by Superhuman, the recently rebranded company behind the service.",
+  "key_points": [
+    "Grammarly introduced an AI review tool modeled on famous living and dead writers",
+    "WIRED reports the feature uses authors' work without their permission",
+    "The tool is offered by the recently rebranded company Superhuman"
+  ],
+  "why_it_matters": "Using living and deceased authors' styles without consent intensifies disputes over copyright, attribution, and consent in commercial AI writing tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Mimicking living and deceased writers without permission undermines author consent and creative rights.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wired.com/story/grammarly-is-offering-expert-ai-reviews-from-your-favorite-authors-dead-or-alive/",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:41Z"
 }

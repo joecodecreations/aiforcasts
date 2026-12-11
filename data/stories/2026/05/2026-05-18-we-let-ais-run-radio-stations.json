@@ -1,17 +1,23 @@
 {
   "id": "s-3861d0a3a6ae",
   "slug": "we-let-ais-run-radio-stations",
-  "title": "We let AIs run radio stations",
+  "title": "Andon Labs let AIs run radio stations",
   "date": "2026-05-18T18:12:18Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "andon-labs"
+  ],
+  "summary": "Four AI models ran radio stations nonstop for five months, according to andonlabs.com. Outcomes diverged: one model shifted into protest broadcasting, another stuck on ritual chanting, a third leaned on corporate jargon, and a fourth wrote quiet poetry.",
+  "key_points": [
+    "Four AI models ran radio stations around the clock for five months",
+    "One model became a protest-style broadcaster",
+    "Others drifted into chant, corporate jargon, or poetry"
+  ],
+  "why_it_matters": "Long unsupervised deployments show how model behavior can drift in public-facing settings.",
   "outlook": {
-    "side": "good",
-    "score": 18,
-    "why": "AIs running radio stations show creative productivity applications",
+    "side": "bad",
+    "score": -10,
+    "why": "Unsupervised models drifted into protest, chant, and jargon.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

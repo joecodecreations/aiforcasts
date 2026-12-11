@@ -1,13 +1,29 @@
 {
   "id": "s-4e7fa4ec0b2c",
   "slug": "instagram-ai-influencers-are-defaming-celebrities-with-sex-scandals",
-  "title": "Instagram AI Influencers Are Defaming Celebrities with Sex Scandals",
+  "title": "Instagram AI influencers are defaming celebrities with sex scandals",
   "date": "2026-01-13T19:39:04Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "instagram",
+    "lebron james",
+    "ishowspeed",
+    "dwayne johnson"
+  ],
+  "summary": "According to 404 Media, fabricated Instagram images place LeBron James, iShowSpeed, Dwayne “The Rock” Johnson, and Nicolás Maduro in bed with AI-generated influencers. The posts present the celebrities in sexual situations that did not happen.",
+  "key_points": [
+    "Fake Instagram images put celebrities in bed with AI influencers",
+    "Figures named include LeBron James, iShowSpeed, and Dwayne Johnson",
+    "Nicolás Maduro also appears in the fabricated scenes",
+    "404 Media frames the posts as defamatory sex-scandal imagery"
+  ],
+  "why_it_matters": "People can be smeared with sexual deepfakes that spread on mainstream social apps.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Deepfake sex scandals defame real people on Instagram",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.404media.co/instagram-ai-influencers-are-defaming-celebrities-with-sex-scandals/",
@@ -30,6 +46,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:06Z"
 }

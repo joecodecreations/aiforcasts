@@ -1,24 +1,28 @@
 {
   "id": "s-8d0f19bff897",
   "slug": "deepclaude-claude-code-agent-loop-with-deepseek-v4-pro",
-  "title": "DeepClaude – Claude Code agent loop with DeepSeek V4 Pro",
+  "title": "DeepClaude runs Claude Code agent loop on DeepSeek V4 Pro",
   "date": "2026-05-03T22:13:20Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
-    "deepseek-v4",
-    "deepseek",
+    "deepclaude",
+    "claude code",
+    "deepseek v4 pro",
     "openrouter",
-    "anthropic"
+    "anthropic",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepClaude is a GitHub project by aattaran that connects the autonomous agent loop from Claude Code to alternative model providers. According to the GitHub repository, it supports backends compatible with Anthropic, including OpenRouter and DeepSeek V4 Pro, while keeping the same user experience at 17x lower cost.",
+  "key_points": [
+    "Published on GitHub under aattaran/deepclaude",
+    "Pairs the Claude Code autonomous agent loop with OpenRouter, DeepSeek V4 Pro, or Anthropic-compatible backends",
+    "Claims to preserve the Claude Code user experience at 17x lower cost"
+  ],
+  "why_it_matters": "Developers who like the Claude Code interface can run it on cheaper or alternative backends such as DeepSeek V4 Pro without changing their workflow.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Open-source integration pairs coding agent workflows with DeepSeek V4 Pro, expanding developer choice",
+    "why": "Open-source tooling that lowers coding-agent costs expands developer access to autonomous workflows.",
     "by": "ai"
   },
   "sources": [
@@ -43,6 +47,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:19Z"
 }

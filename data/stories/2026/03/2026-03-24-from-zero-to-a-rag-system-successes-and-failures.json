@@ -1,13 +1,24 @@
 {
   "id": "s-5d4d15f595d6",
   "slug": "from-zero-to-a-rag-system-successes-and-failures",
-  "title": "From zero to a RAG system: successes and failures",
+  "title": "Engineer details successes and failures of building a local RAG system",
   "date": "2026-03-24T06:53:30Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "rag"
+  ],
+  "summary": "A post on en.andros.dev recounts the successes and failures of building a retrieval-augmented generation system from scratch. According to the author, the project began a few months earlier as an internal chat tool powered by a local LLM for company engineers.",
+  "key_points": [
+    "An engineer on en.andros.dev documented building a RAG system from scratch",
+    "The project started as an internal chat tool using a local LLM for engineers"
+  ],
+  "why_it_matters": "Real-world engineering postmortems help teams anticipate practical challenges when deploying local models for internal tools.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Sharing practical lessons from local model deployments helps engineers build more reliable internal tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://en.andros.dev/blog/aa31d744/from-zero-to-a-rag-system-successes-and-failures/",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:27Z"
 }

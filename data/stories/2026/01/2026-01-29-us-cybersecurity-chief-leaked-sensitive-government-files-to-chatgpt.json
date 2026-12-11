@@ -1,15 +1,25 @@
 {
   "id": "s-68700a54ce09",
   "slug": "us-cybersecurity-chief-leaked-sensitive-government-files-to-chatgpt",
-  "title": "US cybersecurity chief leaked sensitive government files to ChatGPT: Report",
+  "title": "Acting US cybersecurity chief reportedly uploaded sensitive files to ChatGPT",
   "date": "2026-01-29T16:12:19Z",
   "category": "security",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The acting director of the top US government cybersecurity agency reportedly submitted sensitive government documents to a public version of ChatGPT, according to a report from Dexerto.",
+  "key_points": [
+    "The acting head of the primary US cybersecurity agency allegedly shared sensitive government files",
+    "The documents were reportedly uploaded to a publicly available version of ChatGPT"
+  ],
+  "why_it_matters": "Uploading sensitive material to public AI tools illustrates the data-leak risks facing government agencies and enterprises.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Leaking sensitive government files to a public chatbot highlights serious operational security and privacy risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.dexerto.com/entertainment/us-cybersecurity-chief-leaked-sensitive-government-files-to-chatgpt-report-3311462/",
@@ -32,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:40Z"
 }

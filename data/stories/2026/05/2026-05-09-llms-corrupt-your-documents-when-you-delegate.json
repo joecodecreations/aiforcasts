@@ -1,19 +1,24 @@
 {
   "id": "s-92776034abfd",
   "slug": "llms-corrupt-your-documents-when-you-delegate",
-  "title": "LLMs corrupt your documents when you delegate",
+  "title": "Research finds LLMs corrupt documents in delegated workflows",
   "date": "2026-05-09T08:44:34Z",
   "category": "research",
   "tags": [
-    "vibe-coding"
+    "delegate-52",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A new paper on arXiv examines how large language models handle delegated knowledge work, such as vibe coding, where users expect systems to complete tasks without introducing errors. The researchers created DELEGATE-52, an evaluation benchmark designed to test whether AI systems are ready for delegated workflows, and report that LLMs corrupt documents when users delegate tasks to them.",
+  "key_points": [
+    "Researchers published a paper on arXiv studying how LLMs perform in delegated knowledge work",
+    "The authors introduced DELEGATE-52 to measure AI readiness for delegated workflows",
+    "The study reports that LLMs can corrupt documents when tasks are delegated to them"
+  ],
+  "why_it_matters": "Document corruption during delegated tasks limits how much knowledge workers can trust AI systems without manual review.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Delegating to LLMs corrupts documents, showing reliability harm from automation",
+    "score": -15,
+    "why": "Silent document corruption undermines reliability when users delegate knowledge work to AI models.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:24Z"
 }

@@ -9,13 +9,17 @@
     "sam-altman",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to TechCrunch, Elon Musk lost his lawsuit against Sam Altman and OpenAI. A California jury of nine ruled unanimously that the suits were brought too late. That timing finding ended his claim of mistreatment by OpenAI co-founders.",
+  "key_points": [
+    "Musk lost his case against Altman and OpenAI",
+    "Nine California jurors reached a unanimous verdict",
+    "Jurors found the lawsuits were filed too late"
+  ],
+  "why_it_matters": "A major legal challenge to OpenAI’s leadership ends without a mistreatment finding.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Suit over OpenAI mission shift fails, easing nonprofit accountability pressure",
+    "side": "good",
+    "score": 5,
+    "why": "A long-running suit against OpenAI leadership is resolved.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:17Z"
 }

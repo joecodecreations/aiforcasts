@@ -1,15 +1,27 @@
 {
   "id": "s-e480578f17e7",
   "slug": "show-hn-hacker-news-archive-47m-items-11-6gb-as-parquet-updated-every-5m",
-  "title": "Show HN: Hacker News archive (47M+ items, 11.6GB) as Parquet, updated every 5m",
+  "title": "Hacker News archive of 47M+ items published as Parquet",
   "date": "2026-03-14T17:12:03Z",
-  "category": "hacking",
+  "category": "open-source",
   "tags": [
-    "hugging-face"
+    "hacker news",
+    "hugging face",
+    "parquet"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Hacker News archive with more than 47 million items and 11.6GB of Parquet data is on Hugging Face, refreshed every 5 minutes. The dataset listing reports 49.3 million rows of tabular and text content.",
+  "key_points": [
+    "Archive holds 47M+ Hacker News items in 11.6GB of Parquet",
+    "Hugging Face listing reports 49.3M tabular and text rows",
+    "The dataset updates every 5 minutes"
+  ],
+  "why_it_matters": "Researchers can query a large, frequently refreshed Hacker News corpus without scraping the site.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "A large open Hugging Face dataset widens access to public discussion archives.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/datasets/open-index/hacker-news",
@@ -32,6 +44,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:49Z"
 }

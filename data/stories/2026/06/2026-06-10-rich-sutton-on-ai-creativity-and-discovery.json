@@ -3,15 +3,21 @@
   "slug": "rich-sutton-on-ai-creativity-and-discovery",
   "title": "Rich Sutton on AI creativity and discovery",
   "date": "2026-06-10T02:25:24Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "rich sutton"
+  ],
+  "summary": "In a video shared on X, Rich Sutton presents a view he calls new and possibly controversial: generative AI trained with supervised learning cannot make novel discoveries. The talk, titled AI Creativity and Discovery, spells out that argument in full.",
+  "key_points": [
+    "Rich Sutton posted a talk on AI creativity and discovery",
+    "He argues supervised generative AI cannot produce novel discoveries",
+    "The speech text is titled AI Creativity and Discovery"
+  ],
+  "why_it_matters": "It presses builders and researchers on whether today's generative models can drive original discovery.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Discussion of AI creativity and discovery points to scientific progress",
+    "score": 10,
+    "why": "Clarifies claimed limits of supervised generative models on discovery",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

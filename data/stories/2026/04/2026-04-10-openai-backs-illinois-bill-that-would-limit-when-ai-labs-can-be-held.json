@@ -6,15 +6,20 @@
   "category": "policy",
   "tags": [
     "openai",
+    "illinois",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "WIRED reports that OpenAI, the ChatGPT maker, testified for an Illinois bill that would narrow when AI labs can face liability. The measure would limit that liability even when products cause critical harm.",
+  "key_points": [
+    "OpenAI testified for an Illinois bill limiting AI lab liability",
+    "The bill would apply even in cases of critical harm",
+    "WIRED reported the ChatGPT maker's support"
+  ],
+  "why_it_matters": "The bill would change when AI developers can face legal claims for harm.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Bill limiting lab liability concentrates power and weakens remedies for AI harms",
+    "score": -20,
+    "why": "Liability limits would cover AI labs even after critical harm",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:30Z"
 }

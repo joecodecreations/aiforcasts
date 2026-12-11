@@ -1,20 +1,26 @@
 {
   "id": "s-3a07387af38b",
   "slug": "rtx-5080-and-rtx-3090-setup-80-tok-s-on-qwen-3-6-27b-q8",
-  "title": "RTX 5080 and RTX 3090 Setup: 80 Tok/s on Qwen 3.6 27B Q8",
+  "title": "RTX 5080 and RTX 3090 hit 80 tok/s on Qwen 3.6 27B Q8",
   "date": "2026-06-13T09:55:32Z",
-  "category": "models",
+  "category": "hardware",
   "tags": [
-    "qwen3.6",
-    "qwen"
+    "rtx 5080",
+    "rtx 3090",
+    "qwen 3.6",
+    "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A dual-GPU configuration pairing an RTX 5080 with an RTX 3090 runs Qwen 3.6 27B at Q8 quantization above 80 tokens per second, according to imil.net. The setup uses 39GB of total VRAM.",
+  "key_points": [
+    "RTX 5080 plus RTX 3090 dual-GPU local inference setup",
+    "Qwen 3.6 27B runs at Q8 above 80 tokens per second",
+    "Combined VRAM footprint is 39GB"
+  ],
+  "why_it_matters": "Builders can gauge real local throughput for a 27B model on mixed consumer GPUs.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Consumer GPUs run open Qwen locally at useful token speeds",
+    "score": 18,
+    "why": "Local dual-GPU inference makes capable open models cheaper to run",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:58Z"
 }

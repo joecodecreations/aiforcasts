@@ -1,20 +1,24 @@
 {
   "id": "s-306eea9d557c",
   "slug": "hermes-md-in-commit-messages-causes-requests-to-route-to-extra-usage",
-  "title": "HERMES.md in commit messages causes requests to route to extra usage billing",
+  "title": "HERMES.md in commits routes Claude Code to extra usage billing",
   "date": "2026-04-29T18:54:31Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "hermes.md"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report says Claude Code can bill API calls as extra usage when recent git commits include the case-sensitive string HERMES.md. Those requests then miss the included Max plan quota.",
+  "key_points": [
+    "Case-sensitive HERMES.md in recent commit history triggers the behavior",
+    "API calls go to extra usage billing instead of Max plan quota",
+    "The issue involves Claude Code request routing"
+  ],
+  "why_it_matters": "Max plan subscribers may incur unexpected charges when that string appears in git history.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Unexpected routing bug triggers extra billing charges from specific text in commit messages",
+    "score": -45,
+    "why": "A commit-string bug can silently push users onto costlier billing",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:10Z"
 }

@@ -4,14 +4,18 @@
   "title": "Outsourcing plus local AI will soon become more economical vs. frontier labs",
   "date": "2026-05-26T12:08:33Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "localai"
+  ],
+  "summary": "According to signalbloom.ai, pairing outsourcing with local AI will soon cost less than relying on frontier labs.",
+  "key_points": [
+    "signalbloom.ai says outsourcing plus local AI will undercut frontier lab costs"
+  ],
+  "why_it_matters": "Lower local costs could push buyers away from frontier lab services toward in-house setups.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "More economical local AI broadens access and reduces reliance on centralized frontier labs",
+    "why": "Cheaper local AI access reduces dependence on frontier lab pricing",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:48Z"
 }

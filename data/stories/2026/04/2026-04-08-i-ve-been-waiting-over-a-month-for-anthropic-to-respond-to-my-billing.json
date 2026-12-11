@@ -1,15 +1,24 @@
 {
   "id": "s-184a79b0b5ae",
   "slug": "i-ve-been-waiting-over-a-month-for-anthropic-to-respond-to-my-billing",
-  "title": "I've been waiting over a month for Anthropic to respond to my billing issue",
+  "title": "Anthropic support replies after a month-long billing wait",
   "date": "2026-04-08T17:44:25Z",
   "category": "companies",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Nick's Thoughts, a customer waited more than a month for Anthropic to answer a billing problem. An update dated April 9, 2025 says a human support agent from Anthropic later contacted the writer.",
+  "key_points": [
+    "A customer reported waiting over a month on an Anthropic billing issue",
+    "Anthropic human support later contacted the writer after the post"
+  ],
+  "why_it_matters": "Slow billing support at major AI labs leaves paying users stuck without account help.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Long billing delays leave paying customers without timely help",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nickvecchioni.github.io/thoughts/2026/04/08/anthropic-support-doesnt-exist/",
@@ -28,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:45Z"
 }

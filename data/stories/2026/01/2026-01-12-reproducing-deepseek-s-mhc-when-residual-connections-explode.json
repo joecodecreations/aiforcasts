@@ -1,15 +1,27 @@
 {
   "id": "s-3ccf083b1de2",
   "slug": "reproducing-deepseek-s-mhc-when-residual-connections-explode",
-  "title": "Reproducing DeepSeek's MHC: When Residual Connections Explode",
+  "title": "Reproducing DeepSeek’s MHC when residual connections explode",
   "date": "2026-01-12T13:57:32Z",
-  "category": "models",
+  "category": "research",
   "tags": [
-    "deepseek"
+    "deepseek",
+    "mhc",
+    "sinkhorn-knopp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek replaced ordinary residual links with Hyper-Connections and then saw those signals blow up. Taylor Kolasinski reports reproducing a 9x signal amplification and studying DeepSeek’s Sinkhorn-Knopp fix, in part 1 of a 2-part write-up.",
+  "key_points": [
+    "DeepSeek swapped standard residuals for Hyper-Connections",
+    "A reproduction saw about 9x signal amplification",
+    "DeepSeek’s fix uses the Sinkhorn-Knopp algorithm"
+  ],
+  "why_it_matters": "Clearer accounts of DeepSeek’s connection fix help others train more stable large models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open reproduction clarifies a fix for unstable model connections.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://taylorkolasinski.com/notes/mhc-reproduction/",
@@ -32,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:01Z"
 }

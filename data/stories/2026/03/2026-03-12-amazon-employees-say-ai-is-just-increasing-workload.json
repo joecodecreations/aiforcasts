@@ -1,15 +1,25 @@
 {
   "id": "s-cdc5fd93f2db",
   "slug": "amazon-employees-say-ai-is-just-increasing-workload",
-  "title": "Amazon Employees Say AI Is Just Increasing Workload",
+  "title": "Amazon employees say AI is just increasing workload",
   "date": "2026-03-12T19:57:16Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
-    "amazon"
+    "amazon",
+    "gizmodo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Gizmodo, Amazon workers say AI is adding to their workload rather than easing it. The report contrasts that experience with Silicon Valley claims that AI would make jobs less intense.",
+  "key_points": [
+    "Amazon employees say AI is raising their workload",
+    "Gizmodo contrasts that with promises of less intense work"
+  ],
+  "why_it_matters": "If AI adds tasks instead of cutting them, workers face heavier day-to-day pressure.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Workers report AI is intensifying labor rather than reducing it",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gizmodo.com/amazon-employees-say-ai-is-just-increasing-workload-a-new-study-confirms-their-suspicions-2000732794",
@@ -32,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:46Z"
 }

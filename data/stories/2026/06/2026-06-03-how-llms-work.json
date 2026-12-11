@@ -4,14 +4,19 @@
   "title": "How LLMs work",
   "date": "2026-06-03T20:15:13Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "0xkato"
+  ],
+  "summary": "According to 0xkato, a ground-up guide explains how modern large language models operate. It covers tokens, transformer blocks, and the loop that predicts each successive token.",
+  "key_points": [
+    "0xkato published a ground-up explanation of modern LLM internals",
+    "It covers tokens, transformer blocks, and successive-token prediction"
+  ],
+  "why_it_matters": "Builders and learners get a clearer picture of how today's language models process text.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Educational explainer of how LLMs work widens public technical understanding",
+    "why": "Technical education helps more people understand how language models work.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:53Z"
 }

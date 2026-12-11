@@ -1,15 +1,25 @@
 {
   "id": "s-24e1d47edb54",
   "slug": "mistral-small-4",
-  "title": "Mistral Small 4",
+  "title": "Mistral AI announces Mistral Small 4",
   "date": "2026-03-16T20:40:53Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral small 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI has announced Mistral Small 4, according to a release from the company. The announcement appears alongside Mistral AI's enterprise platform for customizing, fine-tuning, and deploying open-model assistants, autonomous agents, and multimodal AI.",
+  "key_points": [
+    "Mistral AI announced a new model called Mistral Small 4",
+    "The company pairs its open models with enterprise fine-tuning and deployment tools"
+  ],
+  "why_it_matters": "New iterations of compact open models give enterprises more options for deploying customized assistants and agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Continued releases of compact open models expand affordable enterprise deployment options.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/mistral-small-4",
@@ -32,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:10Z"
 }

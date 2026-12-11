@@ -1,0 +1,36 @@
+{
+  "id": "s-bbd051d7e136",
+  "slug": "consistency-llm-converting-llms-to-parallel-decoders-accelerates",
+  "title": "Consistency LLM: converting LLMs to parallel decoders accelerates inference 3.5x",
+  "date": "2024-05-08T19:55:07Z",
+  "category": "models",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://hao-ai-lab.github.io/blogs/cllm/",
+      "title": "Consistency LLM: converting LLMs to parallel decoders accelerates inference 3.5x",
+      "publisher": "hao-ai-lab.github.io",
+      "date": "2024-05-08T19:55:07Z"
+    }
+  ],
+  "image": {
+    "url": "https://haoailab.com/img/objective_illustration_global.jpg",
+    "alt": "Consistency LLM: converting LLMs to parallel decoders accelerates inference 3.5x",
+    "credit": "hao-ai-lab.github.io"
+  },
+  "signals": {
+    "hn_id": "40302201",
+    "hn_points": 461,
+    "hn_comments": 98,
+    "feed_ids": [],
+    "description": "TL;DR: LLMs have been traditionally regarded as sequential decoders, decoding one token after another. In this blog, we show pretrained LLMs can be easily taught to operate as efficient parallel decoders. We introduce Consistency Large Language Models (CLLMs), a new family of parallel decoders capable of reducing inference latency by efficiently decoding an $n$-token sequence per inference step.…"
+  },
+  "importance": 45,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:20:02Z"
+}

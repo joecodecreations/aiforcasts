@@ -1,16 +1,26 @@
 {
   "id": "s-12bdac5ad2cf",
   "slug": "nvidia-research-turns-2d-photos-into-3d-scenes",
-  "title": "Nvidia Research Turns 2D Photos into 3D Scenes",
+  "title": "NVIDIA Research introduces Instant NeRF to turn 2D photos into 3D scenes",
   "date": "2022-03-25T20:51:04Z",
-  "category": "hardware",
+  "category": "research",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "nvidia research",
+    "instant nerf"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "NVIDIA Research introduced Instant NeRF, a neural rendering model that converts 2D photos into high-resolution 3D scenes. According to NVIDIA, the model learns a scene in seconds and renders images in a few milliseconds.",
+  "key_points": [
+    "Instant NeRF converts 2D photos into high-resolution 3D scenes",
+    "The model learns a scene in seconds and renders images in milliseconds"
+  ],
+  "why_it_matters": "Faster neural rendering reduces the time and compute needed to create 3D environments from standard photographs.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Faster 3D scene reconstruction makes visual computing and content creation more efficient.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blogs.nvidia.com/blog/2022/03/25/instant-nerf-research-3d-ai/",
@@ -33,6 +43,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:28Z"
 }

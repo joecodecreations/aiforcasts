@@ -1,15 +1,27 @@
 {
   "id": "s-c3d41e50070e",
   "slug": "gpt5-4-mini-and-nano",
-  "title": "GPT‑5.4 Mini and Nano",
+  "title": "OpenAI introduces GPT-5.4 Mini and Nano",
   "date": "2026-03-17T17:07:06Z",
   "category": "models",
   "tags": [
-    "gpt-5.4"
+    "openai",
+    "gpt-5.4",
+    "gpt-5.4 mini",
+    "gpt-5.4 nano"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has introduced GPT-5.4 mini and nano, according to an announcement from the company. The models are smaller, faster variants of GPT-5.4 built for coding, tool use, multimodal reasoning, high-volume API traffic, and sub-agent workloads.",
+  "key_points": [
+    "OpenAI released GPT-5.4 mini and nano as smaller, faster versions of GPT-5.4",
+    "Both models target coding, tool use, multimodal reasoning, high-volume APIs, and sub-agent tasks"
+  ],
+  "why_it_matters": "Faster, smaller models lower latency and compute barriers for developers running high-volume APIs and multi-agent systems.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Smaller, faster models broaden access to coding and reasoning capabilities at lower cost.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
@@ -32,6 +44,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:10Z"
 }

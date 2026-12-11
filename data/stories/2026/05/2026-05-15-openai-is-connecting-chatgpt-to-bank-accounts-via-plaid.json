@@ -3,18 +3,26 @@
   "slug": "openai-is-connecting-chatgpt-to-bank-accounts-via-plaid",
   "title": "OpenAI is connecting ChatGPT to bank accounts via Plaid",
   "date": "2026-05-15T16:38:50Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "openai",
-    "chatgpt"
+    "chatgpt",
+    "plaid",
+    "chase",
+    "fidelity",
+    "capital one"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced that ChatGPT users can now link their bank accounts through Plaid, following a similar move with health data in January. Plaid connects with 12,000 financial institutions, including Chase, Fidelity, Capital One, and Schwab. After linking an account, ChatGPT can view user balances, transaction history, and active subscriptions, according to Firethering.",
+  "key_points": [
+    "Plaid links ChatGPT to 12,000 financial institutions such as Chase, Fidelity, Capital One, and Schwab",
+    "Connected accounts give ChatGPT visibility into balances, transaction history, and active subscriptions",
+    "OpenAI previously introduced a similar integration for health data in January"
+  ],
+  "why_it_matters": "Consumers can use ChatGPT to review personal finances directly, while entrusting sensitive banking data to another third-party AI platform.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Routine product integration connecting ChatGPT to bank accounts expands personal finance utility",
+    "score": 5,
+    "why": "Direct financial integration adds consumer convenience, though sharing banking data raises privacy stakes.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +47,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:48Z"
 }

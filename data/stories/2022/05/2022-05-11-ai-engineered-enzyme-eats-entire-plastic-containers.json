@@ -1,14 +1,26 @@
 {
   "id": "s-ff647d2d8172",
   "slug": "ai-engineered-enzyme-eats-entire-plastic-containers",
-  "title": "AI-engineered enzyme eats entire plastic containers",
+  "title": "AI-engineered enzyme breaks down entire plastic containers",
   "date": "2022-05-11T16:40:47Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "pet",
+    "chemistry world"
+  ],
+  "summary": "An AI-engineered enzyme with 5 amino acid changes can break down entire plastic containers, according to Chemistry World. The protein depolymerizes 51 different PET products faster and at a lower temperature than other proteins.",
+  "key_points": [
+    "The AI-engineered enzyme contains 5 amino acid alterations",
+    "It depolymerizes 51 different PET plastic products faster than other proteins",
+    "The enzyme operates at a lower temperature than comparable proteins"
+  ],
+  "why_it_matters": "Faster, lower-temperature plastic breakdown shows how AI-designed enzymes could make PET recycling more practical.",
+  "outlook": {
+    "side": "good",
+    "score": 60,
+    "why": "AI-designed enzymes that break down plastic faster at lower temperatures could help address plastic waste.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.chemistryworld.com/news/ai-engineered-enzyme-eats-entire-plastic-containers/4015620.article",
@@ -31,6 +43,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

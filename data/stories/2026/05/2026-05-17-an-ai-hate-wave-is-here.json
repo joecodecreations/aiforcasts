@@ -3,15 +3,18 @@
   "slug": "an-ai-hate-wave-is-here",
   "title": "An AI Hate Wave Is Here",
   "date": "2026-05-17T21:23:25Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Axios reports that hostility toward artificial intelligence has grown into what it terms a hate wave. The piece presents the backlash as already underway rather than a distant risk.",
+  "key_points": [
+    "Axios describes a present surge of public hostility toward AI",
+    "The outlet frames the moment as an AI hate wave"
+  ],
+  "why_it_matters": "Public anger can reshape how companies sell AI and how lawmakers regulate it.",
   "outlook": {
     "side": "bad",
     "score": -25,
-    "why": "Growing public backlash against AI reflects rising social tension and dissatisfaction",
+    "why": "Rising hostility signals eroding trust in AI products and companies",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:46Z"
 }

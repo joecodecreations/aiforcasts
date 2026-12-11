@@ -6,15 +6,18 @@
   "category": "companies",
   "tags": [
     "anthropic",
-    "claude"
+    "claude fable"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Following the release of Claude Fable, a post on samwilkinson.io examines how Anthropic names its AI models. The author observes a shift from poetic names toward larger narrative formats.",
+  "key_points": [
+    "Anthropic released a model named Claude Fable",
+    "The post notes Anthropic's naming convention moved from poems to narrative forms"
+  ],
+  "why_it_matters": "Model naming patterns help developers and enterprise buyers track how labs position new releases across their product lines.",
   "outlook": {
     "side": "good",
     "score": 5,
-    "why": "Lighthearted commentary on AI model naming conventions with no significant harm or risk",
+    "why": "The commentary reflects ongoing model releases from Anthropic without raising safety or societal concerns.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

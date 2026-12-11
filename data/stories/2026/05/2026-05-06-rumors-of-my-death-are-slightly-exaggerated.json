@@ -1,19 +1,26 @@
 {
   "id": "s-57a9cb52f0df",
   "slug": "rumors-of-my-death-are-slightly-exaggerated",
-  "title": "Rumors of my death are slightly exaggerated",
+  "title": "False AI Facebook review claims Klein bottle seller has died",
   "date": "2026-05-06T15:24:51Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
-    "meta"
+    "klein bottle",
+    "the cuckoo's egg",
+    "facebook",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a Hacker News post, readers emailed a Klein bottle seller after seeing reports that he had died. The claim originated in a Facebook piece that used machine-written praise to discuss The Cuckoo's Egg while inventing personal facts, including the author's death. He says he is still alive and the business continues.",
+  "key_points": [
+    "Readers asked if a Klein bottle shop had closed after its owner died",
+    "A Facebook write-up on The Cuckoo's Egg invented the death claim",
+    "The seller says he is alive and still running the business"
+  ],
+  "why_it_matters": "Synthetic reviews can spread false personal news that confuses customers and harms small businesses.",
   "outlook": {
-    "side": "good",
-    "score": 0,
-    "why": "Ambiguous company commentary with no clear harm or breakthrough indicated",
+    "side": "bad",
+    "score": -35,
+    "why": "Fabricated AI content spread a false death rumor about a living person.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +41,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:13Z"
 }

@@ -14,6 +14,12 @@
     "Developers have expressed strong dissatisfaction with Anthropic hiding the assistant's actions"
   ],
   "why_it_matters": "Hiding which files an AI coding tool touches makes it harder for developers to monitor, audit, and trust automated changes.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Hiding which files an AI coding tool modifies reduces transparency and hinders developer auditing",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2026/02/16/anthropic_claude_ai_edits/",

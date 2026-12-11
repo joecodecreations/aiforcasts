@@ -1,16 +1,27 @@
 {
   "id": "s-d4e06c700f04",
   "slug": "addressing-antigravity-bans-and-reinstating-access",
-  "title": "Addressing Antigravity Bans and Reinstating Access",
+  "title": "Antigravity addresses bans and reinstates access for Gemini CLI users",
   "date": "2026-02-28T13:50:13Z",
-  "category": "policy",
+  "category": "products",
   "tags": [
-    "gemini",
-    "gemini-cli"
+    "antigravity",
+    "gemini cli",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Reports from Gemini CLI users over the past week described account disruptions caused by a wave of Antigravity bans, according to a post on GitHub. The bans were introduced to address violations, and the notice outlines steps to reinstate access.",
+  "key_points": [
+    "Gemini CLI users reported account disruptions over the past week",
+    "The disruptions stemmed from Antigravity bans targeting policy violations",
+    "A GitHub notice outlines efforts to reinstate affected user access"
+  ],
+  "why_it_matters": "Account bans and reinstatements directly affect developers who rely on AI command-line tools for daily workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Reinstating disrupted user access helps resolve enforcement issues for developers using AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/google-gemini/gemini-cli/discussions/20632",
@@ -33,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:22Z"
 }

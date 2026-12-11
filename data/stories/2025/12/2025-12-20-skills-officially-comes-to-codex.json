@@ -1,16 +1,27 @@
 {
   "id": "s-cb69c97fa185",
   "slug": "skills-officially-comes-to-codex",
-  "title": "Skills Officially Comes to Codex",
+  "title": "Skills officially comes to Codex",
   "date": "2025-12-20T08:09:17Z",
   "category": "products",
   "tags": [
+    "openai",
     "codex",
-    "chatgpt"
+    "chatgpt",
+    "skills"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says Skills is now available for Codex, letting ChatGPT and Codex gain new capabilities and expertise. The company presented the change as an official rollout.",
+  "key_points": [
+    "OpenAI brings Skills to Codex",
+    "Feature aims to add capabilities and expertise to ChatGPT and Codex"
+  ],
+  "why_it_matters": "Developers using Codex can extend the tool with packaged skills more easily.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Extensible skills for Codex and ChatGPT expand developer tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://developers.openai.com/codex/skills/",
@@ -33,6 +44,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:46Z"
 }

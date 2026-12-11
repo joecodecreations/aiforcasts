@@ -1,13 +1,24 @@
 {
   "id": "s-7c72f3091606",
   "slug": "what-i-learned-building-an-opinionated-and-minimal-coding-agent",
-  "title": "What I learned building an opinionated and minimal coding agent",
+  "title": "Lessons from building a minimal coding agent from scratch",
   "date": "2026-02-01T09:33:46Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mariozechner.at"
+  ],
+  "summary": "A post on mariozechner.at shares takeaways from creating an opinionated, minimal coding agent from the ground up. The write-up focuses on practical lessons gathered during the development process.",
+  "key_points": [
+    "The author built an opinionated and minimal coding agent from scratch",
+    "Published on mariozechner.at, the post outlines lessons from the build"
+  ],
+  "why_it_matters": "Developers creating custom coding agents can learn from smaller, focused implementations rather than relying solely on large commercial tools.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Sharing practical lessons helps developers build simpler, more transparent coding tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mariozechner.at/posts/2025-11-30-pi-coding-agent/",
@@ -30,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:43Z"
 }

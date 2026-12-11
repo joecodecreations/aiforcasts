@@ -1,17 +1,26 @@
 {
   "id": "s-0f61a2ff7211",
   "slug": "what-s-next-for-alphafold-and-the-ai-protein-folding-revolution",
-  "title": "What's next for AlphaFold and the AI protein-folding revolution",
+  "title": "Nature looks at what comes next for DeepMind's AlphaFold",
   "date": "2022-04-13T14:29:20Z",
   "category": "biology",
   "tags": [
     "alphafold",
-    "deepmind"
+    "deepmind",
+    "nature"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "A report in Nature examines the next steps for AlphaFold, DeepMind's software for predicting the 3D shapes of proteins. According to Nature, the protein-folding tool is already reshaping work across biology.",
+  "key_points": [
+    "DeepMind's AlphaFold software predicts the 3D shape of proteins",
+    "Nature reports that the tool is already changing biological research"
+  ],
+  "why_it_matters": "Accurate 3D protein prediction gives biologists a faster way to study molecular structures and advance medical research.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "AI protein structure prediction accelerates biological research and potential medical discoveries.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nature.com/articles/d41586-022-00997-5",
@@ -34,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:15Z"
 }

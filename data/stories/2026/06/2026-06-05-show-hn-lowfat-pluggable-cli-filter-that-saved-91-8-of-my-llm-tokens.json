@@ -1,17 +1,24 @@
 {
   "id": "s-cbd9e707dd4c",
   "slug": "show-hn-lowfat-pluggable-cli-filter-that-saved-91-8-of-my-llm-tokens",
-  "title": "Show HN: Lowfat – pluggable CLI filter that saved 91.8% of my LLM tokens",
+  "title": "Lowfat pluggable CLI filter trims command output to save LLM tokens",
   "date": "2026-06-05T09:10:42Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "lowfat",
+    "github",
+    "zdk"
+  ],
+  "summary": "A GitHub project called lowfat, published under zdk/lowfat, offers a pluggable command-line filter that removes noise from command output. According to the project's GitHub page, the tool cut the author's LLM token usage by 91.8%.",
+  "key_points": [
+    "The open-source tool zdk/lowfat filters noise out of command-line output",
+    "Its creator reported a 91.8% reduction in LLM token usage"
+  ],
+  "why_it_matters": "Filtering command output before sending it to language models can lower token costs for developers using CLI-based AI workflows.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source CLI filter cuts LLM token usage by 91.8%, reducing cost and compute waste",
+    "score": 15,
+    "why": "Open-source tools that cut token waste make AI workflows cheaper and more efficient.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:11Z"
 }

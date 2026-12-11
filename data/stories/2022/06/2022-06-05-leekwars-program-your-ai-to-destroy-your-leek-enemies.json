@@ -1,14 +1,28 @@
 {
   "id": "s-862a461e2c47",
   "slug": "leekwars-program-your-ai-to-destroy-your-leek-enemies",
-  "title": "LeekWars, program your AI to destroy your leek enemies",
+  "title": "LeekWars lets players program AI agents in four languages",
   "date": "2022-06-05T19:01:38Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "leekwars",
+    "leekscript",
+    "javascript",
+    "typescript",
+    "python"
+  ],
+  "summary": "LeekWars is a programming game where players build artificial intelligence agents to battle rival leeks, according to leekwars.com. Players can write their AI logic using LeekScript, JavaScript, TypeScript, or Python to compete as farmers.",
+  "key_points": [
+    "LeekWars is a programming game centered on building AI-controlled leeks to battle opponents",
+    "Players can code their agents in LeekScript, JavaScript, TypeScript, or Python"
+  ],
+  "why_it_matters": "Browser-based coding games give students and developers an accessible way to practice writing and testing AI logic.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Accessible programming games help people learn coding and AI concepts in a low-stakes environment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://leekwars.com/",
@@ -31,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:00Z"
 }

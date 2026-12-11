@@ -1,13 +1,25 @@
 {
   "id": "s-9ee4528c545a",
   "slug": "the-insecure-evangelism-of-llm-maximalists",
-  "title": "The insecure evangelism of LLM maximalists",
+  "title": "Commentary criticizes the evangelism of LLM maximalists",
   "date": "2026-01-13T22:57:23Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "llms",
+    "lewiscampbell.tech"
+  ],
+  "summary": "A commentary on lewiscampbell.tech criticizes what the author describes as the insecure evangelism of LLM maximalists. The writer compares using these tools to having training wheels get in the way during a bicycle commute.",
+  "key_points": [
+    "A post on lewiscampbell.tech criticizes aggressive promotion by LLM maximalists",
+    "The author compares the tools to training wheels interfering with a bicycle commute"
+  ],
+  "why_it_matters": "Skepticism from experienced practitioners highlights friction between aggressive AI promotion and practical daily work.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Pushback from developers suggests aggressive AI promotion can hinder rather than help everyday workflows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lewiscampbell.tech/blog/260114.html",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:04Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-a32bb7c8d845",
   "slug": "new-arxiv-policy-1-year-ban-for-hallucinated-references",
-  "title": "New arXiv policy: 1-year ban for hallucinated references",
+  "title": "arXiv sets 1-year ban for papers with hallucinated references",
   "date": "2026-05-14T20:39:12Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "arXiv announced a 1-year ban for authors who include hallucinated references in submissions. Under its Code of Conduct, every listed author remains fully responsible for a paper's contents no matter how the material was produced.",
+  "key_points": [
+    "arXiv will ban authors for 1 year over hallucinated references",
+    "Authors remain responsible for all paper contents under the Code of Conduct",
+    "Responsibility applies no matter how the contents were generated"
+  ],
+  "why_it_matters": "Researchers face clearer penalties when AI fabricates citations in scholarly work.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "arXiv bans authors a year for hallucinated citations, deterring research deception",
+    "score": 45,
+    "why": "Penalties for fake citations push accountability in AI-assisted research",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:37Z"
 }

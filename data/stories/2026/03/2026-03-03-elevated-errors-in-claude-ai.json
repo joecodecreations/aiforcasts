@@ -1,16 +1,27 @@
 {
   "id": "s-a98dd1f60974",
   "slug": "elevated-errors-in-claude-ai",
-  "title": "Elevated Errors in Claude.ai",
+  "title": "Elevated errors in Claude.ai",
   "date": "2026-03-03T03:31:07Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude.ai",
+    "cowork",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic’s status page reports elevated errors on claude.ai, cowork, the platform, and claude code.",
+  "key_points": [
+    "Anthropic status page shows elevated claude.ai errors",
+    "cowork, platform, and claude code also affected"
+  ],
+  "why_it_matters": "People using Claude products may hit failed requests until the incident ends.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Service errors reduce reliability of widely used Claude tools",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/yf48hzysrvl5",
@@ -29,6 +40,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-5652e20cc006",
   "slug": "timecapsulellm-llm-trained-only-on-data-from-1800-1875",
-  "title": "TimeCapsuleLLM: LLM trained only on data from 1800-1875",
+  "title": "TimeCapsuleLLM: model trained only on 1800–1875 text",
   "date": "2026-01-12T16:04:27Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "timecapsulellm",
+    "github"
+  ],
+  "summary": "TimeCapsuleLLM is an open GitHub project that trains a language model solely on material from 1800 to 1875. Its stated aim is to cut modern bias by locking the training window to that historical span.",
+  "key_points": [
+    "Training data is limited to the years 1800 through 1875",
+    "The project seeks to reduce modern bias in model outputs",
+    "Code is published on GitHub as haykgrigo3/TimeCapsuleLLM"
+  ],
+  "why_it_matters": "Period-limited training gives researchers a concrete way to study contemporary bias in models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open historical-only training explores ways to reduce modern model bias.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/haykgrigo3/TimeCapsuleLLM",
@@ -30,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:01Z"
 }

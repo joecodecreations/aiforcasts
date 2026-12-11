@@ -5,11 +5,21 @@
   "date": "2026-01-24T08:15:02Z",
   "category": "products",
   "tags": [
+    "shared claude",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Shared Claude is a website that members of the public can modify using artificial intelligence, according to sharedclaude.com. Visitors can send text messages to request updates to the site.",
+  "key_points": [
+    "Shared Claude allows public visitors to control a website with AI",
+    "Users can make changes to the site by sending text messages"
+  ],
+  "why_it_matters": "Publicly editable sites powered by AI show how interactive web tools can let large groups modify live software through simple text inputs.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Interactive AI experiments can make web editing more accessible to non-technical users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sharedclaude.com/",
@@ -28,6 +38,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:33Z"
 }

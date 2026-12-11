@@ -3,14 +3,23 @@
   "slug": "microsoft-copilot-is-for-entertainment-purposes-only",
   "title": "Microsoft: Copilot is for entertainment purposes only",
   "date": "2026-03-31T14:25:37Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "microsoft",
     "copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Microsoft, Copilot is for entertainment purposes only. The company presents that limit in materials under that headline.",
+  "key_points": [
+    "Microsoft describes Copilot as for entertainment purposes only",
+    "The framing comes from Microsoft's own materials"
+  ],
+  "why_it_matters": "An entertainment-only label limits how far users and firms can rely on Copilot for serious work.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Entertainment-only framing signals limited trust in Copilot for real tasks",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
@@ -29,6 +38,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

@@ -1,15 +1,29 @@
 {
   "id": "s-4d57cb395ebb",
   "slug": "show-hn-timber-ollama-for-classical-ml-models-336x-faster-than-python",
-  "title": "Show HN: Timber – Ollama for classical ML models, 336x faster than Python",
+  "title": "Timber compiles classical ML models into native C99 inference code",
   "date": "2026-03-02T00:57:40Z",
   "category": "open-source",
   "tags": [
-    "ollama"
+    "timber",
+    "ollama",
+    "xgboost",
+    "lightgbm",
+    "scikit-learn",
+    "onnx"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Timber is an open-source ahead-of-time compiler on GitHub that functions like Ollama for classical machine learning models. It converts XGBoost, LightGBM, scikit-learn, CatBoost, and ONNX models into native C99 inference code, offering single-command loading and serving at speeds reported to be 336x faster than Python.",
+  "key_points": [
+    "Timber compiles XGBoost, LightGBM, scikit-learn, CatBoost, and ONNX models into native C99 code",
+    "The tool runs inference up to 336x faster than Python using single-command loading and serving"
+  ],
+  "why_it_matters": "Faster, simpler deployment of classical machine learning models helps developers run efficient inference without heavy Python runtime overhead.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source tools that speed up classical ML inference lower compute costs and broaden efficient deployment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/kossisoroyce/timber",
@@ -32,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:27Z"
 }

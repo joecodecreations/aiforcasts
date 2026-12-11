@@ -3,20 +3,25 @@
   "slug": "apple-reveals-new-ai-architecture-built-around-google-gemini-models",
   "title": "Apple reveals new AI architecture built around Google Gemini models",
   "date": "2026-06-08T19:14:47Z",
-  "category": "research",
+  "category": "products",
   "tags": [
     "apple",
     "google",
     "gemini",
-    "apple-intelligence"
+    "apple intelligence",
+    "apple foundation models"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Apple announced a redesign of Apple Intelligence centered on Apple Foundation Models created with Google and drawing on Gemini-family technology. MacRumors reports Apple says those models are meant for on-device use as well as server deployments.",
+  "key_points": [
+    "Apple overhauled Apple Intelligence around models built with Google",
+    "The stack draws on technologies behind the Gemini family",
+    "Apple Foundation Models are intended for device and server use"
+  ],
+  "why_it_matters": "Phone and Mac users may see Apple Intelligence features depend more on Google-linked foundation models while still running on Apple hardware.",
   "outlook": {
     "side": "good",
     "score": 18,
-    "why": "New Apple AI architecture on Gemini expands consumer model capability",
+    "why": "Broader on-device and server AI features can improve everyday Apple product usefulness",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:13Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-1358248cf690",
   "slug": "the-creator-of-claude-code-s-claude-setup",
-  "title": "The creator of Claude Code's Claude setup",
+  "title": "Claude Code creator Boris shares his setup",
   "date": "2026-01-02T22:07:50Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "boris",
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Boris, the creator of Claude Code, posted about how he uses the tool day to day. He described his setup as largely vanilla, saying he does not customize it much because Claude Code works well out of the box. He added that there is no single correct way to use it.",
+  "key_points": [
+    "Boris created Claude Code and shared his personal setup",
+    "He keeps customization light and mostly uses defaults",
+    "He says there is no single correct way to use it"
+  ],
+  "why_it_matters": "Users adopting coding agents get concrete guidance from the tool's creator on a simple default workflow.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Creator guidance helps people adopt a coding agent with less friction",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/bcherny/status/2007179832300581177",
@@ -33,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:47Z"
 }

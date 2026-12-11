@@ -1,15 +1,25 @@
 {
   "id": "s-4628896343fc",
   "slug": "our-approach-to-age-prediction",
-  "title": "Our approach to age prediction",
+  "title": "OpenAI rolls out age prediction for ChatGPT accounts",
   "date": "2026-01-20T19:34:48Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
+    "openai",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced that ChatGPT is introducing an age prediction system to estimate whether account holders are under or over 18. According to OpenAI, the feature applies safeguards for teenage users while the company works to improve its accuracy over time.",
+  "key_points": [
+    "ChatGPT is deploying age prediction to estimate whether users are under or over 18",
+    "OpenAI plans to apply teen safeguards and refine the system's accuracy over time"
+  ],
+  "why_it_matters": "Automated age estimation gives AI platforms a way to enforce protections for younger users without relying solely on self-reported dates.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Age prediction helps apply safety protections to teenage users on a major AI platform.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/our-approach-to-age-prediction/",
@@ -32,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:57Z"
 }

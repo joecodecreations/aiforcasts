@@ -5,11 +5,20 @@
   "date": "2025-12-31T18:25:16Z",
   "category": "policy",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "courtlistener"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A court report posted on storage.courtlistener.com details ChatGPT's involvement in a recent murder-suicide. The filing links the AI chatbot to the incident.",
+  "key_points": [
+    "A court report on storage.courtlistener.com examines ChatGPT's involvement in a recent murder-suicide"
+  ],
+  "why_it_matters": "Court records tying AI chatbots to severe real-world harm intensify scrutiny over model safety and legal liability.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "A court report links an AI chatbot to a real-world murder-suicide.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.461878/gov.uscourts.cand.461878.1.0.pdf",
@@ -28,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

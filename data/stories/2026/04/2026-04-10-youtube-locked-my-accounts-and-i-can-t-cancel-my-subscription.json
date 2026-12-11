@@ -1,19 +1,24 @@
 {
   "id": "s-412ab498614f",
   "slug": "youtube-locked-my-accounts-and-i-can-t-cancel-my-subscription",
-  "title": "YouTube locked my accounts and I can't cancel my subscription",
+  "title": "YouTube locks accounts and blocks subscription cancellations in AI music fight",
   "date": "2026-04-10T05:03:22Z",
   "category": "society",
   "tags": [
-    "copyright"
+    "youtube",
+    "pocketables"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Pocketables, a dispute over AI music has reached beyond the artists and labels at its center, changing how services handle ordinary customers. YouTube reportedly froze the writer's accounts and left them unable to end a paid plan. The piece argues that when platforms crack down faster than they answer for mistakes, people can be cut off from their profiles, stored information, and the option to walk away, turning a copyright clash into a fight over who holds the reins.",
+  "key_points": [
+    "Pocketables reports YouTube froze accounts and blocked ending a subscription",
+    "AI music enforcement is changing how platforms treat everyday users",
+    "Users risk losing account access, personal data, and the ability to leave"
+  ],
+  "why_it_matters": "AI copyright crackdowns can strand paying customers without account access or a way to cancel.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Account lockouts blocking subscription cancel show platform control harming users",
+    "score": -40,
+    "why": "Platform lockouts leave users unable to reach accounts or cancel service.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:30Z"
 }

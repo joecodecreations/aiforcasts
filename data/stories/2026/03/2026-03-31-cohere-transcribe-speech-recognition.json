@@ -1,15 +1,26 @@
 {
   "id": "s-4d774afc0a2f",
   "slug": "cohere-transcribe-speech-recognition",
-  "title": "Cohere Transcribe: Speech Recognition",
+  "title": "Cohere Transcribe: speech recognition",
   "date": "2026-03-31T16:27:02Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "cohere"
+    "cohere",
+    "cohere transcribe"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cohere has introduced Transcribe, a speech recognition product for business audio. The company says it converts that audio into text for search, analytics, and automation.",
+  "key_points": [
+    "Cohere launched Transcribe for speech recognition",
+    "Product targets business audio converted to text",
+    "Stated uses include search, analytics, and automation"
+  ],
+  "why_it_matters": "Businesses get another vendor option for turning call and meeting audio into searchable text.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New speech-to-text product can raise productivity for business workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cohere.com/blog/transcribe",
@@ -32,6 +43,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

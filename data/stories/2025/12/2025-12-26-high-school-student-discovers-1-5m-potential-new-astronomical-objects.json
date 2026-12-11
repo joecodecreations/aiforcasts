@@ -1,13 +1,27 @@
 {
   "id": "s-5146735b5578",
   "slug": "high-school-student-discovers-1-5m-potential-new-astronomical-objects",
-  "title": "High school student discovers 1.5M potential new astronomical objects",
+  "title": "High school student discovers 1.5 million potential new astronomical objects",
   "date": "2025-12-26T15:13:21Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "nasa",
+    "neowise",
+    "smithsonian magazine"
+  ],
+  "summary": "An 18-year-old high school student identified 1.5 million potential new astronomical objects using a machine learning model, according to Smithsonian Magazine. The student trained the model on understudied data from NASA's retired NEOWISE telescope and received a $250,000 prize.",
+  "key_points": [
+    "An 18-year-old student trained a machine learning model on NASA NEOWISE telescope data",
+    "The analysis uncovered 1.5 million potential new astronomical objects",
+    "The project earned a $250,000 award, according to Smithsonian Magazine"
+  ],
+  "why_it_matters": "Machine learning allows even individual students to uncover large volumes of candidate discoveries in archived scientific datasets.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Machine learning accelerated space science by finding 1.5 million potential objects in archived data.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.smithsonianmag.com/smart-news/high-school-student-discovers-1-5-million-potential-new-astronomical-objects-by-developing-an-ai-algorithm-180986429/",
@@ -30,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:22Z"
 }

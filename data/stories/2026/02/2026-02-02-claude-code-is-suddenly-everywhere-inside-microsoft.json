@@ -1,17 +1,25 @@
 {
   "id": "s-c0279719c30b",
   "slug": "claude-code-is-suddenly-everywhere-inside-microsoft",
-  "title": "Claude Code is suddenly everywhere inside Microsoft",
+  "title": "Microsoft is increasingly adopting Claude Code",
   "date": "2026-02-02T11:58:58Z",
   "category": "companies",
   "tags": [
-    "claude",
-    "claude-code",
-    "microsoft"
+    "microsoft",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft is adopting Claude Code more widely inside the company, according to The Verge. The report says use of the coding tool is growing across Microsoft.",
+  "key_points": [
+    "The Verge reports rising Claude Code use inside Microsoft",
+    "Microsoft is adopting the coding tool more broadly"
+  ],
+  "why_it_matters": "Wider Claude Code use at Microsoft shows how large firms choose coding agents for daily work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Enterprise uptake of a coding agent points to higher developer productivity",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theverge.com/tech/865689/microsoft-claude-code-anthropic-partnership-notepad",
@@ -34,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:05Z"
 }

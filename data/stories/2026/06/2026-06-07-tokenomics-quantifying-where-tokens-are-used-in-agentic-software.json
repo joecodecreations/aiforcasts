@@ -1,17 +1,23 @@
 {
   "id": "s-b27b11f72831",
   "slug": "tokenomics-quantifying-where-tokens-are-used-in-agentic-software",
-  "title": "Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering",
+  "title": "Study quantifies token usage in multi-agent software engineering",
   "date": "2026-06-07T01:37:11Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "Researchers posted a paper on arXiv analyzing where tokens are consumed in large language model multi-agent systems used for software engineering. Although these systems increasingly automate requirements work, code generation, and testing, limited visibility into their efficiency has slowed adoption because of unpredictable costs and environmental impact.",
+  "key_points": [
+    "Multi-agent LLM systems are being used for requirements engineering, code generation, and testing",
+    "Unpredictable expenses and environmental impact have held back wider adoption of these workflows",
+    "The arXiv study measures where tokens are spent across agentic software engineering tasks"
+  ],
+  "why_it_matters": "Measuring token consumption helps engineering teams control compute bills and reduce the environmental footprint of automated coding agents.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Research quantifies token usage in agentic coding, helping improve efficiency and lower costs",
+    "score": 20,
+    "why": "Quantifying token use can help teams lower compute costs and reduce the environmental impact of coding agents.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:04Z"
 }

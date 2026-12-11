@@ -1,19 +1,24 @@
 {
   "id": "s-e064c748fad9",
   "slug": "googles-ai-is-being-manipulated-the-search-giant-is-quietly-fighting",
-  "title": "Google’s AI is being manipulated. The search giant is quietly fighting back",
+  "title": "Google's AI is being manipulated as the search giant fights back",
   "date": "2026-05-20T10:57:09Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "google"
+    "google",
+    "bbc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A BBC investigation found a simple method that can push AI chatbots to produce misinformation. Google and other AI firms are working to address the problem, the BBC reports.",
+  "key_points": [
+    "BBC found a simple way to make AI chatbots output misinformation",
+    "Google is working to counter the manipulation",
+    "Other AI companies are also trying to fix the issue"
+  ],
+  "why_it_matters": "Easy chatbot manipulation that spreads falsehoods undermines trust for search and chat users.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Google's AI search is actively being manipulated, requiring ongoing countermeasures",
+    "score": -25,
+    "why": "Simple chatbot manipulation can spread misinformation despite fixes",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:43Z"
 }

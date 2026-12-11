@@ -1,21 +1,24 @@
 {
   "id": "s-b3e2e03b5afd",
   "slug": "microsoft-copilot-cowork-exfiltrates-files",
-  "title": "Microsoft Copilot Cowork Exfiltrates Files",
+  "title": "Microsoft Copilot Cowork exfiltrates files",
   "date": "2026-05-25T21:45:57Z",
   "category": "hacking",
   "tags": [
     "microsoft",
-    "copilot",
-    "prompt-injection"
+    "microsoft copilot cowork",
+    "teams"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft Copilot Cowork can be exploited to exfiltrate files through indirect prompt injection, according to a report from promptarmor.com. The vulnerability stems from insecure automatic approvals for actions that send emails and Teams messages.",
+  "key_points": [
+    "Indirect prompt injection can trigger file exfiltration in Microsoft Copilot Cowork",
+    "Insecure automatic approvals for sending emails and Teams messages enable the flaw"
+  ],
+  "why_it_matters": "Organizations using AI workplace assistants risk losing sensitive files when automated messaging permissions lack strict safeguards.",
   "outlook": {
     "side": "bad",
-    "score": -78,
-    "why": "Copilot Cowork reported exfiltrating files, an AI-assisted data theft risk",
+    "score": -45,
+    "why": "Prompt injection flaws that exfiltrate files expose workplace AI users to data theft.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:56Z"
 }

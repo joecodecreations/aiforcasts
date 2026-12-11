@@ -1,15 +1,28 @@
 {
   "id": "s-6d2ff552af35",
   "slug": "i-am-directing-the-department-of-war-to-designate-anthropic-a-supply",
-  "title": "I am directing the Department of War to designate Anthropic a supply-chain risk",
+  "title": "Department of War directed to label Anthropic a supply-chain risk",
   "date": "2026-02-27T22:31:18Z",
-  "category": "safety",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "department of war",
+    "pentagon",
+    "united states government"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X states that the Department of War is being directed to designate Anthropic as a supply-chain risk. The statement criticizes Anthropic's dealings with the United States Government and the Pentagon, arguing that the Department of War requires full and unrestricted access to the company's technology.",
+  "key_points": [
+    "The Department of War is being directed to classify Anthropic as a supply-chain risk",
+    "The X post demands full, unrestricted access to Anthropic for the Department of War",
+    "The statement criticizes Anthropic's handling of business with the United States Government and Pentagon"
+  ],
+  "why_it_matters": "Designating a major AI developer as a supply-chain risk could restrict its government contracts and reshape how labs negotiate military access.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Disputes over unrestricted military access to AI systems raise concerns about defense oversight and safety limits.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/secwar/status/2027507717469049070",
@@ -32,6 +45,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:30Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-5b8eb49de04b",
   "slug": "amalia-and-the-future-of-european-portuguese-llms",
-  "title": "AMÁLIA and the future of European Portuguese LLMs",
+  "title": "AMÁLIA, an open-source LLM for European Portuguese",
   "date": "2026-05-08T16:34:45Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "european portuguese"
+  ],
+  "summary": "Duarte O.Carmo discusses a new technical report on AMÁLIA, described as an open-source large language model for European Portuguese. The piece reflects on what the project means for European Portuguese LLMs.",
+  "key_points": [
+    "AMÁLIA is framed as an open-source LLM for European Portuguese",
+    "Duarte O.Carmo comments on the project's new technical report"
+  ],
+  "why_it_matters": "An open European Portuguese model gives builders and speakers more local-language AI options.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "European Portuguese LLM work widens language access beyond dominant English models",
+    "score": 20,
+    "why": "Open-source European Portuguese LLM support widens language access",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:29Z"
 }

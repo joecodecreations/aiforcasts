@@ -1,13 +1,25 @@
 {
   "id": "s-1b2d3e0ef28f",
   "slug": "why-ai-systems-don-t-learn-on-autonomous-learning-from-cognitive-science",
-  "title": "Why AI systems don't learn – On autonomous learning from cognitive science",
+  "title": "Paper proposes cognitive-science architecture for autonomous AI learning",
   "date": "2026-03-17T21:42:39Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper on arXiv examines why current AI models struggle to learn autonomously and proposes an architecture drawn from human and animal cognition. The framework combines observational learning, called System A, with learning through active behavior, called System B. Internally generated meta-control signals allow the system to switch flexibly between the two modes.",
+  "key_points": [
+    "Researchers on arXiv analyze limits of current AI systems in autonomous learning",
+    "The architecture combines observational learning (System A) with active-behavior learning (System B)",
+    "Internal meta-control signals govern switching between the two learning modes"
+  ],
+  "why_it_matters": "Bridging cognitive science and machine learning could guide future systems toward adapting on their own without constant retraining.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Research into autonomous learning could make AI systems more adaptable and useful.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2603.15381",
@@ -26,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:10Z"
 }

@@ -1,14 +1,24 @@
 {
   "id": "s-515a5a5a4e46",
   "slug": "the-principles-of-deep-learning-theory",
-  "title": "The Principles of Deep Learning Theory",
+  "title": "The principles of deep learning theory",
   "date": "2022-04-16T11:41:04Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper titled The Principles of Deep Learning Theory was posted on arXiv on April 16, 2022. The publication focuses on the theoretical foundations of deep learning.",
+  "key_points": [
+    "The paper appeared on arXiv on April 16, 2022",
+    "Its topic is the theoretical principles behind deep learning"
+  ],
+  "why_it_matters": "Theoretical work helps researchers understand why deep learning models behave as they do.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Stronger theory helps researchers build more reliable and understandable AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2106.10165",
@@ -27,6 +37,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:15Z"
 }

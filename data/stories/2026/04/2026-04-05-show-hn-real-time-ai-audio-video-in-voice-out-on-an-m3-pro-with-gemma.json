@@ -1,16 +1,30 @@
 {
   "id": "s-240021205b38",
   "slug": "show-hn-real-time-ai-audio-video-in-voice-out-on-an-m3-pro-with-gemma",
-  "title": "Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",
+  "title": "Real-time on-device AI with Gemma E2B on an M3 Pro",
   "date": "2026-04-05T17:53:19Z",
   "category": "open-source",
   "tags": [
-    "gemma",
-    "gpt"
+    "gemma e2b",
+    "m3 pro",
+    "parlor",
+    "gpt-live",
+    "github",
+    "fikrikarim"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called parlor by fikrikarim runs on-device, real-time AI that takes audio and video and replies with voice. It runs on an M3 Pro with Gemma E2B and aims for capabilities akin to GPT-Live.",
+  "key_points": [
+    "parlor on GitHub does audio and video in with voice out",
+    "Runs on an M3 Pro using Gemma E2B",
+    "Described as on-device real-time AI akin to GPT-Live"
+  ],
+  "why_it_matters": "Developers get a local path to live multimodal voice AI without cloud round trips.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open on-device real-time multimodal AI lowers cloud dependence.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/fikrikarim/parlor",
@@ -33,6 +47,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:56Z"
 }

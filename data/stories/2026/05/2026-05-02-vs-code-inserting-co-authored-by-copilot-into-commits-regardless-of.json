@@ -1,21 +1,26 @@
 {
   "id": "s-9bbabfcc4dda",
   "slug": "vs-code-inserting-co-authored-by-copilot-into-commits-regardless-of",
-  "title": "VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage",
+  "title": "VS Code inserting Co-Authored-by Copilot into commits regardless of usage",
   "date": "2026-05-02T19:57:26Z",
   "category": "open-source",
   "tags": [
+    "vs code",
+    "visual studio code",
     "copilot",
-    "microsoft",
-    "github"
+    "github",
+    "microsoft"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub report, Visual Studio Code is inserting a Co-Authored-by Copilot line into commits even when Copilot was not used. The issue appears on the microsoft/vscode project.",
+  "key_points": [
+    "VS Code adds Copilot co-author lines irrespective of actual use",
+    "Issue appears on the microsoft/vscode GitHub project"
+  ],
+  "why_it_matters": "Incorrect co-author tags can misstate who wrote code and muddy project history.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Editor inserts Copilot co-author credits even when Copilot unused",
+    "score": -20,
+    "why": "False Copilot co-author credits muddy commit history and authorship records",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:43Z"
 }

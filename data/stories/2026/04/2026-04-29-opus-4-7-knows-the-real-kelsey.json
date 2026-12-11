@@ -1,19 +1,22 @@
 {
   "id": "s-2bbc3ecec0f0",
   "slug": "opus-4-7-knows-the-real-kelsey",
-  "title": "Opus 4.7 knows the real Kelsey",
+  "title": "Opus 4.7 identified a writer from 150 words",
   "date": "2026-04-29T17:09:03Z",
-  "category": "models",
+  "category": "security",
   "tags": [
-    "claude-opus-4.7"
+    "opus 4.7"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to theargumentmag.com, Opus 4.7 identified the author after reading only 150 words. The piece explores what that kind of recognition means for personal privacy.",
+  "key_points": [
+    "Opus 4.7 matched the author from a 150-word sample",
+    "theargumentmag.com frames the result as a privacy concern"
+  ],
+  "why_it_matters": "Short writing samples may be enough for advanced models to re-identify real people.",
   "outlook": {
-    "side": "good",
-    "score": 10,
-    "why": "Demonstrates improved model knowledge and capability in a new release",
+    "side": "bad",
+    "score": -55,
+    "why": "Easy re-identification from brief text raises privacy and stalking risks",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:10Z"
 }

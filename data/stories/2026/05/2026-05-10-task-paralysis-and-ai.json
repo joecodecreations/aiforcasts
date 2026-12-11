@@ -1,17 +1,22 @@
 {
   "id": "s-9225d6437f87",
   "slug": "task-paralysis-and-ai",
-  "title": "Task Paralysis and AI",
+  "title": "Article examines AI and ADHD-related task paralysis",
   "date": "2026-05-10T06:20:50Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "adhd",
+    "g5t.de"
+  ],
+  "summary": "An article published on g5t.de discusses artificial intelligence in the context of ADHD and task paralysis. The piece, titled Task Paralysis and AI, brings together the three subjects for readers of g5t.de.",
+  "key_points": [
+    "The site g5t.de published an article examining ADHD, task paralysis, and artificial intelligence"
+  ],
+  "why_it_matters": "Interest in how AI tools interact with ADHD and task paralysis reflects growing demand for accessible everyday software.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Explores how AI tools can help people overcome task paralysis and improve daily productivity",
+    "score": 10,
+    "why": "Exploring how AI relates to ADHD and task paralysis could support better productivity tools.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:24Z"
 }

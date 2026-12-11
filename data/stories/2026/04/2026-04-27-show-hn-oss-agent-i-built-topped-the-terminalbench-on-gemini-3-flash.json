@@ -1,19 +1,25 @@
 {
   "id": "s-152cb1f320e2",
   "slug": "show-hn-oss-agent-i-built-topped-the-terminalbench-on-gemini-3-flash",
-  "title": "Show HN: OSS Agent I built topped the TerminalBench on Gemini-3-flash-preview",
+  "title": "Open-source coding agent tops TerminalBench using Gemini-3-flash-preview",
   "date": "2026-04-27T12:35:55Z",
   "category": "open-source",
   "tags": [
-    "gemini"
+    "github",
+    "terminalbench",
+    "gemini-3-flash-preview"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source coding agent published on GitHub achieved the top score on TerminalBench while running on Gemini-3-flash-preview, according to its developer. Built around efficiency, context curation, and Hash Anchored edits, the agent reportedly cuts API costs by 50% to 80% compared to competing agents while improving code quality.",
+  "key_points": [
+    "The open-source coding agent topped TerminalBench using Gemini-3-flash-preview",
+    "Its developer reports 50% to 80% lower API costs than other agents alongside better code quality",
+    "The tool relies on context curation and Hash Anchored edits for efficiency"
+  ],
+  "why_it_matters": "Open-source agents that cut API costs while boosting benchmark performance make automated coding more affordable for developers.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open-source agent topping a coding benchmark advances shared productivity tooling",
+    "score": 25,
+    "why": "Open-source tools that lower API costs and improve code quality broaden access to AI development.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:36Z"
 }

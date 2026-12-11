@@ -1,13 +1,26 @@
 {
   "id": "s-772975c615dc",
   "slug": "a-step-behind-the-bleeding-edge-a-philosophy-on-ai-in-dev",
-  "title": "A Step Behind the Bleeding Edge: A Philosophy on AI in Dev",
+  "title": "A step behind the bleeding edge: a philosophy on AI in Dev",
   "date": "2026-01-29T13:20:07Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "monarch",
+    "somehow manage"
+  ],
+  "summary": "A Monarch team memo on how software groups should approach AI tools has been shared publicly, according to Somehow Manage. The author frames a philosophy of staying slightly behind the newest releases while engineering teams adapt to fast-changing conditions.",
+  "key_points": [
+    "Monarch circulated an internal memo on AI in software development",
+    "The note was posted publicly for other engineering teams",
+    "Somehow Manage carried the piece under that headline"
+  ],
+  "why_it_matters": "Engineering managers get a concrete stance on pacing AI adoption without chasing every new tool.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Shares practical guidance for teams adopting AI in day-to-day development work",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://somehowmanage.com/2026/01/22/a-step-behind-the-bleeding-edge-monarchs-philosophy-on-ai-in-dev/",
@@ -30,6 +43,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:41Z"
 }

@@ -1,21 +1,28 @@
 {
   "id": "s-b8e2406fd864",
   "slug": "deepseek-v4-almost-on-the-frontier",
-  "title": "DeepSeek V4 – almost on the frontier",
+  "title": "DeepSeek releases first two models in its V4 series",
   "date": "2026-05-01T16:52:43Z",
   "category": "models",
   "tags": [
-    "deepseek-v4",
     "deepseek",
+    "deepseek v4",
+    "v3.2",
+    "v3.2 speciale",
+    "simon willison",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Chinese AI lab DeepSeek has released the first two models in its V4 series, according to a post by Simon Willison. The release follows DeepSeek's previous V3.2 and V3.2 Speciale models from last December, with Willison describing DeepSeek V4 as nearly matching frontier performance.",
+  "key_points": [
+    "DeepSeek launched the first two models in its anticipated V4 series",
+    "The lab previously released V3.2 and V3.2 Speciale in December",
+    "Simon Willison characterizes DeepSeek V4 as almost reaching frontier capability"
+  ],
+  "why_it_matters": "Near-frontier releases from DeepSeek increase competition among AI labs and expand options for developers and organizations adopting advanced models.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "DeepSeek V4 nears frontier, expanding competitive open-leaning model access",
+    "score": 15,
+    "why": "Competitive new model releases broaden access to capable AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:50Z"
 }

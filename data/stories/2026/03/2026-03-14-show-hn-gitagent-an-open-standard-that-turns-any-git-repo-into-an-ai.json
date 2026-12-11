@@ -1,16 +1,30 @@
 {
   "id": "s-52d03cd412e2",
   "slug": "show-hn-gitagent-an-open-standard-that-turns-any-git-repo-into-an-ai",
-  "title": "Show HN: GitAgent – An open standard that turns any Git repo into an AI agent",
+  "title": "GitAgent introduces an open standard for running AI agents from Git repositories",
   "date": "2026-03-14T13:41:25Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
+    "gitagent",
+    "git",
+    "shreyas kapale",
+    "lyzr research labs",
     "claude",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Shreyas Kapale at Lyzr Research Labs created GitAgent, an open standard that lets developers define, version, and run AI agents inside Git repositories, according to GitAgent. The framework-agnostic tool supports Claude, OpenAI, CrewAI, Lyzr, and other platforms.",
+  "key_points": [
+    "GitAgent converts standard Git repositories into versioned, runnable AI agents",
+    "Shreyas Kapale developed the open standard at Lyzr Research Labs",
+    "The framework-agnostic design supports Claude, OpenAI, CrewAI, and Lyzr"
+  ],
+  "why_it_matters": "Developers can manage and version AI agents alongside their source code without locking into a single model provider or framework.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open standards make AI agent development more portable and accessible across different frameworks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.gitagent.sh/",
@@ -33,6 +47,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:37Z"
 }

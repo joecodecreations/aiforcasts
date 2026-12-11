@@ -1,17 +1,23 @@
 {
   "id": "s-f8ed0c5a6bb8",
   "slug": "where-are-the-vibecoded-photoshops",
-  "title": "Where Are the Vibecoded Photoshops?",
+  "title": "Writer questions lack of complex software built with vibecoding",
   "date": "2026-05-18T09:28:56Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "photoshop",
+    "indiepixel.de"
+  ],
+  "summary": "A post on indiepixel.de questions why vibecoding has not produced complex software on the scale of Photoshop. The author points out that despite 2 years of access and millions of users, such software has not flooded the market.",
+  "key_points": [
+    "The indiepixel.de essay asks why vibecoding has not yielded Photoshop-scale applications",
+    "The author notes 2 years of access and millions of users have not produced widespread results"
+  ],
+  "why_it_matters": "Skepticism over real-world outputs may temper expectations for AI coding tools among developers and software buyers.",
   "outlook": {
-    "side": "good",
-    "score": 8,
-    "why": "Asks why AI has not yet delivered expected creative productivity tools",
+    "side": "bad",
+    "score": -5,
+    "why": "A lack of complex real-world software suggests AI coding tools may fall short of popular claims.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-10bc8554cdf5",
   "slug": "the-more-young-people-use-ai-the-more-they-hate-it",
-  "title": "The More Young People Use AI, the More They Hate It",
+  "title": "The more young people use AI, the more they hate it",
   "date": "2026-04-30T14:34:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "gen z"
+  ],
+  "summary": "Gen Z opinions of AI are falling to new lows, The Verge reports. Young people face job-loss worries and social stigma even as they use the technology more.",
+  "key_points": [
+    "Gen Z views of AI are reaching new lows",
+    "Job-loss fears and social stigma shape those views",
+    "Heavier use tracks with more negative attitudes"
+  ],
+  "why_it_matters": "Falling trust among young users can slow workplace adoption and shape future AI rules.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Growing dissatisfaction among young users suggests AI tools are failing to deliver positive experiences",
+    "score": -40,
+    "why": "Job-loss fear and falling youth trust signal social strain from AI.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:41Z"
 }

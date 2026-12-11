@@ -3,12 +3,22 @@
   "slug": "beyond-message-passing-a-physics-inspired-paradigm-for-graph-neural",
   "title": "Beyond message passing: A physics-inspired paradigm for graph neural networks",
   "date": "2022-05-09T18:04:59Z",
-  "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "research",
+  "tags": [
+    "graph-neural-networks"
+  ],
+  "summary": "According to The Gradient, a physics-inspired continuous learning approach aims to move graph neural networks past traditional message-passing methods.",
+  "key_points": [
+    "The Gradient covers a physics-inspired alternative to message-passing GNNs",
+    "Continuous learning models are proposed for graph-structured data"
+  ],
+  "why_it_matters": "Builders of graph models get a different design path than classic message passing.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New methods may improve how models learn from graph-structured data",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thegradient.pub/graph-neural-networks-beyond-message-passing-and-weisfeiler-lehman/",
@@ -31,6 +41,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:42Z"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "s-4ed09e19076d",
+  "slug": "reflected-diffusion-models",
+  "title": "Reflected Diffusion Models",
+  "date": "2023-05-08T16:13:01Z",
+  "category": "models",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://aaronlou.com/blog/2023/reflected-diffusion/",
+      "title": "Reflected Diffusion Models",
+      "publisher": "aaronlou.com",
+      "date": "2023-05-08T16:13:01Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "35863309",
+    "hn_points": 177,
+    "hn_comments": 48,
+    "feed_ids": [],
+    "description": "Diffusion models are trained to reverse a stochastic process through score matching. However, a lot of diffusion models rely on a small but critical implementation detail called thresholding. Thresholding projects the sampling process to the data support after each discretized diffusion step, stabilizing generation at the cost of breaking the theoretical framework. Interestingly, as one limits…"
+  },
+  "importance": 38,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:05:26Z"
+}

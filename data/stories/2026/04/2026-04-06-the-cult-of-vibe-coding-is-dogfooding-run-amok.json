@@ -3,13 +3,22 @@
   "slug": "the-cult-of-vibe-coding-is-dogfooding-run-amok",
   "title": "The cult of vibe coding is dogfooding run amok",
   "date": "2026-04-06T18:31:03Z",
-  "category": "products",
+  "category": "society",
   "tags": [
-    "vibe-coding"
+    "vibe coding"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on bramcohen.com criticizes vibe coding as dogfooding taken too far and argues that shipping poor software remains a deliberate choice.",
+  "key_points": [
+    "Essay on bramcohen.com critiques vibe coding culture",
+    "Author frames poor software quality as a deliberate choice"
+  ],
+  "why_it_matters": "Pushback on vibe coding may change when teams treat AI-written code as ready to ship.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Critique flags quality risks from overreliance on AI-assisted coding habits",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bramcohen.com/p/the-cult-of-vibe-coding-is-insane",
@@ -32,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:48Z"
 }

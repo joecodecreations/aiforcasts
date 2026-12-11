@@ -1,21 +1,24 @@
 {
   "id": "s-e5269df879fe",
   "slug": "bringing-up-deepseek-v4-flash-on-amd-mi300x",
-  "title": "Bringing Up DeepSeek-V4-Flash on AMD MI300X",
+  "title": "Bringing up DeepSeek-V4-Flash on AMD MI300X",
   "date": "2026-06-02T17:52:48Z",
-  "category": "models",
+  "category": "hardware",
   "tags": [
-    "deepseek-v4",
-    "deepseek",
-    "amd"
+    "deepseek-v4-flash",
+    "amd",
+    "mi300x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on fergusfinn.com details the process of getting DeepSeek-V4-Flash running on AMD MI300X hardware. The author describes encountering sharp edges, segmentation faults, and standards issues during the bring-up.",
+  "key_points": [
+    "The fergusfinn.com post documents running DeepSeek-V4-Flash on AMD MI300X chips",
+    "The effort involved dealing with segmentation faults and standards challenges"
+  ],
+  "why_it_matters": "Running new AI models on AMD hardware highlights the practical software hurdles of moving beyond a single chip ecosystem.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Running DeepSeek-V4-Flash on AMD hardware broadens competition and model deployment options",
+    "score": 10,
+    "why": "Getting models running on alternative GPUs supports broader hardware competition and access.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:49Z"
 }

@@ -1,16 +1,28 @@
 {
   "id": "s-a0025ddeedec",
   "slug": "show-hn-use-claude-code-to-query-600-gb-indexes-over-hacker-news-arxiv",
-  "title": "Show HN: Use Claude Code to Query 600 GB Indexes over Hacker News, ArXiv, etc.",
+  "title": "Use Claude Code to query 600 GB indexes over Hacker News and ArXiv",
   "date": "2025-12-31T07:47:44Z",
-  "category": "hacking",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "scry",
+    "clickhouse",
+    "hacker news",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project called Scry, presented on exopriors.com, lets users query 600 GB indexes of sources such as Hacker News and ArXiv using Claude Code. According to the post, Scry continuously loads large portions of the internet into a ClickHouse analytical database to provide broad user access.",
+  "key_points": [
+    "Scry enables Claude Code users to query 600 GB indexes covering Hacker News and ArXiv",
+    "The platform continuously ingests web data into a ClickHouse analytical database"
+  ],
+  "why_it_matters": "Pairing coding agents with large indexed datasets makes it easier for developers and researchers to query public information at scale.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Giving users agent-driven access to large indexed public datasets improves research and information discovery.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://exopriors.com/scry",
@@ -33,6 +45,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

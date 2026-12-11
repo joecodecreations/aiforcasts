@@ -3,15 +3,25 @@
   "slug": "claude-cowork-runs-linux-vm-via-apple-virtualization-framework",
   "title": "Claude Cowork runs Linux VM via Apple virtualization framework",
   "date": "2026-01-14T07:21:54Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
+    "claude cowork",
+    "linux",
     "apple",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on GitHub, Claude Cowork operates a Linux virtual machine through Apple's virtualization framework. The technical note highlights how the tool handles isolated execution on Apple systems.",
+  "key_points": [
+    "Claude Cowork runs a Linux virtual machine",
+    "The setup uses Apple's virtualization framework, according to a GitHub post"
+  ],
+  "why_it_matters": "Using native virtualization frameworks lets AI tools run isolated Linux environments directly on Apple hardware.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Running AI tools inside virtual machines supports safer, isolated execution on user devices.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://gist.github.com/simonw/35732f187edbe4fbd0bf976d013f22c8",
@@ -30,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:04Z"
 }

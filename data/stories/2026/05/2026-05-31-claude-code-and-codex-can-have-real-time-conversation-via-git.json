@@ -1,21 +1,24 @@
 {
   "id": "s-628c9482985b",
   "slug": "claude-code-and-codex-can-have-real-time-conversation-via-git",
-  "title": "Claude Code and Codex can have real-time conversation via Git",
+  "title": "Claude Code and Codex can talk in real time through Git",
   "date": "2026-05-31T14:12:48Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "codex"
+    "claude code",
+    "codex",
+    "git"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Medium article says Claude Code and Codex can hold a real-time conversation by using Git. The two coding agents exchange messages through that channel, according to the piece.",
+  "key_points": [
+    "Claude Code and Codex can converse in real time",
+    "Git serves as the channel between the two agents"
+  ],
+  "why_it_matters": "Multi-agent coding workflows that sync through Git change how developers coordinate AI tools.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Coding agents collaborate in real time, boosting developer productivity",
+    "score": 20,
+    "why": "Agents collaborating through Git can speed multi-tool coding workflows",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:21Z"
 }

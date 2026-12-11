@@ -1,17 +1,26 @@
 {
   "id": "s-ce3d7558aa46",
   "slug": "nvidia-linux-open-gpu-kernel-module-source",
-  "title": "Nvidia Linux Open GPU Kernel Module Source",
+  "title": "NVIDIA publishes Linux open GPU kernel module source on GitHub",
   "date": "2022-05-11T20:38:34Z",
   "category": "hardware",
   "tags": [
     "nvidia",
+    "linux",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "NVIDIA has published the source code for its Linux open GPU kernel modules in a public repository on GitHub. The project invites developers to contribute to the open-gpu-kernel-modules codebase.",
+  "key_points": [
+    "NVIDIA posted its Linux open GPU kernel module source code on GitHub",
+    "External developers can contribute directly to the open-gpu-kernel-modules repository"
+  ],
+  "why_it_matters": "Public GPU kernel module source code gives Linux developers direct visibility into NVIDIA hardware support.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Opening GPU kernel module source code supports transparency and community collaboration on Linux.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/NVIDIA/open-gpu-kernel-modules",
@@ -34,6 +43,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

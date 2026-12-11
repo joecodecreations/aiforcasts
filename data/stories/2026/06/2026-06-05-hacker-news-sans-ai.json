@@ -1,17 +1,23 @@
 {
   "id": "s-84c3769c0e66",
   "slug": "hacker-news-sans-ai",
-  "title": "Hacker News, Sans AI",
+  "title": "Site offers Hacker News without AI-focused posts",
   "date": "2026-06-05T20:38:40Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker-news",
+    "elijahpotter"
+  ],
+  "summary": "A developer at elijahpotter.dev published a Hacker News mirror that strips out posts centered on AI. Readers who want the site's usual tech talk without that topic can use the filtered view, which updates about every ten minutes.",
+  "key_points": [
+    "Filtered Hacker News view removes articles focused on AI",
+    "Built for readers tired of AI dominating tech discussion"
+  ],
+  "why_it_matters": "Shows growing fatigue with AI crowding out other technical discussion online.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Reflects growing fatigue with AI-generated noise degrading online technical communities",
+    "side": "good",
+    "score": 10,
+    "why": "Gives readers a way to follow tech news beyond AI saturation",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:27Z"
 }

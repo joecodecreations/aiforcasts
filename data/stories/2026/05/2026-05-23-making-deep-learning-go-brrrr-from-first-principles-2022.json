@@ -1,17 +1,19 @@
 {
   "id": "s-37df0c4959df",
   "slug": "making-deep-learning-go-brrrr-from-first-principles-2022",
-  "title": "Making deep learning go brrrr from first principles (2022)",
+  "title": "Making deep learning go brrrr from first principles",
   "date": "2026-05-23T11:50:22Z",
-  "category": "companies",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to horace.io, a 2022 piece examines how to make deep learning run faster from first principles.",
+  "key_points": [
+    "A 2022 horace.io essay covers deep learning speedups from first principles"
+  ],
+  "why_it_matters": "First-principles speed work helps engineers get more performance from training and inference.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Technical guide on making deep learning faster from first principles",
+    "why": "Guidance on faster deep learning supports more efficient model workloads",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +34,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:57Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-79d1cfc168a4",
   "slug": "how-the-ai-bubble-bursts",
-  "title": "How the AI Bubble Bursts",
+  "title": "How the AI bubble bursts",
   "date": "2026-03-30T12:28:36Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "magnificent 7"
+  ],
+  "summary": "A Volpe's Blog post argues that conditions for an AI market crash are already set and could arrive sooner than many expect. It says AI will endure and can raise productivity when used well, yet that does not make current spending a sound investment. Magnificent 7 companies, it notes, are lifting capital expenditure to record levels to differentiate their technology.",
+  "key_points": [
+    "Volpe's Blog says crash conditions are already in place",
+    "Productivity gains may not equal strong investment returns",
+    "Magnificent 7 firms are pushing capex to record highs"
+  ],
+  "why_it_matters": "Investors and buyers tracking big-tech AI outlays get a warning that spend may outrun returns.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Heavy AI capex may fail as an investment despite lasting tech",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://martinvol.pe/blog/2026/03/30/how-the-ai-bubble-bursts/",
@@ -30,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

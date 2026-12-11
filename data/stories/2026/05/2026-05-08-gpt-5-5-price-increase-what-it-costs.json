@@ -1,19 +1,23 @@
 {
   "id": "s-ace024ee985d",
   "slug": "gpt-5-5-price-increase-what-it-costs",
-  "title": "GPT-5.5 Price Increase: What It Costs",
+  "title": "GPT-5.5 price increase: what it costs",
   "date": "2026-05-08T01:02:28Z",
   "category": "models",
   "tags": [
-    "gpt-5.5"
+    "gpt-5.5",
+    "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to openrouter.ai, GPT-5.5 has seen a price increase. The report outlines what the model now costs.",
+  "key_points": [
+    "openrouter.ai reports a GPT-5.5 price increase",
+    "The piece details what GPT-5.5 now costs"
+  ],
+  "why_it_matters": "Higher GPT-5.5 prices change what builders and buyers pay to use the model.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Model price increase raises cost barriers and narrows affordable access",
+    "score": -10,
+    "why": "A GPT-5.5 price rise can shrink access for builders and users",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:29Z"
 }

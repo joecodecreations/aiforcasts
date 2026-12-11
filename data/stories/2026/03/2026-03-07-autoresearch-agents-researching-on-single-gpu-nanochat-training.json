@@ -3,13 +3,25 @@
   "slug": "autoresearch-agents-researching-on-single-gpu-nanochat-training",
   "title": "Autoresearch: Agents researching on single-GPU nanochat training automatically",
   "date": "2026-03-07T20:22:45Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "andrej-karpathy"
+    "autoresearch",
+    "karpathy",
+    "nanochat",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository named karpathy/autoresearch focuses on using AI agents to automate research on single-GPU nanochat training. According to the GitHub project, the agents conduct this training research automatically on a single GPU.",
+  "key_points": [
+    "The karpathy/autoresearch repository is hosted on GitHub",
+    "AI agents automatically run research on single-GPU nanochat training"
+  ],
+  "why_it_matters": "Automating model training experiments on a single GPU could lower the effort and hardware needed for independent AI research.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open tools that automate single-GPU training research make AI experimentation more accessible.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/karpathy/autoresearch",
@@ -32,6 +44,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:27Z"
 }

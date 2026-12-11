@@ -3,13 +3,24 @@
   "slug": "anthropic-takes-legal-action-against-opencode",
   "title": "Anthropic takes legal action against OpenCode",
   "date": "2026-03-19T19:37:26Z",
-  "category": "open-source",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "opencode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report says Anthropic has taken legal action against OpenCode. Changes tied to those requests remove Anthropic references, including the anthropic-20250930.txt prompt file, provider hints, and the opencode-anthropic-auth builtin plugin.",
+  "key_points": [
+    "Anthropic legal requests target the OpenCode project",
+    "Prompt file anthropic-20250930.txt was removed",
+    "opencode-anthropic-auth builtin plugin was removed"
+  ],
+  "why_it_matters": "Legal pressure can limit how open-source tools integrate and brand proprietary model providers.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Legal demands restrict OpenCode's Anthropic-related features",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anomalyco/opencode/pull/18186",
@@ -32,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:42Z"
 }

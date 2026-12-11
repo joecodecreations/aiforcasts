@@ -1,17 +1,23 @@
 {
   "id": "s-1185d1e04dbe",
   "slug": "specsmaxxing-on-overcoming-ai-psychosis-and-why-i-write-specs-in-yaml",
-  "title": "Specsmaxxing – On overcoming AI psychosis, and why I write specs in YAML",
+  "title": "Specsmaxxing toolkit favors YAML feature specs over prompts for agents",
   "date": "2026-05-03T06:33:38Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "specsmaxxing",
+    "yaml"
+  ],
+  "summary": "According to acai.sh, Specsmaxxing is a toolkit for spec-driven development that favors feature specs over prompts. The approach aims to help AI agents grasp requirements, with the author arguing for writing those specs in YAML.",
+  "key_points": [
+    "Toolkit pushes feature specs instead of freeform prompts",
+    "Author argues for capturing those specs in YAML"
+  ],
+  "why_it_matters": "Teams using coding agents get a clearer requirements format agents can follow.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "Guides safer spec-driven use to overcome AI psychosis and misuse",
+    "score": 15,
+    "why": "Spec-driven tooling aims to make AI-assisted software delivery more reliable",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:43Z"
 }

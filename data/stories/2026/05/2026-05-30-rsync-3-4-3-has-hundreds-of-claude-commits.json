@@ -3,18 +3,24 @@
   "slug": "rsync-3-4-3-has-hundreds-of-claude-commits",
   "title": "Rsync 3.4.3 has hundreds of Claude commits",
   "date": "2026-05-30T08:32:57Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
+    "rsync",
     "claude",
-    "github"
+    "github",
+    "gamedev mastodon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Gamedev Mastodon reports that upgrading to rsync 3.4.3 broke an incremental backup setup relying on multiple --compare-dest= arguments, leaving only full backups working. Rolling back to version 3.4.1 restored normal behavior. After finding no relevant explanation in the changelog, the author inspected the GitHub repository and reported hundreds of commits attributed to Claude.",
+  "key_points": [
+    "Upgrading to rsync 3.4.3 caused incremental backups using multiple --compare-dest= arguments to fail",
+    "Reverting to rsync 3.4.1 resolved the backup issue according to a Gamedev Mastodon post",
+    "The author checked the GitHub source after the changelog showed no relevant entry and found hundreds of Claude commits"
+  ],
+  "why_it_matters": "Heavy use of AI-generated commits in widely deployed open-source utilities can introduce subtle regressions if changes are not carefully reviewed.",
   "outlook": {
-    "side": "good",
-    "score": 25,
-    "why": "Hundreds of Claude commits advance critical open-source rsync release",
+    "side": "bad",
+    "score": -25,
+    "why": "Unchecked AI-generated code in core open-source tools can introduce hard-to-trace reliability bugs.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:45Z"
 }

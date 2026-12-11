@@ -1,13 +1,28 @@
 {
   "id": "s-32fc8166c6c6",
   "slug": "parakeet-cpp-parakeet-asr-inference-in-pure-c-with-metal-gpu",
-  "title": "Parakeet.cpp – Parakeet ASR inference in pure C++ with Metal GPU acceleration",
+  "title": "Parakeet.cpp runs Parakeet ASR in C++ with Metal GPU support",
   "date": "2026-02-27T03:48:05Z",
-  "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "parakeet.cpp",
+    "parakeet",
+    "metal",
+    "axiom"
+  ],
+  "summary": "Parakeet.cpp is a portable C++ build of Parakeet speech recognition aimed at on-device inference, published on GitHub under Frikallo/parakeet.cpp. It uses Axiom with MPS and unified memory for Metal GPU acceleration.",
+  "key_points": [
+    "Parakeet.cpp implements Parakeet ASR in pure C++",
+    "Targets on-device inference with Metal GPU acceleration",
+    "Uses Axiom with MPS and unified memory"
+  ],
+  "why_it_matters": "Local speech recognition in C++ with Metal support helps developers ship private, offline ASR.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open on-device ASR with Metal support aids private local inference",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/Frikallo/parakeet.cpp",
@@ -30,6 +45,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:26Z"
 }

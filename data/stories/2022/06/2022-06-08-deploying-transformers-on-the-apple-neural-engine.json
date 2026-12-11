@@ -1,16 +1,27 @@
 {
   "id": "s-677d22e6bb02",
   "slug": "deploying-transformers-on-the-apple-neural-engine",
-  "title": "Deploying Transformers on the Apple Neural Engine",
+  "title": "Deploying transformers on the Apple Neural Engine",
   "date": "2022-06-08T12:48:21Z",
-  "category": "research",
+  "category": "hardware",
   "tags": [
-    "apple"
+    "apple",
+    "apple neural engine",
+    "transformer"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Apple Machine Learning Research explains how to deploy Transformer models on the Apple Neural Engine. It says a growing share of the machine learning models Apple builds each year partly or fully adopt the Transformer design.",
+  "key_points": [
+    "Apple details running Transformers on the Apple Neural Engine",
+    "More Apple machine learning models partly or fully use Transformers",
+    "Coverage comes from Apple Machine Learning Research"
+  ],
+  "why_it_matters": "On-device Transformer deployment affects how Apple ships machine learning features to users.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Running Transformers on Apple silicon supports on-device machine learning.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://machinelearning.apple.com/research/neural-engine-transformers",
@@ -33,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:19Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:36Z"
 }

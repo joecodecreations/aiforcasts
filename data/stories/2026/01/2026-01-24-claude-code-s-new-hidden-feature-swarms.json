@@ -5,12 +5,22 @@
   "date": "2026-01-24T14:35:47Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "swarms"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X describes unlocking Swarms in Claude Code, where a lead agent plans, delegates, and synthesizes instead of writing code itself. After a plan is approved, delegation mode starts and a team of agents is spawned.",
+  "key_points": [
+    "Swarms presented as a hidden Claude Code capability",
+    "Lead agent plans, delegates, and synthesizes rather than coding directly",
+    "Approved plans trigger delegation mode and spawn a team"
+  ],
+  "why_it_matters": "Claude Code users may shift from single-agent chats to multi-agent planned workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Multi-agent planning and delegation can raise productivity for coding workflows",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/NicerInPerson/status/2014989679796347375",
@@ -33,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

@@ -1,13 +1,26 @@
 {
   "id": "s-9eb0b2fa15a1",
   "slug": "right-sizes-llm-models-to-your-system-s-ram-cpu-and-gpu",
-  "title": "Right-sizes LLM models to your system's RAM, CPU, and GPU",
+  "title": "Open-source tool llmfit matches LLMs to local RAM, CPU, and GPU",
   "date": "2026-03-01T23:15:16Z",
-  "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "llmfit",
+    "alexsjones",
+    "github"
+  ],
+  "summary": "An open-source tool on GitHub called llmfit, created by AlexsJones, helps users match large language models to their system's RAM, CPU, and GPU. Covering hundreds of models and providers, it uses a single command to identify which models can run on local hardware.",
+  "key_points": [
+    "AlexsJones/llmfit checks local RAM, CPU, and GPU to recommend compatible language models",
+    "A single command searches across hundreds of models and providers"
+  ],
+  "why_it_matters": "Automating hardware compatibility checks makes it easier for developers and hobbyists to run local language models without trial and error.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Tools that simplify local model selection make open AI easier to run on consumer hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/AlexsJones/llmfit",
@@ -30,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:27Z"
 }

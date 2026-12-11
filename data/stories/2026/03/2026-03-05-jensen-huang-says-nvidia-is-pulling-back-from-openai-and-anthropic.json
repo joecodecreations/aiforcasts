@@ -3,16 +3,25 @@
   "slug": "jensen-huang-says-nvidia-is-pulling-back-from-openai-and-anthropic",
   "title": "Jensen Huang says Nvidia is pulling back from OpenAI and Anthropic",
   "date": "2026-03-05T02:33:58Z",
-  "category": "hardware",
+  "category": "funding",
   "tags": [
-    "jensen-huang",
     "nvidia",
+    "jensen huang",
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia CEO Jensen Huang said the chipmaker's stakes in OpenAI and Anthropic are probably its final ones, TechCrunch reported. The outlet added that Huang's account may leave the fuller picture incomplete.",
+  "key_points": [
+    "Huang says Nvidia's OpenAI and Anthropic investments are likely finished",
+    "TechCrunch says Huang's explanation may be incomplete"
+  ],
+  "why_it_matters": "Chip-supplier capital shapes which frontier labs can keep scaling.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "A top compute supplier steps back from funding leading labs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://techcrunch.com/2026/03/04/jensen-huang-says-nvidia-is-pulling-back-from-openai-and-anthropic-but-his-explanation-raises-more-questions-than-it-answers/",
@@ -35,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:56Z"
 }

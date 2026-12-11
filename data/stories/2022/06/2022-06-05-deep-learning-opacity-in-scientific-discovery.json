@@ -4,11 +4,21 @@
   "title": "Deep learning opacity in scientific discovery",
   "date": "2022-06-05T13:20:58Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper posted on arXiv examines the tension between philosophical concerns about opaque deep neural networks and the growing use of AI in scientific discovery. Recent philosophical work has highlighted epistemological challenges posed by models whose inner workings are difficult to interpret, suggesting that reliable science with opaque systems may be very hard or impossible. The paper contrasts that view with rising optimism for AI in science and a wave of recent scientific breakthroughs.",
+  "key_points": [
+    "Philosophers have raised epistemological concerns about the opacity of deep neural networks",
+    "That skepticism contrasts with rising optimism and recent breakthroughs in AI-driven science"
+  ],
+  "why_it_matters": "Clarifying how researchers can trust opaque neural networks matters for scientific standards as more labs adopt deep learning.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Examining how to use opaque models responsibly supports more reliable scientific discovery with AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2206.00520",
@@ -27,6 +37,11 @@
   },
   "importance": 25,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:39Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:00Z"
 }

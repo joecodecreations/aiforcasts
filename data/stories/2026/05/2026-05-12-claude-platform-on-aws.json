@@ -1,20 +1,25 @@
 {
   "id": "s-b20aabbf5083",
   "slug": "claude-platform-on-aws",
-  "title": "Claude Platform on AWS",
+  "title": "Anthropic makes Claude Platform generally available on AWS",
   "date": "2026-05-12T01:24:29Z",
   "category": "products",
   "tags": [
+    "anthropic",
     "claude",
     "aws"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic announced that the Claude Platform on AWS has reached general availability. Customers using AWS can now use the complete range of Claude platform capabilities directly through existing AWS authentication and billing systems. The release also supports AWS commitment retirement for enterprise accounts.",
+  "key_points": [
+    "Anthropic launched general availability for the Claude Platform on AWS",
+    "AWS customers gain access to all Claude platform features through AWS authentication and billing",
+    "The offering includes support for AWS commitment retirement"
+  ],
+  "why_it_matters": "Enterprise buyers on AWS can adopt Anthropic's full Claude platform without setting up separate authentication, billing, or cloud spending commitments.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Expanded cloud availability makes AI development tools more accessible to businesses and developers",
+    "why": "Broader cloud availability makes AI tools easier for organizations to deploy and manage.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:16Z"
 }

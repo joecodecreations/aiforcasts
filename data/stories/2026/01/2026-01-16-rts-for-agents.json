@@ -1,13 +1,25 @@
 {
   "id": "s-74a59e631cc2",
   "slug": "rts-for-agents",
-  "title": "RTS for Agents",
+  "title": "Agentcraft offers an RTS interface for orchestrating AI agents",
   "date": "2026-01-16T18:20:15Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "agentcraft",
+    "idosal"
+  ],
+  "summary": "According to getagentcraft.com, a tool called agentcraft lets users manage AI agents through a real-time strategy game interface. Developers can install the software by running the command npx idosal/agentcraft.",
+  "key_points": [
+    "Agentcraft provides a real-time strategy game interface for coordinating AI agents",
+    "Users can install the tool via npx idosal/agentcraft"
+  ],
+  "why_it_matters": "Game-inspired interfaces give developers a different way to monitor and coordinate multiple agents at once.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "New interfaces for coordinating multiple agents can make developer workflows easier to manage.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.getagentcraft.com/",
@@ -30,6 +42,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:25Z"
 }

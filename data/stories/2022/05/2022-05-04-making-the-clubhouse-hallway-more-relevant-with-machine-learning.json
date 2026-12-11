@@ -3,12 +3,22 @@
   "slug": "making-the-clubhouse-hallway-more-relevant-with-machine-learning",
   "title": "Making the Clubhouse hallway more relevant with machine learning",
   "date": "2022-05-04T17:56:32Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "clubhouse"
+  ],
+  "summary": "A May 2022 post on the Clubhouse blog outlines how the company uses machine learning to improve the relevance of its hallway feed.",
+  "key_points": [
+    "Clubhouse published a blog post on using machine learning for its hallway",
+    "The effort focuses on making the hallway experience more relevant to users"
+  ],
+  "why_it_matters": "Social platforms rely on machine learning ranking systems to determine what content users see first.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Applying machine learning to content relevance is a routine product improvement for users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.clubhouse.com/making-the-hallway-more-relevant-with-machine-learning/",
@@ -27,6 +37,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

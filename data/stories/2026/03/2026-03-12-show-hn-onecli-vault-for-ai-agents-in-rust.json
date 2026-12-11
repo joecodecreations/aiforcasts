@@ -1,13 +1,27 @@
 {
   "id": "s-11b62d30a274",
   "slug": "show-hn-onecli-vault-for-ai-agents-in-rust",
-  "title": "Show HN: OneCLI – Vault for AI Agents in Rust",
+  "title": "Show HN: OneCLI, a Rust vault for AI agent keys",
   "date": "2026-03-12T16:41:06Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "onecli",
+    "rust",
+    "github"
+  ],
+  "summary": "OneCLI is an open-source vault, written in Rust, for credentials that AI agents use. The project is published on GitHub as onecli/onecli.",
+  "key_points": [
+    "OneCLI stores keys used by AI agents",
+    "It is open-source and built in Rust",
+    "The repo is onecli/onecli on GitHub"
+  ],
+  "why_it_matters": "A dedicated vault helps keep agent credentials managed and less exposed.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open credential vaulting for agents supports safer key handling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/onecli/onecli",
@@ -30,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:46Z"
 }

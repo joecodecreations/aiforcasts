@@ -1,13 +1,29 @@
 {
   "id": "s-95bad04c920c",
   "slug": "moltworker-a-self-hosted-personal-ai-agent-minus-the-minis",
-  "title": "Moltworker: a self-hosted personal AI agent, minus the minis",
+  "title": "Cloudflare introduces Moltworker to self-host Moltbot without extra hardware",
   "date": "2026-01-29T14:43:07Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cloudflare",
+    "moltworker",
+    "moltbot",
+    "clawdbot",
+    "sandbox sdk"
+  ],
+  "summary": "Cloudflare has introduced Moltworker, a middleware Worker and set of adapted scripts that let users run the personal AI agent Moltbot, previously known as Clawdbot, on Cloudflare's Sandbox SDK and Developer Platform APIs. According to the Cloudflare Blog, the setup enables self-hosting an AI personal assistant without purchasing dedicated hardware.",
+  "key_points": [
+    "Moltworker combines a middleware Worker with adapted scripts to run Moltbot",
+    "Moltbot was previously known as Clawdbot and acts as a personal AI agent",
+    "The setup uses Cloudflare's Sandbox SDK and Developer Platform APIs without requiring new hardware"
+  ],
+  "why_it_matters": "Running personal AI agents on serverless developer platforms lowers the hardware barrier for users who want self-hosted assistants.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Cheaper, hardware-free self-hosting makes personal AI agents more accessible and user-controlled.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.cloudflare.com/moltworker-self-hosted-ai-agent/",
@@ -30,6 +46,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:40Z"
 }

@@ -1,15 +1,28 @@
 {
   "id": "s-49759341cb0e",
   "slug": "show-hn-vibium-browser-automation-for-ai-and-humans-by-selenium-s",
-  "title": "Show HN: Vibium – Browser automation for AI and humans, by Selenium's creator",
+  "title": "Vibium offers browser automation for AI and humans from Selenium's creator",
   "date": "2025-12-24T17:49:02Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "vibium",
+    "selenium",
+    "github",
+    "vibiumdev"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Selenium's creator has released Vibium on GitHub as a browser automation tool built for both AI systems and human users. According to the VibiumDev/vibium repository, the open-source project functions as a verification layer for coding agents.",
+  "key_points": [
+    "Vibium provides browser automation designed for AI agents and human users",
+    "The project was created by the creator of Selenium",
+    "GitHub lists VibiumDev/vibium as a verification layer for coding agents"
+  ],
+  "why_it_matters": "A dedicated browser verification layer helps developers test and validate web applications built or modified by coding agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source verification tooling helps make coding agents more reliable and easier to test.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/VibiumDev/vibium",
@@ -32,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:44Z"
 }

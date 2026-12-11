@@ -1,17 +1,20 @@
 {
   "id": "s-8579cea8e501",
   "slug": "an-ai-coding-agent-used-to-write-code-needs-to-reduce-your-maintenance",
-  "title": "An AI coding agent, used to write code, needs to reduce your maintenance costs",
+  "title": "AI coding agents should cut software maintenance costs",
   "date": "2026-05-10T23:39:55Z",
   "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A piece on jamesshore.com argues that an AI coding agent used to write code should also lower ongoing maintenance costs. The author frames cost reduction after generation as a core requirement for such tools.",
+  "key_points": [
+    "jamesshore.com says AI coding agents must cut maintenance costs",
+    "The focus is agents used to write code, not only first drafts"
+  ],
+  "why_it_matters": "Buyers of coding agents need tools that lower long-term upkeep, not only speed first drafts.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Focuses on making AI coding agents genuinely useful by lowering long-term software maintenance burdens",
+    "score": 15,
+    "why": "Frames coding agents around lower maintenance costs for software teams.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

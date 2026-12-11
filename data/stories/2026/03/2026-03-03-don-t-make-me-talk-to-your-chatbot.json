@@ -1,13 +1,22 @@
 {
   "id": "s-7e7a00f1f1e0",
   "slug": "don-t-make-me-talk-to-your-chatbot",
-  "title": "Don't make me talk to your chatbot",
+  "title": "Writer pushes back against being forced to interact with chatbots",
   "date": "2026-03-03T22:24:06Z",
-  "category": "products",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on raymyers.org argues that while individuals are free to use chatbots themselves, they should not expect other people to engage with their chatbots on their behalf.",
+  "key_points": [
+    "The post on raymyers.org objects to delegating human communication to chatbots",
+    "The author distinguishes between personal chatbot use and imposing chatbots on others"
+  ],
+  "why_it_matters": "Growing friction over automated messaging shows that social norms around AI intermediaries remain unsettled.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Unwanted chatbot intermediaries can degrade everyday human communication.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://raymyers.org/post/dont-make-me-talk-to-your-chatbot/",
@@ -30,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:54Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-6b10c6d79e07",
   "slug": "universal-claude-md-cut-claude-output-tokens",
-  "title": "Universal Claude.md – cut Claude output tokens",
+  "title": "Drop-in CLAUDE.md file aims to cut Claude output tokens",
   "date": "2026-03-31T01:23:34Z",
   "category": "open-source",
   "tags": [
-    "claude"
+    "claude",
+    "github",
+    "drona23"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called claude-token-efficient offers a single CLAUDE.md configuration file intended to make Claude's answers more concise. The drop-in file reduces output verbosity during heavy workflows without requiring code changes.",
+  "key_points": [
+    "The claude-token-efficient repository provides a single drop-in CLAUDE.md file",
+    "It aims to keep Claude responses terse and cut output tokens without code changes"
+  ],
+  "why_it_matters": "Simpler ways to trim model verbosity can help developers lower token usage and speed up heavy AI workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open community tools that reduce token waste make AI workflows more efficient.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/drona23/claude-token-efficient",
@@ -32,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

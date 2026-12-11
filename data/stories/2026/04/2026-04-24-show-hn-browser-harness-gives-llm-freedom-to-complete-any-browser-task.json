@@ -1,22 +1,28 @@
 {
   "id": "s-60872f7499e5",
   "slug": "show-hn-browser-harness-gives-llm-freedom-to-complete-any-browser-task",
-  "title": "Show HN: Browser Harness – Gives LLM freedom to complete any browser task",
+  "title": "Browser Harness lets LLMs complete tasks in a real Chrome browser",
   "date": "2026-04-24T14:31:38Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "browser harness",
+    "claude code",
     "codex",
-    "cursor"
+    "cursor",
+    "chrome",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Browser Harness is an MIT-licensed open-source project that lets Claude Code, Codex, or Cursor control a user's real Chrome while signed in as that user. According to GitHub, the browser-use/browser-harness project sets up with a single prompt. It is meant to give language models room to finish browser work on their own.",
+  "key_points": [
+    "Open-source MIT tool for LLM-driven Chrome browser tasks",
+    "Works with Claude Code, Codex, and Cursor",
+    "Setup described as a single prompt via browser-use/browser-harness"
+  ],
+  "why_it_matters": "Developers can let coding agents act in a real logged-in browser without custom automation.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Open-source harness expands general-purpose browser automation for AI agents",
+    "why": "Open-source MIT tool widens access to real-browser agent automation",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:52Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-684cc5497ea2",
   "slug": "claude-ai-and-api-unavailable-fixed",
-  "title": "Claude.ai and API unavailable [fixed]",
+  "title": "Anthropic resolves outage affecting Claude.ai and its API",
   "date": "2026-04-30T01:21:03Z",
   "category": "products",
   "tags": [
+    "anthropic",
+    "claude.ai",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported an outage that made both Claude.ai and the Claude API unavailable. According to Anthropic's status page, the disruption has since been resolved.",
+  "key_points": [
+    "Both the Claude.ai web service and the Claude API experienced downtime",
+    "Anthropic marked the service disruption as fixed on its status page"
+  ],
+  "why_it_matters": "Outages affecting both consumer chat interfaces and developer APIs interrupt workflows for teams relying on hosted AI services.",
   "outlook": {
     "side": "bad",
-    "score": -10,
-    "why": "Service outage disrupted access to AI tools, though the issue was resolved",
+    "score": -5,
+    "why": "A temporary outage across Claude.ai and its API highlights reliability risks for hosted AI services.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:59Z"
 }

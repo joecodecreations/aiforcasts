@@ -1,14 +1,25 @@
 {
   "id": "s-2eef94c06f28",
   "slug": "introduction-to-diffusion-models-for-machine-learning",
-  "title": "Introduction to Diffusion Models for Machine Learning",
+  "title": "Introduction to diffusion models for machine learning",
   "date": "2022-05-12T15:44:13Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "assemblyai",
+    "diffusion models"
+  ],
+  "summary": "AssemblyAI published a guide introducing diffusion models for machine learning. The piece presents diffusion models as a major recent advance and explains how they work in plain terms.",
+  "key_points": [
+    "AssemblyAI released an introductory guide to diffusion models",
+    "Guide is aimed at machine learning learners and practitioners"
+  ],
+  "why_it_matters": "Practitioners get a clearer on-ramp to using diffusion methods in real projects.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clear teaching lowers the barrier to using diffusion models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.assemblyai.com/blog/diffusion-models-for-machine-learning-introduction/",
@@ -31,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:19Z"
 }

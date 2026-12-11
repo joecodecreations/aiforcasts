@@ -1,13 +1,24 @@
 {
   "id": "s-ebda9eb1cabc",
   "slug": "the-ai-great-leap-forward",
-  "title": "The AI Great Leap Forward",
+  "title": "Essay compares top-down corporate AI mandates to 1958 steel quotas",
   "date": "2026-04-08T20:10:51Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "mao"
+  ],
+  "summary": "An essay from Han, Not Solo compares modern top-down AI mandates to Mao's 1958 directive ordering villages to produce steel. The piece argues that both efforts follow a similar pattern of mandated output with poor results.",
+  "key_points": [
+    "Han, Not Solo likens current top-down AI mandates to Mao's 1958 village steel production campaign",
+    "The essay argues that forced adoption directives produce a comparable pattern of ineffective outcomes"
+  ],
+  "why_it_matters": "Criticism of top-down AI mandates highlights growing skepticism inside organizations about forcing AI adoption without clear practical value.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Top-down AI mandates risk wasting resources on low-value outputs rather than solving real problems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://leehanchung.github.io/blogs/2026/04/05/the-ai-great-leap-forward/",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:23Z"
 }

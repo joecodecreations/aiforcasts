@@ -1,20 +1,25 @@
 {
   "id": "s-b132d6e82861",
   "slug": "i-think-anthropic-and-openai-have-found-product-market-fit",
-  "title": "I think Anthropic and OpenAI have found product-market fit",
+  "title": "Simon Willison argues Anthropic and OpenAI have found product-market fit",
   "date": "2026-05-27T16:39:13Z",
   "category": "companies",
   "tags": [
     "anthropic",
-    "openai"
+    "openai",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post by Simon Willison, Anthropic and OpenAI appear to have achieved product-market fit. Willison notes strong rumors that Anthropic is nearing its first profitable quarter, alongside reports of companies surprised by rising large language model bills from heavy usage.",
+  "key_points": [
+    "Simon Willison says Anthropic and OpenAI appear to have reached product-market fit",
+    "Anthropic is rumored to be approaching its first profitable quarter",
+    "Some companies are reportedly surprised by how high their LLM usage bills have grown"
+  ],
+  "why_it_matters": "Growing enterprise spending and potential profitability at major labs signal sustained commercial demand for AI models.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Sustained product-market fit suggests AI tools are delivering practical value to users",
+    "score": 10,
+    "why": "Strong customer demand suggests AI tools are delivering practical value worth paying for.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +40,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:13Z"
 }

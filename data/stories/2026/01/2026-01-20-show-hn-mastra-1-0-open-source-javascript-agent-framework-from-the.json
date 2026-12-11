@@ -1,13 +1,28 @@
 {
   "id": "s-355f618a5db3",
   "slug": "show-hn-mastra-1-0-open-source-javascript-agent-framework-from-the",
-  "title": "Show HN: Mastra 1.0, open-source JavaScript agent framework from the Gatsby devs",
+  "title": "Gatsby developers release Mastra 1.0 open-source JavaScript agent framework",
   "date": "2026-01-20T16:38:56Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mastra",
+    "gatsby",
+    "github",
+    "typescript",
+    "javascript"
+  ],
+  "summary": "Developers behind Gatsby have released Mastra 1.0, an open-source JavaScript and TypeScript framework for building AI applications and agents. The project is hosted on GitHub under the mastra-ai/mastra repository.",
+  "key_points": [
+    "Mastra 1.0 is an open-source TypeScript and JavaScript framework for AI agents",
+    "The project was created by the developers behind Gatsby and is hosted on GitHub"
+  ],
+  "why_it_matters": "Open-source TypeScript frameworks lower the barrier for web developers building production AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "An open-source agent framework broadens developer access to building AI applications.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/mastra-ai/mastra",
@@ -30,6 +45,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:57Z"
 }

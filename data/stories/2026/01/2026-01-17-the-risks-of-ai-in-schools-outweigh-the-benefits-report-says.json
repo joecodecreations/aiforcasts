@@ -1,13 +1,22 @@
 {
   "id": "s-2e3d6c97234f",
   "slug": "the-risks-of-ai-in-schools-outweigh-the-benefits-report-says",
-  "title": "The Risks of AI in Schools Outweigh the Benefits, Report Says",
+  "title": "Report finds AI in schools does more harm than good",
   "date": "2026-01-17T12:59:35Z",
-  "category": "safety",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to NPR, a report concludes classroom AI brings more downsides than upsides for students and schools. Coverage centers on how educators weigh those tradeoffs.",
+  "key_points": [
+    "NPR covers a report on classroom AI tradeoffs",
+    "Report concludes school AI downsides exceed upsides"
+  ],
+  "why_it_matters": "Educators and parents must weigh classroom AI tools against reported harms to students.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Report finds school AI harms outweigh gains for students",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.npr.org/2026/01/14/nx-s1-5674741/ai-schools-education",
@@ -26,6 +35,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:18Z"
 }

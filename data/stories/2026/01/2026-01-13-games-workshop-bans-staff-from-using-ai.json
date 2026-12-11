@@ -3,11 +3,23 @@
   "slug": "games-workshop-bans-staff-from-using-ai",
   "title": "Games Workshop bans staff from using AI",
   "date": "2026-01-13T20:45:43Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "games workshop",
+    "warhammer"
+  ],
+  "summary": "Games Workshop, the Warhammer company, has barred AI from content production and design work. According to IGN, its senior managers are not enthusiastic about the technology.",
+  "key_points": [
+    "Games Workshop barred AI from content production and design",
+    "IGN reports senior managers are not enthusiastic about the technology"
+  ],
+  "why_it_matters": "A major tabletop brand is keeping human creators in charge of design and published content.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Company keeps human authorship central in creative production",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ign.com/articles/warhammer-maker-games-workshop-bans-its-staff-from-using-ai-in-its-content-or-designs-says-none-of-its-senior-managers-are-currently-excited-about-the-tech",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:06Z"
 }

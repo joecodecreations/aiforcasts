@@ -1,16 +1,24 @@
 {
   "id": "s-914e9c1dc3d7",
   "slug": "vibe-coded-lovable-hosted-app-littered-with-basic-flaws-exposed-18k",
-  "title": "Vibe coded Lovable-hosted app littered with basic flaws exposed 18K users",
+  "title": "Flaws in Lovable-hosted app exposed 18,000 users",
   "date": "2026-02-27T16:48:02Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "vibe-coding",
     "lovable"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An application built with vibe coding and hosted on Lovable contained basic security flaws that exposed 18,000 users, according to The Register. The report raises the issue of whether responsibility lies with coding platforms or with developers who overlook security warnings.",
+  "key_points": [
+    "Basic security flaws in a Lovable-hosted app exposed 18,000 users",
+    "The Register notes debate over whether platforms or developers who ignore warnings are responsible"
+  ],
+  "why_it_matters": "Rapidly generated apps with unaddressed security flaws can expose user data and increase risks for teams adopting AI coding platforms.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Basic security flaws in AI-built apps led to the exposure of 18,000 users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2026/02/27/lovable_app_vulnerabilities/",
@@ -33,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:30Z"
 }

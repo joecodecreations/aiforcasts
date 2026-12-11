@@ -1,13 +1,27 @@
 {
   "id": "s-cba2028b5d86",
   "slug": "john-carmack-about-open-source-and-anti-ai-activists",
-  "title": "John Carmack about open source and anti-AI activists",
+  "title": "John Carmack questions overlap between open source and anti-AI activism",
   "date": "2026-03-13T17:51:34Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "john carmack",
+    "gpl",
+    "x"
+  ],
+  "summary": "In a post on X, John Carmack said he struggles to reconcile the overlap between open-source advocates and anti-AI activists. Carmack noted that he released more than 1 million lines of open-source code as a gift to the public, adding that he had previously argued it would strengthen communities and that the GPL license would prevent exploitation.",
+  "key_points": [
+    "John Carmack questioned the overlap between open-source supporters and anti-AI activists on X",
+    "He stated that his 1 million-plus lines of open-source code were intended as a gift",
+    "Carmack referenced past arguments that open source strengthens communities under the GPL license"
+  ],
+  "why_it_matters": "Carmack's remarks highlight a growing tension within the open-source software community over how publicly shared code is used by AI systems.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public debate over open-source licensing and AI helps clarify community norms around shared software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/id_aa_carmack/status/2032460578669691171",
@@ -30,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:37Z"
 }

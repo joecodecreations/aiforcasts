@@ -1,16 +1,26 @@
 {
   "id": "s-a285bc8aa2d7",
   "slug": "system-card-claude-mythos-preview",
-  "title": "System Card: Claude Mythos Preview",
+  "title": "Anthropic publishes system card for Claude Mythos Preview",
   "date": "2026-04-07T18:18:36Z",
   "category": "models",
   "tags": [
-    "claude-mythos",
-    "claude"
+    "anthropic",
+    "claude mythos preview",
+    "project glasswing"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic released a system card for Claude Mythos Preview on April 7, 2026, according to the company. The publication is linked to Project Glasswing, an effort focused on securing critical software, and to an assessment of the model's cybersecurity capabilities.",
+  "key_points": [
+    "Anthropic published the system card for Claude Mythos Preview",
+    "The release connects to Project Glasswing and a cybersecurity capability assessment"
+  ],
+  "why_it_matters": "System cards give developers, security teams, and regulators a documented reference on how a new model is evaluated before wider use.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Publishing a system card alongside cybersecurity evaluations supports transparency and safer model deployment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www-cdn.anthropic.com/53566bf5440a10affd749724787c8913a2ae0841.pdf",
@@ -29,6 +39,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:39Z"
 }

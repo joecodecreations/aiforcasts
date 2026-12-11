@@ -3,11 +3,22 @@
   "slug": "the-influentists-ai-hype-without-proof",
   "title": "The Influentists: AI hype without proof",
   "date": "2026-01-14T20:54:39Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "influentists"
+  ],
+  "summary": "A post on A journey into a wild pointer argues that social hype is crowding out technical rigor in AI. It frames Influentists as voices pushing AI claims without proof.",
+  "key_points": [
+    "Essay criticizes AI promotion that lacks supporting evidence",
+    "Author says social hype is eroding technical rigor"
+  ],
+  "why_it_matters": "Buyers and builders who chase unproven claims risk misjudging what AI systems can actually do.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Hype without evidence weakens trust and technical standards",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://carette.xyz/posts/influentists/",
@@ -26,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

@@ -1,17 +1,24 @@
 {
   "id": "s-e16cedd082e5",
   "slug": "running-local-llms-offline-on-a-ten-hour-flight",
-  "title": "Running local LLMs offline on a ten-hour flight",
+  "title": "Running local LLMs offline on a 10-hour flight",
   "date": "2026-04-27T13:05:59Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "deploy live",
+    "hacker news",
+    "cloud next"
+  ],
+  "summary": "A post on Deploy Live documents the experience of running local large language models offline during a 10-hour flight after Cloud Next. The article gained traction on Hacker News, where it drew more than 100 comments and mixed reactions from readers.",
+  "key_points": [
+    "A Deploy Live post details running local language models without internet access on a 10-hour flight",
+    "The write-up surpassed 100 comments on Hacker News with a mix of reactions"
+  ],
+  "why_it_matters": "Practical tests of offline local models show how developers are exploring ways to use AI without cloud connectivity.",
   "outlook": {
     "side": "good",
-    "score": 32,
-    "why": "Offline local LLMs on a flight show private, accessible AI without cloud dependence",
+    "score": 15,
+    "why": "Running models locally offline improves user autonomy, privacy, and access without relying on cloud providers.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:36Z"
 }

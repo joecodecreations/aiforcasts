@@ -1,14 +1,25 @@
 {
   "id": "s-76c2b27ba41f",
   "slug": "i-built-an-open-source-ai-powered-solar-panel-that-s-95-optimal",
-  "title": "I built an open-source, AI-powered solar panel that's 95% optimal",
+  "title": "Open-source AI solar panel reaches 95% of optimal output",
   "date": "2022-04-28T19:33:40Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "jack o'grady"
+  ],
+  "summary": "An open-source project uses reinforcement learning to steer a dual-axis solar panel and reports 95% of optimal energy production. A softmax actor-critic agent trains in a simulated, dynamic lighting setting built from real power data, without a fixed panel model.",
+  "key_points": [
+    "A dual-axis solar panel is optimized with reinforcement learning",
+    "The open-source system reaches 95% of optimal energy output",
+    "A softmax actor-critic trains on simulated lighting from real power data"
+  ],
+  "why_it_matters": "Open tools that raise solar yield can help builders extract more energy from panels.",
+  "outlook": {
+    "side": "good",
+    "score": 35,
+    "why": "Open-source RL near optimal solar output supports cleaner energy use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.jackogrady.me/reinforcement-learning-solar/research-summary",
@@ -31,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

@@ -1,17 +1,29 @@
 {
   "id": "s-caeb3fb41224",
   "slug": "900k-users-compromised-chrome-extensions-steal-chatgpt-and-deepseek",
-  "title": "900K Users Compromised: Chrome Extensions Steal ChatGPT and DeepSeek Conversations",
+  "title": "Chrome extensions steal ChatGPT and DeepSeek chats from 900K users",
   "date": "2025-12-30T11:08:03Z",
-  "category": "hacking",
+  "category": "security",
   "tags": [
+    "ox security",
     "chatgpt",
     "deepseek",
+    "chrome",
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OX Security reported malicious Chrome extensions that stole ChatGPT and DeepSeek conversations from 900K users. The firm said one of those extensions had received Google's Featured badge.",
+  "key_points": [
+    "Malicious Chrome extensions stole ChatGPT and DeepSeek conversations",
+    "OX Security says 900K users were affected",
+    "One extension held Google's Featured badge"
+  ],
+  "why_it_matters": "Browser users of ChatGPT and DeepSeek risk having private chats stolen by tainted extensions.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "Malware stole AI chats from hundreds of thousands of users",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ox.security/blog/malicious-chrome-extensions-steal-chatgpt-deepseek-conversations/",
@@ -34,6 +46,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

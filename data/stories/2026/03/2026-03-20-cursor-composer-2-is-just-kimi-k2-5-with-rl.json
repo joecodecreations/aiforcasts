@@ -1,18 +1,28 @@
 {
   "id": "s-6d011107779d",
   "slug": "cursor-composer-2-is-just-kimi-k2-5-with-rl",
-  "title": "Cursor Composer 2 is just Kimi K2.5 with RL",
+  "title": "Cursor Composer 2 linked to Kimi K2.5 with RL",
   "date": "2026-03-20T09:41:51Z",
   "category": "models",
   "tags": [
     "cursor",
-    "kimi-k2.5",
-    "kimi",
-    "openai"
+    "composer 2",
+    "kimi k2.5",
+    "anysphere"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X says checking Cursor's OpenAI base URL turned up a model path under accounts/anysphere/models named kimi-k2p5-rl-0317-s515-fast. The author claims Composer 2 is Kimi K2.5 with reinforcement learning and should have a clearer model ID.",
+  "key_points": [
+    "Cursor model path lists kimi-k2p5-rl under anysphere accounts",
+    "Claim ties Composer 2 to Kimi K2.5 with RL",
+    "Author urges renaming the model ID"
+  ],
+  "why_it_matters": "Developers picking coding models need accurate names for what Cursor is actually running.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clearer model identity helps users know what they run",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/fynnso/status/2034706304875602030",
@@ -35,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:42Z"
 }

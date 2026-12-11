@@ -15,6 +15,12 @@
     "The approach lowers generation latency by up to 14.5x without losing quality"
   ],
   "why_it_matters": "Faster inference with KV caching makes diffusion language models more practical for teams looking for alternatives to standard autoregressive text generation.",
+  "outlook": {
+    "side": "good",
+    "score": 42,
+    "why": "Post-training method cuts diffusion LM latency up to 14x without quality loss",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.together.ai/blog/consistency-diffusion-language-models",

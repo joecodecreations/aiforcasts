@@ -1,14 +1,29 @@
 {
   "id": "s-613a4af0188f",
   "slug": "cogvideo-large-scale-pretraining-for-text-to-video-generation-via",
-  "title": "CogVideo: Large-Scale Pretraining for Text-to-Video Generation via Transformers",
+  "title": "CogVideo: large-scale pretraining for text-to-video generation via transformers",
   "date": "2022-05-30T18:10:43Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "open-source",
+  "tags": [
+    "cogvideo",
+    "cogvideox",
+    "zai-org",
+    "transformers",
+    "github"
+  ],
+  "summary": "GitHub hosts CogVideo from zai-org, framed as large-scale transformer pretraining for text-to-video generation. The project also references CogVideoX from 2024 and CogVideo from ICLR 2023 for text and image to video work.",
+  "key_points": [
+    "CogVideo uses transformer pretraining for text-to-video generation",
+    "The project is hosted on GitHub under zai-org",
+    "Related work includes CogVideoX from 2024 and CogVideo at ICLR 2023"
+  ],
+  "why_it_matters": "Open text-to-video models give builders another path to generate video from language.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open text-to-video release expands generative tools available to builders.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/THUDM/CogVideo",
@@ -31,6 +46,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:30Z"
 }

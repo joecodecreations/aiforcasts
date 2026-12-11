@@ -1,15 +1,28 @@
 {
   "id": "s-de23dbe962e7",
   "slug": "meta-s-omnilingual-mt-for-1-600-languages",
-  "title": "Meta's Omnilingual MT for 1,600 Languages",
+  "title": "Meta's omnilingual MT covers 1,600 languages",
   "date": "2026-03-18T05:00:18Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "meta"
+    "meta",
+    "meta ai",
+    "omnilingual mt",
+    "nllb"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta AI says its Omnilingual MT system reaches 1,600 languages. Earlier No Language Left Behind work had shown that strong machine translation could cover 200 languages.",
+  "key_points": [
+    "Meta Omnilingual MT targets 1,600 languages",
+    "Earlier NLLB work scaled translation quality to 200 languages",
+    "Announcement comes from Meta AI"
+  ],
+  "why_it_matters": "Broader language coverage can make translation tools useful for many more communities and products.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Expanding translation to 1,600 languages widens useful access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ai.meta.com/research/publications/omnilingual-mt-machine-translation-for-1600-languages/?_fb_noscript=1",
@@ -28,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:02Z"
 }

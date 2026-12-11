@@ -1,0 +1,34 @@
+{
+  "id": "s-58422ded2370",
+  "slug": "gpts-a-new-approach-to-autoregressive-models",
+  "title": "σ-GPTs: A new approach to autoregressive models",
+  "date": "2024-06-07T13:12:31Z",
+  "category": "research",
+  "tags": [
+    "gpt"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2404.09562",
+      "title": "σ-GPTs: A new approach to autoregressive models",
+      "publisher": "arXiv",
+      "date": "2024-06-07T13:12:31Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "40608413",
+    "hn_points": 293,
+    "hn_comments": 93,
+    "feed_ids": [],
+    "description": "Autoregressive models, such as the GPT family, use a fixed order, usually left-to-right, to generate sequences. However, this is not a necessity. In this paper, we challenge this assumption and show that by simply adding a positional encoding for the output, this order can be modulated on-the-fly per-sample which offers key advantageous properties. It allows for the sampling of and conditioning…"
+  },
+  "importance": 42,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:21:18Z"
+}

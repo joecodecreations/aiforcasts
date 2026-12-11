@@ -1,21 +1,27 @@
 {
   "id": "s-a5cd38737611",
   "slug": "qwen-3-7-preview",
-  "title": "Qwen 3.7 Preview",
+  "title": "Alibaba brings Qwen 3.7 Preview models to Arena",
   "date": "2026-05-18T16:24:11Z",
   "category": "models",
   "tags": [
-    "qwen3.7",
-    "qwen",
-    "alibaba"
+    "alibaba",
+    "qwen 3.7",
+    "qwen3.7-max-preview",
+    "qwen3.7-plus-preview",
+    "arena"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Alibaba has placed Qwen3.7-Max-Preview and Qwen3.7-Plus-Preview on Arena ahead of the broader Qwen3.7 series release, according to a post on X. The post also notes that Alibaba ranks 6th among labs in Text and 5th in Vision.",
+  "key_points": [
+    "Qwen3.7-Max-Preview and Qwen3.7-Plus-Preview are now available on Arena",
+    "Alibaba ranks 6th in Text and 5th in Vision among labs, according to the X post",
+    "Full releases of the Qwen3.7 series models are planned"
+  ],
+  "why_it_matters": "Preview access on Arena lets developers and users test Alibaba's upcoming Qwen3.7 models before their full release.",
   "outlook": {
     "side": "good",
-    "score": 22,
-    "why": "Qwen model preview continues open-weight model family progress",
+    "score": 15,
+    "why": "New model previews expand competition and give users more options across text and vision tasks.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

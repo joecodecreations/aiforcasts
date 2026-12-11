@@ -1,19 +1,25 @@
 {
   "id": "s-42d64f92ad88",
   "slug": "openai-s-response-to-the-axios-developer-tool-compromise",
-  "title": "OpenAI's response to the Axios developer tool compromise",
+  "title": "OpenAI responds to the Axios developer tool compromise",
   "date": "2026-04-23T00:45:01Z",
-  "category": "hacking",
+  "category": "security",
   "tags": [
-    "openai"
+    "openai",
+    "axios",
+    "macos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has answered a supply chain attack tied to the Axios developer tool by rotating macOS code signing certificates and shipping app updates. In its response, the company confirms that user data was not compromised. The steps cover certificate rotation and refreshed applications for affected users.",
+  "key_points": [
+    "OpenAI rotated macOS code signing certificates after the Axios incident",
+    "Affected apps received updates from the company",
+    "OpenAI reports that no user data was compromised"
+  ],
+  "why_it_matters": "Certificate rotation and intact user data reduce fallout for people running OpenAI apps on Mac.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Vendor response to a developer-tool compromise centers on remediation after a security incident",
+    "score": 25,
+    "why": "Fast certificate rotation and no user data loss limit harm.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:08Z"
 }

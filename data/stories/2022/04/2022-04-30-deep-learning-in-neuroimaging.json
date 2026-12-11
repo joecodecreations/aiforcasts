@@ -1,14 +1,24 @@
 {
   "id": "s-c53ef2f48ba1",
   "slug": "deep-learning-in-neuroimaging",
-  "title": "Deep Learning in Neuroimaging",
+  "title": "Deep learning in neuroimaging",
   "date": "2022-04-30T17:37:29Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "biology",
+  "tags": [
+    "neuroimaging"
+  ],
+  "summary": "The Gradient published an introduction to distinctive traits of neuroimaging data and how deep learning algorithms can use those traits.",
+  "key_points": [
+    "The Gradient covers deep learning applied to neuroimaging data",
+    "The piece highlights distinctive properties of neuroimaging datasets"
+  ],
+  "why_it_matters": "Clearer methods for neuroimaging data help researchers and clinicians apply deep learning in medicine.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Guidance on deep learning for brain imaging supports medical research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thegradient.pub/the-role-of-deep-learning-in-understanding-neuroimaging-data/",
@@ -31,6 +41,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:22:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:24Z"
 }

@@ -1,14 +1,24 @@
 {
   "id": "s-f399e5750960",
   "slug": "ai-can-t-tell-you-it-s-lying-if-it-thinks-it-s-telling-the-truth",
-  "title": "AI can't tell you it's lying if it thinks it's telling the truth",
+  "title": "AI cannot report a lie when it treats the output as true",
   "date": "2022-04-25T10:00:34Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "safety",
+  "tags": [
+    "the register"
+  ],
+  "summary": "A report from The Register examines why machine learning systems cannot alert users to falsehoods when the models treat their own outputs as accurate. The article highlights the difficulty of knowing what happens inside machine learning systems.",
+  "key_points": [
+    "The Register reported on machine learning systems unable to flag their own false outputs",
+    "The piece notes that observers lack visibility into how models form those outputs"
+  ],
+  "why_it_matters": "Teams deploying AI systems cannot rely on models to self-report errors when those models lack awareness of falsehoods.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Opaque models that cannot recognize or flag their own false outputs increase reliability and safety risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2022/04/25/machine_learning_verification/",
@@ -31,6 +41,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:50Z"
 }

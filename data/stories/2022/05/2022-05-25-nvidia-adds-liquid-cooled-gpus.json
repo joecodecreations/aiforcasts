@@ -6,12 +6,21 @@
   "category": "hardware",
   "tags": [
     "nvidia",
-    "data-centers"
+    "a100"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "NVIDIA has released a liquid-cooled A100 PCIe GPU for mainstream servers. The company presents it as the start of a GPU lineup aimed at high-performance, greener data centers, citing customer demand.",
+  "key_points": [
+    "A liquid-cooled A100 PCIe GPU targets mainstream servers",
+    "NVIDIA frames the card as first in a greener data-center lineup",
+    "Demand for high-performance, lower-impact server hardware drove the move"
+  ],
+  "why_it_matters": "Server operators get another cooling option that may cut data-center energy use while running demanding AI workloads.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Greener cooling for high-performance servers supports more efficient AI compute.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blogs.nvidia.com/blog/2022/05/23/liquid-cooled-gpus-computex/",
@@ -34,6 +43,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:05Z"
 }

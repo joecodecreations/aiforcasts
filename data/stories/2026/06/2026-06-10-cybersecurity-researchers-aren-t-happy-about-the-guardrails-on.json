@@ -1,19 +1,23 @@
 {
   "id": "s-f302bd83d75d",
   "slug": "cybersecurity-researchers-aren-t-happy-about-the-guardrails-on",
-  "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
+  "title": "Cybersecurity researchers criticize guardrails on Anthropic's Fable",
   "date": "2026-06-10T16:42:00Z",
   "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "fable"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cybersecurity researchers have voiced frustration with the safety restrictions on Anthropic's new Fable model, according to TechCrunch. They say the model's guardrails are too restrictive to support cybersecurity work.",
+  "key_points": [
+    "Anthropic's new Fable model faces pushback from cybersecurity researchers",
+    "Researchers say its guardrails are too strict for cybersecurity tasks"
+  ],
+  "why_it_matters": "Overly strict safety filters can limit how security professionals use AI models to find and fix vulnerabilities.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Overly restrictive model guardrails are frustrating cybersecurity researchers working on defensive security",
+    "score": -10,
+    "why": "Overly restrictive guardrails can hinder legitimate defensive cybersecurity research and vulnerability testing.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

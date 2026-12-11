@@ -1,13 +1,24 @@
 {
   "id": "s-6e6100a8adf5",
   "slug": "designing-ai-for-disruptive-science",
-  "title": "Designing AI for Disruptive Science",
+  "title": "Asimov Press examines designing AI for disruptive science",
   "date": "2026-03-23T18:19:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "asimov.press"
+  ],
+  "summary": "An article from asimov.press explores how to design AI systems for disruptive scientific progress. According to the publication, simply scaling up AI models will not automatically produce major scientific breakthroughs.",
+  "key_points": [
+    "Asimov Press published an essay on designing AI for disruptive science",
+    "The piece argues that scaling AI alone will not automatically yield major scientific shifts"
+  ],
+  "why_it_matters": "Researchers and labs aiming for scientific breakthroughs may need new system designs rather than relying solely on larger models.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Focusing on deliberate AI design for science could help produce more meaningful scientific discoveries.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.asimov.press/p/ai-science",
@@ -30,6 +41,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:27Z"
 }

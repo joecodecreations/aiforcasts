@@ -1,17 +1,23 @@
 {
   "id": "s-77f105a7b827",
   "slug": "my-homelab-ai-dev-platform",
-  "title": "My Homelab AI Dev Platform",
+  "title": "Developer details self-hosted homelab AI development platform",
   "date": "2026-06-15T15:09:40Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "opencode web",
+    "gitops"
+  ],
+  "summary": "A post on rsgm.dev describes building a personal homelab AI development platform by self-hosting OpenCode Web to manage homelab changes through a GitOps workflow.",
+  "key_points": [
+    "The author self-hosts OpenCode Web as part of a personal homelab AI development setup",
+    "The platform applies GitOps practices to manage homelab infrastructure changes"
+  ],
+  "why_it_matters": "Self-hosted setups show how individual developers can run AI coding tools locally to automate their own infrastructure.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Homelab open AI platform expands local, self-hosted developer access",
+    "score": 10,
+    "why": "Self-hosted AI development tools give individuals more control and lower-cost access to automation.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-41209e9b578a",
   "slug": "ai-subscriptions-are-a-ticking-time-bomb-for-enterprise",
-  "title": "AI subscriptions are a ticking time bomb for enterprise",
+  "title": "State of AI warns enterprise AI subscriptions face pricing risks",
   "date": "2026-05-17T11:49:31Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "state of ai"
+  ],
+  "summary": "According to State of AI, enterprise AI subscriptions pose a looming risk for corporate buyers. The publication asserts that every AI lab is currently losing money while serving business customers and is doing so intentionally.",
+  "key_points": [
+    "State of AI argues that all AI labs are currently losing money serving enterprise customers",
+    "The report claims labs are intentionally subsidizing enterprise AI subscriptions"
+  ],
+  "why_it_matters": "If AI labs are intentionally operating at a loss, enterprise buyers could face steep price increases once subsidies end.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Warns of unsustainable enterprise AI pricing and financial risk from subscription lock-in",
+    "score": -15,
+    "why": "Unsustainable enterprise pricing could lead to sudden cost spikes and market instability.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:41Z"
 }

@@ -1,15 +1,25 @@
 {
   "id": "s-41f992e468a8",
   "slug": "amazon-holds-engineering-meeting-following-ai-related-outages",
-  "title": "Amazon holds engineering meeting following AI-related outages",
+  "title": "Amazon holds engineering meeting after AI-related outages",
   "date": "2026-03-10T05:07:59Z",
   "category": "companies",
   "tags": [
     "amazon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Financial Times report says Amazon convened an engineering meeting after outages linked to AI.",
+  "key_points": [
+    "Amazon held an engineering meeting after the incidents",
+    "The outages were described as AI-related",
+    "Coverage comes from the Financial Times"
+  ],
+  "why_it_matters": "AI-linked downtime at Amazon raises reliability questions for teams that depend on its services.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI-related outages signal operational risk in large production systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/7cab4ec7-4712-4137-b602-119a44f771de",
@@ -28,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:56Z"
 }

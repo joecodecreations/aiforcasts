@@ -1,13 +1,26 @@
 {
   "id": "s-138e04df7ce4",
   "slug": "show-hn-yolobox-run-ai-coding-agents-with-full-sudo-without-nuking-home",
-  "title": "Show HN: Yolobox – Run AI coding agents with full sudo without nuking home dir",
+  "title": "Yolobox lets AI coding agents run with sudo while protecting home directories",
   "date": "2026-01-12T18:34:02Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "yolobox",
+    "github",
+    "finbarr"
+  ],
+  "summary": "Yolobox is an open-source project on GitHub by finbarr that lets developers run AI coding agents with full sudo permissions while keeping their home directory isolated from accidental deletion.",
+  "key_points": [
+    "Yolobox grants AI coding agents full sudo access in an isolated setup",
+    "The GitHub tool by finbarr prevents agents from erasing the user's home directory"
+  ],
+  "why_it_matters": "Sandboxing tools like Yolobox let developers give autonomous coding agents broader system permissions without risking personal files.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source sandboxing makes running autonomous AI coding agents safer for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/finbarr/yolobox",
@@ -30,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

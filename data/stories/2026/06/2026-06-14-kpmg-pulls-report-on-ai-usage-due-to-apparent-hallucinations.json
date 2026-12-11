@@ -4,14 +4,19 @@
   "title": "KPMG pulls report on AI usage due to apparent hallucinations",
   "date": "2026-06-14T14:01:35Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kpmg"
+  ],
+  "summary": "KPMG withdrew a report about AI usage after apparent hallucinations were found in it, according to TechCrunch. The outlet noted that the incident highlights ongoing reliability problems when AI is used to generate information about AI.",
+  "key_points": [
+    "KPMG retracted a report on AI usage over apparent hallucinations",
+    "TechCrunch highlighted the incident as another example of AI reliability issues"
+  ],
+  "why_it_matters": "Consulting firms and enterprises face reputational risk when they publish AI-assisted research without thorough fact-checking.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "KPMG withdraws AI-usage report after apparent hallucinations",
+    "score": -15,
+    "why": "AI hallucinations in published corporate research spread unreliable information and erode trust.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:26Z"
 }

@@ -3,11 +3,23 @@
   "slug": "ai-is-a-business-model-stress-test",
   "title": "AI is a business model stress test",
   "date": "2026-01-10T16:56:34Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "dri.es"
+  ],
+  "summary": "A post on dri.es argues that AI turns anything fully specified into a commodity, while work that needs ongoing operation stays harder to automate. The essay frames AI as a test of which business models still hold up.",
+  "key_points": [
+    "AI can commoditize tasks that can be fully specified",
+    "Ongoing operational work remains harder to automate for now",
+    "The dri.es essay treats AI as a stress test for business models"
+  ],
+  "why_it_matters": "Founders and operators must judge which parts of their business AI can erode and which still need people.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clarifies where AI commoditizes work and where human operation still matters",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dri.es/ai-is-a-business-model-stress-test",
@@ -30,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:53Z"
 }

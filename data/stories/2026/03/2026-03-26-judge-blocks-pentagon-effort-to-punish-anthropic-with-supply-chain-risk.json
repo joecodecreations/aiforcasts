@@ -5,11 +5,23 @@
   "date": "2026-03-26T23:33:53Z",
   "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "pentagon",
+    "california"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to CNN, a California federal court indefinitely halted the Pentagon from designating Anthropic as a supply chain risk and cutting off government relationships with the AI company. In the ruling, the judge found that the Pentagon's effort to penalize Anthropic violated the company's constitutional rights.",
+  "key_points": [
+    "A California federal judge issued an indefinite block against the Pentagon's actions toward Anthropic",
+    "The Pentagon sought to label Anthropic a supply chain risk and end government ties",
+    "The judge determined the punitive measures violated Anthropic's constitutional rights"
+  ],
+  "why_it_matters": "The ruling preserves Anthropic's ability to maintain government ties and signals judicial limits on how federal agencies can penalize AI companies.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Judicial protection of constitutional rights limits arbitrary government penalties against AI companies",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnn.com/2026/03/26/business/anthropic-pentagon-injunction-supply-chain-risk",
@@ -32,6 +44,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:20Z"
 }

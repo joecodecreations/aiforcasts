@@ -3,13 +3,25 @@
   "slug": "openai-reaches-deal-to-deploy-ai-models-on-u-s-dow-classified-network",
   "title": "OpenAI reaches deal to deploy AI models on U.S. DoW classified network",
   "date": "2026-02-28T02:59:02Z",
-  "category": "models",
+  "category": "policy",
   "tags": [
-    "openai"
+    "openai",
+    "dow",
+    "dept. of war",
+    "reuters"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Reuters report says OpenAI reached a deal to deploy AI models on a U.S. DoW classified network. A post on X says OpenAI agreed with the Dept. of War to put models in that classified network.",
+  "key_points": [
+    "Reuters reports an OpenAI deal for a U.S. DoW classified network",
+    "X says OpenAI agreed with the Dept. of War on classified deployment"
+  ],
+  "why_it_matters": "Defense users may run OpenAI models inside classified networks under a formal deal.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Classified military deployment concentrates powerful models in war networks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/business/openai-reaches-deal-deploy-ai-models-us-department-war-classified-network-2026-02-28/",
@@ -34,6 +46,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:37Z"
 }

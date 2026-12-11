@@ -1,14 +1,25 @@
 {
   "id": "s-70fd5ac67cf0",
   "slug": "the-a-i-of-doom",
-  "title": "The A.I. Of Doom",
+  "title": "How the AI of Doom works",
   "date": "2022-05-03T19:24:41Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "society",
+  "tags": [
+    "doom",
+    "scm"
+  ],
+  "summary": "A May 2022 feature from SCM examines how the AI in Doom works, describing the game as a modern classic that is nearly 30 years old.",
+  "key_points": [
+    "SCM published a breakdown of the AI system used in Doom",
+    "The piece notes that the game is nearly 30 years old"
+  ],
+  "why_it_matters": "Looking at older game AI systems helps developers understand foundational techniques still relevant to interactive software.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Educational breakdowns of classic software systems help people learn how AI techniques work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.gamedeveloper.com/blogs/the-ai-of-doom-1993",
@@ -31,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:30Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

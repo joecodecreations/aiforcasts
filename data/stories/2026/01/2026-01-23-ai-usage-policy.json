@@ -1,13 +1,25 @@
 {
   "id": "s-dc41d13cc16a",
   "slug": "ai-usage-policy",
-  "title": "AI Usage Policy",
+  "title": "Ghostty publishes AI usage policy on GitHub",
   "date": "2026-01-23T09:50:26Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ghostty",
+    "github"
+  ],
+  "summary": "The Ghostty project published an AI usage policy in its GitHub repository under ghostty-org/ghostty. Ghostty is a cross-platform terminal emulator built with platform-native interfaces and GPU acceleration.",
+  "key_points": [
+    "Ghostty added an AI usage policy to its GitHub repository",
+    "Ghostty is a cross-platform terminal emulator with native UI and GPU acceleration"
+  ],
+  "why_it_matters": "Clear AI usage policies help open-source maintainers set expectations for contributors using generative tools in shared codebases.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Explicit AI usage policies help open-source communities manage code quality and contributor norms.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md",
@@ -30,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:33Z"
 }

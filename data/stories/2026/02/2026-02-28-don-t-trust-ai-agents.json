@@ -3,11 +3,22 @@
   "slug": "don-t-trust-ai-agents",
   "title": "Don't trust AI agents",
   "date": "2026-02-28T12:39:32Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "nanoclaw"
+  ],
+  "summary": "NanoClaw argues that AI agents need a security model that assumes failures will happen. The preferred answer is architecture that makes trust unnecessary, rather than stronger permission checks alone.",
+  "key_points": [
+    "NanoClaw says agent security should assume things go wrong",
+    "Architecture that removes trust is preferred over tighter permissions"
+  ],
+  "why_it_matters": "Builders of agent products need designs that limit damage when agents misbehave.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Push for trust-minimizing agent architecture strengthens security posture.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://nanoclaw.dev/blog/nanoclaw-security-model",
@@ -30,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:37Z"
 }

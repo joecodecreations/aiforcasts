@@ -1,14 +1,24 @@
 {
   "id": "s-569443a843d3",
   "slug": "ai-could-defeat-all-of-us-combined",
-  "title": "AI Could Defeat All of Us Combined",
+  "title": "Cold Takes warns that misaligned AI could defeat humanity",
   "date": "2022-06-10T21:17:45Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "cold takes"
+  ],
+  "summary": "A post from Cold Takes examines the potential scale of AI misalignment, arguing that the risk could be as severe as possible. The piece contends that misaligned AI could defeat humanity combined.",
+  "key_points": [
+    "Cold Takes published an essay on the severity of AI misalignment",
+    "The post argues that misaligned AI could overcome humanity combined"
+  ],
+  "why_it_matters": "The argument reflects ongoing concern among safety writers that alignment failures could pose extreme risks.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Highlights severe alignment risks in which advanced AI could act against humanity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/",
@@ -31,6 +41,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:48:39Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:20:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:20Z"
 }

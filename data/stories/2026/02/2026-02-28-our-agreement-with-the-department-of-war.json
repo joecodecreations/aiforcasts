@@ -1,15 +1,26 @@
 {
   "id": "s-7fc87634da57",
   "slug": "our-agreement-with-the-department-of-war",
-  "title": "Our Agreement with the Department of War",
+  "title": "OpenAI details its agreement with the Department of War",
   "date": "2026-02-28T20:35:29Z",
   "category": "safety",
   "tags": [
-    "openai"
+    "openai",
+    "department of war"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published details about its contract with the Department of War, according to the company. The announcement outlines safety red lines, legal protections, and terms for deploying AI systems inside classified environments.",
+  "key_points": [
+    "OpenAI disclosed terms of its contract with the Department of War",
+    "The agreement covers safety red lines and legal protections",
+    "It specifies how OpenAI will deploy AI systems in classified environments"
+  ],
+  "why_it_matters": "The contract sets a precedent for how commercial AI labs govern safety boundaries when deploying models in classified defense settings.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Deploying commercial AI in classified defense settings raises concerns about military use despite stated safety red lines.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/our-agreement-with-the-department-of-war",
@@ -32,6 +43,11 @@
   },
   "importance": 57,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:22Z"
 }

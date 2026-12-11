@@ -3,15 +3,21 @@
   "slug": "when-everyone-has-ai-and-the-company-still-learns-nothing",
   "title": "When everyone has AI and the company still learns nothing",
   "date": "2026-05-05T09:30:22Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "robert glaser"
+  ],
+  "summary": "Robert Glaser argues that widespread AI use inside firms does not guarantee the organization learns from that work. He asks what changed after the token spend and who carries individual finds into team and company capability.",
+  "key_points": [
+    "Individual AI use may not become organizational learning",
+    "Questions what results follow from spent tokens",
+    "Focuses on moving discoveries from people to teams"
+  ],
+  "why_it_matters": "Companies buying AI need paths to turn personal wins into shared, lasting capabilities.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "Critiques widespread AI adoption failing to produce real organizational learning or improvement",
+    "why": "Firms can burn tokens widely yet gain little lasting organizational skill.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:01Z"
 }

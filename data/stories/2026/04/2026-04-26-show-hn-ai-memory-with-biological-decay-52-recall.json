@@ -1,17 +1,26 @@
 {
   "id": "s-275d2f8535f8",
   "slug": "show-hn-ai-memory-with-biological-decay-52-recall",
-  "title": "Show HN: AI memory with biological decay (52% recall)",
+  "title": "Show HN: AI memory with biological decay reaches 52% recall",
   "date": "2026-04-26T20:58:31Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "yourmemory",
+    "mem0",
+    "locomo",
+    "github"
+  ],
+  "summary": "YourMemory is an agentic AI memory project on GitHub that applies Ebbinghaus forgetting-curve decay. The author reports 52% recall and a 16 percentage-point gain over Mem0 on LoCoMo, via sachitrafa/YourMemory.",
+  "key_points": [
+    "YourMemory uses Ebbinghaus-style forgetting for agent memory",
+    "Reported recall is 52% on the LoCoMo benchmark",
+    "Score is 16 percentage points above Mem0"
+  ],
+  "why_it_matters": "Better long-term memory for agents can make assistants more reliable without storing everything forever.",
   "outlook": {
     "side": "good",
     "score": 22,
-    "why": "Research on biologically inspired AI memory advances scientific understanding of recall",
+    "why": "Stronger open agent memory with controlled forgetting aids useful assistants.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +45,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:29Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-0563582d3f5b",
   "slug": "2025-the-year-in-llms",
-  "title": "2025: The Year in LLMs",
+  "title": "2025: The year in LLMs",
   "date": "2025-12-31T23:54:46Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "simon willison"
+  ],
+  "summary": "Simon Willison published his third annual review of developments in large language models, covering the major events of 2025. The post continues his yearly series summarizing what happened across the LLM field over the preceding 12 months.",
+  "key_points": [
+    "Simon Willison released his annual roundup of large language model developments for 2025",
+    "The post is the third installment in his yearly series reviewing the LLM field"
+  ],
+  "why_it_matters": "Annual technical reviews help developers and observers track rapid shifts in large language model capabilities and tooling.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Public technical summaries help the broader community understand annual progress in language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2025/Dec/31/the-year-in-llms/",
@@ -30,6 +41,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

@@ -3,15 +3,20 @@
   "slug": "ai-has-a-multiplying-effect-on-existing-technical-skills",
   "title": "AI has a multiplying effect on existing technical skills",
   "date": "2026-05-22T13:22:42Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "joshwcomeau"
+  ],
+  "summary": "According to joshwcomeau.com, AI multiplies technical skills that people already possess. The claim is presented as a point about how those tools interact with ability someone brings to the work.",
+  "key_points": [
+    "joshwcomeau.com says AI multiplies skills people already have",
+    "The claim treats prior technical ability as the base that AI scales"
+  ],
+  "why_it_matters": "People who build with AI may see returns that track the skills they already bring.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Describes AI amplifying existing technical skills to boost individual developer productivity",
+    "score": 15,
+    "why": "Casts AI as amplifying human technical skill rather than replacing it",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:07Z"
 }

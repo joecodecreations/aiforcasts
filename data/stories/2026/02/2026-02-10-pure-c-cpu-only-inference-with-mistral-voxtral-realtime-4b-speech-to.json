@@ -1,15 +1,27 @@
 {
   "id": "s-53ea77d0cadd",
   "slug": "pure-c-cpu-only-inference-with-mistral-voxtral-realtime-4b-speech-to",
-  "title": "Pure C, CPU-only inference with Mistral Voxtral Realtime 4B speech to text model",
+  "title": "Pure C project runs Mistral Voxtral Realtime 4B speech-to-text on CPUs",
   "date": "2026-02-10T01:17:35Z",
   "category": "open-source",
   "tags": [
-    "mistral"
+    "mistral",
+    "voxtral realtime 4b",
+    "antirez",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository named antirez/voxtral.c provides a pure C implementation for running Mistral's Voxtral Realtime 4B speech-to-text model, according to GitHub. The project enables speech-to-text inference using only a CPU.",
+  "key_points": [
+    "The antirez/voxtral.c repository implements Mistral Voxtral Realtime 4B inference in pure C",
+    "The project runs speech-to-text transcription on CPUs without requiring specialized accelerators"
+  ],
+  "why_it_matters": "CPU-only C implementations make local speech recognition easier to run on ordinary hardware without GPUs or heavy software dependencies.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Lightweight CPU-only open-source inference broadens local access to speech AI without expensive hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/antirez/voxtral.c",
@@ -32,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:13Z"
 }

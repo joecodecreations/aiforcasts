@@ -1,17 +1,21 @@
 {
   "id": "s-da4d5c45e635",
   "slug": "ai-product-graveyard",
-  "title": "AI Product Graveyard",
+  "title": "AI product graveyard",
   "date": "2026-05-05T13:00:47Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "tooldirectory.ai"
+  ],
+  "summary": "According to tooldirectory.ai, an AI Product Graveyard collects AI products that have shut down or faded out.",
+  "key_points": [
+    "tooldirectory.ai published an AI Product Graveyard listing"
+  ],
+  "why_it_matters": "Builders and buyers can see which AI products failed and avoid repeating those paths.",
   "outlook": {
     "side": "bad",
     "score": -10,
-    "why": "Documents failed AI products, highlighting hype and unsustainable deployments",
+    "why": "A catalog of shuttered AI products signals high product failure risk.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:01Z"
 }

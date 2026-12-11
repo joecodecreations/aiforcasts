@@ -1,16 +1,26 @@
 {
   "id": "s-f9d91de69fa9",
   "slug": "cog-containers-for-machine-learning",
-  "title": "Cog: Containers for Machine Learning",
+  "title": "Cog packages machine learning models in containers",
   "date": "2022-04-21T02:38:19Z",
   "category": "open-source",
   "tags": [
+    "cog",
+    "replicate",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "Cog is an open-source project hosted on GitHub under the replicate/cog repository that provides containers for machine learning. According to its GitHub page, developers can contribute to the project directly on the platform.",
+  "key_points": [
+    "Replicate hosts the Cog project for machine learning containers on GitHub",
+    "The replicate/cog repository is open for developer contributions"
+  ],
+  "why_it_matters": "Container tools like Cog make it easier for developers to package and share machine learning models consistently.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source container tools make machine learning software easier to package, reproduce, and share.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/replicate/cog",
@@ -33,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:50Z"
 }

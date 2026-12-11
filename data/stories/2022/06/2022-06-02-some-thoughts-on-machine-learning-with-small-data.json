@@ -3,12 +3,22 @@
   "slug": "some-thoughts-on-machine-learning-with-small-data",
   "title": "Some thoughts on machine learning with small data",
   "date": "2022-06-02T08:48:47Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "research",
+  "tags": [
+    "niklas riewald"
+  ],
+  "summary": "According to Niklas Riewald, methods that let machine learning succeed on limited datasets receive too little attention. He notes that many ML applications only become practical once vast amounts of data are collected.",
+  "key_points": [
+    "Niklas Riewald argues small-data ML methods are under-discussed",
+    "Many ML uses depend on collecting very large datasets"
+  ],
+  "why_it_matters": "Better small-data techniques could widen who can build useful ML without collecting vast datasets.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Attention to small-data methods could broaden practical machine learning access.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://niklasriewald.com/2022/06/02/some-thoughts-on-machine-learning-with-small-data/",
@@ -31,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:46:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:30Z"
 }

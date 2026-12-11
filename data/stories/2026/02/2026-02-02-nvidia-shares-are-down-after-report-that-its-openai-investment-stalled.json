@@ -1,17 +1,27 @@
 {
   "id": "s-14779a0ecc7d",
   "slug": "nvidia-shares-are-down-after-report-that-its-openai-investment-stalled",
-  "title": "Nvidia shares are down after report that its OpenAI investment stalled",
+  "title": "Nvidia shares fall after report that OpenAI investment stalled",
   "date": "2026-02-02T20:25:41Z",
   "category": "funding",
   "tags": [
     "nvidia",
     "openai",
-    "jensen-huang"
+    "jensen huang"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia shares declined following reports that its planned investment of up to $100 billion in OpenAI has stalled, according to CNBC. The reports also state that Nvidia chief Jensen Huang criticized OpenAI's business strategy.",
+  "key_points": [
+    "Nvidia shares dropped after reports that its OpenAI investment stalled",
+    "Nvidia had planned to invest up to $100 billion in OpenAI",
+    "Jensen Huang reportedly criticized OpenAI's business strategy"
+  ],
+  "why_it_matters": "A stalled $100 billion deal between a leading chipmaker and a top AI lab could reshape funding and hardware partnerships across the industry.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Friction over a $100 billion deal signals uncertainty in major AI funding partnerships.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/02/02/nvidia-stock-price-openai-funding.html",
@@ -34,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:18Z"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "s-15e315d0064d",
+  "slug": "leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local",
+  "title": "LeftoverLocals: Listening to LLM responses through leaked GPU local memory",
+  "date": "2024-01-16T17:58:31Z",
+  "category": "security",
+  "tags": [
+    "apple",
+    "qualcomm",
+    "amd"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://blog.trailofbits.com/2024/01/16/leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local-memory/",
+      "title": "LeftoverLocals: Listening to LLM responses through leaked GPU local memory",
+      "publisher": "The Trail of Bits Blog",
+      "date": "2024-01-16T17:58:31Z"
+    }
+  ],
+  "image": {
+    "url": "https://blog.trailofbits.com/2024/01/16/leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local-memory/14acbbd6dc35d3c916ac20e4aabb3610.png",
+    "alt": "LeftoverLocals: Listening to LLM responses through leaked GPU local memory",
+    "credit": "The Trail of Bits Blog"
+  },
+  "signals": {
+    "hn_id": "39016405",
+    "hn_points": 136,
+    "hn_comments": 39,
+    "feed_ids": [],
+    "description": "We are disclosing LeftoverLocals: a vulnerability that allows recovery of data from GPU local memory created by another process on Apple, Qualcomm, AMD, and Imagination GPUs. LeftoverLocals impacts the security posture of GPU applications as a whole, with particular significance to LLMs and ML models run on impacted GPU"
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:15:56Z"
+}

@@ -1,16 +1,27 @@
 {
   "id": "s-0948913672df",
   "slug": "nvidia-personaplex-7b-on-apple-silicon-full-duplex-speech-to-speech-in",
-  "title": "Nvidia PersonaPlex 7B on Apple Silicon: Full-Duplex Speech-to-Speech in Swift",
+  "title": "Nvidia PersonaPlex 7B runs full-duplex speech-to-speech on Apple Silicon in Swift",
   "date": "2026-03-05T07:43:41Z",
-  "category": "companies",
+  "category": "open-source",
   "tags": [
     "nvidia",
-    "apple"
+    "personaplex 7b",
+    "apple silicon",
+    "swift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on blog.ivan.digital describes running Nvidia PersonaPlex 7B on Apple Silicon for full-duplex speech-to-speech processing in Swift. The post was published on March 5, 2026.",
+  "key_points": [
+    "A blog.ivan.digital post details running Nvidia PersonaPlex 7B on Apple Silicon",
+    "The implementation supports full-duplex speech-to-speech processing written in Swift"
+  ],
+  "why_it_matters": "Running full-duplex speech models locally on Apple Silicon in Swift lowers barriers for developers building responsive, on-device voice applications.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Running speech-to-speech models locally on consumer hardware broadens accessible, private on-device AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.ivan.digital/nvidia-personaplex-7b-on-apple-silicon-full-duplex-speech-to-speech-in-native-swift-with-mlx-0aa5276f2e23",
@@ -29,6 +40,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:41Z"
 }

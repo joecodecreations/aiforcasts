@@ -5,13 +5,16 @@
   "date": "2026-04-29T15:26:01Z",
   "category": "companies",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A BBC report looks at why AI firms encourage public fear of their own systems. It presents the companies as builders who remain uneasy about the technology yet keep selling it.",
+  "key_points": [
+    "BBC examines fear as a theme in AI company messaging",
+    "Firms are cast as uneasy about systems they still market"
+  ],
+  "why_it_matters": "How AI builders talk about risk shapes public trust and pressure for oversight.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Suggests AI companies use fear-based narratives to consolidate power or shape regulation",
+    "score": -25,
+    "why": "Vendors stoke fear of systems they continue to sell",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:10Z"
 }

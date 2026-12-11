@@ -1,15 +1,28 @@
 {
   "id": "s-5ed232f262b4",
   "slug": "suspiciously-precise-floats-or-how-i-got-claude-s-real-limits",
-  "title": "Suspiciously precise floats, or, how I got Claude's real limits",
+  "title": "Researcher reverse-engineers Claude subscription usage caps from utilization floats",
   "date": "2026-01-25T18:34:27Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "claude pro",
+    "claude max",
+    "she-llac"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on she-llac details how an author reverse-engineered Claude's undisclosed subscription usage caps using 2 unrounded utilization floats. By applying the Stern-Brocot method to recover exact denominators, the analysis compares the effective value of Pro and Max plans against standard API pricing, including caching.",
+  "key_points": [
+    "The author uncovered Claude's hidden usage limits from 2 unrounded utilization floats",
+    "Exact cap denominators were recovered using the Stern-Brocot method",
+    "The analysis compares Claude Pro and Max subscription value against API pricing with caching"
+  ],
+  "why_it_matters": "Greater transparency into subscription usage limits helps AI buyers compare flat-rate plans against pay-as-you-go API costs.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Independent analysis of hidden usage caps improves pricing transparency for AI subscribers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://she-llac.com/claude-limits",
@@ -32,6 +45,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:18Z"
 }

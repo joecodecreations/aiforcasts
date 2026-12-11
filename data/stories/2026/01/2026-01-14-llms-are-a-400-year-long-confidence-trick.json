@@ -3,11 +3,25 @@
   "slug": "llms-are-a-400-year-long-confidence-trick",
   "title": "LLMs are a 400-year-long confidence trick",
   "date": "2026-01-14T09:20:19Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "wilhelm schickard",
+    "blaise pascal",
+    "llms"
+  ],
+  "summary": "An essay argues that large language models are part of a 400-year-long confidence trick. The piece traces mechanical calculation to 1623, when Wilhelm Schickard produced early calculator blueprints. It notes that Blaise Pascal made an improved machine 20 years later to handle arithmetic for his tax-collection job, beginning centuries of sustained interest in calculating devices.",
+  "key_points": [
+    "An essay characterizes large language models as a 400-year-long confidence trick",
+    "Wilhelm Schickard drew the earliest known mechanical calculator designs in 1623",
+    "Blaise Pascal created an improved calculating machine 20 years later to aid his tax-collection arithmetic"
+  ],
+  "why_it_matters": "The essay frames current skepticism toward large language models within a centuries-old history of mechanical calculation.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "The essay expresses skepticism that large language models represent a long-running confidence trick.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tomrenner.com/posts/400-year-confidence-trick/",
@@ -26,6 +40,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:04Z"
 }

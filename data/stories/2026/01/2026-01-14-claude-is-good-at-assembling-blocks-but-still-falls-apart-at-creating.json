@@ -3,13 +3,22 @@
   "slug": "claude-is-good-at-assembling-blocks-but-still-falls-apart-at-creating",
   "title": "Claude is good at assembling blocks, but still falls apart at creating them",
   "date": "2026-01-14T16:26:11Z",
-  "category": "products",
+  "category": "models",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to approachwithalacrity.com, Claude handles assembling existing blocks well yet struggles when asked to create those blocks. The piece focuses on that gap in Claude's performance.",
+  "key_points": [
+    "Claude performs better at assembling blocks than creating them",
+    "Assessment published on approachwithalacrity.com"
+  ],
+  "why_it_matters": "Builders relying on Claude for generative construction work may hit limits when novel blocks are required.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Capability limits are documented without claiming broader harm",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.approachwithalacrity.com/claude-ne/",
@@ -28,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:23Z"
 }

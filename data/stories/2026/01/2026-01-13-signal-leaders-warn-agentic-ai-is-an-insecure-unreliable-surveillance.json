@@ -4,10 +4,24 @@
   "title": "Signal leaders warn agentic AI is an insecure, unreliable surveillance risk",
   "date": "2026-01-13T18:35:52Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "signal",
+    "coywolf"
+  ],
+  "summary": "Signal leadership is urging the industry to slow agentic AI until threats are reduced, according to Coywolf. They warn about agents built into operating systems, databases of full digital lives that malware could reach, multi-step tasks that fail as chains grow, and people being enrolled without consent.",
+  "key_points": [
+    "Signal leaders call agentic AI insecure and a surveillance risk",
+    "OS-level agents and life-spanning databases raise malware exposure",
+    "Task reliability falls apart as agent steps multiply",
+    "Opt-in without consent is among the concerns raised"
+  ],
+  "why_it_matters": "Privacy tools leaders are pressing vendors to fix agent security before wider OS embedding.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Agentic AI framed as surveillance-prone, unreliable, and insecure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://coywolf.com/news/productivity/signal-president-and-vp-warn-agentic-ai-is-insecure-unreliable-and-a-surveillance-nightmare/",
@@ -30,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:06Z"
 }

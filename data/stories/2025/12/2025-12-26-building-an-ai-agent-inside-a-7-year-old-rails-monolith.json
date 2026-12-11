@@ -4,10 +4,26 @@
   "title": "Building an AI agent inside a 7-year-old Rails monolith",
   "date": "2025-12-26T07:35:15Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rails",
+    "rubyllm",
+    "pundit",
+    "algolia",
+    "catalin ionescu"
+  ],
+  "summary": "Developer Catalin Ionescu detailed how an AI agent tool was integrated into a 7-year-old multi-tenant Rails monolith that handles sensitive data. The implementation combines RubyLLM with existing Pundit authorization policies and Algolia search. According to Ionescu, the approach avoided building a separate parallel system or relaxing existing security and access constraints.",
+  "key_points": [
+    "Catalin Ionescu added an AI agent tool to a 7-year-old multi-tenant Rails application",
+    "The integration uses RubyLLM, Pundit policies, and existing Algolia search",
+    "The design preserved layered authorization constraints without creating a parallel system"
+  ],
+  "why_it_matters": "Integrating AI agents within existing authorization layers lets teams adopt automation in mature software without weakening data security.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Embedding AI agents inside existing authorization controls supports safer enterprise adoption.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://catalinionescu.dev/ai-agent/building-ai-agent-part-1/",
@@ -30,6 +46,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:19:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:22Z"
 }

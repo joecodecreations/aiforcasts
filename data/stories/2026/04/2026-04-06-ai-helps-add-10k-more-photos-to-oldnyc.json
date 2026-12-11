@@ -3,11 +3,22 @@
   "slug": "ai-helps-add-10k-more-photos-to-oldnyc",
   "title": "AI helps add 10k more photos to OldNYC",
   "date": "2026-04-06T18:24:32Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "oldnyc"
+  ],
+  "summary": "According to danvk.org, OldNYC gained 10k additional photos with help from AI. The update grows the project's image set by that count.",
+  "key_points": [
+    "OldNYC gained 10k photos with AI help according to danvk.org",
+    "danvk.org reported the addition to the OldNYC collection"
+  ],
+  "why_it_matters": "Archive builders can enlarge historical photo collections at this scale with AI assistance.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "AI expands a public photo collection by 10k images",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.danvk.org/2026/03/08/oldnyc-updates.html",
@@ -26,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:48Z"
 }

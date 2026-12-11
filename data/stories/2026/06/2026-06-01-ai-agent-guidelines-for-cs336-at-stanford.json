@@ -1,17 +1,24 @@
 {
   "id": "s-2877f2cf20c8",
   "slug": "ai-agent-guidelines-for-cs336-at-stanford",
-  "title": "AI Agent Guidelines for CS336 at Stanford",
+  "title": "Stanford publishes AI agent guidelines for CS336",
   "date": "2026-06-01T16:41:49Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "stanford",
+    "cs336",
+    "github"
+  ],
+  "summary": "Stanford has posted AI agent guidelines on GitHub for its CS336 course, Language Modeling From Scratch. The repository holds the student version of Assignment 1 under stanford-cs336/assignment1-basics.",
+  "key_points": [
+    "Hosted on GitHub under stanford-cs336/assignment1-basics",
+    "Covers AI agent guidelines for Assignment 1 of Stanford CS336"
+  ],
+  "why_it_matters": "Clear course rules on AI agents show how universities are adapting technical assignments to account for coding tools.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "University guidelines promote responsible and transparent use of AI agents in coursework",
+    "score": 10,
+    "why": "Open educational materials and clear classroom guidelines support responsible AI use in schools.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

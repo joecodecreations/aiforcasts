@@ -5,17 +5,22 @@
   "date": "2026-05-19T15:59:03Z",
   "category": "companies",
   "tags": [
+    "ed zitron",
     "nvidia",
     "anthropic",
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ed Zitron's Where's Your Ed At published a piece titled AI is too expensive on May 19, 2026. The post also advertises the publication's weekly paid newsletter, which costs $7 per month or $70 per year. Each issue typically runs between 5,000 and 18,000 words and includes in-depth coverage of NVIDIA, Anthropic and OpenAI.",
+  "key_points": [
+    "Ed Zitron's Where's Your Ed At published an article titled AI is too expensive",
+    "The weekly paid newsletter costs $7 per month or $70 per year",
+    "Issues run between 5,000 and 18,000 words and analyze NVIDIA, Anthropic and OpenAI"
+  ],
+  "why_it_matters": "Ongoing scrutiny of AI costs highlights financial questions surrounding major industry players such as NVIDIA, Anthropic and OpenAI.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Story centers on AI costs as a barrier to wider access",
+    "score": -10,
+    "why": "High AI costs raise concerns about the sustainability of the current industry.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:14Z"
 }

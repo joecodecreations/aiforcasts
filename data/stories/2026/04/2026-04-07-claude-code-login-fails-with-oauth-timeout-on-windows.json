@@ -3,14 +3,24 @@
   "slug": "claude-code-login-fails-with-oauth-timeout-on-windows",
   "title": "Claude Code login fails with OAuth timeout on Windows",
   "date": "2026-04-07T15:04:23Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "windows",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A bug report filed on GitHub states that logging into Claude Code fails on Windows because of an OAuth timeout. According to the report, the issue occurred on the latest version of the tool.",
+  "key_points": [
+    "A GitHub bug report describes an OAuth timeout during Claude Code login on Windows",
+    "The reporter noted the problem happened on the latest version"
+  ],
+  "why_it_matters": "Authentication timeouts can block Windows developers from signing in and using Claude Code in their daily workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "An authentication bug disrupts developer access to a coding tool on Windows.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/44257",
@@ -33,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:39Z"
 }

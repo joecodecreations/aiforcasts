@@ -5,16 +5,20 @@
   "date": "2026-06-01T16:02:04Z",
   "category": "policy",
   "tags": [
+    "florida",
     "openai",
-    "sam-altman"
+    "sam altman"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The state of Florida has filed a lawsuit against OpenAI and Sam Altman over risks associated with artificial intelligence, according to Politico.",
+  "key_points": [
+    "Florida filed a legal action naming OpenAI and Sam Altman",
+    "Politico reports the lawsuit focuses on AI risks"
+  ],
+  "why_it_matters": "State-level lawsuits against major AI labs and their executives could shape how legal liability for AI risks is defined.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "State lawsuit against OpenAI highlights unresolved legal and public safety concerns over AI risks",
+    "score": -15,
+    "why": "State legal action over AI risks highlights unresolved safety and accountability concerns.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

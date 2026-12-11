@@ -5,11 +5,21 @@
   "date": "2026-03-19T19:42:35Z",
   "category": "products",
   "tags": [
+    "walmart",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to searchengineland.com, Walmart reported that checkout through ChatGPT converted 3x worse than checkout on its website.",
+  "key_points": [
+    "Walmart compared ChatGPT checkout with its website",
+    "ChatGPT checkout conversion was 3x worse"
+  ],
+  "why_it_matters": "Retailers need conversion evidence before moving shoppers into AI checkout flows.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Weaker ChatGPT checkout conversion limits AI shopping value",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://searchengineland.com/walmart-chatgpt-checkout-converted-worse-472071",
@@ -28,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:42Z"
 }

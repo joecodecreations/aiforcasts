@@ -1,20 +1,30 @@
 {
   "id": "s-202a6fc2f97b",
   "slug": "show-hn-claude-replay-a-video-like-player-for-claude-code-sessions",
-  "title": "Show HN: Claude-replay – A video-like player for Claude Code sessions",
+  "title": "Claude-replay turns coding agent sessions into embeddable HTML replays",
   "date": "2026-03-06T15:57:27Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code",
+    "claude-replay",
+    "claude code",
     "cursor",
     "codex",
     "gemini",
-    "kimi"
+    "opencode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Claude-replay converts sessions from AI coding agents into self-contained, embeddable HTML replays that play like video. It supports Claude Code, Cursor, Codex, Gemini, OpenCode, Kimi Code, and Hermes. The tool is listed under the es617/claude-replay repository.",
+  "key_points": [
+    "Claude-replay exports agent sessions as self-contained HTML replays",
+    "Supported tools include Claude Code, Cursor, Codex, Gemini, and others",
+    "The project is published on GitHub as es617/claude-replay"
+  ],
+  "why_it_matters": "Developers can review, share, and embed coding-agent sessions without replaying them live in each tool.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Open tool makes AI coding sessions easier to review, share, and teach",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/es617/claude-replay",
@@ -37,6 +47,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:25Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-9a592bedb8c7",
   "slug": "show-hn-continue-y-n-a-60-second-game-about-ai-agent-permission-fatigue",
-  "title": "Show HN: Continue? Y/N: A 60-second game about AI agent permission fatigue",
+  "title": "Continue Y/N: a one-minute game on AI agent permission fatigue",
   "date": "2026-05-28T13:02:00Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "continue-y-n",
+    "scalex"
+  ],
+  "summary": "According to llmgame.scalex.dev, Continue Y/N is a one-minute game focused on LLM permission fatigue. Players face prompts that show how closely people check AI agent requests before saying yes.",
+  "key_points": [
+    "Continue Y/N is a one-minute game on LLM permission fatigue",
+    "The game checks whether players closely review AI agent requests"
+  ],
+  "why_it_matters": "Builders and users of AI agents get a reminder that rushed approvals can be unsafe.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Highlights user permission fatigue with AI agents, which can weaken human oversight",
+    "side": "good",
+    "score": 12,
+    "why": "Highlights user inattention when granting AI agent permissions",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:57Z"
 }

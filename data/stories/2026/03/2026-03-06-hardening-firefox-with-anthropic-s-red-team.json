@@ -6,12 +6,23 @@
   "category": "hacking",
   "tags": [
     "anthropic",
-    "claude-opus-4.6",
-    "claude"
+    "claude opus 4.6",
+    "firefox",
+    "mozilla"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, Claude Opus 4.6 uncovered 22 security issues in Firefox over a two-week span, with 14 rated high-severity. The work included proofs-of-concept and candidate patches delivered to Mozilla.",
+  "key_points": [
+    "Anthropic's red team reported 22 Firefox security issues via Claude Opus 4.6",
+    "Fourteen findings carried a high-severity rating",
+    "Proofs-of-concept and draft patches went to Mozilla"
+  ],
+  "why_it_matters": "Browser users and Mozilla gain faster fixes when an AI red team surfaces high-severity bugs with patches ready.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "AI red teaming surfaced high-severity browser flaws and candidate fixes for Mozilla.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/mozilla-firefox-security",
@@ -30,6 +41,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:25Z"
 }

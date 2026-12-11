@@ -1,15 +1,25 @@
 {
   "id": "s-af9acc62b565",
   "slug": "rolling-your-own-serverless-ocr-in-40-lines-of-code",
-  "title": "Rolling your own serverless OCR in 40 lines of code",
+  "title": "Developer builds serverless OCR pipeline in 40 lines of code",
   "date": "2026-02-12T13:23:22Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "deepseek"
+    "deepseek ocr",
+    "modal"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on christopherkrapu.com shows how to build a serverless optical character recognition setup in 40 lines of code. The walkthrough uses Deepseek OCR running on Modal to parse a statistics textbook.",
+  "key_points": [
+    "The serverless OCR pipeline takes 40 lines of code",
+    "It combines Deepseek OCR with Modal to parse a statistics textbook"
+  ],
+  "why_it_matters": "Compact serverless workflows lower the effort required for developers to extract structured text from technical documents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Lightweight, accessible OCR pipelines make document digitization easier and cheaper.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://christopherkrapu.com/blog/2026/ocr-textbooks-modal-deepseek/",
@@ -28,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:33Z"
 }

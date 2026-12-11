@@ -3,15 +3,21 @@
   "slug": "orchestrating-ai-code-review-at-scale",
   "title": "Orchestrating AI code review at scale",
   "date": "2026-05-26T07:06:28Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "cloudflare",
+    "opencode"
+  ],
+  "summary": "Cloudflare describes an AI code reviewer wired into continuous integration with OpenCode, the Cloudflare Blog says. The system is meant to help engineers deliver safer code as they ship.",
+  "key_points": [
+    "Cloudflare built an AI code reviewer into its CI workflow",
+    "The tool uses OpenCode to support safer engineering releases"
+  ],
+  "why_it_matters": "Automated review in CI can catch defects earlier for teams shipping software with AI help.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Scaled AI code review is a routine productivity use that helps developers ship safer code",
+    "score": 20,
+    "why": "CI-based AI review supports safer, higher-quality software delivery",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:48Z"
 }

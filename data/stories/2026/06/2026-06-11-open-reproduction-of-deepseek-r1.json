@@ -1,22 +1,26 @@
 {
   "id": "s-66dedc45099c",
   "slug": "open-reproduction-of-deepseek-r1",
-  "title": "Open Reproduction of DeepSeek-R1",
+  "title": "Open reproduction of DeepSeek-R1 appears on GitHub",
   "date": "2026-06-11T13:14:31Z",
   "category": "open-source",
   "tags": [
     "deepseek-r1",
-    "deepseek",
-    "hugging-face",
+    "huggingface",
+    "open-r1",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub effort under huggingface/open-r1 seeks a fully open reproduction of DeepSeek-R1. The project invites contributors to join development on the public repository.",
+  "key_points": [
+    "huggingface/open-r1 aims to fully reproduce DeepSeek-R1",
+    "The work is hosted publicly on GitHub",
+    "Contributors are invited to help build the reproduction"
+  ],
+  "why_it_matters": "An open DeepSeek-R1 reproduction lets researchers and builders study and reuse the approach without a closed stack.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Open reproduction of a reasoning model advances transparency, scientific verification, and open-source access",
+    "score": 25,
+    "why": "Fully open reproduction expands access to a major reasoning model",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:00:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:19Z"
 }

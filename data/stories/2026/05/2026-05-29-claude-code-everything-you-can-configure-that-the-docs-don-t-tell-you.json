@@ -1,20 +1,23 @@
 {
   "id": "s-3a0de4c981f2",
   "slug": "claude-code-everything-you-can-configure-that-the-docs-don-t-tell-you",
-  "title": "Claude Code – Everything you can configure that the docs don't tell you",
+  "title": "Guide details undocumented configuration options in Claude Code",
   "date": "2026-05-29T02:13:20Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "buildingbetter.tech"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A guide on buildingbetter.tech outlines undocumented configuration features available in Claude Code. The post provides copy-paste examples covering persistent agent memory, plain-English auto-mode rules, hook fields that alter commands during execution, and self-improving dream loops.",
+  "key_points": [
+    "Covers hook fields that modify commands mid-flight and persistent agent memory",
+    "Includes copy-paste examples for plain-English auto-mode rules and self-improving dream loops"
+  ],
+  "why_it_matters": "Power users can customize Claude Code workflows more deeply using configuration options not covered in standard documentation.",
   "outlook": {
     "side": "good",
-    "score": 12,
-    "why": "Configuration guide helps users get more from Claude Code",
+    "score": 10,
+    "why": "Sharing practical configuration guides helps developers get more utility from coding agents.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:00Z"
 }

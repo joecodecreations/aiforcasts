@@ -1,16 +1,28 @@
 {
   "id": "s-2d647632cc25",
   "slug": "rs-sdk-drive-runescape-with-claude-code",
-  "title": "RS-SDK: Drive RuneScape with Claude Code",
+  "title": "RS-SDK lets Claude Code automate RuneScape",
   "date": "2026-02-04T16:47:26Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "rs-sdk",
+    "runescape",
+    "claude code",
+    "github",
+    "maxbittker"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository named MaxBittker/rs-sdk introduces RS-SDK, an automation library for RuneScape built specifically for coding agents. According to the GitHub project, the tool enables users to control RuneScape through Claude Code.",
+  "key_points": [
+    "RS-SDK is an automation library for RuneScape hosted under MaxBittker/rs-sdk on GitHub",
+    "The project is designed for coding agents such as Claude Code"
+  ],
+  "why_it_matters": "Developers can use specialized libraries to test and apply coding agents in interactive environments outside standard software engineering.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open-source tooling expands how developers can experiment with coding agents in interactive software.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/MaxBittker/rs-sdk",
@@ -33,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:47Z"
 }

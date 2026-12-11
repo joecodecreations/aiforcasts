@@ -1,20 +1,24 @@
 {
   "id": "s-38b6d7c4a068",
   "slug": "gemma-4-12b-a-unified-encoder-free-multimodal-model",
-  "title": "Gemma 4 12B: A unified, encoder-free multimodal model",
+  "title": "Gemma 4 12B: a unified, encoder-free multimodal model",
   "date": "2026-06-03T16:04:42Z",
   "category": "models",
   "tags": [
-    "gemma-4",
-    "gemma"
+    "google",
+    "gemma 4 12b"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google presented Gemma 4 12B as a single multimodal system built without a separate encoder. The overview says the 12B model is meant to run strong multimodal performance on a laptop.",
+  "key_points": [
+    "Google published an overview of Gemma 4 12B",
+    "The model is multimodal and built without a separate encoder",
+    "It is aimed at laptop use"
+  ],
+  "why_it_matters": "Laptop-ready multimodal models let more developers run capable AI without remote servers.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open multimodal model release expands accessible capable AI for builders",
+    "score": 20,
+    "why": "Local multimodal access expands who can run capable models on a laptop.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 64,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:53Z"
 }

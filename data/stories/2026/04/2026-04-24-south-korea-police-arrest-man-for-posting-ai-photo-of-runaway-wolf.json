@@ -4,14 +4,20 @@
   "title": "South Korea police arrest man for posting AI photo of runaway wolf",
   "date": "2026-04-24T09:17:57Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "south korea",
+    "bbc"
+  ],
+  "summary": "Police in South Korea arrested a man after he shared an AI-generated image of a runaway wolf, according to the BBC. Authorities had redirected their search effort because the photo spread widely online.",
+  "key_points": [
+    "South Korean police arrested a man over an AI-generated photo of a runaway wolf",
+    "Authorities shifted their search operation after the image circulated widely"
+  ],
+  "why_it_matters": "Synthetic images shared during active public safety incidents can mislead responders and divert emergency resources.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "AI-generated fake image caused public alarm and led to an arrest",
+    "score": -25,
+    "why": "AI-generated fake images disrupted a live search operation and wasted public safety resources.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:04Z"
 }

@@ -1,15 +1,29 @@
 {
   "id": "s-dbf9cea7d640",
   "slug": "rust-implementation-of-mistral-s-voxtral-mini-4b-realtime-runs-in-your",
-  "title": "Rust implementation of Mistral's Voxtral Mini 4B Realtime runs in your browser",
+  "title": "Rust port of Mistral's Voxtral Mini 4B Realtime runs natively and in browsers",
   "date": "2026-02-10T01:26:42Z",
   "category": "open-source",
   "tags": [
-    "mistral"
+    "mistral",
+    "voxtral mini 4b realtime",
+    "rust",
+    "burn",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called voxtral-mini-realtime-rs implements Mistral's Voxtral Mini 4B Realtime model in Rust using the Burn ML framework, according to its repository. Created by TrevorS, the software supports both speech recognition and text-to-speech, running either natively or directly inside a web browser.",
+  "key_points": [
+    "Built in Rust using the Burn ML framework under TrevorS/voxtral-mini-realtime-rs",
+    "Supports both automatic speech recognition and text-to-speech",
+    "Runs Mistral's Voxtral Mini 4B Realtime model natively and in web browsers"
+  ],
+  "why_it_matters": "Running real-time voice models directly in browsers lowers deployment costs and lets developers build private, client-side audio applications.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source browser implementations make real-time speech AI more accessible and privacy-friendly.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/TrevorS/voxtral-mini-realtime-rs",
@@ -32,6 +46,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:13Z"
 }

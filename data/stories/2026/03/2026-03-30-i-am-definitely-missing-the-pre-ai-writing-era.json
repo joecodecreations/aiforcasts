@@ -1,13 +1,24 @@
 {
   "id": "s-449eaf90ab03",
   "slug": "i-am-definitely-missing-the-pre-ai-writing-era",
-  "title": "I am definitely missing the pre-AI writing era",
+  "title": "Missing the pre-AI writing era",
   "date": "2026-03-30T07:03:18Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "lesswrong"
+  ],
+  "summary": "A LessWrong post says its author misses the period before AI writing tools. The writer describes finishing a first technical draft meant for public sharing on a dedicated account.",
+  "key_points": [
+    "LessWrong author misses writing before AI tools",
+    "A technical draft was prepared for public sharing"
+  ],
+  "why_it_matters": "Writers see personal pushback on how AI changes drafting and public technical prose.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Nostalgia for pre-AI writing signals strain on authorship norms",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lesswrong.com/posts/BJ4pnropWdnzzgeJc/i-am-definitely-missing-the-pre-ai-writing-era",
@@ -30,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:51Z"
 }

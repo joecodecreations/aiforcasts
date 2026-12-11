@@ -1,15 +1,24 @@
 {
   "id": "s-a6b169d9f677",
   "slug": "openai-has-deleted-the-word-safely-from-its-mission",
-  "title": "OpenAI has deleted the word 'safely' from its mission",
+  "title": "OpenAI removes the word 'safely' from its mission statement",
   "date": "2026-02-13T22:17:06Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has removed the word safely from its mission, according to a report in The Conversation. The outlet notes that OpenAI's restructuring could act as a test case for public oversight of organizations capable of both helping and harming humanity.",
+  "key_points": [
+    "OpenAI removed the word safely from its stated mission",
+    "The Conversation frames the restructuring as a test case for societal oversight of AI organizations"
+  ],
+  "why_it_matters": "Changes to OpenAI's mission and structure raise questions about how the public holds leading AI developers accountable for safety.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "Removing safety language from a leading AI lab's mission weakens its stated commitment to avoiding harm.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://theconversation.com/openai-has-deleted-the-word-safely-from-its-mission-and-its-new-structure-is-a-test-for-whether-ai-serves-society-or-shareholders-274467",
@@ -32,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:57Z"
 }

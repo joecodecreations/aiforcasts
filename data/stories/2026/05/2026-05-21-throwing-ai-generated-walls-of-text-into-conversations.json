@@ -1,19 +1,23 @@
 {
   "id": "s-4f9cb8a29a12",
   "slug": "throwing-ai-generated-walls-of-text-into-conversations",
-  "title": "Throwing AI-generated walls of text into conversations",
+  "title": "No Slop Grenade urges people to stop pasting long AI text into chats",
   "date": "2026-05-21T09:31:15Z",
-  "category": "products",
+  "category": "society",
   "tags": [
+    "no slop grenade",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on No Slop Grenade criticizes the habit of dropping long blocks of AI-generated text into conversations. The author argues that readers who wanted an AI-written essay would have queried ChatGPT on their own.",
+  "key_points": [
+    "No Slop Grenade calls on people to stop sending AI-generated walls of text",
+    "The post argues recipients can ask ChatGPT directly if they want an AI essay"
+  ],
+  "why_it_matters": "Frustration over pasted chatbot output shows how low-effort AI text can degrade everyday communication and workplace discussions.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Highlights AI-generated text clutter degrading the quality of human conversations",
+    "score": -10,
+    "why": "Flooding conversations with unedited AI text degrades human communication and wastes readers' attention.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:05Z"
 }

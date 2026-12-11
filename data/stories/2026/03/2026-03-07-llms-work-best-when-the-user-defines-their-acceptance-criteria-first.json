@@ -3,11 +3,22 @@
   "slug": "llms-work-best-when-the-user-defines-their-acceptance-criteria-first",
   "title": "LLMs work best when the user defines their acceptance criteria first",
   "date": "2026-03-07T01:17:57Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "katanaquant"
+  ],
+  "summary": "A post on blog.katanaquant.com argues that large language models perform best when users specify their acceptance criteria upfront. The article illustrates the point by introducing a basic test that can be run on a database.",
+  "key_points": [
+    "The blog.katanaquant.com post says defining acceptance criteria first improves LLM results",
+    "The author uses a simple database test as an example"
+  ],
+  "why_it_matters": "Setting clear acceptance criteria before prompting can help developers get more reliable outputs from language models.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clearer testing and prompting practices help users get more dependable results from language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.katanaquant.com/p/your-llm-doesnt-write-correct-code",
@@ -30,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:27Z"
 }

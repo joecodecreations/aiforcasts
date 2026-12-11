@@ -1,15 +1,27 @@
 {
   "id": "s-afad796ca121",
   "slug": "vibecoding-2",
-  "title": "Vibecoding #2",
+  "title": "Developer documents everyday Claude gains in Vibecoding #2",
   "date": "2026-01-21T12:46:27Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "vibecoding",
+    "matklad"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on matklad.github.io titled Vibecoding #2 recounts practical gains the author says came from using Claude. The writer places themselves late on the AI adoption curve and does not claim novel insights. They argue the field needs more ordinary, unspectacular write-ups of day-to-day use, and offer this entry as that kind of account.",
+  "key_points": [
+    "Author records practical day-to-day value obtained from Claude",
+    "Writer self-describes as late to AI adoption without novelty claims",
+    "Piece aims to fill a gap in ordinary, unspectacular usage notes"
+  ],
+  "why_it_matters": "Everyday developer notes on Claude help others judge real workflow gains without marketing spin.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Shows ordinary productivity gains from Claude without claiming breakthrough novelty",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://matklad.github.io/2026/01/20/vibecoding-2.html",
@@ -28,6 +40,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:50Z"
 }

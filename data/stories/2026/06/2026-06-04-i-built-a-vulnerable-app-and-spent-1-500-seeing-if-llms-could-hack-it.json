@@ -1,17 +1,22 @@
 {
   "id": "s-e13905fc0221",
   "slug": "i-built-a-vulnerable-app-and-spent-1-500-seeing-if-llms-could-hack-it",
-  "title": "I built a vulnerable app and spent $1,500 seeing if LLMs could hack it",
+  "title": "Security researcher spends $1,500 testing whether LLMs can hack a vulnerable app",
   "date": "2026-06-04T00:56:32Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "kasra rahjerdi"
+  ],
+  "summary": "Security researcher Kasra Rahjerdi spent $1,500 testing whether large language models could exploit a deliberately vulnerable book review application. Rahjerdi wrote that the experiment was designed to check if LLMs could reproduce a common class of vulnerabilities encountered across multiple apps and websites during security research.",
+  "key_points": [
+    "Kasra Rahjerdi built a deliberately vulnerable book review app to test LLM exploitation capabilities",
+    "The experiment cost $1,500 to evaluate whether models could reproduce common real-world exploits"
+  ],
+  "why_it_matters": "Measuring how well models find and exploit common flaws helps security teams gauge the cost and risk of AI-assisted attacks.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Experiment shows LLMs can hack vulnerable apps, highlighting attack capability",
+    "score": -15,
+    "why": "Testing LLM exploitation highlights growing risks that AI tools could automate finding common software vulnerabilities.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:58Z"
 }

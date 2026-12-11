@@ -3,11 +3,23 @@
   "slug": "ai-may-be-making-us-think-and-write-more-alike",
   "title": "AI may be making us think and write more alike",
   "date": "2026-04-07T11:29:02Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "usc dornsife",
+    "large language models"
+  ],
+  "summary": "According to USC Dornsife News, research led by a USC Dornsife scholar suggests large language models are pushing people toward more uniform ways of writing and may quietly shape how they reason.",
+  "key_points": [
+    "USC Dornsife-led study looks at whether LLMs homogenize writing and thought",
+    "Findings suggest AI tools may nudge people toward similar expression patterns"
+  ],
+  "why_it_matters": "More uniform writing and reasoning could narrow how people communicate when they lean on AI tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Homogenized expression and thought can shrink diversity in how people communicate",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dornsife.usc.edu/news/stories/ai-may-be-making-us-think-and-write-more-alike/",
@@ -30,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:48Z"
 }

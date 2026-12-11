@@ -1,19 +1,24 @@
 {
   "id": "s-33fe02dbe173",
   "slug": "i-still-prefer-mcp-over-skills",
-  "title": "I still prefer MCP over skills",
+  "title": "Developer prefers MCP over Skills for LLM tool integration",
   "date": "2026-04-10T02:01:48Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "mcp",
+    "model context protocol",
+    "david mohl"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "David Mohl argues that the Model Context Protocol (MCP) is a stronger architectural pattern than the emerging Skills approach for connecting tools to LLMs.",
+  "key_points": [
+    "David Mohl favors MCP over Skills for LLM tool wiring",
+    "The comparison centers on architecture for tool integration"
+  ],
+  "why_it_matters": "Protocol choices shape how builders plug tools into LLM applications.",
   "outlook": {
     "side": "good",
-    "score": 8,
-    "why": "Mild tooling preference debate around MCP versus skills; routine product discussion",
+    "score": 10,
+    "why": "Architecture debate clarifies options for LLM tool integration",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:30Z"
 }

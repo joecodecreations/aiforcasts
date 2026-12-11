@@ -5,11 +5,22 @@
   "date": "2026-02-05T14:07:03Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "openai frontier"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI launched Frontier, an enterprise platform for creating and running AI agents at work. It covers shared context, onboarding, permissions, and governance.",
+  "key_points": [
+    "OpenAI launched Frontier for enterprise AI agents",
+    "The platform supports building, deploying, and managing agents",
+    "Features include shared context, onboarding, permissions, and governance"
+  ],
+  "why_it_matters": "Companies get OpenAI tooling to deploy workplace agents under shared context and access controls.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Enterprise agent controls and governance support safer workplace deployment",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-openai-frontier/",
@@ -32,6 +43,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:53Z"
 }

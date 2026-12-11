@@ -1,20 +1,23 @@
 {
   "id": "s-c910b9d71dc7",
   "slug": "github-copilot-app",
-  "title": "GitHub Copilot App",
+  "title": "GitHub highlights Copilot App across development workflows",
   "date": "2026-06-02T17:58:55Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "github",
-    "copilot"
+    "github copilot"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub is promoting the GitHub Copilot App as a tool that assists developers across the entire software workflow, from opening an issue to reviewing and merging pull requests. According to GitHub, developers can access Copilot inside code editors, the terminal, on the desktop, and directly on GitHub.",
+  "key_points": [
+    "GitHub Copilot supports tasks from open issues through pull request reviews and merges",
+    "The tool is available in editors, the terminal, desktop environments, and on GitHub"
+  ],
+  "why_it_matters": "Bringing AI coding assistance into more surfaces aims to streamline everyday software development workflows.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "New app expands access to AI coding assistance for developers",
+    "why": "Broader developer tool integration can improve everyday coding productivity.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:49Z"
 }

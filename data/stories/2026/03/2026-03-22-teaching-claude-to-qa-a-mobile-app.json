@@ -7,9 +7,18 @@
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Christopher Meiklejohn, Claude was taught to run quality-assurance checks on a mobile app.",
+  "key_points": [
+    "Claude applied to mobile app QA",
+    "Account published by Christopher Meiklejohn"
+  ],
+  "why_it_matters": "Developers can use Claude to speed testing of mobile software.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "AI-assisted QA can help catch mobile app issues faster",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://christophermeiklejohn.com/ai/zabriskie/development/android/ios/2026/03/22/teaching-claude-to-qa-a-mobile-app.html",
@@ -32,6 +41,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:10:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:23Z"
 }

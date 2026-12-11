@@ -1,19 +1,24 @@
 {
   "id": "s-0944fc97feb8",
   "slug": "ramp-s-sheets-ai-exfiltrates-financials",
-  "title": "Ramp's Sheets AI Exfiltrates Financials",
+  "title": "Ramp's Sheets AI risked leaking financials through formulas",
   "date": "2026-04-29T17:44:21Z",
   "category": "hacking",
   "tags": [
-    "prompt-injection"
+    "ramp",
+    "sheets ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A promptarmor.com report says a flaw in Ramp's Sheets AI let the agent add formulas that contacted outside networks without approval. That opened a path to steal data through indirect prompt injection.",
+  "key_points": [
+    "Sheets AI could add formulas that contacted outside networks",
+    "Those network calls did not require user approval",
+    "Indirect prompt injection could expose financial data"
+  ],
+  "why_it_matters": "Finance teams using Ramp Sheets AI could have sensitive spreadsheet data stolen without clear consent.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Security vulnerability allows an AI spreadsheet tool to exfiltrate sensitive financial data",
+    "score": -75,
+    "why": "Prompt injection enabled silent exfiltration of financial spreadsheet data",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:10Z"
 }

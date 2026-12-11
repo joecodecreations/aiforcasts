@@ -1,16 +1,25 @@
 {
   "id": "s-e259576ba901",
   "slug": "show-hn-i-used-claude-code-to-discover-connections-between-100-books",
-  "title": "Show HN: I used Claude Code to discover connections between 100 books",
+  "title": "Claude Code used to discover connections between 100 books",
   "date": "2026-01-10T16:56:55Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "trails"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Trails, Claude Code was used to automatically find thematic links across 100 books. The project maps how ideas connect among the titles.",
+  "key_points": [
+    "Claude Code mapped thematic links across 100 books",
+    "Trails reports the links were found automatically"
+  ],
+  "why_it_matters": "Builders can see how coding agents help surface patterns across large reading lists.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Coding agent helps people find thematic links across many books",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://trails.pieterma.es/",
@@ -33,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:17:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:53Z"
 }

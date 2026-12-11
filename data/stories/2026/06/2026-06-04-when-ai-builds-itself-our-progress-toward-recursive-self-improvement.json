@@ -1,17 +1,23 @@
 {
   "id": "s-33ce5d144513",
   "slug": "when-ai-builds-itself-our-progress-toward-recursive-self-improvement",
-  "title": "When AI Builds Itself: Our progress toward recursive self-improvement",
+  "title": "Anthropic reports progress toward recursive self-improvement",
   "date": "2026-06-04T16:20:17Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "anthropic",
+    "recursive self-improvement"
+  ],
+  "summary": "According to Anthropic, the company has shared an update on its progress toward recursive self-improvement. The post also discusses implications of that path.",
+  "key_points": [
+    "Anthropic published an update on recursive self-improvement progress",
+    "Company framing covers both advances and related implications"
+  ],
+  "why_it_matters": "Lab progress on systems that improve themselves raises oversight stakes for builders and regulators.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Progress toward recursive self-improvement raises loss-of-control and runaway risk",
+    "score": -35,
+    "why": "Progress toward recursive self-improvement raises loss-of-control concerns",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:55Z"
 }

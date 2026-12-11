@@ -1,15 +1,26 @@
 {
   "id": "s-53f06f5000ea",
   "slug": "anthropic-please-make-a-new-slack",
-  "title": "Anthropic, please make a new Slack",
+  "title": "Fivetran post urges Anthropic to build a new Slack",
   "date": "2026-03-06T19:52:08Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "slack",
+    "fivetran"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on fivetran.com calls on Anthropic to create a replacement for Slack. The piece contends that Slack will become the Waterloo of closed data.",
+  "key_points": [
+    "A fivetran.com article asks Anthropic to build a new alternative to Slack",
+    "The post describes Slack as the Waterloo of closed data"
+  ],
+  "why_it_matters": "Growing frustration with closed workplace data silos could push demand for AI-native communication tools.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Pressure for more open workplace data tools could improve interoperability for AI users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.fivetran.com/blog/anthropic-please-make-a-new-slack",
@@ -32,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:27Z"
 }

@@ -1,17 +1,26 @@
 {
   "id": "s-6aa5635f7440",
   "slug": "dall-e-2",
-  "title": "Dall-E 2",
+  "title": "OpenAI introduces Dall-E 2 image generation system",
   "date": "2022-04-06T14:09:04Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
     "openai",
-    "chatgpt"
+    "dall-e 2",
+    "chatgpt images 2.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "OpenAI introduced Dall-E 2 in 2022 as a system that produces realistic images and artwork from natural-language text descriptions, according to OpenAI. The company’s page also points users to ChatGPT Images 2.5.",
+  "key_points": [
+    "OpenAI introduced Dall-E 2 in 2022",
+    "The system generates realistic images and art from natural-language descriptions"
+  ],
+  "why_it_matters": "Text-to-image systems let people create realistic visuals and artwork directly from written prompts.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Text-to-image tools expand creative expression and visual design capabilities.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/dall-e-2/",
@@ -34,6 +43,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:44:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:22:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:22:20Z"
 }

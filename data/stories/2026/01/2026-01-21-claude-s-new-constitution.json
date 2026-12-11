@@ -1,15 +1,25 @@
 {
   "id": "s-845362fee7f3",
   "slug": "claude-s-new-constitution",
-  "title": "Claude's new constitution",
+  "title": "Anthropic publishes a new constitution for Claude",
   "date": "2026-01-21T16:04:49Z",
-  "category": "products",
+  "category": "safety",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has introduced a new constitution for Claude. According to Anthropic, the update takes a new approach to the foundational document that expresses and shapes Claude's character and behavior.",
+  "key_points": [
+    "Anthropic released a new foundational constitution for Claude",
+    "The document outlines a revised approach to shaping Claude's behavior"
+  ],
+  "why_it_matters": "Publishing how a lab defines its model's core principles gives users and regulators clearer insight into alignment choices.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Updating and sharing foundational alignment principles supports more transparent AI safety practices.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-new-constitution",
@@ -32,6 +42,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:58Z"
 }

@@ -1,17 +1,24 @@
 {
   "id": "s-261de90f156d",
   "slug": "advanced-quantization-algorithm-for-llms",
-  "title": "Advanced Quantization Algorithm for LLMs",
+  "title": "Intel auto-round advances quantization for large language models",
   "date": "2026-05-01T09:10:02Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "intel",
+    "auto-round",
+    "llm"
+  ],
+  "summary": "Intel's intel/auto-round project on GitHub offers an advanced quantization algorithm for large language models. It seeks post-training quantization efficiency while keeping quantization-aware training accuracy.",
+  "key_points": [
+    "intel/auto-round is an open quantization project for LLMs",
+    "Goal pairs post-training efficiency with training-aware accuracy"
+  ],
+  "why_it_matters": "Stronger quantization can lower inference cost and widen who can run large models.",
   "outlook": {
     "side": "good",
-    "score": 26,
-    "why": "Advanced quantization makes LLMs cheaper and easier to run widely",
+    "score": 22,
+    "why": "Open methods that cut model cost while holding accuracy aid broader access.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:41Z"
 }

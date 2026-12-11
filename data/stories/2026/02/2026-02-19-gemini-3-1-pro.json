@@ -1,16 +1,26 @@
 {
   "id": "s-5797d17943ad",
   "slug": "gemini-3-1-pro",
-  "title": "Gemini 3.1 Pro",
+  "title": "Google and Google DeepMind introduce Gemini 3.1 Pro",
   "date": "2026-02-19T15:19:57Z",
   "category": "models",
   "tags": [
-    "gemini-3.1",
-    "gemini"
+    "google",
+    "google deepmind",
+    "gemini 3.1 pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google and Google DeepMind announced Gemini 3.1 Pro. According to the companies, the model is built to handle complex tasks that require more than a basic response.",
+  "key_points": [
+    "Google and Google DeepMind released Gemini 3.1 Pro",
+    "The companies say Gemini 3.1 Pro targets tasks where a simple answer is insufficient"
+  ],
+  "why_it_matters": "New flagship models aimed at harder tasks expand what developers and businesses can automate with AI.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A more capable model for complex tasks can improve productivity for developers and users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
@@ -39,6 +49,11 @@
   },
   "importance": 72,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:35Z"
 }

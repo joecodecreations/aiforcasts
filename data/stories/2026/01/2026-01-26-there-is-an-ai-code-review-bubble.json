@@ -1,13 +1,24 @@
 {
   "id": "s-7dac2876dbd0",
   "slug": "there-is-an-ai-code-review-bubble",
-  "title": "There is an AI code review bubble",
+  "title": "Greptile argues AI code review is in a bubble",
   "date": "2026-01-26T15:38:50Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "greptile"
+  ],
+  "summary": "Greptile says AI code review has become ubiquitous and calls the category a bubble. The company says its stance rests on independence, autonomy, and feedback loops.",
+  "key_points": [
+    "Greptile claims AI code review has entered a bubble",
+    "Its pitch centers on independence, autonomy, and feedback loops"
+  ],
+  "why_it_matters": "Buyers of AI review tools face a crowded field and need clearer product differences.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Market skepticism may push AI review tools toward clearer real value",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.greptile.com/blog/ai-code-review-bubble",
@@ -30,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:04Z"
 }

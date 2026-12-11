@@ -10,9 +10,19 @@
     "siri",
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to CNBC, Apple chose Gemini as the engine behind Siri. Separately, Google pulled ahead of Apple in market capitalization, a ranking last seen in 2019, while shipping refreshed AI tools.",
+  "key_points": [
+    "CNBC reports Apple selected Gemini to power Siri",
+    "Google overtook Apple in market capitalization, last seen in 2019",
+    "Google is shipping refreshed AI features"
+  ],
+  "why_it_matters": "A major consumer assistant may now depend on Google’s Gemini stack for core replies.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Cross-company deal puts Gemini inside a widely used consumer assistant",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/01/12/apple-google-ai-siri-gemini.html",
@@ -35,6 +45,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:01Z"
 }

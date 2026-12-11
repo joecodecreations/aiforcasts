@@ -1,17 +1,27 @@
 {
   "id": "s-9283f66eb5c4",
   "slug": "how-do-i-cancel-my-chatgpt-subscription",
-  "title": "How do I cancel my ChatGPT subscription?",
+  "title": "OpenAI explains how to cancel a ChatGPT subscription",
   "date": "2026-02-28T05:55:01Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
     "apple",
-    "google"
+    "google play"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published help guidance for ending a paid ChatGPT plan. The company says the steps differ depending on whether the plan was bought in a browser, via Apple’s store, or via Google Play.",
+  "key_points": [
+    "OpenAI documents how to stop a ChatGPT paid plan",
+    "Cancellation steps vary by browser, Apple, and Google Play purchases"
+  ],
+  "why_it_matters": "Subscribers get clear billing-stop steps across the main ChatGPT purchase channels.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clear cancel steps give users more control over paid AI plans",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-subscription",
@@ -30,6 +40,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:37Z"
 }

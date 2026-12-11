@@ -1,17 +1,22 @@
 {
   "id": "s-c9e3cf3f2a44",
   "slug": "a-theory-of-deep-learning",
-  "title": "A Theory of Deep Learning",
+  "title": "A theory of deep learning",
   "date": "2026-05-05T19:38:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "elon litman"
+  ],
+  "summary": "A post by Elon Litman on elonlit.com presents a theory of deep learning. The piece examines where noise is located when deep neural networks generalize.",
+  "key_points": [
+    "Elon Litman published a post proposing a theory of deep learning",
+    "The work looks at how noise behaves during neural network generalization"
+  ],
+  "why_it_matters": "Better theoretical explanations of generalization can help researchers understand why deep neural networks succeed and where they may fail.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Advancing theoretical understanding of deep learning supports safer and more reliable AI science",
+    "score": 10,
+    "why": "Stronger theory around neural network generalization can lead to more reliable and understandable AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:09Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:09Z"
 }

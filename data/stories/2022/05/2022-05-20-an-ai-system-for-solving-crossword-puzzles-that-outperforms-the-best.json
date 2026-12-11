@@ -1,14 +1,25 @@
 {
   "id": "s-e7b7400f3eea",
   "slug": "an-ai-system-for-solving-crossword-puzzles-that-outperforms-the-best",
-  "title": "An AI system for solving crossword puzzles that outperforms the best humans",
+  "title": "Crossword AI system said to beat the best human solvers",
   "date": "2022-05-20T18:47:46Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "acl"
+  ],
+  "summary": "Researchers say they built a crossword-solving AI that beats the world’s top human players. The system mixes deep learning with probabilistic search and inference, with an ACL 2022 paper and a demo available.",
+  "key_points": [
+    "Crossword AI claimed to outperform the strongest human solvers",
+    "Approach mixes deep learning with probabilistic search and inference",
+    "Results tied to an ACL 2022 paper and a public demo"
+  ],
+  "why_it_matters": "Shows hybrid neural and classic search methods can beat experts on structured language puzzles.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Hybrid methods that beat experts point to stronger applied language reasoning.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/albertxu__/status/1527703889104863232",
@@ -31,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:50Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:05Z"
 }

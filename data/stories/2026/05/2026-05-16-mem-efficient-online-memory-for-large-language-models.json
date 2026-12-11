@@ -4,14 +4,20 @@
   "title": "δ-mem: Efficient Online Memory for Large Language Models",
   "date": "2026-05-16T09:30:06Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv paper introduces δ-mem, a compact memory add-on for language models that must retain past details in assistants and agents. Growing the context window alone is expensive and often uses that context poorly. δ-mem keeps a frozen full-attention model and adds a small online associative memory state instead.",
+  "key_points": [
+    "δ-mem adds compact online associative memory to a frozen attention backbone",
+    "Authors argue longer context windows are costly and underused for history",
+    "The method targets assistants and agents that must reuse past information"
+  ],
+  "why_it_matters": "Cheaper lasting memory for assistants and agents could cut reliance on ever-larger context windows.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Research improves memory efficiency for LLMs, enabling more capable and lower-cost models",
+    "score": 22,
+    "why": "Efficient memory for assistants lowers cost versus stretching context windows",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:20Z"
 }

@@ -5,12 +5,20 @@
   "date": "2026-02-27T21:40:40Z",
   "category": "policy",
   "tags": [
-    "donald-trump",
-    "anthropic"
+    "anthropic",
+    "trump"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "President Trump has barred Anthropic from being used in government systems, according to NPR. The ban restricts federal systems from deploying the company's technology.",
+  "key_points": [
+    "President Trump prohibited Anthropic from being used in government systems, NPR reports"
+  ],
+  "why_it_matters": "Barring a major AI provider from government systems limits which tools federal agencies can adopt.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Restricting AI providers from government systems reflects growing friction over public-sector AI deployment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.npr.org/2026/02/27/nx-s1-5729118/trump-anthropic-pentagon-openai-ai-weapons-ban",
@@ -29,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:30Z"
 }

@@ -1,19 +1,23 @@
 {
   "id": "s-812b2190defd",
   "slug": "models-dev-open-source-database-of-ai-model-specs-pricing-and",
-  "title": "Models.dev: open-source database of AI model specs, pricing, and capabilities",
+  "title": "Models.dev offers an open-source database of AI model specs and pricing",
   "date": "2026-05-22T20:26:07Z",
   "category": "open-source",
   "tags": [
+    "anomalyco",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Models.dev is an open-source database cataloging AI model specifications, pricing, and capabilities, according to its GitHub repository. Hosted under the anomalyco/models.dev project, the database is open to community contributions through GitHub.",
+  "key_points": [
+    "Models.dev tracks AI model specifications, pricing, and capabilities in an open-source database",
+    "The project is hosted on GitHub under the anomalyco/models.dev repository"
+  ],
+  "why_it_matters": "An open catalog makes it easier for developers and buyers to compare AI model capabilities and costs.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Open-source catalog of model specs, pricing, and capabilities aids transparency",
+    "score": 15,
+    "why": "Open-source model comparisons improve transparency and help developers evaluate options.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:35Z"
 }

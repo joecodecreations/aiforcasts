@@ -1,15 +1,25 @@
 {
   "id": "s-1ff634482b48",
   "slug": "qwen3-5-fine-tuning-guide",
-  "title": "Qwen3.5 Fine-Tuning Guide",
+  "title": "Unsloth publishes fine-tuning guide for Qwen3.5",
   "date": "2026-03-04T12:04:31Z",
-  "category": "companies",
+  "category": "open-source",
   "tags": [
-    "qwen3.5"
+    "qwen3.5",
+    "unsloth"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Unsloth has published a guide explaining how to fine-tune Qwen3.5 large language models using its platform, according to a post on unsloth.ai.",
+  "key_points": [
+    "Unsloth released documentation for fine-tuning Qwen3.5 models",
+    "The guide is published on unsloth.ai"
+  ],
+  "why_it_matters": "Practical fine-tuning guides make it easier for developers to adapt open models like Qwen3.5 for specialized tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Accessible fine-tuning guides lower barriers for developers customizing open models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://unsloth.ai/docs/models/qwen3.5/fine-tune",
@@ -28,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:54Z"
 }

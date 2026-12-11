@@ -1,13 +1,24 @@
 {
   "id": "s-54e3eb26d18f",
   "slug": "thinking-fast-slow-and-artificial-how-ai-is-reshaping-human-reasoning",
-  "title": "Thinking Fast, Slow, and Artificial: How AI Is Reshaping Human Reasoning",
+  "title": "Thinking fast, slow, and artificial: how AI is reshaping human reasoning",
   "date": "2026-03-21T15:30:29Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "ssrn"
+  ],
+  "summary": "A paper published on papers.ssrn.com examines how artificial intelligence is changing the way people think and reason. The work focuses on the interaction between human judgment and machine systems.",
+  "key_points": [
+    "A paper on papers.ssrn.com explores the impact of artificial intelligence on human reasoning",
+    "The research addresses how automated systems interact with fast and slow human thought processes"
+  ],
+  "why_it_matters": "Understanding how AI tools influence human decision-making helps researchers, educators, and organizations design systems that support rather than undermine sound judgment.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Research into how AI affects human reasoning can help guide better design and safer use of intelligent tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646",
@@ -26,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:51Z"
 }

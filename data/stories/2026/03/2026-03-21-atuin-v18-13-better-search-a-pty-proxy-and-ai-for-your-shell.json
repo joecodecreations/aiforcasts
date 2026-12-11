@@ -1,13 +1,25 @@
 {
   "id": "s-7f39633e9339",
   "slug": "atuin-v18-13-better-search-a-pty-proxy-and-ai-for-your-shell",
-  "title": "Atuin v18.13 – better search, a PTY proxy, and AI for your shell",
+  "title": "Atuin v18.13 adds faster daemon search, PTY proxy, and shell AI",
   "date": "2026-03-21T10:35:20Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "atuin"
+  ],
+  "summary": "Atuin has released version v18.13, introducing faster search powered by its daemon, a PTY proxy, and AI features for the shell, according to The Atuin Blog. The project describes the update as one of its largest sets of changes in a while, expanding on a daemon that was previously marked experimental.",
+  "key_points": [
+    "Atuin v18.13 adds shell AI features alongside a PTY proxy",
+    "The update improves search speed and quality through its daemon",
+    "The daemon had previously carried an experimental label"
+  ],
+  "why_it_matters": "Adding AI capabilities and faster history search directly into shell tools streamlines everyday command-line workflows for developers.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Integrating AI and faster search into shell tools improves developer productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.atuin.sh/atuin-v18-13/",
@@ -30,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:51Z"
 }

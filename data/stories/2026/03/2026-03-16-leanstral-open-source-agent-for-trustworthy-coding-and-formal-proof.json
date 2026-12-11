@@ -1,13 +1,25 @@
 {
   "id": "s-09e6567a5d5c",
   "slug": "leanstral-open-source-agent-for-trustworthy-coding-and-formal-proof",
-  "title": "Leanstral: Open-source agent for trustworthy coding and formal proof engineering",
+  "title": "Mistral AI introduces Leanstral, an open-source formal proof agent",
   "date": "2026-03-16T20:59:40Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mistral ai",
+    "leanstral"
+  ],
+  "summary": "Mistral AI has introduced Leanstral, an open-source agent designed for trustworthy coding and formal proof engineering, according to a release from the company.",
+  "key_points": [
+    "Mistral AI released Leanstral as an open-source agent",
+    "The agent focuses on trustworthy coding and formal proof engineering"
+  ],
+  "why_it_matters": "Open-source agents for formal verification can help researchers and engineers write software and mathematical proofs with stronger correctness guarantees.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Open-source formal verification tools improve software reliability and support mathematical proof engineering.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mistral.ai/news/leanstral",
@@ -30,6 +42,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:11:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:10Z"
 }

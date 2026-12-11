@@ -1,15 +1,26 @@
 {
   "id": "s-41e1e5534286",
   "slug": "trinity-large-an-open-400b-sparse-moe-model",
-  "title": "Trinity large: An open 400B sparse MoE model",
+  "title": "Arcee AI details Trinity Large, an open 400B sparse MoE model",
   "date": "2026-01-28T00:57:52Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "open-weights"
+    "arcee ai",
+    "trinity large"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Arcee AI published a technical overview of Trinity Large, an open-weight 400B sparse mixture-of-experts model. The post examines the model's architecture, its sparsity design, and how the team trained it at scale. Arcee AI also explains its decision to release Preview, Base, and TrueBase checkpoints.",
+  "key_points": [
+    "Trinity Large is an open-weight 400B sparse MoE model from Arcee AI",
+    "Arcee AI released Preview, Base, and TrueBase checkpoints for the model",
+    "The technical post covers model architecture, sparsity, and large-scale training"
+  ],
+  "why_it_matters": "Releasing multiple open-weight checkpoints gives developers and researchers more flexibility to inspect, fine-tune, and build on a large sparse model.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-weight models and multiple checkpoints expand public access and research transparency.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.arcee.ai/blog/trinity-large",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:21Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-9fb4e3bd1a9a",
   "slug": "show-hn-replacing-my-os-process-scheduler-with-an-llm",
-  "title": "Show HN: Replacing my OS process scheduler with an LLM",
+  "title": "Replacing an OS process scheduler with an LLM",
   "date": "2025-12-30T16:47:37Z",
   "category": "open-source",
   "tags": [
-    "github"
+    "brainkernel",
+    "github",
+    "llm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Show HN project on GitHub experiments with swapping the operating system process scheduler for an LLM. The work is published under mprajyothreddy/brainkernel for others to contribute.",
+  "key_points": [
+    "Show HN project puts an LLM in place of an OS process scheduler",
+    "Code is shared on GitHub as mprajyothreddy/brainkernel"
+  ],
+  "why_it_matters": "Open experiments like this test whether LLMs can take on core operating-system scheduling roles.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open experiment explores novel LLM use in core OS scheduling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/mprajyothreddy/brainkernel",
@@ -32,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:11Z"
 }

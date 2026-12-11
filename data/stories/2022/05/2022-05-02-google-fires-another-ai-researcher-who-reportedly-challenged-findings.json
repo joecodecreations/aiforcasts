@@ -7,10 +7,18 @@
   "tags": [
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to Engadget, Google has fired another AI researcher. The report says the dismissal followed the researcher challenging the company's earlier findings.",
+  "key_points": [
+    "Google fired another AI researcher, according to Engadget",
+    "The researcher had reportedly challenged the company's previous findings"
+  ],
+  "why_it_matters": "Dismissing researchers who question internal results raises concerns about scientific independence and oversight inside major AI labs.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Firing researchers who challenge internal findings can weaken accountability and internal scrutiny at AI labs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.engadget.com/google-fires-ai-researcher-over-paper-challenge-132640478.html",
@@ -33,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:30Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

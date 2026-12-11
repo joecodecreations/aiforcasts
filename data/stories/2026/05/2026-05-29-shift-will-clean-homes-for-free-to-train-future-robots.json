@@ -4,14 +4,20 @@
   "title": "Shift will clean homes for free to train future robots",
   "date": "2026-05-29T19:16:32Z",
   "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "shift"
+  ],
+  "summary": "Shift plans to clean homes at no charge so it can train robots for later use, The Verge reports. Messier jobs appear to be preferred for that training.",
+  "key_points": [
+    "Shift offers free home cleaning to train robots",
+    "The Verge reports the robotics training pitch",
+    "Dirtier homes are cast as more useful for training"
+  ],
+  "why_it_matters": "Household chores become a path for robotics firms to gather real-world cleaning experience.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "Free home cleaning funds robot training for future household automation",
+    "score": 15,
+    "why": "Real home cleaning work supplies data for future household robots",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:19Z"
 }

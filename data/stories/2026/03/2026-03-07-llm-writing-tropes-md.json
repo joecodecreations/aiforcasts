@@ -1,13 +1,24 @@
 {
   "id": "s-70c6ed657979",
   "slug": "llm-writing-tropes-md",
-  "title": "LLM Writing Tropes.md",
+  "title": "LLM Writing Tropes.md catalogs common AI prose patterns",
   "date": "2026-03-07T21:08:40Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tropes.fyi"
+  ],
+  "summary": "tropes.fyi published a file that catalogs common LLM writing tropes. The site suggests adding it to a system prompt to steer clear of those patterns, or writing without the models.",
+  "key_points": [
+    "tropes.fyi released a catalog of common LLM writing tropes",
+    "File can be added to system prompts to avoid stock patterns"
+  ],
+  "why_it_matters": "Shared trope lists help writers and builders reduce repetitive AI prose.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Catalog helps people avoid stock AI prose and write more originally",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://tropes.fyi/tropes-md",
@@ -26,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

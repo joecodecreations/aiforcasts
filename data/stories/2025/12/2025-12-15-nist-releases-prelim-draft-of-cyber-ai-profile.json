@@ -1,13 +1,28 @@
 {
   "id": "s-f18a0de4eab5",
   "slug": "nist-releases-prelim-draft-of-cyber-ai-profile",
-  "title": "NIST releases prelim draft of Cyber AI profile",
+  "title": "NIST releases preliminary draft of Cyber AI Profile",
   "date": "2025-12-15T00:00:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nist",
+    "nccoe",
+    "cyber ai profile",
+    "sp 800-53"
+  ],
+  "summary": "NIST has released a preliminary draft of its Cyber AI Profile, available for community comment through January 30. NCCoE also set a hybrid workshop for January 14, 2026 covering NIST IR 8596 and updates related to SP 800-53 COSAiS.",
+  "key_points": [
+    "NIST opened a prelim Cyber AI Profile draft for comment through January 30",
+    "NCCoE set a hybrid workshop for January 14, 2026",
+    "Workshop will cover NIST IR 8596 and SP 800-53 COSAiS updates"
+  ],
+  "why_it_matters": "Organizations securing AI systems gain draft guidance they can review and shape before it is finalized.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Public draft guidance strengthens how organizations secure AI systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://csrc.nist.gov/News/2025/nist-releases-prelim-draft-cyber-ai-profile",
@@ -26,6 +41,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T07:33:05Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:20:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:20:33Z"
 }

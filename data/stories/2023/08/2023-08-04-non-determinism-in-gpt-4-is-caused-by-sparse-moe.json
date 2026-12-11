@@ -1,0 +1,39 @@
+{
+  "id": "s-2b7325ee034f",
+  "slug": "non-determinism-in-gpt-4-is-caused-by-sparse-moe",
+  "title": "Non-determinism in GPT-4 is caused by Sparse MoE",
+  "date": "2023-08-04T21:37:09Z",
+  "category": "models",
+  "tags": [
+    "gpt-4",
+    "gpt-3.5"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://152334H.github.io/blog/non-determinism-in-gpt-4/",
+      "title": "Non-determinism in GPT-4 is caused by Sparse MoE",
+      "publisher": "152334H",
+      "date": "2023-08-04T21:37:09Z"
+    }
+  ],
+  "image": {
+    "url": "https://152334H.github.io/undefined.png",
+    "alt": "Non-determinism in GPT-4 is caused by Sparse MoE",
+    "credit": "152334H"
+  },
+  "signals": {
+    "hn_id": "37006224",
+    "hn_points": 397,
+    "hn_comments": 181,
+    "feed_ids": [],
+    "description": "It’s well-known at this point that GPT-4/GPT-3.5-turbo is non-deterministic, even at temperature=0.0. This is an odd behavior if you’re used to dense decoder-only models, where temp=0 should imply greedy sampling which should imply full determinism, because the logits for the next token should be a pure function of the input sequence & the model weights."
+  },
+  "importance": 45,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:08:38Z"
+}

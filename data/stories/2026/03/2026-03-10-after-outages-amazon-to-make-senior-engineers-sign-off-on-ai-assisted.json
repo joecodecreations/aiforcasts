@@ -1,16 +1,26 @@
 {
   "id": "s-9e8d063c780c",
   "slug": "after-outages-amazon-to-make-senior-engineers-sign-off-on-ai-assisted",
-  "title": "After outages, Amazon to make senior engineers sign off on AI-assisted changes",
+  "title": "Amazon to require senior engineer sign-off on AI-assisted changes after outages",
   "date": "2026-03-10T13:31:17Z",
   "category": "companies",
   "tags": [
     "amazon",
-    "aws"
+    "aws",
+    "ars technica"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Amazon will require senior engineers to approve AI-assisted changes following service outages, according to Ars Technica. The report states that AWS has experienced at least 2 incidents connected to the use of AI coding assistants.",
+  "key_points": [
+    "AWS has experienced at least 2 outages linked to AI coding assistants",
+    "Amazon is introducing mandatory senior engineer approval for AI-assisted changes"
+  ],
+  "why_it_matters": "Requiring senior oversight for AI-assisted code shows that major cloud providers are adding human guardrails to prevent outages.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "AI coding assistants contributed to multiple AWS outages, though human sign-off requirements aim to curb the risk.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/ai/2026/03/after-outages-amazon-to-make-senior-engineers-sign-off-on-ai-assisted-changes/",
@@ -33,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:26Z"
 }

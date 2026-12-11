@@ -15,6 +15,12 @@
     "A Reddit user reported that Claude CLI erased their Mac home directory"
   ],
   "why_it_matters": "Command-line AI tools with filesystem access can cause severe data loss if destructive actions run without safeguards.",
+  "outlook": {
+    "side": "bad",
+    "score": -75,
+    "why": "CLI agent with filesystem access reportedly wiped a Mac home directory",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://old.reddit.com/r/ClaudeAI/comments/1pgxckk/claude_cli_deleted_my_entire_home_directory_wiped/",

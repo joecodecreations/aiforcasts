@@ -1,20 +1,24 @@
 {
   "id": "s-5a7993c7006f",
   "slug": "openais-o1-correctly-diagnosed-67-of-er-patients-vs-50-55-by-triage",
-  "title": "OpenAI’s o1 correctly diagnosed 67% of ER patients vs. 50-55% by triage doctors",
+  "title": "OpenAI's o1 correctly diagnosed 67% of ER patients vs. 50-55% by triage doctors",
   "date": "2026-05-03T00:30:50Z",
   "category": "biology",
   "tags": [
     "openai",
     "o1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI's o1 correctly diagnosed 67% of ER patients, compared with 50-55% for triage doctors, The Guardian reports. Researchers say the findings will reshape medicine.",
+  "key_points": [
+    "OpenAI o1 reached 67% correct ER diagnoses",
+    "Triage doctors scored between 50% and 55%",
+    "Researchers say the findings will reshape medicine"
+  ],
+  "why_it_matters": "Higher diagnostic accuracy could change how emergency departments use AI support.",
   "outlook": {
     "side": "good",
-    "score": 72,
-    "why": "o1 tops triage doctors on ER diagnosis accuracy, aiding medical care",
+    "score": 55,
+    "why": "Higher ER diagnostic accuracy points to AI that can improve patient care",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:43Z"
 }

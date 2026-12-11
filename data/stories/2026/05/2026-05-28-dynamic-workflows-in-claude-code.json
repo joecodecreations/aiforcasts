@@ -5,16 +5,21 @@
   "date": "2026-05-28T16:52:21Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude code",
+    "dynamic workflows"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Dynamic Workflows in Claude Code, which can split hard jobs across tens to hundreds of parallel subagents. According to the company, Claude reviews that work before any result reaches the user.",
+  "key_points": [
+    "Anthropic added Dynamic Workflows to Claude Code",
+    "Jobs can run across tens to hundreds of parallel subagents",
+    "Output is reviewed before it reaches the user"
+  ],
+  "why_it_matters": "Builders using Claude Code can run harder multi-agent jobs with a check before final output.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "New dynamic workflow features in Claude Code offer incremental developer productivity improvements",
+    "score": 20,
+    "why": "Parallel subagents with self-checks can raise coding agent productivity",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:57Z"
 }

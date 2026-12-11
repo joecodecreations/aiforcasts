@@ -5,12 +5,23 @@
   "date": "2026-03-06T14:27:55Z",
   "category": "open-source",
   "tags": [
-    "open-weights",
+    "obliteratus",
+    "open-weight",
+    "llms",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, a project called OBLITERATUS aims to strip censorship controls from open-weight large language models. The repository is listed as elder-plinius/OBLITERATUS and invites public contributions.",
+  "key_points": [
+    "OBLITERATUS targets censorship removal in open-weight LLMs",
+    "The project is hosted on GitHub under elder-plinius/OBLITERATUS"
+  ],
+  "why_it_matters": "Builders of open-weight models face easier paths to disable safety filters others rely on.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "A public tool focused on stripping safety and censorship from open models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/elder-plinius/OBLITERATUS",
@@ -33,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:25Z"
 }

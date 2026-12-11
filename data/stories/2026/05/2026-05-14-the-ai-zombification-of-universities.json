@@ -1,17 +1,22 @@
 {
   "id": "s-a7a4d9a42400",
   "slug": "the-ai-zombification-of-universities",
-  "title": "The AI zombification of universities",
+  "title": "Essay warns of AI zombification in universities",
   "date": "2026-05-14T18:37:08Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "universities"
+  ],
+  "summary": "An essay on thenewcritic.com argues that AI is hollowing out campus writing and speech. The piece says the same polished patterns now show up in lectures, take-home exams, campus papers, and casual student conversation.",
+  "key_points": [
+    "thenewcritic.com essay criticizes AI's homogenizing effect on campus writing",
+    "Formulaic phrasing is said to appear in lectures, exams, and student media"
+  ],
+  "why_it_matters": "Educators and students face pressure as AI-shaped prose crowds out original campus writing.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Piece frames universities hollowed out by AI use, harming education quality",
+    "score": -35,
+    "why": "Homogenized student writing signals educational decline from AI overuse",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:04:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:37Z"
 }

@@ -1,14 +1,24 @@
 {
   "id": "s-3a1de89e0440",
   "slug": "show-hn-this-ai-does-not-exist",
-  "title": "Show HN: This AI Does Not Exist",
+  "title": "This AI Does Not Exist generates fictional model descriptions and code",
   "date": "2022-04-23T19:04:31Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "products",
+  "tags": [
+    "this ai does not exist"
+  ],
+  "summary": "A project called This AI Does Not Exist creates realistic-looking descriptions and code snippets for imaginary machine learning models. According to thisaidoesnotexist.com, users supply an invented name and the tool produces matching technical details.",
+  "key_points": [
+    "This AI Does Not Exist takes a fictional name and outputs model descriptions and code",
+    "The project was shared on thisaidoesnotexist.com as a Show HN release"
+  ],
+  "why_it_matters": "Tools that fabricate convincing technical descriptions and code illustrate how easily generated text can mimic real machine learning work.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Creative demonstrations help people see how text generators produce plausible technical prose and code.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thisaidoesnotexist.com/",
@@ -31,6 +41,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:50Z"
 }

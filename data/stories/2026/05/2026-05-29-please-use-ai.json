@@ -3,15 +3,19 @@
   "slug": "please-use-ai",
   "title": "Please Use AI",
   "date": "2026-05-29T13:50:25Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "substack"
+  ],
+  "summary": "A Substack essay titled Please Use AI encourages creators to bring AI into their making process.",
+  "key_points": [
+    "Substack essay encourages using AI in creative work"
+  ],
+  "why_it_matters": "Signals growing pressure for creators to adopt AI in day-to-day production.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Encourages broader AI adoption for everyday productivity gains",
+    "score": 5,
+    "why": "Encourages broader everyday use of AI in creative work",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:02:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:19Z"
 }

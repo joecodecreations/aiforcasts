@@ -1,16 +1,26 @@
 {
   "id": "s-35338abf70d2",
   "slug": "claude-code-unpacked-a-visual-guide",
-  "title": "Claude Code Unpacked : A visual guide",
+  "title": "Claude Code Unpacked: a visual guide",
   "date": "2026-04-01T05:15:37Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "npm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ccunpacked.dev has published Claude Code Unpacked, a visual guide to the coding product. Related March 2026 threads also discuss a Claude Code source leak via a map file in the NPM registry, including one thread with 956 comments.",
+  "key_points": [
+    "ccunpacked.dev released a visual guide to Claude Code",
+    "Related threads cover a Claude Code source leak from an NPM map file",
+    "One related March 2026 thread drew 956 comments"
+  ],
+  "why_it_matters": "A public guide and a reported source leak both affect how developers understand and trust Claude Code.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Reported source leak via NPM map file weakens product confidentiality",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ccunpacked.dev/",
@@ -29,6 +39,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

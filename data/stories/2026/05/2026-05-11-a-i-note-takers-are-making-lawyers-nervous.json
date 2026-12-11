@@ -3,15 +3,20 @@
   "slug": "a-i-note-takers-are-making-lawyers-nervous",
   "title": "A.I. note takers are making lawyers nervous",
   "date": "2026-05-11T10:04:47Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "the new york times"
+  ],
+  "summary": "According to The New York Times, artificial intelligence tools that take notes are unsettling lawyers. The report ties that unease to how such tools are entering legal work.",
+  "key_points": [
+    "The New York Times reports AI note-taking tools are unsettling lawyers",
+    "Concern centers on note takers used in legal settings"
+  ],
+  "why_it_matters": "Legal professionals may need new norms as AI note-taking enters client and case work.",
   "outlook": {
     "side": "bad",
     "score": -20,
-    "why": "AI note-taking tools raise confidentiality, privilege, and legal liability concerns for attorneys",
+    "why": "AI note takers are unsettling lawyers and pressuring legal work practices.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:05:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:15Z"
 }

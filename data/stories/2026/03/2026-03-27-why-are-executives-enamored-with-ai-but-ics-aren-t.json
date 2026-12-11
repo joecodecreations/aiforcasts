@@ -1,13 +1,25 @@
 {
   "id": "s-54e12b9b0d7c",
   "slug": "why-are-executives-enamored-with-ai-but-ics-aren-t",
-  "title": "Why are executives enamored with AI, but ICs aren't?",
+  "title": "Executives warm to AI while individual contributors stay skeptical",
   "date": "2026-03-27T23:19:18Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "john wang"
+  ],
+  "summary": "According to John Wang, executives favor AI while individual contributors remain skeptical. He ties the split to non-determinism: leaders are judged on judgment, while ICs are measured on deterministic execution.",
+  "key_points": [
+    "Executives tend to favor AI while ICs remain skeptical",
+    "The gap is linked to non-determinism versus deterministic work",
+    "Leaders are judged on judgment; ICs on predictable execution"
+  ],
+  "why_it_matters": "Firms adopting AI must account for how job evaluation shapes worker trust in the tools.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Workplace analysis clarifies why AI trust splits by job role",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://johnjwang.com/post/2026/03/27/why-are-executives-enabled-with-ai-but-ics-arent/",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:59Z"
 }

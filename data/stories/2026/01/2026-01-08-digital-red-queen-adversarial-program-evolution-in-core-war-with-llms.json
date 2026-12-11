@@ -1,13 +1,27 @@
 {
   "id": "s-71082667776d",
   "slug": "digital-red-queen-adversarial-program-evolution-in-core-war-with-llms",
-  "title": "Digital Red Queen: Adversarial Program Evolution in Core War with LLMs",
+  "title": "Digital Red Queen: Adversarial program evolution in Core War with LLMs",
   "date": "2026-01-08T16:16:43Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "sakana.ai",
+    "digital red queen",
+    "core war",
+    "llms"
+  ],
+  "summary": "Sakana.ai presents Digital Red Queen, work on adversarial program evolution in Core War with LLMs. The project applies large language models to competing programs in that setting.",
+  "key_points": [
+    "Sakana.ai published Digital Red Queen",
+    "The work uses LLMs for adversarial program evolution in Core War"
+  ],
+  "why_it_matters": "Gives researchers another testbed for how LLMs behave when programs compete and adapt.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open research on LLM-driven adversarial coding advances understanding of model behavior",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sakana.ai/drq/",
@@ -30,6 +44,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:18:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:45Z"
 }

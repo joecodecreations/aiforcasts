@@ -4,14 +4,19 @@
   "title": "A €0.01 bank transfer could compromise a banking AI agent",
   "date": "2026-06-10T13:39:11Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "blue41"
+  ],
+  "summary": "A banking AI agent could be compromised through a €0.01 bank transfer, according to a report from Blue41. Blue41 provides monitoring tools that help regulated organizations detect agent manipulation and keep sensitive workflows within safe limits.",
+  "key_points": [
+    "Blue41 warns that a €0.01 transfer could compromise a banking AI agent",
+    "The company builds monitoring tools to detect manipulation in regulated workflows"
+  ],
+  "why_it_matters": "Low-cost exploits against financial AI agents expose banks and customers to manipulation unless strict monitoring is in place.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Demonstrates a low-cost attack vector capable of compromising a banking AI agent",
+    "score": -40,
+    "why": "Financial AI agents vulnerable to tiny-transfer exploits create serious security risks for banking workflows.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:41Z"
 }

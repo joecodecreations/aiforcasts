@@ -3,11 +3,21 @@
   "slug": "the-ai-vampire",
   "title": "The AI Vampire",
   "date": "2026-02-11T08:01:52Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "medium"
+  ],
+  "summary": "According to Medium, a post titled The AI Vampire has been published on the platform. The piece presents AI under that framing.",
+  "key_points": [
+    "Medium published a piece titled The AI Vampire"
+  ],
+  "why_it_matters": "Critical framing of AI on major platforms shapes how readers judge industry behavior.",
+  "outlook": {
+    "side": "bad",
+    "score": -8,
+    "why": "Vampire framing casts AI as extractive toward people or creators.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163",
@@ -26,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:14:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:21Z"
 }

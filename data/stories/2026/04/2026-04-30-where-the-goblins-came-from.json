@@ -1,19 +1,23 @@
 {
   "id": "s-6ce07af346a4",
   "slug": "where-the-goblins-came-from",
-  "title": "Where the goblins came from",
+  "title": "OpenAI explains root cause and fixes for GPT-5 goblin outputs",
   "date": "2026-04-30T03:21:04Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
+    "openai",
     "gpt-5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published an account detailing how goblin outputs emerged and spread in GPT-5. According to OpenAI, the post covers the timeline, underlying root cause, and fixes applied to address these personality-driven behavioral quirks.",
+  "key_points": [
+    "OpenAI traced the timeline and root cause of goblin outputs in GPT-5",
+    "The company also detailed fixes for the personality-driven behavior quirks"
+  ],
+  "why_it_matters": "Sharing root causes and fixes for unexpected model quirks helps developers understand and manage unpredictable behavior in deployed systems.",
   "outlook": {
     "side": "good",
-    "score": 5,
-    "why": "Commentary on AI models without indicating specific real-world harm",
+    "score": 15,
+    "why": "OpenAI identified the root cause of unexpected GPT-5 behavior quirks and documented fixes transparently.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:48Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:06:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:59Z"
 }

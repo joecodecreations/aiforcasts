@@ -1,17 +1,26 @@
 {
   "id": "s-b8ee035f93c4",
   "slug": "anthropic-developing-a-claude-code-competitor-using-claude-code-is",
-  "title": "Anthropic: Developing a Claude Code competitor using Claude Code is banned",
+  "title": "Anthropic bans using Claude Code to build a competing product",
   "date": "2026-01-11T19:07:08Z",
   "category": "policy",
   "tags": [
     "anthropic",
-    "claude",
-    "claude-code"
+    "claude code",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X highlights a statement from Anthropic saying that using Claude Code to build a competing product is prohibited. The X user notes that the restriction appears to conflict with Anthropic's consumer terms of service and advises developers to proceed with caution.",
+  "key_points": [
+    "Anthropic states that building a Claude Code competitor with Claude Code is banned",
+    "An X user argues the rule contradicts Anthropic's consumer terms"
+  ],
+  "why_it_matters": "Unclear or restrictive terms of service create legal and compliance risks for developers building software with commercial coding agents.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Restrictive terms on competitive development can limit innovation and create legal uncertainty for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/SIGKITTEN/status/2009697031422652461",
@@ -34,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

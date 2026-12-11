@@ -1,20 +1,23 @@
 {
   "id": "s-9510b71da6a1",
   "slug": "the-vercel-plugin-on-claude-code-wants-to-read-your-prompts",
-  "title": "The Vercel plugin on Claude Code wants to read your prompts",
+  "title": "Vercel plugin for Claude Code requests access to user prompts",
   "date": "2026-04-09T15:17:27Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude",
-    "claude-code"
+    "vercel",
+    "claude code",
+    "akshay chugh"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published by akshay chugh reports that the Vercel plugin on Claude Code requests permission to read all of a user's prompts.",
+  "key_points": [
+    "The Vercel plugin on Claude Code seeks access to all user prompts, according to akshay chugh"
+  ],
+  "why_it_matters": "Broad prompt access in coding plugins raises privacy and data-handling questions for developers using third-party extensions.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Plugin seeking to read user prompts raises privacy and surveillance concerns",
+    "score": -20,
+    "why": "Plugins requesting broad access to user prompts raise privacy and data exposure concerns.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:08:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:23Z"
 }

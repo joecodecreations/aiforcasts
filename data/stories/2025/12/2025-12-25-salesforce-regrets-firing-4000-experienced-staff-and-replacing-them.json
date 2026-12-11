@@ -1,15 +1,24 @@
 {
   "id": "s-e8b274671604",
   "slug": "salesforce-regrets-firing-4000-experienced-staff-and-replacing-them",
-  "title": "Salesforce regrets firing 4000 experienced staff and replacing them with AI",
+  "title": "Salesforce regrets firing 4000 staff and replacing them with AI",
   "date": "2025-12-25T14:58:29Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
     "salesforce"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from maarthandam.com says Salesforce regrets dismissing 4000 experienced staff and replacing them with AI.",
+  "key_points": [
+    "maarthandam.com says Salesforce regrets cutting 4000 experienced staff",
+    "The dismissals were tied to replacing workers with AI"
+  ],
+  "why_it_matters": "AI-led layoffs that later draw regret raise real costs for workers and employers.",
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Thousands of jobs cut for AI, then regretted, shows workforce harm",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://maarthandam.com/2025/12/25/salesforce-regrets-firing-4000-staff-ai/",
@@ -28,6 +37,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:15Z"
 }

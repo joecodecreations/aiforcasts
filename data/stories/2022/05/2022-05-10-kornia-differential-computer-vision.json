@@ -1,14 +1,25 @@
 {
   "id": "s-4df6ae2fbdfd",
   "slug": "kornia-differential-computer-vision",
-  "title": "Kornia: Differential Computer Vision",
+  "title": "Kornia offers a differential computer vision library for spatial AI",
   "date": "2022-05-10T01:11:50Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "kornia",
+    "github"
+  ],
+  "summary": "Kornia is a geometric computer vision library for spatial AI hosted on GitHub. The project focuses on differential computer vision tools for developers.",
+  "key_points": [
+    "Kornia is a geometric computer vision library aimed at spatial AI",
+    "The project is hosted on GitHub under the kornia repository"
+  ],
+  "why_it_matters": "Open-source computer vision libraries give developers reusable building blocks for spatial AI applications.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source computer vision libraries broaden access to tools for spatial AI development.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/kornia/kornia",
@@ -31,6 +42,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

@@ -7,13 +7,15 @@
   "tags": [
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Criminal hackers used AI to discover a major software vulnerability, according to Google, as reported by The New York Times.",
+  "key_points": [
+    "Google reported that criminal hackers relied on AI to uncover a major software flaw"
+  ],
+  "why_it_matters": "Security defenders face heightened risk as threat actors use AI to accelerate the discovery of serious software vulnerabilities.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Criminal hackers used AI to discover a major software vulnerability, advancing AI-powered cyberattacks",
+    "score": -55,
+    "why": "Criminal hackers using AI to find major software flaws increases cybersecurity risks.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:05:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:05:16Z"
 }

@@ -1,16 +1,26 @@
 {
   "id": "s-74915b625249",
   "slug": "a-30b-qwen-model-walks-into-a-raspberry-pi-and-runs-in-real-time",
-  "title": "A 30B Qwen model walks into a Raspberry Pi and runs in real time",
+  "title": "ByteShape runs a 30B Qwen model in real time on a Raspberry Pi",
   "date": "2026-01-06T20:55:01Z",
   "category": "models",
   "tags": [
     "qwen",
-    "data-centers"
+    "raspberry pi",
+    "byteshape"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ByteShape announced a device-optimized release that runs a 30B Qwen model in real time on a Raspberry Pi, according to byteshape.com. The company says the release improves tokens-per-second and quality tradeoffs across both edge and datacenter hardware.",
+  "key_points": [
+    "ByteShape released an optimized 30B Qwen model capable of real-time execution on a Raspberry Pi",
+    "The release targets improved speed-to-quality tradeoffs on edge and datacenter hardware"
+  ],
+  "why_it_matters": "Running large models in real time on low-cost edge hardware lowers deployment expenses and enables more local, private AI applications.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Running large models on inexpensive edge hardware expands local, affordable access to capable AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://byteshape.com/blogs/Qwen3-30B-A3B-Instruct-2507/",
@@ -33,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:18:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:18:35Z"
 }

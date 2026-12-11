@@ -1,13 +1,26 @@
 {
   "id": "s-4bbaf8d8c08c",
   "slug": "torchlean-formalizing-neural-networks-in-lean",
-  "title": "TorchLean: Formalizing Neural Networks in Lean",
+  "title": "TorchLean formalizes neural networks in Lean",
   "date": "2026-03-01T03:03:46Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "torchlean",
+    "lean",
+    "leandojo"
+  ],
+  "summary": "A project named TorchLean addresses the formalization of neural networks in Lean, according to leandojo.org. The effort brings neural network definitions into the Lean system.",
+  "key_points": [
+    "TorchLean is a project for formalizing neural networks in Lean",
+    "The project was published on leandojo.org"
+  ],
+  "why_it_matters": "Formalizing neural networks in Lean gives researchers a structured foundation for mathematically analyzing AI models.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Formalizing neural networks in Lean supports mathematical verification and safer, more reliable AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://leandojo.org/torchlean.html",
@@ -26,6 +39,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:13:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:22Z"
 }

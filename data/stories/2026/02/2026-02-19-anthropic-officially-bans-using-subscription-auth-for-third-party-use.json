@@ -14,6 +14,12 @@
     "The change is tied to Claude Code legal and security documentation"
   ],
   "why_it_matters": "Developers and tools relying on Anthropic subscription credentials for third-party access must adjust how they authenticate with Claude Code.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Anthropic blocks subscription auth reuse by third parties, tightening credential security",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://code.claude.com/docs/en/legal-and-compliance",

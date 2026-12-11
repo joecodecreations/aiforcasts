@@ -1,17 +1,24 @@
 {
   "id": "s-2220587126de",
   "slug": "programbench-can-language-models-rebuild-programs-from-scratch",
-  "title": "ProgramBench: Can language models rebuild programs from scratch?",
+  "title": "ProgramBench tests if language models can rebuild programs from scratch",
   "date": "2026-05-07T03:46:15Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "programbench",
+    "arxiv"
+  ],
+  "summary": "ProgramBench, posted on arXiv, evaluates whether language models can rebuild programs from scratch. The authors note that coding agents increasingly start and maintain software projects over long periods with little human oversight, which demands architectural judgment. They argue prior benchmarks mostly cover narrow tasks such as fixing one bug.",
+  "key_points": [
+    "ProgramBench checks if models can rebuild full programs from scratch",
+    "Authors say agents now manage long-lived codebases with little oversight",
+    "Earlier benchmarks focus on narrow work like single bug fixes"
+  ],
+  "why_it_matters": "Stronger benchmarks help teams measure whether coding agents can handle real multi-file software projects.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "ProgramBench evaluates rebuilding programs, advancing capability measurement research",
+    "score": 15,
+    "why": "New evaluations push clearer measurement of long-horizon coding agents",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:06:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:06:13Z"
 }

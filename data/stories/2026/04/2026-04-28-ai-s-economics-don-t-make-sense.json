@@ -7,15 +7,20 @@
   "tags": [
     "nvidia",
     "anthropic",
-    "openai"
+    "openai",
+    "ed zitron"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A piece on Ed Zitron's Where's Your Ed At argues that AI's economics do not add up. It offers detailed financial analyses of NVIDIA, Anthropic, and OpenAI. Related premium writing runs 5,000 to 18,000 words and costs $70 a year or $7 a month.",
+  "key_points": [
+    "Ed Zitron says AI economics fail to add up",
+    "Coverage examines NVIDIA, Anthropic, and OpenAI finances",
+    "Premium newsletter is $70 yearly or $7 monthly"
+  ],
+  "why_it_matters": "Investors and operators need clear scrutiny of whether leading AI firms' finances hold together.",
   "outlook": {
     "side": "bad",
     "score": -20,
-    "why": "Critique that AI economics are unsustainable signals bubble risk and misallocated capital",
+    "why": "Public critique questions whether major AI business models are sustainable.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:07:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:33Z"
 }

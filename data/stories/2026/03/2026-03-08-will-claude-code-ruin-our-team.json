@@ -1,16 +1,24 @@
 {
   "id": "s-234a225888f4",
   "slug": "will-claude-code-ruin-our-team",
-  "title": "Will Claude Code ruin our team?",
+  "title": "Claude Code may scramble roles across product teams",
   "date": "2026-03-08T02:59:35Z",
-  "category": "products",
+  "category": "society",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Justin Jackson, Claude Code is mixing the usual split among engineers, product managers, and designers. He expects short-term disruption on teams as AI coding spreads across those roles.",
+  "key_points": [
+    "Justin Jackson says Claude Code blurs engineer, PM, and designer work",
+    "Short-term team disruption is expected as AI coding spreads"
+  ],
+  "why_it_matters": "AI coding tools can reshape who does what on product teams and how work is shared.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Short-term team havoc as AI coding blurs established job roles",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://justinjackson.ca/claude-code-ruin",
@@ -33,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:12:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:33Z"
 }

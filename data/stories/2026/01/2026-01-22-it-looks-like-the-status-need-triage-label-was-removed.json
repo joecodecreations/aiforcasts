@@ -1,16 +1,25 @@
 {
   "id": "s-fbb6593dd857",
   "slug": "it-looks-like-the-status-need-triage-label-was-removed",
-  "title": "It looks like the status/need-triage label was removed",
+  "title": "Gemini CLI issue seeks native JetBrains IDE support",
   "date": "2026-01-22T16:10:20Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "gemini",
-    "gemini-cli"
+    "gemini cli",
+    "jetbrains"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub thread proposes native recognition of JetBrains IDE as a supported environment for Gemini CLI. The tool today limits IDE integration features to a smaller set of environments.",
+  "key_points": [
+    "Proposal would treat JetBrains IDE as a supported Gemini CLI environment",
+    "IDE integration features are currently limited to fewer environments"
+  ],
+  "why_it_matters": "JetBrains users would gain the same Gemini CLI IDE features other environments already have.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Wider IDE support makes the coding assistant usable for more developers",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/google-gemini/gemini-cli/issues/16728",
@@ -33,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

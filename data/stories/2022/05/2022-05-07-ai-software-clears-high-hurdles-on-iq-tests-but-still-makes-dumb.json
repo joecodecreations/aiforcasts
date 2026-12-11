@@ -3,12 +3,20 @@
   "slug": "ai-software-clears-high-hurdles-on-iq-tests-but-still-makes-dumb",
   "title": "AI software clears high hurdles on IQ tests but still makes dumb mistakes",
   "date": "2022-05-07T11:58:41Z",
-  "category": "companies",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "summary": "According to Science, AI software can pass difficult IQ-style tests yet still commit simple errors. The report highlights a gap between strong test scores and everyday reliability.",
+  "key_points": [
+    "AI systems score well on demanding IQ tests, Science reports",
+    "The same software still makes basic mistakes"
+  ],
+  "why_it_matters": "High benchmark scores alone may mislead buyers and builders about real-world AI reliability.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Strong IQ scores coexist with basic errors that undermine trust",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.science.org/content/article/computers-ace-iq-tests-still-make-dumb-mistakes-can-different-tests-help",
@@ -27,6 +35,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:21:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:42Z"
 }

@@ -1,16 +1,27 @@
 {
   "id": "s-c64915147fdf",
   "slug": "universal-reasoning-model-53-8-pass-1-arc1-and-16-0-arc-2",
-  "title": "Universal Reasoning Model (53.8% pass 1 ARC1 and 16.0% ARC 2)",
+  "title": "Universal Reasoning Model hits 53.8% pass@1 on ARC1 and 16.0% on ARC 2",
   "date": "2025-12-22T18:59:22Z",
   "category": "research",
   "tags": [
-    "arc-prize",
-    "agi"
+    "universal reasoning model",
+    "arc-agi",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An arXiv paper on a Universal Reasoning Model reports 53.8% pass 1 on ARC1 and 16.0% on ARC 2. The authors study universal transformer variants used for ARC-AGI and Sudoku and say gains mainly come from recurrent inductive bias and strong nonlinear Transformer parts.",
+  "key_points": [
+    "Model reports 53.8% pass 1 on ARC1 and 16.0% on ARC 2",
+    "Analysis covers universal transformer variants for ARC-AGI and Sudoku",
+    "Authors credit recurrent inductive bias and nonlinear Transformer components"
+  ],
+  "why_it_matters": "The results help researchers see which universal transformer choices improve hard reasoning benchmarks.",
+  "outlook": {
+    "side": "good",
+    "score": 22,
+    "why": "Benchmark gains and clearer reasoning design insights advance research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2512.14693",
@@ -29,6 +40,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:13:27Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:19:57Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:19:57Z"
 }

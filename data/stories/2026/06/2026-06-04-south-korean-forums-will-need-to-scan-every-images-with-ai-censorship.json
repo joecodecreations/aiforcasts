@@ -1,20 +1,25 @@
 {
   "id": "s-25411b2693f9",
   "slug": "south-korean-forums-will-need-to-scan-every-images-with-ai-censorship",
-  "title": "South Korean forums will need to scan every images with AI censorship tools",
+  "title": "South Korean forums must scan every upload with AI censorship tools",
   "date": "2026-06-04T23:45:56Z",
   "category": "policy",
   "tags": [
-    "data-centers",
-    "nvidia"
+    "south korea",
+    "nvidia",
+    "privacy guides community"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Under South Korea's 전기통신사업법, internet communities and forum owners must scan every user-uploaded image and video with AI. The state does not supply the hardware, so operators must buy datacenter-grade Nvidia GPUs themselves, adding cost pressure on smaller sites and businesses.",
+  "key_points": [
+    "New rules require AI scans of all forum image and video uploads",
+    "Government does not provide the AI hardware for compliance",
+    "Site owners must buy datacenter-grade Nvidia GPUs themselves"
+  ],
+  "why_it_matters": "Small forums face higher costs and mandatory AI content scanning under the new rules.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Mandatory AI image scanning on forums expands automated censorship and surveillance",
+    "score": -70,
+    "why": "Mandatory AI censorship and GPU costs strain speech and small sites",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:55Z"
 }

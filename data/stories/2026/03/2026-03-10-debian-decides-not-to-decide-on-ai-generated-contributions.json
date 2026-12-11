@@ -1,13 +1,24 @@
 {
   "id": "s-c0f93787a8f4",
   "slug": "debian-decides-not-to-decide-on-ai-generated-contributions",
-  "title": "Debian decides not to decide on AI-generated contributions",
+  "title": "Debian declines to set a policy on AI-generated contributions",
   "date": "2026-03-10T14:53:13Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "debian"
+  ],
+  "summary": "The Debian project has opted not to reach a formal decision on AI-generated contributions, according to a report from LWN.net. The publication notes that Debian joins a growing number of open-source projects revisiting how to handle AI-created submissions.",
+  "key_points": [
+    "Debian chose not to make a definitive ruling on AI-generated contributions",
+    "LWN.net reports that other projects are also grappling with the same issue"
+  ],
+  "why_it_matters": "Unresolved policies around AI-generated code leave open-source maintainers and contributors without clear rules for submissions.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Lack of clear governance on AI-generated code adds friction and uncertainty for open-source projects.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://lwn.net/SubscriberLink/1061544/125f911834966dd0/",
@@ -26,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:12:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:12:26Z"
 }

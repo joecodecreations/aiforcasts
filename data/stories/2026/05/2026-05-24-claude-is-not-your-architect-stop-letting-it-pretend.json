@@ -1,19 +1,25 @@
 {
   "id": "s-ef01a725f723",
   "slug": "claude-is-not-your-architect-stop-letting-it-pretend",
-  "title": "Claude is not your architect. Stop letting it pretend",
+  "title": "Opinion argues developers should not treat Claude as a software architect",
   "date": "2026-05-24T18:28:11Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "jira",
+    "hollandtech"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article from HollandTech argues that software teams should stop letting Claude act as a system architect or write Jira tickets. While calling AI agents strong at implementation, the author warns they are often confidently wrong on major decisions and leave human engineers accountable when systems fail.",
+  "key_points": [
+    "HollandTech characterizes AI agents as capable implementers but unreliable decision-makers",
+    "The piece advises against letting Claude handle architectural choices or write Jira tickets",
+    "Human engineers remain responsible when AI-driven architectural decisions fail"
+  ],
+  "why_it_matters": "Engineering teams that delegate high-level design to AI coding agents risk costly failures that humans must ultimately fix.",
   "outlook": {
     "side": "bad",
-    "score": -22,
-    "why": "Critiques overtrusting Claude as system architect beyond real capability",
+    "score": -10,
+    "why": "Overrelying on AI agents for critical architectural decisions increases the risk of system failures.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:02:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:02:56Z"
 }

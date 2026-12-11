@@ -1,16 +1,27 @@
 {
   "id": "s-150d26c6976c",
   "slug": "qwen3-tts-family-is-now-open-sourced-voice-design-clone-and-generation",
-  "title": "Qwen3-TTS family is now open sourced: Voice design, clone, and generation",
+  "title": "Qwen open-sources Qwen3-TTS family for voice design, cloning, and generation",
   "date": "2026-01-22T13:51:25Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "qwen3",
-    "qwen"
+    "qwen",
+    "qwen3-tts",
+    "qwen3-tts-tokenizer-12hz"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Qwen has open-sourced the Qwen3-TTS family of speech generation models, according to qwen.ai. The models support voice cloning, voice design, human-like speech generation, and voice control via natural language descriptions. They use a Qwen3-TTS-Tokenizer-12Hz multi-codebook encoder and a lightweight non-DiT architecture to preserve paralinguistic cues and acoustic features while enabling fast, high-fidelity audio reconstruction.",
+  "key_points": [
+    "Qwen3-TTS supports voice cloning, voice design, and natural-language voice control",
+    "The system uses a Qwen3-TTS-Tokenizer-12Hz multi-codebook encoder to compress speech signals",
+    "A lightweight non-DiT architecture reconstructs audio while preserving paralinguistic and acoustic details"
+  ],
+  "why_it_matters": "Open-sourcing capable voice generation and cloning models lowers costs for developers while making realistic synthetic speech more widely accessible.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open-source speech models expand developer access, though voice cloning also carries misuse risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://qwen.ai/blog?id=qwen3tts-0115",
@@ -29,6 +40,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:58Z"
 }

@@ -1,0 +1,38 @@
+{
+  "id": "s-010bee7afe59",
+  "slug": "writing-a-gpt-4-script-to-check-wikipedia-for-the-first-unused-acronym",
+  "title": "Writing a GPT-4 script to check Wikipedia for the first unused acronym",
+  "date": "2023-11-14T22:27:15Z",
+  "category": "models",
+  "tags": [
+    "gpt-4"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://gwern.net/tla",
+      "title": "Writing a GPT-4 script to check Wikipedia for the first unused acronym",
+      "publisher": "gwern.net",
+      "date": "2023-11-14T22:27:15Z"
+    }
+  ],
+  "image": {
+    "url": "https://gwern.net/doc/wikipedia/2023-10-01-gwern-tla-lettervsunusedtlaswiththatletterpercentageoverthealphabet.png",
+    "alt": "Unused TLAs by letter composition, showing rarer letters predict more unused TLAs.",
+    "credit": "gwern.net"
+  },
+  "signals": {
+    "hn_id": "38270714",
+    "hn_points": 248,
+    "hn_comments": 112,
+    "feed_ids": [],
+    "description": "Curious what the first ‘unused’ alphabetic acronym is, I have GPT-4 write a script to check English Wikipedia. After three bugs, the first unused one turns out as of 2023-09-29 to be the three-letter acronym ‘CQK’, with another 2.6k TLA unused, and 393k four-letter acronyms unused. Exploratory analysis suggests alphabetical order effects as well as letter-frequency."
+  },
+  "importance": 41,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:13:07Z"
+}

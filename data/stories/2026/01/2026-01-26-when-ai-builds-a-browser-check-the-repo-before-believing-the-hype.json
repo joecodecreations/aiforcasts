@@ -1,13 +1,25 @@
 {
   "id": "s-674b835c1a65",
   "slug": "when-ai-builds-a-browser-check-the-repo-before-believing-the-hype",
-  "title": "When AI 'builds a browser,' check the repo before believing the hype",
+  "title": "Check the repo when AI claims to have built a browser",
   "date": "2026-01-26T18:58:37Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "the register"
+  ],
+  "summary": "The Register argues that autonomous agents can produce millions of lines of code while still falling short of shipping real software. The opinion piece says claims that AI has built a browser should be tested against the actual repository.",
+  "key_points": [
+    "The Register urges inspecting repos behind AI browser claims",
+    "Agents may produce millions of lines of code",
+    "Shipping working software remains a separate challenge"
+  ],
+  "why_it_matters": "Teams judging AI-built software need repository evidence before trusting shipping claims.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Skepticism about unverified AI software claims encourages better scrutiny",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theregister.com/2026/01/26/cursor_opinion/",
@@ -30,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:04Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-bf7ad0a0514a",
   "slug": "after-two-years-of-vibecoding-i-m-back-to-writing-by-hand",
-  "title": "After two years of vibecoding, I'm back to writing by hand",
+  "title": "After two years of vibecoding, back to writing by hand",
   "date": "2026-01-24T15:50:23Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "vibecoding",
+    "youtube"
+  ],
+  "summary": "In a YouTube video, the creator says that after two years of vibecoding they have returned to writing code by hand.",
+  "key_points": [
+    "YouTube creator spent two years vibecoding",
+    "They report switching back to hand-written code"
+  ],
+  "why_it_matters": "Developers relying on AI coding may rethink when hand-written code still fits better.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Long vibecoding stretch ended in a return to hand coding for this creator",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=SKTsNV41DYg",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:16:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:11Z"
 }

@@ -7,9 +7,18 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has finished a fundraising round that values the company at $852 billion, according to CNBC. Investors committed $122 billion in the deal, higher than the $110 billion amount disclosed earlier.",
+  "key_points": [
+    "OpenAI closed a funding round at an $852 billion valuation",
+    "Committed capital reached $122 billion versus the earlier $110 billion figure"
+  ],
+  "why_it_matters": "The larger raise and $852 billion valuation give OpenAI more capital to build and compete in AI.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Extra committed capital at a high valuation strengthens OpenAI’s capacity to scale",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html",
@@ -32,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:09:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:22Z"
 }

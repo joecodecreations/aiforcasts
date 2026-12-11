@@ -4,14 +4,19 @@
   "title": "Instant 1.0, a backend for AI-coded apps",
   "date": "2026-04-09T18:30:59Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "instant"
+  ],
+  "summary": "Instant has released version 1.0 as a backend aimed at apps built with AI coding tools. The company shared demos and an architecture overview of how the system works.",
+  "key_points": [
+    "Instant 1.0 is available as a backend for AI-coded apps",
+    "The launch includes demos and an architecture overview"
+  ],
+  "why_it_matters": "Developers using AI coding tools get a backend built for that workflow.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Backend for AI-coded apps improves developer productivity and cheaper app building",
+    "score": 15,
+    "why": "New backend release targets apps built with AI coding tools",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:30Z"
 }

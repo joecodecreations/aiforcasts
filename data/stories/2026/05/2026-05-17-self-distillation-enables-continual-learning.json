@@ -1,17 +1,23 @@
 {
   "id": "s-697d4ce698ed",
   "slug": "self-distillation-enables-continual-learning",
-  "title": "Self-Distillation Enables Continual Learning",
+  "title": "Self-distillation enables continual learning",
   "date": "2026-05-17T01:19:14Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "A paper posted on arXiv examines self-distillation as a way to enable continual learning in foundation models. Continual learning aims to let models gain new skills and knowledge without losing existing abilities, which remains a core difficulty. The paper notes that on-policy reinforcement learning can limit forgetting but depends on explicit reward functions that are often missing, leaving supervised fine-tuning from expert demonstrations as the main alternative.",
+  "key_points": [
+    "An arXiv paper explores using self-distillation to achieve continual learning in foundation models",
+    "On-policy reinforcement learning reduces forgetting but requires explicit reward functions that are often unavailable",
+    "Supervised fine-tuning from expert demonstrations remains the primary alternative for teaching models new skills"
+  ],
+  "why_it_matters": "Solving continual learning without explicit reward functions would let AI developers update foundation models with new skills while preserving prior performance.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Research advance enables AI models to learn continually without forgetting prior knowledge",
+    "score": 25,
+    "why": "Better continual learning methods could make foundation models more adaptable and reliable over time.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:04:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:04:41Z"
 }

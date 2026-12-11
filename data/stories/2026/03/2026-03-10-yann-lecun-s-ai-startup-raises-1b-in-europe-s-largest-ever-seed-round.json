@@ -5,11 +5,20 @@
   "date": "2026-03-10T10:50:30Z",
   "category": "funding",
   "tags": [
-    "yann-lecun"
+    "yann lecun"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from the Financial Times says Yann LeCun's AI startup has raised $1B. The round is described as Europe's largest seed financing to date.",
+  "key_points": [
+    "Yann LeCun's AI startup raised $1B",
+    "Financial Times calls it Europe's largest ever seed round"
+  ],
+  "why_it_matters": "A record European seed round concentrates major capital behind a new LeCun-led AI effort.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Large seed funding expands resources for a new AI lab.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/e5245ec3-1a58-4eff-ab58-480b6259aaf1",
@@ -28,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:56Z"
 }

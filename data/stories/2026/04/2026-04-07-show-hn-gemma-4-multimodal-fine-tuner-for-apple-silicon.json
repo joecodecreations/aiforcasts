@@ -1,18 +1,29 @@
 {
   "id": "s-96a81673fa50",
   "slug": "show-hn-gemma-4-multimodal-fine-tuner-for-apple-silicon",
-  "title": "Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon",
+  "title": "Gemma 4 multimodal fine-tuner for Apple Silicon",
   "date": "2026-04-07T19:37:05Z",
   "category": "open-source",
   "tags": [
-    "gemma-4",
-    "gemma",
-    "apple",
-    "pytorch"
+    "gemma 4",
+    "gemma 3n",
+    "apple silicon",
+    "pytorch",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named gemma-tuner-multimodal, posted as Show HN, lets developers customize Gemma 4 and the 3n model on Apple Silicon. Training can take sound, pictures, and written prompts, and it runs through PyTorch with Metal Performance Shaders.",
+  "key_points": [
+    "Customizes Gemma 4 plus 3n locally on Apple Silicon hardware",
+    "Accepts sound, pictures, and written prompts during training",
+    "Uses PyTorch alongside Metal Performance Shaders"
+  ],
+  "why_it_matters": "Mac developers can adapt multimodal Gemma models on-device without cloud fine-tuning fleets.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open tooling widens on-device multimodal fine-tuning access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/mattmireles/gemma-tuner-multimodal",
@@ -35,6 +46,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:45Z"
 }

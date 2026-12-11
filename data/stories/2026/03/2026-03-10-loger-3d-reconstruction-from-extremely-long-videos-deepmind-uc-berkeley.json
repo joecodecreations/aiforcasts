@@ -1,15 +1,26 @@
 {
   "id": "s-29c3cf33804b",
   "slug": "loger-3d-reconstruction-from-extremely-long-videos-deepmind-uc-berkeley",
-  "title": "LoGeR – 3D reconstruction from extremely long videos (DeepMind, UC Berkeley)",
+  "title": "LoGeR reconstructs 3D scenes from extremely long videos",
   "date": "2026-03-10T06:16:06Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
-    "deepmind"
+    "loger",
+    "deepmind",
+    "uc berkeley"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the LoGeR project site, DeepMind and UC Berkeley introduce LoGeR for 3D reconstruction from extremely long videos.",
+  "key_points": [
+    "LoGeR targets 3D reconstruction from extremely long videos",
+    "Work is credited to DeepMind and UC Berkeley"
+  ],
+  "why_it_matters": "Long-video 3D reconstruction can help labs build richer spatial models from ordinary footage.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Better long-video 3D methods advance spatial AI research.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://loger-project.github.io",
@@ -28,6 +39,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:18Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:11:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:11:56Z"
 }

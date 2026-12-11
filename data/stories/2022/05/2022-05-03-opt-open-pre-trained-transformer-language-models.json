@@ -1,14 +1,26 @@
 {
   "id": "s-fdee0755eaf7",
   "slug": "opt-open-pre-trained-transformer-language-models",
-  "title": "OPT: Open Pre-trained Transformer Language Models",
+  "title": "OPT: Open Pre-trained Transformer language models",
   "date": "2022-05-03T02:03:27Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "tags": [
+    "opt",
+    "arxiv"
+  ],
+  "summary": "A May 2022 paper on arXiv introduces OPT, or Open Pre-trained Transformer language models. The authors note that large language models often require hundreds of thousands of compute days and major capital to replicate, while models offered only through APIs withhold full weights and limit independent study.",
+  "key_points": [
+    "Researchers published a paper on arXiv introducing Open Pre-trained Transformer language models",
+    "Training large language models often takes hundreds of thousands of compute days",
+    "API-only models restrict access to full weights, hindering independent research"
+  ],
+  "why_it_matters": "Openly sharing pre-trained language models lowers barriers for researchers who lack the capital to train them from scratch.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Wider access to model weights lets more researchers study and audit large language models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2205.01068",
@@ -27,6 +39,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:30Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:40Z"
 }

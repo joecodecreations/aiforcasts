@@ -1,17 +1,27 @@
 {
   "id": "s-69279c047537",
   "slug": "the-claude-code-source-leak-fake-tools-frustration-regexes-undercover",
-  "title": "The Claude Code Source Leak: fake tools, frustration regexes, undercover mode",
+  "title": "Claude Code source leak reveals fake tools, frustration regexes and undercover mode",
   "date": "2026-03-31T13:04:30Z",
   "category": "security",
   "tags": [
-    "claude",
-    "claude-code",
-    "anthropic"
+    "anthropic",
+    "claude code",
+    "npm"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic inadvertently included a source map in its npm package, revealing the complete source code for Claude Code, according to Alex Kim's blog. An inspection of the exposed files uncovered fake tools, frustration regexes and an undercover mode.",
+  "key_points": [
+    "Anthropic accidentally included a source map inside its npm package",
+    "The exposed files revealed the full source code for Claude Code",
+    "Alex Kim's blog reported finding fake tools, frustration regexes and undercover mode"
+  ],
+  "why_it_matters": "Accidental source leaks expose internal tooling and design choices, highlighting packaging risks for companies distributing AI developer software.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Accidental exposure of internal source code shows operational security lapses in shipping AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://alex000kim.com/posts/2026-03-31-claude-code-source-leak/",
@@ -30,6 +40,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:09:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:09:25Z"
 }

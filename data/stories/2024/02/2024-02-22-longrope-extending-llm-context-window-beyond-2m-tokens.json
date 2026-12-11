@@ -1,0 +1,32 @@
+{
+  "id": "s-f486aba8cd29",
+  "slug": "longrope-extending-llm-context-window-beyond-2m-tokens",
+  "title": "LongRoPE: Extending LLM Context Window Beyond 2M Tokens",
+  "date": "2024-02-22T10:44:35Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2402.13753",
+      "title": "LongRoPE: Extending LLM Context Window Beyond 2M Tokens",
+      "publisher": "arXiv",
+      "date": "2024-02-22T10:44:35Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "39465357",
+    "hn_points": 142,
+    "hn_comments": 46,
+    "feed_ids": [],
+    "description": "Large context window is a desirable feature in large language models (LLMs). However, due to high fine-tuning costs, scarcity of long texts, and catastrophic values introduced by new token positions, current extended context windows are limited to around 128k tokens. This paper introduces LongRoPE that, for the first time, extends the context window of pre-trained LLMs to an impressive 2048k…"
+  },
+  "importance": 36,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:17:07Z"
+}

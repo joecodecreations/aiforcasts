@@ -1,14 +1,24 @@
 {
   "id": "s-9b070aef6a9d",
   "slug": "large-scale-artificial-intelligence-open-network",
-  "title": "Large-Scale Artificial Intelligence Open Network",
+  "title": "LAION offers open machine-learning datasets, tools, and models",
   "date": "2022-04-24T20:32:07Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
-  "outlook": null,
+  "category": "open-source",
+  "tags": [
+    "laion"
+  ],
+  "summary": "LAION, the Large-Scale Artificial Intelligence Open Network, is a nonprofit organization that releases machine-learning datasets, tools, and models to the public. According to LAION, these resources are made openly available to support research and education.",
+  "key_points": [
+    "LAION operates as a nonprofit organization focused on open machine-learning resources",
+    "The group distributes datasets, tools, and models for research and educational use"
+  ],
+  "why_it_matters": "Open access to datasets, tools, and models lowers barriers for researchers and educators building and studying machine-learning systems.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Making datasets, tools, and models openly available supports broader research and education.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://laion.ai/",
@@ -31,6 +41,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:45:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:21:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:21:50Z"
 }

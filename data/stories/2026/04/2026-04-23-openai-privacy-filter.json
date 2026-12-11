@@ -1,20 +1,24 @@
 {
   "id": "s-e2bf2733d05a",
   "slug": "openai-privacy-filter",
-  "title": "OpenAI Privacy Filter",
+  "title": "OpenAI releases Privacy Filter for redacting personal data in text",
   "date": "2026-04-23T00:14:55Z",
   "category": "security",
   "tags": [
     "openai",
-    "open-weights"
+    "openai privacy filter",
+    "pii"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has introduced Privacy Filter, an open-weight model built to find personally identifiable information in text and redact it.",
+  "key_points": [
+    "OpenAI Privacy Filter is an open-weight model",
+    "It detects and redacts personally identifiable information in text"
+  ],
+  "why_it_matters": "Builders can screen text for personal data before storage or sharing, reducing privacy leaks.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Privacy filter is a defensive product aimed at reducing unwanted data exposure",
+    "score": 35,
+    "why": "Open-weight PII redaction strengthens privacy tooling for builders.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:08:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:08:08Z"
 }

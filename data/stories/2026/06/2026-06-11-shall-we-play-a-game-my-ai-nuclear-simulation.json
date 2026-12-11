@@ -1,17 +1,22 @@
 {
   "id": "s-f617a3fe1c84",
   "slug": "shall-we-play-a-game-my-ai-nuclear-simulation",
-  "title": "Shall we play a game? My AI nuclear simulation",
+  "title": "AI nuclear simulation released on kennethpayne.uk",
   "date": "2026-06-11T19:54:54Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "wopr"
+  ],
+  "summary": "An AI nuclear simulation has been released on kennethpayne.uk, according to a post on the site. The creator describes the newly published simulation as a WOPR.",
+  "key_points": [
+    "A new AI nuclear simulation is now available on kennethpayne.uk",
+    "The author compares the simulation to a WOPR"
+  ],
+  "why_it_matters": "Simulations of nuclear scenarios with AI illustrate ongoing interest in testing how models behave in high-stakes strategic settings.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Explores AI behavior in nuclear war simulations, highlighting risks in high-stakes military scenarios",
+    "score": -5,
+    "why": "Nuclear simulations involving AI highlight concerns around automated decision-making in high-stakes military scenarios.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:55Z"
 }

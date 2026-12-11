@@ -1,15 +1,25 @@
 {
   "id": "s-c8593f115372",
   "slug": "google-don-t-make-bite-sized-content-for-llms",
-  "title": "Google: Don't make \"bite-sized\" content for LLMs",
+  "title": "Google advises against making bite-sized content for LLMs",
   "date": "2026-01-11T12:22:05Z",
   "category": "companies",
   "tags": [
-    "google"
+    "google",
+    "ars technica"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google is advising publishers not to produce bite-sized content tailored specifically for large language models, according to Ars Technica. The company says writing for human readers instead of automated systems remains the strongest long-term approach.",
+  "key_points": [
+    "Google tells publishers to avoid tailoring bite-sized content for LLMs",
+    "The company recommends creating content for people rather than robots"
+  ],
+  "why_it_matters": "Publishers and marketers deciding how to optimize for AI search face guidance from Google to prioritize human readers over machine-targeted formats.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Encouraging human-focused content over machine-optimized filler supports a healthier web.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arstechnica.com/google/2026/01/google-dont-make-bite-sized-content-for-llms-if-you-care-about-search-rank/",
@@ -32,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:06Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:17:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:17:56Z"
 }

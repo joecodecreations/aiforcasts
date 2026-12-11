@@ -1,0 +1,38 @@
+{
+  "id": "s-426fc49d396e",
+  "slug": "llama-add-grammar-based-sampling",
+  "title": "Llama: Add grammar-based sampling",
+  "date": "2023-07-21T21:17:45Z",
+  "category": "open-source",
+  "tags": [
+    "llama"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/ggerganov/llama.cpp/pull/1773",
+      "title": "Llama: Add grammar-based sampling",
+      "publisher": "GitHub",
+      "date": "2023-07-21T21:17:45Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/6ebe094de090661eccc799b1d524c7be97a2a9847059aefadb3983fb3dc06589/ggml-org/llama.cpp/pull/1773",
+    "alt": "EDITED after updates Inspired by #1397 and grantslatton's CFG work, this adds an API that takes a serialized context-free grammar to guide and constrain sampling. Also adds a sample Backus-Naur...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": "36819906",
+    "hn_points": 417,
+    "hn_comments": 105,
+    "feed_ids": [],
+    "description": "EDITED after updates Inspired by #1397 and grantslatton's CFG work, this adds an API that takes a serialized context-free grammar to guide and constrain sampling. Also adds a sample Backus-Naur..."
+  },
+  "importance": 44,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:08:13Z"
+}

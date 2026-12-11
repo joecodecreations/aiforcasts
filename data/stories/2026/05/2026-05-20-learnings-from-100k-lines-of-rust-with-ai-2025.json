@@ -4,14 +4,22 @@
   "title": "Learnings from 100K lines of Rust with AI (2025)",
   "date": "2026-05-20T10:04:28Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rust",
+    "azure",
+    "rsl"
+  ],
+  "summary": "Cheng Huang describes using AI coding agents to build a production-style distributed system in Rust. The effort yielded a multi-Paxos consensus engine that covers features of Azure's Replicated State Library (RSL), updates it for current hardware, and totals about 100K lines.",
+  "key_points": [
+    "About 100K lines of Rust were built with AI coding agents",
+    "The project implements a multi-Paxos consensus engine",
+    "It covers features of Azure's Replicated State Library (RSL)"
+  ],
+  "why_it_matters": "Large production-grade systems built with AI agents show how far coding tools can stretch.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Shares practical developer productivity gains and lessons from writing 100K lines of Rust with AI",
+    "score": 25,
+    "why": "AI coding agents help build large production-grade distributed systems",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +40,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:06Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:03:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:43Z"
 }

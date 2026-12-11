@@ -5,18 +5,21 @@
   "date": "2026-06-08T01:39:30Z",
   "category": "models",
   "tags": [
-    "deepseek-v4",
     "deepseek",
-    "gpt-5.5",
-    "openai"
+    "deepseek v4 pro",
+    "openai",
+    "gpt-5.5 pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek V4 Pro outperformed OpenAI's GPT-5.5 Pro on precision in a direct comparison, according to RuntimeWire. The evaluation compared the two models on a task-by-task basis.",
+  "key_points": [
+    "RuntimeWire evaluated DeepSeek V4 Pro and GPT-5.5 Pro in a direct comparison",
+    "DeepSeek V4 Pro scored higher than OpenAI's model on precision across individual tasks"
+  ],
+  "why_it_matters": "Task-by-task comparisons help developers and buyers choose between competing frontier models when precision is a priority.",
   "outlook": {
     "side": "good",
-    "score": 28,
-    "why": "Competitive open-weight model beating a closed peer widens capable access",
+    "score": 15,
+    "why": "Competition between model labs on precision pushes developers toward more accurate AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:01:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:04Z"
 }

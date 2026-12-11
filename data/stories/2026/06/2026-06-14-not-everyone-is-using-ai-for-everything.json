@@ -3,15 +3,18 @@
   "slug": "not-everyone-is-using-ai-for-everything",
   "title": "Not everyone is using AI for everything",
   "date": "2026-06-14T14:44:29Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay on gabrielweinberg.com compares AI adoption to how people approach eating meat. According to the post, users fall into different groups: some adopt AI broadly, others restrict how much they use it, and some avoid it entirely.",
+  "key_points": [
+    "The gabrielweinberg.com post compares AI adoption habits to dietary choices around meat",
+    "Users range from heavy adopters to people who limit or completely avoid AI"
+  ],
+  "why_it_matters": "Companies building AI tools must account for varied adoption levels rather than assuming universal use across all tasks.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Notes selective AI adoption rather than forced universal use",
+    "score": 5,
+    "why": "People are making deliberate personal choices about when and how to use AI.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:26Z"
 }

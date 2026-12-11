@@ -1,0 +1,38 @@
+{
+  "id": "s-d54cec63b146",
+  "slug": "llm-c-multi-gpu-bfloat16-flash-attention-7-faster-than-pytorch",
+  "title": "llm.c: multi-GPU, bfloat16, flash attention, ~7% faster than PyTorch",
+  "date": "2024-05-03T18:24:24Z",
+  "category": "hardware",
+  "tags": [
+    "pytorch"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://twitter.com/karpathy/status/1786461447654125625",
+      "title": "llm.c: multi-GPU, bfloat16, flash attention, ~7% faster than PyTorch",
+      "publisher": "X",
+      "date": "2024-05-03T18:24:24Z"
+    }
+  ],
+  "image": {
+    "url": "https://pbs.twimg.com/media/GMrANymbIAAktYm?format=webp&name=large",
+    "alt": "llm.c: multi-GPU, bfloat16, flash attention, ~7% faster than PyTorch",
+    "credit": "X"
+  },
+  "signals": {
+    "hn_id": "40250693",
+    "hn_points": 121,
+    "hn_comments": 10,
+    "feed_ids": [],
+    "description": "Day 24 of llm.c: we now do multi-GPU training, in bfloat16, with flash attention, directly in ~3000 lines of C/CUDA, and it is FAST! 🚀 We're running ~7% faster than PyTorch nightly, with no asterisks, i.e. this baseline includes all modern & standard bells-and-whistles: mixed precision training,…"
+  },
+  "importance": 33,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-11T08:19:53Z"
+}

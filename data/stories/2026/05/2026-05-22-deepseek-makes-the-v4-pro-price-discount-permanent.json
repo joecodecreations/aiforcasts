@@ -5,15 +5,19 @@
   "date": "2026-05-22T15:59:26Z",
   "category": "models",
   "tags": [
-    "deepseek"
+    "deepseek",
+    "v4 pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek announced that its price discount for V4 Pro is now permanent. According to DeepSeek, model pricing is set per 1 million tokens, which represent the smallest text units the model recognizes, such as words, numbers, or punctuation marks. Usage is billed on combined input and output tokens.",
+  "key_points": [
+    "DeepSeek made its price reduction for V4 Pro permanent",
+    "Pricing is listed per 1 million tokens across combined input and output usage"
+  ],
+  "why_it_matters": "Permanent price cuts lower operating costs for developers and businesses running high-volume AI workloads.",
   "outlook": {
     "side": "good",
-    "score": 48,
-    "why": "Permanent V4 Pro discount lowers price and expands model access",
+    "score": 20,
+    "why": "Permanent price reductions make capable AI models more affordable and accessible.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:03:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:03:35Z"
 }

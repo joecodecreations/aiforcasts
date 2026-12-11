@@ -5,11 +5,23 @@
   "date": "2026-01-23T20:42:36Z",
   "category": "products",
   "tags": [
-    "codex"
+    "openai",
+    "codex",
+    "codex cli",
+    "responses api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published a technical breakdown of the Codex agent loop. The post explains how Codex CLI coordinates models, tools, prompts, and performance through the Responses API.",
+  "key_points": [
+    "OpenAI detailed the internal mechanics of the Codex agent loop",
+    "Codex CLI manages models, tools, prompts, and performance via the Responses API"
+  ],
+  "why_it_matters": "Technical documentation of agent loops helps developers understand how coding tools coordinate models and APIs for better reliability and speed.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Sharing technical details about agent orchestration helps developers build more reliable AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
@@ -32,6 +44,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:16:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:16:33Z"
 }

@@ -1,15 +1,28 @@
 {
   "id": "s-e18eb7889e2b",
   "slug": "show-hn-ghidra-mcp-server-110-tools-for-ai-assisted-reverse-engineering",
-  "title": "Show HN: Ghidra MCP Server – 110 tools for AI-assisted reverse engineering",
+  "title": "Ghidra MCP Server offers AI-assisted reverse engineering tools",
   "date": "2026-02-04T06:51:51Z",
   "category": "open-source",
   "tags": [
+    "ghidra",
+    "ghidra mcp server",
+    "github",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Ghidra MCP Server provides more than 200 MCP tools for reverse engineering with AI, with its Show HN headline citing 110 tools. It supports both a GUI plugin and a headless mode, alongside batch processing and Ghidra Server integration.",
+  "key_points": [
+    "The project pairs a GUI plugin with a headless server for reverse engineering",
+    "Features include on-demand tool loading, convention checks, and batch processing",
+    "The repository notes more than 200 MCP tools while the Show HN headline mentions 110"
+  ],
+  "why_it_matters": "Developers and analysts can connect AI assistants directly to Ghidra workflows for automated reverse engineering.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open-source tooling makes AI-assisted reverse engineering more accessible to developers and security researchers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/bethington/ghidra-mcp",
@@ -32,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:15:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:47Z"
 }

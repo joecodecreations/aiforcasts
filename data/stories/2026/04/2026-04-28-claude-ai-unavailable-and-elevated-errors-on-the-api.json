@@ -1,19 +1,24 @@
 {
   "id": "s-c4c36a503c50",
   "slug": "claude-ai-unavailable-and-elevated-errors-on-the-api",
-  "title": "Claude.ai unavailable and elevated errors on the API",
+  "title": "Claude.ai unavailable as Anthropic reports elevated API errors",
   "date": "2026-04-28T18:01:21Z",
   "category": "products",
   "tags": [
+    "anthropic",
+    "claude.ai",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to an update on Anthropic's Claude status page, the Claude.ai web service is unavailable while the Anthropic API is experiencing elevated error rates.",
+  "key_points": [
+    "Anthropic's status page reports that Claude.ai is currently unavailable",
+    "The Anthropic API is also experiencing elevated error rates"
+  ],
+  "why_it_matters": "Service outages and API errors disrupt both consumer users and applications that rely on Claude in production.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Service outage and API errors disrupt reliability for users and developers",
+    "score": -10,
+    "why": "Service outages highlight operational fragility for teams depending on hosted AI models.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:20:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:07:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:07:43Z"
 }

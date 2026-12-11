@@ -1,17 +1,27 @@
 {
   "id": "s-8c59d007b8cb",
   "slug": "gpt5-3codexspark",
-  "title": "GPT‑5.3‑Codex‑Spark",
+  "title": "OpenAI introduces GPT-5.3-Codex-Spark real-time coding model",
   "date": "2026-02-12T18:06:09Z",
-  "category": "products",
+  "category": "models",
   "tags": [
-    "codex",
-    "gpt-5.3",
-    "chatgpt"
+    "openai",
+    "gpt-5.3-codex-spark",
+    "chatgpt pro"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has introduced GPT-5.3-Codex-Spark, which the company describes as its first real-time coding model. According to OpenAI, the model offers 15x faster generation and a 128k context window. It is now available in research preview for ChatGPT Pro subscribers.",
+  "key_points": [
+    "GPT-5.3-Codex-Spark is OpenAI's first real-time coding model",
+    "The model delivers 15x faster generation with a 128k context window",
+    "Access is open in research preview for ChatGPT Pro users"
+  ],
+  "why_it_matters": "Faster code generation with a 128k context window lets developers iterate more quickly inside real-time coding workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Faster real-time coding models can improve developer productivity during software engineering.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark/",
@@ -34,6 +44,11 @@
   },
   "importance": 63,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:15:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:14:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:14:33Z"
 }

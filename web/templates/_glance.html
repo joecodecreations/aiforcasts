@@ -1,0 +1,43 @@
+{# Home "AI at a glance" strip. Reads `glance` (= ctx.home, filled by web/pages_si.py). Server-rendered; no JS needed. #}
+{% if glance %}
+<link rel="stylesheet" href="{{ glance.css }}">
+<section class="wrap glance" aria-labelledby="glance-h">
+  <h2 id="glance-h" class="glance-h">AI at a glance <a href="{{ glance.data_url }}">All the charts →</a></h2>
+  <ul class="glance-row">
+    {% set s = glance.split %}
+    {% if s and s.total %}
+    <li class="glance-card"><a href="{{ glance.data_url }}" aria-label="Last 30 days: {{ s.good_pct }}% Good AI, {{ s.bad_pct }}% Bad AI, n = {{ s.total }}. See the data.">
+      <span class="glance-l">Good vs Bad AI · 30 days</span>
+      <span class="glance-v">{{ s.good_pct|round|int }}%<small> good</small> {{ s.bad_pct|round|int }}%<small> bad</small></span>
+      <span class="meter meter-thin" aria-hidden="true"><span class="meter-good" style="width:{{ s.good_pct }}%"></span><span class="meter-bad" style="width:{{ s.bad_pct }}%"></span></span>
+      <span class="glance-t">{% if s.delta is not none %}<span class="dlt {{ 'dlt-up' if s.delta > 0 else 'dlt-down' if s.delta < 0 else '' }}">{{ '▲' if s.delta > 0 else '▼' if s.delta < 0 else '■' }} {{ s.delta|abs }} pts</span> vs the 30 days before · {% endif %}n = {{ '{:,}'.format(s.total) }}</span>
+      {% if s.spark %}<svg class="viz-spark viz-spark-good" viewBox="0 0 {{ s.spark.w }} {{ s.spark.h }}" preserveAspectRatio="none" aria-hidden="true"><path class="viz-spark-line" d="{{ s.spark.d }}" vector-effect="non-scaling-stroke"/></svg><span class="glance-t muted">Weekly good share, last 12 weeks</span>{% endif %}
+    </a></li>
+    {% endif %}
+    {% set v = glance.volume %}
+    {% if v %}
+    <li class="glance-card"><a href="{{ glance.data_url }}#time-h">
+      <span class="glance-l">AI news volume</span>
+      <span class="glance-v">{{ '{:,}'.format(v.week) }}<small> stories in 7 days</small></span>
+      <span class="glance-t">{% if v.delta is not none %}<span class="dlt">{{ '+' if v.delta > 0 else '' }}{{ v.delta|int }}%</span> vs the week before · {% endif %}26-week average {{ '{:,}'.format(v.avg) }}</span>
+      {% if v.spark %}<svg class="viz-spark" viewBox="0 0 {{ v.spark.w }} {{ v.spark.h }}" preserveAspectRatio="none" aria-hidden="true"><path class="viz-spark-line" d="{{ v.spark.d }}" vector-effect="non-scaling-stroke"/></svg><span class="glance-t muted">Stories per week, last 26 weeks</span>{% endif %}
+    </a></li>
+    {% endif %}
+    {% for key in ['compute', 'horizon'] %}{% set m = glance[key] %}
+    {% if m %}
+    <li class="glance-card"><a href="{{ m.anchor }}">
+      <span class="glance-l">{{ m.title }}</span>
+      <span class="glance-v">{{ m.value }}</span>
+      {% if m.text %}<span class="glance-t">{{ m.text }}</span>{% endif %}
+      {% if m.chip %}<span class="si-tile-g">{{ m.chip }}</span>{% endif %}
+      {% if m.spark %}<svg class="viz-spark" viewBox="0 0 {{ m.spark.w }} {{ m.spark.h }}" preserveAspectRatio="none" aria-hidden="true"><path class="viz-spark-line" d="{{ m.spark.d }}" vector-effect="non-scaling-stroke"/></svg>{% endif %}
+    </a></li>
+    {% endif %}
+    {% endfor %}
+    <li class="glance-card glance-go"><a href="{{ glance.si_url }}">
+      <b>Superintelligence watch →</b>
+      <span>How fast is AI growing? Compute, data, chips, cost and task length, charted from public data with sources.</span>
+    </a></li>
+  </ul>
+</section>
+{% endif %}

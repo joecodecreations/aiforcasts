@@ -5,11 +5,23 @@
   "date": "2026-03-02T22:32:35Z",
   "category": "security",
   "tags": [
-    "meta"
+    "meta",
+    "smart glasses",
+    "svd.se"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A SvD.se report on Meta’s AI smart glasses raises data privacy concerns. It describes a hidden workforce reviewing intimate material, including bank details and recordings of people who appear unaware they are being filmed.",
+  "key_points": [
+    "SvD.se flags privacy issues with Meta AI smart glasses",
+    "Hidden workforce reviews intimate captured material",
+    "Bank details and unaware subjects appear in reviewed content"
+  ],
+  "why_it_matters": "Wearable AI cameras can expose private moments to remote reviewers without clear notice.",
+  "outlook": {
+    "side": "bad",
+    "score": -70,
+    "why": "Smart glasses plus remote review heighten surveillance and privacy harm",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything",
@@ -32,6 +44,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:00Z"
 }

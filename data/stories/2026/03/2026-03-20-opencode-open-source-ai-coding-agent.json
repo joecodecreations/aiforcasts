@@ -1,17 +1,28 @@
 {
   "id": "s-22157c2347b8",
   "slug": "opencode-open-source-ai-coding-agent",
-  "title": "OpenCode – Open source AI coding agent",
+  "title": "OpenCode offers open-source AI coding agent supporting 200+ model providers",
   "date": "2026-03-20T21:03:52Z",
   "category": "open-source",
   "tags": [
+    "opencode",
     "claude",
     "gpt",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenCode is an open-source AI coding agent that lets developers connect models from more than 200 providers, according to OpenCode. Supported options include Claude, GPT, and Gemini, and users can start using the tool for free.",
+  "key_points": [
+    "OpenCode is an open-source coding agent with a free starting option",
+    "It connects to AI models from over 200 providers",
+    "Supported model families include Claude, GPT, and Gemini"
+  ],
+  "why_it_matters": "Open-source coding agents that support many model providers reduce vendor lock-in for software developers adopting AI tools.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source coding agents with broad model support expand free, flexible access to AI tools.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://opencode.ai/",
@@ -34,6 +45,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:19:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:10:51Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:10:51Z"
 }

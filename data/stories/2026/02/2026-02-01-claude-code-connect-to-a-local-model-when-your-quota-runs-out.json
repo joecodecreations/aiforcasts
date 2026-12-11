@@ -1,16 +1,24 @@
 {
   "id": "s-423d7c81b893",
   "slug": "claude-code-connect-to-a-local-model-when-your-quota-runs-out",
-  "title": "Claude Code: connect to a local model when your quota runs out",
+  "title": "Claude Code can connect to a local model when quota runs out",
   "date": "2026-02-01T12:43:41Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to boxc.net, Claude Code can be pointed at a local model when cloud quota is exhausted. The piece covers using a local model as a fallback so work can continue.",
+  "key_points": [
+    "boxc.net describes linking Claude Code to a local model",
+    "The approach is framed as a fallback when quota runs out"
+  ],
+  "why_it_matters": "Local fallbacks keep coding agents usable when cloud quotas are exhausted.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Local model fallbacks reduce lock-in when cloud usage limits hit",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://boxc.net/blog/2026/claude-code-connecting-to-local-models-when-your-quota-runs-out/",
@@ -29,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:14:45Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:15:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:15:05Z"
 }

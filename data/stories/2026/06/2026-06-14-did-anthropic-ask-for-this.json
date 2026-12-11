@@ -1,22 +1,27 @@
 {
   "id": "s-71fbcd36b716",
   "slug": "did-anthropic-ask-for-this",
-  "title": "Did Anthropic ask for this?",
+  "title": "US export directive bars foreign nationals from Claude Fable and Mythos",
   "date": "2026-06-14T22:23:05Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
     "anthropic",
-    "export-controls",
-    "claude",
-    "claude-mythos"
+    "claude fable",
+    "claude mythos",
+    "us government",
+    "export control"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to verysane.ai, the US government issued an export control directive last Friday. The order stops Anthropic from letting foreign nationals use Claude Fable or Claude Mythos, the firm’s newest models.",
+  "key_points": [
+    "A US export control directive was issued last Friday",
+    "Claude Fable and Claude Mythos are Anthropic’s newest models",
+    "Foreign nationals are barred from using those models under the order"
+  ],
+  "why_it_matters": "The export limits decide who outside the US may use Anthropic’s newest models.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Questions blowback on Anthropic amid model access crackdowns",
+    "score": -28,
+    "why": "Export rules cut foreign nationals off from Anthropic’s newest models",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:59:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:59:54Z"
 }

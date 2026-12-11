@@ -3,19 +3,25 @@
   "slug": "rio-de-janeiro-s-city-government-model-rio3-5-beats-qwen3-7-in-recent",
   "title": "Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
   "date": "2026-06-14T14:38:37Z",
-  "category": "policy",
+  "category": "models",
   "tags": [
-    "qwen3.7",
+    "rio de janeiro",
+    "rio3.5",
     "alibaba",
-    "minimax"
+    "qwen3.7",
+    "minimax m3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X says Rio3.5, a 397b model from Rio de Janeiro's municipal IT agency, outperformed Alibaba's Qwen3.7 on recent benchmarks. The post argues that Qwen3.7 is losing ground at the frontier because it remains proprietary, while Minimax M3 and Rio 3.5 397b are stepping into its place.",
+  "key_points": [
+    "Rio3.5 is a 397b model developed by Rio de Janeiro's municipal IT agency",
+    "An X post reports that Rio3.5 outperformed Alibaba's Qwen3.7 on recent benchmarks",
+    "The post links Qwen3.7's declining frontier relevance to its proprietary approach, citing Minimax M3 alongside Rio 3.5"
+  ],
+  "why_it_matters": "Competitive benchmark results from a municipal agency show that strong AI models are emerging outside major commercial labs.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Public city government model reportedly beats strong benchmarks",
+    "score": 15,
+    "why": "Strong benchmark performance from a municipal model widens competition beyond major proprietary AI labs.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:22:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:00:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:00:26Z"
 }

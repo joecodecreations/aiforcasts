@@ -1,15 +1,26 @@
 {
   "id": "s-843f1e1384de",
   "slug": "the-pentagon-is-making-a-mistake-by-threatening-anthropic",
-  "title": "The Pentagon is making a mistake by threatening Anthropic",
+  "title": "Pentagon presses Anthropic over surveillance and autonomous lethal robots",
   "date": "2026-02-27T15:08:29Z",
-  "category": "companies",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "pentagon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to understandingai.org, Anthropic faces a Friday deadline from the Pentagon to accept terms covering domestic surveillance and autonomous lethal robots. The outlet argues the Pentagon is wrong to threaten the company over those demands.",
+  "key_points": [
+    "Anthropic faces a Friday Pentagon deadline",
+    "Terms cover domestic surveillance and autonomous lethal robots",
+    "understandingai.org calls the pressure a mistake"
+  ],
+  "why_it_matters": "Defense pressure on a major AI lab could force wider use of models for surveillance and lethal autonomy.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Pentagon pressure ties frontier AI to domestic surveillance and killer robots",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.understandingai.org/p/the-pentagon-is-making-a-mistake",
@@ -32,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:16:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:13:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:13:26Z"
 }

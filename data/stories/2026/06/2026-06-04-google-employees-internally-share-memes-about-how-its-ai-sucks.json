@@ -1,19 +1,24 @@
 {
   "id": "s-40a5d7bfd7b1",
   "slug": "google-employees-internally-share-memes-about-how-its-ai-sucks",
-  "title": "Google employees internally share memes about how its AI sucks",
+  "title": "Google employees share internal memes criticizing company AI",
   "date": "2026-06-04T15:42:33Z",
   "category": "companies",
   "tags": [
-    "google"
+    "google",
+    "404 media"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to 404 Media, Google staff have circulated internal memes mocking the quality of the company's AI. Google's CEO has said 75% of the firm's code is AI-generated, while the people writing that code describe the tools as overhyped.",
+  "key_points": [
+    "404 Media reports Google staff sharing memes that mock company AI",
+    "CEO figure: 75% of Google code is AI-generated",
+    "Employees writing that code call the AI overhyped"
+  ],
+  "why_it_matters": "Internal doubt about AI coding quality undercuts claims that most production code can rely on it.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Internal ridicule of Google AI highlights quality and reliability shortfalls",
+    "side": "good",
+    "score": 5,
+    "why": "Worker pushback on overhyped AI coding claims favors clearer product honesty",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:21:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T08:01:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T08:01:55Z"
 }

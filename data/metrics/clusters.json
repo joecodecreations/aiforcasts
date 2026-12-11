@@ -1,0 +1,71 @@
+{
+  "id": "clusters",
+  "title": "Largest AI computing clusters",
+  "question": "How big are the largest AI supercomputers and data centers?",
+  "answer": "The largest AI computing clusters have grown about 2.8× per year since 2019, doubling roughly every 8 months. The largest AI data center Epoch AI tracks, Colossus 2, holds about 1.5 million H100-equivalent GPUs (as of Oct 2026).",
+  "unit": "H100-equivalents",
+  "axis_label": "Compute capacity (H100-equivalent GPUs)",
+  "scale": "log",
+  "format": "int",
+  "source": {"name": "Epoch AI", "dataset": "Data on GPU clusters; AI data centers", "url": "https://epoch.ai/data/ai-data-centers", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on GPU clusters'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/gpu-clusters' [online resource]; Epoch AI, 'AI data centers'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-data-centers'. Accessed 2026-12-11."},
+  "fetched": "2026-12-11",
+  "points": [],
+  "series": [
+    {
+      "key": "gpu-clusters",
+      "name": "Largest GPU cluster to date (Epoch GPU clusters)",
+      "points": [
+        {"d": "2017-05-17", "v": 95.21, "label": "Google TensorFlow Research Cloud", "org": "Google", "frontier": true},
+        {"d": "2017-10-01", "v": 1390.0, "label": "Meta 2017 V100 Cluster", "org": "Meta AI", "frontier": true},
+        {"d": "2020-11-30", "v": 1413.0, "label": "NVIDIA Selene Phase 2", "org": "Nvidia", "frontier": true},
+        {"d": "2021-03-15", "v": 3000.0, "label": "Anonymized Chinese System", "org": "", "frontier": true},
+        {"d": "2022-04-30", "v": 7883.0, "label": "Microsoft GPT-4 cluster", "org": "Microsoft, OpenAI", "frontier": true},
+        {"d": "2023-08-28", "v": 10000.0, "label": "Tesla 10k H100 Cluster", "org": "Tesla", "frontier": true},
+        {"d": "2023-11-08", "v": 10750.0, "label": "NVIDIA CoreWeave Eos-DFW Phase 1", "org": "Nvidia, CoreWeave", "frontier": true},
+        {"d": "2023-11-15", "v": 14400.0, "label": "Microsoft Azure Eagle", "org": "Microsoft", "frontier": true},
+        {"d": "2024-03-12", "v": 24580.0, "label": "Meta GenAI 2024b", "org": "Meta AI", "frontier": true},
+        {"d": "2024-08-28", "v": 42000.0, "label": "CoreWeave H200s", "org": "CoreWeave", "frontier": true},
+        {"d": "2024-09-02", "v": 100000.0, "label": "xAI Colossus Memphis Phase 1", "org": "xAI", "frontier": true},
+        {"d": "2025-02-18", "v": 200000.0, "label": "xAI Colossus Memphis Phase 2", "org": "xAI", "frontier": true},
+        {"d": "2025-07-22", "v": 275800.0, "label": "xAI Colossus Memphis Phase 3", "org": "xAI", "frontier": true}
+      ]
+    },
+    {
+      "key": "data-centers",
+      "name": "Largest AI data center to date (Epoch AI data centers)",
+      "points": [
+        {"d": "2021-01-01", "v": 7883.0, "label": "Microsoft Project Osmium", "org": "Microsoft", "frontier": true},
+        {"d": "2023-01-23", "v": 21420.0, "label": "Google Papillion", "org": "Google", "frontier": true},
+        {"d": "2023-04-24", "v": 29160.0, "label": "Microsoft Goodyear", "org": "Microsoft", "frontier": true},
+        {"d": "2023-06-30", "v": 40580.0, "label": "Microsoft Project Osmium", "org": "Microsoft", "frontier": true},
+        {"d": "2024-04-29", "v": 43900.0, "label": "Google Bristow", "org": "Google", "frontier": true},
+        {"d": "2024-06-23", "v": 67710.0, "label": "QTS Richmond 1", "org": "", "frontier": true},
+        {"d": "2024-08-03", "v": 100600.0, "label": "Google Papillion", "org": "Google", "frontier": true},
+        {"d": "2024-11-08", "v": 123800.0, "label": "Meta-QTS Hillsboro 2", "org": "Meta", "frontier": true},
+        {"d": "2025-02-04", "v": 125800.0, "label": "QTS Richmond 1", "org": "", "frontier": true},
+        {"d": "2025-02-17", "v": 200000.0, "label": "Colossus 1", "org": "SpaceXAI", "frontier": true},
+        {"d": "2025-05-25", "v": 221100.0, "label": "Bridge Data Centres MY06", "org": "ByteDance", "frontier": true},
+        {"d": "2025-06-23", "v": 300200.0, "label": "Anthropic-Amazon New Carlisle", "org": "Amazon", "frontier": true},
+        {"d": "2025-10-14", "v": 388000.0, "label": "Microsoft Fairwater Atlanta", "org": "Microsoft", "frontier": true},
+        {"d": "2025-12-23", "v": 471500.0, "label": "Anthropic-Amazon New Carlisle", "org": "Amazon", "frontier": true},
+        {"d": "2026-03-23", "v": 685900.0, "label": "Anthropic-Amazon New Carlisle", "org": "Amazon", "frontier": true},
+        {"d": "2026-06-14", "v": 768800.0, "label": "Microsoft Fairwater Atlanta", "org": "Microsoft", "frontier": true},
+        {"d": "2026-06-15", "v": 1112000.0, "label": "Colossus 2", "org": "SpaceXAI", "frontier": true},
+        {"d": "2026-09-16", "v": 1324000.0, "label": "Colossus 2", "org": "SpaceXAI", "frontier": true},
+        {"d": "2026-10-28", "v": 1475000.0, "label": "Colossus 2", "org": "SpaceXAI", "frontier": true}
+      ]
+    }
+  ],
+  "trend": {
+    "method": "log-linear OLS over record-setting GPU clusters since 2019 (H100-equivalents)",
+    "from": "2019-01-01",
+    "to": "2025-07-22",
+    "per_year": 2.76,
+    "doubling_months": 8.2,
+    "r2": 0.87,
+    "line": [["2019-01-01", 187.0], ["2028-10-28", 3974000.0]]
+  },
+  "milestones": [],
+  "headline": {"value": "2.8×", "text": "bigger record AI clusters every year", "latest": {"label": "Colossus 2", "v": 1475000.0, "d": "2026-10-28"}},
+  "notes": "GPU clusters are single systems by first operational date (Epoch's cluster list runs to mid-2025). Data centers are whole sites, estimated by Epoch from satellite imagery and permits; operational capacity only, no projected buildouts. The trend line is fitted to the cluster series. Epoch's own analysis of leading AI supercomputers (2019–2025) found performance growing 2.5× per year."
+}

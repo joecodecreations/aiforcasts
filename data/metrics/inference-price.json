@@ -1,0 +1,75 @@
+{
+  "id": "inference-price",
+  "title": "Price of AI at a fixed capability level",
+  "question": "How fast is AI getting cheaper to use?",
+  "answer": "The price of getting GPT-4-level answers on PhD-level science questions fell about 42× per year: from $37.50 per million tokens (GPT-4-0314, Mar 2023) to $0.12 (Phi 4, Dec 2024).",
+  "unit": "USD per 1M tokens",
+  "axis_label": "Price per million tokens (USD)",
+  "scale": "log",
+  "format": "usd",
+  "source": {"name": "Epoch AI", "dataset": "LLM inference prices have fallen rapidly but unequally across tasks (data insight)", "url": "https://epoch.ai/data-insights/llm-inference-price-trends", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Ben Cottier, Ben Snodin, David Owen and Tom Adamczewski (2025), 'LLM inference prices have fallen rapidly but unequally across tasks'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data-insights/llm-inference-price-trends' [online resource]. Accessed 2026-12-11."},
+  "fetched": "2026-12-11",
+  "points": [],
+  "series": [
+    {
+      "key": "mmlu-gpt35",
+      "name": "GPT-3.5-level general knowledge (MMLU ≥ 64.8%)",
+      "points": [
+        {"d": "2022-11-30", "v": 20.0, "label": "GPT-3.5", "org": "", "frontier": true},
+        {"d": "2023-03-06", "v": 2.0, "label": "GPT-3.5 Turbo", "org": "", "frontier": true},
+        {"d": "2023-11-06", "v": 0.75, "label": "GPT-3.5-Turbo-2023-11", "org": "", "frontier": true},
+        {"d": "2024-03-04", "v": 0.5, "label": "Claude-3-Haiku", "org": "", "frontier": true},
+        {"d": "2024-05-10", "v": 0.13, "label": "Gemini-1.5-Flash-2024-05", "org": "", "frontier": true},
+        {"d": "2024-07-23", "v": 0.1, "label": "Llama-3.1-Instruct-8B", "org": "", "frontier": true},
+        {"d": "2024-10-03", "v": 0.07, "label": "Gemini-1.5-Flash-8B", "org": "", "frontier": true}
+      ]
+    },
+    {
+      "key": "mmlu-gpt4",
+      "name": "GPT-4-level general knowledge (MMLU ≥ 86%)",
+      "points": [
+        {"d": "2023-03-14", "v": 37.5, "label": "GPT-4-0314", "org": "", "frontier": true},
+        {"d": "2023-11-06", "v": 15.0, "label": "GPT-4 Turbo", "org": "", "frontier": true},
+        {"d": "2024-05-13", "v": 7.5, "label": "GPT-4o-2024-05", "org": "", "frontier": true},
+        {"d": "2024-05-23", "v": 2.19, "label": "Gemini-1.5-Pro-2024-05", "org": "", "frontier": true},
+        {"d": "2025-02-05", "v": 0.175, "label": "Gemini 2.0 Flash", "org": "", "frontier": true}
+      ]
+    },
+    {
+      "key": "gpqa-gpt4",
+      "name": "GPT-4-level PhD science questions (GPQA Diamond ≥ 33%)",
+      "points": [
+        {"d": "2023-03-14", "v": 37.5, "label": "GPT-4-0314", "org": "", "frontier": true},
+        {"d": "2023-11-06", "v": 15.0, "label": "GPT-4 Turbo", "org": "", "frontier": true},
+        {"d": "2024-02-26", "v": 6.0, "label": "Mistral-Large-2024-02", "org": "", "frontier": true},
+        {"d": "2024-03-04", "v": 0.5, "label": "Claude-3-Haiku", "org": "", "frontier": true},
+        {"d": "2024-05-10", "v": 0.13, "label": "Gemini-1.5-Flash-2024-05", "org": "", "frontier": true},
+        {"d": "2024-12-13", "v": 0.1225, "label": "Phi 4", "org": "", "frontier": true}
+      ]
+    },
+    {
+      "key": "math500-gpt4t",
+      "name": "GPT-4 Turbo-level math (MATH-500 ≥ 74%)",
+      "points": [
+        {"d": "2023-11-06", "v": 15.0, "label": "GPT-4 Turbo", "org": "", "frontier": true},
+        {"d": "2024-05-13", "v": 7.5, "label": "GPT-4o-2024-05", "org": "", "frontier": true},
+        {"d": "2024-07-18", "v": 0.26, "label": "GPT-4o-mini", "org": "", "frontier": true},
+        {"d": "2024-09-11", "v": 0.175, "label": "DeepSeek-Coder-V2 236B", "org": "", "frontier": true},
+        {"d": "2024-09-24", "v": 0.13, "label": "Gemini-1.5-Flash-2024-09", "org": "", "frontier": true},
+        {"d": "2024-12-13", "v": 0.1225, "label": "Phi 4", "org": "", "frontier": true}
+      ]
+    }
+  ],
+  "trend": {
+    "method": "log-linear OLS over the cheapest model meeting the threshold: GPT-4-level PhD science questions (GPQA Diamond ≥ 33%)",
+    "from": "2023-03-14",
+    "to": "2024-12-13",
+    "per_year": 0.0237,
+    "doubling_months": -2.2,
+    "r2": 0.76,
+    "line": [["2023-03-14", 53.14], ["2027-02-05", 2.439e-05]]
+  },
+  "milestones": [],
+  "headline": {"value": "42×", "text": "cheaper per year for GPT-4-level answers", "latest": {"label": "Phi 4", "v": 0.1225, "d": "2024-12-13"}},
+  "notes": "Each point is the cheapest model at that time scoring at or above the threshold. Epoch combined API prices and scores from Artificial Analysis and its own data; the published series ends in early 2025. Epoch found rates from 9× to 900× per year depending on the task. The trend line is fitted to the GPQA Diamond series."
+}

@@ -1,0 +1,143 @@
+{
+  "id": "benchmarks",
+  "title": "Best AI scores on hard benchmarks",
+  "question": "How close are AI models to maxing out the hardest tests?",
+  "answer": "Best scores so far in Epoch AI's own benchmark runs: GPQA Diamond 97% (GPT-6.2 Astra); MATH Level 5 98% (GPT-5); OTIS Mock AIME 2024–2025 100% (GPT-5.5); SWE-bench Verified 84% (Claude Opus 4.7); FrontierMath Tiers 1–3 95% (Claude Fable 5.2); FrontierMath Tier 4 100% (GPT-6.1 Sol). Most of these tests were near-impossible for AI when they launched and several are now close to saturated.",
+  "unit": "%",
+  "axis_label": "Best score to date (%)",
+  "scale": "linear",
+  "format": "pct",
+  "source": {"name": "Epoch AI", "dataset": "Capabilities & benchmarking (Benchmarking Hub)", "url": "https://epoch.ai/benchmarks", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/benchmarks' [online resource]. Accessed 2026-12-11."},
+  "fetched": "2026-12-11",
+  "points": [],
+  "series": [
+    {
+      "key": "gpqa-diamond",
+      "name": "GPQA Diamond (PhD-level science)",
+      "points": [
+        {"d": "2023-03-14", "v": 35.7, "label": "GPT-4 (Mar 2023)", "org": "OpenAI", "frontier": true},
+        {"d": "2023-11-06", "v": 42.4, "label": "GPT-4 Turbo (Nov 2023)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-02-29", "v": 47.2, "label": "Claude 3 Opus", "org": "Anthropic", "frontier": true},
+        {"d": "2024-05-13", "v": 48.9, "label": "GPT-4o (May 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-06-20", "v": 54.0, "label": "Claude 3.5 Sonnet", "org": "Anthropic", "frontier": true},
+        {"d": "2024-09-12", "v": 62.4, "label": "o1-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2024-12-17", "v": 76.8, "label": "o1", "org": "OpenAI", "frontier": true},
+        {"d": "2025-01-31", "v": 77.0, "label": "o3-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-02-24", "v": 78.5, "label": "Claude 3.7 Sonnet", "org": "Anthropic", "frontier": true},
+        {"d": "2025-03-25", "v": 83.8, "label": "Gemini 2.5 Pro (Mar 2025)", "org": "Google DeepMind", "frontier": true},
+        {"d": "2025-06-05", "v": 84.8, "label": "Gemini 2.5 Pro (Jun 2025)", "org": "Google DeepMind", "frontier": true},
+        {"d": "2025-06-17", "v": 85.3, "label": "Gemini 2.5 Pro (Jun 2025)", "org": "Google DeepMind", "frontier": true},
+        {"d": "2025-07-09", "v": 87.0, "label": "Grok 4", "org": "xAI", "frontier": true},
+        {"d": "2025-11-13", "v": 87.6, "label": "GPT-5.1", "org": "OpenAI", "frontier": true},
+        {"d": "2025-11-18", "v": 92.6, "label": "Gemini 3 Pro", "org": "Google DeepMind", "frontier": true},
+        {"d": "2026-02-19", "v": 94.4, "label": "Gemini 3.1 Pro", "org": "Google DeepMind", "frontier": true},
+        {"d": "2026-03-05", "v": 94.6, "label": "GPT-5.4 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2026-08-13", "v": 94.8, "label": "Gemini 3.7 Flash", "org": "Google DeepMind", "frontier": true},
+        {"d": "2026-09-02", "v": 95.4, "label": "Gemini 3.8 Flash", "org": "Google DeepMind", "frontier": true},
+        {"d": "2026-09-03", "v": 95.8, "label": "GPT-6 Astra", "org": "OpenAI", "frontier": true},
+        {"d": "2026-10-13", "v": 96.4, "label": "Gemini 4 Argon", "org": "Google DeepMind", "frontier": true},
+        {"d": "2026-11-10", "v": 96.5, "label": "Gemini 4 Carbon", "org": "Google DeepMind", "frontier": true},
+        {"d": "2026-11-12", "v": 96.8, "label": "Gemini 4 Hydrogen", "org": "Google DeepMind", "frontier": true},
+        {"d": "2026-11-17", "v": 96.8, "label": "GPT-6.2 Astra", "org": "OpenAI", "frontier": true}
+      ]
+    },
+    {
+      "key": "math-level-5",
+      "name": "MATH Level 5 (competition math)",
+      "points": [
+        {"d": "2023-06-13", "v": 23.0, "label": "GPT-4 (Jun 2023)", "org": "OpenAI", "frontier": true},
+        {"d": "2023-11-06", "v": 40.0, "label": "GPT-4 Turbo (Nov 2023)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-04-09", "v": 46.7, "label": "GPT-4 Turbo (Apr 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-05-13", "v": 51.0, "label": "GPT-4o (May 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-06-20", "v": 51.7, "label": "Claude 3.5 Sonnet", "org": "Anthropic", "frontier": true},
+        {"d": "2024-07-18", "v": 52.6, "label": "GPT-4o mini", "org": "OpenAI", "frontier": true},
+        {"d": "2024-08-06", "v": 53.3, "label": "GPT-4o (Aug 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-09-12", "v": 89.2, "label": "o1-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2024-12-17", "v": 94.7, "label": "o1", "org": "OpenAI", "frontier": true},
+        {"d": "2025-01-31", "v": 96.5, "label": "o3-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-04-16", "v": 97.8, "label": "o4-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-08-07", "v": 98.1, "label": "GPT-5", "org": "OpenAI", "frontier": true}
+      ]
+    },
+    {
+      "key": "otis-mock-aime",
+      "name": "OTIS Mock AIME 2024–2025 (olympiad qualifier math)",
+      "points": [
+        {"d": "2023-03-14", "v": 0.6, "label": "GPT-4 (Mar 2023)", "org": "OpenAI", "frontier": true},
+        {"d": "2023-06-13", "v": 1.1, "label": "GPT-4 (Jun 2023)", "org": "OpenAI", "frontier": true},
+        {"d": "2023-07-11", "v": 2.5, "label": "Claude 2", "org": "Anthropic", "frontier": true},
+        {"d": "2024-02-29", "v": 4.7, "label": "Claude 3 Opus", "org": "Anthropic", "frontier": true},
+        {"d": "2024-04-09", "v": 6.7, "label": "GPT-4 Turbo (Apr 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-05-14", "v": 6.8, "label": "Gemini 1.5 Pro (May 2024)", "org": "Google DeepMind", "frontier": true},
+        {"d": "2024-07-18", "v": 6.9, "label": "GPT-4o mini", "org": "OpenAI", "frontier": true},
+        {"d": "2024-07-23", "v": 9.7, "label": "Llama 3.1-405B", "org": "Meta AI", "frontier": true},
+        {"d": "2024-09-12", "v": 46.9, "label": "o1-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2024-12-17", "v": 73.3, "label": "o1", "org": "OpenAI", "frontier": true},
+        {"d": "2025-01-31", "v": 76.9, "label": "o3-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-04-09", "v": 77.8, "label": "Grok-3 mini", "org": "xAI", "frontier": true},
+        {"d": "2025-04-16", "v": 84.4, "label": "o3", "org": "OpenAI", "frontier": true},
+        {"d": "2025-07-25", "v": 86.7, "label": "Qwen3-235B-A22B-Thinking (Jul 2025)", "org": "Alibaba", "frontier": true},
+        {"d": "2025-08-05", "v": 88.9, "label": "gpt-oss-120b", "org": "OpenAI", "frontier": true},
+        {"d": "2025-08-07", "v": 91.4, "label": "GPT-5", "org": "OpenAI", "frontier": true},
+        {"d": "2025-12-11", "v": 96.1, "label": "GPT-5.2", "org": "OpenAI", "frontier": true},
+        {"d": "2026-03-05", "v": 97.8, "label": "GPT-5.4", "org": "OpenAI", "frontier": true},
+        {"d": "2026-04-16", "v": 97.8, "label": "Claude Opus 4.7", "org": "Anthropic", "frontier": true},
+        {"d": "2026-04-23", "v": 100.0, "label": "GPT-5.5", "org": "OpenAI", "frontier": true}
+      ]
+    },
+    {
+      "key": "swe-bench-verified",
+      "name": "SWE-bench Verified (real software bugs)",
+      "points": [
+        {"d": "2024-11-20", "v": 31.0, "label": "GPT-4o (Nov 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2025-02-24", "v": 61.0, "label": "Claude 3.7 Sonnet", "org": "Anthropic", "frontier": true},
+        {"d": "2025-04-16", "v": 62.3, "label": "o3", "org": "OpenAI", "frontier": true},
+        {"d": "2025-05-22", "v": 70.7, "label": "Claude Opus 4", "org": "Anthropic", "frontier": true},
+        {"d": "2025-08-05", "v": 73.3, "label": "Claude Opus 4.1", "org": "Anthropic", "frontier": true},
+        {"d": "2025-08-07", "v": 73.6, "label": "GPT-5", "org": "OpenAI", "frontier": true},
+        {"d": "2025-11-24", "v": 76.7, "label": "Claude Opus 4.5", "org": "Anthropic", "frontier": true},
+        {"d": "2026-02-05", "v": 78.7, "label": "Claude Opus 4.6", "org": "Anthropic", "frontier": true},
+        {"d": "2026-04-16", "v": 83.5, "label": "Claude Opus 4.7", "org": "Anthropic", "frontier": true}
+      ]
+    },
+    {
+      "key": "frontiermath",
+      "name": "FrontierMath Tiers 1–3 (research-level math)",
+      "points": [
+        {"d": "2024-01-25", "v": 0.0, "label": "GPT-3.5 Turbo (Jan 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-04-09", "v": 0.7, "label": "GPT-4 Turbo (Apr 2024)", "org": "OpenAI", "frontier": true},
+        {"d": "2024-12-17", "v": 14.7, "label": "o1", "org": "OpenAI", "frontier": true},
+        {"d": "2025-01-31", "v": 18.6, "label": "o3-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-04-16", "v": 36.1, "label": "o4-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-08-07", "v": 55.4, "label": "GPT-5", "org": "OpenAI", "frontier": true},
+        {"d": "2025-10-07", "v": 55.8, "label": "GPT-5 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2025-12-11", "v": 74.0, "label": "GPT-5.2 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2026-03-05", "v": 82.5, "label": "GPT-5.4 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2026-04-23", "v": 87.7, "label": "GPT-5.5 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2026-07-09", "v": 89.1, "label": "GPT-5.6 Sol", "org": "OpenAI", "frontier": true},
+        {"d": "2026-09-01", "v": 90.2, "label": "Claude Fable 5.1", "org": "Anthropic", "frontier": true},
+        {"d": "2026-09-03", "v": 93.7, "label": "GPT-6 Astra", "org": "OpenAI", "frontier": true},
+        {"d": "2026-11-09", "v": 95.1, "label": "Claude Fable 5.2", "org": "Anthropic", "frontier": true}
+      ]
+    },
+    {
+      "key": "frontiermath-tier-4",
+      "name": "FrontierMath Tier 4 (hardest research math)",
+      "points": [
+        {"d": "2025-01-31", "v": 0.0, "label": "o3-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-04-16", "v": 4.9, "label": "o4-mini", "org": "OpenAI", "frontier": true},
+        {"d": "2025-08-07", "v": 22.0, "label": "GPT-5", "org": "OpenAI", "frontier": true},
+        {"d": "2025-12-11", "v": 46.0, "label": "GPT-5.2 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2026-03-05", "v": 58.5, "label": "GPT-5.4 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2026-04-23", "v": 78.0, "label": "GPT-5.5 Pro", "org": "OpenAI", "frontier": true},
+        {"d": "2026-06-09", "v": 90.2, "label": "Claude Fable 5", "org": "Anthropic", "frontier": true},
+        {"d": "2026-09-03", "v": 97.6, "label": "GPT-6 Astra", "org": "OpenAI", "frontier": true},
+        {"d": "2026-09-29", "v": 100.0, "label": "GPT-6.1 Sol", "org": "OpenAI", "frontier": true}
+      ]
+    }
+  ],
+  "trend": null,
+  "milestones": [],
+  "headline": {"value": "95%", "text": "best score on FrontierMath Tiers 1–3 (research-level math)", "latest": {"label": "Claude Fable 5.2", "v": 95.1, "d": "2026-11-09"}},
+  "notes": "Each point is a new best score, dated by the model's release (models are sometimes evaluated later). Scores are from Epoch AI's own evaluations, not lab-reported numbers, so they can differ from launch announcements. Values are percentages (0–100)."
+}

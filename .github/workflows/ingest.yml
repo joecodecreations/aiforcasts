@@ -16,6 +16,10 @@ on:
       since_hours:
         description: "Look-back window in hours"
         default: "14"
+      refresh_metrics:
+        description: "Also refresh the superintelligence metrics (Epoch AI, METR)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -73,6 +77,14 @@ jobs:
           python -m pipeline.digest --day "$(date -u +%F)"
           python -m pipeline.digest --day "$(date -u -d yesterday +%F)"
         continue-on-error: true
+      - name: Superintelligence metrics (Mondays' first run, or on request)
+        run: |
+          if [ "${{ inputs.refresh_metrics }}" = "true" ] || { [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" -lt 14 ]; }; then
+            python -m pipeline.metrics
+          else
+            echo "Not the weekly slot; skipping."
+          fi
+        continue-on-error: true
       - name: Commit
         id: commit
         run: |
@@ -80,6 +92,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/stories
           [ -d data/digests ] && git add data/digests
+          [ -d data/metrics ] && git add data/metrics
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "No new stories."; exit 0
           fi

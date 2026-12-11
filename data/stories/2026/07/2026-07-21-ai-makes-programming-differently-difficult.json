@@ -3,11 +3,20 @@
   "slug": "ai-makes-programming-differently-difficult",
   "title": "AI makes programming differently difficult",
   "date": "2026-07-21T18:30:21Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article published on cacm.acm.org discusses how AI alters the challenges of software development, noting that the technology makes programming differently difficult.",
+  "key_points": [
+    "An article on cacm.acm.org examines how AI changes the challenges of programming",
+    "The piece argues that AI makes programming differently difficult"
+  ],
+  "why_it_matters": "Software developers and engineering teams face shifting technical challenges as AI tools become part of everyday coding work.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "The article frames AI as shifting programming difficulties rather than clearly improving or harming outcomes.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cacm.acm.org/opinion/ai-didnt-make-programming-easier-it-just-made-it-differently-difficult/",
@@ -26,6 +35,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:17Z"
 }

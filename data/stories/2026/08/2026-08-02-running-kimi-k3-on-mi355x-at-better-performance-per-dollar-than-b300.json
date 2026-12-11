@@ -1,18 +1,28 @@
 {
   "id": "s-6763fbfb5e4c",
   "slug": "running-kimi-k3-on-mi355x-at-better-performance-per-dollar-than-b300",
-  "title": "Running Kimi K3 on MI355X at Better Performance per Dollar Than B300",
+  "title": "Running Kimi K3 on MI355X at better performance per dollar than B300",
   "date": "2026-08-02T04:21:14Z",
-  "category": "models",
+  "category": "hardware",
   "tags": [
-    "kimi-k3",
-    "kimi",
-    "blackwell",
-    "amd"
+    "kimi k3",
+    "amd",
+    "mi355x",
+    "b300"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Wafer, Kimi K3 runs on AMD's MI355X at about 952 tokens per second per node. The report says that setup beats B300 on performance per dollar and backs AMD's cost-efficiency case.",
+  "key_points": [
+    "Kimi K3 reaches about 952 tok/s per node on MI355X",
+    "Wafer says MI355X beats B300 on performance per dollar",
+    "AMD is framed as winning on cost efficiency for this run"
+  ],
+  "why_it_matters": "Cheaper inference hardware can lower the cost of running large models for builders and buyers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Better performance per dollar can make AI inference cheaper to run.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wafer.ai/blog/kimi-k3-mi355x",
@@ -35,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

@@ -14,6 +14,12 @@
     "Reporter says the issue is new on the latest version"
   ],
   "why_it_matters": "Incoherence reports affect teams that rely on Opus 5.0 in production workflows.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Reports of incoherent model output point to reliability risks for teams running Opus 5.0 in production",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/anthropics/claude-code/issues/77136",

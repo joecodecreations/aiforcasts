@@ -1,16 +1,26 @@
 {
   "id": "s-81e43f035001",
   "slug": "the-new-rules-of-context-engineering-for-claude-5-generation-models",
-  "title": "The new rules of context engineering for Claude 5 generation models",
+  "title": "Anthropic shares context engineering rules for Claude 5 generation models",
   "date": "2026-07-25T20:42:35Z",
   "category": "models",
   "tags": [
-    "claude",
-    "claude-code"
+    "anthropic",
+    "claude 5",
+    "claude code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published guidance on context engineering for Claude 5 generation models after cutting more than 80% of the system prompt in Claude Code for more advanced models. The post explains how developers can use those findings when managing context in Claude Code and their own agents.",
+  "key_points": [
+    "Anthropic cut more than 80% of the system prompt in Claude Code for newer models",
+    "The guide outlines context engineering practices for Claude 5 generation models and custom agents"
+  ],
+  "why_it_matters": "Simpler system prompts for newer models can reduce engineering overhead for developers building coding tools and AI agents.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More capable models needing shorter prompts make building reliable AI agents simpler for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
@@ -33,6 +43,11 @@
   },
   "importance": 59,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

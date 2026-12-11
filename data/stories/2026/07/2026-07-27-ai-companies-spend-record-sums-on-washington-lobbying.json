@@ -3,11 +3,21 @@
   "slug": "ai-companies-spend-record-sums-on-washington-lobbying",
   "title": "AI companies spend record sums on Washington lobbying",
   "date": "2026-07-27T14:07:48Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "washington"
+  ],
+  "summary": "Artificial intelligence companies are spending record amounts on lobbying in Washington, according to a report from the Financial Times.",
+  "key_points": [
+    "AI companies have reached record spending levels on Washington lobbying, per the Financial Times"
+  ],
+  "why_it_matters": "Record lobbying budgets signal intensifying efforts by AI companies to influence federal legislation and regulatory oversight in Washington.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Record corporate lobbying spending risks concentrating policy influence among major AI companies.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ft.com/content/d8a5f95e-3b6d-463a-a848-c9ef8e2394db",
@@ -26,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:22Z"
 }

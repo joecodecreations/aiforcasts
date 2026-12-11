@@ -1,16 +1,28 @@
 {
   "id": "s-92bed63b0a3c",
   "slug": "gpt-5-6-vs-claude-fable-5-for-physical-ai-which-performs-best",
-  "title": "GPT-5.6 vs. Claude Fable 5 for Physical AI, which performs best?",
+  "title": "GPT-5.6 and Claude Fable 5 compared on physical AI tasks",
   "date": "2026-07-29T14:56:28Z",
   "category": "models",
   "tags": [
     "gpt-5.6",
-    "claude"
+    "claude fable 5",
+    "dyad",
+    "juliahub"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from juliahub.com pits GPT-5.6 against Claude Fable 5 for physical AI. Both frontier models were run through Dyad across a five-task modeling and simulation set, scored on accuracy, cost, duration, and work style.",
+  "key_points": [
+    "juliahub.com compared GPT-5.6 and Claude Fable 5 for physical AI",
+    "Both models ran inside Dyad on five simulation-style tasks",
+    "Scoring covered accuracy, cost, duration, and work style"
+  ],
+  "why_it_matters": "Teams picking models for physical simulation get a direct GPT-5.6 versus Claude Fable 5 comparison.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A public model bake-off helps buyers pick tools for physical AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://juliahub.com/blog/frontier-models-physical-ai-evaluation",
@@ -33,6 +45,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:31Z"
 }

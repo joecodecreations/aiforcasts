@@ -5,12 +5,23 @@
   "date": "2026-07-24T16:57:41Z",
   "category": "models",
   "tags": [
-    "claude-opus-5",
-    "claude"
+    "anthropic",
+    "claude opus 5",
+    "opus 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has released Claude Opus 5 as an upgrade within the Opus line. The company says it better supports long-running agents and improves coding and professional work.",
+  "key_points": [
+    "Anthropic released Claude Opus 5 for the Opus tier",
+    "The model is aimed at long-running agents",
+    "Coding and professional work are cited as stronger areas"
+  ],
+  "why_it_matters": "Teams using Opus-class models may see better agent runs and stronger coding output.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Model upgrade targets agents, coding, and professional productivity gains.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/claude-opus-5",
@@ -33,6 +44,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:28Z"
 }

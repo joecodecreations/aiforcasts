@@ -1,16 +1,24 @@
 {
   "id": "s-204ad590c8d0",
   "slug": "claude-is-not-a-compiler",
-  "title": "Claude Is Not a Compiler",
+  "title": "Claude is not a compiler",
   "date": "2026-07-21T14:49:18Z",
   "category": "products",
   "tags": [
-    "claude",
-    "vibe-coding"
+    "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post from exe.dev argues that Claude should not be treated as a compiler. The piece focuses on distinguishing between vibe-coding and vibe-engineering when working with the AI.",
+  "key_points": [
+    "The exe.dev post states that Claude is not a compiler",
+    "It draws a distinction between vibe-coding and vibe-engineering"
+  ],
+  "why_it_matters": "Engineers using Claude for software work are reminded to separate casual prompting from structured engineering practices.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clarifying the limits of AI coding assistants encourages more disciplined software engineering.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.exe.dev/claude-is-not-a-compiler",
@@ -33,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:17Z"
 }

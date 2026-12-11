@@ -3,11 +3,22 @@
   "slug": "petals-run-llms-at-home-bittorrent-style",
   "title": "Petals: Run LLMs at home, BitTorrent-style",
   "date": "2026-07-23T01:33:12Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "petals"
+  ],
+  "summary": "According to petals.dev, Petals lets people run large language models at home using a BitTorrent-style approach.",
+  "key_points": [
+    "Petals supports running LLMs on home machines",
+    "The setup uses a BitTorrent-style distribution model"
+  ],
+  "why_it_matters": "Home users can share compute to run large models without a single centralized host.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Peer-to-peer home LLM running widens open access to large models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://petals.dev/",
@@ -26,6 +37,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:25Z"
 }

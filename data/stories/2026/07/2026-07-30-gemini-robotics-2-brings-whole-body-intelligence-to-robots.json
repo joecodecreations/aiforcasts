@@ -1,15 +1,25 @@
 {
   "id": "s-82c2a5cb1208",
   "slug": "gemini-robotics-2-brings-whole-body-intelligence-to-robots",
-  "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+  "title": "Google DeepMind introduces Gemini Robotics 2 for whole-body robot control",
   "date": "2026-07-30T15:15:48Z",
   "category": "robotics",
   "tags": [
-    "gemini"
+    "google deepmind",
+    "gemini robotics 2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind announced Gemini Robotics 2, a system designed to bring whole-body intelligence to robots. According to Google DeepMind, the release focuses on whole-body control, fine dexterity, and teamwork so robots can handle a wide range of complex tasks.",
+  "key_points": [
+    "Google DeepMind released Gemini Robotics 2 for physical robot control",
+    "The system targets whole-body coordination, fine dexterity, and multi-robot teamwork on complex tasks"
+  ],
+  "why_it_matters": "Improved whole-body control and dexterity move general-purpose robots closer to handling complex physical work.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Advances in robotic dexterity and coordination could help automate complex and physically demanding tasks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
@@ -32,6 +42,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:36Z"
 }

@@ -4,10 +4,25 @@
   "title": "Jack Dorsey launches Buzz to combine team chat, AI agents and Git hosting",
   "date": "2026-07-21T17:14:06Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jack dorsey",
+    "block",
+    "buzz",
+    "nostr",
+    "git"
+  ],
+  "summary": "According to RuntimeWire, Jack Dorsey has introduced Buzz, a workspace from Block that users can self-host. The platform integrates Git hosting, messaging for teams, workflows and AI agents on top of signed Nostr events.",
+  "key_points": [
+    "Block's new Buzz workspace can be self-hosted by teams",
+    "The tool runs on signed Nostr events to unify Git hosting, workflows, team chat and AI agents"
+  ],
+  "why_it_matters": "Development teams gain a self-hostable workspace built on Nostr that brings code hosting, messaging, workflows and AI agents into one place.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A self-hostable workspace on Nostr gives teams more control over their chat, code and AI agents.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://runtimewire.com/article/jack-dorsey-block-buzz-team-chat-ai-agents-git",
@@ -30,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:17Z"
 }

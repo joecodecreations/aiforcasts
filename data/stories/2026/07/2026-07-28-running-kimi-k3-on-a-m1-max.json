@@ -5,13 +5,24 @@
   "date": "2026-07-28T21:35:19Z",
   "category": "open-source",
   "tags": [
-    "kimi-k3",
-    "kimi",
-    "openai"
+    "kimi k3",
+    "m1 max",
+    "openai",
+    "github",
+    "deltafin"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called gavamedia/deltafin enables users to run the full Kimi K3 model on a single M1 Max device. According to the repository, the software also serves an API compatible with OpenAI tools, supporting both coding agents and chat locally.",
+  "key_points": [
+    "The gavamedia/deltafin repository on GitHub targets running the full Kimi K3 model on one M1 Max machine",
+    "It includes a local API server compatible with OpenAI clients for chat and coding agents"
+  ],
+  "why_it_matters": "Running full models locally on consumer hardware with an OpenAI-compatible interface lets developers use chat and coding agents without relying on cloud servers.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source tools that run capable models on local hardware broaden access and reduce reliance on centralized cloud services.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/gavamedia/deltafin",
@@ -34,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:49Z"
 }

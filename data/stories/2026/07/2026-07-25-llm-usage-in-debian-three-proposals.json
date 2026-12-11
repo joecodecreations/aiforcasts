@@ -1,13 +1,23 @@
 {
   "id": "s-6e9d3e3c5a30",
   "slug": "llm-usage-in-debian-three-proposals",
-  "title": "LLM Usage in Debian: Three Proposals",
+  "title": "Debian outlines three proposals for LLM usage",
   "date": "2026-07-25T19:44:39Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "debian"
+  ],
+  "summary": "A document published on debian.org outlines three proposals regarding the use of large language models within the Debian project.",
+  "key_points": [
+    "Debian published three proposals covering LLM usage in the project"
+  ],
+  "why_it_matters": "Formal policies from major open-source projects like Debian help establish clear rules for contributors using LLMs.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Clear governance proposals help open-source communities manage AI contributions responsibly.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.debian.org/vote/2026/vote_002",
@@ -26,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

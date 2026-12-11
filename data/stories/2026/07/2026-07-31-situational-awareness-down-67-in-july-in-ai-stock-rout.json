@@ -4,10 +4,22 @@
   "title": "Situational Awareness down 67% in July in AI stock rout",
   "date": "2026-07-31T13:37:36Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "situational awareness",
+    "the wall street journal"
+  ],
+  "summary": "Situational Awareness fell 67% in July amid a broader sell-off in AI stocks, according to a report from The Wall Street Journal.",
+  "key_points": [
+    "Situational Awareness dropped 67% during July",
+    "The decline occurred during an AI stock rout, according to The Wall Street Journal"
+  ],
+  "why_it_matters": "Sharp losses at AI-focused funds reflect high volatility for investors backing artificial intelligence companies.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Steep fund losses during an AI stock rout signal financial volatility in the sector.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wsj.com/finance/investing/situational-awareness-down-67-in-july-in-ai-stock-rout-cd19901f",
@@ -26,6 +38,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:47Z"
 }

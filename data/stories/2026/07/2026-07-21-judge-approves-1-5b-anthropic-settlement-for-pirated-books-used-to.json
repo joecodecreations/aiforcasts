@@ -8,9 +8,18 @@
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "AP News reports a court has approved Anthropic paying $1.5 billion after a dispute over unauthorized books in Claude's training data. The ruling closes claims that pirated material helped build the model.",
+  "key_points": [
+    "A judge approved a $1.5 billion Anthropic payout per AP News",
+    "The dispute involved unauthorized books in Claude training data"
+  ],
+  "why_it_matters": "Large copyright payouts over training data raise costs and legal risk for model builders.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Settlement pays authors over pirated books used in model training",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63",
@@ -29,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:16Z"
 }

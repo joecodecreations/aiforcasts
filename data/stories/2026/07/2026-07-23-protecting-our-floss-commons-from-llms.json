@@ -1,13 +1,25 @@
 {
   "id": "s-8fd767c08639",
   "slug": "protecting-our-floss-commons-from-llms",
-  "title": "Protecting our FLOSS commons from LLMs",
+  "title": "Protecting the FLOSS commons from LLMs",
   "date": "2026-07-23T01:14:53Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "floss",
+    "codeberg"
+  ],
+  "summary": "A post on blog.codeberg.org discusses protecting the FLOSS commons from LLMs and refers to two motions on the issue.",
+  "key_points": [
+    "blog.codeberg.org addresses LLM pressure on the FLOSS commons",
+    "The post cites two motions related to that goal"
+  ],
+  "why_it_matters": "Open-source hosts may change rules that govern how LLM projects use shared code.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Steps to shield FLOSS commons from LLM use protect shared software",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html",
@@ -26,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:25Z"
 }

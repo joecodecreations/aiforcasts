@@ -1,16 +1,28 @@
 {
   "id": "s-d6dc55b43892",
   "slug": "codex-resets",
-  "title": "Codex Resets",
+  "title": "Codex Resets tracks OpenAI Codex usage limit resets",
   "date": "2026-07-18T23:24:26Z",
   "category": "products",
   "tags": [
+    "openai",
     "codex",
-    "openai"
+    "codex resets",
+    "tibo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Codex Resets is a live tracker for OpenAI Codex that monitors Tibo (@thsottiaux) to show when usage limits reset. According to Codex Resets, the site provides instant alerts, a history of past resets, and tracking for both standard and banked resets.",
+  "key_points": [
+    "Codex Resets watches Tibo (@thsottiaux) to detect OpenAI Codex resets in real time",
+    "Users can view past reset logs and receive immediate notifications",
+    "The service monitors both standard reset cycles and banked resets"
+  ],
+  "why_it_matters": "Developers relying on OpenAI Codex can plan their coding sessions more easily when they know when usage limits refresh.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Community tracking tools help developers manage usage limits more smoothly.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://codex-resets.com/",
@@ -33,6 +45,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

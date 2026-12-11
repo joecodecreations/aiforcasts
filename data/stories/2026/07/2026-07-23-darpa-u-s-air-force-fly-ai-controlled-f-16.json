@@ -3,11 +3,25 @@
   "slug": "darpa-u-s-air-force-fly-ai-controlled-f-16",
   "title": "DARPA, U.S. Air Force fly AI-controlled F-16",
   "date": "2026-07-23T13:51:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "robotics",
+  "tags": [
+    "darpa",
+    "u.s. air force",
+    "f-16",
+    "venom"
+  ],
+  "summary": "DARPA and the U.S. Air Force have flown an F-16 under AI control, according to darpa.mil. The VENOM milestone is meant to show AI methods that can scale for use across the operational fleet.",
+  "key_points": [
+    "DARPA and the U.S. Air Force flew an AI-controlled F-16",
+    "VENOM is framed as a milestone for fleet-scale AI development"
+  ],
+  "why_it_matters": "Combat aircraft may gain AI pilots that can be developed and fielded across operational fleets.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "AI control of combat jets expands autonomous military weapons systems",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.darpa.mil/news/2026/darpa-us-air-force-fly-ai-controlled-f-16",
@@ -26,6 +40,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:25Z"
 }

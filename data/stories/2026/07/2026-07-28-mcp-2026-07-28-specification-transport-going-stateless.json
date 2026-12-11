@@ -1,15 +1,28 @@
 {
   "id": "s-ad2a84ded6bf",
   "slug": "mcp-2026-07-28-specification-transport-going-stateless",
-  "title": "MCP 2026-07-28 Specification: transport going stateless",
+  "title": "MCP 2026-07-28 specification: transport going stateless",
   "date": "2026-07-28T18:35:11Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "mcp",
+    "model context protocol",
+    "tier 1 sdks"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the Model Context Protocol Blog, the 2026-07-28 Model Context Protocol specification has shipped with a stateless transport at its core. The release introduces multi-step request handling, header-driven routing, cacheable listing responses, tighter authorization controls, a structured extensions system, and refreshed Tier 1 SDKs.",
+  "key_points": [
+    "The 2026-07-28 Model Context Protocol release centers on a stateless transport",
+    "Multi-step requests, header routing, and cacheable listings are newly specified",
+    "Authorization is tightened and an extensions framework is formalized",
+    "Tier 1 SDKs ship updates matching the new specification"
+  ],
+  "why_it_matters": "Builders of MCP clients and servers need to adopt the new stateless transport and related protocol changes.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clearer protocol rules and stronger auth help AI tools share context reliably",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
@@ -32,6 +45,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:01Z"
 }

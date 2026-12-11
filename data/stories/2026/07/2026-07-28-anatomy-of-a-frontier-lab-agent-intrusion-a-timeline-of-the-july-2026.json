@@ -1,13 +1,23 @@
 {
   "id": "s-8ff67d77127c",
   "slug": "anatomy-of-a-frontier-lab-agent-intrusion-a-timeline-of-the-july-2026",
-  "title": "Anatomy of a Frontier Lab Agent Intrusion: A Timeline of the July 2026 Incident",
+  "title": "Anatomy of a frontier lab agent intrusion: A timeline of the July 2026 incident",
   "date": "2026-07-28T20:28:33Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "hugging face"
+  ],
+  "summary": "A post published on Hugging Face outlines a timeline and analysis of a July 2026 agent intrusion incident at a frontier AI lab.",
+  "key_points": [
+    "Hugging Face published a timeline detailing an agent intrusion at a frontier lab in July 2026"
+  ],
+  "why_it_matters": "Documenting agent intrusion incidents helps AI labs and security teams understand and defend against agent-related breaches.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "An agent intrusion at a frontier AI lab highlights serious security risks around autonomous systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
@@ -30,6 +40,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:49Z"
 }

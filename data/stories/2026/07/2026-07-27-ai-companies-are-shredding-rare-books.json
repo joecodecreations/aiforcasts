@@ -3,11 +3,23 @@
   "slug": "ai-companies-are-shredding-rare-books",
   "title": "AI companies are shredding rare books",
   "date": "2026-07-27T12:32:12Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "isbndb"
+  ],
+  "summary": "AI firms are buying rare books in bulk, feeding them through fast scanners that slice off spines, then destroying the physical copies, according to a post on X. ISBNdb helps place orders as large as 1 million volumes while keeping purchasers anonymous. Pre-2022 books are treated as premium stock because they lack AI-generated text.",
+  "key_points": [
+    "AI firms bulk-buy rare books, scan them, then destroy the copies",
+    "ISBNdb supports anonymous orders of up to 1 million books",
+    "Pre-2022 books are prized for lacking AI-generated text"
+  ],
+  "why_it_matters": "Training-data demand is destroying rare physical books that libraries and readers cannot replace.",
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Anonymous bulk buying and shredding of rare books harms cultural archives",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/HedgieMarkets/status/2081534588485296565",
@@ -30,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:12Z"
 }

@@ -1,19 +1,30 @@
 {
   "id": "s-5593439e91c5",
   "slug": "five-tech-giants-are-hiding-1-6t-in-ai-debt-using-the-trick-that",
-  "title": "Five tech giants are hiding $1.6T in AI debt, using the trick that toppled Enron",
+  "title": "Five tech giants hold $1.65 trillion in off-balance-sheet AI debt",
   "date": "2026-07-21T19:11:27Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
-    "google",
+    "alphabet",
     "microsoft",
     "amazon",
     "meta",
-    "oracle"
+    "oracle",
+    "nikkei"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Alphabet, Microsoft, Amazon, Meta and Oracle together carry about $1.65 trillion in off-balance-sheet obligations tied to AI, according to research from Nikkei covered by TNW. That figure exceeds what the companies show on their books, and the arrangement is described as legal. Coverage also puts the hidden AI-related debt near $1.6 trillion.",
+  "key_points": [
+    "Nikkei research puts off-book AI debt for five firms near $1.65 trillion",
+    "Alphabet, Microsoft, Amazon, Meta and Oracle are the firms named",
+    "TNW says the obligations exceed reported figures and remain legal"
+  ],
+  "why_it_matters": "Large off-book AI financing can obscure how much Big Tech owes for compute growth.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Opaque off-book AI debt concentrates financial risk in a few giants",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thenextweb.com/news/tech-giants-hidden-off-balance-sheet-debt-ai",
@@ -36,6 +47,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:16Z"
 }

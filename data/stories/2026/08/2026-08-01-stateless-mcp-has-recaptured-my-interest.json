@@ -1,15 +1,27 @@
 {
   "id": "s-7896b3091183",
   "slug": "stateless-mcp-has-recaptured-my-interest",
-  "title": "Stateless MCP has recaptured my interest",
+  "title": "Stateless MCP 2.0 specification rolls out",
   "date": "2026-08-01T05:51:36Z",
   "category": "products",
   "tags": [
-    "mcp"
+    "mcp",
+    "mcp 2.0",
+    "model context protocol",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The 2026-07-28 Model Context Protocol specification, referred to as MCP 2.0 or Stateless MCP, has rolled out, according to a post by Simon Willison. Willison noted that the stateless update renewed his interest in the protocol.",
+  "key_points": [
+    "MCP 2.0 introduces the 2026-07-28 Model Context Protocol specification",
+    "Simon Willison highlighted the stateless protocol update in a blog post"
+  ],
+  "why_it_matters": "A stateless Model Context Protocol specification simplifies how developers build and connect AI tools and services.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A stateless protocol update makes building and connecting AI tools simpler for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Jul/31/stateless-mcp/",
@@ -32,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:47Z"
 }

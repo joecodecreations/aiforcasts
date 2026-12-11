@@ -3,13 +3,22 @@
   "slug": "codeberg-bans-vibe-coded-projects",
   "title": "Codeberg bans vibe coded projects",
   "date": "2026-07-22T08:17:26Z",
-  "category": "policy",
+  "category": "open-source",
   "tags": [
-    "vibe-coding"
+    "codeberg"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Codeberg plans to prohibit vibe coded projects under a proposed Terms of Use change. According to Codeberg.org, the draft was agreed after an assembly and will go to members for a vote.",
+  "key_points": [
+    "Codeberg proposes barring vibe coded projects in its Terms of Use",
+    "Members will vote on the draft after a post-assembly agreement"
+  ],
+  "why_it_matters": "Forge rules that bar vibe coded work change what AI-assisted code open platforms will host.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "A hosting ban narrows where AI-assisted code can live openly",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://codeberg.org/Codeberg/org/pulls/1253#issuecomment-19820434",
@@ -32,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:16Z"
 }

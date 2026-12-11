@@ -1,16 +1,28 @@
 {
   "id": "s-737581f31a19",
   "slug": "fable-5-vs-gpt-5-6-sol-on-an-np-hard-problem-does-goal-help",
-  "title": "Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+  "title": "Fable 5 versus GPT-5.6 Sol on an NP-hard problem and /goal",
   "date": "2026-07-18T11:00:29Z",
   "category": "models",
   "tags": [
-    "gpt-5.6",
-    "claude"
+    "fable 5",
+    "claude fable 5",
+    "gpt-5.6 sol",
+    "gpt-5.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On charlesazam.com, an author ran Claude Fable 5 against GPT-5.6 Sol using an NP-hard optimization challenge that had not been published. Each model was tried with its built-in /goal mode switched on and off. Fable 5 looked strong in the author's view, and /goal mode added little.",
+  "key_points": [
+    "Claude Fable 5 and GPT-5.6 Sol faced one unpublished NP-hard task",
+    "Each run included native /goal mode switched on and off",
+    "Author judged Fable 5 strong and /goal of limited help"
+  ],
+  "why_it_matters": "Benchmarks of /goal mode help builders judge whether that feature improves hard optimization work.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Independent hard-problem comparison of two models and /goal mode",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal/",
@@ -33,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

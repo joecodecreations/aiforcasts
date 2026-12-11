@@ -1,13 +1,27 @@
 {
   "id": "s-a47caeb26666",
   "slug": "show-hn-formally-verified-3d-csg-trust-93-lines-spec-not-1000-lines-ai",
-  "title": "Show HN: Formally verified 3D CSG: Trust 93 lines spec, not 1000 lines AI code",
+  "title": "Formally verified 3D CSG trusts a 93-line spec over AI code",
   "date": "2026-07-28T13:07:14Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "schildep",
+    "verified-3d-mesh-intersection",
+    "csg"
+  ],
+  "summary": "A GitHub project, schildep/verified-3d-mesh-intersection, offers formally verified 3D mesh intersection for CSG. The authors argue that a 93-line specification is more trustworthy than more than 1000 lines of AI-written code.",
+  "key_points": [
+    "Project formally verifies 3D mesh intersection for CSG",
+    "A 93-line specification is favored over 1000-plus lines of AI code",
+    "Code lives at schildep/verified-3d-mesh-intersection"
+  ],
+  "why_it_matters": "Formal specs let builders check AI-generated geometry code instead of trusting it blindly.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Formal verification reduces risk from large AI-written codebases",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/schildep/verified-3d-mesh-intersection",
@@ -30,6 +44,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:01Z"
 }

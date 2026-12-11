@@ -3,11 +3,23 @@
   "slug": "ai-doesn-t-generate-working-products-that-s-still-your-job",
   "title": "AI doesn't generate working products, that's still your job",
   "date": "2026-08-01T07:52:10Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "anuradha weeraman"
+  ],
+  "summary": "AI has sped up getting to a first working version, Anuradha Weeraman writes. The stretch from that early build to production-grade software has not gotten shorter, the author argues.",
+  "key_points": [
+    "AI shortens the path to an initial working prototype",
+    "Reaching production quality still depends on human work",
+    "Anuradha Weeraman argues shipping remains the developer's job"
+  ],
+  "why_it_matters": "Teams adopting AI coding tools still need engineers to harden prototypes for real users.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Clearer limits on AI coding help teams plan human work for production.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://weeraman.com/the-prototype-isnt-the-product/",
@@ -30,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

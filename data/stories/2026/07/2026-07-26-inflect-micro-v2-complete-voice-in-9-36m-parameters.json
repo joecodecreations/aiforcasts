@@ -5,11 +5,21 @@
   "date": "2026-07-26T00:36:30Z",
   "category": "open-source",
   "tags": [
-    "hugging-face"
+    "inflect-micro-v2",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Inflect-Micro-v2, a text-to-speech model with 9.36M parameters, is available on Hugging Face. The platform says users can download the files and run the model there.",
+  "key_points": [
+    "Inflect-Micro-v2 is a text-to-speech model with 9.36M parameters",
+    "Hugging Face hosts the model for download and inference"
+  ],
+  "why_it_matters": "A compact open speech model lowers the barrier to adding voice features in apps.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Small open text-to-speech model widens access to voice AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://huggingface.co/owensong/Inflect-Micro-v2",
@@ -32,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:12Z"
 }

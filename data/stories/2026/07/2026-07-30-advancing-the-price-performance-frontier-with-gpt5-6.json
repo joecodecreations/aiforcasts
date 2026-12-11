@@ -1,16 +1,27 @@
 {
   "id": "s-fc362ba711f5",
   "slug": "advancing-the-price-performance-frontier-with-gpt5-6",
-  "title": "Advancing the price-performance frontier with GPT‑5.6",
+  "title": "OpenAI lowers GPT-5.6 pricing for Luna and Terra models",
   "date": "2026-07-30T17:15:51Z",
   "category": "models",
   "tags": [
-    "gpt",
-    "openai"
+    "openai",
+    "gpt-5.6",
+    "luna",
+    "terra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI announced lower pricing for its GPT-5.6 models, Luna and Terra, according to the company. OpenAI said the more efficient models are aimed at helping enterprises deploy workflows at scale.",
+  "key_points": [
+    "OpenAI reduced prices for the Luna and Terra versions of GPT-5.6",
+    "The company positioned the efficiency gains for large-scale enterprise workflows"
+  ],
+  "why_it_matters": "Lower model pricing reduces the cost for enterprises to run large-scale automated workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More efficient models and lower pricing make capable tools more accessible for enterprise deployment.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/",
@@ -33,6 +44,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:36Z"
 }

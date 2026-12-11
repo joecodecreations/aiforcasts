@@ -5,11 +5,21 @@
   "date": "2026-07-28T09:59:13Z",
   "category": "security",
   "tags": [
-    "google"
+    "google",
+    "beyond zero"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to spawn-queue.acm.org, Google presents Beyond Zero, an enterprise security effort framed for the AI era.",
+  "key_points": [
+    "Google outlines Beyond Zero for enterprise security in the AI era",
+    "Coverage appears on spawn-queue.acm.org"
+  ],
+  "why_it_matters": "Enterprises need clear security frameworks as AI systems move into production.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Enterprise AI security guidance points toward safer production deployments",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://spawn-queue.acm.org/doi/10.1145/3819083",
@@ -28,6 +38,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:01Z"
 }

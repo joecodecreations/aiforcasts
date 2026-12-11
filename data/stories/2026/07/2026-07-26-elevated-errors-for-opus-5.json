@@ -1,16 +1,27 @@
 {
   "id": "s-6f36a864b950",
   "slug": "elevated-errors-for-opus-5",
-  "title": "Elevated Errors for Opus 5",
+  "title": "Elevated errors for Opus 5",
   "date": "2026-07-26T09:18:34Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "claude-opus-5",
+    "anthropic",
+    "opus 5",
+    "claude opus 5",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic’s Claude status page reports elevated errors for Opus 5. A related Anthropic notice also cites elevated errors on Claude Opus 5.",
+  "key_points": [
+    "Anthropic reports elevated errors affecting Opus 5",
+    "Status notices also name the model Claude Opus 5"
+  ],
+  "why_it_matters": "Unreliable Claude Opus 5 access disrupts builders and users who depend on the model.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Elevated Opus 5 errors cut reliability for people using Claude",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/zftg3gqkmv18",
@@ -35,6 +46,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:12Z"
 }

@@ -18,6 +18,12 @@
     "Users in the test group may notice the high setting performing like low"
   ],
   "why_it_matters": "Server-side adjustments to effort levels can alter coding performance for Claude Code users without warning or a visible software update.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Server-side A/B test quietly lowers Claude Code effort, changing performance without user notice",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/argofowl/status/2091150597374537729",

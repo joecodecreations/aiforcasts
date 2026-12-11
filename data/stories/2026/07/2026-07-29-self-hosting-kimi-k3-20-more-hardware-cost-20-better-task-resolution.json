@@ -5,12 +5,22 @@
   "date": "2026-07-29T14:38:35Z",
   "category": "open-source",
   "tags": [
-    "kimi-k3",
-    "kimi"
+    "kimi k3",
+    "aistack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from aistack compared self-hosted GPUs, rented hardware, and commercial APIs across 64 real coding tasks. According to aistack, self-hosting Kimi K3 raised hardware costs by 20% while improving task resolution by 20%, and owning hardware fell in a similar cost range to renting.",
+  "key_points": [
+    "The evaluation tested 64 coding tasks across owned GPUs, rented hardware, and commercial APIs",
+    "Self-hosting Kimi K3 increased hardware expenses by 20% and improved task resolution by 20%",
+    "Buying local hardware cost roughly the same as renting comparable compute"
+  ],
+  "why_it_matters": "Engineering teams weighing local deployments against cloud rentals get concrete cost and performance benchmarks for running Kimi K3.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Viable self-hosting gives developers more affordable and independent ways to run capable coding models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://aistack.imec-int.com/blog/gpu-self-hosting",
@@ -33,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:49Z"
 }

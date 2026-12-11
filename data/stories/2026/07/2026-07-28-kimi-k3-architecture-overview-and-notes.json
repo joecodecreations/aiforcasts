@@ -1,18 +1,28 @@
 {
   "id": "s-84c6612c7ac0",
   "slug": "kimi-k3-architecture-overview-and-notes",
-  "title": "Kimi K3 Architecture Overview and Notes",
+  "title": "Kimi K3.1 Pro replaces gated MLA with DeepSeek Sparse Attention",
   "date": "2026-07-28T15:48:34Z",
   "category": "research",
   "tags": [
-    "kimi-k3",
-    "kimi",
-    "kimi-k3.1",
-    "deepseek"
+    "kimi k3.1 pro",
+    "kimi k3",
+    "kimi delta attention",
+    "deepseek sparse attention"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Architecture notes on Kimi K3.1 Pro say the model keeps K3’s 69 Kimi Delta Attention layers while swapping its 24 gated MLA layers for gated DeepSeek Sparse Attention. Sebastian Raschka, PhD compares diagrams of both layouts.",
+  "key_points": [
+    "Kimi K3.1 Pro keeps 69 Kimi Delta Attention layers from K3",
+    "Twenty-four gated MLA layers become gated DeepSeek Sparse Attention",
+    "Paired architecture diagrams accompany the overview"
+  ],
+  "why_it_matters": "Engineers tracking open model designs get a concrete map of how Kimi K3.1 Pro changes attention.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Published architecture notes help others study efficient attention designs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html",
@@ -35,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:01Z"
 }

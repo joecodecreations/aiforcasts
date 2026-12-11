@@ -3,14 +3,25 @@
   "slug": "document-borne-ai-worms-can-self-propagate-through-copilot-for-word",
   "title": "Document-borne AI worms can self-propagate through Copilot for Word",
   "date": "2026-07-29T11:44:33Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "copilot",
-    "microsoft"
+    "microsoft",
+    "copilot for word",
+    "msrc",
+    "en klype salt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from En Klype Salt details vulnerabilities that allow document-borne AI worms to self-propagate through Microsoft Copilot for Word. The author collaborated with Microsoft product teams and the Microsoft Security Response Center on analyzing and mitigating the disclosed flaws.",
+  "key_points": [
+    "Vulnerabilities enabled document-borne AI worms to spread automatically via Copilot for Word",
+    "Microsoft product teams and the Microsoft Security Response Center worked with the researcher on mitigations"
+  ],
+  "why_it_matters": "Self-propagating attacks inside productivity tools show how AI assistants can turn ordinary documents into malware vectors.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Self-propagating AI worms inside workplace software create serious malware and data security risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://enklypesalt.com/posts/context-collapse-part3-ai-worming-through-word/",
@@ -29,6 +40,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:49Z"
 }

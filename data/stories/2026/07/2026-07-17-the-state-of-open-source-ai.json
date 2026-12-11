@@ -5,9 +5,18 @@
   "date": "2026-07-17T14:31:10Z",
   "category": "open-source",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to stateofopensource.ai, a new overview covers the state of open source AI. The publisher frames the piece as a look at how that part of the field stands now.",
+  "key_points": [
+    "stateofopensource.ai published an overview of open source AI",
+    "The piece reviews where that part of the field stands"
+  ],
+  "why_it_matters": "Builders choosing open tools get a snapshot of where community AI projects stand.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open source AI overview supports wider access and community tooling",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stateofopensource.ai/",
@@ -26,6 +35,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

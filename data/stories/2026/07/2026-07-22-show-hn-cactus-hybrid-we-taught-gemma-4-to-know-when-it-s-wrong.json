@@ -1,16 +1,28 @@
 {
   "id": "s-bc4da3fea4fc",
   "slug": "show-hn-cactus-hybrid-we-taught-gemma-4-to-know-when-it-s-wrong",
-  "title": "Show HN: Cactus Hybrid: We taught Gemma 4 to know when it's wrong",
+  "title": "Cactus Hybrid gives Gemma 4 confidence scores for cloud handoff",
   "date": "2026-07-22T17:56:29Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
-    "gemma-4",
-    "gemma"
+    "cactus hybrid",
+    "gemma 4",
+    "cactus-compute",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cactus Hybrid adapts Gemma 4 so each reply includes a confidence score and uncertain cases can move to the cloud. The on-device project is published on GitHub as cactus-compute/cactus-hybrid.",
+  "key_points": [
+    "Gemma 4 answers include a confidence score for cloud handoff",
+    "The project targets on-device models that detect uncertainty",
+    "Code is listed as cactus-compute/cactus-hybrid on GitHub"
+  ],
+  "why_it_matters": "Device-side models can defer low-confidence answers to the cloud instead of guessing.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Confidence-aware on-device models can hand uncertain answers to the cloud",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/cactus-compute/cactus-hybrid",
@@ -33,6 +45,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:25Z"
 }

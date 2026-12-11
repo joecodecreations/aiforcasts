@@ -1,16 +1,26 @@
 {
   "id": "s-79ae35dac990",
   "slug": "why-i-left-google-deepmind",
-  "title": "Why I Left Google DeepMind",
+  "title": "Ex-Google DeepMind staffer cites Pentagon AI deal in exit",
   "date": "2026-07-27T09:56:37Z",
   "category": "safety",
   "tags": [
+    "google deepmind",
     "google",
-    "deepmind"
+    "pentagon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On LessWrong, a departing Google DeepMind insider describes fighting the firm’s Pentagon AI deal from within. The author says powerful people and institutions dropped AI ethics commitments when pressure rose.",
+  "key_points": [
+    "Author left Google DeepMind after opposing a Pentagon AI deal",
+    "Claims ethics pledges collapsed under institutional pressure"
+  ],
+  "why_it_matters": "Broken ethics pledges on military AI deals shape how labs govern high-stakes deployments.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Military AI deal proceeded as ethics promises failed under pressure",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.lesswrong.com/posts/iKm2FhpWkuuBojm82/why-i-left-google-deepmind",
@@ -33,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:12Z"
 }

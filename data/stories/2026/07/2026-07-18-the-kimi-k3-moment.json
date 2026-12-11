@@ -1,17 +1,26 @@
 {
   "id": "s-f297f3c4a259",
   "slug": "the-kimi-k3-moment",
-  "title": "The Kimi K3 Moment",
+  "title": "Kimi K3 matches Claude on everyday coding work",
   "date": "2026-07-18T17:32:40Z",
   "category": "models",
   "tags": [
     "kimi-k3",
-    "kimi",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to stephen.bochinski.dev, Kimi K3 now performs on par with Claude for ordinary coding tasks. The author says the two models produce comparable output on the same work and are hard to tell apart in practice.",
+  "key_points": [
+    "Kimi K3 was run beside Claude on normal coding work",
+    "Author reports matching output quality across the same tasks",
+    "The comparison was published on stephen.bochinski.dev"
+  ],
+  "why_it_matters": "Developers may treat Kimi K3 as a practical peer to Claude for day-to-day coding.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "A strong coding peer to Claude widens practical model choices.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://stephen.bochinski.dev/blog/2026/07/18/the-kimi-k3-moment/",
@@ -34,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

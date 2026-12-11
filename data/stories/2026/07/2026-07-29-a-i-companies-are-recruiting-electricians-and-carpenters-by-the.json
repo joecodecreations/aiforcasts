@@ -3,11 +3,20 @@
   "slug": "a-i-companies-are-recruiting-electricians-and-carpenters-by-the",
   "title": "A.I. companies are recruiting electricians and carpenters by the thousands",
   "date": "2026-07-29T14:43:47Z",
-  "category": "companies",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The New York Times, artificial intelligence companies are hiring electricians and carpenters by the thousands.",
+  "key_points": [
+    "The New York Times reports large-scale trades hiring by AI companies",
+    "Roles sought include electricians and carpenters"
+  ],
+  "why_it_matters": "Strong demand for skilled trades shows how AI buildouts reshape physical labor markets.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Trades hiring expands jobs tied to AI infrastructure growth.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/07/29/business/economy/data-center-electricians-training.html",
@@ -26,6 +35,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:31Z"
 }

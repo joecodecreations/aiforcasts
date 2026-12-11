@@ -1,13 +1,25 @@
 {
   "id": "s-32d427eb72d1",
   "slug": "agent-swarms-and-the-new-model-economics",
-  "title": "Agent swarms and the new model economics",
+  "title": "Cursor compares agent swarms building SQLite to study model economics",
   "date": "2026-07-20T18:06:13Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cursor",
+    "sqlite"
+  ],
+  "summary": "Cursor compared older and newer AI agent swarms tasked with building SQLite from scratch, according to the company. The experiment showed that improved coordination among agents can match previous output quality while significantly lowering costs.",
+  "key_points": [
+    "Cursor tested older and newer agent swarms on building SQLite from scratch",
+    "Better agent coordination achieved similar quality at a fraction of the cost"
+  ],
+  "why_it_matters": "Teams running multi-agent coding systems may be able to cut compute spending by improving coordination rather than relying solely on costlier models.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Better agent coordination lowers the cost of complex software development without sacrificing quality.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cursor.com/blog/agent-swarm-model-economics",
@@ -30,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:17Z"
 }

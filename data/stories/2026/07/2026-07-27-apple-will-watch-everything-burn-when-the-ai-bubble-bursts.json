@@ -1,15 +1,30 @@
 {
   "id": "s-796b5a50ccfa",
   "slug": "apple-will-watch-everything-burn-when-the-ai-bubble-bursts",
-  "title": "Apple Will 'Watch Everything Burn' When the AI Bubble Bursts",
+  "title": "Ed Zitron discusses how Apple could fare if an AI bubble bursts",
   "date": "2026-07-27T14:42:41Z",
   "category": "companies",
   "tags": [
-    "apple"
+    "apple",
+    "ed zitron",
+    "mac",
+    "ipad",
+    "iphone",
+    "politico"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "MacRumors interviewed newsletter writer and Better Offline podcast host Ed Zitron about how Apple could be affected if the AI infrastructure buildout fails to pay for itself. According to MacRumors, memory prices have doubled alongside higher prices for Macs and iPads, with iPhone price increases expected to follow. Zitron, author of Where's Your Ed At, has long argued that the spending driving those component costs is unsustainable.",
+  "key_points": [
+    "Memory prices have doubled, pushing up costs for Macs and iPads",
+    "iPhone prices are also expected to rise, according to MacRumors",
+    "Ed Zitron argued the AI buildout driving component costs will not pay for itself"
+  ],
+  "why_it_matters": "Rising memory costs tied to AI infrastructure spending are already filtering into consumer hardware prices and raising questions about long-term sustainability.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Higher memory prices from AI infrastructure spending are raising consumer hardware costs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.macrumors.com/2026/07/27/ed-zitron-apple-watch-it-burn-ai-bubble-bursts/",
@@ -32,6 +47,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:22Z"
 }

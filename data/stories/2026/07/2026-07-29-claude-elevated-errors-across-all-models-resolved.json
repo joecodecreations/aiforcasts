@@ -1,15 +1,25 @@
 {
   "id": "s-ce380da70fd5",
   "slug": "claude-elevated-errors-across-all-models-resolved",
-  "title": "Claude: Elevated errors across all models – Resolved",
+  "title": "Claude elevated errors across all models resolved",
   "date": "2026-07-29T19:50:42Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported elevated errors across all Claude models on its status page. The company later marked the incident resolved.",
+  "key_points": [
+    "Anthropic noted elevated errors on all Claude models",
+    "The status page later marked the incident resolved"
+  ],
+  "why_it_matters": "People and products that depend on Claude lose reliability when error rates rise across models.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Service-wide elevated errors disrupt users even after a fix.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://status.claude.com/incidents/q2kg8n613kr3",
@@ -28,6 +38,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:31Z"
 }

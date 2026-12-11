@@ -1,13 +1,25 @@
 {
   "id": "s-deedd35499fa",
   "slug": "show-hn-what-should-the-gui-for-ai-agents-look-like",
-  "title": "Show HN: What should the GUI for AI agents look like?",
+  "title": "Show HN post on how the GUI for AI agents should look",
   "date": "2026-07-31T05:17:29Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "marbleos",
+    "marble"
+  ],
+  "summary": "MarbleOS posted a Show HN item on how graphical interfaces for AI agents ought to look. The same item describes Marble as a tool that finds potential customers online.",
+  "key_points": [
+    "MarbleOS Show HN focuses on AI agent graphical interfaces",
+    "Marble is described as finding potential customers online"
+  ],
+  "why_it_matters": "Interface choices for AI agents shape how people supervise and trust automated tools.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Early product work on how people will control AI agents",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://marbleos.com/demo",
@@ -30,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:29Z"
 }

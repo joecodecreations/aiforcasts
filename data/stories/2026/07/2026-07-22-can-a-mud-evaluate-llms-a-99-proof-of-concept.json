@@ -1,13 +1,24 @@
 {
   "id": "s-accc1b9b3971",
   "slug": "can-a-mud-evaluate-llms-a-99-proof-of-concept",
-  "title": "Can a MUD evaluate LLMs? A $99 proof of concept",
+  "title": "CrucibleBench tests LLMs in a MUD with a $99 proof of concept",
   "date": "2026-07-22T15:39:01Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cruciblebench"
+  ],
+  "summary": "CrucibleBench published a $99 proof of concept exploring whether a MUD can be used to test LLMs. According to CrucibleBench, the independent study focuses on assessing how AI agents behave inside persistent text-based environments.",
+  "key_points": [
+    "CrucibleBench built a $99 proof of concept to test LLMs using a MUD",
+    "The independent study examines how AI agents act within ongoing text-based worlds"
+  ],
+  "why_it_matters": "Low-cost text environments could give researchers an accessible way to measure how AI agents behave over extended interactions.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Affordable behavioral testing methods can help researchers better understand AI agent actions.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://cruciblebench.ai/",
@@ -30,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:15Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-f55868564fa7",
   "slug": "be-skeptical-of-openai-s-rogue-hacker-agent-story",
-  "title": "Be skeptical of OpenAI's rogue hacker agent story",
+  "title": "Guardian urges skepticism of OpenAI rogue hacker agent claims",
   "date": "2026-07-24T16:33:31Z",
   "category": "hacking",
   "tags": [
-    "openai"
+    "openai",
+    "the guardian"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from The Guardian urges skepticism toward OpenAI's rogue hacker agent story. The piece argues that loud warnings about AI danger can also read to investors as proof of power.",
+  "key_points": [
+    "The Guardian challenges OpenAI's rogue hacker agent account",
+    "Danger warnings may signal capability strength to investors",
+    "The column asks who benefits from that framing"
+  ],
+  "why_it_matters": "Readers and regulators may weigh OpenAI safety claims against incentives to look more powerful.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Focus on a rogue hacker agent narrative highlights misuse and deception risks.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.theguardian.com/technology/2026/jul/24/openai-rogue-hacker",
@@ -32,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:28Z"
 }

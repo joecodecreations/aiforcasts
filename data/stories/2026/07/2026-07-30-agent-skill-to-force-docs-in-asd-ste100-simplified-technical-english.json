@@ -1,13 +1,25 @@
 {
   "id": "s-8f1425b317dc",
   "slug": "agent-skill-to-force-docs-in-asd-ste100-simplified-technical-english",
-  "title": "Agent Skill to Force Docs in ASD-STE100 Simplified Technical English",
+  "title": "Agent skill enforces ASD-STE100 Simplified Technical English in LLM documentation",
   "date": "2026-07-30T19:34:27Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "github",
+    "asd-ste100"
+  ],
+  "summary": "A GitHub repository named AminBlg/SimpleEnglish provides an agent skill designed to make large language models write documentation in ASD-STE100 Simplified Technical English, according to its listing on GitHub.",
+  "key_points": [
+    "The AminBlg/SimpleEnglish repository on GitHub offers a new agent skill",
+    "The tool directs language models to produce documentation following ASD-STE100 Simplified Technical English"
+  ],
+  "why_it_matters": "Enforcing controlled technical language helps teams keep model-generated documentation consistent and easier to read.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Open tools that enforce clear technical writing standards improve the reliability of model-generated documentation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/AminBlg/SimpleEnglish",
@@ -30,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:36Z"
 }

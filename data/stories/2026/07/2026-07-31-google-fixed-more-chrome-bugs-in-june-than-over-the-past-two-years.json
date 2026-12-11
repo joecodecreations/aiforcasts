@@ -6,11 +6,22 @@
   "category": "security",
   "tags": [
     "google",
+    "chrome",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google reports that June Chrome security fixes, driven by Gemini AI, outnumbered those logged across the prior two years. Gemini helps Chrome automate finding flaws, sorting them and shipping patches. The company says the approach speeds updates against modern security risks.",
+  "key_points": [
+    "Gemini AI helps Chrome find, triage and patch vulnerabilities",
+    "June Chrome fixes exceeded the prior two years combined",
+    "Google ties the work to faster security updates"
+  ],
+  "why_it_matters": "Faster AI-assisted patching can shrink the window attackers have against a widely used browser.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "AI speeds Chrome vulnerability discovery and patching",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.google/security/chrome-stronger-with-every-update/",
@@ -33,6 +44,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:29Z"
 }

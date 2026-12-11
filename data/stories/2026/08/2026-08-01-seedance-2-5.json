@@ -1,13 +1,25 @@
 {
   "id": "s-9abc53d7091c",
   "slug": "seedance-2-5",
-  "title": "Seedance 2.5",
+  "title": "Seedance 2.5 adds one-take creation and flexible referencing",
   "date": "2026-08-01T20:45:12Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "seedance 2.5",
+    "bytedance"
+  ],
+  "summary": "Seedance 2.5 has been introduced on seed.bytedance.com, framed around one-take creation and flexible referencing as core capabilities of the new version.",
+  "key_points": [
+    "Seedance 2.5 is newly introduced on seed.bytedance.com",
+    "The launch stresses one-take creation and flexible referencing"
+  ],
+  "why_it_matters": "Creators gain another video generation option with new referencing and single-take controls.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A new creative video model expands tools available to content makers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
@@ -26,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

@@ -1,13 +1,25 @@
 {
   "id": "s-6ed4f8aaa0e3",
   "slug": "cloudflare-s-new-ai-traffic-options-for-customers",
-  "title": "Cloudflare's new AI traffic options for customers",
+  "title": "Cloudflare adds finer AI traffic controls for website owners",
   "date": "2026-07-25T22:50:49Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cloudflare"
+  ],
+  "summary": "Cloudflare introduced more granular AI traffic controls for all customers on its second Content Independence Day, according to the Cloudflare Blog. Website owners can now separate and manage Search, Agent, and Training bots individually rather than using a single broad block. The update also adds a feature to protect pages that rely on ad monetization.",
+  "key_points": [
+    "All Cloudflare customers can now manage Search, Agent, and Training bots separately",
+    "The update replaces single-option blocking with finer traffic controls",
+    "Site owners gained a new option to shield ad-monetized pages from AI bots"
+  ],
+  "why_it_matters": "Publishers and website operators gain more control over how different AI bots access their content and affect ad revenue.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Finer bot controls help publishers protect ad-supported content while choosing how to interact with AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.cloudflare.com/content-independence-day-ai-options/",
@@ -30,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

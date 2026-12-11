@@ -1,17 +1,25 @@
 {
   "id": "s-5c5f57b0c4e0",
   "slug": "discovering-cryptographic-weaknesses-with-claude",
-  "title": "Discovering Cryptographic Weaknesses with Claude",
+  "title": "Anthropic researchers find cryptographic weaknesses with Claude",
   "date": "2026-07-28T17:22:16Z",
   "category": "security",
   "tags": [
-    "claude",
     "anthropic",
-    "claude-mythos"
+    "claude mythos preview"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, company researchers used Claude Mythos Preview to discover weaknesses in cryptographic algorithms. Anthropic presents the work as an example of the model aiding cryptographic analysis.",
+  "key_points": [
+    "Anthropic researchers applied Claude Mythos Preview to crypto analysis",
+    "The effort identified weaknesses in cryptographic algorithms"
+  ],
+  "why_it_matters": "Spotting crypto flaws with AI can help defenders patch algorithms before attackers abuse them.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "AI-assisted crypto weakness discovery supports stronger defenses",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
@@ -34,6 +42,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:01Z"
 }

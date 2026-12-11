@@ -1,13 +1,25 @@
 {
   "id": "s-fd0a7ef35a9d",
   "slug": "ai-advice-made-people-less-accurate-but-more-confident-sudy",
-  "title": "AI advice made people less accurate but more confident – sudy",
+  "title": "AI advice made people less accurate but more confident, study finds",
   "date": "2026-07-19T21:18:10Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tnw"
+  ],
+  "summary": "A study covered by TNW found that access to AI advice cut people's willingness to say they did not know from 44% to 3%. Accuracy fell from 27% to 9% at the same time, leaving users both wronger and surer.",
+  "key_points": [
+    "Willingness to say \"I don't know\" fell from 44% to 3%",
+    "Accuracy dropped from 27% to 9% with AI advice",
+    "TNW reported the study on confidence versus correctness"
+  ],
+  "why_it_matters": "Warns product builders that AI suggestions can raise user confidence while lowering answer quality.",
+  "outlook": {
+    "side": "bad",
+    "score": -35,
+    "why": "AI advice reduced accuracy while inflating confidence in wrong answers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://thenextweb.com/news/ai-advice-suppresses-critical-thinking-wrong-answers-study",
@@ -30,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:08Z"
 }

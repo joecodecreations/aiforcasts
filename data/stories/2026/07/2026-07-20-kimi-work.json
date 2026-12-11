@@ -1,15 +1,26 @@
 {
   "id": "s-d0b17d5e7d31",
   "slug": "kimi-work",
-  "title": "Kimi Work",
+  "title": "Kimi introduces Kimi Work desktop client with 300 agents",
   "date": "2026-07-20T17:13:23Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "kimi"
+    "kimi",
+    "kimi work"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kimi has introduced Kimi Work, a desktop client designed to automate workflows, organize local files, and operate across the web, according to the company. The application uses 300 agents to support financial research, data analysis, and general office tasks.",
+  "key_points": [
+    "Kimi Work is a desktop AI client from Kimi for workflow automation",
+    "The client organizes local files and performs actions across the web",
+    "It uses 300 agents for financial research, data analysis, and office work"
+  ],
+  "why_it_matters": "Office workers and analysts get a desktop AI tool that combines local file management with multi-agent automation.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A desktop multi-agent client expands practical AI productivity tools for research and office work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.kimi.com/products/kimi-work",
@@ -32,6 +43,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:17Z"
 }

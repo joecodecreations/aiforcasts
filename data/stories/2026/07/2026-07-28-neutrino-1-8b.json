@@ -1,16 +1,29 @@
 {
   "id": "s-f00592511d9a",
   "slug": "neutrino-1-8b",
-  "title": "Neutrino-1 8B",
+  "title": "Fermion Research releases Neutrino-1 8B",
   "date": "2026-07-28T04:49:54Z",
   "category": "models",
   "tags": [
-    "open-weights",
-    "apple"
+    "fermion research",
+    "neutrino-1 8b",
+    "cuda",
+    "apple silicon",
+    "x86"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Fermion Research introduced Neutrino-1 8B, an open-weight model with 8.19 billion parameters packaged as a 2.56 GB download. According to Fermion Research, it reaches 68.9 on BFCL v3 and 72.1 on five-shot MMLU while supporting x86, Apple silicon, and CUDA runtimes.",
+  "key_points": [
+    "The open-weight release contains 8.19 billion parameters in a 2.56 GB file",
+    "Benchmark results include 68.9 on BFCL v3 alongside 72.1 on five-shot MMLU",
+    "Supported runtimes cover x86 processors, Apple silicon, and CUDA hardware"
+  ],
+  "why_it_matters": "A compact 2.56 GB open-weight model with cross-platform runtimes lets developers run capable local AI across consumer laptops and GPU servers.",
+  "outlook": {
+    "side": "good",
+    "score": 18,
+    "why": "Compact open-weight models broaden local AI access across consumer and server hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.fermionresearch.com/models/neutrino-8b/",
@@ -33,6 +46,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:22Z"
 }

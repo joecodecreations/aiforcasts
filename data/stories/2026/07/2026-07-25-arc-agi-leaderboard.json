@@ -3,14 +3,23 @@
   "slug": "arc-agi-leaderboard",
   "title": "ARC-AGI Leaderboard",
   "date": "2026-07-25T06:31:40Z",
-  "category": "safety",
+  "category": "models",
   "tags": [
-    "arc-prize",
-    "agi"
+    "arc-agi",
+    "arc prize"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to ARC Prize, the ARC-AGI Leaderboard is available as a public ranking for ARC-AGI. ARC Prize presents the board under that name.",
+  "key_points": [
+    "ARC Prize publishes an ARC-AGI Leaderboard",
+    "The board is framed as an ARC-AGI ranking"
+  ],
+  "why_it_matters": "Builders and evaluators can compare how systems place on the ARC-AGI Leaderboard.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Public capability rankings support clearer comparison of AI systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arcprize.org/leaderboard",
@@ -33,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:28Z"
 }

@@ -1,17 +1,27 @@
 {
   "id": "s-1db9c8ac2637",
   "slug": "five-us-tech-giants-hidden-debts-soar-to-1-65t-on-opaque-ai-funding",
-  "title": "Five US tech giants' hidden debts soar to $1.65T on opaque AI funding",
+  "title": "Five US tech giants' hidden debts reach $1.65 trillion on opaque AI funding",
   "date": "2026-07-21T03:56:03Z",
   "category": "funding",
   "tags": [
-    "data-centers",
     "meta",
-    "oracle"
+    "oracle",
+    "nikkei asia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Five major US technology companies have accumulated $1.65 trillion in hidden debt tied to opaque AI financing, according to a Nikkei Asia study. The report finds that data center leases and GPU supply contracts are driving up liabilities at companies including Meta and Oracle.",
+  "key_points": [
+    "A Nikkei Asia study estimates $1.65 trillion in hidden debt across five US tech giants",
+    "Opaque AI funding arrangements are behind the rising liabilities",
+    "Data center leases and GPU supply contracts are increasing obligations at Meta and Oracle"
+  ],
+  "why_it_matters": "Investors and regulators face growing financial risk as major tech companies take on large off-balance-sheet obligations to fund AI infrastructure.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Opaque financing and $1.65 trillion in hidden liabilities signal financial fragility and concentrated power in AI infrastructure.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding",
@@ -34,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:17Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:17Z"
 }

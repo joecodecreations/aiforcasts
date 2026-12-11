@@ -11,7 +11,12 @@
   "summary": "Swiftlet is a Swift and Metal runtime that runs large Qwen Mixture-of-Experts models locally on Apple devices by streaming expert weights from storage, enabling 35B and 80B models to run with low R...",
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 50,
+    "why": "Running large open models locally on consumer Macs and iPhones dramatically expands private access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/leonickson1/Swiftlet",

@@ -1,15 +1,24 @@
 {
   "id": "s-8ed929e370e8",
   "slug": "ai-companies-are-trying-to-hide-a-staggering-amount-of-debt",
-  "title": "AI Companies Are Trying to Hide a Staggering Amount of Debt",
+  "title": "AI companies fund data centers with largely undisclosed debt",
   "date": "2026-07-23T13:09:10Z",
-  "category": "hardware",
+  "category": "funding",
   "tags": [
     "data-centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Futurism, AI companies are putting tens of billions of dollars into large data centers. Those facilities are financed with a large amount of debt that remains largely hidden from view.",
+  "key_points": [
+    "Tens of billions of dollars are going into AI data centers",
+    "Futurism says much of that buildout rests on hidden debt"
+  ],
+  "why_it_matters": "Opaque debt behind AI infrastructure can hide financial risk for builders, buyers and investors.",
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Hidden debt behind large AI data centers raises systemic financial risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://futurism.com/artificial-intelligence/ai-companies-hide-debt-off-balance-sheet",
@@ -32,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:25Z"
 }

@@ -5,11 +5,20 @@
   "date": "2026-07-23T13:10:02Z",
   "category": "funding",
   "tags": [
-    "google"
+    "alphabet"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Reuters, Alphabet's rising cash burn is drawing concern across Big Tech as companies increase spending on AI.",
+  "key_points": [
+    "Reuters links Alphabet's cash burn to wider Big Tech alarm",
+    "Climbing AI spending is cited as the driver of that concern"
+  ],
+  "why_it_matters": "Heavy AI outlays may strain Big Tech finances and how investors judge those firms.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Rising AI spend and cash burn put pressure on Big Tech finances",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.reuters.com/business/retail-consumer/alphabets-cash-burn-raises-alarm-big-tech-ai-spending-climbs-2026-07-23/",
@@ -28,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:25Z"
 }

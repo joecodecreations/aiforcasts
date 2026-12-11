@@ -5,11 +5,21 @@
   "date": "2026-07-20T02:51:16Z",
   "category": "math",
   "tags": [
-    "claude"
+    "claude fable",
+    "jacobian conjecture"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to xcancel.com, Claude Fable generated a counterexample challenging the Jacobian Conjecture. The report credits that model with producing the mathematical result.",
+  "key_points": [
+    "Claude Fable is credited with a Jacobian Conjecture counterexample",
+    "Coverage of the claim appears on xcancel.com"
+  ],
+  "why_it_matters": "Mathematicians may need new review practices when models claim results on long-open conjectures.",
+  "outlook": {
+    "side": "good",
+    "score": 40,
+    "why": "Model-aided progress on a major open mathematics conjecture",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://xcancel.com/__alpoge__/status/2079028340955197566",
@@ -28,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:08Z"
 }

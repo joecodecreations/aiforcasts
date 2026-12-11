@@ -1,15 +1,26 @@
 {
   "id": "s-f5d9d355a5b7",
   "slug": "advertise-in-chatgpt",
-  "title": "Advertise in ChatGPT",
+  "title": "OpenAI introduces advertising in ChatGPT",
   "date": "2026-07-21T18:58:44Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is offering advertising inside ChatGPT aimed at users while they explore options and make decisions. The company says the ads should stay relevant and blend into the product.",
+  "key_points": [
+    "OpenAI is selling ads inside the ChatGPT product",
+    "Ads appear as users weigh options and decisions",
+    "OpenAI says the ads are meant to stay relevant"
+  ],
+  "why_it_matters": "Commercial ads in ChatGPT change how users meet pitches while chatting.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Ads in an AI assistant commercialize a core decision space",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ads.openai.com/",
@@ -28,6 +39,11 @@
   },
   "importance": 65,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:16Z"
 }

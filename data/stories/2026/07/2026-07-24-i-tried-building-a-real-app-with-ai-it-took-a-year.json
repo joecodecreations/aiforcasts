@@ -1,13 +1,25 @@
 {
   "id": "s-8a31268335a6",
   "slug": "i-tried-building-a-real-app-with-ai-it-took-a-year",
-  "title": "I Tried Building a Real App with AI. It Took a Year",
+  "title": "Building a real app with AI took a year, one developer finds",
   "date": "2026-07-24T12:00:17Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "alex hyett"
+  ],
+  "summary": "According to Alex Hyett, building a habit, hobby and chore tracking app with AI took a year. Hyett notes that many habit trackers already exist and that dozens of options were tried before the project.",
+  "key_points": [
+    "Alex Hyett spent a year building an app with AI",
+    "The app tracks habits, hobbies and chores",
+    "Dozens of existing habit trackers were tried first"
+  ],
+  "why_it_matters": "Developers get a concrete timeline for using AI to ship a consumer app.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Shows AI can help ship real consumer software despite a long build.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.alexhyett.com/videos/tried-building-app-with-ai-it-took-a-year/",
@@ -30,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:28Z"
 }

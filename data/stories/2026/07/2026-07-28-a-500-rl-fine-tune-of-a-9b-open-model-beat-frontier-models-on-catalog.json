@@ -4,10 +4,22 @@
   "title": "A $500 RL fine-tune of a 9B open model beat frontier models on catalog review",
   "date": "2026-07-28T02:18:53Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "fermisense"
+  ],
+  "summary": "Fermisense reported that a $500 reinforcement learning fine-tune of a 9-billion-parameter open model outperformed frontier models on catalog review tasks. According to Fermisense, the team equipped the smaller model with catalog reviewer tools and a practice environment before comparing it against frontier models on identical listings.",
+  "key_points": [
+    "Fermisense spent $500 on reinforcement learning fine-tuning for a 9B open model",
+    "The fine-tuned model outperformed frontier models on the same catalog listings",
+    "Training gave the model catalog reviewer tools and a practice environment"
+  ],
+  "why_it_matters": "Low-cost reinforcement learning fine-tuning lets teams build specialized small models that rival larger frontier systems on narrow workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Cheaper fine-tuning of small open models reduces reliance on expensive frontier systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fermisense.com/when-machines-take-the-wheel/",
@@ -30,6 +42,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:22Z"
 }

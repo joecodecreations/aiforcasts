@@ -1,17 +1,24 @@
 {
   "id": "s-d7c22247e111",
   "slug": "our-position-on-open-weights-models",
-  "title": "Our position on open-weights models",
+  "title": "Anthropic shares its position on open-weights models",
   "date": "2026-07-27T22:03:49Z",
   "category": "open-source",
   "tags": [
-    "open-weights",
     "anthropic",
-    "dario-amodei"
+    "dario amodei"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic published a statement from CEO Dario Amodei outlining the company's position on open-weights models, according to a post on Anthropic's site.",
+  "key_points": [
+    "Anthropic CEO Dario Amodei published the company's stance on open-weights models"
+  ],
+  "why_it_matters": "Public policy positions from major AI labs help shape industry debates and regulatory expectations around releasing model weights.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Publicly stating lab positions contributes to transparency in open-weights policy debates.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.anthropic.com/news/position-open-weights-models",
@@ -34,6 +41,11 @@
   },
   "importance": 66,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:22Z"
 }

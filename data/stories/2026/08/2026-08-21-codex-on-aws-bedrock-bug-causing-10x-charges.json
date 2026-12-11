@@ -18,6 +18,12 @@
     "Agentic coding workloads accumulate heavy cache-write token usage as a result"
   ],
   "why_it_matters": "Developers running agentic coding workloads through Codex CLI on Amazon Bedrock face sharply higher bills until explicit prompt caching is supported.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Codex CLI bug on Bedrock drives roughly tenfold billing from cache-write tokens",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/issues/37674",

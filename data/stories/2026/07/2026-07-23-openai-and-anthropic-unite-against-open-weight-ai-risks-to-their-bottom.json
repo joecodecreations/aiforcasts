@@ -6,12 +6,20 @@
   "category": "open-source",
   "tags": [
     "openai",
-    "anthropic",
-    "open-weights"
+    "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Axios reports that OpenAI and Anthropic are joining forces against open-weight AI, casting those systems as a risk to their bottom line.",
+  "key_points": [
+    "OpenAI and Anthropic are aligning against open-weight AI",
+    "Axios ties their stance to protecting commercial profits"
+  ],
+  "why_it_matters": "Pressure from major labs could shape how open-weight models are regulated and shared.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Leading closed labs push against open-weight rivals to protect profits",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.axios.com/2026/07/22/openai-anthropic-open-models-trump-china",
@@ -30,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:25Z"
 }

@@ -5,15 +5,25 @@
   "date": "2026-07-31T14:12:38Z",
   "category": "open-source",
   "tags": [
-    "kimi-k3",
-    "kimi",
-    "deepseek-v4.1",
-    "deepseek",
-    "glm-5.3"
+    "kimi k3",
+    "deepseek v4.1 flash",
+    "glm-5.3-flash",
+    "github",
+    "nvme"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open-source C inference project on GitHub runs the 2.78-trillion-parameter Kimi K3 model with 29 GB of system memory, reaching a speed of 0.50 tokens per second. By streaming only active weights from NVMe storage, the dependency-free, embeddable tool also supports DeepSeek V4.1 Flash and GLM-5.3-Flash without needing all parameters in memory.",
+  "key_points": [
+    "The project achieves 0.50 tokens per second on Kimi K3 with 29 GB of memory",
+    "It streams active weights from NVMe storage so models can exceed available memory",
+    "The embeddable C codebase has no external dependencies and supports DeepSeek V4.1 Flash and GLM-5.3-Flash"
+  ],
+  "why_it_matters": "Streaming active weights from NVMe lets developers run multi-trillion-parameter models on consumer hardware with limited memory.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open-source tools that lower memory requirements make large models more accessible on standard hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/sqliteai/waste",
@@ -36,6 +46,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:47Z"
 }

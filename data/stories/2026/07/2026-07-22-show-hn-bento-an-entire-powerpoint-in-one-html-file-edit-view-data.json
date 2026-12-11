@@ -1,16 +1,27 @@
 {
   "id": "s-f3ad97fe70c6",
   "slug": "show-hn-bento-an-entire-powerpoint-in-one-html-file-edit-view-data",
-  "title": "Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)",
+  "title": "Bento packs a full slide deck editor and viewer into one HTML file",
   "date": "2026-07-22T15:19:23Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "bento",
+    "claude code",
+    "bento.page"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The creator of bento.page built Bento, a slide tool contained in a single HTML file that supports editing, viewing, data, collaboration, and animations. The tool was developed after a team building web-based slide decks with coding harnesses such as Claude Code grew frustrated with having to edit code manually or through the harness for minor changes. Bento aims to eliminate that code-editing loop by bundling presentation features directly into one portable file.",
+  "key_points": [
+    "Bento combines slide editing, viewing, data, collaboration, and animations inside a single HTML file",
+    "The creator built it after using coding harnesses like Claude Code to make web slide decks",
+    "It avoids requiring manual or harness-driven code edits for small presentation changes"
+  ],
+  "why_it_matters": "Tools that blend AI-assisted web generation with direct visual editing can make everyday workflows faster for technical and non-technical users.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Practical software tools that streamline editing alongside AI coding workflows improve everyday productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://bento.page/slides/",
@@ -29,6 +40,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:15Z"
 }

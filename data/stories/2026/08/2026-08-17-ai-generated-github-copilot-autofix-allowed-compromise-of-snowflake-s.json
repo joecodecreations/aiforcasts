@@ -18,6 +18,12 @@
     "An AI-generated GitHub Copilot autofix allowed the breach"
   ],
   "why_it_matters": "Flaws in AI-generated code fixes can introduce security vulnerabilities that expose internal enterprise tools.",
+  "outlook": {
+    "side": "bad",
+    "score": -72,
+    "why": "AI-assisted autofix introduced a flaw that enabled an enterprise Jira breach",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",

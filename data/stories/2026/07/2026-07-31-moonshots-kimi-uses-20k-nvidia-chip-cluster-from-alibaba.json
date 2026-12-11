@@ -1,18 +1,27 @@
 {
   "id": "s-700c895df43e",
   "slug": "moonshots-kimi-uses-20k-nvidia-chip-cluster-from-alibaba",
-  "title": "Moonshot’s Kimi uses 20k Nvidia chip cluster from Alibaba",
+  "title": "Moonshot's Kimi uses 20k Nvidia chip cluster from Alibaba",
   "date": "2026-07-31T13:24:03Z",
   "category": "hardware",
   "tags": [
-    "moonshot-ai",
+    "moonshot",
     "kimi",
     "nvidia",
     "alibaba"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Moonshot's Kimi is operating on a cluster of 20,000 Nvidia chips supplied by Alibaba, according to a report from Bloomberg.",
+  "key_points": [
+    "Moonshot's Kimi runs on a 20,000-chip Nvidia cluster",
+    "Alibaba provides the Nvidia chip cluster, according to Bloomberg"
+  ],
+  "why_it_matters": "Access to large Nvidia chip clusters remains central to training and running competitive AI models.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Large compute clusters expand capacity for developing and running AI models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.bloomberg.com/news/articles/2026-07-31/moonshot-s-kimi-built-on-20-000-nvidia-chip-cluster-from-alibaba",
@@ -31,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:47Z"
 }

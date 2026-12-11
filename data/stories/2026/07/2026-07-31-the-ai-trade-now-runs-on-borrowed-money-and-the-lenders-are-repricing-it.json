@@ -4,10 +4,21 @@
   "title": "The AI trade now runs on borrowed money, and the lenders are repricing it",
   "date": "2026-07-31T04:15:04Z",
   "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "grey swan signals"
+  ],
+  "summary": "Grey Swan Signals reports that AI market positions increasingly rely on debt, while lenders are resetting the price of that credit. The publisher casts the dynamic as a grey swan that many investors fail to notice.",
+  "key_points": [
+    "Grey Swan Signals says AI market bets lean on borrowed funds",
+    "Lenders are adjusting pricing on that credit exposure"
+  ],
+  "why_it_matters": "Repriced debt for AI market exposure can tighten financing conditions for companies and investors in the sector.",
+  "outlook": {
+    "side": "bad",
+    "score": -20,
+    "why": "Debt-funded AI bets face tighter credit, raising market stress risk",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://greyswansignals.com/?theme=dark",
@@ -30,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:29Z"
 }

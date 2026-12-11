@@ -1,16 +1,29 @@
 {
   "id": "s-162a22c492bc",
   "slug": "kimi-k3-is-competitive-with-fable-kimi-k3-and-fable-is-sota",
-  "title": "Kimi K3 Is Competitive with Fable; Kimi K3 and Fable Is SoTA",
+  "title": "Kimi K3 nearly matches Fable 5 on SWE tasks at up to 50x lower cost",
   "date": "2026-07-21T22:35:24Z",
   "category": "models",
   "tags": [
-    "kimi-k3",
-    "kimi"
+    "kimi k3",
+    "fable",
+    "fable 5",
+    "fireworks ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Fireworks AI, Kimi K3 scores 92.4% on SWE tasks versus 92.6% for Fable 5, at up to 50x lower cost on Fireworks. The post maps where each model wins and says routing between them beats either alone. Together, Kimi K3 and Fable are called SoTA.",
+  "key_points": [
+    "Kimi K3 hits 92.4% on SWE tasks versus Fable 5 at 92.6%",
+    "Fireworks AI reports Kimi K3 costs up to 50x less",
+    "Routing across both models outperforms using either alone",
+    "Fireworks AI calls Kimi K3 and Fable combined SoTA"
+  ],
+  "why_it_matters": "Near-parity coding skill at far lower cost changes which models teams pick for software work.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Near-SOTA coding skill at much lower cost expands access",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://fireworks.ai/blog/kimik3-fable",
@@ -33,6 +46,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:16Z"
 }

@@ -1,15 +1,26 @@
 {
   "id": "s-9e12dac8e7ea",
   "slug": "i-burned-all-my-tokens-researching-how-to-save-tokens",
-  "title": "I burned all my tokens researching how to save tokens",
+  "title": "Burning a Claude limit while researching how to save tokens",
   "date": "2026-07-19T12:01:53Z",
-  "category": "research",
+  "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "quesma"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Quesma, the author burned a full Claude limit in 30 minutes while studying how to cut token use. The write-up describes a deep research pipeline built from 3 subscriptions, shared memory, and a defined role for each model, using tools already paid for.",
+  "key_points": [
+    "Full Claude limit spent in 30 minutes on token research",
+    "Pipeline uses 3 subscriptions with shared memory",
+    "Each model given a clear role in the workflow"
+  ],
+  "why_it_matters": "Offers builders a practical pattern for multi-model research without buying new tooling.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Practical multi-model pipeline aims to stretch existing subscriptions further.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://quesma.com/blog/custom-deep-research-pipeline/",
@@ -32,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:08Z"
 }

@@ -8,11 +8,21 @@
     "gpt-5.6",
     "claude",
     "gemini",
-    "grok"
+    "grok",
+    "tryai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TryAI had GPT-5.6, Claude, Gemini, and Grok try to draw the Mona Lisa with colored pencils on a blank canvas. The project tracked every stroke, the dollars spent, and each model's finished output.",
+  "key_points": [
+    "GPT-5.6, Claude, Gemini, and Grok each attempted a Mona Lisa",
+    "TryAI logged strokes, spending, and outputs for every model"
+  ],
+  "why_it_matters": "Creative head-to-heads give buyers another way to compare frontier models.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Public bake-offs help users judge creative model capability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.tryai.dev/blog/ai-drawing-arena-colored-pencils-claude-gpt-grok",
@@ -35,6 +45,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:16Z"
 }

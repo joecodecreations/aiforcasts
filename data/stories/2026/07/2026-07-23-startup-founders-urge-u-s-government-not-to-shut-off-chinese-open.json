@@ -5,12 +5,19 @@
   "date": "2026-07-23T15:18:40Z",
   "category": "policy",
   "tags": [
-    "china",
-    "open-weights"
+    "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Startup founders are urging the U.S. government not to cut off access to Chinese open-weight AI models, according to a report from Politico.",
+  "key_points": [
+    "Startup founders asked the U.S. government to keep Chinese open-weight AI accessible, according to Politico"
+  ],
+  "why_it_matters": "U.S. restrictions on foreign open-weight models could directly affect startups that rely on them to build products.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Startups are advocating to preserve open access to competitive AI models across borders.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.politico.com/news/2026/07/22/startup-founders-urge-trump-not-to-shut-off-chinese-open-weight-ai-01008992",
@@ -29,6 +36,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

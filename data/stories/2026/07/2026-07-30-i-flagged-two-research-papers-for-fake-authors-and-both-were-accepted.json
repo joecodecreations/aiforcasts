@@ -1,13 +1,23 @@
 {
   "id": "s-544a2baa4235",
   "slug": "i-flagged-two-research-papers-for-fake-authors-and-both-were-accepted",
-  "title": "I flagged two research papers for fake authors and both were accepted as orals",
+  "title": "Two research papers flagged for fake authors accepted as conference orals",
   "date": "2026-07-30T22:33:11Z",
   "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Reviewers at geospatialml.com reported that 2 machine learning conference papers they flagged for fake authors were still accepted for oral presentations. Out of 22 submissions reviewed this summer, 15 contained fabricated citations, hallucinated authors, or clear language model slop. The reviewers also released the paper reference audit tool they now use.",
+  "key_points": [
+    "Reviewers at geospatialml.com examined 22 machine learning conference submissions over the summer",
+    "Fifteen of the 22 papers contained fabricated citations, hallucinated authors, or language model slop",
+    "The reviewers published the reference audit process they now run on submissions"
+  ],
+  "why_it_matters": "Weak peer review against fabricated citations and authors can let unreliable machine learning research into top conferences.",
+  "outlook": {
+    "side": "bad",
+    "score": -30,
+    "why": "Fabricated citations and fake authors passing peer review undermine trust in scientific publishing.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://geospatialml.com/posts/reviewing-ai-slop/",
@@ -26,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:36Z"
 }

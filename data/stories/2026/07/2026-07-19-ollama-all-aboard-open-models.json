@@ -1,15 +1,28 @@
 {
   "id": "s-5051d31999f6",
   "slug": "ollama-all-aboard-open-models",
-  "title": "Ollama: All Aboard Open Models",
+  "title": "Ollama raises $88 million to support open models",
   "date": "2026-07-19T07:59:44Z",
   "category": "funding",
   "tags": [
-    "ollama"
+    "ollama",
+    "benchmark",
+    "theory ventures",
+    "8vc",
+    "y combinator"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ollama announced on ollama.com that it has raised $88 million in funding from Benchmark, Theory Ventures, 8VC, Y Combinator, and angel investors. The company stated that its platform for running open models now serves 8.9 million developers.",
+  "key_points": [
+    "Ollama secured $88 million from Benchmark, Theory Ventures, 8VC, Y Combinator, and angels",
+    "The platform reports a user base of 8.9 million developers"
+  ],
+  "why_it_matters": "Substantial funding for open-model tooling helps developers run and deploy local AI models more easily.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Investment in open-model infrastructure supports wider, decentralized access to AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ollama.com/blog/all-aboard-open-models",
@@ -32,6 +45,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

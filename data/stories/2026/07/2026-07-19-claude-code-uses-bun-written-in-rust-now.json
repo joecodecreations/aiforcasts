@@ -5,12 +5,24 @@
   "date": "2026-07-19T10:03:23Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code"
+    "claude code",
+    "bun",
+    "rust",
+    "jarred sumner"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post by Simon Willison, Jarred Sumner stated that newer builds of Claude Code released on or after June 17th run on a Rust port of Bun. Sumner reported that this change made startup 10% faster.",
+  "key_points": [
+    "Jarred Sumner reported the shift to a Rust port of Bun in Rewriting Bun in Rust",
+    "Claude Code releases starting June 17th run on the Rust version of Bun",
+    "The switch improved startup speed by 10%"
+  ],
+  "why_it_matters": "Faster startup times make command-line coding tools more responsive for developers during daily workflows.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Faster developer tooling improves everyday productivity for software engineers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://simonwillison.net/2026/Jul/19/claude-code-in-bun-in-rust/",
@@ -29,6 +41,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

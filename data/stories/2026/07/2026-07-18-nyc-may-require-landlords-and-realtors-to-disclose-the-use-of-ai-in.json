@@ -1,13 +1,24 @@
 {
   "id": "s-6d307adecd0d",
   "slug": "nyc-may-require-landlords-and-realtors-to-disclose-the-use-of-ai-in",
-  "title": "NYC may require landlords and realtors to disclose the use of AI in listings",
+  "title": "NYC may require landlords and realtors to disclose AI use in listings",
   "date": "2026-07-18T22:13:39Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "nyc"
+  ],
+  "summary": "According to PetaPixel, New York City may require landlords and realtors to disclose when artificial intelligence is used in property listings. The proposed requirement would target AI-edited listings that currently lack disclosures.",
+  "key_points": [
+    "New York City is considering mandatory AI disclosures for landlords and realtors",
+    "The rule would apply to AI-edited real estate listings, PetaPixel reports"
+  ],
+  "why_it_matters": "Mandatory disclosure rules would give renters and homebuyers clearer information about whether listing photos or text were altered with AI.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Disclosure rules protect consumers from misleading AI-edited property listings.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://petapixel.com/2026/07/16/mayor-mamdani-says-landlords-cant-secretly-use-ai-images-to-advertise-properties/",
@@ -30,6 +41,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

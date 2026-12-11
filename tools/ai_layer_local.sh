@@ -41,6 +41,8 @@ mkdir -p data/cache
 
 since="$(date -u -v-4d +%F)"
 "$PY" -m pipeline.summarize --since "$since" --upgrade-fallbacks --workers 3 --spread || echo "summarize failed: $?"
+# Good AI / Bad AI outlook for stories that still only have the rules score (older backfill etc.).
+"$PY" -m pipeline.outlook --ai --spread --workers 2 --limit 400 || echo "outlook failed: $?"
 "$PY" -m pipeline.digest --day "$(date -u +%F)" --upgrade-fallbacks || echo "digest today failed"
 "$PY" -m pipeline.digest --day "$(date -u -v-1d +%F)" --upgrade-fallbacks || echo "digest yesterday failed"
 # Month recap for the current month (refreshes as the month fills in).

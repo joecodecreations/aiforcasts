@@ -1,19 +1,27 @@
 {
   "id": "s-64a07e6d4cfa",
   "slug": "kimi-k3-qwen-3-8-and-anthropic-s-potential-unravelling",
-  "title": "Kimi K3, Qwen 3.8, and Anthropic's (Potential) Unravelling",
+  "title": "Kimi K3, Qwen 3.8, and Anthropic's potential unravelling",
   "date": "2026-07-20T15:13:42Z",
   "category": "models",
   "tags": [
-    "kimi-k3",
-    "kimi",
-    "qwen3.8",
-    "qwen",
+    "kimi k3",
+    "qwen 3.8",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to emergingtrajectories.com, Kimi K3 and Qwen 3.8 show open models matching frontier performance. The piece argues that economics at leading labs favor firms that own infrastructure, and that Anthropic's model-only stance risks coming apart.",
+  "key_points": [
+    "Kimi K3 and Qwen 3.8 presented as frontier-level open models",
+    "Analysis says infrastructure owners hold the economic edge",
+    "Anthropic framed as exposed in a model-only position"
+  ],
+  "why_it_matters": "Signals that open models and compute ownership may reshape who can compete at the frontier.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Open models reaching frontier capability widens access beyond closed labs.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.emergingtrajectories.com/lh/frontier-lab-economics/",
@@ -36,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:08Z"
 }

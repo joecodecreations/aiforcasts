@@ -1,16 +1,27 @@
 {
   "id": "s-5a4b5ca7efc3",
   "slug": "show-hn-claude-thermos-keeps-your-claude-session-warm-for-you",
-  "title": "Show HN: Claude-thermos keeps your Claude session warm for you",
+  "title": "Claude-thermos tool keeps Claude sessions active",
   "date": "2026-07-23T17:06:22Z",
   "category": "open-source",
   "tags": [
     "claude",
+    "claude-thermos",
+    "izeigerman",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Claude-thermos, created by user izeigerman, is designed to keep a user's Claude session warm. The open-source repository was shared on GitHub for developers to use and contribute to.",
+  "key_points": [
+    "GitHub user izeigerman published an open-source project named Claude-thermos",
+    "The utility is built to keep a Claude session warm"
+  ],
+  "why_it_matters": "Small open-source utilities let developers customize and maintain active sessions with AI coding and chat tools.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Open-source developer tools add minor convenience for people working with AI sessions.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/izeigerman/claude-thermos",
@@ -33,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

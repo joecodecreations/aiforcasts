@@ -1,19 +1,29 @@
 {
   "id": "s-011d886ba02d",
   "slug": "show-hn-distilling-deepseek-into-gpt-oss-doesn-t-transfer-censorship",
-  "title": "Show HN: Distilling DeepSeek into GPT-OSS doesn't transfer censorship. Try it",
+  "title": "Distilling DeepSeek V4 Flash into GPT-OSS does not transfer censorship",
   "date": "2026-07-30T18:13:06Z",
-  "category": "models",
+  "category": "research",
   "tags": [
     "deepseek",
+    "deepseek v4 flash",
     "gpt-oss",
-    "gpt",
-    "deepseek-v4",
+    "ctgt.ai",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from ctgt.ai, distilling DeepSeek V4 Flash into GPT-OSS does not carry over its censorship behavior. While DeepSeek V4 Flash registers 45 points higher in censorship on questions sensitive to China compared with control prompts, distilled models remain aligned with the unaltered American base model.",
+  "key_points": [
+    "DeepSeek V4 Flash scores 45 points higher on censorship for China-sensitive prompts than for control questions",
+    "Models distilled from DeepSeek V4 Flash into GPT-OSS keep the censorship level of the original American base",
+    "The findings were shared by ctgt.ai in a public demonstration"
+  ],
+  "why_it_matters": "Developers considering distillation from foreign models may be able to gain capabilities without inheriting the source model's political censorship.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Suggests developers can distill model capabilities without automatically inheriting political censorship from the source model.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.ctgt.ai/research/distillation-censorship-transfer",
@@ -36,6 +46,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:36Z"
 }

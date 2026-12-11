@@ -1,13 +1,24 @@
 {
   "id": "s-857214aa1686",
   "slug": "the-ai-aesthetic",
-  "title": "The AI Aesthetic",
+  "title": "The AI aesthetic",
   "date": "2026-07-30T23:22:16Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "jim nielsen"
+  ],
+  "summary": "On Jim Nielsen’s Blog, an essay on the AI aesthetic argues that each era brings design idioms tied to its challenges. Some of those patterns fade with fashion, while others settle into lasting practice.",
+  "key_points": [
+    "Jim Nielsen’s Blog examines design idioms of the AI era",
+    "Some aesthetic patterns fade while others become lasting practice"
+  ],
+  "why_it_matters": "Design norms around AI shape how products look and how people judge them day to day.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Design writing tracks how AI idioms enter everyday interfaces",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.jim-nielsen.com/2026/ai-aesthetic/",
@@ -26,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:29Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-b5a2b7d3ff4e",
   "slug": "everyone-is-building-llm-routers-we-deprecated-ours",
-  "title": "Everyone is building LLM routers, we deprecated ours",
+  "title": "Manifest deprecates its LLM router in favor of single models",
   "date": "2026-07-31T18:06:39Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "manifest"
+  ],
+  "summary": "Manifest announced that it has deprecated its LLM router, arguing against the current trend of building model routers. According to Manifest, relying on a single proven model is the better approach for most use cases.",
+  "key_points": [
+    "Manifest retired its LLM router after losing confidence in model routing",
+    "The company recommends using one proven model for most workloads"
+  ],
+  "why_it_matters": "Teams building AI applications may reduce complexity by standardizing on a single model rather than maintaining routing layers.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "Sharing operational lessons helps developers simplify AI system architecture.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://manifest.build/blog/why-we-deprecated-our-llm-router/",
@@ -30,6 +41,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:47Z"
 }

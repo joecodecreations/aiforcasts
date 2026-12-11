@@ -7,9 +7,18 @@
   "tags": [
     "terence-tao"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to teorth.github.io, Terence Tao examines mathematics in an era shaped by artificial intelligence. The site hosts the piece that carries his name in the headline.",
+  "key_points": [
+    "Terence Tao authored the piece on mathematics and AI",
+    "teorth.github.io published the page"
+  ],
+  "why_it_matters": "People at the math and AI boundary can read Terence Tao's published perspective.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "A mathematician's public writing on AI signals scholarly engagement.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://teorth.github.io/tao-web/slides/age-of-ai-icm-2026.pdf",
@@ -28,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:12Z"
 }

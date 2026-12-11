@@ -1,16 +1,27 @@
 {
   "id": "s-cbcd45422a3a",
   "slug": "setting-up-your-spare-mac-for-claude-code-to-control-a-step-by-step",
-  "title": "Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+  "title": "Setting up your spare Mac for Claude Code to control",
   "date": "2026-07-18T16:12:08Z",
   "category": "products",
   "tags": [
+    "claude-code",
     "claude",
-    "claude-code"
+    "mac"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A guide from claude-controls-mac shows how to turn a spare Mac into an always-on host that Claude Code can operate. Access can come from a phone through the Claude app or from a main Mac over SSH.",
+  "key_points": [
+    "Spare Mac becomes an always-on host for Claude Code",
+    "Phone access works through the Claude app",
+    "SSH from a main Mac is also supported"
+  ],
+  "why_it_matters": "Builders can keep Claude Code running on dedicated hardware while working elsewhere.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Always-on Claude Code on spare hardware aids developer productivity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://ykdojo.github.io/claude-controls-mac/",
@@ -29,6 +40,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

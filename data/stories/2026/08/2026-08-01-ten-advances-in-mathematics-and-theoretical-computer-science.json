@@ -7,9 +7,19 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI reports ten advances against long-running challenges in mathematics and theoretical computer science. Geometry, cryptography, and complexity are among the areas covered, the lab says.",
+  "key_points": [
+    "OpenAI published ten advances in math and theoretical computer science",
+    "Covered areas include geometry, cryptography, and complexity",
+    "The results target difficult open problems in those fields"
+  ],
+  "why_it_matters": "Progress on open math and complexity questions can feed better algorithms and cryptographic understanding.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "Math and complexity breakthroughs expand reliable foundations for science and systems.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://openai.com/index/ten-advances-in-mathematics/",
@@ -32,6 +42,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

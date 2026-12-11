@@ -1,13 +1,26 @@
 {
   "id": "s-e31a11b6be94",
   "slug": "autoregressive-language-model-on-the-6502-processor",
-  "title": "Autoregressive Language Model on the 6502 Processor",
+  "title": "Autoregressive language model on the 6502 processor",
   "date": "2026-07-31T13:08:30Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mos 6502",
+    "bbc micro",
+    "mamba"
+  ],
+  "summary": "According to a post on mattbeton.com, a developer built an autoregressive text generator that runs on a 1975 MOS 6502 processor. The project pairs a compact Mamba-based architecture with a custom 8-bit ternary inference engine, allowing a BBC Micro computer from the 1980s to produce text.",
+  "key_points": [
+    "The system runs an autoregressive Mamba-based model on a 1975 MOS 6502 chip",
+    "A custom 8-bit ternary inference engine handles text generation on a 1980s BBC Micro"
+  ],
+  "why_it_matters": "Running a language model on vintage 8-bit hardware shows how compact architectures and ternary quantization can shrink inference overhead.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Demonstrates that lightweight architectures and ternary inference can run language models on heavily constrained hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mattbeton.com/blog/bitnet-6502.html",
@@ -26,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:47Z"
 }

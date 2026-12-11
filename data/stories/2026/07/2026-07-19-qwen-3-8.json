@@ -1,17 +1,27 @@
 {
   "id": "s-ddebaf62488a",
   "slug": "qwen-3-8",
-  "title": "Qwen 3.8",
+  "title": "Qwen 3.8 to launch as an open-weight 2.4T-parameter model",
   "date": "2026-07-19T08:44:57Z",
   "category": "models",
   "tags": [
+    "qwen 3.8",
     "qwen3.8",
-    "qwen",
-    "open-weights"
+    "fable 5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, Qwen3.8 is launching with 2.4 trillion parameters and will be released as an open-weight model soon. The announcement describes the model as comparable to leading frontier models, placing it second only to Fable 5, and notes that users can begin testing it immediately.",
+  "key_points": [
+    "Qwen3.8 has 2.4 trillion parameters and is set to become open-weight",
+    "The X post compares its performance to frontier models behind Fable 5",
+    "Early testing is available ahead of the open-weight release"
+  ],
+  "why_it_matters": "Releasing a 2.4 trillion-parameter open-weight model gives researchers and developers broader access to frontier-scale capabilities.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "An open-weight model at frontier scale broadens access to advanced AI.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/Alibaba_Qwen/status/2078759124914098291",
@@ -34,6 +44,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

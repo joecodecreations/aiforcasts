@@ -3,15 +3,24 @@
   "slug": "moonshot-ai-suspends-new-subscriptions-due-to-kimi-k3-demand",
   "title": "Moonshot AI suspends new subscriptions due to Kimi K3 demand",
   "date": "2026-07-19T16:02:25Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
-    "moonshot-ai",
-    "kimi-k3",
-    "kimi"
+    "moonshot ai",
+    "kimi k3"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Moonshot AI said Kimi K3 drew far more demand than expected and pushed GPUs close to capacity over 48 hours. To protect current subscribers, the company is temporarily pausing new sign-ups and prioritizing compute for existing users, according to a post on X.",
+  "key_points": [
+    "Kimi K3 demand neared Moonshot AI capacity within 48 hours",
+    "Company is temporarily pausing new subscriptions",
+    "Compute prioritized for current subscribers"
+  ],
+  "why_it_matters": "Shows sudden open-model demand can outrun GPU capacity and force access limits.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Strong Kimi K3 demand signals useful capability despite temporary access limits.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/kimi_moonshot/status/2078855608565207130",
@@ -34,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:08Z"
 }

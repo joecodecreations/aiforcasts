@@ -1,13 +1,24 @@
 {
   "id": "s-4155781109c3",
   "slug": "on-the-non-use-of-ai-in-my-writing-process",
-  "title": "On the non-use of AI in my writing process",
+  "title": "On the non-use of AI in the writing process",
   "date": "2026-08-01T12:56:54Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "antipope"
+  ],
+  "summary": "An essay on antipope.org explains why its author keeps generative tools out of drafting. The piece focuses on a writing workflow that deliberately excludes AI assistance.",
+  "key_points": [
+    "antipope.org hosts an essay about writing without AI tools",
+    "The author describes a process that leaves generative models aside"
+  ],
+  "why_it_matters": "Writers and editors see a concrete case for keeping generative tools out of creative drafting.",
+  "outlook": {
+    "side": "good",
+    "score": 5,
+    "why": "A public case for human-only drafting preserves authorial control over written work.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.antipope.org/charlie/blog-static/2026/08/on-the-non-use-of-ai-in-my-wri.html",
@@ -26,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

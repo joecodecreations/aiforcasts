@@ -1,16 +1,27 @@
 {
   "id": "s-97854c7d008d",
   "slug": "show-hn-open-source-engine-running-gemma-4-26b-in-2-gb-ram-on-any-m",
-  "title": "Show HN: Open-source engine running Gemma 4 26B in 2 GB RAM on any M-series Mac",
+  "title": "Open-source engine runs Gemma 4 26B in 2 GB on M-series Macs",
   "date": "2026-07-29T15:05:43Z",
   "category": "open-source",
   "tags": [
     "gemma-4",
-    "gemma"
+    "turbo-fieldfare",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub hosts drumih/turbo-fieldfare, an open-source engine for Gemma 4 26B-A4B inference that uses about 2 GB of memory on M-series MacBooks.",
+  "key_points": [
+    "turbo-fieldfare runs Gemma 4 26B-A4B on M-series Macs",
+    "The open-source engine uses about 2 GB of memory",
+    "The project appears on GitHub as drumih/turbo-fieldfare"
+  ],
+  "why_it_matters": "Mac users can run a large Gemma 4 model locally with much less memory.",
+  "outlook": {
+    "side": "good",
+    "score": 25,
+    "why": "Open local inference cuts hardware barriers for large models.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/drumih/turbo-fieldfare",
@@ -33,6 +44,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:31Z"
 }

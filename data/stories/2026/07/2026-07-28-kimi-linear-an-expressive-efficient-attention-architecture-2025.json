@@ -1,15 +1,28 @@
 {
   "id": "s-6711b1606164",
   "slug": "kimi-linear-an-expressive-efficient-attention-architecture-2025",
-  "title": "Kimi Linear: An Expressive, Efficient Attention Architecture (2025)",
+  "title": "Kimi Linear hybrid attention reported to beat full attention",
   "date": "2026-07-28T10:52:30Z",
   "category": "research",
   "tags": [
-    "kimi"
+    "kimi linear",
+    "kimi delta attention",
+    "gated deltanet",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An arXiv paper introduces Kimi Linear, a hybrid linear attention design that the authors say beats full attention under fair tests in short-context, long-context, and reinforcement learning scaling regimes. Its core is Kimi Delta Attention (KDA), which extends Gated DeltaNet with finer-grained gating.",
+  "key_points": [
+    "Kimi Linear is a hybrid linear attention architecture on arXiv",
+    "Authors report gains over full attention in short, long, and RL settings",
+    "Kimi Delta Attention extends Gated DeltaNet with finer-grained gating"
+  ],
+  "why_it_matters": "Attention that stays strong while staying cheaper could cut costs for long-context and RL training.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Efficient attention matching full attention would lower training costs",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2510.26692",
@@ -28,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:01Z"
 }

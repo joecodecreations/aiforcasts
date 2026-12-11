@@ -3,11 +3,24 @@
   "slug": "handbook-md-shows-that-long-policy-documents-do-not-reliably-govern",
   "title": "Handbook.md shows that long policy documents do not reliably govern agents",
   "date": "2026-07-29T13:01:57Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "handbook.md",
+    "arxiv"
+  ],
+  "summary": "A paper on arXiv titled Handbook.md finds that long policy documents do not reliably control language-model agents. Organizations often place standing instructions such as system prompts, policy files, or skills documents into an agent's context and expect them to guide every subsequent action. The authors note that existing benchmarks focus on task completion rather than testing adherence to lengthy binding policies.",
+  "key_points": [
+    "Agents are frequently deployed with standing rules placed inside system prompts or policy files",
+    "Standard benchmarks mostly check task completion instead of compliance with long binding instructions",
+    "Handbook.md demonstrates that extended policy documents fail to reliably govern agent behavior"
+  ],
+  "why_it_matters": "Teams deploying autonomous agents cannot rely solely on lengthy written instructions in context to enforce operational rules.",
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Unreliable adherence to standing policies increases the risk of autonomous agents acting outside intended bounds.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2607.25398",
@@ -26,6 +39,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:49Z"
 }

@@ -1,13 +1,24 @@
 {
   "id": "s-b9b544c1b5eb",
   "slug": "what-ai-did-to-stackoverflow-in-a-graph",
-  "title": "What AI did to stackoverflow in a graph",
+  "title": "What AI did to Stack Overflow in a graph",
   "date": "2026-07-18T11:12:46Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "stackoverflow"
+  ],
+  "summary": "A chart on data.stackexchange.com examines how artificial intelligence has affected Stack Overflow. According to that publisher, the graph tracks changes tied to AI on the programming Q&A site.",
+  "key_points": [
+    "data.stackexchange.com published a graph on AI and Stack Overflow",
+    "The visualization tracks AI-related effects on the programming site"
+  ],
+  "why_it_matters": "Builders and developers can see how AI use is reshaping a major coding help forum.",
+  "outlook": {
+    "side": "good",
+    "score": 0,
+    "why": "Documents AI's measurable effect on a key developer community",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://data.stackexchange.com/stackoverflow/query/1953768#graph",
@@ -26,6 +37,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

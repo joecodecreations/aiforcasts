@@ -1,15 +1,25 @@
 {
   "id": "s-202b977a01a3",
   "slug": "hetzner-is-working-on-llm-inference",
-  "title": "Hetzner is working on LLM Inference",
+  "title": "Hetzner launches experimental LLM inference API",
   "date": "2026-07-24T09:24:44Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "hetzner",
     "qwen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Hetzner has introduced an experimental API for running large language model inference, according to a post on sliplane.io. The writer tested a Qwen model on the service and discussed potential next steps for the product.",
+  "key_points": [
+    "Hetzner rolled out an experimental LLM inference API, according to sliplane.io",
+    "A reviewer on sliplane.io tested a Qwen model through the new service"
+  ],
+  "why_it_matters": "Adding inference hosting from cloud provider Hetzner gives developers another option for running open models like Qwen.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "More providers offering model inference expands competition and access for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://sliplane.io/blog/hetzner-inference",
@@ -32,6 +42,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

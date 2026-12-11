@@ -1,17 +1,26 @@
 {
   "id": "s-5b942aafad8b",
   "slug": "some-thoughts-about-anthropic-s-new-cryptanalysis-results",
-  "title": "Some thoughts about Anthropic's new cryptanalysis results",
+  "title": "Anthropic publishes cryptanalysis results from Claude Mythos",
   "date": "2026-07-29T16:42:20Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
     "anthropic",
-    "claude-mythos",
-    "claude"
+    "claude-mythos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A cryptography engineering blog says Anthropic published two cryptanalysis results from Claude Mythos, an advanced model that is still unreleased. One finding attacks a signature scheme called HAW, according to the post.",
+  "key_points": [
+    "Anthropic released two cryptanalysis results from Claude Mythos",
+    "Claude Mythos remains an unreleased advanced model",
+    "One result targets a signature scheme called HAW"
+  ],
+  "why_it_matters": "AI-aided cryptanalysis can surface signature weaknesses that engineers and standards groups must fix.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Finding crypto weaknesses early helps defenders harden schemes.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/",
@@ -34,6 +43,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:31Z"
 }

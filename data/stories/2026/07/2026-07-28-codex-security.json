@@ -1,16 +1,27 @@
 {
   "id": "s-65f8a2e3eddb",
   "slug": "codex-security",
-  "title": "Codex Security",
+  "title": "OpenAI releases Codex Security CLI and TypeScript SDK",
   "date": "2026-07-28T20:52:55Z",
   "category": "security",
   "tags": [
-    "codex",
-    "openai"
+    "openai",
+    "codex security",
+    "typescript",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has published Codex Security on GitHub under the repository openai/codex-security. The project provides a command-line interface and a TypeScript SDK designed to find, validate, and fix security vulnerabilities.",
+  "key_points": [
+    "OpenAI released Codex Security as a CLI and TypeScript SDK on GitHub",
+    "The toolset helps developers locate, verify, and patch software security vulnerabilities"
+  ],
+  "why_it_matters": "Automated tools for finding and fixing vulnerabilities can help development teams strengthen software security faster.",
+  "outlook": {
+    "side": "good",
+    "score": 30,
+    "why": "Openly available tools for detecting and patching vulnerabilities strengthen defensive cybersecurity.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex-security",
@@ -33,6 +44,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:49Z"
 }

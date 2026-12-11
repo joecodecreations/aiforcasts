@@ -5,12 +5,22 @@
   "date": "2026-07-19T08:57:31Z",
   "category": "models",
   "tags": [
-    "qwen3.8",
-    "qwen"
+    "qwen 3.8 max preview",
+    "qwencloud",
+    "qwencloud token plan"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "QwenCloud has listed Qwen 3.8 Max Preview on its website, according to qwencloud.com. The page prompts users to subscribe to the QwenCloud Token Plan to access the preview.",
+  "key_points": [
+    "Qwen 3.8 Max Preview appears on qwencloud.com",
+    "Access is tied to the QwenCloud Token Plan subscription"
+  ],
+  "why_it_matters": "Developers and businesses evaluating new language models have another preview option available through a paid token plan.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "A new model preview expands options for developers.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.qwencloud.com/pricing/token-plan",
@@ -33,6 +43,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

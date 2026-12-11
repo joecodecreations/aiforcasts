@@ -1,16 +1,27 @@
 {
   "id": "s-387bce16f0ee",
   "slug": "kimi-k3-now-available-via-telnyx-inference-api",
-  "title": "Kimi K3 Now Available via Telnyx Inference API",
+  "title": "Kimi K3 now available via Telnyx Inference API",
   "date": "2026-07-27T22:46:28Z",
   "category": "models",
   "tags": [
-    "kimi-k3",
-    "kimi"
+    "kimi k3",
+    "telnyx",
+    "telnyx inference"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Telnyx announced that Kimi K3 is available through its Telnyx Inference API. According to Telnyx, Kimi K3 is the first 2.8-trillion-parameter open-source model, offering a 1-million-token context window, native vision, and configurable reasoning. Input pricing is listed at $2.70 per 1 million tokens.",
+  "key_points": [
+    "Kimi K3 is a 2.8-trillion-parameter open-source model hosted on Telnyx Inference",
+    "The model supports a 1-million-token context window, native vision, and configurable reasoning",
+    "Telnyx prices input usage at $2.70 per 1 million tokens"
+  ],
+  "why_it_matters": "Hosted API access lets developers use a 2.8-trillion-parameter open-source model without managing large compute infrastructure themselves.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Broader API access to a large open-source model expands developer options.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://telnyx.com/release-notes/kimi-k3-telnyx-inference",
@@ -33,6 +44,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:22Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:22Z"
 }

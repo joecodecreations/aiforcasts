@@ -3,11 +3,23 @@
   "slug": "kaiser-nurses-say-ai-surveillance-are-making-their-jobs-and-patient",
   "title": "Kaiser nurses say AI, surveillance are making their jobs and patient care worse",
   "date": "2026-07-17T22:26:30Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "kaiser-permanente"
+  ],
+  "summary": "According to Local News Matters, Kaiser Permanente nurses who handle advice and triage calls say AI and workplace surveillance are harming their jobs and patient care. They report that their duty of care to patients is increasingly under threat.",
+  "key_points": [
+    "Kaiser Permanente advice and triage nurses raised the concerns",
+    "They link AI and workplace surveillance to worse job conditions",
+    "Patient care and duty of care are described as under threat"
+  ],
+  "why_it_matters": "AI monitoring in clinical call centers can affect nurse workload and patient safety.",
+  "outlook": {
+    "side": "bad",
+    "score": -45,
+    "why": "Nurses report AI surveillance harming jobs and patient care.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://localnewsmatters.org/2026/07/15/kaiser-nurses-say-ai-workplace-surveillance-are-making-their-jobs-and-patient-care-worse/",
@@ -30,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

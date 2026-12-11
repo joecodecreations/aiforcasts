@@ -1,16 +1,28 @@
 {
   "id": "s-823eb2b8e652",
   "slug": "karpathys-pelican",
-  "title": "Karpathy’s Pelican",
+  "title": "Karpathy tests Opus 5 beyond simple pelican drawing prompts",
   "date": "2026-08-02T04:05:56Z",
   "category": "models",
   "tags": [
-    "andrej-karpathy",
-    "claude-opus-5"
+    "karpathy",
+    "opus 5",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Karpathy says basic checks such as a bicycle-riding pelican drawn in SVG no longer stretch large language models. On X he describes handing Opus 5 the Lord of the Rings opening paragraph, spending about 1M tokens for roughly $10, and requesting three JavaScript scene renders. The run is offered as one harder way to judge frontier models.",
+  "key_points": [
+    "Karpathy says pelican SVG prompts no longer challenge LLMs enough",
+    "Opus 5 got Lord of the Rings text plus about 1M tokens for ~$10",
+    "The task asked for three JavaScript renders of that opening scene",
+    "The experiment was shared on X as Karpathy's Pelican"
+  ],
+  "why_it_matters": "Harder creative-coding evals help builders gauge whether frontier models can handle long, costly generation tasks.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Stress-testing Opus 5 on harder long-context creative coding points to capability gains.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/karpathy/status/2083749667410727319",
@@ -33,6 +45,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

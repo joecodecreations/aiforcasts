@@ -1,17 +1,27 @@
 {
   "id": "s-f40661de94a3",
   "slug": "uk-aisi-caisi-preliminary-assessment-of-kimi-k3-s-cyber-capabilities",
-  "title": "UK AISI / Caisi Preliminary Assessment of Kimi K3's Cyber Capabilities",
+  "title": "UK AISI and Caisi issue preliminary assessment of Kimi K3 cyber capabilities",
   "date": "2026-07-25T04:20:21Z",
   "category": "security",
   "tags": [
-    "aisi",
-    "kimi-k3",
-    "kimi"
+    "uk aisi",
+    "caisi",
+    "kimi k3",
+    "nist"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NIST reports that UK AISI and Caisi have issued a preliminary assessment of Kimi K3's cyber capabilities. The notice also points to participation from the United States.",
+  "key_points": [
+    "NIST covers a UK AISI and Caisi review of Kimi K3",
+    "The assessment focuses on the model's cyber capabilities"
+  ],
+  "why_it_matters": "Builders and regulators get an early read on how Kimi K3 might behave in cyber contexts.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Independent cyber capability testing helps identify risks before wider use",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.nist.gov/news-events/news/2026/07/uk-aisi-caisi-preliminary-assessment-kimi-k3s-cyber-capabilities",
@@ -34,6 +44,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:28Z"
 }

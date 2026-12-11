@@ -1,15 +1,25 @@
 {
   "id": "s-4d5fae192487",
   "slug": "cursor-removed-cost-information-from-the-usage-page-and-csv-export",
-  "title": "Cursor removed cost information from the usage page and CSV export",
+  "title": "Cursor removes dollar costs from the usage page and CSV export",
   "date": "2026-08-01T15:25:21Z",
   "category": "products",
   "tags": [
     "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Users on the Grok community forum report that Cursor's usage view now shows token counts instead of dollar amounts. The same shift appears in the CSV export, making daily spend harder to track from that screen.",
+  "key_points": [
+    "Cursor usage UI now shows tokens instead of dollar spend",
+    "CSV exports also dropped dollar cost figures",
+    "Forum users say daily spend tracking got harder"
+  ],
+  "why_it_matters": "Developers who budget AI coding spend lose a direct way to see costs while they work.",
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Hiding dollar costs reduces spending transparency for heavy Cursor users.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://forum.cursor.com/t/usage-page-to-token-amount-what/167153",
@@ -32,6 +42,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

@@ -4,10 +4,21 @@
   "title": "Running a 28.9M parameter LLM on an $8 microcontroller",
   "date": "2026-07-25T18:59:50Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "github"
+  ],
+  "summary": "A project published on GitHub demonstrates how to operate a language model containing 28.9M parameters on a microcontroller that costs $8. The effort is documented on GitHub.",
+  "key_points": [
+    "An $8 microcontroller serves as the hardware for the GitHub project",
+    "The language model deployed in the GitHub project has 28.9M parameters"
+  ],
+  "why_it_matters": "Operating a 28.9M parameter language model on $8 hardware shows that developers can run small language models on inexpensive microcontrollers without costly compute.",
+  "outlook": {
+    "side": "good",
+    "score": 20,
+    "why": "Running language models on $8 microcontrollers points to cheaper, wider access to AI on low-cost hardware.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/slvDev/esp32-ai",
@@ -30,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

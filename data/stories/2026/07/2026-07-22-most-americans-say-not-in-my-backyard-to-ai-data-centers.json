@@ -1,15 +1,25 @@
 {
   "id": "s-69ad9a208d6b",
   "slug": "most-americans-say-not-in-my-backyard-to-ai-data-centers",
-  "title": "Most Americans say \"not in my backyard\" to AI data centers",
+  "title": "Most Americans oppose nearby AI data centers despite local tax gains",
   "date": "2026-07-22T14:34:27Z",
   "category": "hardware",
   "tags": [
-    "data-centers"
+    "redfin",
+    "northern virginia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Most Americans do not want AI data centers built in their neighborhoods, according to Redfin Real Estate News. However, a Redfin analysis noted local financial benefits, finding that taxes on data center equipment in northern Virginia are likely contributing to a rise in education spending.",
+  "key_points": [
+    "Most Americans say they do not want AI data centers located near them",
+    "Redfin found data center equipment taxes in northern Virginia likely support rising education spending"
+  ],
+  "why_it_matters": "Public resistance to local data centers could slow AI infrastructure expansion even where facilities generate tax revenue.",
+  "outlook": {
+    "side": "bad",
+    "score": -5,
+    "why": "Widespread local opposition to AI data centers highlights growing community friction over AI infrastructure.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.redfin.com/news/ai-data-centers-opposition-education-benefit/",
@@ -32,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:15Z"
 }

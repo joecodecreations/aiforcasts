@@ -1,15 +1,25 @@
 {
   "id": "s-6e8a63b0c20d",
   "slug": "are-ai-labs-pelicanmaxxing",
-  "title": "Are AI labs pelicanmaxxing?",
+  "title": "Test checks if AI labs train on Simon Willison's pelican benchmark",
   "date": "2026-07-22T17:17:54Z",
   "category": "models",
   "tags": [
-    "simon-willison"
+    "dylan castillo",
+    "simon willison"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Dylan Castillo created over 1,000 SVG images using 7 frontier models to investigate potential benchmark contamination. According to Castillo, the experiment checks if developers are specifically optimizing models for Simon Willison's pelican-riding-a-bicycle test.",
+  "key_points": [
+    "Dylan Castillo produced more than 1,000 SVGs across 7 frontier models",
+    "The experiment investigates possible lab training on Simon Willison's bicycle-riding pelican test"
+  ],
+  "why_it_matters": "Testing for benchmark contamination helps developers and users judge whether model evaluations reflect real capability or targeted training.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Independent testing for benchmark contamination improves transparency in AI evaluation.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://dylancastillo.co/posts/pelicanmaxxing.html",
@@ -32,6 +42,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:15Z"
 }

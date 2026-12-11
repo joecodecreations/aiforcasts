@@ -1,13 +1,24 @@
 {
   "id": "s-c0e37ef59af9",
   "slug": "is-ai-reasoning-right-for-the-wrong-reasons",
-  "title": "Is AI reasoning right for the wrong reasons?",
+  "title": "Quanta Magazine examines whether AI reasoning is scientifically settled",
   "date": "2026-07-31T15:29:39Z",
-  "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "quanta magazine"
+  ],
+  "summary": "A report from Quanta Magazine examines whether artificial intelligence systems genuinely reason or arrive at answers for the wrong reasons. The publication notes that while AI reasoning feels increasingly intuitive, those intuitions may be mistaken and the underlying science remains unsettled.",
+  "key_points": [
+    "Quanta Magazine questions whether AI systems actually reason",
+    "The report notes that scientific consensus on AI reasoning remains unsettled"
+  ],
+  "why_it_matters": "Uncertainty over how AI systems reach conclusions affects how much users and researchers can trust model outputs.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Unsettled science on AI reasoning raises concerns about relying on flawed model logic.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.quantamagazine.org/is-ai-reasoning-right-for-the-wrong-reasons-20260731/",
@@ -30,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:53:47Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:47Z"
 }

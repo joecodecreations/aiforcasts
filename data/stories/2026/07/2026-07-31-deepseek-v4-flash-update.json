@@ -1,16 +1,25 @@
 {
   "id": "s-0c40ed3c4c6f",
   "slug": "deepseek-v4-flash-update",
-  "title": "DeepSeek-V4-Flash Update",
+  "title": "DeepSeek-V4-Flash update",
   "date": "2026-07-31T06:08:36Z",
   "category": "models",
   "tags": [
-    "deepseek-v4",
-    "deepseek"
+    "deepseek",
+    "deepseek-v4-flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to DeepSeek, the company posted a DeepSeek-V4-Flash update with a listed date of 2026-11-13.",
+  "key_points": [
+    "DeepSeek posted a DeepSeek-V4-Flash update",
+    "The notice lists the date 2026-11-13"
+  ],
+  "why_it_matters": "Teams using DeepSeek-V4-Flash need to track vendor updates that may change model behavior or access.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Routine DeepSeek model update for DeepSeek-V4-Flash",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://api-docs.deepseek.com/updates/",
@@ -29,6 +38,11 @@
   },
   "importance": 61,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:29Z"
 }

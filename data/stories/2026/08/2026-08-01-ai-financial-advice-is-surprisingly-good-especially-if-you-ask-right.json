@@ -3,11 +3,25 @@
   "slug": "ai-financial-advice-is-surprisingly-good-especially-if-you-ask-right",
   "title": "AI financial advice is surprisingly good, especially if you ask right questions",
   "date": "2026-08-01T22:25:12Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "mit sloan",
+    "taha choukhmane"
+  ],
+  "summary": "MIT Sloan work led by Taha Choukhmane finds that large language models often nudge people toward sound money habits. The same study reports weaker guidance when the topic turns to finer points of saving and investing. How users phrase their questions affects how helpful the advice becomes, the research says.",
+  "key_points": [
+    "Choukhmane and colleagues at MIT Sloan studied AI money advice",
+    "Models often support sensible day-to-day financial habits",
+    "Nuanced saving and investing questions expose clearer gaps",
+    "Question framing changes how useful the answers feel"
+  ],
+  "why_it_matters": "Savers and investors who rely on chatbots need to know where the tools help and where they miss nuance.",
+  "outlook": {
+    "side": "good",
+    "score": 12,
+    "why": "Chatbots promote sound money habits even as subtle investing advice stays uneven.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://mitsloan.mit.edu/ideas-made-to-matter/ai-financial-advice-surprisingly-good-especially-if-you-ask-right-questions",
@@ -30,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:18Z"
 }

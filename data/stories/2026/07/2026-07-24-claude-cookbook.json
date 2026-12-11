@@ -1,15 +1,26 @@
 {
   "id": "s-0fc6f0801642",
   "slug": "claude-cookbook",
-  "title": "Claude Cookbook",
+  "title": "Anthropic publishes Claude Cookbook for developers",
   "date": "2026-07-24T05:09:15Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude cookbook"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has released the Claude Cookbook, a collection of practical guides and code examples for developers building with Claude. The resource covers prompting methods, tool use, and multimodal features.",
+  "key_points": [
+    "Anthropic published code examples and guides for building applications with Claude",
+    "The Claude Cookbook covers prompting methods, tool use, and multimodal features"
+  ],
+  "why_it_matters": "Concrete examples help developers adopt Claude's prompting, tool use, and multimodal features more reliably in their applications.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Clear developer documentation makes it easier for builders to use AI tools effectively.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://platform.claude.com/cookbook/",
@@ -32,6 +43,11 @@
   },
   "importance": 56,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:54:24Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:24Z"
 }

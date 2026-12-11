@@ -3,11 +3,22 @@
   "slug": "truth-is-not-a-direction-a-tarski-attack-on-llm-probes",
   "title": "Truth is not a direction: a Tarski attack on LLM probes",
   "date": "2026-07-27T12:56:36Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "abel jansma"
+  ],
+  "summary": "Abel Jansma has put out an analysis framed as a Tarski attack on LLM probes, under the claim that truth is not a direction. According to his own account, he works on emergence, multi-way interactions, information theory, and complex systems spanning biology and AI.",
+  "key_points": [
+    "Abel Jansma frames a Tarski attack against LLM probes",
+    "His research spans emergence, information theory, biology, and AI"
+  ],
+  "why_it_matters": "Critiques of LLM probes affect how builders trust interpretability tools used to audit models.",
+  "outlook": {
+    "side": "good",
+    "score": 10,
+    "why": "Scientific pressure-testing of LLM probes can improve interpretability practice",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://abeljansma.nl/2026/07/10/truth-is-not-a-direction.html",
@@ -30,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:54:12Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:54:12Z"
 }

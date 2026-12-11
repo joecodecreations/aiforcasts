@@ -5,11 +5,24 @@
   "date": "2026-07-31T11:37:12Z",
   "category": "math",
   "tags": [
-    "gpt"
+    "maxwell conjecture",
+    "gpt 5.6",
+    "arxiv"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An arXiv paper reports that Maxwell's conjecture on electrostatic critical points is false. A configuration of 5 charges produces a potential containing at least 24 non-degenerate critical points, exceeding the conjectured maximum of (n-1)^2 for such systems. The work appears under the credit GPT 5.6 Sol.",
+  "key_points": [
+    "Maxwell's conjecture on non-degenerate critical points of charge fields is false",
+    "Five charges can yield at least 24 non-degenerate critical points",
+    "The prior claim capped those points at (n-1)^2",
+    "arXiv credits the counterexample as a GPT 5.6 solution"
+  ],
+  "why_it_matters": "Disproving a classical electrostatic conjecture with GPT 5.6 shows models can contribute concrete results in pure mathematics.",
+  "outlook": {
+    "side": "good",
+    "score": 45,
+    "why": "AI-assisted counterexample advances mathematical knowledge via open arXiv research",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2607.27197",
@@ -28,6 +41,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:34Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:29Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:29Z"
 }

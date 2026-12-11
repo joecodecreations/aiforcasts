@@ -5,12 +5,22 @@
   "date": "2026-07-29T19:25:33Z",
   "category": "models",
   "tags": [
-    "kimi-k3",
-    "kimi"
+    "kimi",
+    "kimi k3-256k",
+    "kimi code"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to kimi.com, Kimi Code documentation covers Kimi K3-256k. The site presents that model by name together with coding-related documentation for users.",
+  "key_points": [
+    "kimi.com documents a model named Kimi K3-256k",
+    "The material sits under Kimi Code documentation"
+  ],
+  "why_it_matters": "Developers using Kimi for coding get named docs for the K3-256k model.",
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "New model docs expand access for people building with Kimi",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
@@ -29,6 +39,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:21Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:53:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:53:31Z"
 }

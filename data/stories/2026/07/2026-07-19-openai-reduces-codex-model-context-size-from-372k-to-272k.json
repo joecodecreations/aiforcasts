@@ -1,17 +1,28 @@
 {
   "id": "s-87cd30f5b2eb",
   "slug": "openai-reduces-codex-model-context-size-from-372k-to-272k",
-  "title": "OpenAI reduces Codex Model Context Size from 372k to 272k",
+  "title": "OpenAI reduces Codex model context size from 372k to 272k",
   "date": "2026-07-19T07:54:39Z",
   "category": "open-source",
   "tags": [
     "openai",
     "codex",
-    "gpt-5.6"
+    "gpt-5.6",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub commit, OpenAI lowered the context size for its Codex model from 372k to 272k. The change backports an update to the 0.144 release line and updates GPT-5.6 instructions, context-window metadata, reasoning summaries, and skills.",
+  "key_points": [
+    "OpenAI cut the Codex model context size from 372k down to 272k",
+    "The GitHub commit backports the change into the 0.144 release line",
+    "Metadata for context windows and instructions for GPT-5.6 were updated alongside skills and reasoning summaries"
+  ],
+  "why_it_matters": "A smaller context window reduces how much code and conversation history developers can pass to Codex in a single session.",
+  "outlook": {
+    "side": "bad",
+    "score": -10,
+    "why": "Reducing the available context window limits how much code developers can process at once.",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://github.com/openai/codex/pull/33972/files",
@@ -34,6 +45,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:23:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:55:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:55:20Z"
 }

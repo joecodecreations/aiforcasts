@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -42,
+    "why": "Prompt leakage at Perplexity.ai exposes a security failure and attack surface",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/jmilldotdev/status/1600624362394091523",

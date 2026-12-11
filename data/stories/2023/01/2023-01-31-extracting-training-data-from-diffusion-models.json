@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -40,
+    "why": "Demonstrates an attack extracting private or copyrighted training data from diffusion models",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://arxiv.org/abs/2301.13188",

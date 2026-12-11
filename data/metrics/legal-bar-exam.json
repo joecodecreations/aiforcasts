@@ -1,0 +1,27 @@
+{
+  "id": "legal-bar-exam",
+  "group": "legal",
+  "title": "AI on the bar exam",
+  "question": "Can AI pass the bar exam?",
+  "answer": "On the multiple-choice part of the US bar exam (the MBE), GPT-3.5 (text-davinci-003) answered 50.3% of practice questions correctly in December 2022, below the 68% average of human test-takers. In March 2023 GPT-4 scored 75.7%, and its whole Uniform Bar Exam score of about 297 was above the passing mark in every state that uses the exam. A 2024 re-analysis put that score near the 48th percentile of test-takers who passed (15th on the essays), well below the 90th-percentile figure OpenAI reported.",
+  "unit": "%",
+  "axis_label": "Multistate Bar Exam questions answered correctly (%)",
+  "scale": "linear",
+  "format": "pct",
+  "source": {"name": "Katz et al. (2024); Bommarito & Katz (2022); Anthropic (2023)", "dataset": "Published Multistate Bar Exam (MBE) results", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10894685/", "license": "CC BY 4.0 papers; cited vendor figures", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Daniel Martin Katz, Michael James Bommarito, Shang Gao and Pablo Arredondo, 'GPT-4 passes the bar exam', Phil. Trans. R. Soc. A 382(2270): 20230254 (2024), doi:10.1098/rsta.2023.0254, CC BY 4.0; Michael Bommarito II and Daniel Martin Katz, 'GPT Takes the Bar Exam', arXiv:2212.14402 (2022), CC BY 4.0; Anthropic, 'Claude 2' (11 July 2023), https://www.anthropic.com/news/claude-2; Eric Martínez, 'Re-evaluating GPT-4's bar exam performance', Artificial Intelligence and Law 33: 581-604 (2025), doi:10.1007/s10506-024-09396-9, CC BY 4.0. Accessed 2026-12-11."},
+  "fetched": "2026-12-11",
+  "points": [
+    {"d": "2022-12-29", "v": 50.3, "label": "GPT-3.5 (text-davinci-003)", "org": "OpenAI", "frontier": true},
+    {"d": "2023-03-15", "v": 49.2, "label": "ChatGPT (chat-davinci-003-alpha)", "org": "OpenAI", "frontier": false},
+    {"d": "2023-03-15", "v": 75.7, "label": "GPT-4", "org": "OpenAI", "frontier": true},
+    {"d": "2023-07-11", "v": 73.0, "label": "Claude 1.3", "org": "Anthropic", "frontier": false},
+    {"d": "2023-07-11", "v": 76.5, "label": "Claude 2", "org": "Anthropic", "frontier": true}
+  ],
+  "series": [],
+  "trend": null,
+  "milestones": [
+    {"label": "Average human test-taker (68%)", "v": 68.0, "eta": "2023-03", "note": "NCBE-reported average; first passed by GPT-4 in this data"}
+  ],
+  "headline": {"value": "75.7%", "text": "of multiple-choice bar exam questions answered correctly by GPT-4 in 2023, against a 68% human average", "latest": {"label": "GPT-4", "v": 75.7, "d": "2023-03-15"}},
+  "notes": "MBE = Multistate Bar Examination, the 200-question multiple-choice section of the bar exam; random guessing scores 25%. Points are dated when the result was published. The OpenAI models were tested by Daniel Martin Katz and colleagues on NCBE practice questions; GPT-3.5's 50.3% is with the best prompt and settings in their December 2022 paper (averaged over runs, the 2024 paper reports 45.1% for the same model). The Claude figures are Anthropic's own report for 'the multiple choice section of the Bar exam' and its questions were not published, so they are not strictly comparable. GPT-4's about-297 UBE score and the percentile estimates are from Katz et al. and from Eric Martínez's re-analysis. We found no openly licensed, comparable MBE results for models released after mid-2023."
+}

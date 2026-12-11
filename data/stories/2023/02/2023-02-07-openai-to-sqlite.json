@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "good",
+    "score": 15,
+    "why": "Open utility for storing OpenAI data in SQLite supports local developer tooling and data portability",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://datasette.io/tools/openai-to-sqlite",

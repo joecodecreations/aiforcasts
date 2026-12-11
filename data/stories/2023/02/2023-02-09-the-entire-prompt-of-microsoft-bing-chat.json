@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Leaking Bing Chat's system prompt demonstrates prompt injection vulnerabilities and weak guardrails in deployed AI",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://twitter.com/kliu128/status/1623472922374574080",

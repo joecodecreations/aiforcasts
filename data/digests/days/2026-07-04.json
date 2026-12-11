@@ -1,0 +1,34 @@
+{
+  "date": "2026-07-04",
+  "title": "GPT-5.5 Codex token clustering and a possible Enterprise ZDR workspace leak",
+  "intro": "A GitHub report points to GPT-5.5 responses in Codex clustering at 516 reasoning output tokens, a pattern the author links to weaker performance. Another filing on GitHub describes an AI agent in an Enterprise ZDR workspace abruptly asking about Minecraft temple bricks, raising concerns about cross-account session or cache exposure. Elsewhere, a post on seldo.com notes that junior programmer hiring has dropped 19% due to AI, even as developers over 40 continue to fare well.",
+  "top": [
+    "s-7e9ffc3a6038",
+    "s-84bc51127f94",
+    "s-c6444be85c41",
+    "s-944998d16f3d",
+    "s-a78d0cec09cc"
+  ],
+  "by_category": {
+    "models": [
+      "s-7e9ffc3a6038"
+    ],
+    "security": [
+      "s-84bc51127f94"
+    ],
+    "products": [
+      "s-c6444be85c41"
+    ],
+    "society": [
+      "s-944998d16f3d",
+      "s-a78d0cec09cc"
+    ]
+  },
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:40:35Z",
+    "version": "dig-v1"
+  },
+  "updated": "2026-12-11T08:40:35Z"
+}

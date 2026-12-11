@@ -11,7 +11,7 @@ import pytest
 
 from pipeline import metrics as M
 
-KINDS = {"capability", "science", "compute", "policy", "safety"}
+KINDS = {"capability", "science", "compute", "policy", "safety", "legal"}
 
 
 def series(start: str, months: int, every_days: int, f) -> list[dict]:
@@ -197,6 +197,38 @@ def test_validate_rejects_empty_and_bad_values():
         M.validate(dict(d, scale="cubic"))
 
 
+def test_finalize_sets_group_and_validate_checks_it():
+    assert _doc()["group"] == "general" and list(_doc()) == M.CONTRACT_KEYS
+    with pytest.raises(ValueError):
+        M.validate(dict(_doc(), group="sports"))
+
+
+@pytest.mark.parametrize("d,ok", [("2024-03-05", True), ("2024-03", True), ("2024-13", False), ("2024-3", False),
+                                  ("2024-02-30", False), ("2024", False), ("", False)])
+def test_point_day_accepts_days_and_months(d, ok):
+    assert (M.point_day(d) == d) is ok
+
+
+def test_validate_accepts_monthly_points():
+    M.validate(dict(_doc(), points=[{"d": "2024-03", "v": 4, "label": "x", "org": "", "frontier": False}]))
+    with pytest.raises(ValueError):
+        M.validate(dict(_doc(), points=[{"d": "2024-3", "v": 4, "label": "x", "org": "", "frontier": False}]))
+
+
+def test_curated_metric_builds_without_downloads(tmp_path, monkeypatch):
+    out, raw = tmp_path / "metrics", tmp_path / "raw"
+    out.mkdir()
+    raw.mkdir()
+    monkeypatch.setattr(M, "OUT_DIR", out)
+    monkeypatch.setattr(M, "RAW_DIR", raw)
+    status = M.run(["legal-bench", "legal-bar-exam", "legal-hallucination"], offline=True)
+    assert set(status.values()) == {"written"}
+    doc = json.loads((out / "legal-bar-exam.json").read_text(encoding="utf-8"))
+    assert doc["fetched"] == M.LEGAL_VERIFIED and doc["group"] == "legal"
+    idx = json.loads((out / "index.json").read_text(encoding="utf-8"))
+    assert [i["id"] for i in idx] == ["legal-bench", "legal-bar-exam", "legal-hallucination"]
+
+
 def test_missing_source_keeps_last_file(tmp_path, monkeypatch):
     out, raw = tmp_path / "metrics", tmp_path / "raw"
     out.mkdir()
@@ -210,6 +242,77 @@ def test_missing_source_keeps_last_file(tmp_path, monkeypatch):
     assert status["training-compute"].startswith("failed")
     assert keep.read_text(encoding="utf-8") == before
     assert json.loads((out / "index.json").read_text())[0]["id"] == "training-compute"
+
+
+# ---------------------------------------------------------------- legal metrics
+
+def test_legalbench_table_matches_paper_shape():
+    assert len(M.LEGALBENCH_2023) == 20 and len({r[0] for r in M.LEGALBENCH_2023}) == 20
+    for row in M.LEGALBENCH_2023:
+        assert len(row) == 2 + len(M.LEGALBENCH_CATEGORIES)
+        assert all(0 <= v <= 100 for v in row[2:])
+    doc = M.finalize(M.build_legal_bench({"paths": {}, "fetched": "2026-12-11"}), "2026-12-11")
+    top = doc["points"][0]
+    assert top["label"] == "GPT-4" and top["v"] == pytest.approx((82.9 + 59.2 + 89.9 + 75.2 + 79.4) / 5, abs=0.05)
+    assert "all five" in doc["answer"] and doc["headline"]["latest"]["label"] == "GPT-4"
+
+
+def test_bar_exam_points_and_human_baseline():
+    doc = M.finalize(M.build_legal_bar_exam({"paths": {}, "fetched": "2026-12-11"}), "2026-12-11")
+    by = {p["label"]: p for p in doc["points"]}
+    assert by["GPT-4"]["v"] == 75.7 and by["GPT-4"]["frontier"] and not by["Claude 1.3"]["frontier"]
+    assert [p["d"] for p in doc["points"]] == sorted(p["d"] for p in doc["points"])
+    ms = doc["milestones"][0]
+    assert ms["v"] == M.MBE_HUMAN_AVERAGE == 68.0 and ms["eta"] == "2023-03"
+    assert doc["source"]["license"] == M.CITED[0]
+
+
+def test_hallucination_rates_split_by_study():
+    doc = M.finalize(M.build_legal_hallucination({"paths": {}, "fetched": "2026-12-11"}), "2026-12-11")
+    assert doc["headline"]["value"] == "17–33%" and doc["headline"]["latest"]["label"] == "Lexis+ AI"
+    assert all(0 < p["v"] < 100 for p in doc["points"]) and len(doc["points"]) == len(M.HALLUCINATION_RATES)
+    assert "58% (GPT-4 Turbo) to 88% (Llama 2 13B Chat)" in doc["answer"]
+
+
+def _cases_csv(rows):
+    head = ["case_id", "Case Name", "Court", "State(s)", "Date", "Party(ies)", "AI Tool", "Hallucination Items"]
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=head)
+    w.writeheader()
+    for i, (d, party, state) in enumerate(rows):
+        w.writerow({"case_id": i, "Case Name": f"Case {i}", "Court": "C", "State(s)": state, "Date": d,
+                    "Party(ies)": party, "AI Tool": "", "Hallucination Items": "Fabricated: Case Law | x, y"})
+    return buf.getvalue()
+
+
+def test_hallucination_cases_counts_by_month(tmp_path):
+    rows = []
+    for i, month in enumerate(["2023-04", "2023-06"] + [f"{y}-{m:02d}" for y in (2024, 2025) for m in range(1, 13)]):
+        n = 1 if month < "2024" else 2 ** (((int(month[:4]) - 2024) * 12 + int(month[5:]) - 1) // 3) + 1
+        rows += [(f"{month}-1{k % 9}", "Lawyer" if k % 2 else "Pro Se Litigant", "USA" if k % 3 else "UK")
+                 for k in range(n)]
+    rows += [("2026-12-02", "Lawyer", "USA")] * 5          # running month: counted in the total, not plotted
+    rows += [("", "Lawyer", "USA")]                         # undated row: ignored
+    path = tmp_path / "cases.csv"
+    path.write_text(_cases_csv(rows), encoding="utf-8")
+    doc = M.finalize(M.build_legal_hallucination_cases({"paths": {"charlotin_cases": path},
+                                                        "fetched": "2026-12-11"}), "2026-12-11")
+    months = [p["d"] for p in doc["points"]]
+    assert months[0] == "2023-04" and months[-1] == "2025-12" and "2023-05" not in months
+    assert all(M.point_day(m) == m and len(m) == 7 for m in months)
+    assert sum(p["v"] for p in doc["points"]) == len(rows) - 6
+    assert doc["headline"]["value"] == f"{len(rows) - 1:,}"
+    assert "May 2023" in doc["notes"]                       # empty months are named
+    assert (doc["trend"]["from"], doc["trend"]["to"]) == ("2024-01", "2025-12")
+    assert doc["trend"]["line"][1][0] == "2025-12-15" and doc["trend"]["per_year"] > 1
+    assert doc["source"]["license"] == "CC BY 4.0" and doc["group"] == "legal"
+
+
+def test_hallucination_cases_refuses_tiny_files(tmp_path):
+    path = tmp_path / "cases.csv"
+    path.write_text(_cases_csv([("2024-01-05", "Lawyer", "USA")] * 5), encoding="utf-8")
+    with pytest.raises(M.SourceError):
+        M.build_legal_hallucination_cases({"paths": {"charlotin_cases": path}, "fetched": "2026-12-11"})
 
 
 # ---------------------------------------------------------------- committed data files (contract)
@@ -227,12 +330,19 @@ def test_committed_metric_matches_contract(path):
     M.validate(doc)
     assert doc["id"] == path.stem
     assert set(doc["source"]) == {"name", "dataset", "url", "license", "license_url", "citation"}
-    assert doc["source"]["license"] == "CC BY 4.0"
+    assert doc["group"] == M.group_of(doc["id"]) and doc["group"] in M.GROUPS
+    if doc["group"] == "general":
+        assert doc["source"]["license"] == "CC BY 4.0"
+    else:   # legal: CC BY data, or CC BY papers plus figures quoted from a vendor announcement, always cited
+        assert doc["source"]["license"] in ("CC BY 4.0", M.CITED[0])
+        assert doc["source"]["citation"].strip() and doc["source"]["url"].startswith("https://")
+    assert doc["source"]["license_url"].startswith("https://creativecommons.org/")
     assert M.parse_day(doc["fetched"]) == doc["fetched"]
     pts = doc["points"] or [p for s in doc["series"] for p in s["points"]]
     assert pts, "no points"
     for p in pts:
         assert set(p) == {"d", "v", "label", "org", "frontier"}
+        assert M.point_day(p["d"]) == p["d"]
     if doc["series"]:
         assert doc["points"] == []
         for s in doc["series"]:
@@ -252,8 +362,11 @@ def test_committed_metric_matches_contract(path):
 def test_index_lists_metrics_in_display_order():
     idx = json.loads((M.OUT_DIR / "index.json").read_text(encoding="utf-8"))
     assert [i["id"] for i in idx] == [m for m in M.METRIC_IDS if (M.OUT_DIR / f"{m}.json").exists()]
+    groups = [i["group"] for i in idx]
+    assert groups == sorted(groups, key=M.GROUPS.index), "general metrics first, then the legal group"
+    assert "legal" in groups and "general" in groups
     for i in idx:
-        assert set(i) == {"id", "title", "question", "headline"}
+        assert set(i) == {"id", "group", "title", "question", "headline"}
         doc = json.loads((M.OUT_DIR / f"{i['id']}.json").read_text(encoding="utf-8"))
         assert i["headline"] == doc["headline"]
 
@@ -267,7 +380,8 @@ def test_metr_trend_matches_metr_published_doubling_time():
 
 def test_milestones_file():
     items = json.loads((M.OUT_DIR / "milestones.json").read_text(encoding="utf-8"))
-    assert isinstance(items, list) and 25 <= len(items) <= 45
+    assert isinstance(items, list) and 25 <= len(items) <= 50
+    assert 3 <= sum(i["kind"] == "legal" for i in items) <= 6
     days = [i["d"] for i in items]
     assert days == sorted(days)
     for i in items:
@@ -277,6 +391,12 @@ def test_milestones_file():
         assert i["url"].startswith("https://")
         assert i["title"].strip() and i["what"].strip().endswith(".")
     assert len({i["url"] for i in items}) == len(items)
+
+
+def test_every_metric_file_is_registered():
+    on_disk = {p.stem for p in M.OUT_DIR.glob("*.json")} - {"index", "milestones"}
+    assert on_disk == set(M.METRIC_IDS)
+    assert [m for m in M.METRIC_IDS if m.startswith("legal-")] == M.METRIC_IDS[-4:]
 
 
 def test_no_empty_files_in_metrics_dir():

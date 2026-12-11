@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Model overrides external tools when conflicting with its priors, raising reliability and control concerns",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://vgel.me/posts/tools-not-needed/",

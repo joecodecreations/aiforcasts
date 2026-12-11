@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -55,
+    "why": "Supply-chain attack poisoned a PyTorch dependency, exposing ML developers to malware",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://medium.com/checkmarx-security/py-torch-a-leading-ml-framework-was-poisoned-with-malicious-dependency-e30f88242964",

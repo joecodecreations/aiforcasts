@@ -1,0 +1,37 @@
+{
+  "date": "2026-06-22",
+  "title": "GLM-5.2 from Z.ai runs on local hardware as Codex addresses SSD logging bug",
+  "intro": "Z.ai's new GLM-5.2 model can be run on local hardware, with a how-to covering local setup for the release. Elsewhere, a GitHub report warned that a Codex logging bug could write TBs of data to local SSDs, though 3 merged pull requests and fix #29432 in 0.142.0 could avoid 85% of the logs. Meta also paused an AI training program that tracked employee keystrokes after sensitive employee information leaked inside the company.",
+  "top": [
+    "s-6ea2d494b254",
+    "s-678fabf3749f",
+    "s-cb0605522b7f",
+    "s-42bd95fbafcd",
+    "s-e62a835323d8"
+  ],
+  "by_category": {
+    "models": [
+      "s-6ea2d494b254"
+    ],
+    "security": [
+      "s-e62a835323d8"
+    ],
+    "hacking": [
+      "s-42bd95fbafcd"
+    ],
+    "robotics": [
+      "s-e7ded44b3279"
+    ],
+    "products": [
+      "s-678fabf3749f",
+      "s-cb0605522b7f"
+    ]
+  },
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:41:13Z",
+    "version": "dig-v1"
+  },
+  "updated": "2026-12-11T08:41:13Z"
+}

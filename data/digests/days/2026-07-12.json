@@ -1,0 +1,44 @@
+{
+  "date": "2026-07-12",
+  "title": "Claude Code sends 33k tokens before prompts as Grok build CLI data is examined",
+  "intro": "Systima measured token overhead at the API boundary and reported that Claude Code sends 33k tokens before reading a user prompt, compared with 7k for OpenCode. On GitHub, a new repository presents a wire-level analysis of the data xAI's Grok build CLI transmits back to xAI. Elsewhere, the creator of JUCE shared Juggler, an open-source GUI coding agent hosted on GitHub.",
+  "top": [
+    "s-065047e21dc3",
+    "s-b21c70de14cb",
+    "s-9a043b0c454f",
+    "s-d9a2efbb68a1",
+    "s-9d4876bfca3e"
+  ],
+  "by_category": {
+    "models": [
+      "s-4f4c2bd39a3c"
+    ],
+    "research": [
+      "s-e7c3ab251152"
+    ],
+    "security": [
+      "s-b21c70de14cb"
+    ],
+    "open-source": [
+      "s-9d4876bfca3e"
+    ],
+    "safety": [
+      "s-1061a57c7386"
+    ],
+    "products": [
+      "s-065047e21dc3",
+      "s-d9a2efbb68a1"
+    ],
+    "society": [
+      "s-9a043b0c454f",
+      "s-e035463f99ef"
+    ]
+  },
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T08:39:39Z",
+    "version": "dig-v1"
+  },
+  "updated": "2026-12-11T08:39:39Z"
+}

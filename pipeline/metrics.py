@@ -10,8 +10,12 @@ Raw downloads go to data/cache/metrics_raw/ (gitignored). One normalized JSON pe
 written to data/metrics/<id>.json (committed), plus data/metrics/index.json (display order).
 data/metrics/milestones.json is a hand-curated timeline; this script never writes it.
 
-Every source is openly licensed for republishing with attribution (CC BY 4.0); the license and
-the citation are recorded in each file. Rules:
+Two groups of files ("group" key): "general" (AI growth: Epoch AI, METR) and "legal" (legal AI,
+ids legal-*, charted on /benchmarks/). Every downloaded source is openly licensed for republishing
+with attribution (CC BY 4.0). Three legal files are small curated tables of figures quoted from
+CC BY papers (plus, for the bar exam, figures from a model announcement), each with its citation;
+they need no download and are dated by LEGAL_VERIFIED, the day the figures were checked. The
+license and the citation are recorded in each file. Rules:
   * stdlib + pyyaml only; the log-linear OLS trend fit is written out by hand below.
   * If a source fails to download or parse, the last committed JSON is kept and a warning is
     printed. A metric with no points is never written.
@@ -19,9 +23,10 @@ the citation are recorded in each file. Rules:
     something other than its "fetched" date changed, so weekly runs don't create noise commits.
 
 File contract (the site's chart front end reads these keys):
-  id, title, question, answer, unit, axis_label, scale ("log"|"linear"),
+  id, group ("general"|"legal"), title, question, answer, unit, axis_label, scale ("log"|"linear"),
   format ("sci"|"pct"|"usd"|"hours"|"int"|"float"), source{name, dataset, url, license,
-  license_url, citation}, fetched (YYYY-MM-DD), points[{d, v, label, org, frontier}],
+  license_url, citation}, fetched (YYYY-MM-DD), points[{d, v, label, org, frontier}] (d is YYYY-MM-DD,
+  or YYYY-MM for monthly counts),
   series[{key, name, points}], trend{method, from, to, per_year, doubling_months, r2, line} | null,
   milestones[{label, v, eta, note}], headline{value, text, latest{label, v, d}}, notes.
   Trend conventions: per_year is the multiplicative change per year on log-scale metrics
@@ -71,12 +76,14 @@ SOURCES: dict[str, dict] = {
     "epoch_prices": {"url": "https://epoch.ai/data/charts/llm-inference-price-trends/lowest_price_models_data.csv",
                      "file": "lowest_price_models_data.csv"},
     "metr": {"url": "https://metr.org/assets/benchmark_results_1_1.yaml", "file": "metr_benchmark_results_1_1.yaml"},
+    "charlotin_cases": {"url": "https://www.damiencharlotin.com/hallucinations/hallucinations/download.csv",
+                        "file": "charlotin_ai_hallucination_cases.csv"},
 }
 
 
-def _source(name: str, dataset: str, url: str, citation: str) -> dict:
-    return {"name": name, "dataset": dataset, "url": url, "license": CC_BY[0],
-            "license_url": CC_BY[1], "citation": citation}
+def _source(name: str, dataset: str, url: str, citation: str, license: tuple[str, str] = CC_BY) -> dict:
+    return {"name": name, "dataset": dataset, "url": url, "license": license[0],
+            "license_url": license[1], "citation": citation}
 
 
 def src_epoch_models(fetched: str) -> dict:
@@ -225,6 +232,18 @@ def parse_day(s) -> str | None:
         return date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
     except ValueError:
         return None
+
+
+MONTH_RE = re.compile(r"^(\d{4})-(\d{2})$")
+
+
+def point_day(d) -> str | None:
+    """A point date: a full day (YYYY-MM-DD) or, for monthly counts, a month (YYYY-MM). None if invalid."""
+    s = str(d or "")
+    m = MONTH_RE.match(s)
+    if m:
+        return s if 1 <= int(m.group(2)) <= 12 else None
+    return s if parse_day(s) == s else None
 
 
 def num(s) -> float | None:
@@ -1043,6 +1062,304 @@ def build_metr(ctx: dict) -> dict:
     }
 
 
+# --------------------------------------------------------------------------- legal AI
+#
+# legal-bench, legal-bar-exam and legal-hallucination are short tables of figures quoted from papers (with
+# citations); they change only when someone edits them here, so they are dated by LEGAL_VERIFIED, the day the
+# numbers were last checked against the sources. legal-hallucination-cases is counted from Damien Charlotin's
+# AI Hallucination Cases Database (CC BY 4.0), downloaded on every run.
+
+LEGAL_VERIFIED = "2026-12-11"
+CITED = ("CC BY 4.0 papers; cited vendor figures", CC_BY[1])
+
+# LegalBench paper (arXiv:2308.11462, CC BY 4.0), Table 2: average task score per reasoning category.
+# Results retrieved May-Aug 2023. (model, developer, issue, rule, conclusion, interpretation, rhetorical)
+LEGALBENCH_DATE = "2023-08-20"
+LEGALBENCH_2023 = [
+    ("GPT-4", "OpenAI", 82.9, 59.2, 89.9, 75.2, 79.4),
+    ("GPT-3.5 (text-davinci-003)", "OpenAI", 60.9, 46.3, 78.0, 72.6, 66.7),
+    ("Claude 1 (v1.3)", "Anthropic", 58.1, 57.7, 79.5, 67.4, 68.9),
+    ("Flan-T5-XXL (11B)", "Google", 66.0, 36.0, 63.3, 64.4, 70.7),
+    ("LLaMA-2-13B", "Meta", 50.2, 37.7, 59.3, 50.9, 54.9),
+    ("OPT-13B", "Meta", 52.9, 28.4, 45.0, 45.1, 43.2),
+    ("Vicuna-13B-16k", "LMSYS", 34.3, 29.4, 34.9, 40.0, 30.1),
+    ("WizardLM-13B", "WizardLM", 24.1, 38.0, 62.6, 50.9, 59.8),
+    ("BLOOM-7B", "BigScience", 50.6, 24.1, 47.2, 42.8, 40.7),
+    ("Falcon-7B-Instruct", "TII", 51.3, 25.0, 52.9, 46.3, 44.2),
+    ("INCITE-7B-Base", "Together", 50.1, 36.2, 47.0, 46.6, 40.9),
+    ("INCITE-7B-Instruct", "Together", 54.9, 35.6, 52.9, 54.5, 45.1),
+    ("LLaMA-2-7B", "Meta", 50.2, 33.7, 55.9, 47.7, 47.7),
+    ("MPT-7B-8k-Instruct", "MosaicML", 54.3, 25.9, 48.9, 42.1, 44.3),
+    ("OPT-6.7B", "Meta", 52.4, 23.1, 46.3, 48.9, 42.2),
+    ("Vicuna-7B-16k", "LMSYS", 3.9, 14.0, 35.6, 28.1, 14.0),
+    ("BLOOM-3B", "BigScience", 47.4, 20.6, 45.0, 45.0, 36.4),
+    ("Flan-T5-XL (3B)", "Google", 56.8, 31.7, 52.1, 51.4, 67.4),
+    ("INCITE-3B-Instruct", "Together", 51.1, 26.9, 47.4, 49.6, 40.2),
+    ("OPT-2.7B", "Meta", 53.7, 22.2, 46.0, 44.4, 39.8),
+]
+LEGALBENCH_CATEGORIES = ["issue-spotting", "rule-recall", "rule-conclusion", "interpretation",
+                         "rhetorical-understanding"]
+
+# Multistate Bar Exam (MBE, the multiple-choice part of the US bar exam): share of questions answered correctly,
+# dated when the result was published. (date, model, developer, accuracy %, source)
+MBE_HUMAN_AVERAGE = 68.0   # NCBE-reported average of human test-takers, as given by Katz et al. (2024)
+MBE_RESULTS = [
+    ("2022-12-29", "GPT-3.5 (text-davinci-003)", "OpenAI", 50.3, "Bommarito & Katz"),
+    ("2023-03-15", "ChatGPT (chat-davinci-003-alpha)", "OpenAI", 49.2, "Katz et al."),
+    ("2023-03-15", "GPT-4", "OpenAI", 75.7, "Katz et al."),
+    ("2023-07-11", "Claude 1.3", "Anthropic", 73.0, "Anthropic"),
+    ("2023-07-11", "Claude 2", "Anthropic", 76.5, "Anthropic"),
+]
+
+# Share of answers containing a hallucination, from two Stanford-led studies (both arXiv, CC BY 4.0).
+# (date of the paper version used, system, developer, rate %, study)
+HALLUCINATION_RATES = [
+    ("2024-05-30", "Lexis+ AI", "LexisNexis", 17, "magesh"),
+    ("2024-05-30", "Westlaw AI-Assisted Research", "Thomson Reuters", 33, "magesh"),
+    ("2024-05-30", "Ask Practical Law AI", "Thomson Reuters", 17, "magesh"),
+    ("2024-05-30", "GPT-4 Turbo (Apr 2024), same legal research questions", "OpenAI", 43, "magesh"),
+    ("2024-06-21", "GPT-4 Turbo (Nov 2023), federal case questions", "OpenAI", 58, "dahl"),
+    ("2024-06-21", "GPT-3.5 Turbo, federal case questions", "OpenAI", 69, "dahl"),
+    ("2024-06-21", "PaLM 2, federal case questions", "Google", 72, "dahl"),
+    ("2024-06-21", "Llama 2 13B Chat, federal case questions", "Meta", 88, "dahl"),
+]
+LEGAL_TOOLS = {"magesh"}
+
+CASES_FIT = ("2024-01", "2025-12")   # fit window for the monthly count of AI-hallucination decisions (see notes)
+
+
+def src_legalbench(fetched: str) -> dict:
+    return _source("Guha et al., LegalBench (2023)", "LegalBench paper, Table 2 (average score by reasoning category)",
+                   "https://arxiv.org/abs/2308.11462",
+                   "Neel Guha, Julian Nyarko, Daniel E. Ho, Christopher Ré et al., 'LegalBench: A Collaboratively Built "
+                   "Benchmark for Measuring Legal Reasoning in Large Language Models', arXiv:2308.11462 (2023), "
+                   f"licensed CC BY 4.0. Figures checked {fetched}. Accessed {fetched}.")
+
+
+def src_bar_exam(fetched: str) -> dict:
+    return _source("Katz et al. (2024); Bommarito & Katz (2022); Anthropic (2023)",
+                   "Published Multistate Bar Exam (MBE) results",
+                   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10894685/",
+                   "Daniel Martin Katz, Michael James Bommarito, Shang Gao and Pablo Arredondo, 'GPT-4 passes the bar "
+                   "exam', Phil. Trans. R. Soc. A 382(2270): 20230254 (2024), doi:10.1098/rsta.2023.0254, CC BY 4.0; "
+                   "Michael Bommarito II and Daniel Martin Katz, 'GPT Takes the Bar Exam', arXiv:2212.14402 (2022), "
+                   "CC BY 4.0; Anthropic, 'Claude 2' (11 July 2023), https://www.anthropic.com/news/claude-2; Eric "
+                   "Martínez, 'Re-evaluating GPT-4's bar exam performance', Artificial Intelligence and Law 33: 581-604 "
+                   f"(2025), doi:10.1007/s10506-024-09396-9, CC BY 4.0. Accessed {fetched}.", license=CITED)
+
+
+def src_hallucination(fetched: str) -> dict:
+    return _source("Dahl et al. (2024); Magesh et al. (2024)", "Published legal hallucination rates",
+                   "https://arxiv.org/abs/2405.20362",
+                   "Matthew Dahl, Varun Magesh, Mirac Suzgun and Daniel E. Ho, 'Large Legal Fictions: Profiling Legal "
+                   "Hallucinations in Large Language Models', Journal of Legal Analysis 16(1): 64-93 (2024), "
+                   "arXiv:2401.01301v2, figure 1, CC BY 4.0; Varun Magesh, Faiz Surani, Matthew Dahl, Mirac Suzgun, "
+                   "Christopher D. Manning and Daniel E. Ho, 'Hallucination-Free? Assessing the Reliability of Leading "
+                   "AI Legal Research Tools', arXiv:2405.20362 (manuscript of 3 June 2024), figure 4, CC BY 4.0. "
+                   f"Accessed {fetched}.")
+
+
+def src_charlotin(fetched: str) -> dict:
+    return _source("Damien Charlotin", "AI Hallucination Cases Database", "https://www.damiencharlotin.com/hallucinations/",
+                   "AI Hallucination Cases Database, Damien Charlotin, https://www.damiencharlotin.com/hallucinations/ "
+                   f"(CSV download), licensed CC BY 4.0. Accessed {fetched}.")
+
+
+def build_legal_bench(ctx: dict) -> dict:
+    pts = []
+    for label, org, *cats in LEGALBENCH_2023:
+        pts.append({"d": LEGALBENCH_DATE, "v": round(sum(cats) / len(cats), 1), "label": label, "org": org,
+                    "frontier": False})
+    pts.sort(key=lambda p: (-p["v"], p["label"]))
+    by = {r[0]: r for r in LEGALBENCH_2023}
+    top = pts[0]
+    top_row = by[top["label"]]
+    best_cats = all(top_row[2 + i] == max(r[2 + i] for r in LEGALBENCH_2023) for i in range(5))
+    commercial = {"GPT-4", "GPT-3.5 (text-davinci-003)", "Claude 1 (v1.3)"}
+    best_open = next(p for p in pts if p["label"] not in commercial)
+    g35 = next(p for p in pts if p["label"].startswith("GPT-3.5"))
+    c1 = next(p for p in pts if p["label"].startswith("Claude 1"))
+    cat_txt = ", ".join(f"{n} {v:g}" for n, v in zip(LEGALBENCH_CATEGORIES, top_row[2:]))
+    return {
+        "id": "legal-bench", "group": "legal",
+        "title": "LegalBench: legal reasoning scores",
+        "question": "How well do AI models reason about law?",
+        "answer": (f"In LegalBench's 2023 tests of 20 models, {top['label']} scored best"
+                   + (" in all five automatically scored kinds of legal reasoning" if best_cats else "")
+                   + f", averaging {top['v']:g} out of 100 ({cat_txt}). The best open model tested, "
+                   f"{best_open['label']}, averaged {best_open['v']:g}, against {g35['v']:g} for GPT-3.5 and "
+                   f"{c1['v']:g} for Claude 1. No openly licensed LegalBench results for newer models were "
+                   "available to republish."),
+        "unit": "score", "axis_label": "Average score across five LegalBench reasoning categories (0-100)",
+        "scale": "linear", "format": "pct",
+        "source": src_legalbench(ctx["fetched"]),
+        "points": pts, "series": [], "trend": None, "milestones": [],
+        "headline": {"value": f"{top['v']:g}%",
+                     "text": f"average LegalBench score for {top['label']}, the best of 20 models tested in 2023",
+                     "latest": {"label": top["label"], "v": top["v"], "d": top["d"]}},
+        "notes": ("LegalBench is 162 legal reasoning tasks, covering six types of legal reasoning, designed by legal "
+                  "professionals. The paper reports each model's average task score (balanced accuracy, or F1 for "
+                  "extraction tasks) in the five automatically scored reasoning "
+                  "categories; the value charted is our unweighted mean of those five averages, since the paper "
+                  "gives no single overall score. All 20 models were run between May and August 2023, so every point "
+                  "carries the paper's date; open models were limited to 13B parameters or fewer. Rule-application "
+                  "tasks were graded by hand for the three commercial models only (GPT-4: 82.2% correct) and are not "
+                  "in the average. Vals AI runs LegalBench on current models, but its site does not license reuse, "
+                  "so those scores are not reproduced here."),
+    }
+
+
+def build_legal_bar_exam(ctx: dict) -> dict:
+    pts = mark_records([{"d": d, "v": v, "label": label, "org": org} for d, label, org, v, _ in MBE_RESULTS])
+    pts = [{"d": p["d"], "v": p["v"], "label": p["label"], "org": p["org"], "frontier": p["frontier"]}
+           for p in sorted(pts, key=lambda p: (p["d"], p["label"]))]
+    first_above = next(p for p in pts if p["v"] > MBE_HUMAN_AVERAGE)
+    gpt4 = next(p for p in pts if p["label"] == "GPT-4")
+    gpt35 = pts[0]
+    return {
+        "id": "legal-bar-exam", "group": "legal",
+        "title": "AI on the bar exam",
+        "question": "Can AI pass the bar exam?",
+        "answer": (f"On the multiple-choice part of the US bar exam (the MBE), {gpt35['label']} answered "
+                   f"{gpt35['v']:g}% of practice questions correctly in December 2022, below the "
+                   f"{MBE_HUMAN_AVERAGE:g}% average of human test-takers. In March 2023 GPT-4 scored {gpt4['v']:g}%, "
+                   "and its whole Uniform Bar Exam score of about 297 was above the passing mark in every state that "
+                   "uses the exam. A 2024 re-analysis put that score near the 48th percentile of test-takers who "
+                   "passed (15th on the essays), well below the 90th-percentile figure OpenAI reported."),
+        "unit": "%", "axis_label": "Multistate Bar Exam questions answered correctly (%)",
+        "scale": "linear", "format": "pct",
+        "source": src_bar_exam(ctx["fetched"]),
+        "points": pts, "series": [], "trend": None,
+        "milestones": [{"label": f"Average human test-taker ({MBE_HUMAN_AVERAGE:g}%)", "v": MBE_HUMAN_AVERAGE,
+                        "eta": first_above["d"][:7],
+                        "note": f"NCBE-reported average; first passed by {first_above['label']} in this data"}],
+        "headline": {"value": f"{gpt4['v']:g}%",
+                     "text": (f"of multiple-choice bar exam questions answered correctly by GPT-4 in 2023, against a "
+                              f"{MBE_HUMAN_AVERAGE:g}% human average"),
+                     "latest": {"label": gpt4["label"], "v": gpt4["v"], "d": gpt4["d"]}},
+        "notes": ("MBE = Multistate Bar Examination, the 200-question multiple-choice section of the bar exam; random "
+                  "guessing scores 25%. Points are dated when the result was published. The OpenAI models were tested "
+                  "by Daniel Martin Katz and colleagues on NCBE practice questions; GPT-3.5's 50.3% is with the best "
+                  "prompt and settings in their December 2022 paper (averaged over runs, the 2024 paper reports 45.1% for the "
+                  "same model). The Claude figures are Anthropic's own report for 'the multiple choice section of the "
+                  "Bar exam' and its questions were not published, so they are not strictly comparable. GPT-4's "
+                  "about-297 UBE score and the percentile estimates are from Katz et al. and from Eric Martínez's "
+                  "re-analysis. We found no openly licensed, comparable MBE results for models released after "
+                  "mid-2023."),
+    }
+
+
+def build_legal_hallucination(ctx: dict) -> dict:
+    rows = sorted(HALLUCINATION_RATES, key=lambda r: (r[0], r[3], r[1]))
+    pts = [{"d": d, "v": float(v), "label": label, "org": org, "frontier": False} for d, label, org, v, _ in rows]
+    tools = [p for r, p in zip(rows, pts) if r[4] in LEGAL_TOOLS and r[2] != "OpenAI"]
+    chat = [p for r, p in zip(rows, pts) if r[4] not in LEGAL_TOOLS]
+    gpt_same = next(p for p in pts if "same legal research questions" in p["label"])
+    lo, hi = min(p["v"] for p in tools), max(p["v"] for p in tools)
+    order = {r[1]: i for i, r in enumerate(HALLUCINATION_RATES)}
+    best = min(tools, key=lambda p: (p["v"], order[p["label"]]))
+    chat_lo, chat_hi = min(chat, key=lambda p: p["v"]), max(chat, key=lambda p: p["v"])
+    short = lambda p: p["label"].split(",")[0].split(" (")[0]   # noqa: E731
+    return {
+        "id": "legal-hallucination", "group": "legal",
+        "title": "How often AI gets the law wrong",
+        "question": "How often do AI tools make up legal facts?",
+        "answer": (f"Asked direct, checkable questions about real US federal court cases, general AI models tested in a "
+                   f"2024 study gave wrong answers {chat_lo['v']:g}% ({short(chat_lo)}) to {chat_hi['v']:g}% "
+                   f"({short(chat_hi)}) of the time. Legal research tools that look up real sources did better but "
+                   f"were not hallucination-free: in a separate 2024 Stanford test they hallucinated on {lo:g}% to "
+                   f"{hi:g}% of queries, against {gpt_same['v']:g}% for GPT-4 Turbo on the same questions."),
+        "unit": "%", "axis_label": "Answers containing a hallucination (%)",
+        "scale": "linear", "format": "pct",
+        "source": src_hallucination(ctx["fetched"]),
+        "points": pts, "series": [], "trend": None, "milestones": [],
+        "headline": {"value": f"{lo:g}–{hi:g}%",
+                     "text": "of answers from leading AI legal research tools contained a hallucination (2024)",
+                     "latest": {"label": best["label"], "v": best["v"], "d": best["d"]}},
+        "notes": ("Two studies with different questions, so compare systems within a study. Dahl et al. asked four "
+                  "language models questions with known answers about randomly chosen US federal cases (does the "
+                  "case exist, which court decided it, who wrote the majority opinion and so on); the rate is the "
+                  "share of answers that were wrong, pooled over all these reference-based tasks (figure 1; the GPT-4 "
+                  "Turbo model was gpt-4-1106-preview). Magesh et al. put 202 legal research queries to three "
+                  "commercial tools that retrieve real sources and to GPT-4 Turbo (gpt-4-turbo-2024-04-09); a "
+                  "response counts as hallucinated if it contains incorrect information or falsely claims that a "
+                  "source supports it (figure 4). Ask Practical Law AI gave many incomplete answers (refusals or "
+                  "unsupported answers), so it was accurate on only 20% of queries, against 65% for Lexis+ AI, 42% "
+                  "for Westlaw and 49% for GPT-4 Turbo. Points are dated by the paper version used; the vendors' "
+                  "tools have changed since."),
+    }
+
+
+def build_legal_hallucination_cases(ctx: dict) -> dict:
+    rows = read_csv(ctx["paths"]["charlotin_cases"])
+    by_month: dict[str, int] = {}
+    total = lawyers = pro_se = usa = 0
+    for r in rows:
+        d = parse_day(r.get("Date"))
+        if not d:
+            continue
+        total += 1
+        by_month[d[:7]] = by_month.get(d[:7], 0) + 1
+        party = (r.get("Party(ies)") or "").lower()
+        lawyers += "lawyer" in party
+        pro_se += "pro se" in party
+        usa += (r.get("State(s)") or "").strip() == "USA"
+    if total < 100:
+        raise SourceError(f"charlotin_cases: only {total} dated rows")
+    current = ctx["fetched"][:7]   # the running month is partial: leave it out of the monthly points
+    months = sorted(m for m in by_month if m < current)
+    first, last = months[0], months[-1]
+    empty, y, mo = [], int(first[:4]), int(first[5:])
+    while f"{y:04d}-{mo:02d}" <= last:
+        if f"{y:04d}-{mo:02d}" not in by_month:
+            empty.append(f"{y:04d}-{mo:02d}")
+        y, mo = (y + 1, 1) if mo == 12 else (y, mo + 1)
+    pts = [{"d": m, "v": by_month[m], "label": "Court decisions", "org": "", "frontier": False} for m in months]
+    fit = [{"d": f"{p['d']}-15", "v": p["v"]} for p in pts if CASES_FIT[0] <= p["d"] <= CASES_FIT[1]]
+    trend = None
+    if len(fit) >= 6:
+        trend = fit_loglinear(fit, f"{CASES_FIT[0]}-01", extend_years=0.0, end=f"{CASES_FIT[1]}-31",
+                              method=(f"log-linear OLS over monthly counts {fmt_month(CASES_FIT[0] + '-01')} to "
+                                      f"{fmt_month(CASES_FIT[1] + '-01')}, drawn over that window only "
+                                      "(not extended)"))
+        trend["from"], trend["to"] = CASES_FIT[0], trend["to"][:7]   # monthly data: month precision
+    peak = max(pts, key=lambda p: (p["v"], p["d"]))
+    last12 = pts[-12:]
+    avg12 = sum(p["v"] for p in last12) / len(last12)
+    y2024 = [p["v"] for p in pts if p["d"].startswith("2024-")]
+    growth = (f"Through 2024 and 2025 the monthly count grew about {fmt_factor(trend['per_year'])} a year, "
+              f"doubling every {trend['doubling_months']:.1f} months. " if trend else "")
+    pct = lambda n: f"{100 * n / total:.0f}%"   # noqa: E731
+    return {
+        "id": "legal-hallucination-cases", "group": "legal",
+        "title": "Court decisions about AI-hallucinated citations",
+        "question": "How often are lawyers and litigants caught filing made-up AI citations?",
+        "answer": (f"Damien Charlotin's database lists {total:,} court and tribunal decisions in cases where generative "
+                   f"AI produced hallucinated content, most often citations to cases that do not exist; the first is "
+                   f"from {fmt_month(first + '-01')}. {growth}"
+                   f"In the 12 months to {fmt_month(last + '-01')} there were about {avg12:.0f} a month"
+                   + (f", against {sum(y2024) / 12:.0f} a month in 2024" if len(y2024) == 12 else "")
+                   + f". In {pct(pro_se)} of the decisions the material came from people representing themselves and "
+                   f"in {pct(lawyers)} from lawyers; {pct(usa)} are from US courts."),
+        "unit": "decisions", "axis_label": "Court decisions per month", "scale": "log", "format": "int",
+        "source": src_charlotin(ctx["fetched"]),
+        "points": pts, "series": [], "trend": trend, "milestones": [],
+        "headline": {"value": f"{total:,}",
+                     "text": "court decisions so far in cases where AI produced hallucinated content, mostly fake citations",
+                     "latest": {"label": "Busiest month", "v": peak["v"], "d": peak["d"]}},
+        "notes": ("Counts decisions in Damien Charlotin's AI Hallucination Cases Database by decision month, worldwide. "
+                  "The database covers decisions where a court or tribunal found, or implied, that a party relied on "
+                  "hallucinated material (fabricated cases, false quotes, misrepresented authority), plus a few where "
+                  "AI use was alleged but not confirmed; it does not count every fake citation filed. "
+                  + ("The monthly count rose steadily through 2024 and 2025, the window used for the trend. "
+                     if trend and trend["r2"] >= 0.8 and trend["per_year"] > 1 else "")
+                  + "Cases are added "
+                  "as they are found, so the most recent months will rise, and the current month is left out. "
+                  + (f"Months with no decision ({', '.join(fmt_month(m + '-01') for m in empty)}) cannot be shown "
+                     "on the log scale. " if empty else "")
+                  + "The trend line covers only the fit window and is not a forecast."),
+    }
+
 # --------------------------------------------------------------------------- registry + writing
 
 METRICS = [  # display order: (id, builder, required sources, optional sources)
@@ -1057,16 +1374,27 @@ METRICS = [  # display order: (id, builder, required sources, optional sources)
     ("hardware-performance", build_hardware_performance, ["epoch_hardware"], []),
     ("hardware-price-performance", build_hardware_price_performance, ["epoch_hardware"], []),
     ("inference-price", build_inference_price, ["epoch_prices"], []),
+    # legal group (charted on /benchmarks/); curated tables need no download
+    ("legal-bench", build_legal_bench, [], []),
+    ("legal-bar-exam", build_legal_bar_exam, [], []),
+    ("legal-hallucination", build_legal_hallucination, [], []),
+    ("legal-hallucination-cases", build_legal_hallucination_cases, ["charlotin_cases"], []),
 ]
 METRIC_IDS = [m[0] for m in METRICS]
-CONTRACT_KEYS = ["id", "title", "question", "answer", "unit", "axis_label", "scale", "format", "source", "fetched",
+GROUPS = ("general", "legal")
+CONTRACT_KEYS = ["id", "group", "title", "question", "answer", "unit", "axis_label", "scale", "format", "source", "fetched",
                  "points", "series", "trend", "milestones", "headline", "notes"]
 MAX_BYTES = 400_000
+
+
+def group_of(mid: str) -> str:
+    return "legal" if mid.startswith("legal-") else "general"
 
 
 def finalize(doc: dict, fetched: str) -> dict:
     """Order keys per the contract, drop private trend fields, validate."""
     doc = dict(doc)
+    doc["group"] = doc.get("group") or group_of(doc["id"])
     doc["fetched"] = fetched
     doc["trend"] = public_trend(doc.get("trend"))
     out = {k: doc.get(k) for k in CONTRACT_KEYS}
@@ -1078,6 +1406,8 @@ def validate(doc: dict) -> None:
     missing = [k for k in CONTRACT_KEYS if k not in doc]
     if missing:
         raise ValueError(f"{doc.get('id')}: missing keys {missing}")
+    if doc["group"] not in GROUPS:
+        raise ValueError(f"{doc['id']}: bad group {doc['group']!r}")
     if doc["scale"] not in ("log", "linear"):
         raise ValueError(f"{doc['id']}: bad scale")
     if doc["format"] not in ("sci", "pct", "usd", "hours", "int", "float"):
@@ -1086,7 +1416,7 @@ def validate(doc: dict) -> None:
     if n == 0:
         raise ValueError(f"{doc['id']}: no points")
     for p in doc["points"] + [p for s in doc["series"] for p in s["points"]]:
-        if not parse_day(p["d"]) or not isinstance(p["v"], (int, float)) or not math.isfinite(p["v"]):
+        if not point_day(p["d"]) or not isinstance(p["v"], (int, float)) or not math.isfinite(p["v"]):
             raise ValueError(f"{doc['id']}: bad point {p}")
         if doc["scale"] == "log" and p["v"] <= 0:
             raise ValueError(f"{doc['id']}: non-positive value on log scale {p}")
@@ -1149,14 +1479,15 @@ def write_metric(doc: dict) -> str:
 
 
 def write_index() -> list[dict]:
-    """index.json lists every metric file on disk, in display order."""
+    """index.json lists every metric file on disk, in display order: the general group, then the legal group."""
     items = []
     for mid in METRIC_IDS:
         p = OUT_DIR / f"{mid}.json"
         if not p.exists():
             continue
         d = json.loads(p.read_text(encoding="utf-8"))
-        items.append({"id": d["id"], "title": d["title"], "question": d["question"], "headline": d["headline"]})
+        items.append({"id": d["id"], "group": d.get("group") or group_of(d["id"]), "title": d["title"],
+                      "question": d["question"], "headline": d["headline"]})
     text = dumps(items) + "\n"
     path = OUT_DIR / "index.json"
     if not path.exists() or path.read_text(encoding="utf-8") != text:
@@ -1177,7 +1508,7 @@ def run(only: list[str] | None = None, offline: bool = False) -> dict[str, str]:
         if lacking:
             status[mid] = f"failed: source unavailable ({', '.join(lacking)}); kept last file"
             continue
-        day = max(fetched[k] for k in required)
+        day = max((fetched[k] for k in required), default=LEGAL_VERIFIED)   # curated tables: day last checked
         try:
             doc = finalize(builder({"paths": paths, "fetched": day}), day)
             status[mid] = write_metric(doc)

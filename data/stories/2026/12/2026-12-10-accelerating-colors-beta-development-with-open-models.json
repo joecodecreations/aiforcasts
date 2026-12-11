@@ -4,10 +4,16 @@
   "title": "Accelerating Color’s beta development with open models",
   "date": "2026-12-10T00:00:00Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hugging face",
+    "color"
+  ],
+  "summary": "According to Hugging Face, open models are being used to speed up beta work on Color. The post frames the effort as part of broader open-source and open-science AI work.",
+  "key_points": [
+    "Hugging Face describes open models speeding Color’s beta development",
+    "The work is presented under an open-source and open-science push"
+  ],
+  "why_it_matters": "Builders following Color’s beta can see how open models are applied in an active product development cycle.",
   "sources": [
     {
       "url": "https://huggingface.co/blog/color-speech",
@@ -32,6 +38,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:27Z"
 }

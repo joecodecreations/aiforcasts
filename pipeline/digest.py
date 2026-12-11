@@ -4,7 +4,7 @@
     python -m pipeline.digest --month YYYY-MM       # one month
     python -m pipeline.digest --backfill            # every day/month with stories whose digest
                                                     # is missing or out of date
-    options: --provider X  --workers N  --force  --upgrade-fallbacks  --dry-run
+    options: --provider X  --workers N  --spread  --force  --upgrade-fallbacks  --dry-run
              --since YYYY-MM-DD (backfill only)
 
 The story picks are deterministic: `top` and `by_category` (days) and `top` (months) come
@@ -140,7 +140,8 @@ def check_intro(intro, allowed, copy_src, words: tuple[int, int], sents: tuple[i
     return r
 
 
-def ask(chain: ai.Chain, prompt_file: str, payload: dict, schema: dict, validate) -> tuple[dict | None, ai.Provider | None, list[str]]:
+def ask(chain: ai.Chain, prompt_file: str, payload: dict, schema: dict, validate,
+        start: int = 0) -> tuple[dict | None, ai.Provider | None, list[str]]:
     """Call the chain, validate, retry once with the reasons, return (fields, provider, reasons)."""
     system = (PROMPTS / prompt_file).read_text(encoding="utf-8")
     reasons: list[str] = []
@@ -152,7 +153,7 @@ def ask(chain: ai.Chain, prompt_file: str, payload: dict, schema: dict, validate
                          + "; ".join(reasons) + ". Write it again from scratch and fix that. "
                          "Use only numbers from the input and respect every length limit.")
         try:
-            out, provider = chain.complete_json(sys_text, user, schema)
+            out, provider = chain.complete_json(sys_text, user, schema, start=start)
         except ai.AIError as e:
             reasons = [f"provider error: {e}"]
             continue
@@ -199,7 +200,7 @@ def day_fallback(day: str, top_stories: list[dict], n_total: int, n_cats: int) -
 
 
 def build_day(day: str, stories: list[dict], chain: ai.Chain, force=False, upgrade=False,
-              dry_run=False) -> str:
+              dry_run=False, start: int = 0) -> str:
     path = DAY_DIR / f"{day}.json"
     top, by_cat = day_picks(stories)
     old = read_json(path)
@@ -223,7 +224,7 @@ def build_day(day: str, stories: list[dict], chain: ai.Chain, force=False, upgra
         payload = {"stories": [{"headline": title_of(s), "category": s.get("category"),
                                 "summary": text_of(s)} for s in top_stories],
                    "stories_tracked_today": len(stories)}
-        fields, provider, reasons = ask(chain, "digest_day.md", payload, DAY_SCHEMA, validate)
+        fields, provider, reasons = ask(chain, "digest_day.md", payload, DAY_SCHEMA, validate, start)
     if fields is None:
         fields = day_fallback(day, top_stories, len(stories), len(by_cat))
         ai_info = None
@@ -303,7 +304,7 @@ def month_fallback(month: str, stories: list[dict]) -> dict:
 
 
 def build_month(month: str, stories: list[dict], chain: ai.Chain, force=False, upgrade=False,
-                dry_run=False) -> str:
+                dry_run=False, start: int = 0) -> str:
     path = MONTH_DIR / f"{month}.json"
     r = ranked(stories)
     top = [s["id"] for s in r[:MONTH_TOP]]
@@ -333,7 +334,7 @@ def build_month(month: str, stories: list[dict], chain: ai.Chain, force=False, u
         payload = {"month": fmt_month(month), "stories_tracked": len(stories),
                    "stories": [{"id": s["id"], "headline": title_of(s), "category": s.get("category"),
                                 "summary": ai.truncate_sentences(text_of(s), 60)} for s in pool]}
-        fields, provider, reasons = ask(chain, "digest_month.md", payload, month_schema(), validate)
+        fields, provider, reasons = ask(chain, "digest_month.md", payload, month_schema(), validate, start)
     if fields is None:
         fields = month_fallback(month, stories)
         ai_info = None
@@ -361,6 +362,8 @@ def main(argv=None) -> int:
     ap.add_argument("--since", help="with --backfill: only days/months from this date on")
     ap.add_argument("--provider")
     ap.add_argument("--workers", type=int, default=1)
+    ap.add_argument("--spread", action="store_true",
+                    help="rotate jobs across all usable providers (each still falls back to the others)")
     ap.add_argument("--force", action="store_true", help="rewrite even if the story picks did not change")
     ap.add_argument("--upgrade-fallbacks", action="store_true",
                     help="rewrite digests that were made without AI when an AI provider is available")
@@ -392,13 +395,14 @@ def main(argv=None) -> int:
 
     def run(job):
         kind, key = job
+        start = jobs.index(job) if a.spread else 0
         if kind == "day":
             if not by_day.get(key):
                 return job, "no stories"
-            return job, build_day(key, by_day[key], chain, a.force, a.upgrade_fallbacks, a.dry_run)
+            return job, build_day(key, by_day[key], chain, a.force, a.upgrade_fallbacks, a.dry_run, start)
         if not by_month.get(key):
             return job, "no stories"
-        return job, build_month(key, by_month[key], chain, a.force, a.upgrade_fallbacks, a.dry_run)
+        return job, build_month(key, by_month[key], chain, a.force, a.upgrade_fallbacks, a.dry_run, start)
 
     t0 = time.time()
     counts: dict[str, int] = defaultdict(int)

@@ -4,10 +4,17 @@
   "title": "The New York Times warns photographers not to update Photoshop over AI features",
   "date": "2026-11-25T21:18:02Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "the new york times",
+    "photoshop",
+    "the verge"
+  ],
+  "summary": "The New York Times has advised its photographers against updating Photoshop because of new AI features, according to The Verge. The newsroom wants to avoid having AI metadata accidentally attached to its images.",
+  "key_points": [
+    "The New York Times told photographers to hold off on updating Photoshop",
+    "The publication wants to prevent AI metadata from being added to photos by mistake"
+  ],
+  "why_it_matters": "Newsrooms and visual journalists must weigh software updates carefully when built-in AI tools can alter image metadata.",
   "sources": [
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
@@ -30,6 +37,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:15Z"
 }

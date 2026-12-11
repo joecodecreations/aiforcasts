@@ -3,11 +3,16 @@
   "slug": "objections-to-ai",
   "title": "Objections to \"AI\"",
   "date": "2026-12-02T14:34:39Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "eugen rochko"
+  ],
+  "summary": "According to Eugen Rochko, a document gathers objections to \"AI\" so the same arguments need not be repeated each time.",
+  "key_points": [
+    "Eugen Rochko published a document titled Objections to \"AI\"",
+    "The piece is meant to shorten repeated arguments on the topic"
+  ],
+  "why_it_matters": "People debating AI can point to a fixed set of objections instead of restating them each time.",
   "sources": [
     {
       "url": "https://eugenrochko.com/robots",
@@ -30,6 +35,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:08Z"
 }

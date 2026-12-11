@@ -1,13 +1,20 @@
 {
   "id": "s-b5c44bff1a21",
   "slug": "designing-deep-learning-models-that-require-less-memory-and-power-when",
-  "title": "Designing deep-learning models that require less memory and power when deployed",
+  "title": "Designing deep-learning models that need less memory and power",
   "date": "2026-12-09T05:00:00Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "network-of-theseus",
+    "mit"
+  ],
+  "summary": "MIT News and Tech Xplore report a training method called Network of Theseus that aims to make compact AI models perform like larger ones. It gradually moves the larger network’s internal behavior into the smaller model while keeping that behavior intact, so deployed systems can use less memory and power.",
+  "key_points": [
+    "Network of Theseus transfers a large model’s internals into a smaller one",
+    "The transfer is incremental and meant to preserve functionality",
+    "Target deployments need less memory and power"
+  ],
+  "why_it_matters": "Builders can run capable models on tighter memory and power budgets at deployment time.",
   "sources": [
     {
       "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
@@ -39,6 +46,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:01Z"
 }

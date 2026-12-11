@@ -1,13 +1,22 @@
 {
   "id": "s-315b1944e606",
   "slug": "artex-ai-autonomous-penetration-testing-system",
-  "title": "Artex: AI autonomous penetration testing system",
+  "title": "ARTEX launches as a self-hosted AI penetration testing system",
   "date": "2026-12-11T00:31:36Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "artex",
+    "baarai",
+    "autumn-27",
+    "github",
+    "agpl-3.0"
+  ],
+  "summary": "A GitHub repository from BaaRai hosts ARTEX, an autonomous AI penetration testing system released under the AGPL-3.0 license. The self-hosted, model-agnostic tool produces evidence-backed security findings and serves as a community continuation of the Autumn-27/ARTEX project.",
+  "key_points": [
+    "ARTEX is a self-hosted, model-agnostic autonomous penetration testing tool on GitHub",
+    "Maintained by BaaRai under AGPL-3.0, it continues the Autumn-27/ARTEX project with evidence-backed findings"
+  ],
+  "why_it_matters": "Open-source autonomous penetration testing tools give security teams self-hosted options for finding vulnerabilities without locking into a single AI model.",
   "sources": [
     {
       "url": "https://github.com/BaaRai/ARTEX",
@@ -30,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:30Z"
 }

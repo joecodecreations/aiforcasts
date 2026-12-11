@@ -1,13 +1,18 @@
 {
   "id": "s-f2c3146b2807",
   "slug": "looks-like-the-intelligence-explosion-will-happen-in-2027-after-all",
-  "title": "Looks like the intelligence explosion will happen in 2027 after all",
+  "title": "LessWrong post argues an intelligence explosion could happen in 2027",
   "date": "2026-12-09T13:08:53Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "lesswrong"
+  ],
+  "summary": "A post on LessWrong argues that an intelligence explosion could occur in 2027. The authors published the analysis quickly due to what they consider an urgent topic, while noting that their modeling could contain some errors.",
+  "key_points": [
+    "A LessWrong post projects that an intelligence explosion may take place in 2027",
+    "The authors acknowledge potential modeling errors while emphasizing the urgency of publishing their work"
+  ],
+  "why_it_matters": "Forecasts of rapid AI capability growth in 2027 fuel ongoing debate among safety researchers and policymakers over timelines and preparedness.",
   "sources": [
     {
       "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
@@ -30,6 +35,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:05Z"
 }

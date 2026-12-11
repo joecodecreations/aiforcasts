@@ -6,11 +6,18 @@
   "category": "companies",
   "tags": [
     "openai",
-    "gpt-6"
+    "astra-6.2",
+    "sol-6.2",
+    "gpt-6",
+    "gpt-6.2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to micjm, OpenAI’s Astra 6.2 and Sol 6.2 releases drew sharp criticism. The analysis argues the models look tuned for lower cost, with output tokens and reasoning tokens per task falling. A chart compares high-level cost from GPT-6 to GPT 6.2 against rival models.",
+  "key_points": [
+    "Astra 6.2 and Sol 6.2 drew criticism after release",
+    "micjm says output and reasoning tokens per task fell",
+    "Cost shifts from GPT-6 to GPT 6.2 are charted"
+  ],
+  "why_it_matters": "Lower tokens per task can reshape OpenAI spend for teams on GPT-6.2 variants.",
   "sources": [
     {
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
@@ -29,6 +36,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:58Z"
 }

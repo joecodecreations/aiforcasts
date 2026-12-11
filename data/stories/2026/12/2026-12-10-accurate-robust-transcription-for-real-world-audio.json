@@ -1,15 +1,21 @@
 {
   "id": "s-2ec9060bd953",
   "slug": "accurate-robust-transcription-for-real-world-audio",
-  "title": "Accurate, robust transcription for real-world audio",
+  "title": "Google DeepMind details Gemini Transcribe 1 and Live 1 for real-world audio",
   "date": "2026-12-10T17:06:40Z",
   "category": "models",
   "tags": [
-    "gemini"
+    "google deepmind",
+    "gemini transcribe 1",
+    "gemini transcribe live 1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind highlighted Gemini Transcribe 1 and Live 1 for accurate, robust transcription of real-world audio. The lab says the models provide more accurate streaming for voice agents, batch transcription lasting up to 8 hours, and support for 1,000-term biasing.",
+  "key_points": [
+    "Google DeepMind introduced Gemini Transcribe 1 and Live 1 for real-world audio",
+    "The release supports higher-accuracy voice-agent streaming and 8-hour batch transcription",
+    "Users can apply 1,000-term biasing to improve transcription accuracy"
+  ],
+  "why_it_matters": "Teams handling long recordings or specialized terminology gain audio models built for real-world transcription and live voice agents.",
   "sources": [
     {
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -34,6 +40,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:40Z"
 }

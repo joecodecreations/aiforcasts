@@ -1,16 +1,20 @@
 {
   "id": "s-2fab1b5d17b3",
   "slug": "amazon-ergo-a-fast-cost-effective-open-weights-model",
-  "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "title": "Amazon Ergo is a fast, cost-effective open-weights model",
   "date": "2026-12-01T17:52:30Z",
   "category": "open-source",
   "tags": [
     "amazon",
-    "open-weights"
+    "ergo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Amazon presents Ergo as a frontier open-weights model that is quick and inexpensive to run for software engineering and agent-style workflows.",
+  "key_points": [
+    "Amazon calls Ergo a frontier open-weights model",
+    "It is pitched as fast and cost-effective",
+    "Target uses include software engineering and agentic workflows"
+  ],
+  "why_it_matters": "Developers building coding agents get a new open-weights option pitched for speed and cost.",
   "sources": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -33,6 +37,11 @@
   },
   "importance": 67,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:08Z"
 }

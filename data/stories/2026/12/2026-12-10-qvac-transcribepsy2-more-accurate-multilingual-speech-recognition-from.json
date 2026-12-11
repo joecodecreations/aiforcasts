@@ -1,15 +1,20 @@
 {
   "id": "s-2a964702e794",
   "slug": "qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-from",
-  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "title": "QVAC introduces TranscribePsy2 for multilingual speech recognition",
   "date": "2026-12-10T09:18:08Z",
-  "category": "hardware",
+  "category": "models",
   "tags": [
-    "hugging-face"
+    "qvac",
+    "transcribepsy2",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "QVAC published a blog post on Hugging Face introducing TranscribePsy2, a multilingual speech recognition system. According to the Hugging Face post, the release aims to improve transcription accuracy across hardware ranging from mobile phones to GPUs.",
+  "key_points": [
+    "QVAC released a blog post on Hugging Face detailing TranscribePsy2",
+    "The system targets improved multilingual speech recognition from phones to GPUs"
+  ],
+  "why_it_matters": "More accurate speech recognition that runs across both phones and GPUs makes voice tools easier to deploy on consumer devices and servers alike.",
   "sources": [
     {
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -34,6 +39,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:42Z"
 }

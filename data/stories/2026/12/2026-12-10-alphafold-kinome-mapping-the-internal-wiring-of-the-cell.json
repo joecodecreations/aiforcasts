@@ -1,15 +1,21 @@
 {
   "id": "s-309d0c9ecfc1",
   "slug": "alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "title": "DeepMind releases AlphaFold Kinome for cellular signaling",
   "date": "2026-12-10T14:04:16Z",
   "category": "biology",
   "tags": [
-    "alphafold"
+    "alphafold kinome",
+    "alphafold 3",
+    "google deepmind"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind introduced AlphaFold Kinome, a molecular biology model built on AlphaFold 3. It forecasts how kinases turn proteins on and off to chart cellular signaling.",
+  "key_points": [
+    "AlphaFold Kinome is built on AlphaFold 3",
+    "The model forecasts kinase control of protein activity",
+    "It is meant to chart cellular signaling"
+  ],
+  "why_it_matters": "Gives biologists a model for tracing how cells flip protein signals on and off.",
   "sources": [
     {
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -34,6 +40,11 @@
   },
   "importance": 73,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:15Z"
 }

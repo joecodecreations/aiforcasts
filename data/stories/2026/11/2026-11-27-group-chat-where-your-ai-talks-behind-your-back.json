@@ -1,15 +1,19 @@
 {
   "id": "s-48b0d8d3f8ca",
   "slug": "group-chat-where-your-ai-talks-behind-your-back",
-  "title": "Group chat where your AI talks behind your back",
+  "title": "Prompt asks ChatGPT to simulate an AI group chat about the user",
   "date": "2026-11-27T06:44:34Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "whatsapp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on construct22.com highlights a prompt that asks ChatGPT to reveal a fictional WhatsApp group where AI models gossip about the user. According to the site, the generated conversation reflects the information the model has accumulated about the person.",
+  "key_points": [
+    "The construct22.com post describes prompting ChatGPT to imagine an AI gossip group on WhatsApp",
+    "The output reflects what ChatGPT knows about the user, according to construct22.com"
+  ],
+  "why_it_matters": "Creative prompts can surface how much personal context AI assistants retain and use in their responses.",
   "sources": [
     {
       "url": "https://construct22.com/",
@@ -28,6 +32,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:26Z"
 }

@@ -1,13 +1,20 @@
 {
   "id": "s-3e30621eb1a8",
   "slug": "vibecoding-an-inference-chip",
-  "title": "Vibecoding an inference chip",
+  "title": "Coding agents write 3 million lines for an FPGA inference chip",
   "date": "2026-11-20T18:15:16Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "fpga",
+    "llm"
+  ],
+  "summary": "A write-up on ankitg.me describes coding agents that produced 3 million lines of code to build and tune LLM inference on an FPGA. The project used agent-driven programming to stand up chip-level software for serving large language models.",
+  "key_points": [
+    "Agents produced 3 million lines of code",
+    "Work targeted LLM inference on FPGA hardware",
+    "Account published on ankitg.me"
+  ],
+  "why_it_matters": "Agent-authored FPGA inference stacks may speed how teams prototype custom AI silicon software.",
   "sources": [
     {
       "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
@@ -30,6 +37,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:06Z"
 }

@@ -1,13 +1,19 @@
 {
   "id": "s-9d9e2c9f2c65",
   "slug": "ai-is-giving-everyone-the-same-advice",
-  "title": "AI is giving everyone the same advice",
+  "title": "Study finds AI chatbots often give the same everyday advice",
   "date": "2026-11-20T16:58:05Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "a90"
+  ],
+  "summary": "An a90 experiment queried 65 AI systems on everyday questions a total of 127,918 times. In 73 of 100 cases, the systems pointed people to the same book. The project publishes every answer and explains how others can repeat the test.",
+  "key_points": [
+    "65 AI systems were queried 127,918 times",
+    "73 of 100 answers pointed to the same book",
+    "a90 published the full answer set"
+  ],
+  "why_it_matters": "Convergent chatbot advice can shrink the range of guidance people receive on common questions.",
   "sources": [
     {
       "url": "https://a90.com/experiments/same-advice/",
@@ -30,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:06Z"
 }

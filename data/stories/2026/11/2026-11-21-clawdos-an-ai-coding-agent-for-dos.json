@@ -1,15 +1,20 @@
 {
   "id": "s-56c8c69722c8",
   "slug": "clawdos-an-ai-coding-agent-for-dos",
-  "title": "ClawDOS – An AI coding agent for DOS",
+  "title": "ClawDOS brings an AI chat and coding agent to DOS",
   "date": "2026-11-21T05:38:01Z",
   "category": "products",
   "tags": [
-    "ibm"
+    "clawdos",
+    "dos",
+    "ibm pc 5160"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ClawDOS is an AI chat and coding harness built for DOS, according to the project. It runs on a real IBM PC 5160 powered by an 8088 processor at 4.77 MHz.",
+  "key_points": [
+    "ClawDOS provides an AI chat and coding agent interface for DOS",
+    "The tool operates on an IBM PC 5160 with an 8088 processor running at 4.77 MHz"
+  ],
+  "why_it_matters": "Running modern AI coding workflows on vintage hardware shows how lightweight agent harnesses can extend to constrained computing environments.",
   "sources": [
     {
       "url": "http://ricapar.net/ClawDOS/",
@@ -28,6 +33,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:07Z"
 }

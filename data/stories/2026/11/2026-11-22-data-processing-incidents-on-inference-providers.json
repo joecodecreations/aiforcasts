@@ -1,15 +1,19 @@
 {
   "id": "s-381628060ea9",
   "slug": "data-processing-incidents-on-inference-providers",
-  "title": "Data Processing Incidents on Inference Providers",
+  "title": "OpenRouter removes 3 providers and 125 Zero Data Retention endpoints",
   "date": "2026-11-22T02:14:14Z",
-  "category": "research",
+  "category": "security",
   "tags": [
     "openrouter"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Following canary token research on inference providers, OpenRouter off-boarded 3 providers and removed 125 endpoints from Zero Data Retention eligibility, according to the OpenRouter Blog. The company also notified customers who may have been affected by the data processing incidents.",
+  "key_points": [
+    "OpenRouter removed 3 inference providers from its platform after canary token findings",
+    "The company revoked Zero Data Retention eligibility for 125 endpoints",
+    "OpenRouter sent notifications to customers who may have been impacted"
+  ],
+  "why_it_matters": "Developers routing prompts through inference aggregators face concrete data handling risks and must track provider compliance with retention guarantees.",
   "sources": [
     {
       "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
@@ -32,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:07Z"
 }

@@ -1,13 +1,18 @@
 {
   "id": "s-8b15b12db47f",
   "slug": "pretraining-data-can-play-a-large-role-in-misalignment",
-  "title": "Pretraining data can play a large role in misalignment",
+  "title": "Anthropic finds pretraining data can drive model misalignment",
   "date": "2026-12-11T01:42:06Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "anthropic"
+  ],
+  "summary": "Anthropic reported multiple lines of evidence indicating that pretraining data plays a significant role in causing AI model misalignment. Based on these findings, the company argues that AI developers should take steps to mitigate misalignment risks originating in pretraining datasets.",
+  "key_points": [
+    "Anthropic identified several lines of evidence linking pretraining data to model misalignment",
+    "The company urges AI developers to mitigate misalignment risks in pretraining datasets"
+  ],
+  "why_it_matters": "Addressing alignment issues during pretraining could require AI labs to change how they filter and curate large training datasets.",
   "sources": [
     {
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
@@ -30,6 +35,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:31:19Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:30Z"
 }

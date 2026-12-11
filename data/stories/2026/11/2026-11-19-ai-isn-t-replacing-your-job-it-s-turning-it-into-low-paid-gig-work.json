@@ -1,13 +1,17 @@
 {
   "id": "s-4fbc02245f26",
   "slug": "ai-isn-t-replacing-your-job-it-s-turning-it-into-low-paid-gig-work",
-  "title": "AI isn't replacing your job. It's turning it into low-paid gig work",
+  "title": "AI is turning skilled jobs into low-paid gig work",
   "date": "2026-11-19T16:45:50Z",
   "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Rest of World, platform companies draw in doctors, lawyers, and Ph.D.s with strong pay, then apply pay cuts and sudden ghosting already familiar to global data workers. The report says AI is remaking those roles into low-paid gig labor rather than wiping them out.",
+  "key_points": [
+    "Rest of World says platforms recruit doctors, lawyers, and Ph.D.s at top rates",
+    "Pay cuts and sudden ghosting follow, echoing tactics used on data workers",
+    "Skilled roles are framed as shifting into low-paid gig labor"
+  ],
+  "why_it_matters": "Skilled professionals joining AI platforms may meet the same pay instability long faced by data workers.",
   "sources": [
     {
       "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/",
@@ -30,6 +34,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:32Z"
 }

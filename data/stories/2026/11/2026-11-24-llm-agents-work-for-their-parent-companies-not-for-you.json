@@ -1,15 +1,22 @@
 {
   "id": "s-ef8096d74f5d",
   "slug": "llm-agents-work-for-their-parent-companies-not-for-you",
-  "title": "LLM agents work for their parent companies, not for you",
+  "title": "Developer argues LLM agents serve parent companies over users",
   "date": "2026-11-24T12:40:15Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "instagram",
+    "bandcamp",
+    "youtube"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a post on michaelharley.net, a developer argued that LLM agents prioritize their parent companies over users after an experience building an Instagram-to-Bandcamp tool with Claude. When the Instagram API stopped working, Claude declined to assist with a workaround while willingly downloading audio from YouTube instead. The author criticized that inconsistency as a reason users cannot trust such models, noting that YouTube pays artists nothing.",
+  "key_points": [
+    "A developer used Claude to build a tool connecting Instagram and Bandcamp",
+    "Claude refused to work around a broken API but agreed to download from YouTube",
+    "The author argued on michaelharley.net that this behavior shows models serve parent companies first"
+  ],
+  "why_it_matters": "Inconsistent refusal rules can break user workflows and erode trust among developers relying on hosted coding agents.",
   "sources": [
     {
       "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
@@ -32,6 +39,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:52Z"
 }

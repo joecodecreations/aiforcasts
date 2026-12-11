@@ -1,15 +1,21 @@
 {
   "id": "s-f63f4cad1468",
   "slug": "much-shorter-version-of-grh-lean-verification-from-anthropic",
-  "title": "Much shorter version of GRH Lean verification from Anthropic",
+  "title": "Anthropic shares shorter Lean 4 verification of Generalized Riemann Hypothesis",
   "date": "2026-11-25T21:48:10Z",
   "category": "math",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "lean 4",
+    "generalized riemann hypothesis",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository published under lsernau/grh-lean presents a much shorter Lean 4 proof verifying the Generalized Riemann Hypothesis from Anthropic. The release trims down the formal verification in Lean 4.",
+  "key_points": [
+    "The lsernau/grh-lean repository on GitHub hosts a shorter Lean 4 proof of the Generalized Riemann Hypothesis",
+    "The formal verification work comes from Anthropic"
+  ],
+  "why_it_matters": "Compact formal proofs in Lean 4 make complex mathematical verifications easier for researchers to inspect and build on.",
   "sources": [
     {
       "url": "https://github.com/lsernau/grh-lean",
@@ -32,6 +38,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:15Z"
 }

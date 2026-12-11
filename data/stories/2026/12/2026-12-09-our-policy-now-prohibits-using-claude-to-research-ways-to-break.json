@@ -1,16 +1,19 @@
 {
   "id": "s-028d5d75929c",
   "slug": "our-policy-now-prohibits-using-claude-to-research-ways-to-break",
-  "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+  "title": "Anthropic bars Claude from research on breaking cryptography",
   "date": "2026-12-09T06:18:25Z",
   "category": "security",
   "tags": [
-    "claude",
-    "anthropic"
+    "anthropic",
+    "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says its policy now forbids using Claude to research methods for breaking cryptography. The company describes itself as focused on building reliable, interpretable, and steerable AI systems.",
+  "key_points": [
+    "Anthropic forbids using Claude to research cryptography-breaking methods",
+    "The change is stated in an Anthropic policy update"
+  ],
+  "why_it_matters": "The limit curbs how builders and researchers can use Claude for cryptography-related security work.",
   "sources": [
     {
       "url": "https://www.anthropic.com/legal/aup",
@@ -29,6 +32,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:01Z"
 }

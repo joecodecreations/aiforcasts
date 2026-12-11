@@ -1,16 +1,20 @@
 {
   "id": "s-15bdad2e1628",
   "slug": "cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer",
-  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "title": "CellGemma helps accelerate discovery of new cancer therapies",
   "date": "2026-12-02T08:41:23Z",
   "category": "biology",
   "tags": [
-    "google",
-    "deepmind"
+    "cellgemma",
+    "google deepmind"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind introduced CellGemma, an open biological foundation model built to speed cancer research. It forecasts how human cells respond to varied treatments.",
+  "key_points": [
+    "CellGemma is an open biological foundation model from Google DeepMind",
+    "It predicts how human cells respond to diverse treatments",
+    "The stated goal is faster discovery of new cancer therapies"
+  ],
+  "why_it_matters": "Cancer researchers get an open model that forecasts cellular responses to candidate treatments.",
   "sources": [
     {
       "url": "https://deepmind.google/models/gemma/cellgemma/",
@@ -33,6 +37,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:08Z"
 }

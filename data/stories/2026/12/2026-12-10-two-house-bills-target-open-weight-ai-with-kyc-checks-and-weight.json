@@ -5,14 +5,19 @@
   "date": "2026-12-10T18:59:11Z",
   "category": "policy",
   "tags": [
-    "open-weights",
+    "us house",
     "qwen",
     "deepseek",
-    "hugging-face"
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, two bipartisan U.S. House bills would restrict open-weight AI with KYC checks and bans on releasing weights. The measures would allow fines of up to $10 million per day on U.S. weight releases and $10,000 fines for users who download Qwen or DeepSeek from Hugging Face without ID.",
+  "key_points": [
+    "Two bipartisan House bills would target open-weight AI",
+    "Proposals include KYC checks and bans on releasing weights",
+    "U.S. weight releases could face fines up to $10 million per day",
+    "Users could face $10,000 fines for ID-free Qwen or DeepSeek downloads"
+  ],
+  "why_it_matters": "The bills would change how U.S. labs release open weights and how users obtain models such as Qwen and DeepSeek.",
   "sources": [
     {
       "url": "https://twitter.com/superalesha/status/2130956967006908910",
@@ -35,6 +40,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:35Z"
 }

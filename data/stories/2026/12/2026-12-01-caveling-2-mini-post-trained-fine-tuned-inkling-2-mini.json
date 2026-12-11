@@ -1,15 +1,23 @@
 {
   "id": "s-5275c82aad4f",
   "slug": "caveling-2-mini-post-trained-fine-tuned-inkling-2-mini",
-  "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+  "title": "Caveling-2-Mini fine-tunes Inkling-2-Mini for fewer reasoning tokens",
   "date": "2026-12-01T21:20:01Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "caveling-2-mini",
+    "inkling-2-mini",
+    "caveman",
+    "apache-2.0"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Caveman released Caveling-2-Mini, a fine-tuned take on Inkling-2-Mini that uses 43.1% fewer reasoning tokens while reaching 100.5% of the base model's accuracy at xhigh effort. Only 168 attention tensors were fine-tuned, and the weights are open under Apache-2.0.",
+  "key_points": [
+    "Caveling-2-Mini is a post-trained fine-tune of Inkling-2-Mini",
+    "It uses 43.1% fewer reasoning tokens at 100.5% of base accuracy at xhigh effort",
+    "Training touched only 168 attention tensors",
+    "Weights are open under Apache-2.0"
+  ],
+  "why_it_matters": "Teams can adopt an open-weight mini model that keeps accuracy while spending fewer reasoning tokens.",
   "sources": [
     {
       "url": "https://caveman.so/news/introducing-caveling-2-mini",
@@ -32,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:08Z"
 }

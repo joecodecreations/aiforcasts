@@ -1,13 +1,22 @@
 {
   "id": "s-8ee50572f79b",
   "slug": "porting-rockbox-to-an-undocumented-9-aliexpress-yp3-mp3-player-with-llms",
-  "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+  "title": "Developer ports Rockbox to $9 Aliexpress YP3 MP3 player using LLMs",
   "date": "2026-11-24T06:22:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "rockbox",
+    "aliexpress",
+    "yp3",
+    "sansa e200"
+  ],
+  "summary": "A post on Jayden’s Blog describes using LLMs to port Rockbox, a custom firmware project for MP3 players and iPods, to an undocumented $9 YP3 MP3 player from Aliexpress. The author recalled that installing Rockbox on a Sansa E200 was an early turning point that shaped their career. The project applies language models to bring custom firmware to inexpensive, undocumented hardware.",
+  "key_points": [
+    "Jayden’s Blog documented porting Rockbox firmware to a $9 Aliexpress YP3 MP3 player with LLMs",
+    "Rockbox is a custom firmware project for MP3 players and iPods",
+    "The author cited flashing Rockbox onto a Sansa E200 as an early career influence"
+  ],
+  "why_it_matters": "Using LLMs to port firmware to undocumented hardware lowers the barrier for hobbyists and engineers working on low-cost embedded devices.",
   "sources": [
     {
       "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
@@ -26,6 +35,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:52Z"
 }

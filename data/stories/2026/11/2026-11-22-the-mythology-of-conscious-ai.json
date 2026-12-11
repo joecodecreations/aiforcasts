@@ -1,13 +1,18 @@
 {
   "id": "s-528d6924cf9a",
   "slug": "the-mythology-of-conscious-ai",
-  "title": "The Mythology of Conscious AI",
+  "title": "Essay argues consciousness belongs to life rather than computation",
   "date": "2026-11-22T02:10:02Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "noema"
+  ],
+  "summary": "An essay published by NOEMA argues that consciousness is more likely a property of living organisms than of computation. According to NOEMA, building AI systems that are conscious, or even appear conscious, is a bad idea.",
+  "key_points": [
+    "NOEMA argues that consciousness is more likely tied to life than to computation",
+    "The essay cautions against developing AI that is conscious or seems conscious"
+  ],
+  "why_it_matters": "Debates over AI consciousness influence how developers design user-facing personas and how policymakers evaluate claims about machine sentience.",
   "sources": [
     {
       "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
@@ -30,6 +35,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:07Z"
 }

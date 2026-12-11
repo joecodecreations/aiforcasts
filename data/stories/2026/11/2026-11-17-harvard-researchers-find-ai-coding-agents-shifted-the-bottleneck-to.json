@@ -4,10 +4,16 @@
   "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
   "date": "2026-11-17T21:16:12Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "harvard"
+  ],
+  "summary": "A Harvard study finds AI coding agents lifted code output 30 percent while completed work did not rise in a measurable way. Moving changes through review took 49 percent longer, ComplexDiscovery reports.",
+  "key_points": [
+    "AI coding agents raised code output 30 percent",
+    "Finished work showed no measurable increase",
+    "Review throughput slowed by 49 percent"
+  ],
+  "why_it_matters": "Teams using coding agents may need more review capacity as generation outruns approval.",
   "sources": [
     {
       "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
@@ -30,6 +36,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:31:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:36Z"
 }

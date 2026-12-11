@@ -1,16 +1,20 @@
 {
   "id": "s-e76431827bf2",
   "slug": "how-much-water-and-electricity-does-ai-use",
-  "title": "How much water and electricity does AI use?",
+  "title": "OpenAI publishes estimates of water and electricity used by ChatGPT and Codex",
   "date": "2026-12-09T21:02:22Z",
-  "category": "products",
+  "category": "research",
   "tags": [
+    "openai",
     "chatgpt",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published new research estimating the electricity, water, and emissions required to process ChatGPT and Codex queries. The report outlines the company's findings alongside its methodology and the limits of its estimates.",
+  "key_points": [
+    "OpenAI estimated energy, water, and emissions for ChatGPT and Codex queries",
+    "The publication details the research findings, methodology, and limitations"
+  ],
+  "why_it_matters": "Public resource estimates give enterprises, regulators, and researchers concrete data on the environmental footprint of AI queries.",
   "sources": [
     {
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
@@ -35,6 +39,11 @@
   },
   "importance": 75,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:04Z"
 }

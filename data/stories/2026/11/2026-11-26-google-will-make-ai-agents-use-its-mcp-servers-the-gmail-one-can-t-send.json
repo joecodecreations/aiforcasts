@@ -1,16 +1,23 @@
 {
   "id": "s-6f6a6b07f17a",
   "slug": "google-will-make-ai-agents-use-its-mcp-servers-the-gmail-one-can-t-send",
-  "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+  "title": "Google will require AI agents to use its MCP servers for Workspace",
   "date": "2026-11-26T09:44:23Z",
   "category": "products",
   "tags": [
     "google",
+    "gmail",
+    "drive",
+    "workspace",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google plans to require AI agents to access Gmail, Drive and other Workspace apps only through its own MCP servers starting in February 2027. techstackups.com reports on the rule’s limits, including that the Gmail MCP server cannot send email, and on steps to take before the deadline.",
+  "key_points": [
+    "From February 2027, agents must use Google MCP for Workspace access",
+    "Gmail, Drive and other Workspace apps fall under the rule",
+    "The Gmail MCP server cannot send email"
+  ],
+  "why_it_matters": "Agent builders must reroute Workspace integrations to Google MCP before the February 2027 deadline.",
   "sources": [
     {
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
@@ -33,6 +40,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:58Z"
 }

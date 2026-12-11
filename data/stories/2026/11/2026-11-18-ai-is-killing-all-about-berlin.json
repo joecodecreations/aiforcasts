@@ -3,11 +3,17 @@
   "slug": "ai-is-killing-all-about-berlin",
   "title": "AI is killing All About Berlin",
   "date": "2026-11-18T06:47:26Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "all about berlin"
+  ],
+  "summary": "According to nicolasbouliane.com, the creator behind All About Berlin says material from the site was used to train AI systems. Those same systems are now doing work that undercuts the project that supplied the training data.",
+  "key_points": [
+    "All About Berlin's creator says site material trained AI systems",
+    "Those systems are now undercutting the original project",
+    "Account published on nicolasbouliane.com"
+  ],
+  "why_it_matters": "Publishers risk losing livelihood when models trained on their work compete with them.",
   "sources": [
     {
       "url": "https://nicolasbouliane.com/blog/death-by-ai",
@@ -26,6 +32,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:31:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:36Z"
 }

@@ -3,14 +3,20 @@
   "slug": "reconstructing-molecular-structures-with-ai",
   "title": "Reconstructing molecular structures with AI",
   "date": "2026-12-10T08:00:00Z",
-  "category": "models",
+  "category": "biology",
   "tags": [
     "openai",
-    "gpt-6.2"
+    "ligo biosciences",
+    "cryoanalysisbench",
+    "gpt-6.2 astra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to OpenAI, the company partnered with Ligo Biosciences to create CryoAnalysisBench, a benchmark evaluating AI performance across 100 cryo-EM tasks. In testing, GPT-6.2 Astra reached expert-level accuracy when reconstructing certain simpler molecular structures.",
+  "key_points": [
+    "CryoAnalysisBench was created jointly by OpenAI and Ligo Biosciences to evaluate AI systems",
+    "The benchmark contains 100 cryo-EM tasks focused on molecular structure reconstruction",
+    "On certain simpler structures, GPT-6.2 Astra achieved results comparable to human experts"
+  ],
+  "why_it_matters": "Evaluating AI models on standardized cryo-EM benchmarks helps researchers measure whether automated systems can reliably assist with molecular structure analysis.",
   "sources": [
     {
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -35,6 +41,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:42Z"
 }

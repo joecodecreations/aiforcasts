@@ -1,16 +1,20 @@
 {
   "id": "s-81ecb7742efe",
   "slug": "nariq-bf16-level-qwen3-8-27b-in-a-10-gb-file",
-  "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+  "title": "NariQ packages Qwen3.8-27B in a 10 GB file on Hugging Face",
   "date": "2026-11-23T13:42:38Z",
   "category": "open-source",
   "tags": [
-    "qwen3.8",
-    "hugging-face"
+    "nariq",
+    "qwen3.8-27b",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NariQ has been released on Hugging Face as a 10 GB package of the 27B-parameter Qwen3.8-27B model, according to Hugging Face. The image-text-to-text release aims to deliver BF16-level quality while allowing users to download and run its files directly.",
+  "key_points": [
+    "The 27B-parameter model handles image and text inputs to generate text outputs",
+    "Users can download, inspect, and run the 10 GB release on Hugging Face"
+  ],
+  "why_it_matters": "Packing a 27B-parameter multimodal model into 10 GB at BF16-level quality makes it more practical for developers to run locally.",
   "sources": [
     {
       "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
@@ -33,6 +37,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:52Z"
 }

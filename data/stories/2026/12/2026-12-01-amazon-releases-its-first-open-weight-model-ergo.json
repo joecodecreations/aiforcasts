@@ -3,16 +3,19 @@
   "slug": "amazon-releases-its-first-open-weight-model-ergo",
   "title": "Amazon releases its first open-weight model, Ergo",
   "date": "2026-12-01T17:52:57Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
     "amazon",
-    "open-weights",
     "aws",
-    "china"
+    "ergo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TechCrunch reports that Amazon has launched Ergo, the first open-weight AI model AWS developed internally. The release is framed as a U.S. option meant to keep enterprise prompts and data from going to proprietary model providers.",
+  "key_points": [
+    "Ergo is AWS's first internally developed open-weight AI model",
+    "Amazon positions it as a U.S. model rather than a Chinese one",
+    "The pitch is protecting enterprise prompts and data from proprietary vendors"
+  ],
+  "why_it_matters": "Enterprises seeking open weights from a U.S. cloud vendor gain an option that keeps prompts in-house.",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
@@ -35,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:08Z"
 }

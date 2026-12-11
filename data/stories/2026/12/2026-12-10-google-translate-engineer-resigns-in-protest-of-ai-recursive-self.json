@@ -1,15 +1,20 @@
 {
   "id": "s-dca6a1d8519e",
   "slug": "google-translate-engineer-resigns-in-protest-of-ai-recursive-self",
-  "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+  "title": "Google Translate engineer resigns over AI recursive self improvement",
   "date": "2026-12-10T14:57:43Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
-    "google"
+    "google",
+    "google translate"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to whyileftgoogle.ai, a Google Translate engineer resigned in protest of AI recursive self improvement. An open resignation letter cites concerns about AI safety.",
+  "key_points": [
+    "A Google Translate engineer resigned in protest",
+    "An open letter cites AI safety concerns",
+    "The protest targets AI recursive self improvement"
+  ],
+  "why_it_matters": "Flags internal pushback over how far AI capability work should proceed.",
   "sources": [
     {
       "url": "https://whyileftgoogle.ai/",
@@ -28,6 +33,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:15Z"
 }

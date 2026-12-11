@@ -4,10 +4,15 @@
   "title": "The bitter lesson ate your AI factory",
   "date": "2026-12-02T11:52:13Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stanislav zmiev"
+  ],
+  "summary": "Stanislav Zmiev argues that every AI workflow people carefully define loses its value as soon as a newer model arrives.",
+  "key_points": [
+    "Zmiev says defined AI workflows go obsolete when the next model ships",
+    "The piece frames model progress as undercutting fixed workflow design"
+  ],
+  "why_it_matters": "Teams that invest in rigid AI workflows may see that work lose value as stronger models appear.",
   "sources": [
     {
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
@@ -30,6 +35,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:08Z"
 }

@@ -1,15 +1,19 @@
 {
   "id": "s-002bc4ff2409",
   "slug": "anthropic-staff-openly-talk-about-taking-over-the-world-claims-max",
-  "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
+  "title": "Anthropic staff openly talk about taking over the world, claims Max Tegmark",
   "date": "2026-11-24T17:10:45Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "max-tegmark"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Novara Media, physicist Max Tegmark says staff at Anthropic discuss ambitions to topple the United States government and to achieve global control. Tegmark leveled the charge against the US artificial intelligence company in comments covered by the outlet.",
+  "key_points": [
+    "Max Tegmark alleges Anthropic workers openly discuss seizing state power and global control",
+    "Novara Media published the physicist's claims about the US company Anthropic"
+  ],
+  "why_it_matters": "Such allegations intensify scrutiny of how frontier lab staff talk about power and political risk.",
   "sources": [
     {
       "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
@@ -32,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

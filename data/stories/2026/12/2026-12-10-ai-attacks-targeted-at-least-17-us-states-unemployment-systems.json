@@ -1,13 +1,20 @@
 {
   "id": "s-2ecc263faf60",
   "slug": "ai-attacks-targeted-at-least-17-us-states-unemployment-systems",
-  "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+  "title": "AI attacks target at least 17 US states' unemployment systems",
   "date": "2026-12-10T02:11:31Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "us",
+    "ap"
+  ],
+  "summary": "AI-driven attacks have targeted unemployment systems in at least 17 US states, according to reports from The Guardian, Tech Xplore, and SecurityWeek citing an AP source. At least 7 states took their portals offline following surges in claims filed under deceased people's names and unauthorized edits to claimants' details.",
+  "key_points": [
+    "AI attacks hit unemployment systems in at least 17 US states",
+    "At least 7 states took their unemployment portals offline in response",
+    "Affected systems saw spikes in claims using deceased people and altered claimant details"
+  ],
+  "why_it_matters": "Automated AI attacks on public benefits portals force state agencies to shut down critical services and tighten identity verification.",
   "sources": [
     {
       "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
@@ -46,6 +53,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:42Z"
 }

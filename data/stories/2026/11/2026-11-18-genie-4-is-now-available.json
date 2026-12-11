@@ -5,11 +5,17 @@
   "date": "2026-11-18T18:49:51Z",
   "category": "products",
   "tags": [
-    "google"
+    "google",
+    "genie 4",
+    "project genie",
+    "google ai ultra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google announced on November 18, 2026, that it is rolling out an updated Project Genie experience for eligible Google AI Ultra subscribers. The rollout gives those users access to Google's Genie 4 world model.",
+  "key_points": [
+    "Google is rolling out a new Project Genie experience",
+    "Access to the Genie 4 world model is available to eligible Google AI Ultra subscribers"
+  ],
+  "why_it_matters": "Eligible Google AI Ultra subscribers can now test Google's Genie 4 world model through Project Genie.",
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
@@ -32,6 +38,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:31:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:11Z"
 }

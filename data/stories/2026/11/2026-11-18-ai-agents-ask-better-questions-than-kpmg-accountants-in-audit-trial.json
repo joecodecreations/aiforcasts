@@ -4,10 +4,14 @@
   "title": "AI agents ask better questions than KPMG accountants in audit trial",
   "date": "2026-11-18T15:49:34Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kpmg"
+  ],
+  "summary": "AI agents asked better questions than KPMG accountants during an audit trial, according to a November 18, 2026, report from europeanbusinessmagazine.com.",
+  "key_points": [
+    "AI agents outperformed KPMG accountants in question quality during an audit trial, according to europeanbusinessmagazine.com"
+  ],
+  "why_it_matters": "Audit trial results like this highlight how accounting firms are testing AI agents on core professional tasks.",
   "sources": [
     {
       "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
@@ -26,6 +30,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:31:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:11Z"
 }

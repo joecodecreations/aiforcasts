@@ -3,14 +3,19 @@
   "slug": "anthropic-announces-explore-a-claude-artifacts-app-store",
   "title": "Anthropic announces Explore, a Claude artifacts app store",
   "date": "2026-12-09T21:50:25Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "explore"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic introduced Explore, a beta app store for Claude artifacts available on web and desktop. According to Anthropic, the feature lets teams discover artifacts shared by coworkers, create their own versions, and browse a public page for new ideas.",
+  "key_points": [
+    "Explore is available in beta on both web and desktop",
+    "Teams can find shared coworker artifacts and build their own versions",
+    "A public page lets users browse new artifact ideas"
+  ],
+  "why_it_matters": "A shared catalog makes it easier for teams to reuse and adapt Claude artifacts across an organization.",
   "sources": [
     {
       "url": "https://claude.com/resources/articles/explore-artifacts",
@@ -33,6 +38,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:04Z"
 }

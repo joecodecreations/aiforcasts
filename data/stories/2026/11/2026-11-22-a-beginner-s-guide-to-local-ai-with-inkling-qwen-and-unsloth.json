@@ -1,16 +1,20 @@
 {
   "id": "s-1ba4d31258de",
   "slug": "a-beginner-s-guide-to-local-ai-with-inkling-qwen-and-unsloth",
-  "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+  "title": "A beginner's guide to local AI with Inkling, Qwen, and Unsloth",
   "date": "2026-11-22T21:01:16Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "inkling",
     "qwen",
-    "chatgpt"
+    "unsloth"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A gpupartner.com guide shows how to run a free ChatGPT-style assistant on a home PC with Unsloth and Inkling or Qwen. The setup is described as private and usable by the whole household.",
+  "key_points": [
+    "Guide covers a local PC setup with Unsloth and Inkling or Qwen",
+    "The install is described as free, private, and household-shared"
+  ],
+  "why_it_matters": "People who want a private on-device assistant get a concrete path using Inkling, Qwen, and Unsloth.",
   "sources": [
     {
       "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
@@ -33,6 +37,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:16Z"
 }

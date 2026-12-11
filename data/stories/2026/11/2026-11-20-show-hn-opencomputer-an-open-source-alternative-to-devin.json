@@ -1,15 +1,21 @@
 {
   "id": "s-00dcab6deae0",
   "slug": "show-hn-opencomputer-an-open-source-alternative-to-devin",
-  "title": "Show HN: OpenComputer – an open source alternative to Devin",
+  "title": "OpenComputer launches as an open-source alternative to Devin",
   "date": "2026-11-20T20:19:56Z",
   "category": "open-source",
   "tags": [
+    "opencomputer",
+    "devin",
+    "diggerhq",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenComputer is an open-source project hosted on GitHub under diggerhq/opencomputer that positions itself as a faster alternative to Devin, according to its GitHub repository.",
+  "key_points": [
+    "OpenComputer is developed in the diggerhq/opencomputer repository on GitHub",
+    "The open-source project is presented as a faster alternative to Devin"
+  ],
+  "why_it_matters": "Open-source alternatives to commercial coding agents give engineering teams more options to inspect, customize, and self-host automated development tools.",
   "sources": [
     {
       "url": "https://github.com/diggerhq/opencomputer",
@@ -32,6 +38,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:07Z"
 }

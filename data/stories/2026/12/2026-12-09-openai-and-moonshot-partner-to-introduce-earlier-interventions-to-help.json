@@ -1,17 +1,20 @@
 {
   "id": "s-550e879ddd76",
   "slug": "openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help",
-  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "title": "OpenAI and Moonshot partner on earlier ChatGPT violence-harm interventions",
   "date": "2026-12-09T18:00:00Z",
-  "category": "companies",
+  "category": "safety",
   "tags": [
     "openai",
-    "moonshot-ai",
+    "moonshot",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI and Moonshot are partnering to strengthen ChatGPT safeguards against violence-related harm. According to OpenAI, the changes include in-chat warnings and temporary account pauses meant to intervene earlier.",
+  "key_points": [
+    "OpenAI is partnering with Moonshot on ChatGPT harm prevention",
+    "Safeguards include in-chat warnings and temporary account pauses"
+  ],
+  "why_it_matters": "Earlier warnings and pauses give ChatGPT operators more tools to interrupt violence-related misuse.",
   "sources": [
     {
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -36,6 +39,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:06Z"
 }

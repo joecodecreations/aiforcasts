@@ -1,17 +1,24 @@
 {
   "id": "s-14fd495f21ac",
   "slug": "try-your-google-ai-ultra-plan-in-eligible-coding-agents",
-  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "title": "Google opens AI Ultra plan access to eligible coding agents",
   "date": "2026-12-09T22:30:00Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
     "google",
-    "gemini-4",
-    "gemini"
+    "google ai ultra",
+    "gemini 4",
+    "vercel",
+    "amp",
+    "opencode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google announced that subscribers to its Google AI Ultra plan can now use Gemini 4 inside eligible coding agents. According to Google, supported tools include Pi, OpenCode, OpenClaw, and omp, along with Amp, Hermes Agent, and fx from Vercel.",
+  "key_points": [
+    "Google AI Ultra subscribers can access Gemini 4 through eligible coding agents",
+    "Supported tools include Pi, OpenCode, OpenClaw, and omp",
+    "Amp, Hermes Agent, and fx from Vercel are also eligible"
+  ],
+  "why_it_matters": "Developers with a Google AI Ultra subscription can use Gemini 4 directly within a wider range of coding agents.",
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -36,6 +43,11 @@
   },
   "importance": 67,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:04Z"
 }

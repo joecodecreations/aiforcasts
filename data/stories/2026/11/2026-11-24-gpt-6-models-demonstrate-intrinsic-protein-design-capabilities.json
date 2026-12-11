@@ -5,11 +5,16 @@
   "date": "2026-11-24T21:02:22Z",
   "category": "biology",
   "tags": [
+    "openai",
     "gpt-6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI reports that GPT-6 models can design protein structures and sequences by combining reasoning with code. Lab tests found binding evidence across five targets.",
+  "key_points": [
+    "OpenAI says GPT-6 designs protein structures and sequences",
+    "The models use reasoning and code for the designs",
+    "Lab tests showed binding evidence across five targets"
+  ],
+  "why_it_matters": "Drug and biotech teams may treat GPT-6 as a practical tool for proposing proteins that bind real targets.",
   "sources": [
     {
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
@@ -32,6 +37,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

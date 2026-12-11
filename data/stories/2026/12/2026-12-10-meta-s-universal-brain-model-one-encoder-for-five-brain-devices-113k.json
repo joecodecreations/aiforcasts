@@ -1,15 +1,22 @@
 {
   "id": "s-e48dacd50913",
   "slug": "meta-s-universal-brain-model-one-encoder-for-five-brain-devices-113k",
-  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "title": "Meta releases Universal Brain Model trained on 113k hours across 5 devices",
   "date": "2026-12-10T02:39:35Z",
   "category": "open-source",
   "tags": [
-    "meta"
+    "meta",
+    "universal brain model",
+    "facebookresearch",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta published the Universal Brain Model under its facebookresearch organization on GitHub, according to the repository listing. The single foundation model uses one encoder trained on 113k hours of data to handle 5 brain recording modalities: EEG, MEG, iEEG, fMRI, and fNIRS.",
+  "key_points": [
+    "Meta released Universal Brain Model in the facebookresearch/universal-brain GitHub repository",
+    "The foundation model uses 1 encoder trained on 113k hours of data",
+    "It supports 5 brain devices: EEG, MEG, iEEG, fMRI, and fNIRS"
+  ],
+  "why_it_matters": "A shared open-source encoder across 5 neuroimaging modalities could let researchers pool brain data instead of building separate models for each device.",
   "sources": [
     {
       "url": "https://github.com/facebookresearch/universal-brain",
@@ -32,6 +39,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:42Z"
 }

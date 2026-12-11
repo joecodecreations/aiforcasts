@@ -1,16 +1,22 @@
 {
   "id": "s-244a3e8cb4f1",
   "slug": "openai-cuts-gpt-6-2-usage-astra-hits-limits-40-faster-sol-25-faster",
-  "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+  "title": "OpenAI corrects GPT-6.2 Astra and Sol billing after launch discount error",
   "date": "2026-11-26T03:36:58Z",
-  "category": "models",
+  "category": "products",
   "tags": [
     "openai",
-    "gpt-6.2"
+    "gpt-6.2",
+    "astra",
+    "sol"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says a launch billing error for GPT-6.2 wrongly lowered charges for Astra and Sol for most customers. The company has corrected the error, so identical work now consumes more of each plan's allowance. Versus the prior week, Astra users will exhaust caps 40% sooner and Sol users 25% sooner.",
+  "key_points": [
+    "A GPT-6.2 launch billing error undercounted Astra and Sol usage",
+    "The fix makes the same work draw down plan allowances faster",
+    "Astra hits caps 40% sooner and Sol 25% sooner than last week"
+  ],
+  "why_it_matters": "Paid GPT-6.2 Astra and Sol users will hit plan limits sooner after the billing correction.",
   "sources": [
     {
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
@@ -33,6 +39,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:58Z"
 }

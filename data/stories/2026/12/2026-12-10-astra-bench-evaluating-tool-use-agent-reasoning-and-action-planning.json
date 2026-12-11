@@ -1,13 +1,20 @@
 {
   "id": "s-240e02f54c17",
   "slug": "astra-bench-evaluating-tool-use-agent-reasoning-and-action-planning",
-  "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+  "title": "ASTRA-bench evaluates tool-use agent reasoning with personal user context",
   "date": "2026-12-10T00:00:00Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "apple machine learning research",
+    "astra-bench"
+  ],
+  "summary": "Apple Machine Learning Research introduces ASTRA-bench to test how tool-using agents reason and plan actions when personal user context is present. The work argues next-generation systems must handle large personal data, many tools, and multi-step reasoning, while most existing benchmarks stay context-free.",
+  "key_points": [
+    "ASTRA-bench scores tool-use agents on reasoning and action planning",
+    "Evaluations include personal user context",
+    "Apple research notes most prior benchmarks omit that context"
+  ],
+  "why_it_matters": "Teams building personal tool-using agents get a benchmark that measures planning under realistic user context.",
   "sources": [
     {
       "url": "https://machinelearning.apple.com/research/astra-bench",
@@ -28,6 +35,11 @@
   },
   "importance": 28,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:27Z"
 }

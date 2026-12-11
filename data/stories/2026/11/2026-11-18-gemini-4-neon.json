@@ -1,16 +1,22 @@
 {
   "id": "s-b2c084a41275",
   "slug": "gemini-4-neon",
-  "title": "Gemini 4 Neon",
+  "title": "Google introduces Gemini 4 Neon",
   "date": "2026-11-18T21:34:07Z",
   "category": "models",
   "tags": [
-    "gemini-4",
-    "gemini"
+    "google",
+    "gemini 4 neon",
+    "opus 5.5",
+    "models engineering index"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google announced Gemini 4 Neon on November 18, 2026. According to a post on git-aarvin.github.io, the release took the top spot on the Models Engineering Index, while a write-up on micjm.com described the model as a competitor to Opus 5.5.",
+  "key_points": [
+    "Google introduced Gemini 4 Neon on November 18, 2026",
+    "A git-aarvin.github.io post ranked Gemini 4 Neon first on the Models Engineering Index",
+    "Coverage on micjm.com compared Gemini 4 Neon to Opus 5.5"
+  ],
+  "why_it_matters": "A new top-ranked Google model gives developers another option to evaluate alongside competing releases such as Opus 5.5.",
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
@@ -45,6 +51,11 @@
   },
   "importance": 81,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:31:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:11Z"
 }

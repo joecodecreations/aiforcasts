@@ -3,11 +3,21 @@
   "slug": "black-high-school-students-sue-after-ai-mistakes-doritos-bag-for-gun",
   "title": "Black high school students sue after AI mistakes Doritos bag for gun",
   "date": "2026-11-19T00:57:20Z",
-  "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "omnilert",
+    "baltimore county public schools",
+    "bcps",
+    "baltimore county"
+  ],
+  "summary": "Four Black students who attend or once attended Baltimore County Public Schools are suing after a campus AI system treated a Doritos bag as a firearm, according to the Lawyers' Committee for Civil Rights Under Law. The Nov. 19 filing in Baltimore County, Md., names Omnilert, LLC, the school system, the county police department, and named school and police staff as defendants. The case centers on claimed breakdowns in how the AI tools were used and how that affected the students.",
+  "key_points": [
+    "Suit filed for four Black current and former Baltimore County students",
+    "An AI tool mistook a Doritos snack bag for a firearm",
+    "Omnilert, the school district, and county police are among the defendants",
+    "Case targets claimed AI failures and harm to the students involved"
+  ],
+  "why_it_matters": "The lawsuit challenges how schools deploy AI threat detection when errors can draw police and harm students.",
   "sources": [
     {
       "url": "https://www.lawyerscommittee.org/lawyers-committee-files-lawsuit-on-behalf-of-black-students-detained-and-searched-due-to-ai-alert-falsely-identifying-a-bag-of-chips-as-a-firearm/",
@@ -30,6 +40,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:32Z"
 }

@@ -1,13 +1,19 @@
 {
   "id": "s-9280724fbf3e",
   "slug": "new-york-ban-ai-chatbot-toys-for-5-years",
-  "title": "New York Ban AI Chatbot Toys for 5 Years",
+  "title": "New York bans AI chatbot toys for 5 years",
   "date": "2026-11-24T21:49:50Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "new york",
+    "kathy hochul"
+  ],
+  "summary": "Governor Kathy Hochul signed a New York bill that creates a five-year pause on AI chatbot toys. The measure puts those products under a temporary statewide ban lasting 5 years.",
+  "key_points": [
+    "Governor Kathy Hochul signed the New York bill",
+    "The law sets a five-year pause on AI chatbot toys"
+  ],
+  "why_it_matters": "Toy makers and retailers selling AI chatbot toys in New York face a multi-year sales restriction.",
   "sources": [
     {
       "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
@@ -30,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

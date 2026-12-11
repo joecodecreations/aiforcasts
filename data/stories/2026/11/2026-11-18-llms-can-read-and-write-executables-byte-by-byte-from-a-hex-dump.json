@@ -3,11 +3,15 @@
   "slug": "llms-can-read-and-write-executables-byte-by-byte-from-a-hex-dump",
   "title": "LLMs can read and write executables byte by byte from a hex dump",
   "date": "2026-11-18T14:15:58Z",
-  "category": "products",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A frontier large language model can analyze compiled programs, modify their bytes to add features, and generate working executables from scratch using only a hex dump in a single response without external tools, according to a post on sgiannopoulos.github.io.",
+  "key_points": [
+    "The demonstration uses a frontier LLM with no external tools and a single reply",
+    "The model explains compiled programs and adds features by editing raw bytes from a hex dump",
+    "It also writes functioning executable files from scratch, according to sgiannopoulos.github.io"
+  ],
+  "why_it_matters": "Working directly with raw binary bytes shows that language models can handle low-level software analysis and generation tasks without specialized tools.",
   "sources": [
     {
       "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
@@ -30,6 +34,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:31:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:11Z"
 }

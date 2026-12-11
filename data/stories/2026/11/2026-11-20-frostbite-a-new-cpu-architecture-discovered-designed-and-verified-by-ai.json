@@ -3,11 +3,18 @@
   "slug": "frostbite-a-new-cpu-architecture-discovered-designed-and-verified-by-ai",
   "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
   "date": "2026-11-20T10:01:41Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "architect labs",
+    "frostbite"
+  ],
+  "summary": "Architect Labs has introduced Frostbite, a general-purpose processor architecture based on interaction nets. According to the company, its AI systems handled the entire workflow from initial discovery through design and verification. In comparisons against a dual-issue, in-order superscalar CPU core, Frostbite delivers 4.59 times higher efficiency per watt.",
+  "key_points": [
+    "Architect Labs developed the Frostbite general-purpose CPU using interaction nets",
+    "AI systems managed the architecture's discovery, design, and end-to-end verification",
+    "Frostbite achieves 4.59 times the power efficiency of a dual-issue, in-order superscalar core"
+  ],
+  "why_it_matters": "AI-driven chip design could help hardware teams create more power-efficient general-purpose processors while automating complex verification work.",
   "sources": [
     {
       "url": "https://architectlabs.com/blog/frostbite",
@@ -30,6 +37,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:34Z"
 }

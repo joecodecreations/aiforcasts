@@ -1,13 +1,20 @@
 {
   "id": "s-f9e368c5024b",
   "slug": "dexter-1-0-8b-fastest-open-source-computer-use-vla",
-  "title": "Dexter-1-0.8B – fastest open source computer use VLA",
+  "title": "Dexter-1-0.8B ships as an open computer-use VLA",
   "date": "2026-12-10T19:14:01Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "dexter-1-0.8b",
+    "steelman labs"
+  ],
+  "summary": "Steelman Labs released Dexter-1 0.8B, an open local visual-motor model that maps screen frames to mouse actions. The lab presents Dexter-1-0.8B as an open source computer-use VLA.",
+  "key_points": [
+    "Dexter-1 0.8B is an open local visual-motor model",
+    "It maps screen frames to mouse actions for computer use",
+    "Steelman Labs published the Dexter-1-0.8B release"
+  ],
+  "why_it_matters": "An open local computer-use model lets developers run screen-to-action agents without a cloud API.",
   "sources": [
     {
       "url": "https://steelmanlabs.com/blog/dexter-1-08b",
@@ -30,6 +37,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:35Z"
 }

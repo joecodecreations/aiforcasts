@@ -1,15 +1,21 @@
 {
   "id": "s-fd3f518af19e",
   "slug": "battery-life-engineering-for-ai-glasses",
-  "title": "Battery Life Engineering for AI Glasses",
+  "title": "Meta engineers discuss battery life engineering for AI Glasses",
   "date": "2026-12-09T18:45:05Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
-    "meta"
+    "meta",
+    "meta ai glasses",
+    "meta tech podcast"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Engineering at Meta released an episode of the Meta Tech Podcast focused on battery life engineering for Meta's AI Glasses. Host Pascal spoke with Rey and Dmitrii, following an earlier episode on the hardware engineering behind the device's ultra-narrow batteries.",
+  "key_points": [
+    "The Meta Tech Podcast covered battery life engineering for Meta's AI Glasses",
+    "Pascal hosted Rey and Dmitrii on the episode",
+    "A previous episode examined hardware engineering for ultra-narrow batteries"
+  ],
+  "why_it_matters": "Battery design is a key constraint for wearable AI hardware, shaping how long smart glasses can run between charges.",
   "sources": [
     {
       "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
@@ -34,6 +40,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:04Z"
 }

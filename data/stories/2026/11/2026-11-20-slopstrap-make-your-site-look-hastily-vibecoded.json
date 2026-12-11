@@ -1,13 +1,19 @@
 {
   "id": "s-c220f445a928",
   "slug": "slopstrap-make-your-site-look-hastily-vibecoded",
-  "title": "Slopstrap – Make your site look hastily vibecoded",
+  "title": "Slopstrap makes sites look hastily vibecoded",
   "date": "2026-11-20T15:24:11Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "slopstrap"
+  ],
+  "summary": "Slopstrap is a CSS toolkit that forces a rushed, LLM-built look onto web pages. The project pitches the style as a deliberate aesthetic for sites that should appear thrown together by a model.",
+  "key_points": [
+    "Slopstrap is a CSS toolkit for an LLM-made look",
+    "The style mimics a hastily vibecoded website",
+    "Creators frame it as an intentional aesthetic"
+  ],
+  "why_it_matters": "Teams can adopt a recognizable AI-slop visual style without handcrafting messy page styling.",
   "sources": [
     {
       "url": "https://slopstrap.mikelacher.com/",
@@ -30,6 +36,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:06Z"
 }

@@ -1,15 +1,21 @@
 {
   "id": "s-a89af57cf2dd",
   "slug": "new-updates-to-synthid-detector",
-  "title": "New updates to SynthID Detector",
+  "title": "Google updates SynthID Detector with C2PA checks and launches Verify AI API",
   "date": "2026-12-10T17:00:00Z",
   "category": "security",
   "tags": [
-    "google"
+    "google",
+    "synthid detector",
+    "c2pa",
+    "verify ai api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has updated its SynthID Detector tool so it can check C2PA Content Credentials, according to the company. Alongside the update, Google launched the Verify AI API.",
+  "key_points": [
+    "Google updated SynthID Detector to check C2PA Content Credentials",
+    "The company also launched the Verify AI API"
+  ],
+  "why_it_matters": "Adding C2PA checks and an API makes it easier for organizations and developers to verify AI-generated content.",
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -34,6 +40,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:40Z"
 }

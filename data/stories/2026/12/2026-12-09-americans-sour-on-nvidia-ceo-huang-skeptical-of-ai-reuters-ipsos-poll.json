@@ -3,14 +3,19 @@
   "slug": "americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reuters-ipsos-poll",
   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
   "date": "2026-12-09T14:33:33Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
     "nvidia",
-    "jensen-huang"
+    "huang",
+    "reuters",
+    "ipsos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Reuters/Ipsos poll indicates that public opinion among Americans toward Nvidia CEO Huang has declined, according to Reuters. The survey also finds that respondents remain skeptical of artificial intelligence.",
+  "key_points": [
+    "A Reuters/Ipsos poll shows declining American sentiment toward Nvidia CEO Huang",
+    "The same survey reports ongoing public skepticism toward AI in the United States"
+  ],
+  "why_it_matters": "Negative public sentiment toward major AI leaders and the technology itself can influence consumer adoption and political scrutiny.",
   "sources": [
     {
       "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
@@ -29,6 +34,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:05Z"
 }

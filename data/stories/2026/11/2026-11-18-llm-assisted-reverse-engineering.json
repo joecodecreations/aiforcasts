@@ -3,11 +3,13 @@
   "slug": "llm-assisted-reverse-engineering",
   "title": "LLM assisted reverse engineering",
   "date": "2026-11-18T22:29:13Z",
-  "category": "companies",
+  "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on slowchronicle.com published on November 18, 2026, examines the use of large language models to assist with reverse engineering.",
+  "key_points": [
+    "Slowchronicle.com published a piece on using LLMs for reverse engineering"
+  ],
+  "why_it_matters": "Reverse engineering workflows are an active area of experimentation for developers and security practitioners using language models.",
   "sources": [
     {
       "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
@@ -26,6 +28,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:31:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:11Z"
 }

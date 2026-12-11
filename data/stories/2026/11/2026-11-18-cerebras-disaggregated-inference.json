@@ -1,16 +1,20 @@
 {
   "id": "s-3c17f9a2318e",
   "slug": "cerebras-disaggregated-inference",
-  "title": "Cerebras Disaggregated Inference",
+  "title": "Cerebras pairs AMD GPUs with wafer-scale decode for 5× tokens per megawatt",
   "date": "2026-11-18T00:56:23Z",
   "category": "hardware",
   "tags": [
     "cerebras",
     "amd"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cerebras describes a disaggregated inference design that uses AMD GPUs for prefill and wafer-scale hardware for decode. The company says the split yields 5× more tokens per megawatt while keeping token generation speed the same.",
+  "key_points": [
+    "AMD GPUs run prefill beside Cerebras wafer-scale decode",
+    "Design delivers 5× more tokens per megawatt",
+    "Token generation speed stays the same per Cerebras"
+  ],
+  "why_it_matters": "More tokens per megawatt cuts energy cost for large inference fleets.",
   "sources": [
     {
       "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
@@ -33,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:31:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:36Z"
 }

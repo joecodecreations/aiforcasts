@@ -1,16 +1,22 @@
 {
   "id": "s-e427db6d3950",
   "slug": "unbricking-six-google-wifi-pucks-for-7-by-rubberducking-claude-past",
-  "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+  "title": "Developer restores 6 bricked Google WiFi pucks for $7 with help from Claude",
   "date": "2026-12-10T08:34:00Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "google",
-    "claude"
+    "google wifi",
+    "claude",
+    "coreboot",
+    "ollyconn"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A writer on ollyconn restored 6 bricked Google WiFi pucks for $7 while troubleshooting alongside Claude. The AI assistant initially insisted that 5 of the devices required a $30 SPI programmer and an unavailable older version of coreboot. After opening the hardware and spotting a silver screw with a conductive washer beside the H1 chip, the author removed it and shared the finding with Claude, which unlocked the repair.",
+  "key_points": [
+    "The author repaired 6 bricked Google WiFi pucks at a total cost of $7",
+    "Claude first recommended a $30 SPI programmer and an unpublished coreboot build for 5 units",
+    "Removing a silver screw and conductive washer near the H1 chip resolved the hardware block"
+  ],
+  "why_it_matters": "The repair shows how human hardware inspection can still catch physical workarounds that AI coding and troubleshooting assistants miss.",
   "sources": [
     {
       "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
@@ -33,6 +39,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:42Z"
 }

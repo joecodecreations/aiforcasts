@@ -1,15 +1,21 @@
 {
   "id": "s-695d1f9a1cf6",
   "slug": "google-s-ai-answers-reducing-search-traffic-by-40",
-  "title": "Google's AI answers reducing search traffic by 40%",
+  "title": "Google AI Overviews cut external search clicks by about 40%",
   "date": "2026-11-18T00:17:58Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "google"
+    "google",
+    "ai-overviews",
+    "dataforseo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report on revscope.co says Google AI Overviews divert clicks away from sites in the results. In a randomized trial comparing US desktop searchers who saw Overviews with those who did not, Overviews reduced outbound referral traffic roughly 40%. DataForSEO figures put Overviews on over half of tracked US search terms, versus 6% two years earlier.",
+  "key_points": [
+    "Randomized trial tied AI Overviews to roughly 40% fewer outbound clicks",
+    "DataForSEO now sees Overviews on over half of tracked US search terms",
+    "Coverage of tracked US keywords rose from 6% two years earlier"
+  ],
+  "why_it_matters": "Publishers lose referral traffic wherever Google surfaces AI Overviews above classic links.",
   "sources": [
     {
       "url": "https://revscope.co/blog/search-seo-geo-2026/",
@@ -28,6 +34,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:31:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:36Z"
 }

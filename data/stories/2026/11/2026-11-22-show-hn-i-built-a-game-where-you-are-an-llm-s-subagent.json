@@ -1,13 +1,20 @@
 {
   "id": "s-3c4f4993adca",
   "slug": "show-hn-i-built-a-game-where-you-are-an-llm-s-subagent",
-  "title": "Show HN: I built a game where you are an LLM's subagent",
+  "title": "Browser game casts players as an LLM's subagent",
   "date": "2026-11-22T13:56:58Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "worker755",
+    "gulivan",
+    "github"
+  ],
+  "summary": "A GitHub project by gulivan called worker755 is a browser game in which an AI manager treats the player as its subagent. Players take that role while the manager directs the work.",
+  "key_points": [
+    "gulivan released worker755 as a browser game about LLM subagents",
+    "Players act as a subagent under an AI manager"
+  ],
+  "why_it_matters": "Players and builders can try human-in-the-loop agent workflows through a playable browser game.",
   "sources": [
     {
       "url": "https://github.com/gulivan/worker755",
@@ -30,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:16Z"
 }

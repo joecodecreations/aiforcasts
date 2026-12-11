@@ -5,11 +5,18 @@
   "date": "2026-12-10T00:00:00Z",
   "category": "biology",
   "tags": [
-    "alphafold"
+    "alphafold",
+    "nature",
+    "kinase",
+    "virtual cell"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nature reports a new AlphaFold model that charts chemical signaling inside cells that had been hard to observe. It forecasts how kinase enzymes behave and may later serve as a building block for a virtual cell.",
+  "key_points": [
+    "Nature covers a new AlphaFold model focused on cellular chemical signals",
+    "The system forecasts kinase enzyme behavior",
+    "The model may become one piece of a virtual cell"
+  ],
+  "why_it_matters": "Predicting kinase activity inside cells advances tools for modeling living systems with AI.",
   "sources": [
     {
       "url": "https://www.nature.com/articles/d41586-026-04042-7",
@@ -34,6 +41,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:27Z"
 }

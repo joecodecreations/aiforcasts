@@ -5,12 +5,15 @@
   "date": "2026-11-22T16:44:48Z",
   "category": "models",
   "tags": [
-    "gpt-6.2",
+    "gpt-6.2 astra",
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to bjin.github.io, GPT-6.2 Astra topped scores set by Google employees who competed in code golf in 2015. The go/codegolf benchmark pits frontier models against those human records.",
+  "key_points": [
+    "GPT-6.2 Astra surpassed 2015 Google code golf records on go/codegolf",
+    "Benchmark compares frontier models with Google staff from 2015"
+  ],
+  "why_it_matters": "The result marks a frontier model outperforming Google's 2015 code golfers on a dedicated efficiency benchmark.",
   "sources": [
     {
       "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
@@ -29,6 +32,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:16Z"
 }

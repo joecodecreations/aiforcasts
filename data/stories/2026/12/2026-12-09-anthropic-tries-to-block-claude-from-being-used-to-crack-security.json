@@ -8,9 +8,12 @@
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to the BBC, Anthropic is working to stop Claude from being used to crack security systems. The report says major technology firms have urged organizations to strengthen cyber defenses amid concern about AI-driven attacks.",
+  "key_points": [
+    "Anthropic is restricting Claude for cracking security systems, BBC reports",
+    "Tech firms urge stronger cyber defenses over AI attack fears"
+  ],
+  "why_it_matters": "Limits on Claude for offensive cyber work are part of industry efforts to blunt AI-assisted attacks.",
   "sources": [
     {
       "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
@@ -33,6 +36,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:06Z"
 }

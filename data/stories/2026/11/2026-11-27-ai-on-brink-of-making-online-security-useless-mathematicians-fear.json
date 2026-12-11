@@ -1,13 +1,17 @@
 {
   "id": "s-55060e027bba",
   "slug": "ai-on-brink-of-making-online-security-useless-mathematicians-fear",
-  "title": "AI on brink of making online security useless, mathematicians fear",
+  "title": "Mathematicians warn AI could undermine online security",
   "date": "2026-11-27T11:09:04Z",
-  "category": "math",
+  "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mathematicians are warning that artificial intelligence may be close to rendering online security ineffective, according to a report from thetimes.com. The report states that recent advances suggest AI may already have solved mathematical equations that billions of people rely on, with some concerned that such discoveries are being kept quiet.",
+  "key_points": [
+    "Mathematicians fear AI advances could make current online security ineffective, according to thetimes.com",
+    "Recent progress suggests AI may already have solved key equations relied on by billions",
+    "Some observers worry that potential breakthroughs in this area are being kept secret"
+  ],
+  "why_it_matters": "If AI breaks foundational cryptographic equations, online security systems used by billions of people could be compromised.",
   "sources": [
     {
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
@@ -30,6 +34,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:26Z"
 }

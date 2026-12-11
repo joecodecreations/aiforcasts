@@ -1,13 +1,20 @@
 {
   "id": "s-59b10a31fb67",
   "slug": "knack-sample-efficient-on-the-job-learning-for-fixed-option-and-ranking",
-  "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+  "title": "Knack: sample-efficient on-the-job learning for fixed-option and ranking tasks",
   "date": "2026-12-10T00:00:00Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "apple machine learning research",
+    "knack"
+  ],
+  "summary": "Apple Machine Learning Research introduces Knack, a method for sample-efficient on-the-job learning on fixed-option and ranking tasks. The work notes that small language models seldom handle production decisions when they lag larger models without fine-tuning, and that parameter count is mainly a limit rather than the whole story.",
+  "key_points": [
+    "Knack targets sample-efficient learning during deployment",
+    "Tasks covered include fixed-option choices and ranking",
+    "Apple research links small-model production gaps to limits beyond raw size"
+  ],
+  "why_it_matters": "Teams using smaller models for live decisions gain a path to improve fixed-option and ranking performance with less fine-tuning data.",
   "sources": [
     {
       "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
@@ -28,6 +35,11 @@
   },
   "importance": 28,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:27Z"
 }

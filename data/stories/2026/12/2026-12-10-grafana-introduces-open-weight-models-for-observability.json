@@ -5,11 +5,14 @@
   "date": "2026-12-10T19:37:37Z",
   "category": "models",
   "tags": [
-    "open-weights"
+    "grafana"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to grafana.com, Grafana has introduced open-weight models for Observability. The company framed the release around open-weight models built for Observability work.",
+  "key_points": [
+    "Grafana introduced open-weight models for Observability",
+    "The announcement was published on grafana.com"
+  ],
+  "why_it_matters": "Open-weight Observability models give teams more control over monitoring stacks they run themselves.",
   "sources": [
     {
       "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
@@ -28,6 +31,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:35Z"
 }

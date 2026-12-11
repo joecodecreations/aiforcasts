@@ -1,13 +1,19 @@
 {
   "id": "s-1951d3d0aee3",
   "slug": "declare-is-a-ui-language-for-you-and-your-ai",
-  "title": "Declare is a UI language for you and your AI",
+  "title": "Declare introduces a UI language for developers and AI",
   "date": "2026-11-24T02:36:56Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "declare"
+  ],
+  "summary": "Declare has introduced a specialized programming language designed for building user interfaces alongside AI tools, according to Declare. The language aims to move custom interface designs from early prototypes into production applications using verifiable code.",
+  "key_points": [
+    "Targets custom user experience designs that need to move beyond initial prototypes into shipping software",
+    "Produces verifiable code intended to preserve the original interface design",
+    "Built for collaborative user interface work between human developers and AI"
+  ],
+  "why_it_matters": "A dedicated interface language could help teams turn AI-assisted prototypes into reliable, production-ready applications without losing design fidelity.",
   "sources": [
     {
       "url": "https://davidtemkin.github.io/declarelang/",
@@ -30,6 +36,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:52Z"
 }

@@ -1,13 +1,20 @@
 {
   "id": "s-9f79e153e139",
   "slug": "ai-agents-need-persistent-awareness-not-just-external-memory",
-  "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+  "title": "AI agents need persistent awareness, not just external memory",
   "date": "2026-12-09T00:00:00Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "apple",
+    "apple-machine-learning-research"
+  ],
+  "summary": "Apple Machine Learning Research argues that agentic AI systems are increasingly expected to work across long time spans, yet today’s designs still lack a scalable way to keep lasting awareness beyond external memory alone.",
+  "key_points": [
+    "Apple research targets long-horizon agentic AI systems",
+    "Current designs lack a scalable lasting-awareness mechanism",
+    "The piece stresses persistent awareness over external memory alone"
+  ],
+  "why_it_matters": "Teams building long-running agents need better awareness designs than external memory alone provides.",
   "sources": [
     {
       "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
@@ -28,6 +35,11 @@
   },
   "importance": 28,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:01Z"
 }

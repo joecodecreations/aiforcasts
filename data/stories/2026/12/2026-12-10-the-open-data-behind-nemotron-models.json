@@ -1,16 +1,20 @@
 {
   "id": "s-d144f5d457de",
   "slug": "the-open-data-behind-nemotron-models",
-  "title": "The Open Data Behind Nemotron Models",
+  "title": "The open data behind Nemotron models",
   "date": "2026-12-10T19:15:09Z",
   "category": "open-source",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "nemotron",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA published a Hugging Face blog post on the open data behind its Nemotron models. The post focuses on that open data used with Nemotron.",
+  "key_points": [
+    "NVIDIA posted on Hugging Face about Nemotron open data",
+    "The piece centers on open data behind Nemotron models"
+  ],
+  "why_it_matters": "Clearer open-data details help builders assess and reuse resources tied to Nemotron models.",
   "sources": [
     {
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -35,6 +39,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:35Z"
 }

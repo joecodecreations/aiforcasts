@@ -1,13 +1,21 @@
 {
   "id": "s-9fe3e937f57a",
   "slug": "language-models-can-rewrite-their-own-weights",
-  "title": "Language Models Can Rewrite Their Own Weights",
+  "title": "Language models can rewrite their own weights",
   "date": "2026-11-20T16:29:06Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv",
+    "self-rewriting"
+  ],
+  "summary": "An arXiv paper introduces self-rewriting, where a language model updates its own weights through its reasoning and improves afterward. The authors say the change needs no gradients and no training run, unlike a fresh training pass or temporary inference tricks that disappear when a task ends.",
+  "key_points": [
+    "Authors call the method self-rewriting",
+    "The model improves by editing its weights via reasoning",
+    "No gradients or training run are required",
+    "Work appears on arXiv"
+  ],
+  "why_it_matters": "Self-directed weight edits could let deployed models improve without fresh training cycles.",
   "sources": [
     {
       "url": "https://arxiv.org/abs/2611.21885",
@@ -26,6 +34,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:06Z"
 }

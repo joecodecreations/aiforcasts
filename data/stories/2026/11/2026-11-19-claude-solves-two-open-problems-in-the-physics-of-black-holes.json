@@ -5,11 +5,16 @@
   "date": "2026-11-19T17:30:44Z",
   "category": "science",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude fable 5.2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported that its Claude Fable 5.2 model solved 2 open problems in theoretical physics. According to the company, both problems involve black holes and efforts to develop a theory of quantum gravity.",
+  "key_points": [
+    "Anthropic says Claude Fable 5.2 solved 2 open problems in theoretical physics",
+    "Both problems relate to black holes and the search for quantum gravity"
+  ],
+  "why_it_matters": "AI models solving open theoretical physics problems could accelerate academic research in foundational science.",
   "sources": [
     {
       "url": "https://www.anthropic.com/research/claude-black-hole-physics",
@@ -32,6 +37,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:34Z"
 }

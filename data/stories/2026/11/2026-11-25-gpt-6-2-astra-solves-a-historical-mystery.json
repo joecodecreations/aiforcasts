@@ -1,16 +1,20 @@
 {
   "id": "s-01cdd83d3c55",
   "slug": "gpt-6-2-astra-solves-a-historical-mystery",
-  "title": "GPT 6.2 Astra Solves a Historical Mystery",
+  "title": "GPT 6.2 Astra solves a historical mystery",
   "date": "2026-11-25T15:16:53Z",
   "category": "research",
   "tags": [
-    "gpt",
-    "openai"
+    "openai",
+    "gpt 6.2 astra",
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI's newest model, GPT 6.2 Astra, has solved a historical mystery, according to a Substack post. The model can independently investigate open historical questions from start to finish and generate hypotheses to uncover new findings.",
+  "key_points": [
+    "GPT 6.2 Astra is OpenAI's newest model",
+    "The model conducts end-to-end historical research and forms hypotheses on its own"
+  ],
+  "why_it_matters": "Autonomous research capabilities signal that frontier models are moving beyond answering prompts toward conducting full investigations.",
   "sources": [
     {
       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
@@ -33,6 +37,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:15Z"
 }

@@ -23,7 +23,7 @@ import sys
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 
-from . import cluster, enrich, feeds, items, relevance, stories
+from . import classify, cluster, enrich, feeds, items, relevance, stories
 from .common import DATA, category_slugs, load_stories, parse_iso
 from .research import month_bounds, month_range
 
@@ -122,9 +122,13 @@ def main(argv=None) -> int:
         page_title = e.get("og_title") or ""
         title = page_title if len(page_title) >= 12 else (r.get("title") or "")
         desc = e.get("description") or ""
-        if not relevance.is_relevant(title, desc, r["url"]) and not relevance.is_relevant(r.get("title") or "", desc, r["url"]):
+        agent_title = r.get("title") or ""
+        on_field = classify.scores(f"{title} {agent_title}", desc).get(r["_cat"], 0) > 0
+        if not (relevance.is_relevant(title, desc, r["url"]) or relevance.is_relevant(agent_title, desc, r["url"])
+                or on_field):
+            # The query was "AI in <field>"; a page that matches neither AI terms nor the field drifted.
             stats["not_ai"] += 1
-            rejected.append((r, "not about AI"))
+            rejected.append((r, "not about AI or the field"))
             continue
         c = items.make_candidate(
             url=r["url"], title=title, publisher=r.get("publisher") or "", date=when, origin="agent",
@@ -132,7 +136,7 @@ def main(argv=None) -> int:
         )
         story, created = index.add(c)
         if created:
-            story["_research_cat"] = r["_cat"]
+            story["_research_cat"] = r["_cat"] if on_field else None
             stats["new"] += 1
         else:
             stats["merged"] += 1
@@ -141,7 +145,9 @@ def main(argv=None) -> int:
     new = [s for s in index.new_stories()]
     for s in new:
         stories.finalize_new(s, entries, generic, fmap)
-        s["category"] = s.pop("_research_cat", s["category"])
+        # Keep the field the agent searched only when the story's own text supports it;
+        # otherwise the deterministic classifier's pick stands (DeepSeek-V3.2 -> models, not math).
+        s["category"] = s.pop("_research_cat", None) or s["category"]
         s["importance"] = max(int(s.get("importance") or 0), AGENT_MIN_IMPORTANCE)
     changed = [s for s in index.changed_existing()]
     for s in changed:

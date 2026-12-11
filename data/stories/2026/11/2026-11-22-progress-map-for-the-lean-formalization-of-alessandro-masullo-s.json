@@ -5,11 +5,16 @@
   "date": "2026-11-22T23:12:10Z",
   "category": "math",
   "tags": [
-    "claude"
+    "anthropic",
+    "lean",
+    "alessandro masullo"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Anthropic, a progress map follows the Lean formalization of Alessandro Masullo's manuscript.",
+  "key_points": [
+    "Anthropic presents a progress map for a Lean formalization",
+    "The formalization covers Alessandro Masullo's manuscript"
+  ],
+  "why_it_matters": "Researchers following that manuscript can check Lean formalization status in one place.",
   "sources": [
     {
       "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
@@ -32,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:16Z"
 }

@@ -1,15 +1,20 @@
 {
   "id": "s-93201ff2693e",
   "slug": "what-comes-after-agi",
-  "title": "What Comes After AGI?",
+  "title": "Google DeepMind examines the transition from AGI to ASI",
   "date": "2026-11-20T02:44:13Z",
   "category": "safety",
   "tags": [
-    "agi"
+    "google deepmind",
+    "agi",
+    "asi"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind published a piece examining how society might navigate the shift from AGI to ASI. The post focuses on compounding technological pathways and what the lab calls cognitive industrialization.",
+  "key_points": [
+    "Google DeepMind is exploring the potential transition from AGI to ASI",
+    "The publication highlights compounding technological pathways and cognitive industrialization"
+  ],
+  "why_it_matters": "Major AI labs are framing long-term planning around systems beyond AGI and the industrial effects of scaled cognition.",
   "sources": [
     {
       "url": "https://institute.deepmind.com/essays/what-comes-after-agi/",
@@ -32,6 +37,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:34Z"
 }

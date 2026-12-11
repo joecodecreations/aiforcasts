@@ -1,15 +1,21 @@
 {
   "id": "s-4c2310f3b8e4",
   "slug": "kimi-for-science-more-scientific-ideas-made-possible",
-  "title": "Kimi for Science: More scientific ideas, made possible",
+  "title": "Kimi launches Kimi for Science program offering up to $20,000 in API credits",
   "date": "2026-11-27T12:03:11Z",
-  "category": "models",
+  "category": "science",
   "tags": [
-    "kimi"
+    "kimi",
+    "kimi for science"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kimi announced Kimi for Science, a program that grants chosen applicants API credit awards worth as much as $20,000, or roughly 7 billion tokens. According to Kimi, applications for the initial cohort close on Dec 8, with final credit totals based on project requirements and review results, and additional cohorts planned.",
+  "key_points": [
+    "Applications for the opening cohort of Kimi for Science close on Dec 8",
+    "Grants cover as much as $20,000 in API usage, equal to roughly 7 billion tokens",
+    "Award sizes depend on each applicant's research requirements and evaluation results",
+    "Kimi plans to open additional cohorts after the initial round"
+  ],
+  "why_it_matters": "Subsidized API access lowers compute costs for scientific teams looking to run large-scale experiments with Kimi models.",
   "sources": [
     {
       "url": "https://www.kimi.ai/news/kimi-for-science-program",
@@ -32,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:26Z"
 }

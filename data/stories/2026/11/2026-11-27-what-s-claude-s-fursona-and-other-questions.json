@@ -3,15 +3,19 @@
   "slug": "what-s-claude-s-fursona-and-other-questions",
   "title": "\"What's Claude's fursona?\" and other questions",
   "date": "2026-11-27T04:56:18Z",
-  "category": "products",
+  "category": "models",
   "tags": [
     "claude",
-    "gemini-4",
-    "gemini"
+    "gemini 4 neon",
+    "fable-5.2",
+    "fursonabench"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article in MOND←TECH MAGAZINE explores lighthearted questions about AI models, including what Claude's fursona might be, according to the publication. The piece also looks at how Gemini 4 Neon compares with Fable-5.2 on FursonaBench.",
+  "key_points": [
+    "MOND←TECH MAGAZINE published a piece examining playful questions about Claude and other models",
+    "The article compares Gemini 4 Neon against Fable-5.2 on FursonaBench"
+  ],
+  "why_it_matters": "Unconventional benchmarks and playful prompts illustrate how observers test AI model personality and creative behavior.",
   "sources": [
     {
       "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
@@ -34,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:26Z"
 }

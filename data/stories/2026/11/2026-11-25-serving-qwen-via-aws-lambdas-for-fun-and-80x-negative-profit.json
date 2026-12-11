@@ -1,16 +1,20 @@
 {
   "id": "s-ebaf1c30665d",
   "slug": "serving-qwen-via-aws-lambdas-for-fun-and-80x-negative-profit",
-  "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
+  "title": "Developer tests serving Qwen on AWS Lambdas at 80x negative profit",
   "date": "2026-11-25T03:28:06Z",
   "category": "models",
   "tags": [
     "qwen",
-    "aws"
+    "aws lambdas",
+    "noahbuilt.it"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on noahbuilt.it details an experiment serving the Qwen model on AWS Lambdas that resulted in an 80x negative profit. The author tested whether self-hosted model inference could run on Lambdas and concluded the approach did not work out as hoped.",
+  "key_points": [
+    "An experiment on noahbuilt.it ran Qwen inference using AWS Lambdas",
+    "The setup produced an 80x negative profit and did not prove viable for self-hosted inference"
+  ],
+  "why_it_matters": "Running self-hosted language models on serverless functions can carry steep cost penalties compared to conventional hosting.",
   "sources": [
     {
       "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
@@ -33,6 +37,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:15Z"
 }

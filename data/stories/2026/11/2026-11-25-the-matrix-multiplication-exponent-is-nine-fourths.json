@@ -3,11 +3,16 @@
   "slug": "the-matrix-multiplication-exponent-is-nine-fourths",
   "title": "The matrix multiplication exponent is nine fourths",
   "date": "2026-11-25T01:19:26Z",
-  "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "math",
+  "tags": [
+    "github"
+  ],
+  "summary": "According to a report on GitHub, the matrix multiplication exponent has been set at nine fourths. The announcement frames the figure as a settled mathematical finding.",
+  "key_points": [
+    "GitHub hosts a claim that the matrix multiplication exponent equals nine fourths",
+    "Nine fourths is presented as the settled value of that exponent"
+  ],
+  "why_it_matters": "Tighter matrix-multiplication bounds shape the theoretical cost of the linear algebra behind modern AI systems.",
   "sources": [
     {
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
@@ -26,6 +31,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

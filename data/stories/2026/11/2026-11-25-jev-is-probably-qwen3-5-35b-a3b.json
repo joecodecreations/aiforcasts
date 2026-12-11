@@ -3,13 +3,18 @@
   "slug": "jev-is-probably-qwen3-5-35b-a3b",
   "title": "Jev is probably Qwen3.5-35B-A3B",
   "date": "2026-11-25T22:57:04Z",
-  "category": "companies",
+  "category": "models",
   "tags": [
-    "qwen3.5"
+    "typesafe",
+    "jev",
+    "qwen3.5-35b-a3b"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TypeSafe has not said which model powers Jev. Reporting from modaic.dev finds that self-identification checks, tokenizer behavior, and measured throughput together indicate the backbone is Qwen3.5-35B-A3B.",
+  "key_points": [
+    "TypeSafe has not disclosed the model behind Jev",
+    "modaic.dev says tests implicate Qwen3.5-35B-A3B as the backbone"
+  ],
+  "why_it_matters": "Knowing Jev may rest on Qwen3.5-35B-A3B helps buyers and builders assess the product.",
   "sources": [
     {
       "url": "https://modaic.dev/blog/latency-doesnt-lie",
@@ -32,6 +37,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:58Z"
 }

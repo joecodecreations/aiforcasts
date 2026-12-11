@@ -1,16 +1,21 @@
 {
   "id": "s-3ede266c56e2",
   "slug": "why-is-gemini-4-carbon-taking-so-long",
-  "title": "Why is Gemini 4 Carbon taking so long?",
+  "title": "Gemini 4 Carbon lags Opus and Astra by a wide margin on speed",
   "date": "2026-11-18T04:14:04Z",
   "category": "models",
   "tags": [
-    "gemini-4",
-    "gemini"
+    "gemini-4-carbon",
+    "opus",
+    "astra",
+    "kernel"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kernel finds Gemini 4 Carbon needed nearly an hour where Opus and Astra needed only minutes. The outlet examined each stage of the model's runs to explain the delay.",
+  "key_points": [
+    "Kernel timed Gemini 4 Carbon against Opus and Astra on matching jobs",
+    "Rival models wrapped up in minutes while Carbon stretched toward an hour"
+  ],
+  "why_it_matters": "Teams picking among Gemini 4 Carbon, Opus, and Astra need realistic latency expectations for live workloads.",
   "sources": [
     {
       "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
@@ -33,6 +38,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:31:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:36Z"
 }

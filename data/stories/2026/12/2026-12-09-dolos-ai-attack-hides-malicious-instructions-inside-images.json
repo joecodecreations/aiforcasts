@@ -1,15 +1,18 @@
 {
   "id": "s-50a27d094eee",
   "slug": "dolos-ai-attack-hides-malicious-instructions-inside-images",
-  "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+  "title": "Dolos AI attack hides malicious instructions inside images",
   "date": "2026-12-09T16:58:35Z",
   "category": "hacking",
   "tags": [
-    "prompt-injection"
+    "dolos"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A technique dubbed Dolos conceals harmful instructions inside images, according to Dark Reading. The report describes it as a steganographic, prompt-injection-style attack that can throw AI agents off course.",
+  "key_points": [
+    "Dolos hides malicious instructions inside images, Dark Reading reports",
+    "Attack uses steganography in a prompt-injection style against AI agents"
+  ],
+  "why_it_matters": "Image-hidden instructions expand how prompt injection can reach agents that process visual content.",
   "sources": [
     {
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
@@ -34,6 +37,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:06Z"
 }

@@ -1,15 +1,20 @@
 {
   "id": "s-26704865ba4f",
   "slug": "honoring-human-rights-defenders",
-  "title": "Honoring human rights defenders",
+  "title": "OpenAI shares AI resources for human rights defenders",
   "date": "2026-12-10T14:00:00Z",
-  "category": "funding",
+  "category": "society",
   "tags": [
-    "openai"
+    "openai",
+    "human rights day"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On Human Rights Day, OpenAI published resources for human rights defenders who use AI. The guidance covers account security, data handling, and how to report concerns.",
+  "key_points": [
+    "OpenAI released the materials on Human Rights Day",
+    "Guidance targets human rights defenders who use AI",
+    "Topics include account security, data handling, and reporting"
+  ],
+  "why_it_matters": "Gives activists who rely on AI concrete steps to protect accounts and data.",
   "sources": [
     {
       "url": "https://openai.com/index/honoring-human-rights-defenders",
@@ -34,6 +39,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:15Z"
 }

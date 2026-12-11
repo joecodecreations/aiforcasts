@@ -7,9 +7,12 @@
   "tags": [
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Mother Jones, Google employees urged the company not to penalize schools that decline AI tools. A staffer said company leaders treat school pushback as a failure to grasp the company's vision.",
+  "key_points": [
+    "Google staff asked the firm not to punish schools rejecting AI",
+    "A staffer said leaders see school resistance as missing the vision"
+  ],
+  "why_it_matters": "Internal pressure over school AI adoption may shape how Google treats reluctant education customers.",
   "sources": [
     {
       "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
@@ -32,6 +35,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:06Z"
 }

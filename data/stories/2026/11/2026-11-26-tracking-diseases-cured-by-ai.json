@@ -1,13 +1,18 @@
 {
   "id": "s-280fc6b8ee71",
   "slug": "tracking-diseases-cured-by-ai",
-  "title": "Tracking Diseases Cured by AI",
+  "title": "Tracking diseases cured by AI",
   "date": "2026-11-26T17:16:41Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "biology",
+  "tags": [
+    "diseasescuredbyai"
+  ],
+  "summary": "According to diseasescuredbyai.com, a project catalogs diseases cured by AI. The publisher presents that effort under the same title as a dedicated resource on medical applications of artificial intelligence.",
+  "key_points": [
+    "diseasescuredbyai.com hosts a tracker of diseases cured by AI",
+    "The same publisher is the sole listed source for the story"
+  ],
+  "why_it_matters": "People watching medical AI gain a single place to follow claimed disease cures.",
   "sources": [
     {
       "url": "https://diseasescuredbyai.com/",
@@ -26,6 +31,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:58Z"
 }

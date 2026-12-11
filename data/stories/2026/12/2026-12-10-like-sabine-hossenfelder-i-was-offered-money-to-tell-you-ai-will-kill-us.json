@@ -3,11 +3,17 @@
   "slug": "like-sabine-hossenfelder-i-was-offered-money-to-tell-you-ai-will-kill-us",
   "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
   "date": "2026-12-10T18:03:56Z",
-  "category": "funding",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "sabine hossenfelder"
+  ],
+  "summary": "A YouTube video says its creator was offered payment, as Sabine Hossenfelder reportedly was, to tell audiences that AI will kill humanity. The creator said they turned down the funding and discusses whether recursive self-improvement could lead to human extinction.",
+  "key_points": [
+    "The creator links the offer to one associated with Sabine Hossenfelder",
+    "The video addresses recursive self-improvement and extinction risk",
+    "The creator says the funding was declined"
+  ],
+  "why_it_matters": "Paid messaging on AI extinction risk can shape how the public hears safety claims.",
   "sources": [
     {
       "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
@@ -30,6 +36,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:35Z"
 }

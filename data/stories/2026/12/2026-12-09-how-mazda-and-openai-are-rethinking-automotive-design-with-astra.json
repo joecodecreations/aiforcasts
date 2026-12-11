@@ -1,15 +1,20 @@
 {
   "id": "s-cb517d005a38",
   "slug": "how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
-  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "title": "Mazda and OpenAI explore Astra AI agents for automotive design",
   "date": "2026-12-09T16:00:00Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "mazda",
+    "openai",
+    "astra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mazda and OpenAI are exploring the use of AI agents through Astra to change how vehicles are designed, according to OpenAI. The effort uses simulations to evaluate crash components, refine aerodynamics, and guide upcoming research.",
+  "key_points": [
+    "Mazda is working with OpenAI to apply Astra AI agents to vehicle design",
+    "The companies use simulations to test crash parts, improve aerodynamics, and support future research"
+  ],
+  "why_it_matters": "Automakers and engineering teams could use AI-driven simulations to speed up testing for safety components and aerodynamic performance.",
   "sources": [
     {
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
@@ -34,6 +39,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:05Z"
 }

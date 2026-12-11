@@ -1,13 +1,20 @@
 {
   "id": "s-ca7efd0c9bb9",
   "slug": "ternary-bonsai-2-5-27b",
-  "title": "Ternary Bonsai 2.5 27B",
+  "title": "Ternary Bonsai 2.5 27B released for agentic coding",
   "date": "2026-11-24T20:08:03Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "models",
+  "tags": [
+    "ternary bonsai 2.5 27b",
+    "prismml"
+  ],
+  "summary": "prismml.com released Ternary Bonsai 2.5 27B with stronger coding-agent behavior, longer tool-driven dialogues, and multi-step task handling. The model keeps the same 5.9 GB footprint as before.",
+  "key_points": [
+    "Ternary Bonsai 2.5 27B ships from prismml.com",
+    "It targets coding agents, tool use, and multi-step tasks",
+    "The model still fits in a 5.9 GB footprint"
+  ],
+  "why_it_matters": "Developers get a stronger local coding agent without increasing the 5.9 GB storage budget.",
   "sources": [
     {
       "url": "https://prismml.com/news/bonsai-2-5-27b",
@@ -26,6 +33,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

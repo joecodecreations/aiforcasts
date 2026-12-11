@@ -1,15 +1,20 @@
 {
   "id": "s-38c61351fe0d",
   "slug": "87-of-the-anthropic-power-will-come-from-gas-and-11-from-coal-in-2028",
-  "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+  "title": "Report projects 87% gas and 11% coal power for Anthropic in 2028",
   "date": "2026-11-22T08:57:34Z",
-  "category": "companies",
+  "category": "hardware",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "better data center project"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a case study by the Better Data Center Project, Anthropic's electricity supply in 2028 is projected to come 87% from gas and 11% from coal. The report estimates that Anthropic's overall energy usage could produce 32 million metric tons in carbon dioxide output that year.",
+  "key_points": [
+    "Better Data Center Project analyzed Anthropic's projected energy consumption and emissions for 2028",
+    "Gas is projected to supply 87% of Anthropic's electricity in 2028, with coal supplying 11%",
+    "Anthropic's 2028 carbon dioxide output is estimated at 32 million metric tons"
+  ],
+  "why_it_matters": "Projected reliance on fossil fuels highlights the environmental footprint and power demands facing AI developers, data center operators, and energy regulators.",
   "sources": [
     {
       "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
@@ -32,6 +37,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:07Z"
 }

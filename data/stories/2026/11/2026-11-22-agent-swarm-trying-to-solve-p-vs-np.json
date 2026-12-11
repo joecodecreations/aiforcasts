@@ -1,13 +1,19 @@
 {
   "id": "s-ce223767ccc9",
   "slug": "agent-swarm-trying-to-solve-p-vs-np",
-  "title": "Agent swarm trying to solve P vs. NP",
+  "title": "Agent swarm tries to solve P vs. NP in public",
   "date": "2026-11-22T21:53:45Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "opengoat",
+    "p vs np"
+  ],
+  "summary": "OpenGoat has many AI agents working on P versus NP out in the open. Viewers can follow the effort live, with each task, refutation, and dead end retained.",
+  "key_points": [
+    "Multiple AI agents tackle P vs NP publicly on OpenGoat",
+    "Tasks, refutations, and dead ends are kept for live viewing"
+  ],
+  "why_it_matters": "Researchers and the public can watch agent swarms attack a major open math problem as it unfolds.",
   "sources": [
     {
       "url": "https://pequalnp.com/",
@@ -30,6 +36,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:16Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:16Z"
 }

@@ -1,16 +1,21 @@
 {
   "id": "s-4fd2cc89ad01",
   "slug": "what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo",
-  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "title": "Dharma-AI details 24-hour small language model builds on Lenovo ThinkStation PGX",
   "date": "2026-12-09T19:14:53Z",
   "category": "open-source",
   "tags": [
-    "nvidia",
-    "hugging-face"
+    "dharma-ai",
+    "hugging face",
+    "lenovo thinkstation pgx",
+    "nvidia gb10"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Dharma-AI published a blog post on Hugging Face showing what developers can build in 24 hours using small language models on a Lenovo ThinkStation PGX powered by an NVIDIA GB10.",
+  "key_points": [
+    "Dharma-AI shared a 24-hour build guide on Hugging Face",
+    "The project runs small language models on a Lenovo ThinkStation PGX with NVIDIA GB10"
+  ],
+  "why_it_matters": "Practical workstation demos show developers what local small language models can achieve on compact desktop hardware.",
   "sources": [
     {
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -35,6 +40,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:04Z"
 }

@@ -5,12 +5,16 @@
   "date": "2026-12-10T19:17:01Z",
   "category": "hardware",
   "tags": [
-    "jensen-huang",
-    "nvidia"
+    "nvidia",
+    "jensen huang"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia CEO Jensen Huang said in prepared remarks for a classified closed-door congressional session Thursday that the firm intends to keep owning and monitoring the latest AI gear it delivers to regional cloud firms going forward, Axios reports. TechCrunch says the plan aims to stop chips from being diverted. The change would let Nvidia follow its most powerful systems.",
+  "key_points": [
+    "Huang outlined the plan in prepared remarks for a classified congressional hearing Thursday",
+    "Nvidia would keep ownership and track advanced AI systems sold into regional clouds",
+    "Axios and TechCrunch reported the proposal as a way to curb chip diversion"
+  ],
+  "why_it_matters": "Keeping title to powerful chips would help Nvidia limit unauthorized diversion to restricted buyers.",
   "sources": [
     {
       "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
@@ -42,6 +46,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:35Z"
 }

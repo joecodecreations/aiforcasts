@@ -1,18 +1,22 @@
 {
   "id": "s-cf110853a2fa",
   "slug": "training-the-next-olmo-with-google-cloud-tpus",
-  "title": "Training the next Olmo with Google Cloud TPUs",
+  "title": "Ai2 trains the next Olmo on Google Cloud TPUs",
   "date": "2026-12-10T15:05:52Z",
   "category": "hardware",
   "tags": [
-    "google",
-    "tpu",
+    "olmo",
     "ai2",
-    "hugging-face"
+    "google cloud",
+    "tpu",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a Hugging Face post from Ai2, the lab is training the next Olmo model using Google Cloud TPUs.",
+  "key_points": [
+    "Ai2 is training the next Olmo on Google Cloud TPUs",
+    "The update was posted on Hugging Face"
+  ],
+  "why_it_matters": "Shows open-model builders turning to Google Cloud TPUs for major training runs.",
   "sources": [
     {
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
@@ -37,6 +41,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:15Z"
 }

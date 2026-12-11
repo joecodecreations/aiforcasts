@@ -1,16 +1,21 @@
 {
   "id": "s-d6421e349b9b",
   "slug": "chatgpt-for-snes",
-  "title": "ChatGPT for SNES",
+  "title": "Unofficial experiment runs a small language model on a Super NES cartridge",
   "date": "2026-11-20T00:25:59Z",
   "category": "products",
   "tags": [
     "chatgpt",
-    "openai"
+    "openai",
+    "snes",
+    "super fx"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An unofficial project published on bxfoundry.com runs a small language model on the Super FX chip inside a Super NES cartridge. The experiment is titled ChatGPT for SNES, though it is neither created nor endorsed by OpenAI.",
+  "key_points": [
+    "The project runs a small language model on a Super NES cartridge using the Super FX chip",
+    "Published by bxfoundry.com, the experiment is unofficial and not endorsed by OpenAI"
+  ],
+  "why_it_matters": "Running compact language models on decades-old console hardware illustrates how small modern AI models can be compressed.",
   "sources": [
     {
       "url": "https://www.bxfoundry.com/chatgpt_snes/",
@@ -33,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:34Z"
 }

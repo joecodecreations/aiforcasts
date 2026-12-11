@@ -1,13 +1,19 @@
 {
   "id": "s-ce0bcf2918b4",
   "slug": "ai-supply-chain-security-what-canary-tokens-found",
-  "title": "AI Supply Chain Security: What Canary Tokens Found",
+  "title": "Canary token study uncovers 3 AI provider breaches and prompt theft",
   "date": "2026-11-22T05:11:43Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "dragos"
+  ],
+  "summary": "Dragos reported that seeding 2 million AI prompts with canary tokens uncovered 3 provider breaches. According to Dragos, the investigation also found evidence of prompt theft and cases where Zero Data Retention settings were ignored.",
+  "key_points": [
+    "Dragos embedded canary tokens into 2 million AI prompts to test supply chain security",
+    "The research identified 3 breaches at AI providers along with prompt theft",
+    "Some providers failed to honor Zero Data Retention settings during the test"
+  ],
+  "why_it_matters": "Organizations relying on third-party AI providers cannot assume Zero Data Retention settings are enforced without independent security verification.",
   "sources": [
     {
       "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
@@ -30,6 +36,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:07Z"
 }

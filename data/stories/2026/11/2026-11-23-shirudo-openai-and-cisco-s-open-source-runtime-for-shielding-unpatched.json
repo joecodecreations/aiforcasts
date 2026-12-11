@@ -1,15 +1,21 @@
 {
   "id": "s-1d0c151fefed",
   "slug": "shirudo-openai-and-cisco-s-open-source-runtime-for-shielding-unpatched",
-  "title": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
+  "title": "OpenAI and Cisco release Shirudo, an open-source Linux runtime",
   "date": "2026-11-23T21:30:41Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "openai"
+    "openai",
+    "cisco",
+    "shirudo",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI and Cisco have introduced Shirudo, an open-source runtime for Linux, according to OpenAI. The software is designed to shield unpatched Linux systems so security and operations teams can protect running machines while deploying patches.",
+  "key_points": [
+    "OpenAI and Cisco released Shirudo as an open-source runtime for Linux",
+    "Shirudo helps teams protect running Linux systems while they roll out patches"
+  ],
+  "why_it_matters": "Runtime shielding gives organizations a way to reduce exposure on active Linux servers during the window before patches are applied.",
   "sources": [
     {
       "url": "https://openai.com/index/introducing-shirudo/",
@@ -28,6 +34,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:52Z"
 }

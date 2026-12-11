@@ -1,16 +1,19 @@
 {
   "id": "s-d2963dce727b",
   "slug": "openai-reveals-they-solved-vp-vnp-before-anthropic",
-  "title": "OpenAI reveals they solved VP ≠ VNP before Anthropic",
+  "title": "OpenAI says it solved VP ≠ VNP before Anthropic",
   "date": "2026-11-24T18:55:12Z",
-  "category": "open-source",
+  "category": "math",
   "tags": [
     "openai",
-    "anthropic"
+    "anthropic",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub post says OpenAI disclosed a solution to VP ≠ VNP before Anthropic.",
+  "key_points": [
+    "GitHub says OpenAI solved VP ≠ VNP ahead of Anthropic"
+  ],
+  "why_it_matters": "A claimed VP ≠ VNP result would reshape how labs and theorists treat a major complexity-theory question.",
   "sources": [
     {
       "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
@@ -29,6 +32,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

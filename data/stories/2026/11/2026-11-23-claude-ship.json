@@ -1,15 +1,20 @@
 {
   "id": "s-e277391e1ad3",
   "slug": "claude-ship",
-  "title": "Claude Ship",
+  "title": "Anthropic introduces Claude Ship for pull request review",
   "date": "2026-11-23T20:14:18Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude ship"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has introduced Claude Ship, a feature that lets Claude review and fix pull requests, according to the company. The tool can also approve pull requests that meet a development team's policy, allowing engineers to return to building.",
+  "key_points": [
+    "Anthropic announced Claude Ship for handling pull requests",
+    "Claude can now review, fix, and policy-approve pull requests for engineering teams"
+  ],
+  "why_it_matters": "Automating pull request reviews, fixes, and policy-compliant approvals lets software teams move code through review with less manual overhead.",
   "sources": [
     {
       "url": "https://claude.com/resources/articles/introducing-claude-ship",
@@ -32,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:52Z"
 }

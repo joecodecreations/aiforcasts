@@ -4,10 +4,16 @@
   "title": "Phonon TTS now speaks 15 languages",
   "date": "2026-12-10T00:00:00Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "hugging face",
+    "phonon tts"
+  ],
+  "summary": "According to Hugging Face, Phonon TTS now supports 15 languages. The update is presented alongside the company’s open-source and open-science AI work.",
+  "key_points": [
+    "Phonon TTS language coverage now reaches 15",
+    "Hugging Face announced the expansion"
+  ],
+  "why_it_matters": "Developers building speech products can use Phonon TTS across a wider set of languages.",
   "sources": [
     {
       "url": "https://huggingface.co/blog/phonon-15-languages",
@@ -32,6 +38,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:27Z"
 }

@@ -1,13 +1,16 @@
 {
   "id": "s-32cca7ee5709",
   "slug": "fuck-your-ai-safeguards",
-  "title": "Fuck Your AI Safeguards",
+  "title": "Critic says AI safeguards block fixing reported security flaws",
   "date": "2026-11-19T16:30:18Z",
-  "category": "safety",
+  "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a ./techtipsy piece, the author argues that spotting a security flaw in a product cannot be paired with refusing to repair it. The critique targets AI safeguards that stand in the way of that fix.",
+  "key_points": [
+    "./techtipsy criticizes AI safeguards tied to unfixed security issues",
+    "Author says a reported product security flaw should lead to a repair"
+  ],
+  "why_it_matters": "Unfixed security flaws leave product users exposed when AI safeguards block repairs.",
   "sources": [
     {
       "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
@@ -30,6 +33,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:32Z"
 }

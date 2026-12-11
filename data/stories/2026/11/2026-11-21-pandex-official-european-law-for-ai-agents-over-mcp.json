@@ -1,15 +1,21 @@
 {
   "id": "s-3d1bee2216f8",
   "slug": "pandex-official-european-law-for-ai-agents-over-mcp",
-  "title": "Pandex – Official European Law for AI Agents, over MCP",
+  "title": "Pandex launches European legal data API and MCP server for AI agents",
   "date": "2026-11-21T20:47:41Z",
-  "category": "policy",
+  "category": "products",
   "tags": [
-    "mcp"
+    "pandex",
+    "mcp",
+    "europe"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Pandex has launched a legal data API and MCP server designed for AI agents, according to the company. The service provides official European legislation and case law, including historical versions and citations, with global coverage planned next.",
+  "key_points": [
+    "Pandex offers an API and MCP server giving AI agents access to official legal data",
+    "The platform includes European legislation, case law, past versions, and citations",
+    "Pandex plans to expand its legal coverage beyond Europe"
+  ],
+  "why_it_matters": "Direct access to versioned official statutes and citations helps developers build legal AI agents with verifiable primary sources.",
   "sources": [
     {
       "url": "https://www.pandex.io",
@@ -32,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:07Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:07Z"
 }

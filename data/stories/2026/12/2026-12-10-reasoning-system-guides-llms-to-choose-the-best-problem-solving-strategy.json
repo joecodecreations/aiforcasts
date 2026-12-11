@@ -1,13 +1,19 @@
 {
   "id": "s-2443fe47d4ad",
   "slug": "reasoning-system-guides-llms-to-choose-the-best-problem-solving-strategy",
-  "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+  "title": "MIT researchers build AlgoPilot to guide LLM problem-solving strategies",
   "date": "2026-12-10T05:00:00Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mit",
+    "algopilot"
+  ],
+  "summary": "Researchers at MIT have created AlgoPilot, a reasoning system designed to improve how large language models handle complex tasks, according to MIT News and Tech Xplore. The system works by guiding models to pick the most suitable solution method for a given problem.",
+  "key_points": [
+    "MIT researchers developed a new reasoning system called AlgoPilot",
+    "AlgoPilot helps large language models choose the right solution method for complex problems"
+  ],
+  "why_it_matters": "Guiding models to select better strategies can improve reasoning accuracy without requiring entirely new base models.",
   "sources": [
     {
       "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
@@ -39,6 +45,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:42Z"
 }

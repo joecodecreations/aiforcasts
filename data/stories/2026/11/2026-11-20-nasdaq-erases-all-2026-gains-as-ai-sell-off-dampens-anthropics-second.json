@@ -1,16 +1,20 @@
 {
   "id": "s-fda5004e845f",
   "slug": "nasdaq-erases-all-2026-gains-as-ai-sell-off-dampens-anthropics-second",
-  "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+  "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic's second day",
   "date": "2026-11-20T13:29:59Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "anthropic",
-    "ipo"
+    "nasdaq"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Guardian reports that the Nasdaq wiped out all of its 2026 gains during an AI sell-off that also weighed on Anthropic's second day of trading. The index lost trillions in value, and the AI startup's IPO did not lift the market as investors questioned the sums poured into AI buildout.",
+  "key_points": [
+    "Nasdaq erased all of its 2026 gains",
+    "The index lost trillions amid an AI sell-off",
+    "Anthropic's IPO failed to support markets on day two"
+  ],
+  "why_it_matters": "Trillions erased from the Nasdaq raise funding and spending risk for AI builders and buyers.",
   "sources": [
     {
       "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -33,6 +37,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:06Z"
 }

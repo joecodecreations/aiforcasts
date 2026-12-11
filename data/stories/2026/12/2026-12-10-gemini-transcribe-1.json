@@ -1,15 +1,21 @@
 {
   "id": "s-943cb21e642c",
   "slug": "gemini-transcribe-1",
-  "title": "Gemini Transcribe 1",
+  "title": "Google introduces Gemini Transcribe 1 alongside Live 1",
   "date": "2026-12-10T17:17:34Z",
   "category": "models",
   "tags": [
-    "gemini"
+    "google",
+    "gemini transcribe 1",
+    "gemini transcribe live 1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has introduced two audio models, Gemini Transcribe 1 and Live 1, aimed at more accurate streaming for voice agents. According to The Decoder, the releases cut costs and lower error rates, while handling batch jobs lasting up to 8 hours and biasing up to 1,000 terms.",
+  "key_points": [
+    "Batch processing supports audio recordings lasting up to 8 hours",
+    "Developers can apply custom term biasing across 1,000 entries",
+    "The Decoder reports that both models lower pricing and reduce errors"
+  ],
+  "why_it_matters": "Lower pricing, fewer errors, and longer batch limits make speech transcription more practical for teams building voice agents and processing long recordings.",
   "sources": [
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
@@ -40,6 +46,11 @@
   },
   "importance": 78,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:40Z"
 }

@@ -1,16 +1,21 @@
 {
   "id": "s-a1356d98cece",
   "slug": "bare-metal-qwen",
-  "title": "Bare Metal Qwen",
+  "title": "Bare Metal Qwen runs Qwen4 on a single RTX 3090",
   "date": "2026-11-25T22:15:34Z",
   "category": "open-source",
   "tags": [
-    "qwen",
-    "qwen4"
+    "qwen4-35b-a3b",
+    "rtx-3090",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Bare Metal Qwen boots a UEFI Ring-0 self-evolving AI operating system that runs Qwen4-35B-A3B on one RTX 3090. Built in pure x86-64 NASM and SM86 SASS, it claims 150 tok/s, a 64K context in 22 GB of VRAM, and uses Tiny C.",
+  "key_points": [
+    "Qwen4-35B-A3B runs on one RTX 3090 under bare-metal UEFI",
+    "Stack uses x86-64 NASM and SM86 SASS",
+    "Claims 150 tok/s and 64K context in 22 GB VRAM"
+  ],
+  "why_it_matters": "Shows how far single-GPU bare-metal stacks can push open-weight models without a full OS.",
   "sources": [
     {
       "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
@@ -33,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:58Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:58Z"
 }

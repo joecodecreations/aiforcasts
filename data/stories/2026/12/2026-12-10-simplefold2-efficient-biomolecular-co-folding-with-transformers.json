@@ -1,13 +1,19 @@
 {
   "id": "s-c581b66a0838",
   "slug": "simplefold2-efficient-biomolecular-co-folding-with-transformers",
-  "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+  "title": "Simplefold2 uses transformers for efficient biomolecular co-folding",
   "date": "2026-12-10T06:20:01Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "biology",
+  "tags": [
+    "simplefold2",
+    "github"
+  ],
+  "summary": "A project named Simplefold2 has been published on GitHub, according to a repository listing on the platform. The release focuses on using transformer architectures for efficient biomolecular co-folding.",
+  "key_points": [
+    "Simplefold2 appeared as a repository on GitHub",
+    "The project applies transformers to efficient biomolecular co-folding"
+  ],
+  "why_it_matters": "More efficient transformer-based co-folding tools can lower the compute needed for structural biology and drug discovery workflows.",
   "sources": [
     {
       "url": "https://github.com/apple-aiml-research/ml-simplefold",
@@ -30,6 +36,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:42Z"
 }

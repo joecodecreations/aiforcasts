@@ -7,9 +7,13 @@
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Xinming Tu describes a next-amino-acid probe on little-studied proteins that indicates the latest Claude models saw protein sequences at scale during training. Other frontier models show no comparable signal on the same test.",
+  "key_points": [
+    "Next-amino-acid tests on obscure proteins implicate Claude",
+    "Latest Claude models appear trained on protein data at scale",
+    "Other frontier models show no matching signal"
+  ],
+  "why_it_matters": "Biology users can tell which chat models already encode large-scale protein knowledge.",
   "sources": [
     {
       "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
@@ -32,6 +36,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:31:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:36Z"
 }

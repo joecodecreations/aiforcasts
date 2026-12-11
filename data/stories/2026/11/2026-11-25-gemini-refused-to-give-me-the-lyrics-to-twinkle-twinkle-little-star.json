@@ -1,15 +1,18 @@
 {
   "id": "s-5f305d13d7da",
   "slug": "gemini-refused-to-give-me-the-lyrics-to-twinkle-twinkle-little-star",
-  "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+  "title": "Gemini refuses to provide lyrics to Twinkle Twinkle Little Star",
   "date": "2026-11-25T04:03:33Z",
   "category": "models",
   "tags": [
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Gemini refused to supply the lyrics to Twinkle Twinkle Little Star, according to a post on comentr.com. On two separate attempts, the model began printing the lyrics before halting, retracting the text, and displaying a refusal message.",
+  "key_points": [
+    "Gemini declined to output the lyrics to Twinkle Twinkle Little Star on two attempts",
+    "Each time, the model started generating the lyrics before stopping and retracting its response"
+  ],
+  "why_it_matters": "Overly broad refusal filters can block benign requests, frustrating everyday users of AI assistants.",
   "sources": [
     {
       "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
@@ -32,6 +35,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:15Z"
 }

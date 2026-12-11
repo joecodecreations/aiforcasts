@@ -1,13 +1,22 @@
 {
   "id": "s-fa8097569f7c",
   "slug": "marginalia-search-money-c-rust-ai-stuff",
-  "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+  "title": "Marginalia Search shares project update focused on bug fixes and cleanup",
   "date": "2026-11-25T03:47:42Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "marginalia search",
+    "c++",
+    "rust",
+    "marginalia.nu"
+  ],
+  "summary": "Marginalia Search published a brief project update on marginalia.nu covering topics including money, C++, Rust, and AI. The update notes that recent months have centered on resolving bugs and reducing technical debt rather than launching new capabilities. With most major components of the search engine already built, the project is less likely to introduce large new features going forward.",
+  "key_points": [
+    "Marginalia Search posted a routine update on marginalia.nu mentioning money, C++, Rust, and AI",
+    "Recent work has focused mainly on bug fixes and cleaning up technical debt",
+    "Most core components of the search engine are already in place"
+  ],
+  "why_it_matters": "Independent search engine projects often shift from rapid feature expansion to maintenance once their core architecture stabilizes.",
   "sources": [
     {
       "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
@@ -26,6 +35,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:15Z"
 }

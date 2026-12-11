@@ -1,13 +1,19 @@
 {
   "id": "s-ca703b2957d0",
   "slug": "theta-a-foundation-model-trained-on-neural-network-weights-directly",
-  "title": "Theta – A foundation model trained on neural network weights directly",
+  "title": "Weight Space Labs introduces Theta, a foundation model trained on neural network weights",
   "date": "2026-12-09T14:59:58Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "theta",
+    "weight space labs"
+  ],
+  "summary": "Weight Space Labs has introduced Theta, which it describes as the first foundation model for neural networks. According to Weight Space Labs, the model is trained directly on neural network weights.",
+  "key_points": [
+    "Weight Space Labs developed Theta as a foundation model of neural networks",
+    "The model is trained directly on the weights of neural networks"
+  ],
+  "why_it_matters": "Training foundation models directly on neural network weights could open new research paths for analyzing or building AI systems.",
   "sources": [
     {
       "url": "https://weightspacelabs.ai/theta/",
@@ -26,6 +32,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:33:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:05Z"
 }

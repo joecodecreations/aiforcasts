@@ -1,13 +1,19 @@
 {
   "id": "s-c4ca83ba5741",
   "slug": "restricting-ai-agents-in-mobile-operating-systems-platforms-from",
-  "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+  "title": "Signal restricts mobile OS AI agents from capturing user data",
   "date": "2026-11-20T09:42:16Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "signal",
+    "signal messenger"
+  ],
+  "summary": "Signal Messenger announced it is blocking new AI agents built into mobile operating systems from capturing and storing user data on Signal. The messaging service said the restrictions are part of its ongoing efforts to protect user privacy.",
+  "key_points": [
+    "Signal Messenger is restricting AI agents integrated into mobile operating systems",
+    "The measure aims to prevent those agents from capturing and storing Signal data"
+  ],
+  "why_it_matters": "Privacy-focused apps are beginning to wall off user data from system-level AI agents built into mobile platforms.",
   "sources": [
     {
       "url": "https://signal.org/blog/protecting-your-privacy/",
@@ -30,6 +36,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:34Z"
 }

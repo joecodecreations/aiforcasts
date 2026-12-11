@@ -1,15 +1,21 @@
 {
   "id": "s-e8e0a324c29d",
   "slug": "openai-still-has-a-webrtc-problem",
-  "title": "OpenAI still has a WebRTC Problem",
+  "title": "OpenAI still has a WebRTC problem",
   "date": "2026-11-19T14:20:08Z",
-  "category": "companies",
+  "category": "products",
   "tags": [
-    "openai"
+    "openai",
+    "webrtc",
+    "moq"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Media over QUIC reports that OpenAI voice AI often asks users to repeat themselves because WebRTC discards spoken words. The outlet says MoQ does not drop audio that way.",
+  "key_points": [
+    "OpenAI voice systems reportedly lose words over WebRTC",
+    "Dropped audio leads users to hear repeat-that prompts",
+    "Media over QUIC says MoQ avoids that word loss"
+  ],
+  "why_it_matters": "Voice product reliability for OpenAI users depends on how live audio is transported.",
   "sources": [
     {
       "url": "https://moq.dev/blog/webrtc-is-still-the-problem/",
@@ -32,6 +38,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:32Z"
 }

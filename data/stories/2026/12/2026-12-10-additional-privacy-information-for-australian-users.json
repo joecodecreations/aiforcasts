@@ -1,15 +1,19 @@
 {
   "id": "s-869e6acd58c4",
   "slug": "additional-privacy-information-for-australian-users",
-  "title": "Additional privacy information for Australian users",
+  "title": "OpenAI posts extra privacy details for Australian users",
   "date": "2026-12-10T12:00:00Z",
   "category": "security",
   "tags": [
-    "openai"
+    "openai",
+    "australia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published additional privacy information for Australian users. The notice explains what personal information its computer programs may use to manage accounts and personalize services.",
+  "key_points": [
+    "OpenAI issued privacy details for Australian users",
+    "The notice covers data used for accounts and personalization"
+  ],
+  "why_it_matters": "Clarifies for Australian customers how OpenAI systems handle their personal information.",
   "sources": [
     {
       "url": "https://openai.com/policies/au-privacy-information",
@@ -34,6 +38,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:15Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:15Z"
 }

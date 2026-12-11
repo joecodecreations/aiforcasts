@@ -3,11 +3,18 @@
   "slug": "tidal-bans-ai-generated-music",
   "title": "Tidal bans AI-generated music",
   "date": "2026-11-24T16:12:38Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "tidal",
+    "variety"
+  ],
+  "summary": "Tidal said Tuesday it will block tracks it judges to be fully produced by AI, with the rule starting next month. Variety reported the streaming service's ban on completely AI-generated music.",
+  "key_points": [
+    "Tidal will ban fully AI-generated tracks starting next month",
+    "The streaming service announced the policy on Tuesday",
+    "Variety reported the Tidal decision"
+  ],
+  "why_it_matters": "Artists and labels distributing through Tidal must avoid fully AI-made tracks or risk removal next month.",
   "sources": [
     {
       "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
@@ -30,6 +37,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

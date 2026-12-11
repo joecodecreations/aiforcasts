@@ -6,11 +6,17 @@
   "category": "funding",
   "tags": [
     "anthropic",
-    "ipo"
+    "nasdaq",
+    "s&p",
+    "dow"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NBC News reports that major U.S. indexes fell sharply, with the Nasdaq wiping out its 2026 gains and the S&P and Dow moving into corrections. Anthropic's record-setting IPO on Thursday did not bring back investor confidence in AI stocks, the report said.",
+  "key_points": [
+    "Nasdaq erased its 2026 gains amid a market plunge",
+    "The S&P and Dow entered correction territory",
+    "Anthropic's record-setting Thursday IPO did not calm AI investors"
+  ],
+  "why_it_matters": "A post-IPO slide across major indexes raises pressure on firms raising and spending capital for AI.",
   "sources": [
     {
       "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
@@ -33,6 +39,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:30:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:06Z"
 }

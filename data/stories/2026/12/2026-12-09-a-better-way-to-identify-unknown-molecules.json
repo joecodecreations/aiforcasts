@@ -4,10 +4,17 @@
   "title": "A better way to identify unknown molecules",
   "date": "2026-12-09T10:00:00Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "iceberg-2.0",
+    "mit"
+  ],
+  "summary": "According to MIT News, ICEBERG 2.0 is a deep-learning model that applies physics and chemistry knowledge to forecast the structure of unidentified molecules in environmental samples. Researchers say the method could support pollution monitoring and work on drugs or materials.",
+  "key_points": [
+    "ICEBERG 2.0 predicts structures of unknown molecules in environmental samples",
+    "The model draws on physics and chemistry knowledge",
+    "MIT News says it may aid pollution monitoring and drug or materials work"
+  ],
+  "why_it_matters": "More accurate molecule identification can speed pollution tracking and early drug or materials research.",
   "sources": [
     {
       "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
@@ -32,6 +39,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:01Z"
 }

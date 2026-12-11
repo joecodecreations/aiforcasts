@@ -6,11 +6,17 @@
   "category": "hardware",
   "tags": [
     "intel",
-    "ibm"
+    "8087",
+    "8086",
+    "ibm pc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to righto.com, Intel released the 8087 floating-point coprocessor in 1980. The chip sat beside the 8086 CPU found in the IBM PC and related machines, and the article explains how the 8087 computed logarithms.",
+  "key_points": [
+    "Intel shipped the 8087 floating-point coprocessor in 1980",
+    "It paired with the 8086 CPU used in the IBM PC",
+    "righto.com details the chip's logarithm algorithms"
+  ],
+  "why_it_matters": "Builders of AI systems can see how early silicon handled floating-point logarithms that still underpin numerical work.",
   "sources": [
     {
       "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
@@ -33,6 +39,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:33:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:33:01Z"
 }

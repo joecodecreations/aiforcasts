@@ -1,13 +1,19 @@
 {
   "id": "s-9bc9f09ce299",
   "slug": "a-unified-framework-for-probability-estimation-of-data-dependent-events",
-  "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+  "title": "A unified framework for probability estimation of data-dependent events",
   "date": "2026-12-10T00:00:00Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "apple machine learning research"
+  ],
+  "summary": "Apple Machine Learning Research presents a unified framework for estimating the probability an unknown distribution D assigns to an event set by a data-dependent rule. The work targets the general problem of estimating D(G(S)) for such events.",
+  "key_points": [
+    "Apple Machine Learning Research proposes a unified estimation framework",
+    "The focus is probability that distribution D assigns to data-dependent events",
+    "The target quantity is framed as estimating D(G(S))"
+  ],
+  "why_it_matters": "Researchers estimating event probabilities under data-dependent rules get a single formal approach for that setting.",
   "sources": [
     {
       "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
@@ -28,6 +34,11 @@
   },
   "importance": 28,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:27Z"
 }

@@ -6,11 +6,15 @@
   "category": "hardware",
   "tags": [
     "openai",
-    "gpt"
+    "gpt-6 astra",
+    "risc-v"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI reported that its GPT-6 Astra model helped refine circuit layouts for Jalapeño silicon and enhance RISC-V core architectures. The announcement highlights recent gains in applying AI systems to semiconductor engineering.",
+  "key_points": [
+    "Circuit work for Jalapeño silicon saw optimization using OpenAI's models",
+    "GPT-6 Astra contributed to better RISC-V core designs in OpenAI's chip engineering effort"
+  ],
+  "why_it_matters": "Using AI models to refine circuits and processor cores could help hardware teams improve chip designs faster.",
   "sources": [
     {
       "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
@@ -33,6 +37,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:31:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:11Z"
 }

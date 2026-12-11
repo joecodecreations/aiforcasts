@@ -6,11 +6,15 @@
   "category": "funding",
   "tags": [
     "deepseek",
-    "ipo"
+    "shanghai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Reuters sources say DeepSeek wants roughly $250 billion when it lists in Shanghai and hopes to submit paperwork by February 6. The company did not reply to Reuters.",
+  "key_points": [
+    "Two people told Reuters DeepSeek is targeting about $250 billion",
+    "The firm aims to file for a Shanghai IPO by February 6",
+    "DeepSeek offered no comment when asked by Reuters"
+  ],
+  "why_it_matters": "The planned Shanghai IPO would set a public market price for DeepSeek near $250 billion.",
   "sources": [
     {
       "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
@@ -33,6 +37,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:02Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:35Z"
 }

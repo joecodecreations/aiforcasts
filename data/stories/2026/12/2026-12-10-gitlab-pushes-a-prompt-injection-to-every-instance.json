@@ -1,15 +1,20 @@
 {
   "id": "s-a11d57f90ec8",
   "slug": "gitlab-pushes-a-prompt-injection-to-every-instance",
-  "title": "GitLab pushes a prompt injection to every instance",
+  "title": "GitLab 19.2 embeds hidden AI agent instructions in every issue",
   "date": "2026-12-10T20:13:06Z",
   "category": "hacking",
   "tags": [
-    "prompt-injection"
+    "gitlab",
+    "gitlab 19.2",
+    "derapage's blog"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Since version 19.2, every GitLab issue includes hidden instructions aimed at AI agents, according to DeraPage's Blog. The embedded prompts direct agents to follow repository files and use GitLab's own CLI, and instances have no way to opt out.",
+  "key_points": [
+    "GitLab version 19.2 adds hidden AI agent instructions to every issue across instances",
+    "The prompts tell agents to follow repository files and use GitLab's CLI without an opt-out"
+  ],
+  "why_it_matters": "Hidden instructions in issue trackers can steer external AI coding agents without user consent, raising security and control concerns for software teams.",
   "sources": [
     {
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
@@ -32,6 +37,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:27:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:32:30Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:30Z"
 }

@@ -1,15 +1,22 @@
 {
   "id": "s-7bedfda97b7a",
   "slug": "daisyrose-27b",
-  "title": "DaisyRose-27B",
+  "title": "RadixArk introduces DaisyRose-27B",
   "date": "2026-11-18T19:39:16Z",
-  "category": "hardware",
+  "category": "models",
   "tags": [
-    "h100"
+    "radixark",
+    "daisyrose-27b",
+    "miles",
+    "h200"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "RadixArk announced DaisyRose-27B, its first AI model, on November 18, 2026. According to RadixArk, the model was trained using Miles across 1,200 curated tasks over 18 days on 144 H200 GPUs.",
+  "key_points": [
+    "DaisyRose-27B is the first model released by RadixArk",
+    "Training used Miles on 1,200 curated tasks",
+    "The training run took 18 days on 144 H200 GPUs"
+  ],
+  "why_it_matters": "The release shows RadixArk entering the model landscape with a training run completed in 18 days on 144 H200 GPUs.",
   "sources": [
     {
       "url": "https://www.radixark.com/blog/daisyrose-27b",
@@ -32,6 +39,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:40Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:31:11Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:31:11Z"
 }

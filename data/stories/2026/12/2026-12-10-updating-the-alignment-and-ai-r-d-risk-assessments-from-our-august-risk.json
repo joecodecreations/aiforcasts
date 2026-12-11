@@ -1,13 +1,22 @@
 {
   "id": "s-53dcdd769bcd",
   "slug": "updating-the-alignment-and-ai-r-d-risk-assessments-from-our-august-risk",
-  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "title": "Anthropic revises August risk report on alignment and AI R&D",
   "date": "2026-12-10T00:00:00Z",
   "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "anthropic",
+    "risk report",
+    "alignment",
+    "ai r&d"
+  ],
+  "summary": "According to Anthropic, the company is releasing two revisions to its August 2026 Risk Report. One addresses dangers tied to systems that fail to stay aligned with human goals. The other covers hazards linked to AI that can accelerate its own research and development.",
+  "key_points": [
+    "Anthropic issued two revisions to its August 2026 Risk Report",
+    "One update covers alignment-related catastrophic risks",
+    "Another update covers automated AI research and development risks"
+  ],
+  "why_it_matters": "Revised assessments help builders and regulators track how Anthropic views misalignment and automated R&D hazards.",
   "sources": [
     {
       "url": "https://www.anthropic.com/news/risk-report-updates",
@@ -32,6 +41,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T07:28:00Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:32:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:32:27Z"
 }

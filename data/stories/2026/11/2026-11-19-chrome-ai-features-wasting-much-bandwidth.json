@@ -1,13 +1,19 @@
 {
   "id": "s-3c558e421a8c",
   "slug": "chrome-ai-features-wasting-much-bandwidth",
-  "title": "Chrome AI features wasting much bandwidth",
+  "title": "Perishable Press reports high bandwidth usage from Chrome AI features",
   "date": "2026-11-19T16:54:25Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "chrome",
+    "perishable press"
+  ],
+  "summary": "A post on Perishable Press attributes a sharp increase in bandwidth and data usage over recent months to AI features in Chrome. The author wrote that the browser's AI functionality was responsible for the unexpected spike.",
+  "key_points": [
+    "Perishable Press linked a months-long spike in data usage to Chrome AI features",
+    "The report describes the bandwidth consumption as unexpectedly high"
+  ],
+  "why_it_matters": "Built-in browser AI features can increase background data consumption for users on metered or limited internet connections.",
   "sources": [
     {
       "url": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth/",
@@ -26,6 +32,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:30:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:30:34Z"
 }

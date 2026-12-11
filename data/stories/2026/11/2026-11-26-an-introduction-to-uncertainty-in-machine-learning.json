@@ -3,11 +3,17 @@
   "slug": "an-introduction-to-uncertainty-in-machine-learning",
   "title": "An introduction to uncertainty in machine learning",
   "date": "2026-11-26T19:04:50Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "christian henning"
+  ],
+  "summary": "Christian Henning published an introductory guide explaining how machine learning models handle uncertainty. The piece notes that models make implicit assumptions about uncertainty that determine outputs when data is scarce, and outlines where uncertainty originates and how to evaluate when accurate uncertainty estimates are necessary for useful results.",
+  "key_points": [
+    "Machine learning models make implicit assumptions about uncertainty that shape answers where data is scarce",
+    "Christian Henning's guide explains the sources of uncertainty in machine learning",
+    "The post outlines how to judge when faithful uncertainty estimates are required for practical use"
+  ],
+  "why_it_matters": "Understanding model uncertainty helps practitioners avoid overconfident predictions in low-data scenarios.",
   "sources": [
     {
       "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
@@ -30,6 +36,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:55Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-11T07:29:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:26Z"
 }

@@ -4,10 +4,16 @@
   "title": "Top open problems in mathematics ranked by LLM-assessed importance",
   "date": "2026-11-25T03:01:36Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "proofatlas"
+  ],
+  "summary": "ProofAtlas published a ranked collection of 500 unsolved mathematics problems ordered by how important language models judge them. Each entry pairs the exact statement with dated status notes and cited sources. The ranking also includes uncertainty measures for how each problem was ordered.",
+  "key_points": [
+    "ProofAtlas ranks 500 unsolved math problems by LLM-assessed importance",
+    "Entries include exact statements, dated status notes, and sources",
+    "Ranking uncertainty is reported alongside each problem"
+  ],
+  "why_it_matters": "Researchers gain a shared, machine-ranked map of which open math problems matter most and how sure that ranking is.",
   "sources": [
     {
       "url": "https://www.proofatlas.ai/open-problems/",
@@ -26,6 +32,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T07:26:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-11T07:29:25Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-11T07:29:25Z"
 }

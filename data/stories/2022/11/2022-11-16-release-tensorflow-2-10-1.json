@@ -1,0 +1,36 @@
+{
+  "id": "s-d8295c6fb1f1",
+  "slug": "release-tensorflow-2-10-1",
+  "title": "Release TensorFlow 2.10.1",
+  "date": "2022-11-16T00:00:00Z",
+  "category": "security",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.10.1",
+      "title": "Release TensorFlow 2.10.1",
+      "publisher": "GitHub",
+      "date": "2022-11-16T00:00:00Z"
+    }
+  ],
+  "image": {
+    "url": "https://opengraph.githubassets.com/0509c83735dd0c803370cb91064f805d38591d8e74927dc3f55d3e95d4279aeb/tensorflow/tensorflow/releases/tag/v2.10.1",
+    "alt": "Release 2.10.1 This release introduces several vulnerability fixes: Fixes an OOB seg fault in DynamicStitch due to missing validation (CVE-2022-41883) Fixes an overflow in tf.keras.losses.poisson ...",
+    "credit": "GitHub"
+  },
+  "signals": {
+    "hn_id": null,
+    "hn_points": null,
+    "hn_comments": null,
+    "feed_ids": [],
+    "description": "Release 2.10.1 This release introduces several vulnerability fixes: Fixes an OOB seg fault in DynamicStitch due to missing validation (CVE-2022-41883) Fixes an overflow in tf.keras.losses.poisson ..."
+  },
+  "importance": 50,
+  "origin": "agent",
+  "ai": null,
+  "updated": "2026-12-11T19:43:48Z"
+}

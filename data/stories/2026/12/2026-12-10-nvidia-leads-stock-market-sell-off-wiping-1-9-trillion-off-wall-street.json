@@ -5,15 +5,21 @@
   "date": "2026-12-10T17:52:29Z",
   "category": "funding",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "s&p 500",
+    "yahoo finance"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia is leading a Wall Street sell-off that has erased $1.9 trillion in market value, according to Yahoo Finance. Inflation and trouble surrounding the company are weighing on the broader market, with declines across the S&P 500.",
+  "key_points": [
+    "Nvidia led a sell-off that wiped $1.9 trillion off Wall Street",
+    "Inflation and Nvidia turmoil are weighing on the S&P 500",
+    "Yahoo Finance reported declines across almost all S&P 500 stocks"
+  ],
+  "why_it_matters": "A sharp drop tied to Nvidia and inflation can tighten capital for AI firms and chip suppliers.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "AI-linked stock sell-off led by Nvidia erased $1.9 trillion in Wall Street market value",
+    "score": -35,
+    "why": "Market turmoil around Nvidia signals financial stress across the AI sector",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T20:13:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-12T11:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:48Z"
 }

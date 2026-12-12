@@ -5,15 +5,20 @@
   "date": "2026-12-09T16:13:35Z",
   "category": "policy",
   "tags": [
-    "data-centers"
+    "greg landsman",
+    "data centers",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Dataconomy, Rep. Greg Landsman put forward a measure aimed at big data center firms. Under it, those operators would cover the electricity-grid buildout tied to serving their sites.",
+  "key_points": [
+    "Rep. Greg Landsman advanced a federal measure on data center power costs",
+    "Large operators would fund electricity infrastructure under the proposal"
+  ],
+  "why_it_matters": "Forcing operators to fund grid upgrades could change how AI compute sites expand and who bears the bill.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Proposed US legislation would require data centers to cover their own power infrastructure costs",
+    "score": 18,
+    "why": "Shifts power-infrastructure costs onto large data center operators",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T20:13:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-12T11:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:48Z"
 }

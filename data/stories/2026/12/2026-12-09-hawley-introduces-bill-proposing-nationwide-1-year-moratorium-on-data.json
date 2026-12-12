@@ -5,15 +5,19 @@
   "date": "2026-12-09T00:00:00Z",
   "category": "policy",
   "tags": [
-    "data-centers"
+    "josh hawley"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Sen. Josh Hawley introduced a bill that would place a one-year nationwide pause on building or upgrading AI data centers unless they meet five criteria, according to WPSD Local 6.",
+  "key_points": [
+    "Sen. Josh Hawley proposed a one-year construction and upgrade freeze",
+    "AI data centers could proceed only if they meet five criteria",
+    "The proposed moratorium would apply nationwide"
+  ],
+  "why_it_matters": "A federal pause would slow new AI compute capacity and raise the bar for new facilities.",
   "outlook": {
-    "side": "bad",
-    "score": -30,
-    "why": "Concerns over data center expansion prompted a proposed nationwide one-year moratorium",
+    "side": "good",
+    "score": 15,
+    "why": "Proposed pause ties new AI facilities to meeting stated criteria",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T20:13:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-12T11:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:48Z"
 }

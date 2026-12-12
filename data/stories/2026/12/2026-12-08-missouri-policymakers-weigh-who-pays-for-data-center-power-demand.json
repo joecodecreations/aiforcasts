@@ -5,15 +5,19 @@
   "date": "2026-12-08T23:32:47Z",
   "category": "policy",
   "tags": [
-    "data-centers"
+    "missouri",
+    "data centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A ky3.com report says Missouri is sorting out how to cover the heavy electricity load from data centers. The talks also cover how much tax relief those projects should keep receiving from the state.",
+  "key_points": [
+    "Missouri is reviewing who funds data center electricity demand",
+    "Tax incentives for those projects are part of the talks"
+  ],
+  "why_it_matters": "How Missouri splits power costs and tax breaks will shape AI facility growth and ratepayer burden.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Rising data center electricity demand is forcing policymakers to debate who covers grid costs",
+    "score": -12,
+    "why": "Flags rising electricity strain from data centers and contested cost burdens",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T20:13:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-12T11:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:48Z"
 }

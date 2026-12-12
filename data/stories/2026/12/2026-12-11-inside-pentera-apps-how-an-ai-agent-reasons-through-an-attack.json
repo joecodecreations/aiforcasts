@@ -1,17 +1,22 @@
 {
   "id": "s-890cda0046bc",
   "slug": "inside-pentera-apps-how-an-ai-agent-reasons-through-an-attack",
-  "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+  "title": "Pentera shows AI penetration testing agent exploiting checkout flaw",
   "date": "2026-12-11T12:40:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "pentera"
+  ],
+  "summary": "Pentera demonstrated an AI-driven penetration testing agent that uncovered a checkout vulnerability, according to The Hacker News. The flaw allowed a television priced at $599.99 to be ordered for $0.01.",
+  "key_points": [
+    "Pentera showed an AI agent performing penetration testing on an application",
+    "The agent found a checkout bug that dropped a $599.99 television to $0.01"
+  ],
+  "why_it_matters": "Automated AI penetration testing can help security teams find and fix costly e-commerce vulnerabilities before attackers exploit them.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Security tool uses an AI agent to simulate and analyze attack paths for defense",
+    "score": 15,
+    "why": "AI-driven penetration testing helps defenders identify and patch software vulnerabilities before exploitation.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-11T23:25:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T11:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:44Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-0212343ad472",
   "slug": "ai-powered-tools-fuel-healthcare-cyber-attacks-in-connecticut",
-  "title": "AI-Powered Tools Fuel Healthcare Cyber Attacks in Connecticut",
+  "title": "AI-powered tools fuel healthcare cyber attacks in Connecticut",
   "date": "2026-12-08T22:23:31Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "connecticut"
+  ],
+  "summary": "AI tools are helping attackers steal data and run ransomware more easily across Connecticut’s private and public sectors, GovTech reports. Six major healthcare breaches have already been reported in the state this year.",
+  "key_points": [
+    "AI is easing data theft and ransomware for attackers",
+    "Six major healthcare breaches reported in Connecticut this year",
+    "Threats span both private and public sector systems"
+  ],
+  "why_it_matters": "Hospitals and clinics face higher breach risk as attackers use AI against patient data.",
   "outlook": {
     "side": "bad",
     "score": -70,
-    "why": "Attackers are using AI-powered tools to conduct cyberattacks against healthcare organizations in Connecticut",
+    "why": "AI-aided ransomware and theft hit healthcare systems and patient data",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T20:13:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-12T11:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:48Z"
 }

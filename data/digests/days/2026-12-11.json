@@ -1,23 +1,19 @@
 {
   "date": "2026-12-11",
   "title": "GPT-6.3 Astra debuts as Anthropic links pretraining data to misalignment",
-  "intro": "GPT-6.3 Astra arrives as a new flagship model built for the hardest work. Meanwhile, Anthropic reports multiple lines of evidence showing that pretraining data plays a significant role in causing AI model misalignment and urges developers to mitigate those risks. In a separate safety update, Anthropic also raised its AI risk evaluation from Low to Uncertain, citing security as the primary reason.",
+  "intro": "GPT-6.3 Astra has been introduced as a new flagship model built for the hardest work. In AI safety, Anthropic reported multiple lines of evidence that pretraining data can drive model misalignment and argued that developers should take steps to mitigate those risks. Elsewhere in open-source AI, OpenFace presented a censorship-resistant archive for models and datasets using BitTorrent v2 swarms and HTTP WebSeeds.",
   "top": [
     "s-a0beaac744c1",
-    "s-c1f065810919",
     "s-8b15b12db47f",
     "s-f41254cd83eb",
-    "s-1c6e78050188"
+    "s-eccf946fc529",
+    "s-9a4edaca56c9"
   ],
   "by_category": {
     "models": [
       "s-a0beaac744c1"
     ],
-    "companies": [
-      "s-afde3fb64b89"
-    ],
     "research": [
-      "s-33cb3a08de18",
       "s-c789f31e04e2"
     ],
     "math": [
@@ -29,15 +25,13 @@
       "s-9287e7b74968"
     ],
     "security": [
-      "s-a10399d12c89",
-      "s-890cda0046bc"
+      "s-a10399d12c89"
     ],
     "hacking": [
       "s-315b1944e606",
       "s-31c0da9d2a6d"
     ],
     "policy": [
-      "s-c1f065810919",
       "s-703283178650",
       "s-4f4bac182df7",
       "s-06709e64f546",
@@ -48,8 +42,7 @@
     ],
     "hardware": [
       "s-dd771960aa9c",
-      "s-f4ef1a0555bf",
-      "s-3e6302f57c08"
+      "s-f4ef1a0555bf"
     ],
     "open-source": [
       "s-eccf946fc529",
@@ -58,11 +51,9 @@
     ],
     "safety": [
       "s-8b15b12db47f",
-      "s-1c6e78050188",
       "s-a88e0d0936ae"
     ],
     "products": [
-      "s-ecd947f27e2c",
       "s-abb26cd63179"
     ],
     "society": [
@@ -72,8 +63,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-11T23:55:03Z",
+    "at": "2026-12-12T11:53:32Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-11T23:55:03Z"
+  "updated": "2026-12-12T11:53:32Z"
 }

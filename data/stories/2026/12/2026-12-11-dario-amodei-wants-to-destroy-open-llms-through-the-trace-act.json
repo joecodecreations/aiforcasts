@@ -1,19 +1,24 @@
 {
   "id": "s-c1f065810919",
   "slug": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
-  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "title": "Substack post questions Dario Amodei's stance on open LLMs and the TRACE Act",
   "date": "2026-12-11T12:28:05Z",
   "category": "policy",
   "tags": [
-    "dario-amodei"
+    "dario amodei",
+    "trace act",
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Substack questions whether Dario Amodei is seeking to undermine open large language models through the TRACE Act. The piece also links to broader discussion about whether the US government and frontier AI labs are working against open-weight models.",
+  "key_points": [
+    "A Substack post examines Dario Amodei and the TRACE Act in relation to open LLMs",
+    "The post references debate over US government and frontier lab efforts affecting open-weight models"
+  ],
+  "why_it_matters": "Legislation affecting open-weight models could reshape who can build, audit, and deploy AI systems outside major labs.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Proposed legislation raises concerns about restricting or eliminating open-source language models",
+    "score": -20,
+    "why": "Restrictions targeting open-weight models could concentrate AI power among a few frontier labs.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-11T23:25:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T11:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:44Z"
 }

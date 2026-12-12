@@ -1,19 +1,23 @@
 {
   "id": "s-1c6e78050188",
   "slug": "anthropic-raises-ai-risk-level-from-low-to-uncertain-warns",
-  "title": "Anthropic Raises AI Risk Level from 'Low' to 'Uncertain,' Warns Superintelligence Could Emerge in Two Years",
+  "title": "Anthropic raises AI risk level to uncertain, cites 2-year superintelligence timeline",
   "date": "2026-12-11T05:42:28Z",
   "category": "safety",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has raised its AI risk assessment from low to uncertain and warned that superintelligence could emerge within 2 years, according to SBS World News. The report states that security was cited as the main reason for revising the risk evaluation.",
+  "key_points": [
+    "Anthropic moved its AI risk rating from low to uncertain",
+    "The company warned that superintelligence could emerge within 2 years",
+    "Security concerns drove the updated risk evaluation"
+  ],
+  "why_it_matters": "An elevated risk assessment from a major AI lab signals growing security concerns around rapidly advancing systems.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Anthropic raises its AI risk assessment to uncertain and warns superintelligence could arrive within two years",
+    "score": -35,
+    "why": "A major lab raising its risk level over security signals heightened danger from advanced AI.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T20:13:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T11:52:44Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:44Z"
 }

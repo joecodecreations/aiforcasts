@@ -1,21 +1,26 @@
 {
   "id": "s-58158ebaae0a",
   "slug": "nvidia-closes-sharply-lower-in-broad-ai-linked-stock-retreat",
-  "title": "NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat",
+  "title": "NVIDIA closes sharply lower in broad AI-linked stock retreat",
   "date": "2026-12-08T02:57:03Z",
   "category": "companies",
   "tags": [
     "nvidia",
     "anthropic",
-    "coreweave"
+    "coreweave",
+    "nasdaq"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Shares of NVIDIA, Anthropic and CoreWeave fell hard at the close on December 7, 2026, according to Unite.AI, amid a wider pullback in AI-related names and chip benchmarks. Nasdaq figures showed NVIDIA down $7.99, or 5.76%.",
+  "key_points": [
+    "NVIDIA fell $7.99, or 5.76%, on December 7, 2026",
+    "Anthropic and CoreWeave also closed lower that day",
+    "The slide spanned AI-linked firms and semiconductor benchmarks"
+  ],
+  "why_it_matters": "Steep drops in chip and AI stocks can curb investment and hiring across the sector.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "AI-linked equities fell sharply in a broad market retreat led by Nvidia",
+    "score": -25,
+    "why": "Sharp AI and chip stock declines signal cooling investor confidence",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 50,
   "origin": "agent",
-  "ai": null,
-  "updated": "2026-12-11T20:13:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-12T11:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T11:52:48Z"
 }

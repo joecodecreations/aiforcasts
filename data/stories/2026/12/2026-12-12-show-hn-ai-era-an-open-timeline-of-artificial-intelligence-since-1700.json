@@ -1,17 +1,22 @@
 {
   "id": "s-02690a331a4e",
   "slug": "show-hn-ai-era-an-open-timeline-of-artificial-intelligence-since-1700",
-  "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+  "title": "AI Era launches open timeline of artificial intelligence since 1700",
   "date": "2026-12-12T01:34:36Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "ai era"
+  ],
+  "summary": "AI Era has published an open timeline documenting the history of artificial intelligence starting in 1700, according to the project. Organized by field, the resource tracks what AI changed over time and includes source citations for every listed event.",
+  "key_points": [
+    "The open timeline traces AI development from 1700 onward, broken down by field",
+    "Every event in the timeline cites its sources"
+  ],
+  "why_it_matters": "A sourced, open historical reference helps researchers, students, and the public verify how AI milestones unfolded across different fields.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "An open timeline documents the history of artificial intelligence, expanding public educational access",
+    "score": 10,
+    "why": "An open, sourced historical timeline improves public access to AI knowledge.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-12T11:25:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T17:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T17:52:48Z"
 }

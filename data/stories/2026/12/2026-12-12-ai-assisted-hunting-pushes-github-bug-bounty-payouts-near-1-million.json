@@ -1,19 +1,22 @@
 {
   "id": "s-7e096636e473",
   "slug": "ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million",
-  "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+  "title": "AI-assisted hunting pushes GitHub bug bounty payouts near $1 million",
   "date": "2026-12-12T10:06:50Z",
   "category": "security",
   "tags": [
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub has distributed over $967,000 in bug bounty rewards since January 2026, according to SecurityWeek. The payouts approach $1 million as AI-assisted vulnerability hunting drives a sharp rise in security report submissions.",
+  "key_points": [
+    "GitHub bug bounty payouts have exceeded $967,000 since January 2026",
+    "AI-assisted hunting has fueled a surge in vulnerability submissions"
+  ],
+  "why_it_matters": "Faster AI-assisted bug hunting helps researchers uncover more software flaws, though it also increases the volume of reports security teams must review.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "AI-assisted bug hunting helps researchers discover and fix vulnerabilities, strengthening software security",
+    "score": 25,
+    "why": "AI-assisted bug hunting helps find and reward software security vulnerabilities.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-12T11:25:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T17:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T17:52:48Z"
 }

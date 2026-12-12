@@ -1,19 +1,26 @@
 {
   "id": "s-a0beaac744c1",
   "slug": "gpt-6-3-astra",
-  "title": "GPT-6.3 Astra",
+  "title": "OpenAI launches GPT-6.3 Astra with native audio, video and lower task costs",
   "date": "2026-12-11T18:57:48Z",
   "category": "models",
   "tags": [
-    "gpt-6.3"
+    "openai",
+    "gpt-6.3 astra",
+    "claude fable 5.2"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has released GPT-6.3 Astra, its new flagship model designed for demanding tasks. According to coverage from The Verge and The Decoder, the model natively processes audio and video and introduces a day-long persistent mode. Latent Space also noted strong 3D rendering capabilities and 3x lower cost per task, while artificialanalysis.ai reported that GPT-6.3 Astra scores 1 point behind Claude Fable 5.2 at roughly 4x lower cost per task.",
+  "key_points": [
+    "GPT-6.3 Astra natively understands audio and video and includes a day-long persistent mode",
+    "OpenAI released the flagship model on its 11th birthday, according to Latent Space",
+    "Artificialanalysis.ai ranks GPT-6.3 Astra 1 point behind Claude Fable 5.2 at roughly 4x lower cost per task",
+    "Latent Space highlighted 3D rendering performance and 3x lower cost per task"
+  ],
+  "why_it_matters": "Native audio-video processing, day-long persistence, and lower per-task pricing make frontier AI more practical for complex, sustained workflows.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "New multimodal model offers native audio-video processing at roughly four times lower cost per task",
+    "score": 25,
+    "why": "A more capable multimodal model at 3x to 4x lower cost broadens access.",
     "by": "ai"
   },
   "sources": [
@@ -67,6 +74,11 @@
   },
   "importance": 100,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-12T11:25:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T17:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T17:52:48Z"
 }

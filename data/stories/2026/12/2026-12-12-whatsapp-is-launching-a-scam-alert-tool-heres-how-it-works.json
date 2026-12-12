@@ -1,17 +1,22 @@
 {
   "id": "s-6abf35e9d2b5",
   "slug": "whatsapp-is-launching-a-scam-alert-tool-heres-how-it-works",
-  "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+  "title": "WhatsApp launches on-device AI scam alert tool",
   "date": "2026-12-12T10:30:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "whatsapp"
+  ],
+  "summary": "WhatsApp is introducing a scam alert feature powered by on-device AI, according to WIRED. The tool identifies suspected scams locally, pauses flagged conversations temporarily, and suggests safer options to help protect users.",
+  "key_points": [
+    "AI runs locally on the device to spot potential scams",
+    "The feature can temporarily suspend flagged chats and suggest safer alternatives"
+  ],
+  "why_it_matters": "Automated on-device scam alerts give messaging users a built-in defense against fraud by pausing suspicious chats before harm occurs.",
   "outlook": {
     "side": "good",
     "score": 30,
-    "why": "WhatsApp launches a new scam alert tool to help defend users against fraud",
+    "why": "On-device AI scam detection helps protect messaging users from fraud.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-12T11:25:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T17:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T17:52:48Z"
 }

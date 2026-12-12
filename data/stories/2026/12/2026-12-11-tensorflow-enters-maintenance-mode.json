@@ -1,19 +1,25 @@
 {
   "id": "s-43c1d64630ad",
   "slug": "tensorflow-enters-maintenance-mode",
-  "title": "TensorFlow Enters Maintenance Mode",
+  "title": "TensorFlow enters maintenance mode with 2.22 release",
   "date": "2026-12-11T23:26:07Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
+    "tensorflow",
+    "google",
+    "python 3.14",
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TensorFlow is moving into maintenance mode alongside the release of version 2.22, according to the Google Developers Blog. The 2.22 update adds support for Python 3.14 and includes NVIDIA tensorflow-cuda13 support.",
+  "key_points": [
+    "Google has placed TensorFlow into maintenance mode",
+    "TensorFlow 2.22 adds Python 3.14 and NVIDIA tensorflow-cuda13 support"
+  ],
+  "why_it_matters": "Teams running production workloads on TensorFlow will need to plan around a maintenance-only lifecycle for the framework.",
   "outlook": {
     "side": "good",
     "score": 0,
-    "why": "TensorFlow enters maintenance mode, marking a routine ecosystem transition rather than a major harm or breakthrough",
+    "why": "Transitioning a mature framework to maintenance mode is a routine lifecycle change.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-12T11:25:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T17:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T17:52:48Z"
 }

@@ -1,19 +1,22 @@
 {
   "id": "s-5355003ce5c8",
   "slug": "ainews-trace-act-tracks-open-weights-downloads",
-  "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+  "title": "TRACE Act tracks open-weight model downloads",
   "date": "2026-12-12T01:57:00Z",
   "category": "policy",
   "tags": [
-    "open-weights"
+    "trace act"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The TRACE Act establishes tracking for downloads of open-weight AI models, according to Latent Space. The measure applies separate requirements to people who upload model weights and those who download them.",
+  "key_points": [
+    "The TRACE Act tracks downloads of open-weight models",
+    "Rules differ between parties who upload weights and those who download them"
+  ],
+  "why_it_matters": "Tracking open-weight downloads adds compliance obligations for both developers releasing models and users obtaining them.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Proposed legislation would track downloads of open-weight AI models, increasing oversight and restricting open access",
+    "score": -10,
+    "why": "Tracking downloads adds friction and oversight to open-weight model distribution.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-12T11:25:05Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-12T17:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-12T17:52:48Z"
 }

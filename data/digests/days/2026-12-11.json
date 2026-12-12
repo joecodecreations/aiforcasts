@@ -1,15 +1,18 @@
 {
   "date": "2026-12-11",
-  "title": "Dario Amodei's TRACE Act stance questioned as Anthropic flags pretraining misalignment",
-  "intro": "A Substack post questions whether Dario Amodei is seeking to undermine open large language models through the TRACE Act, linking to broader discussion about US government and frontier AI lab attitudes toward open-weight models. Separately, Anthropic reported evidence that pretraining data can drive AI model misalignment and argued that developers should mitigate risks from those datasets. Elsewhere, Goldman Sachs Group Inc. is considering substantial reductions in junior banker hiring as AI-driven productivity gains take effect.",
+  "title": "OpenAI launches GPT-6.3 Astra as Anthropic links pretraining data to misalignment",
+  "intro": "OpenAI released GPT-6.3 Astra, a flagship model with native audio and video processing, a day-long persistent mode, and 3x lower cost per task. Elsewhere, Anthropic reported evidence that pretraining data plays a significant role in causing AI model misalignment and raised its AI risk assessment from low to uncertain. A Substack post also questioned Dario Amodei's stance on open large language models and the TRACE Act.",
   "top": [
+    "s-a0beaac744c1",
     "s-c1f065810919",
     "s-8b15b12db47f",
     "s-f41254cd83eb",
-    "s-1c6e78050188",
-    "s-afde3fb64b89"
+    "s-1c6e78050188"
   ],
   "by_category": {
+    "models": [
+      "s-a0beaac744c1"
+    ],
     "research": [
       "s-33cb3a08de18",
       "s-c789f31e04e2"
@@ -47,6 +50,7 @@
     ],
     "open-source": [
       "s-eccf946fc529",
+      "s-43c1d64630ad",
       "s-9a4edaca56c9",
       "s-347d71f1c41d"
     ],
@@ -61,14 +65,15 @@
     ],
     "society": [
       "s-f41254cd83eb",
-      "s-afde3fb64b89"
+      "s-afde3fb64b89",
+      "s-c872800097ff"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-12T17:53:24Z",
+    "at": "2026-12-12T23:54:00Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-12T17:53:24Z"
+  "updated": "2026-12-12T23:54:00Z"
 }

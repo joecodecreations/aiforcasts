@@ -3,18 +3,25 @@
   "slug": "nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from",
   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
   "date": "2026-12-13T15:08:42Z",
-  "category": "hardware",
+  "category": "research",
   "tags": [
     "nvidia",
+    "nvidia research",
+    "nanolize",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia Research released Nanolize, an agent-based system that rewrites open-source software from the ground up with 45% to 59% less code on average while keeping all original features intact. To prevent the coding agent from gaming evaluations, the setup uses a firewall that isolates it from a separate agent responsible for creating tests. The project's source code is published on GitHub.",
+  "key_points": [
+    "Nvidia Research developed Nanolize to rewrite open-source codebases from scratch using AI agents",
+    "Rebuilt projects average 45% to 59% less code without losing original functionality",
+    "A firewall separates the code-writing agent from the test-designing agent to prevent gaming",
+    "The Nanolize source code is publicly available on GitHub"
+  ],
+  "why_it_matters": "Software teams could use agent-driven rewrites with isolated testing to shrink and maintain complex open-source codebases more efficiently.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "AI agents automatically rebuilding bloated codebases improves developer productivity and software maintainability",
+    "score": 25,
+    "why": "Open-source agent methods that shrink codebases with anti-gaming safeguards improve software maintainability",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +48,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-13T17:24:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T23:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T23:52:33Z"
 }

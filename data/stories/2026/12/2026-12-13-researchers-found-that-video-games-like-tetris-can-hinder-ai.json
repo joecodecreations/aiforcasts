@@ -4,14 +4,19 @@
   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
   "date": "2026-12-13T15:00:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tetris"
+  ],
+  "summary": "Researchers have found that video games such as Tetris can disrupt AI-driven cyberattacks, according to TechCrunch. The report says the findings point to an unconventional method for countering the rising risk of automated attacks powered by artificial intelligence.",
+  "key_points": [
+    "Researchers found that video games like Tetris can impede AI-powered cyberattacks, according to TechCrunch",
+    "The approach offers an unusual defensive option against the growing threat of automated attacks"
+  ],
+  "why_it_matters": "Security defenders may gain an unexpected, low-cost way to slow down or disrupt automated cyberattacks powered by AI.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Researchers identified a defensive method using games like Tetris to disrupt and hinder AI-driven cyberattacks",
+    "score": 20,
+    "why": "New defensive techniques that hinder AI-powered cyberattacks strengthen cybersecurity",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-13T17:24:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T23:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T23:52:33Z"
 }

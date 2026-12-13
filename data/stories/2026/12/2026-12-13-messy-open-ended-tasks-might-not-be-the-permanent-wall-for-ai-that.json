@@ -3,17 +3,22 @@
   "slug": "messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that",
   "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
   "date": "2026-12-13T13:22:12Z",
-  "category": "legal",
+  "category": "research",
   "tags": [
+    "benjamin todd",
     "metr"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In a broad analysis, Benjamin Todd argues that AI is advancing quickly even on open-ended, hard-to-grade work such as legal analysis and philosophical reasoning, though those gains appear later than in simpler areas. According to METR data cited in the analysis, the duration of tasks AI systems can complete doubles every 2 to 5 months. Todd also suggests AI could accelerate this pace by refining its own learning algorithms.",
+  "key_points": [
+    "Benjamin Todd argues AI is making rapid progress on open-ended work like legal analysis and philosophy",
+    "METR data indicates the length of tasks AI can complete doubles every 2 to 5 months",
+    "Todd suggests AI systems may speed up progress by improving their own learning algorithms"
+  ],
+  "why_it_matters": "Organizations in fields like law and policy may face faster AI capability gains than expected if models begin accelerating their own improvement.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Progress on messy, open-ended tasks suggests AI can become more useful for complex real-world work",
+    "score": 5,
+    "why": "Broader AI capability on complex reasoning brings utility, though faster self-improvement raises pace concerns",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-13T17:24:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T23:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T23:52:33Z"
 }

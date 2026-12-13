@@ -5,16 +5,22 @@
   "date": "2026-12-13T14:35:39Z",
   "category": "robotics",
   "tags": [
-    "gpt-6.3",
-    "openai"
+    "openai",
+    "gpt-6.3 astra",
+    "computer use",
+    "mark humphries"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI's GPT-6.3 Astra taught itself to operate a robotic microfilm scanner in 20 minutes during a trial conducted by historian Mark Humphries, according to The Decoder. Using Computer Use, the model handled focus and zoom adjustments as well as file naming on its own. It scanned pages in 3.7 seconds each at an estimated cost of 50 cents per reel.",
+  "key_points": [
+    "Historian Mark Humphries tested OpenAI's GPT-6.3 Astra on a robotic microfilm scanner",
+    "Using Computer Use, the model learned focus, zoom, and file naming in 20 minutes",
+    "The automated setup processed each page in 3.7 seconds at roughly 50 cents per reel"
+  ],
+  "why_it_matters": "Archives and libraries could digitize physical collections faster and at lower cost as AI agents take over routine equipment operation.",
   "outlook": {
     "side": "good",
     "score": 25,
-    "why": "Rapidly learning to operate a robotic microfilm scanner demonstrates practical AI assistance for physical archival work",
+    "why": "Low-cost automated scanning helps preserve historical archives and frees researchers from repetitive work",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-13T17:24:27Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T23:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T23:52:33Z"
 }

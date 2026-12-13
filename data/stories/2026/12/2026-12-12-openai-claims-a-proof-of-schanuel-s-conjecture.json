@@ -5,15 +5,19 @@
   "date": "2026-12-12T21:35:37Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "github",
+    "schanuel's conjecture"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is claiming a proof of Schanuel's conjecture, according to a GitHub page. The claimed proof was shared via GitHub.",
+  "key_points": [
+    "OpenAI claims a proof of Schanuel's conjecture, according to GitHub"
+  ],
+  "why_it_matters": "If verified, an AI-assisted proof of Schanuel's conjecture would mark a notable advance in automated mathematical reasoning.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "Claiming a proof of a major open mathematical conjecture points toward AI accelerating fundamental math research",
+    "score": 30,
+    "why": "A verified AI proof of Schanuel's conjecture would represent meaningful progress in mathematics.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-13T11:24:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T17:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T17:52:45Z"
 }

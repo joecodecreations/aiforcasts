@@ -1,19 +1,28 @@
 {
   "id": "s-697858ac0b67",
   "slug": "math-professor-calls-openai-s-new-extended-riemann-hypothesis-proof-a",
-  "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+  "title": "OpenAI releases 12 math manuscripts including extended Riemann hypothesis proof",
   "date": "2026-12-13T11:22:52Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "lean",
+    "mit",
+    "abhishek saha",
+    "andrew sutherland",
+    "riemann hypothesis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published 12 math manuscripts, among them a proposed proof of the extended Riemann hypothesis spanning about 150 pages, according to The Decoder. MIT mathematician Andrew Sutherland reported that the proposed proofs passed Lean verification tests. Math professor Abhishek Saha described the proof as reading like a psychedelic dream from a superhuman AI that barely resembles human mathematics.",
+  "key_points": [
+    "OpenAI released 12 new mathematics manuscripts, including a roughly 150-page extended Riemann hypothesis proof",
+    "MIT mathematician Andrew Sutherland said the proposed proofs cleared Lean tests",
+    "Professor Abhishek Saha said the argument barely resembles human mathematics"
+  ],
+  "why_it_matters": "Formal verification of AI-generated proofs in Lean could allow researchers to test complex mathematical arguments even when their structure is unfamiliar to humans.",
   "outlook": {
     "side": "good",
-    "score": 75,
-    "why": "OpenAI's AI produced an extended Riemann hypothesis proof praised by a math professor, accelerating mathematical discovery",
+    "score": 65,
+    "why": "AI-generated proofs passing Lean verification point toward major progress in formal mathematics.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +49,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-13T11:24:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T17:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T17:52:45Z"
 }

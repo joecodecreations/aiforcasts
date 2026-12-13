@@ -4,14 +4,19 @@
   "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
   "date": "2026-12-12T21:12:56Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "russia"
+  ],
+  "summary": "According to 100toolkit.com, artificial intelligence has been used to crack Russia's well-known numbers station, often called the doomsday radio. The effort relied on open sources, combining a 1986 Soviet manual with code tables found in Russian municipal records and 3,759 recorded messages.",
+  "key_points": [
+    "The analysis combined a 1986 Soviet manual with Russian municipal code tables",
+    "Researchers drew on 3,759 logged transmissions from the numbers station"
+  ],
+  "why_it_matters": "The result illustrates how AI tools can synthesize historical archives and public records to analyze legacy communications systems.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Open-source AI decoding a long-standing radio mystery demonstrates accessible analytical and signal-processing capabilities",
+    "score": 10,
+    "why": "Open-source AI analysis solved a long-standing historical signals puzzle using public records.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-12T23:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T11:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T11:53:10Z"
 }

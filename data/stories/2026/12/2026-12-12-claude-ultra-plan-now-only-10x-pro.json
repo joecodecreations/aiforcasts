@@ -5,15 +5,21 @@
   "date": "2026-12-12T21:12:15Z",
   "category": "products",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude ultra plan"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic lists its Claude Ultra Plan at 10x the Pro tier. The company offers Claude across Free, Pro, Max, Ultra, Team, and Enterprise subscription tiers, alongside separate API pricing for developers.",
+  "key_points": [
+    "Anthropic prices the Claude Ultra Plan at 10x the Pro tier",
+    "Available tiers include Free, Pro, Max, Ultra, Team, and Enterprise",
+    "Anthropic also provides API pricing for developers"
+  ],
+  "why_it_matters": "Clearer tier pricing helps individual users and developers compare subscription options for accessing Claude.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Lowering the price tier of an advanced AI subscription points toward cheaper and wider access",
+    "score": 10,
+    "why": "Lower relative pricing on a top-tier plan broadens access to Claude.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-12T23:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T11:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T11:53:10Z"
 }

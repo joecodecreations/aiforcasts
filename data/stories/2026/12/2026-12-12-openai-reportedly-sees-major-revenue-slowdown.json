@@ -7,13 +7,16 @@
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI experienced a significant slowdown in revenue growth, according to reports from TechCrunch and The Wall Street Journal. The company reportedly fell short of most of its revenue targets during November.",
+  "key_points": [
+    "TechCrunch and The Wall Street Journal report a major revenue slowdown at OpenAI",
+    "OpenAI reportedly missed most of its November revenue targets"
+  ],
+  "why_it_matters": "Missed revenue targets at a leading AI company could raise questions for investors and enterprise buyers about commercial demand.",
   "outlook": {
-    "side": "good",
-    "score": 0,
-    "why": "A reported revenue slowdown reflects business performance rather than a clear utopian or dystopian AI trajectory",
+    "side": "bad",
+    "score": -10,
+    "why": "Missed revenue targets suggest commercial strain at a leading AI lab.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +45,11 @@
   },
   "importance": 53,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-12T23:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T11:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T11:53:10Z"
 }

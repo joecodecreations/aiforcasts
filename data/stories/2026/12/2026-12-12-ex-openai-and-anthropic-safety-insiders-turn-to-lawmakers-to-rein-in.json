@@ -8,13 +8,17 @@
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to TechCrunch, former safety staff from OpenAI and Anthropic are urging lawmakers to pass legislation that would slow the pace of frontier AI development. The ex-employees argue that internal competitive pressures at their former labs have weakened work intended to keep AI systems safe.",
+  "key_points": [
+    "Former safety workers from OpenAI and Anthropic are lobbying lawmakers for new rules",
+    "They seek legislation aimed at slowing down frontier AI development",
+    "The insiders say competitive pressures inside the labs have undermined safety efforts"
+  ],
+  "why_it_matters": "Direct appeals from former lab insiders could increase legislative pressure for stricter oversight of frontier AI companies.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Former safety insiders seeking legislative intervention indicates serious unresolved safety concerns and reckless racing at leading labs",
+    "score": -25,
+    "why": "Former safety staff warn that lab competition is undermining efforts to keep frontier AI safe.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-12T23:24:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-13T11:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-13T11:53:10Z"
 }

@@ -1,17 +1,24 @@
 {
   "id": "s-fca28a214c1b",
   "slug": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-days",
-  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "title": "AI models generate the equivalent of the public internet every 15 days",
   "date": "2026-12-13T19:06:06Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "sid ai",
+    "llms"
+  ],
+  "summary": "A paper from SID AI estimates that large language models produced output tokens equal to the indexed public web every 15 days during 2026. The researchers also estimate that models generated roughly 1.7 times as many output tokens in 2026 as humans have written across all digital sources.",
+  "key_points": [
+    "SID AI estimates LLMs matched the indexed public web's text volume every 15 days in 2026",
+    "Model output in 2026 reached about 1.7 times total human digital writing",
+    "The paper outlines the methodology used to calculate those token estimates"
+  ],
+  "why_it_matters": "Rapid growth in machine-generated text changes how researchers, platforms and model builders measure digital content and source future training data.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Massive volume of AI-generated text risks flooding the web and degrading information quality",
+    "side": "good",
+    "score": 0,
+    "why": "High AI text output reflects wide adoption but raises neutral questions about information quality and training data.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-13T23:24:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T11:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T11:52:59Z"
 }

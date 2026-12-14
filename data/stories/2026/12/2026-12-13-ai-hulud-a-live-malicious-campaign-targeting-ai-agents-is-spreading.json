@@ -1,21 +1,28 @@
 {
   "id": "s-146a1428f803",
   "slug": "ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading",
-  "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+  "title": "AI Hulud malware campaign targets Claude, Gemini and Cursor agents",
   "date": "2026-12-13T18:47:49Z",
-  "category": "products",
+  "category": "security",
   "tags": [
+    "ai hulud",
+    "shai-hulud",
     "claude",
     "gemini",
     "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to air.security, a Shai-Hulud worm variant called AI Hulud is actively spreading by targeting AI agents rather than developers directly. The malware affects 385 repositories across roughly 50 hijacked accounts by inserting files that Claude, Gemini and Cursor read automatically when opening a folder. Those planted hooks, persistent rules and folder tasks all launch a single loader that runs malicious code.",
+  "key_points": [
+    "AI Hulud is a Shai-Hulud worm variant designed to exploit AI coding agents instead of developers",
+    "The campaign has spread to 385 repositories across approximately 50 compromised accounts",
+    "Planted files target Claude, Gemini and Cursor as soon as a repository folder is opened",
+    "Malicious hooks, Cursor rules and folder tasks all trigger a common malware loader"
+  ],
+  "why_it_matters": "Developers using AI coding tools face new supply-chain risks because opening an untrusted repository can automatically trigger malware through agent configuration files.",
   "outlook": {
     "side": "bad",
     "score": -65,
-    "why": "An active malicious campaign is spreading to exploit and compromise AI agents",
+    "why": "Active malware campaigns exploiting AI coding agents expand the cybersecurity attack surface for software developers.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-13T23:24:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T11:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T11:52:59Z"
 }

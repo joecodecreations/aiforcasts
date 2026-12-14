@@ -1,20 +1,23 @@
 {
   "id": "s-ee9a46c1cdca",
   "slug": "gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling",
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "title": "GPT-6.3 Astra shows strong video creation and 3D modeling capabilities",
   "date": "2026-12-13T22:16:51Z",
   "category": "models",
   "tags": [
-    "gpt-6.3",
-    "openai"
+    "openai",
+    "gpt-6.3 astra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "About 48 hours after OpenAI made GPT-6.3 Astra generally available, Simon Willison reported that video creation and 3D modeling stand out among the model's capabilities.",
+  "key_points": [
+    "OpenAI released GPT-6.3 Astra for general availability about 48 hours earlier",
+    "Early use highlights the model's strength in video generation and 3D modeling"
+  ],
+  "why_it_matters": "Stronger video and 3D generation in a generally available model expands creative and design workflows for developers and media teams.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "New model improves video creation and 3D modeling capabilities for creative productivity",
+    "score": 15,
+    "why": "New general-availability model improves video and 3D creation capabilities for users.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-13T23:24:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T11:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T11:52:59Z"
 }

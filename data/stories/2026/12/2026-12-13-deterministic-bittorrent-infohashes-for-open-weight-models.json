@@ -1,19 +1,23 @@
 {
   "id": "s-9b5140f983a4",
   "slug": "deterministic-bittorrent-infohashes-for-open-weight-models",
-  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+  "title": "GitHub project offers deterministic BitTorrent infohashes for open-weight models",
   "date": "2026-12-13T14:26:20Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "github",
+    "bittorrent"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A project named pirateface/pirateface_cli provides a BitTorrent command-line tool for peer-to-peer sharing of open-weight AI models using deterministic infohashes, according to GitHub.",
+  "key_points": [
+    "pirateface/pirateface_cli supports peer-to-peer distribution of open-weight AI models over BitTorrent",
+    "The tool uses deterministic infohashes for sharing model files"
+  ],
+  "why_it_matters": "Deterministic BitTorrent hashes make it easier for developers to verify and distribute large open-weight model files without centralized hosting.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Deterministic BitTorrent infohashes make distributing and verifying open-weight AI models more reliable and accessible",
+    "score": 15,
+    "why": "Peer-to-peer tools with deterministic hashes support broader and more resilient open-weight model access.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-13T23:24:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T11:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T11:52:59Z"
 }

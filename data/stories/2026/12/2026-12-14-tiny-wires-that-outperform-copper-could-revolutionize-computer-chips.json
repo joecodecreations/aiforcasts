@@ -1,17 +1,24 @@
 {
   "id": "s-3073d54f0aea",
   "slug": "tiny-wires-that-outperform-copper-could-revolutionize-computer-chips",
-  "title": "Tiny wires that outperform copper could revolutionize computer chips",
+  "title": "Stanford finds niobium phosphide wires that beat copper as they shrink",
   "date": "2026-12-14T11:31:17Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stanford",
+    "niobium phosphide"
+  ],
+  "summary": "Researchers at Stanford say niobium phosphide improves as an electrical conductor when scaled down, a pattern that runs against how copper behaves. Coverage from ScienceDaily notes the result could enable computer chips that are tinier, higher performing, and less power hungry. The work targets limits that copper wiring hits as circuits shrink.",
+  "key_points": [
+    "Niobium phosphide gains conductivity as wire size shrinks",
+    "The material outperforms conventional copper at tiny scales",
+    "Stanford work points toward smaller and more energy-efficient chips"
+  ],
+  "why_it_matters": "Better nanoscale wiring could help chipmakers deliver more performance with less power.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "New tiny wires outperforming copper could improve computer chip efficiency and performance",
+    "score": 45,
+    "why": "More efficient chip interconnects support denser, lower-power computing",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T17:25:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-14T23:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T23:52:42Z"
 }

@@ -1,17 +1,27 @@
 {
   "id": "s-de881e33862b",
   "slug": "ai-solves-j-o-mauborgones-1915-cipher",
-  "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+  "title": "AI solves J. O. Mauborgne's 1915 cipher",
   "date": "2026-12-14T12:04:40Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "j. o. mauborgne",
+    "army signal school",
+    "fort leavenworth",
+    "manila",
+    "schneier on security"
+  ],
+  "summary": "Artificial intelligence has cracked a historical challenge cipher created in 1915, according to Schneier on Security. First Lieutenant J. O. Mauborgne of the 8th Infantry originally sent the 499-letter message, organized into 100 groups, from Manila on October 21, 1915, to Fort Leavenworth's Army Signal School director. The institution distributed the puzzle on December 13, 1915, alongside 2 sealed envelopes holding the solution and method that were meant to be opened months later.",
+  "key_points": [
+    "The 1915 challenge cipher consisted of 499 letters arranged in 100 groups",
+    "First Lieutenant J. O. Mauborgne sent the puzzle from Manila on October 21, 1915",
+    "Fort Leavenworth's Army Signal School circulated the cipher on December 13, 1915"
+  ],
+  "why_it_matters": "The result shows AI tools can help historians and cryptanalysts crack century-old codes that previously lacked surviving solutions.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "AI solved a 1915 cipher, demonstrating progress in mathematical and cryptographic problem-solving",
+    "score": 20,
+    "why": "AI helps solve century-old historical ciphers and recover lost cryptographic knowledge",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T23:53:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T23:53:01Z"
 }

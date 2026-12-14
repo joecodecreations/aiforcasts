@@ -3,17 +3,20 @@
   "slug": "publishers-say-meta-planned-book-scanning-operation-to-train-ai-on",
   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
   "date": "2026-12-14T15:27:04Z",
-  "category": "companies",
+  "category": "legal",
   "tags": [
     "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Publishers allege that Meta devised a plan to purchase, destroy, and scan millions of physical books to train its AI models, according to The Verge and 404 Media. The Verge reported that the company pursued physical copies in an effort to sidestep book piracy lawsuits.",
+  "key_points": [
+    "Publishers claim Meta planned to buy, destroy, and scan millions of physical books for AI training",
+    "Meta reportedly pursued physical copies to avoid book piracy litigation"
+  ],
+  "why_it_matters": "The allegations highlight how AI labs are exploring costly workarounds to acquire training data while facing copyright lawsuits.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Alleges Meta planned to buy and destroy millions of books to scan and train AI models",
+    "score": -20,
+    "why": "Plans to buy and destroy millions of books underscore ongoing copyright conflicts around AI training data.",
     "by": "ai"
   },
   "sources": [
@@ -47,6 +50,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T23:53:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T23:53:01Z"
 }

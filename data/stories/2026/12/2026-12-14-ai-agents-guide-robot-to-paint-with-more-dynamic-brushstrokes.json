@@ -1,17 +1,22 @@
 {
   "id": "s-5ce6b258052a",
   "slug": "ai-agents-guide-robot-to-paint-with-more-dynamic-brushstrokes",
-  "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+  "title": "AI agents guide robot to paint with more dynamic brushstrokes",
   "date": "2026-12-14T15:30:01Z",
   "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "A new method uses AI agents to direct a painting robot in producing more dynamic brushstrokes, according to IEEE Spectrum. Human judges evaluated the resulting artwork and agreed that the approach creates more human-like paintings.",
+  "key_points": [
+    "AI agents are being used to guide a robot's brushstrokes while painting",
+    "Human judges found the new technique produces more human-like artwork"
+  ],
+  "why_it_matters": "Pairing AI agents with physical robots shows progress in fine motor control and expressive real-world manipulation.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "AI agents enable robots to paint with more dynamic brushstrokes, advancing creative robotics",
+    "score": 10,
+    "why": "Agent-guided robotic painting demonstrates improved fine motor control for physical AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T23:53:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T23:53:01Z"
 }

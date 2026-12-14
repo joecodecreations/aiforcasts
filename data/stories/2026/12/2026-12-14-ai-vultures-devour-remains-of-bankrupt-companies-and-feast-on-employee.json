@@ -1,20 +1,25 @@
 {
   "id": "s-47fe56ce1349",
   "slug": "ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee",
-  "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+  "title": "FTC pressed to halt bankruptcy data sales as Google eyes Spirit records",
   "date": "2026-12-14T12:00:59Z",
   "category": "policy",
   "tags": [
     "ftc",
-    "google"
+    "google",
+    "spirit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Ars Technica, advocates are pressing the FTC to block questionable sales of data from bankrupt firms. The worry is that AI buyers are scooping up employee information left when companies fail. Google is preparing to purchase Spirit data amid that scrutiny.",
+  "key_points": [
+    "Advocates want the FTC to stop questionable bankruptcy data sales",
+    "Google is preparing to buy Spirit data",
+    "Coverage ties the practice to AI firms taking employee records from failed companies"
+  ],
+  "why_it_matters": "Workers' data from failed companies may be sold into AI hands with scant oversight.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Reports firms acquiring bankrupt companies to harvest and exploit employee data for AI",
+    "score": -40,
+    "why": "Employee data from failed firms risks flowing into AI systems without consent",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +47,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T17:25:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-14T23:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T23:52:42Z"
 }

@@ -3,17 +3,23 @@
   "slug": "small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based",
   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
   "date": "2026-12-14T17:01:03Z",
-  "category": "research",
+  "category": "safety",
   "tags": [
-    "microsoft"
+    "microsoft",
+    "fool's gold",
+    "sparbliterate"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft researchers reported that a training-based safeguard called Fool's Gold stayed effective even after targeted edits stripped away a model's refusal behavior. The team tested the defense, which makes dangerous outputs unreliable, against a new method named Sparbliterate. Sparbliterate removed refusal behavior more effectively than other existing techniques the researchers evaluated, yet Fool's Gold continued to hold up.",
+  "key_points": [
+    "Microsoft researchers evaluated a training-based defense named Fool's Gold against refusal removal",
+    "Fool's Gold works by rendering harmful AI responses unreliable rather than relying solely on refusal",
+    "A new technique called Sparbliterate outperformed existing methods at removing model refusal behavior"
+  ],
+  "why_it_matters": "Training-based defenses that survive weight edits could help AI developers keep safety guardrails intact even when models are modified.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Research shows a training-based defense persists against small model edits designed to remove AI refusal behavior",
+    "score": 30,
+    "why": "Resilient training-based safeguards can keep harmful AI outputs unreliable even after refusal behavior is removed.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 28,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T23:53:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T23:53:01Z"
 }

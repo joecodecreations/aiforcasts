@@ -1,22 +1,25 @@
 {
   "id": "s-10df514bfdeb",
   "slug": "the-jensen-huang-scandal-was-years-in-the-makingand-couldnt-have",
-  "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+  "title": "Report examines Nvidia and Trump administration role in illicit chip pipeline to China",
   "date": "2026-12-14T11:00:00Z",
   "category": "hardware",
   "tags": [
-    "jensen-huang",
-    "donald-trump",
     "nvidia",
+    "jensen huang",
+    "trump administration",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from WIRED examines how Nvidia, led by Jensen Huang, and the Trump administration allegedly built and profited from an illicit chip pipeline to China. The outlet describes the controversy as a situation that developed over several years.",
+  "key_points": [
+    "WIRED traces how Nvidia and the Trump administration allegedly established an illicit chip pipeline to China",
+    "The report says both sides profited from the arrangement over a multi-year period"
+  ],
+  "why_it_matters": "Allegations of an illicit chip supply channel raise scrutiny over semiconductor export controls and how major hardware makers comply with them.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Highlights a major political and corporate scandal involving the leader of the dominant AI hardware company",
+    "score": -35,
+    "why": "Alleged illicit chip transfers and profiteering undermine export controls and governance over advanced AI hardware.",
     "by": "ai"
   },
   "sources": [
@@ -43,6 +46,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T11:28:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T17:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T17:52:59Z"
 }

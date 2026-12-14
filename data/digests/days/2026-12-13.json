@@ -1,16 +1,20 @@
 {
   "date": "2026-12-13",
-  "title": "Albanese urges AI leaders to stop cyberattacks as OpenAI releases 12 math manuscripts",
-  "intro": "Prime Minister Anthony Albanese urged AI industry executives to help counter cyberattacks as he arrived in Miami for the G20 summit. In related security news, researchers found that video games such as Tetris can disrupt AI-driven cyberattacks. Meanwhile, OpenAI published 12 math manuscripts, including a proposed proof of the extended Riemann hypothesis that passed Lean verification tests.",
+  "title": "AI models match the public web every 15 days as AI Hulud malware targets AI agents",
+  "intro": "A paper from SID AI estimates that large language models produced output tokens equal to the indexed public web every 15 days during 2026. In security news, air.security reports that the AI Hulud malware campaign has affected 385 repositories across roughly 50 hijacked accounts by targeting Claude, Gemini and Cursor agents. Elsewhere, Simon Willison reports that video creation and 3D modeling stand out in GPT-6.3 Astra, which OpenAI made generally available.",
   "top": [
-    "s-a20b0c09a2d5",
-    "s-19c6a327d78a",
-    "s-697858ac0b67",
-    "s-e312fcc5c2ec",
-    "s-78c63887b0d6"
+    "s-fca28a214c1b",
+    "s-9b5140f983a4",
+    "s-146a1428f803",
+    "s-ee9a46c1cdca",
+    "s-a20b0c09a2d5"
   ],
   "by_category": {
+    "models": [
+      "s-ee9a46c1cdca"
+    ],
     "research": [
+      "s-fca28a214c1b",
       "s-e312fcc5c2ec",
       "s-c2a75195b58c"
     ],
@@ -18,18 +22,26 @@
       "s-697858ac0b67"
     ],
     "security": [
+      "s-146a1428f803",
       "s-a20b0c09a2d5",
       "s-19c6a327d78a"
     ],
+    "policy": [
+      "s-11b3eed79a97",
+      "s-17b9436fe286"
+    ],
     "robotics": [
       "s-78c63887b0d6"
+    ],
+    "open-source": [
+      "s-9b5140f983a4"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-14T11:53:43Z",
+    "at": "2026-12-14T17:53:48Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-14T11:53:43Z"
+  "updated": "2026-12-14T17:53:48Z"
 }

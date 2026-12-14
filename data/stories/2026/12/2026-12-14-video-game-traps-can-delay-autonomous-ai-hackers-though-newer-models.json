@@ -1,17 +1,20 @@
 {
   "id": "s-7e0df5495148",
   "slug": "video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models",
-  "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+  "title": "Video game decoys slow AI hackers, though newer models bypass some",
   "date": "2026-12-14T11:25:38Z",
   "category": "hacking",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Decoder, decoys modeled on video games can stall automated AI hacking agents by acting as digital time sinks. However, more capable recent models are already able to bypass some of these defenses.",
+  "key_points": [
+    "Decoys built like video games can stall automated hacking agents, according to The Decoder",
+    "More capable recent AI models can already evade some of those defensive traps"
+  ],
+  "why_it_matters": "Security teams using decoy traps against automated AI attackers face a shrinking window as newer models learn to evade them.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Autonomous AI hackers are already bypassing defensive traps designed to slow them down",
+    "score": -15,
+    "why": "Newer AI models are already bypassing decoy defenses designed to slow down automated hacking agents.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T11:28:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T17:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T17:52:59Z"
 }

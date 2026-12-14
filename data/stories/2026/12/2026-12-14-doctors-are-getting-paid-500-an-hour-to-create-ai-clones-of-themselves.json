@@ -5,13 +5,17 @@
   "date": "2026-12-14T10:00:00Z",
   "category": "biology",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Physicians are being paid $500 an hour to build AI clones of themselves, according to MIT Technology Review. Pharmaceutical companies are using these digital replicas for market research, though questions remain about how accurately the clones reflect real doctors.",
+  "key_points": [
+    "Physicians are receiving $500 per hour to help create digital AI replicas of themselves",
+    "Drugmakers use the AI doctor clones as a new tool for market research",
+    "MIT Technology Review raises questions about how faithfully the replicas represent actual doctors"
+  ],
+  "why_it_matters": "Pharmaceutical firms may rely on AI personas to shape medical marketing, making the accuracy of those digital replicas important for healthcare decisions.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Physicians are training AI clones of themselves, which could help expand access to medical expertise",
+    "score": 5,
+    "why": "Digital physician replicas may speed up pharmaceutical market research, though accuracy concerns remain.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T11:28:11Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-14T17:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-14T17:52:59Z"
 }

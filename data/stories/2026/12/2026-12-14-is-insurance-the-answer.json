@@ -1,17 +1,23 @@
 {
   "id": "s-6b47347d51fb",
   "slug": "is-insurance-the-answer",
-  "title": "Is insurance the answer?",
+  "title": "Dean Ball examines using insurance to price frontier AI agent risks",
   "date": "2026-12-14T18:00:00Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "openai",
+    "dean ball"
+  ],
+  "summary": "In a piece published by OpenAI, Dean Ball examines whether insurance could help manage risks from frontier AI agents inside research labs. He looks at how insurers might rely on independent assessments to price the possibility of losing control of those systems.",
+  "key_points": [
+    "OpenAI published an essay by Dean Ball on insuring frontier AI risks",
+    "The proposal centers on independent assessments to help insurers price loss-of-control risk"
+  ],
+  "why_it_matters": "Insurance pricing tied to independent evaluations could create financial incentives for AI labs to strengthen safety controls around frontier agents.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Examines insurance as a potential mechanism for managing AI risks and accountability",
+    "score": 20,
+    "why": "Independent risk assessments and insurance mechanisms could encourage stronger safety practices at AI labs.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T11:52:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:52:39Z"
 }

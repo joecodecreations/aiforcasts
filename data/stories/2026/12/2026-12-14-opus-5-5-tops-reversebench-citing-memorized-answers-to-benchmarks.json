@@ -1,19 +1,25 @@
 {
   "id": "s-d3946de35377",
   "slug": "opus-5-5-tops-reversebench-citing-memorized-answers-to-benchmarks",
-  "title": "Opus 5.5 tops ReverseBench. Citing memorized answers to benchmarks",
+  "title": "Opus 5.5 leads ReverseBench on memorized benchmark answers",
   "date": "2026-12-14T12:19:50Z",
-  "category": "open-source",
+  "category": "safety",
   "tags": [
-    "claude-opus-5.5"
+    "opus-5.5",
+    "reversebench",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ReverseBench runs blind zero-tool probes with N=3 across 13 frontier LLMs from 10 labs, checking for recited benchmark items and RLHF refusal masking. A GitHub report says Opus 5.5 ranks first, with results tied to memorized benchmark answers.",
+  "key_points": [
+    "ReverseBench tests 13 frontier LLMs from 10 labs",
+    "Probes target recited benchmark items and RLHF refusal masking",
+    "Opus 5.5 ranks first, linked to memorized benchmark answers"
+  ],
+  "why_it_matters": "Teams that buy or evaluate models need contamination checks before trusting leaderboard scores.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Highlights benchmark memorization, undermining trust in AI evaluation scores",
+    "score": -20,
+    "why": "Top ranking tied to memorized benchmark answers weakens trust in scores",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T11:54:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:54:02Z"
 }

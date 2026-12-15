@@ -1,19 +1,22 @@
 {
   "id": "s-f41a806832c3",
   "slug": "3m-open-weight-models-and-what-s-inside-one",
-  "title": "3M open-weight models, and what's inside one",
+  "title": "Ngrok breaks down 3 million open-weight models and their internal structure",
   "date": "2026-12-14T17:23:32Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "open-weights"
+    "ngrok"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post from ngrok examines the ecosystem of 3 million open-weight models, detailing who creates and uses them. It also explains the components inside a model, including weights, tokenizers, and experts, and how users compress, modify, and redistribute the files.",
+  "key_points": [
+    "Ngrok analyzed who builds and uses 3 million open-weight AI models",
+    "The overview covers weights, tokenizers, and experts, plus how people shrink and modify model files"
+  ],
+  "why_it_matters": "Documenting the scale and anatomy of open-weight models helps developers understand how shared models are built, customized, and distributed.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Highlights growth of open-weight models and transparency into their internal structure",
+    "score": 20,
+    "why": "Widespread open-weight models and clear documentation broaden access and transparency in AI development.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T11:52:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:52:39Z"
 }

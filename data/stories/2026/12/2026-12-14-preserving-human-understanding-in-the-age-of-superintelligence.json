@@ -5,16 +5,20 @@
   "date": "2026-12-14T12:00:00Z",
   "category": "safety",
   "tags": [
-    "agi",
-    "openai"
+    "openai",
+    "superintelligence"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published a note on keeping people in charge as AI nears superintelligence. The company says research should stay under human direction and that it will avoid a path of full recursive self-improvement.",
+  "key_points": [
+    "OpenAI wants humans to remain in control of AI research",
+    "The lab rules out unbounded recursive self-improvement loops",
+    "The post ties the stance to preserving human understanding"
+  ],
+  "why_it_matters": "Safety teams and policymakers get a clearer OpenAI limit on autonomous self-improvement.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Focuses on AI safety and preserving human comprehension alongside advanced systems",
+    "score": 40,
+    "why": "Human-directed research and limits on recursive self-improvement favor safer control",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T11:54:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:54:02Z"
 }

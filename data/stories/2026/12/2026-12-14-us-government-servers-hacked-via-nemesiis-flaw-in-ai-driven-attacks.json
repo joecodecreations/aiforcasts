@@ -1,17 +1,23 @@
 {
   "id": "s-44bca9b37b65",
   "slug": "us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
-  "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+  "title": "US government servers hacked via NemesIIS flaw in AI-driven attacks",
   "date": "2026-12-14T11:03:06Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nemesiis",
+    "us government"
+  ],
+  "summary": "Attackers used an AI-powered campaign to exploit the NemesIIS vulnerability against US government servers, according to SecurityWeek and Dark Reading. SecurityWeek also reports that the same flaw has been used in ransomware attacks.",
+  "key_points": [
+    "AI-driven attacks exploited the NemesIIS flaw to breach US government servers",
+    "The vulnerability was also leveraged in ransomware operations, SecurityWeek reports"
+  ],
+  "why_it_matters": "Government agencies and security teams face faster, automated exploitation of software flaws in both targeted breaches and ransomware.",
   "outlook": {
     "side": "bad",
-    "score": -80,
-    "why": "AI-driven cyberattacks compromised US government servers through a software vulnerability",
+    "score": -55,
+    "why": "AI-driven exploitation of government servers and ransomware attacks show AI accelerating cyberattacks.",
     "by": "ai"
   },
   "sources": [
@@ -45,6 +51,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T11:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:52:40Z"
 }

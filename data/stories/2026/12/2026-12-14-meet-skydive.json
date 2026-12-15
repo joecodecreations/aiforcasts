@@ -1,19 +1,25 @@
 {
   "id": "s-250fe17bbcbb",
   "slug": "meet-skydive",
-  "title": "Meet Skydive",
+  "title": "OpenAI introduces Skydive for real-time ChatGPT control on Mac",
   "date": "2026-12-14T18:00:00Z",
   "category": "products",
   "tags": [
-    "chatgpt"
+    "openai",
+    "skydive",
+    "chatgpt",
+    "mac"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI unveiled Skydive, a tool that enables ChatGPT to view and control a Mac in real time. According to OpenAI, users can direct the assistant using either typed prompts or voice commands and steer it as it carries out tasks.",
+  "key_points": [
+    "Skydive allows ChatGPT to see and operate a Mac in real time",
+    "Users can give typed or voice instructions and guide Skydive during tasks"
+  ],
+  "why_it_matters": "Real-time desktop control moves ChatGPT beyond chat into direct computer operation, expanding what users can delegate on macOS.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Routine launch of a new AI product",
+    "score": 15,
+    "why": "Real-time desktop assistance can boost user productivity while keeping humans able to guide tasks.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 84,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T11:52:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:52:39Z"
 }

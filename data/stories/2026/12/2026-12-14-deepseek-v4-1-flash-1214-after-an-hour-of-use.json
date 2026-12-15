@@ -1,20 +1,26 @@
 {
   "id": "s-7ca84078edc6",
   "slug": "deepseek-v4-1-flash-1214-after-an-hour-of-use",
-  "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+  "title": "DeepSeek V4.1 Flash 1214 lists token rates for agent workloads",
   "date": "2026-12-14T13:59:18Z",
   "category": "models",
   "tags": [
-    "deepseek-v4.1",
-    "deepseek"
+    "deepseek",
+    "deepseek-v4.1-flash-1214",
+    "openrouter.ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to openrouter.ai, DeepSeek shipped V4.1 Flash 1214 on December 14 for agent-style coding and machine-control workloads. Input is priced at $0.018 per million tokens, and output is priced at $0.45 per million tokens.",
+  "key_points": [
+    "DeepSeek shipped V4.1 Flash 1214 on December 14",
+    "Input costs $0.018 per million tokens",
+    "Output costs $0.45 per million tokens",
+    "openrouter.ai ties the build to agent coding and machine-control work"
+  ],
+  "why_it_matters": "Developers budgeting agent and computer-control calls get concrete DeepSeek rates to plan against.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Early user impressions of the newly released DeepSeek v4.1 Flash model",
+    "score": 20,
+    "why": "Lower token pricing widens affordable access for coding and computer-use agents",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T11:54:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:54:02Z"
 }

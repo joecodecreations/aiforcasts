@@ -1,21 +1,25 @@
 {
   "id": "s-6dd2adaed787",
   "slug": "deepseek-v4-1-flash-1214-weights-are-out",
-  "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+  "title": "DeepSeek-v4.1-Flash-1214 weights released on Hugging Face",
   "date": "2026-12-14T12:06:02Z",
   "category": "open-source",
   "tags": [
-    "deepseek-v4.1",
     "deepseek",
+    "deepseek-v4.1-flash-1214",
     "hugging-face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Weights for DeepSeek-v4.1-Flash-1214 are available on Hugging Face. The Image-Text-to-Text model has 763B parameters and can be downloaded, inspected, and run from the hub.",
+  "key_points": [
+    "DeepSeek-v4.1-Flash-1214 weights are on Hugging Face",
+    "The model is Image-Text-to-Text with 763B parameters",
+    "Users can download, inspect files, and run it on the hub"
+  ],
+  "why_it_matters": "Open weights let builders download and run a 763B multimodal DeepSeek model themselves.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Open weights released for DeepSeek-v4.1-Flash-1214, expanding public access to AI models",
+    "score": 25,
+    "why": "Open weights for a 763B multimodal model widen public access",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T11:54:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:54:02Z"
 }

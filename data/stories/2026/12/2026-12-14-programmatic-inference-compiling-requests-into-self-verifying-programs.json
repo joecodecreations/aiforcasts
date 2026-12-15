@@ -1,20 +1,23 @@
 {
   "id": "s-91f25bb73689",
   "slug": "programmatic-inference-compiling-requests-into-self-verifying-programs",
-  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "title": "IBM Research details programmatic inference with self-verifying programs",
   "date": "2026-12-14T21:49:44Z",
-  "category": "open-source",
+  "category": "research",
   "tags": [
-    "ibm",
-    "hugging-face"
+    "ibm research",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "IBM Research published a blog post on Hugging Face about programmatic inference, an approach that compiles requests into self-verifying programs.",
+  "key_points": [
+    "IBM Research shared a post on Hugging Face covering programmatic inference",
+    "The method focuses on compiling requests into self-verifying programs"
+  ],
+  "why_it_matters": "Self-verifying programs could give developers a more reliable way to execute and check AI requests.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open-source method compiles requests into self-verifying programs, improving inference reliability",
+    "score": 15,
+    "why": "Self-verifying inference programs could improve reliability and verification in AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T11:52:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:52:39Z"
 }

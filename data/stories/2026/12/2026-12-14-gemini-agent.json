@@ -1,19 +1,23 @@
 {
   "id": "s-7887a50cfe26",
   "slug": "gemini-agent",
-  "title": "Gemini Agent",
+  "title": "Gemini introduces proactive personal Gemini Agent",
   "date": "2026-12-14T17:12:31Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "gemini"
+    "gemini",
+    "gemini agent"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Gemini announced a new personal assistant called Gemini Agent. According to Gemini, the proactive tool can deliver morning briefs and handle delegated tasks for users.",
+  "key_points": [
+    "Gemini launched a personal, proactive assistant named Gemini Agent",
+    "Users can receive morning briefs and delegate tasks to the agent"
+  ],
+  "why_it_matters": "Proactive agents that manage briefs and delegated tasks signal a shift toward assistants that act with less manual prompting.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Routine launch of a new AI agent capability",
+    "why": "Personal task delegation and daily briefings can help users save time and stay organized.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T11:52:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:52:39Z"
 }

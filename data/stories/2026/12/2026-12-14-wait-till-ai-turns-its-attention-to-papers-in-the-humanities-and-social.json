@@ -1,17 +1,22 @@
 {
   "id": "s-d56d88630d63",
   "slug": "wait-till-ai-turns-its-attention-to-papers-in-the-humanities-and-social",
-  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "title": "AI scrutiny of flawed academic papers could expand to humanities and social sciences",
   "date": "2026-12-14T18:25:33Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "x"
+  ],
+  "summary": "A post on X argues that AI tools already used to identify fraudulent science papers will soon examine humanities and social sciences research. The author contends that low readership previously shielded those fields from similar scrutiny.",
+  "key_points": [
+    "An X post notes AI is already uncovering flawed science papers",
+    "The author expects AI review to expand into humanities and social sciences"
+  ],
+  "why_it_matters": "Automated auditing of academic literature could expose errors and weak scholarship across disciplines that receive less human review.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Points to AI reviewing humanities and social science research, potentially surfacing errors or accelerating scholarship",
+    "why": "Automated screening of academic papers could help identify flawed research and improve scholarly standards.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-14T23:25:41Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T11:52:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T11:52:39Z"
 }

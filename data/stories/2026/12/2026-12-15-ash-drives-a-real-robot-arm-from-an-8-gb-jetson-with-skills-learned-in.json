@@ -1,19 +1,25 @@
 {
   "id": "s-ba2aeecae33d",
   "slug": "ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-learned-in",
-  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "title": "Ash controls a robot arm from an 8 GB Jetson using simulated skills",
   "date": "2026-12-15T15:47:52Z",
   "category": "robotics",
   "tags": [
-    "hugging-face"
+    "ash",
+    "multiverse computing",
+    "hugging face",
+    "jetson"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Multiverse Computing published a post on Hugging Face describing Ash, a system that operates a physical robot arm from an 8 GB Jetson device. According to the post, the robot's skills were trained in simulation.",
+  "key_points": [
+    "Multiverse Computing shared details of Ash in a Hugging Face post",
+    "Ash runs on an 8 GB Jetson to control a physical robot arm using simulation-trained skills"
+  ],
+  "why_it_matters": "Running robot control on compact 8 GB hardware with simulation-trained skills could lower the hardware barrier for deploying physical robots.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Running learned robotic skills on low-cost 8 GB hardware broadens access to practical robotics",
+    "score": 20,
+    "why": "Training robot skills in simulation for small hardware can make practical robotics more accessible and efficient.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T23:53:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:20Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-97a613db5252",
   "slug": "webinar-today-testing-and-verifying-ai-agents",
-  "title": "Webinar Today: Testing and Verifying AI Agents",
+  "title": "Webinar covers testing and verifying AI agents",
   "date": "2026-12-15T12:00:00Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "securityweek"
+  ],
+  "summary": "According to SecurityWeek, a webinar on testing and verifying AI agents targets builders of autonomous systems and teams evaluating vendors that handle sensitive data, outlining a practical standard for trustworthy AI.",
+  "key_points": [
+    "SecurityWeek webinar focuses on testing and verifying AI agents",
+    "Session targets autonomous AI builders and sensitive-data vendor reviews"
+  ],
+  "why_it_matters": "Teams handling sensitive data get guidance on how to test and verify AI agents.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Focus on testing and verifying AI agents supports safer, more reliable deployment",
+    "score": 15,
+    "why": "Focus on testing and verifying agents supports safer deployments.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:00Z"
 }

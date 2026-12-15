@@ -1,19 +1,22 @@
 {
   "id": "s-c8211fa74e7c",
   "slug": "neuralwatt-says-it-can-double-inference-capacity-without-new-power",
-  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+  "title": "Neuralwatt says it can double inference capacity without new power plants",
   "date": "2026-12-15T12:00:00Z",
   "category": "hardware",
   "tags": [
-    "data-centers"
+    "neuralwatt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "TechCrunch reports that Neuralwatt has developed software it says lets existing data centers run twice the inference load while avoiding any need for extra power.",
+  "key_points": [
+    "Neuralwatt claims software doubles inference on current data centers",
+    "Company says no additional power is required"
+  ],
+  "why_it_matters": "Higher inference per watt could ease pressure to build new AI power capacity.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Doubling AI inference capacity without new power plants helps ease energy infrastructure strain",
+    "score": 35,
+    "why": "Doubling inference without new power plants eases energy strain.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:00Z"
 }

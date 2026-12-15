@@ -1,19 +1,23 @@
 {
   "id": "s-d03ad8cc97e5",
   "slug": "ai-recovers-typing-from-audio",
-  "title": "AI Recovers Typing from Audio",
+  "title": "AI recovers typing from audio",
   "date": "2026-12-15T12:03:49Z",
   "category": "security",
   "tags": [
-    "gpt"
+    "gpt-astra-6.3",
+    "schneier"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Schneier on Security, someone used GPT Astra 6.3 to reconstruct keystrokes captured in a video soundtrack. The technique was already known to researchers, yet the post says it has become simple enough for ordinary people to try.",
+  "key_points": [
+    "GPT Astra 6.3 reconstructed typed input from video audio",
+    "Schneier says the method is now easy for anyone to run"
+  ],
+  "why_it_matters": "Ambient recordings near keyboards can expose passwords and private messages without physical access.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "AI recovering keystrokes from audio creates new surveillance and acoustic side-channel security risks",
+    "score": -40,
+    "why": "Ambient audio keystroke recovery widens everyday eavesdropping and privacy risks.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:00Z"
 }

@@ -1,20 +1,23 @@
 {
   "id": "s-7b1a45eb0a6a",
   "slug": "building-robust-and-domain-adapted-tabular-foundation-models",
-  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "title": "IBM Research details robust, domain-adapted tabular foundation models",
   "date": "2026-12-15T15:13:08Z",
-  "category": "open-source",
+  "category": "research",
   "tags": [
-    "ibm",
-    "hugging-face"
+    "ibm research",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "IBM Research published a post on Hugging Face about developing robust and domain-adapted tabular foundation models. The post outlines work aimed at building foundation models tailored for structured table data.",
+  "key_points": [
+    "IBM Research published a Hugging Face post on tabular foundation models",
+    "The work focuses on making tabular models more robust and adapted to specific domains"
+  ],
+  "why_it_matters": "Stronger domain-adapted tabular models could help organizations apply foundation models more reliably to structured business and scientific data.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Open research on robust tabular foundation models improves AI reliability across specialized domains",
+    "score": 15,
+    "why": "More reliable tabular foundation models can broaden practical AI use across structured data tasks.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T23:53:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:20Z"
 }

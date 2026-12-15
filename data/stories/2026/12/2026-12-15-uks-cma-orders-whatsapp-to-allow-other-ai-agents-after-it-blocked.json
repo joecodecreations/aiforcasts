@@ -3,17 +3,24 @@
   "slug": "uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked",
   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
   "date": "2026-12-15T12:41:58Z",
-  "category": "products",
+  "category": "policy",
   "tags": [
-    "meta"
+    "cma",
+    "whatsapp",
+    "meta",
+    "instinct"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to TechCrunch, the UK Competition and Markets Authority ordered Meta to let rival AI agents run on WhatsApp after WhatsApp blocked Instinct. Tech Xplore reports the order stays in place while the CMA investigation continues.",
+  "key_points": [
+    "CMA requires Meta to allow rival AI agents on WhatsApp",
+    "Order follows WhatsApp blocking Instinct",
+    "Requirement applies while the CMA investigation continues"
+  ],
+  "why_it_matters": "Rival AI agents may reach WhatsApp users in the UK while regulators examine Meta’s practices.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Regulatory order prevents platform lock-in and preserves competition by opening WhatsApp to rival AI agents",
+    "score": 25,
+    "why": "Regulators keep WhatsApp open to rival AI agents during the probe.",
     "by": "ai"
   },
   "sources": [
@@ -47,6 +54,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:00Z"
 }

@@ -1,21 +1,26 @@
 {
   "id": "s-66e7b70f0312",
   "slug": "how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-  "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+  "title": "GitHub Copilot Fusion cuts energy use on coding agent tasks",
   "date": "2026-12-15T16:00:00Z",
-  "category": "science",
+  "category": "products",
   "tags": [
     "github",
-    "copilot",
-    "microsoft"
+    "copilot fusion",
+    "microsoft",
+    "ai for good lab",
+    "terminal-bench 4.1"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub reports that Copilot Fusion lowered power consumption on coding agent workloads in a joint study with Microsoft's AI for Good Lab. On Terminal-Bench 4.1, the system required an estimated 41% less electricity per try than the second-place option, according to GitHub.",
+  "key_points": [
+    "GitHub evaluated Copilot Fusion alongside Microsoft's AI for Good Lab on Terminal-Bench 4.1",
+    "The coding agent consumed 41% less estimated energy on each attempt compared with the next best system"
+  ],
+  "why_it_matters": "Lower power consumption per coding task could help software teams reduce the energy footprint and operating costs of running automated development agents.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Reducing energy consumption for AI coding agents lowers environmental impact and improves efficiency",
+    "score": 20,
+    "why": "More energy-efficient coding agents help lower the power demands of running automated software tools.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +47,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T23:53:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:20Z"
 }

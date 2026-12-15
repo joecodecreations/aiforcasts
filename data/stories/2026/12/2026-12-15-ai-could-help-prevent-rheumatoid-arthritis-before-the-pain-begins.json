@@ -4,14 +4,21 @@
   "title": "AI could help prevent rheumatoid arthritis before the pain begins",
   "date": "2026-12-15T13:24:02Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rheumatoid arthritis",
+    "sciencedaily"
+  ],
+  "summary": "Scientists are exploring how artificial intelligence can spot early biological markers of rheumatoid arthritis years before joint pain appears, according to ScienceDaily. Because the condition starts forming well ahead of physical symptoms, researchers aim to use AI to link these subtle indicators and identify people at high risk. The objective is to start treatment sooner so doctors can slow down or stop the illness from developing.",
+  "key_points": [
+    "Rheumatoid arthritis produces subtle biological indicators years before patients feel joint pain",
+    "Scientists want AI systems to analyze those early clues and flag people facing elevated risk",
+    "Earlier identification could let doctors intervene in time to slow or stop the condition"
+  ],
+  "why_it_matters": "Spotting high-risk patients before symptoms start could shift rheumatoid arthritis care from managing chronic pain to preventing the disease.",
   "outlook": {
     "side": "good",
-    "score": 75,
-    "why": "Early AI detection could prevent rheumatoid arthritis before symptoms appear, improving patient health",
+    "score": 35,
+    "why": "Using AI for earlier disease prediction could help doctors prevent rheumatoid arthritis before painful symptoms start.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T23:53:20Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:20Z"
 }

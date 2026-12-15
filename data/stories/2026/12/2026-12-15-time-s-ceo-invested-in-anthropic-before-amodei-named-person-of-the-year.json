@@ -1,20 +1,26 @@
 {
   "id": "s-71375ffee09c",
   "slug": "time-s-ceo-invested-in-anthropic-before-amodei-named-person-of-the-year",
-  "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+  "title": "TIME’s CEO invested in Anthropic before Amodei named Person of the Year",
   "date": "2026-12-15T07:26:51Z",
-  "category": "funding",
+  "category": "society",
   "tags": [
+    "time",
     "anthropic",
-    "dario-amodei"
+    "dario amodei",
+    "tarbell"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Gadget Review reports disclosure concerns after TIME named Dario Amodei Person of the Year. The article links the cover to funding ties among Tarbell, Anthropic backers, and TIME’s owner, noting the CEO’s earlier investment in Anthropic.",
+  "key_points": [
+    "TIME named Dario Amodei Person of the Year",
+    "TIME’s CEO had invested in Anthropic beforehand",
+    "Report cites disclosure concerns involving Tarbell and Anthropic backers"
+  ],
+  "why_it_matters": "Media coverage of AI leaders faces scrutiny when ownership and investment ties go undisclosed.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Financial ties between media leadership and AI executives raise conflict-of-interest and power concentration concerns",
+    "score": -30,
+    "why": "Undisclosed investment ties raise conflict concerns around AI media coverage.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T17:25:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-15T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T23:53:00Z"
 }

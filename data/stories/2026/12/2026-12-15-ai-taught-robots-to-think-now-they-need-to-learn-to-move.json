@@ -1,17 +1,20 @@
 {
   "id": "s-1a4019df5835",
   "slug": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
-  "title": "AI taught robots to think. Now they need to learn to move.",
+  "title": "Robots still need to learn physical movement despite AI reasoning gains",
   "date": "2026-12-15T08:24:23Z",
   "category": "robotics",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "While frontier AI models can now instruct robots on what tasks to perform, executing those physical actions still requires learning directly on the robot's own hardware, according to MIT Technology Review.",
+  "key_points": [
+    "Frontier AI models can plan and direct tasks for robotic systems",
+    "Physical execution of those instructions must still be learned on each robot's body"
+  ],
+  "why_it_matters": "Closing the gap between high-level reasoning and physical control remains essential for deploying general-purpose robots.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Advancing robotic physical dexterity alongside AI reasoning points toward more capable assistive machines",
+    "why": "Clarifying physical learning bottlenecks helps robotics teams focus on practical real-world capabilities.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T11:26:22Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-15T17:52:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-15T17:52:37Z"
 }

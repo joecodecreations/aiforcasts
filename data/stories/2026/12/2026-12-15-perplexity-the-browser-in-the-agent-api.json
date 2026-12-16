@@ -5,15 +5,19 @@
   "date": "2026-12-15T15:13:59Z",
   "category": "products",
   "tags": [
-    "perplexity"
+    "perplexity",
+    "agent-api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to perplexity.ai, Perplexity discusses a browser included in its Agent API. The company frames that browser as part of the agent-facing interface rather than a standalone product.",
+  "key_points": [
+    "Perplexity presents a browser feature inside its Agent API",
+    "perplexity.ai published the note on 2026-12-15"
+  ],
+  "why_it_matters": "Developers using Perplexity agents can reach browsing through the same Agent API surface.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Adding browser capabilities to an agent API expands developer tools and everyday productivity",
+    "why": "Agent API browser support can widen what developers automate",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:06Z"
 }

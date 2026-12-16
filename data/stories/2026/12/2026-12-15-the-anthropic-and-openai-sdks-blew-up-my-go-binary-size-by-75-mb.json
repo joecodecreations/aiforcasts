@@ -1,20 +1,25 @@
 {
   "id": "s-8929de08e238",
   "slug": "the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb",
-  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "title": "Anthropic and OpenAI SDKs inflate a Go binary by 75 MB",
   "date": "2026-12-15T16:19:24Z",
-  "category": "companies",
+  "category": "open-source",
   "tags": [
     "anthropic",
-    "openai"
+    "openai",
+    "go"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Joe's Blog says the Anthropic and OpenAI SDKs enlarged a Go binary by 75 MB and discusses software engineering along with Go dead-code elimination.",
+  "key_points": [
+    "Anthropic and OpenAI SDKs added 75 MB to a Go binary",
+    "The author covers Go dead-code elimination",
+    "The post mixes engineering critique with binary-size detail"
+  ],
+  "why_it_matters": "Go teams adopting those SDKs must plan for large binary-size costs.",
   "outlook": {
     "side": "bad",
     "score": -10,
-    "why": "Bloated AI vendor SDKs degrade developer tooling efficiency and software footprint",
+    "why": "Heavy vendor SDKs inflate binaries and complicate lean Go builds",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +40,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:06Z"
 }

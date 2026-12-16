@@ -1,20 +1,24 @@
 {
   "id": "s-0eed3d618a97",
   "slug": "nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in",
-  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "title": "NVIDIA Kumo-Labs model brings tabular in-context learning to LLMs",
   "date": "2026-12-15T18:00:53Z",
-  "category": "hardware",
+  "category": "models",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "kumo-labs",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA published a blog post on Hugging Face introducing the NVIDIA Kumo-Labs Tabular Language Prediction Model. The release brings tabular in-context learning capabilities to large language models.",
+  "key_points": [
+    "NVIDIA detailed the Kumo-Labs Tabular Language Prediction Model on Hugging Face",
+    "The model adds tabular in-context learning to large language models"
+  ],
+  "why_it_matters": "Adding tabular in-context learning could make language models more useful for structured enterprise data.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "New research model improves LLM performance on structured tabular data via in-context learning",
+    "score": 15,
+    "why": "Extending language models to handle tabular data broadens practical analytical tools.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T11:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:02Z"
 }

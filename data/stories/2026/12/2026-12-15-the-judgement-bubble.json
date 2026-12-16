@@ -3,15 +3,23 @@
   "slug": "the-judgement-bubble",
   "title": "The judgement bubble",
   "date": "2026-12-15T18:00:00Z",
-  "category": "legal",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "openai",
+    "hemanth asirvatham",
+    "elliott mokski"
+  ],
+  "summary": "According to OpenAI, Hemanth Asirvatham and Elliott Mokski examine why the price of acting on advice still creates space for human judgement when superintelligent AI is available.",
+  "key_points": [
+    "Hemanth Asirvatham and Elliott Mokski wrote the OpenAI essay",
+    "The piece ties the cost of advice to lasting human judgement",
+    "It considers judgement alongside superintelligent AI"
+  ],
+  "why_it_matters": "It frames when people should still decide for themselves as AI advice grows stronger.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Raises legal and institutional concerns around over-reliance or hype in automated judgment",
+    "side": "good",
+    "score": 20,
+    "why": "Keeps a role for human judgement beside stronger AI advice",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:06Z"
 }

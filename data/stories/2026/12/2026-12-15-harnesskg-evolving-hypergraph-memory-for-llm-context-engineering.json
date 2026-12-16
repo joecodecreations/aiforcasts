@@ -1,17 +1,25 @@
 {
   "id": "s-714dc2c9fa2f",
   "slug": "harnesskg-evolving-hypergraph-memory-for-llm-context-engineering",
-  "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "title": "HarnessKG: Evolving hypergraph memory for LLM context engineering",
   "date": "2026-12-15T15:44:26Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "harnesskg",
+    "arxiv"
+  ],
+  "summary": "An arXiv paper presents HarnessKG, an evolving hypergraph memory method for LLM context engineering. It argues models still lack continuous learning and lasting memory, that reasoning can be hard to audit, and that results depend on both weights and the harness that controls what information reaches the model.",
+  "key_points": [
+    "HarnessKG proposes hypergraph memory for LLM context engineering",
+    "Authors say models lack continuous learning and lasting memory",
+    "System quality is tied to the harness around the model",
+    "Reasoning auditability is treated as a structural limit"
+  ],
+  "why_it_matters": "Better harness memory could make LLM systems more persistent and easier to inspect.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Research introduces hypergraph memory to improve LLM context handling and capability",
+    "score": 25,
+    "why": "Research toward persistent, auditable memory around LLMs",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +40,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:06Z"
 }

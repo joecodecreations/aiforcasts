@@ -1,20 +1,23 @@
 {
   "id": "s-4e916bb2a0d2",
   "slug": "meta-is-ripping-books-apart-to-scan-them-in-bid-to-catch-up-with",
-  "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+  "title": "Meta is dismantling books to scan them in bid to catch up with rivals",
   "date": "2026-12-15T18:44:36Z",
   "category": "companies",
   "tags": [
     "meta",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta is taking apart physical books to scan them as the company works to close the gap with competing AI developers, according to The Register. The report notes that the approach mirrors a tactic previously used by Anthropic.",
+  "key_points": [
+    "Meta is physically disassembling books to scan their contents",
+    "The Register compares the effort to a similar practice by Anthropic"
+  ],
+  "why_it_matters": "Aggressive book-scanning efforts highlight how far major AI labs will go to secure text data for training.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Destroying physical books to race competitors highlights aggressive, reckless data-gathering practices",
+    "score": -15,
+    "why": "Destructive bulk scanning of books intensifies copyright and data-sourcing tensions around AI training.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T11:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:02Z"
 }

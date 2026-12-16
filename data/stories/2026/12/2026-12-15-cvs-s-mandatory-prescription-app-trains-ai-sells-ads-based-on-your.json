@@ -1,17 +1,25 @@
 {
   "id": "s-05971fa5c778",
   "slug": "cvs-s-mandatory-prescription-app-trains-ai-sells-ads-based-on-your",
-  "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+  "title": "CVS mandatory prescription app Health100 trains AI and sells ads using health data",
   "date": "2026-12-15T20:48:44Z",
-  "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "cvs",
+    "health100",
+    "haio"
+  ],
+  "summary": "CVS requires users to use its Health100 prescription app and web platform, which trains AI and sells ads based on personal health information, according to a report. The platform links medical records, prescriptions, appointments, and benefits with Haio, an AI health assistant.",
+  "key_points": [
+    "Health100 connects prescriptions, health records, appointments, and benefits in one platform",
+    "The service includes Haio, a personal AI health assistant",
+    "The mandatory CVS app uses health data to train AI and sell ads"
+  ],
+  "why_it_matters": "Requiring patients to use a prescription app that monetizes health data and trains AI raises privacy concerns for health care consumers.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Mandatory health app reportedly uses private prescription data to train AI and sell targeted ads",
+    "score": -40,
+    "why": "Mandatory health apps using patient records for AI training and ad sales erode medical privacy.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +40,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T11:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:02Z"
 }

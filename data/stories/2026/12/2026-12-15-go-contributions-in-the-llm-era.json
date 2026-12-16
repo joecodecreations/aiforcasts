@@ -1,17 +1,22 @@
 {
   "id": "s-ee80c8b267d0",
   "slug": "go-contributions-in-the-llm-era",
-  "title": "Go Contributions in the LLM Era",
+  "title": "Go contributions in the LLM era",
   "date": "2026-12-15T14:53:47Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "go"
+  ],
+  "summary": "According to go.dev, the Go project sets expectations and a policy for contributions produced by LLMs.",
+  "key_points": [
+    "go.dev addresses LLM-generated contributions to Go",
+    "The note covers both expectations and contribution policy"
+  ],
+  "why_it_matters": "Contributors need clear rules before submitting LLM-written patches to Go.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Addresses policy challenges for open-source Go maintainers handling LLM-generated contributions",
+    "side": "good",
+    "score": 20,
+    "why": "Clear norms for LLM-written patches in a major open-source language",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:06Z"
 }

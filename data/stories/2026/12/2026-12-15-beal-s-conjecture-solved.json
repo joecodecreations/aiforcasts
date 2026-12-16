@@ -1,17 +1,23 @@
 {
   "id": "s-baeb5cb495d6",
   "slug": "beal-s-conjecture-solved",
-  "title": "Beal's Conjecture Solved",
+  "title": "Beal's Conjecture solved by OpenAI, according to GitHub posting",
   "date": "2026-12-15T08:37:12Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "openai",
+    "beal's conjecture",
+    "github"
+  ],
+  "summary": "A posting on GitHub states that OpenAI has solved Beal's Conjecture. The claim appeared in a file hosted on GitHub on December 15, 2026.",
+  "key_points": [
+    "A GitHub posting claims that OpenAI solved Beal's Conjecture"
+  ],
+  "why_it_matters": "If confirmed, an AI system solving a mathematical conjecture would mark a notable step in automated mathematical reasoning.",
   "outlook": {
     "side": "good",
-    "score": 75,
-    "why": "Solving a major open mathematical conjecture demonstrates AI accelerating fundamental mathematical research",
+    "score": 35,
+    "why": "Solving an open mathematical conjecture would point toward stronger AI capabilities for scientific and mathematical discovery.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T11:52:21Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:52:21Z"
 }

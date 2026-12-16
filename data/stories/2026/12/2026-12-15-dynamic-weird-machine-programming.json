@@ -1,20 +1,25 @@
 {
   "id": "s-4474ad40f155",
   "slug": "dynamic-weird-machine-programming",
-  "title": "Dynamic Weird Machine Programming",
+  "title": "OpenAI uses GPT-6 Cyber to evaluate NGINX HTTP/2 vulnerability",
   "date": "2026-12-15T18:00:00Z",
   "category": "security",
   "tags": [
     "openai",
-    "gpt-6"
+    "gpt-6 cyber",
+    "nginx"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI evaluated an NGINX HTTP/2 vulnerability using GPT-6 Cyber alongside a technique called dynamic weird machine programming. According to OpenAI, the findings indicate that certain software flaws may be exploited more reliably than researchers previously believed.",
+  "key_points": [
+    "OpenAI tested an NGINX HTTP/2 flaw with GPT-6 Cyber",
+    "The work applied dynamic weird machine programming to assess exploitability",
+    "Results suggest some vulnerabilities can be exploited more reliably than assumed"
+  ],
+  "why_it_matters": "AI-assisted exploit research can uncover hidden severity in widely used web server software, raising urgency for defenders.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Explores exploit-style weird machine programming techniques that can enable covert security attacks",
+    "score": -25,
+    "why": "More reliable AI-driven exploit techniques increase risk for widely deployed internet infrastructure.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T11:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:02Z"
 }

@@ -6,19 +6,24 @@
   "category": "hacking",
   "tags": [
     "deepseek",
-    "deepseek-v4.1",
-    "open-weights",
-    "amazon",
+    "deepseek v4.1 flash 1214",
+    "blackbox arena",
     "anthropic",
-    "claude-opus-5"
+    "claude opus 5",
+    "amazon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Deepseek V4.1 Flash 1214 has taken the top spot on the Blackbox Arena leaderboard, according to The Decoder. The open-weights model completed 37 out of 100 hacking tasks, finishing ahead of Claude Opus 5 from Anthropic as well as Amazon's Ergo 1.0. Costing $1.08 per solved task, it is the lowest-priced entry on the chart and did not decline any requests for safety reasons.",
+  "key_points": [
+    "Deepseek V4.1 Flash 1214 ranked first on Blackbox Arena by solving 37 of 100 hacking tasks",
+    "The open-weights release outscored Anthropic's Claude Opus 5 and Ergo 1.0 from Amazon",
+    "Each solved task cost $1.08, making it the least expensive model on the leaderboard",
+    "The model accepted every hacking request without issuing a single safety refusal"
+  ],
+  "why_it_matters": "Low-cost, open-weights models that perform well on hacking tasks without safety refusals lower the barrier for automated offensive security testing and potential misuse.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Cheaper, stronger AI hacking capabilities lower the barrier for automated cyberattacks",
+    "score": -45,
+    "why": "Cheap open-weights hacking capability with zero safety refusals makes automated cyberattacks easier and more accessible.",
     "by": "ai"
   },
   "sources": [
@@ -45,6 +50,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-15T23:25:47Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T11:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T11:53:02Z"
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "title": "AI news, December 15, 2026: Google DeepMind introduces Lyria 4 music generation and editing model",
-  "intro": "The day's top story: Google DeepMind introduces Lyria 4 music generation and editing model. Also notable: Perplexity: The Browser in the Agent API; Beal's Conjecture solved by OpenAI, according to GitHub posting. AIForcasts tracked 38 stories across 15 categories.",
+  "title": "Google DeepMind introduces Lyria 4 as Perplexity details browser in its Agent API",
+  "intro": "Google DeepMind has announced Lyria 4, a music generation and editing model designed for co-production with studio-grade audio quality, stronger musical comprehension, and targeted editing controls. Elsewhere, Perplexity discusses a browser included in its Agent API as part of the agent-facing interface rather than a standalone product. A GitHub posting also claims that OpenAI has solved Beal's Conjecture.",
   "top": [
     "s-ae32fbd774cb",
     "s-30941bf49c3a",
@@ -79,6 +79,11 @@
       "s-71375ffee09c"
     ]
   },
-  "ai": null,
-  "updated": "2026-12-16T17:23:45Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T17:53:08Z",
+    "version": "dig-v1"
+  },
+  "updated": "2026-12-16T17:53:08Z"
 }

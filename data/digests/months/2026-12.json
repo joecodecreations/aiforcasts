@@ -1,63 +1,61 @@
 {
   "month": "2026-12",
-  "title": "GPT-6.3 Astra, Nano Banana 3, and post-quantum security push lead December 2026",
-  "intro": "December 2026 brought major model releases from OpenAI and Google alongside a coordinated industry push on cryptographic security. OpenAI launched GPT-6.3 Astra with native audio and video processing, a day-long persistent mode, and strong video creation and 3D modeling capabilities, while also unveiling Skydive for real-time ChatGPT control on Mac. Google and Google DeepMind released the Nano Banana 3 image model with transparency support, Gemini Decision 2, and audio models Gemini Transcribe 1 and Live 1, as well as AlphaFold Kinome and CellGemma for biological research. Across the industry, coding agents and open-weight releases expanded through Mistral Vibe, Amazon Ergo, Qwen4-35B-A3B, DeepSeek-v4.1-Flash-1214, and Cohere Transcribe 2, while an OpenRouter study of 3.1 quadrillion tokens found agents used 24 times more tokens than people in 2026. Security and governance also drew attention as Anthropic, OpenAI, Google, Meta, and other companies backed a U.S. shift to post-quantum cryptography, CISA warned of AI-accelerated attacks, and Anthropic faced expanded copyright litigation.",
+  "title": "Google and OpenAI ship new models as AI security and legal pressures grow",
+  "intro": "In December 2026, major labs released new multimodal and specialized models while security and legal challenges intensified across the industry. OpenAI launched its flagship GPT-6.3 Astra, supporting audio, video, 3D modeling, and a persistent mode that runs for a full day, alongside Skydive for live Mac control via ChatGPT. Google and Google DeepMind shipped Nano Banana 3 with transparent image editing, Gemini Decision 2 for routing and long-context work, Lyria 4 for music co-production, and the voice tools Gemini Transcribe 1 and Live 1. Open-weight releases also expanded through Amazon Ergo, Qwen4-35B-A3B, and Cohere Transcribe 2, while Google DeepMind added AlphaFold Kinome and CellGemma for biology research. Beyond model launches, cybersecurity concerns rose as CISA warned of AI-driven intrusions and major technology companies backed faster post-quantum cryptography standards. Meanwhile, reports noted slowing revenue growth at OpenAI as the company disclosed resource estimates, and music publishers sought $107 million in an expanded copyright lawsuit against Anthropic.",
   "themes": [
     {
-      "name": "Frontier multimodal model releases",
+      "name": "New frontier and multimodal models",
       "story_ids": [
         "s-babec62046a1",
         "s-a0beaac744c1",
-        "s-ee9a46c1cdca",
         "s-547eb3e54a83",
         "s-943cb21e642c",
+        "s-ae32fbd774cb",
+        "s-ee9a46c1cdca",
         "s-cf9e7f8b7e08"
       ]
     },
     {
-      "name": "Coding agents and open-weight models",
+      "name": "Agents and developer tools expand",
       "story_ids": [
         "s-250fe17bbcbb",
         "s-14fd495f21ac",
         "s-5e0b8e738453",
-        "s-2fab1b5d17b3",
-        "s-d7c31a933606",
-        "s-a309e17eedca",
-        "s-bb3d53942d34",
-        "s-e320273d07e8"
+        "s-00183b004892",
+        "s-bb3d53942d34"
       ]
     },
     {
-      "name": "Cryptography and cyber security",
+      "name": "Cybersecurity and post-quantum cryptography",
       "story_ids": [
         "s-cf520d8e4c13",
+        "s-4474ad40f155",
+        "s-69aa693c4a92",
         "s-97eeb16efc6f",
         "s-9e5d683e023b",
-        "s-28b623dd60bf",
-        "s-902bface9520",
         "s-cba49e911414"
       ]
     },
     {
-      "name": "AI safety and biological research",
+      "name": "Open-weight models and biology research",
       "story_ids": [
+        "s-2fab1b5d17b3",
+        "s-d7c31a933606",
+        "s-a309e17eedca",
+        "s-e320273d07e8",
         "s-309d0c9ecfc1",
-        "s-15bdad2e1628",
-        "s-53dcdd769bcd",
-        "s-8b15b12db47f",
-        "s-3267369d6539",
-        "s-e76431827bf2"
+        "s-15bdad2e1628"
       ]
     },
     {
-      "name": "Business, legal, and workforce pressures",
+      "name": "Safety, legal, and business pressures",
       "story_ids": [
+        "s-53dcdd769bcd",
+        "s-8b15b12db47f",
+        "s-e76431827bf2",
         "s-ee664cb86545",
         "s-5f4091683812",
-        "s-15c2a90e2d49",
-        "s-3693af3a2655",
-        "s-716521a98d3e",
-        "s-c76ae3362f17"
+        "s-716521a98d3e"
       ]
     }
   ],
@@ -69,15 +67,15 @@
     "s-943cb21e642c",
     "s-e76431827bf2",
     "s-309d0c9ecfc1",
+    "s-ae32fbd774cb",
     "s-53dcdd769bcd",
-    "s-ee9a46c1cdca",
-    "s-2fab1b5d17b3"
+    "s-ee9a46c1cdca"
   ],
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-16T11:54:27Z",
+    "at": "2026-12-16T17:55:14Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-16T11:54:27Z"
+  "updated": "2026-12-16T17:55:14Z"
 }

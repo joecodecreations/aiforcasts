@@ -1,20 +1,24 @@
 {
   "id": "s-bab42aca1526",
   "slug": "how-deutsche-telekom-turns-conversation-into-connection",
-  "title": "How Deutsche Telekom turns conversation into connection",
+  "title": "Deutsche Telekom uses OpenAI models for real-time phone call translation",
   "date": "2026-12-16T00:00:00Z",
-  "category": "models",
+  "category": "products",
   "tags": [
+    "deutsche telekom",
     "openai",
     "codex"
   ],
-  "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Deutsche Telekom is adding live AI translation to phone calls using OpenAI models and Codex, according to OpenAI. The company presents the work as a way to ease language barriers and move faster on new services.",
+  "key_points": [
+    "Deutsche Telekom uses OpenAI models and Codex for call translation",
+    "The feature adds live AI translation during phone calls"
+  ],
+  "why_it_matters": "Live translation on calls can let people converse across languages without interpreters.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Deutsche Telekom deploys conversational AI to improve customer communication and telecom service delivery",
+    "score": 20,
+    "why": "Real-time call translation lowers language barriers for phone users",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T23:53:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:53:04Z"
 }

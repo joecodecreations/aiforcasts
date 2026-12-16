@@ -1,20 +1,24 @@
 {
   "id": "s-afce8991c68d",
   "slug": "nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision",
-  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "title": "Nvidia releases its first open-weight decision model to rival Jev",
   "date": "2026-12-15T21:34:10Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
     "nvidia",
-    "open-weights"
+    "jev"
   ],
-  "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia has shipped its first open-weight decision model, positioning the company as the latest competitor to Jev, according to TechCrunch. The release comes as Nvidia employees continue shipping products amid ongoing attention surrounding the company's CEO.",
+  "key_points": [
+    "Nvidia launched its first open-weight decision model",
+    "The release makes Nvidia the latest challenger to Jev",
+    "Employees continue shipping products despite controversy involving the Nvidia CEO"
+  ],
+  "why_it_matters": "An open-weight decision model from Nvidia gives developers another alternative to Jev and expands open access to decision-making AI.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Nvidia releases its first open-weight decision model, expanding access to open AI capabilities and competition",
+    "score": 20,
+    "why": "Releasing an open-weight decision model increases competition and broadens open access for developers.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T23:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:52:42Z"
 }

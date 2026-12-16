@@ -1,17 +1,24 @@
 {
   "id": "s-69aa693c4a92",
   "slug": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
-  "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "title": "AI cyberattack platforms fuel breaches by exploiting existing tech debt",
   "date": "2026-12-16T03:00:29Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "krebs on security",
+    "united states"
+  ],
+  "summary": "Easy-to-use AI-based cyberattack platforms have driven a wave of data breaches and tech outages at companies and across the U.S. government in recent weeks, Krebs on Security reports. Security experts warn the platforms speed up intrusions, and criminals are succeeding without depending on novel zero-day flaws.",
+  "key_points": [
+    "AI attack platforms have fueled recent breaches and outages",
+    "Targets include U.S. companies and government systems",
+    "Experts say success often skips novel zero-day exploits"
+  ],
+  "why_it_matters": "Cheaper automated attacks raise the cost of leaving known security weaknesses unfixed.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "AI-powered attack tools are accelerating exploitation of existing technical debt and software vulnerabilities",
+    "score": -60,
+    "why": "AI attack tools speed breaches against unpatched systems and public agencies",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +41,11 @@
   },
   "importance": 61,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:43Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T23:53:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:53:04Z"
 }

@@ -1,21 +1,23 @@
 {
   "id": "s-403a009e3eec",
   "slug": "metas-big-data-center-push-is-off-to-a-rocky-start",
-  "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+  "title": "Meta's data center expansion faces early setbacks",
   "date": "2026-12-16T11:45:00Z",
   "category": "hardware",
   "tags": [
     "meta",
-    "data-centers",
     "amazon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta's large data center expansion is encountering early difficulties, according to a WIRED report citing internal documents. The records indicate that Meta is expected to miss one of its 2026 compute capacity goals. WIRED also reports that the arrival of numerous former Amazon executives has unsettled some staff.",
+  "key_points": [
+    "Internal Meta records reviewed by WIRED indicate the company will miss a 2026 compute capacity target",
+    "Hiring many former Amazon executives has created unease among some Meta staff, WIRED reports"
+  ],
+  "why_it_matters": "Missing compute targets could constrain Meta's ability to train and deploy large AI models at its planned pace.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Highlights operational and infrastructure challenges in scaling massive AI data centers",
+    "score": -5,
+    "why": "Compute capacity shortfalls and internal friction point to execution hurdles in building AI infrastructure.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T23:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:53:06Z"
 }

@@ -4,14 +4,19 @@
   "title": "Making data security an advantage in the AI era",
   "date": "2026-12-16T13:00:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "tokenization"
+  ],
+  "summary": "According to MIT Technology Review, organizations can use tokenization to safeguard sensitive data while keeping it useful for analytics, artificial intelligence, and innovation. The publication frames stronger data security as a potential advantage as companies adopt AI.",
+  "key_points": [
+    "MIT Technology Review highlights tokenization as a way to protect sensitive information",
+    "The approach aims to keep data usable for AI, analytics, and innovation"
+  ],
+  "why_it_matters": "Techniques like tokenization may help enterprises adopt AI tools while reducing the risk of exposing sensitive information.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Focuses on strengthening data security practices to protect organizations adopting AI",
+    "why": "Stronger data protection methods like tokenization can help organizations use AI more safely.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T23:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:53:06Z"
 }

@@ -3,18 +3,22 @@
   "slug": "states-sue-openai-anthropic-other-labs-to-halt-frontier-ai-development",
   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
   "date": "2026-12-16T13:08:09Z",
-  "category": "companies",
+  "category": "legal",
   "tags": [
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Attorneys general from 4 states have sued OpenAI, Anthropic, and other frontier AI developers in federal court, according to Axios and The Verge. The complaint accuses the companies of knowingly building unsafe systems that The Verge notes are described as ultrahazardous. Plaintiffs want a court order to stop the labs from training and developing new models, representing a major legal challenge as some staff at those companies worry the technology could become uncontrollable.",
+  "key_points": [
+    "Attorneys general in 4 states brought a federal case targeting OpenAI, Anthropic, and other frontier labs",
+    "The legal filing claims the developers are knowingly creating unsafe, ultrahazardous AI systems",
+    "Plaintiffs are asking the court to pause both the training and development of upcoming models"
+  ],
+  "why_it_matters": "A federal injunction could directly slow or halt frontier model releases and force major AI labs to face court-enforced safety limits.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "States allege frontier AI development is ultrahazardous, reflecting serious concern over uncontrolled risks",
+    "score": -25,
+    "why": "Lawsuit alleges major labs knowingly build unsafe AI systems that some employees fear cannot be controlled.",
     "by": "ai"
   },
   "sources": [
@@ -48,6 +52,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T23:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:53:06Z"
 }

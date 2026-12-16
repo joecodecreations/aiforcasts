@@ -1,16 +1,17 @@
 {
   "date": "2026-12-15",
-  "title": "Google DeepMind introduces Lyria 4 as Perplexity details browser in its Agent API",
-  "intro": "Google DeepMind has announced Lyria 4, a music generation and editing model designed for co-production with studio-grade audio quality, stronger musical comprehension, and targeted editing controls. Elsewhere, Perplexity discusses a browser included in its Agent API as part of the agent-facing interface rather than a standalone product. A GitHub posting also claims that OpenAI has solved Beal's Conjecture.",
+  "title": "Google DeepMind introduces Gemini Decision 2 and Lyria 4",
+  "intro": "Google DeepMind announced Gemini Decision 2, a faster upgrade to its Decisions API that improves long-context, multimodal, and routing tasks. The company also introduced Lyria 4, a music generation and editing model designed for co-production with studio-grade audio quality and targeted editing controls. Elsewhere, OpenAI used GPT-6 Cyber with dynamic weird machine programming to evaluate an NGINX HTTP/2 vulnerability, finding that certain software flaws may be exploited more reliably than researchers previously believed.",
   "top": [
+    "s-547eb3e54a83",
     "s-ae32fbd774cb",
+    "s-4474ad40f155",
     "s-30941bf49c3a",
-    "s-baeb5cb495d6",
-    "s-ee80c8b267d0",
-    "s-4a027f04eea3"
+    "s-baeb5cb495d6"
   ],
   "by_category": {
     "models": [
+      "s-547eb3e54a83",
       "s-ae32fbd774cb",
       "s-0eed3d618a97"
     ],
@@ -33,7 +34,9 @@
       "s-d2e5e381a1ad"
     ],
     "security": [
+      "s-4474ad40f155",
       "s-05971fa5c778",
+      "s-6e041aacb596",
       "s-d03ad8cc97e5"
     ],
     "hacking": [
@@ -58,7 +61,8 @@
     ],
     "open-source": [
       "s-ee80c8b267d0",
-      "s-8929de08e238"
+      "s-8929de08e238",
+      "s-afce8991c68d"
     ],
     "safety": [
       "s-3234257a61f6",
@@ -66,6 +70,7 @@
     ],
     "products": [
       "s-30941bf49c3a",
+      "s-9f04a7b7eb00",
       "s-b998739adf02",
       "s-116f61e384ea",
       "s-2d99a3143649",
@@ -82,8 +87,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-16T17:53:08Z",
+    "at": "2026-12-16T23:54:09Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-16T17:53:08Z"
+  "updated": "2026-12-16T23:54:09Z"
 }

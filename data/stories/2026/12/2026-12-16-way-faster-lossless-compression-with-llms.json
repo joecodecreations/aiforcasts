@@ -1,17 +1,23 @@
 {
   "id": "s-1137d186a2f0",
   "slug": "way-faster-lossless-compression-with-llms",
-  "title": "Way faster lossless compression with LLMs",
+  "title": "ilogs delivers 26x faster lossless compression for agent logs",
   "date": "2026-12-16T01:42:12Z",
   "category": "products",
-  "tags": [],
-  "summary": "Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.",
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ilogs",
+    "voyage ai"
+  ],
+  "summary": "Voyage AI introduces ilogs, an LLM-powered tool for lossless text compression aimed at agent logs. It reports compression that is 26x faster, with stronger outcomes on those logs.",
+  "key_points": [
+    "ilogs is an LLM-powered lossless compressor for agent logs",
+    "Voyage AI reports compression that is 26x faster"
+  ],
+  "why_it_matters": "Faster lossless compression can shrink storage and bandwidth needs for verbose agent logs.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "LLMs enable significantly faster lossless data compression, improving computing and storage efficiency",
+    "score": 15,
+    "why": "Faster compression improves efficiency for AI agent log handling",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-16T17:23:44Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-16T23:53:04Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:53:04Z"
 }

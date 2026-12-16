@@ -1,19 +1,25 @@
 {
   "id": "s-547eb3e54a83",
   "slug": "gemini-decision-2-a-frontier-decision-model",
-  "title": "Gemini Decision 2: A frontier decision model",
+  "title": "Google DeepMind introduces Gemini Decision 2 frontier decision model",
   "date": "2026-12-15T09:55:26Z",
   "category": "models",
   "tags": [
-    "gemini"
+    "google",
+    "google deepmind",
+    "gemini decision 2",
+    "decisions api"
   ],
-  "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google DeepMind has announced Gemini Decision 2, a faster upgrade to its Decisions API. According to Google DeepMind, the frontier decision model delivers improvements across long-context, multimodal, and routing tasks.",
+  "key_points": [
+    "Gemini Decision 2 upgrades the Decisions API with faster performance",
+    "Google DeepMind reports gains on long-context, multimodal, and routing tasks"
+  ],
+  "why_it_matters": "Faster, more capable decision models can help developers build more responsive routing and multimodal workflows through the Decisions API.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Routine launch of a new frontier AI model focused on decision-making",
+    "score": 15,
+    "why": "Faster performance on multimodal, routing, and long-context tasks improves practical AI capabilities for developers.",
     "by": "ai"
   },
   "sources": [
@@ -46,6 +52,11 @@
   },
   "importance": 85,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T23:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:52:42Z"
 }

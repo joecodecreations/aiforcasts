@@ -1,17 +1,24 @@
 {
   "id": "s-6e041aacb596",
   "slug": "allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven",
-  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "title": "Allstate confirms tech outage resulted from AI-driven cyberattacks",
   "date": "2026-12-15T23:48:41Z",
   "category": "security",
-  "tags": [],
-  "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "allstate",
+    "cyberattacks"
+  ],
+  "summary": "Allstate has confirmed that a major technology outage at the insurer was caused by AI-driven cyberattacks, according to TechCrunch. The company is still investigating the full scope and impact of the incident, though it does not anticipate a material financial effect.",
+  "key_points": [
+    "Allstate acknowledged AI-driven cyberattacks caused its recent technology outage",
+    "An investigation into the incident's scope and impact remains ongoing",
+    "The insurer says it does not expect a material financial impact"
+  ],
+  "why_it_matters": "The breach shows that AI-assisted cyberattacks are disrupting operations at large enterprises, raising stakes for corporate security teams.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "AI-driven cyberattacks caused a major corporate technology outage at Allstate, demonstrating real-world offensive AI harm",
+    "score": -45,
+    "why": "AI-driven cyberattacks are disrupting major corporate infrastructure and operations.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:44Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T23:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:52:42Z"
 }

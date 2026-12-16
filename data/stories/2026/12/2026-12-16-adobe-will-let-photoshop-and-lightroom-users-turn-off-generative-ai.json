@@ -4,14 +4,23 @@
   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
   "date": "2026-12-16T14:00:00Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "adobe",
+    "photoshop",
+    "lightroom",
+    "generative fill"
+  ],
+  "summary": "Adobe plans to let Photoshop and Lightroom users disable generative AI tools, according to TechCrunch and The Verge. The upcoming setting will switch off options such as Generative Fill. TechCrunch reports that the change responds to photographers who complained about AI editing features and raised concerns over image authenticity.",
+  "key_points": [
+    "Photoshop and Lightroom will gain a setting to disable generative AI",
+    "The control will turn off tools including Generative Fill",
+    "Photographers had raised complaints about AI editing and image authenticity"
+  ],
+  "why_it_matters": "Giving creators an option to disable generative features helps professionals maintain control over how their images are edited and verified.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Gives creative software users explicit control to disable generative AI features",
+    "why": "Letting users opt out of generative tools gives creators more control over image authenticity.",
     "by": "ai"
   },
   "sources": [
@@ -45,6 +54,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-16T17:23:43Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-16T23:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-16T23:53:06Z"
 }

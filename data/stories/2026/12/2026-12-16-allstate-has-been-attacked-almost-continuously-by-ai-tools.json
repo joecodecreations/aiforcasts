@@ -3,15 +3,19 @@
   "slug": "allstate-has-been-attacked-almost-continuously-by-ai-tools",
   "title": "Allstate has been attacked almost continuously by AI tools",
   "date": "2026-12-16T16:22:03Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "allstate"
+  ],
+  "summary": "According to allstate.com, Allstate has experienced nearly continuous attacks carried out using AI tools. The statement highlights persistent targeting of the company by automated AI systems.",
+  "key_points": [
+    "allstate.com reported near-constant attacks against Allstate using AI tools"
+  ],
+  "why_it_matters": "Persistent AI-driven attacks increase the defensive burden on enterprise security teams and highlight risks from automated offensive tools.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "AI tools are being used to conduct near-continuous cyberattacks against a major insurance company",
+    "score": -35,
+    "why": "Continuous attacks powered by AI tools point to growing real-world abuse of automated offensive capabilities.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-16T23:22:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T11:52:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T11:52:26Z"
 }

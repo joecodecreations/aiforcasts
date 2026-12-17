@@ -5,15 +5,19 @@
   "date": "2026-12-16T19:15:05Z",
   "category": "math",
   "tags": [
-    "claude"
+    "claude",
+    "mit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on math.mit.edu presents additional mathematical theorems extending beyond the 41 previously released by Alpöge, Anon, and Claude. The publication highlights ongoing work involving Claude in generating new mathematical results.",
+  "key_points": [
+    "math.mit.edu published new theorems extending beyond 41 earlier results",
+    "The prior 41 theorems were attributed to Alpöge, Anon, and Claude"
+  ],
+  "why_it_matters": "Additional theorem results involving Claude point to expanding AI participation in formal mathematical discovery.",
   "outlook": {
     "side": "good",
-    "score": 50,
-    "why": "AI collaboration with mathematicians continues producing new mathematical theorems beyond an initial batch of 41",
+    "score": 30,
+    "why": "AI-assisted work producing additional mathematical theorems signals progress in scientific and mathematical research.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-16T23:22:02Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T11:52:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T11:52:26Z"
 }

@@ -18,10 +18,22 @@
   },
   "sources": [
     {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Mistral 5. Nano and Flash",
+      "publisher": "Mistral AI",
+      "date": "2026-12-17T12:00:06Z"
+    },
+    {
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "title": "Mistral 5 Flash and Nano",
       "publisher": "HuggingNews",
       "date": "2026-12-17T16:05:10Z"
+    },
+    {
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "title": "Mistral 5 Flash",
+      "publisher": "Mistral AI",
+      "date": "2026-12-17T17:56:25Z"
     }
   ],
   "image": {
@@ -30,14 +42,16 @@
     "credit": "HuggingNews"
   },
   "signals": {
-    "hn_id": "50937919",
-    "hn_points": 164,
-    "hn_comments": 47,
-    "feed_ids": [],
+    "hn_id": "50940325",
+    "hn_points": 790,
+    "hn_comments": 219,
+    "feed_ids": [
+      "mistral"
+    ],
     "description": "Mistral AI added mistral-5-0-flash and mistral-5-0-nano to its API. The Flash model features a 1M token context window and supports tool use and image input. T…"
   },
-  "importance": 37,
+  "importance": 97,
   "origin": "hn",
   "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "updated": "2026-12-17T23:23:13Z"
 }

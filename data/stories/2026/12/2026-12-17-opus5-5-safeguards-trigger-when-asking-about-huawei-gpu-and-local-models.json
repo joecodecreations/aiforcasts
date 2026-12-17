@@ -1,19 +1,26 @@
 {
   "id": "s-5305cc29dec7",
   "slug": "opus5-5-safeguards-trigger-when-asking-about-huawei-gpu-and-local-models",
-  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "title": "Opus5.5 safeguards trigger on Huawei GPU and local model queries",
   "date": "2026-12-17T09:18:12Z",
-  "category": "hardware",
+  "category": "safety",
   "tags": [
-    "huawei"
+    "opus5.5",
+    "huawei",
+    "atlas300i",
+    "atlas350"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Hacker News post says Opus5.5 safeguards fired on a query about using Huawei Atlas300i GPUs to run local models, covering Linux drivers, hardware needs, speeds and the atlas350. The prompt cited two cards for 192gb VRAM, was flagged for Frontier AI, and redirected the user to opus5.",
+  "key_points": [
+    "Opus5.5 flagged a Huawei Atlas300i local-model setup query as Frontier AI",
+    "Prompt covered Linux drivers, dual-card 192gb VRAM use and the atlas350",
+    "User was redirected to opus5 after the safeguard triggered"
+  ],
+  "why_it_matters": "Safeguard triggers on hardware research questions affect who can learn about local AI setups.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Model safeguards over-trigger on benign technical questions about local models and competing GPUs",
+    "score": -20,
+    "why": "Safeguards blocked a technical query about Huawei GPUs for local models",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +41,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T23:54:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T23:54:05Z"
 }

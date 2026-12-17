@@ -1,17 +1,23 @@
 {
   "id": "s-2c57eeb72e34",
   "slug": "signals-meredith-whittaker-warns-ai-could-end-private-messaging-within",
-  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+  "title": "Signal president Meredith Whittaker warns AI could end private messaging within 2 years",
   "date": "2026-12-17T15:00:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "signal",
+    "meredith whittaker"
+  ],
+  "summary": "Signal president Meredith Whittaker warned in an interview with The Verge that AI could end private messaging within 2 years. She also discussed the risks posed by AI agents, efforts to adopt post-quantum encryption, and growing public frustration with Big Tech.",
+  "key_points": [
+    "Signal president Meredith Whittaker warned AI could end private messaging within 2 years",
+    "Whittaker also addressed AI agent risks, post-quantum encryption, and frustration with Big Tech"
+  ],
+  "why_it_matters": "AI agents operating across devices could undermine end-to-end encryption, forcing messaging providers and users to rethink digital privacy.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Signal president warns AI systems could undermine and end private messaging within two years",
+    "score": -45,
+    "why": "AI agents could threaten private, encrypted messaging within 2 years, weakening user privacy.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T23:53:10Z"
 }

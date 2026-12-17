@@ -1,19 +1,25 @@
 {
   "id": "s-2c1440efaab0",
   "slug": "physical-intelligence-reveals-new-robotic-model-1-hitting-a-nearly",
-  "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+  "title": "Physical Intelligence unveils π1 robotics model with nearly 7-minute task horizon",
   "date": "2026-12-17T15:06:45Z",
   "category": "robotics",
   "tags": [
-    "openai"
+    "physical intelligence",
+    "openai",
+    "skydive"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Physical Intelligence has introduced π1, its first robotics model trained jointly on movement, language, images, and video, according to The Decoder. In internal testing, π1 completed tasks lasting nearly 7 minutes, compared with 39 seconds for the company's previous model. The release raises questions about whether specialized robotics models like π1 can keep pace with general-purpose agents such as OpenAI's Skydive.",
+  "key_points": [
+    "Physical Intelligence trained π1 on movement alongside language, images, and video",
+    "Internal tests showed π1 handling tasks for nearly 7 minutes, up from 39 seconds",
+    "The model tests whether specialized robotics systems can compete with OpenAI's Skydive"
+  ],
+  "why_it_matters": "Longer task horizons bring robots closer to multi-step real-world work, while testing specialized robotics models against general-purpose AI agents.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "New robotics model demonstrates longer multi-minute autonomous task execution",
+    "score": 20,
+    "why": "Longer-horizon robotics models mark steady technical progress toward more capable physical assistants.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T23:53:10Z"
 }

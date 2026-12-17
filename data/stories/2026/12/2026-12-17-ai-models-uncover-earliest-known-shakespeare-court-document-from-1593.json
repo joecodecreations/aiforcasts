@@ -1,20 +1,27 @@
 {
   "id": "s-df0f0f3de217",
   "slug": "ai-models-uncover-earliest-known-shakespeare-court-document-from-1593",
-  "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+  "title": "AI models uncover 1593 Shakespeare court document in digitized legal records",
   "date": "2026-12-17T15:19:58Z",
   "category": "legal",
   "tags": [
     "claude",
-    "gpt"
+    "gpt",
+    "glyph machina",
+    "william shakespeare",
+    "richard burbage"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A researcher using Claude and GPT located a previously unknown 1593 court record mentioning William Shakespeare inside the Glyph Machina database, according to The Decoder. The record moves the earliest documented link between Shakespeare and actor Richard Burbage back by a year and a half. To surface the entry, the AI models scanned over 54,000 lines of difficult historical handwriting within an hour.",
+  "key_points": [
+    "A researcher used Claude and GPT to query the Glyph Machina database",
+    "The 1593 record links William Shakespeare and Richard Burbage a year and a half earlier",
+    "The models processed over 54,000 lines of garbled historical handwriting in an hour"
+  ],
+  "why_it_matters": "Large language models can sift through dense, hard-to-read archival records at speeds that let historians uncover primary sources otherwise buried in digitized collections.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "AI accelerated historical research by uncovering a previously unknown 1593 Shakespeare court record",
+    "score": 25,
+    "why": "AI tools help historians quickly search illegible archives and uncover new primary records.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +48,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T23:53:10Z"
 }

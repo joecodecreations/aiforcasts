@@ -1,21 +1,28 @@
 {
   "id": "s-c72a22ae8aa7",
   "slug": "reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia",
-  "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+  "title": "$1.2 billion Taiwan pipeline sent banned Nvidia Blackwell Ultra chips to China",
   "date": "2026-12-17T10:27:01Z",
   "category": "hardware",
   "tags": [
     "nvidia",
-    "blackwell",
-    "china"
+    "blackwell ultra",
+    "taiwan",
+    "china",
+    "howard lutnick",
+    "us commerce department"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Internal US papers describe a smuggling web that moved at least $1.2 billion in AI processors into China by way of Taiwan. The haul included Nvidia Blackwell Ultra units covered by a strict export ban. Under Howard Lutnick, the US Commerce Department reportedly spent over 13 months without placing any firm on its sanctions list, according to The Decoder.",
+  "key_points": [
+    "A smuggling network moved at least $1.2 billion in AI chips to China via Taiwan",
+    "Banned Nvidia Blackwell Ultra processors were among the diverted hardware",
+    "Howard Lutnick's Commerce Department added no firms to sanctions for over 13 months"
+  ],
+  "why_it_matters": "Export limits on advanced AI chips lose force when large banned shipments still reach restricted markets.",
   "outlook": {
     "side": "bad",
     "score": -45,
-    "why": "Reports describe a large illicit supply pipeline evading export controls on restricted AI chips",
+    "why": "Banned chip smuggling and stalled sanctions weaken AI export controls.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +49,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T23:54:05Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T23:54:05Z"
 }

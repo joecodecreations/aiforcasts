@@ -1,19 +1,26 @@
 {
   "id": "s-37aec233da59",
   "slug": "lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and",
-  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+  "title": "Howard Lutnick testifies to senators on Commerce delay in blacklisting Megaspeed",
   "date": "2026-12-17T14:30:22Z",
   "category": "policy",
   "tags": [
-    "nvidia"
+    "howard lutnick",
+    "megaspeed",
+    "nvidia",
+    "commerce department",
+    "senate banking committee"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee regarding the Nvidia scandal, according to TechCrunch. Lawmakers questioned him about why the Commerce Department waited to blacklist Megaspeed even though 4 agencies had pushed for action.",
+  "key_points": [
+    "Howard Lutnick answered Senate Banking Committee questions about the Nvidia scandal",
+    "Senators asked why Commerce delayed blacklisting Megaspeed after 4 agencies urged action"
+  ],
+  "why_it_matters": "Delays in enforcing export-control blacklists can undermine oversight of restricted AI hardware flows and draw scrutiny over how federal agencies coordinate.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Senate scrutiny over delayed oversight and accountability regarding Megaspeed raises governance concerns",
+    "score": -15,
+    "why": "Delayed blacklisting despite multi-agency warnings points to gaps in enforcing AI hardware controls.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T23:53:10Z"
 }

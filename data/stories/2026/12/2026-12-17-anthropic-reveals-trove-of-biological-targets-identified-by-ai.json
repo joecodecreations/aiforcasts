@@ -1,20 +1,24 @@
 {
   "id": "s-2a20b4b80463",
   "slug": "anthropic-reveals-trove-of-biological-targets-identified-by-ai",
-  "title": "Anthropic reveals trove of biological targets identified by AI",
+  "title": "Anthropic releases index of AI-identified biological targets with $100 million fund",
   "date": "2026-12-17T17:19:21Z",
   "category": "biology",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has published an index of hundreds of biological sequences discovered by its Claude agents, according to Axios. The company says the sequences could lead to new progress in science and medicine, and it is offering $100 million in funding to researchers who investigate them. Anthropic used generative AI to search through millions of molecular targets to surface the research candidates.",
+  "key_points": [
+    "Anthropic published an index of hundreds of biological sequences found using Claude agents",
+    "The company is offering $100 million to researchers who follow up on the targets",
+    "Claude agents sifted through millions of molecular targets to identify the candidates"
+  ],
+  "why_it_matters": "Pairing AI target discovery with $100 million in grants could speed up early biological research if scientists validate the generated candidates.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "AI identified a large set of biological targets, accelerating biomedical research and potential therapeutic discovery",
+    "score": 45,
+    "why": "AI-assisted discovery of biological targets backed by research funding could accelerate medical and scientific advances.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T17:23:52Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T23:53:10Z"
 }

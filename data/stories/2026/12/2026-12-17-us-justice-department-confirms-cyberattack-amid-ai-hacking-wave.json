@@ -1,17 +1,24 @@
 {
   "id": "s-7f2defb0adf2",
   "slug": "us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
-  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "title": "U.S. Justice Department confirms cyberattack amid AI hacking wave",
   "date": "2026-12-17T01:34:34Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "u.s. department of justice",
+    "nemesiis"
+  ],
+  "summary": "The U.S. Department of Justice confirmed it is investigating a data breach of its emergency communications system, according to BleepingComputer. The report states that attackers carried out an AI-powered cyberattack by exploiting a critical vulnerability known as NemesIIS.",
+  "key_points": [
+    "The U.S. Department of Justice confirmed a data breach investigation",
+    "Hackers compromised the agency's emergency communications system",
+    "The AI-powered attack exploited the critical NemesIIS vulnerability"
+  ],
+  "why_it_matters": "Confirmed AI-driven exploitation of critical flaws like NemesIIS increases urgency for organizations to patch exposed systems quickly.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "U.S. Justice Department confirms a cyberattack occurring during a wave of AI-assisted hacking",
+    "score": -60,
+    "why": "AI-powered exploitation of critical vulnerabilities against government agencies escalates cybersecurity risks.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T11:23:38Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T17:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:53:02Z"
 }

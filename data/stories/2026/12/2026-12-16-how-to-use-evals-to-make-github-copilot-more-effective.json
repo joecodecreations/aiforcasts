@@ -3,18 +3,21 @@
   "slug": "how-to-use-evals-to-make-github-copilot-more-effective",
   "title": "How to use evals to make GitHub Copilot more effective",
   "date": "2026-12-16T17:31:44Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "github",
-    "copilot"
+    "github copilot"
   ],
-  "summary": "This step-by-step guide will help you make and improve the skills you use every day.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, a new guide shows how to use evaluations to improve the skills people rely on with GitHub Copilot. The walkthrough is framed as a way to build and refine those everyday skills over time.",
+  "key_points": [
+    "GitHub published a guide on using evals with Copilot",
+    "The focus is improving everyday Copilot skills through evaluation"
+  ],
+  "why_it_matters": "Developers who measure Copilot with evals can tune it for more reliable day-to-day coding help.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Practical guidance on using evaluations to improve the reliability and effectiveness of a coding assistant",
+    "why": "Practical eval guidance can make a coding assistant more useful",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T17:52:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:50Z"
 }

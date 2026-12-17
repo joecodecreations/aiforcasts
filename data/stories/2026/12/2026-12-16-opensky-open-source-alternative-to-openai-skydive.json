@@ -1,23 +1,29 @@
 {
   "id": "s-07fc61cf5d9f",
   "slug": "opensky-open-source-alternative-to-openai-skydive",
-  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "title": "Opensky offers an open-source desktop alternative to OpenAI Skydive",
   "date": "2026-12-16T15:19:06Z",
   "category": "open-source",
   "tags": [
-    "openai",
+    "opensky",
+    "openai skydive",
     "chatgpt",
-    "gemini",
+    "gemini live",
     "ollama",
     "whisper"
   ],
-  "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Opensky is an open-source project presented as an alternative to OpenAI Skydive on macOS, Windows, and Linux. Users can steer the desktop by voice or text through ChatGPT or Gemini Live, or work offline with Ollama and Whisper.",
+  "key_points": [
+    "Opensky is open-source and runs on macOS, Windows, and Linux",
+    "It can drive the desktop via ChatGPT or Gemini Live",
+    "Offline use is supported with Ollama and Whisper",
+    "The project positions itself against OpenAI Skydive"
+  ],
+  "why_it_matters": "Developers get a cross-platform open desktop agent stack they can run with cloud or local models.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Provides an open-source alternative to a proprietary AI tool, broadening access and transparency",
+    "score": 22,
+    "why": "Open desktop control with local model options widens access",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +48,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T17:52:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:50Z"
 }

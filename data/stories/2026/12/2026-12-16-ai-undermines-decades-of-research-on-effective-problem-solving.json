@@ -1,17 +1,22 @@
 {
   "id": "s-80bbb0937fe6",
   "slug": "ai-undermines-decades-of-research-on-effective-problem-solving",
-  "title": "AI undermines decades of research on effective problem solving",
+  "title": "Current AI path conflicts with long-standing problem-solving research",
   "date": "2026-12-16T16:23:17Z",
   "category": "research",
-  "tags": [],
-  "summary": "Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory",
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "fast.ai"
+  ],
+  "summary": "A fast.ai piece argues that findings on effective problem solving from biology, art, and industrial design run against the direction of today's AI. The author says that trajectory undercuts lessons built over decades of that research.",
+  "key_points": [
+    "fast.ai says biology, art, and design research conflict with today's AI path",
+    "The critique targets how current systems approach problem solving"
+  ],
+  "why_it_matters": "Builders who ignore established problem-solving research may ship tools that fight how people solve hard work.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Research suggests AI use undermines established, effective human problem-solving methods",
+    "score": -25,
+    "why": "Critique that today's AI path undercuts proven problem-solving methods",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T17:52:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:50Z"
 }

@@ -1,17 +1,21 @@
 {
   "id": "s-ec9656834597",
   "slug": "10-years-after-stop-training-radiologists-ai-fails-81-93-of-full-ct",
-  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "title": "Frontier AI fails 81-93% of full CT reports in radaibench.org test",
   "date": "2026-12-16T11:02:32Z",
   "category": "biology",
   "tags": [],
-  "summary": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Frontier AI models failed 81-93% of full CT reports, according to radaibench.org. While the systems detected 90% of limb fractures on X-rays, the top-performing model produced just 13 reports free of major clinical errors across 70 full Chest and Abdominal CTs.",
+  "key_points": [
+    "Frontier AI detected 90% of limb fractures on X-rays, according to radaibench.org",
+    "AI models failed 81-93% of full CT reports in the evaluation",
+    "The top model produced only 13 error-free reports out of 70 full Chest and Abdominal CTs"
+  ],
+  "why_it_matters": "The results show that while AI performs well on targeted X-ray tasks, current frontier models still make frequent major clinical errors on complex full CT reporting.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Shows AI failing most full CT reports, highlighting persistent reliability gaps in medical diagnosis",
+    "score": -20,
+    "why": "High rates of major clinical errors show frontier AI remains unreliable for full CT reporting.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T17:52:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:23Z"
 }

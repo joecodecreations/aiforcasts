@@ -1,19 +1,26 @@
 {
   "id": "s-c71cee1a244d",
   "slug": "anthropic-economic-index-report-undercurrents",
-  "title": "Anthropic Economic Index report: Undercurrents",
+  "title": "Anthropic Economic Index: AI-exposed US industries show faster productivity gains",
   "date": "2026-12-16T18:13:35Z",
-  "category": "companies",
+  "category": "society",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "economic index",
+    "undercurrents"
   ],
-  "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic's Economic Index report Undercurrents finds labor productivity rising faster in US industries with greater AI exposure, though AI is likely not the sole cause. Unemployment and wages show no clear AI imprint so far, while career plans and day-to-day job tasks are shifting.",
+  "key_points": [
+    "US industries with more AI exposure are seeing faster labor productivity growth",
+    "Anthropic says AI alone likely does not explain that productivity gap",
+    "Unemployment and wages show no clear AI effect yet",
+    "Career plans and routine job tasks are already shifting"
+  ],
+  "why_it_matters": "Workers and employers can see where AI is reshaping tasks and careers before wage or jobless rates move.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Publication of an economic index report tracking how AI adoption affects work and the economy",
+    "score": 15,
+    "why": "Productivity gains without clear wage or unemployment harm so far",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T17:52:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:50Z"
 }

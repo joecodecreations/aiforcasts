@@ -1,17 +1,25 @@
 {
   "id": "s-eb17e396c005",
   "slug": "a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics",
-  "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "title": "Dyno Therapeutics cofounders discuss AI models for biology",
   "date": "2026-12-17T02:22:56Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "dyno therapeutics",
+    "adrian veres",
+    "sam sinai",
+    "latent space"
+  ],
+  "summary": "Latent Space featured Dyno Therapeutics cofounders Sam Sinai and Adrian Veres discussing how artificial intelligence can serve as a compute engine for biology. According to the publication, Sinai said the most valuable contribution an AI model can offer biologists is saving them from running an experiment.",
+  "key_points": [
+    "Latent Space interviewed Dyno Therapeutics cofounders Adrian Veres and Sam Sinai",
+    "Sinai said AI models add the most value to biologists by saving experiments"
+  ],
+  "why_it_matters": "Using AI to eliminate unnecessary lab experiments can reduce research costs and speed up biological discovery.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Discusses AI and specialized computing accelerating biological research and therapeutics",
+    "score": 25,
+    "why": "AI tools that save biologists lab experiments can speed up medical and biological research.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T17:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:53:02Z"
 }

@@ -1,22 +1,28 @@
 {
   "id": "s-161021f55146",
   "slug": "new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-coding",
-  "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+  "title": "DeepSeek V4.1 Flash 1214 outscores Sonnet 5.5 and GPT-6 Astra on Requesty test",
   "date": "2026-12-16T16:53:55Z",
   "category": "models",
   "tags": [
     "deepseek",
-    "claude-sonnet-5.5",
-    "gpt-6",
-    "deepseek-v4.1"
+    "deepseek v4.1 flash 1214",
+    "sonnet 5.5",
+    "gpt-6 astra",
+    "requesty"
   ],
-  "summary": "DeepSeek V4.1 Flash 1214 solved 113 of 129 real Go backend tasks (87.6%) in our coding benchmark, tied #4 of 36 models, for $14.86 in total. That is 15 points more than 1017 at about the same cost per solved task.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Requesty says DeepSeek V4.1 Flash 1214 finished 113 out of 129 Go backend tasks in its coding benchmark, an 87.6% rate that tied for fourth among 36 models. Total spend was $14.86, about 15 points above 1017 at similar cost per solved task, ahead of Sonnet 5.5 and GPT-6 Astra on that test.",
+  "key_points": [
+    "DeepSeek V4.1 Flash 1214 scored 113 of 129 Go tasks at 87.6%",
+    "It tied for fourth among 36 models for $14.86 total",
+    "The result ran 15 points above 1017 at similar cost per solve",
+    "Requesty ranked it ahead of Sonnet 5.5 and GPT-6 Astra"
+  ],
+  "why_it_matters": "Teams picking coding models get a clear cost-and-accuracy signal favoring a strong DeepSeek Flash option.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "A new DeepSeek model outperforms rival frontier models on a coding benchmark, advancing developer tools",
+    "score": 25,
+    "why": "Strong coding results at low cost widen capable model choices",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T17:52:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:50Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-13cb8a387c28",
   "slug": "hackers-breach-u-s-justice-department-emergency-alert-system-using-ai",
-  "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+  "title": "Hackers breach U.S. Justice Department emergency alert system with AI-assisted tools",
   "date": "2026-12-17T08:01:26Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "u.s. justice department",
+    "the hacker news"
+  ],
+  "summary": "Intruders using AI-assisted tools broke into an emergency notification system run by the U.S. Justice Department, according to The Hacker News. The attackers exfiltrated files thought to hold staff telephone numbers along with text messages.",
+  "key_points": [
+    "AI-assisted attack tools were used to compromise an emergency notification system at the U.S. Justice Department",
+    "Stolen files are thought to include staff telephone numbers and text messages, according to The Hacker News"
+  ],
+  "why_it_matters": "The incident shows threat actors are using AI-assisted tools to target federal agency infrastructure and expose employee communications.",
   "outlook": {
     "side": "bad",
-    "score": -75,
-    "why": "Hackers used AI-assisted tools to breach a U.S. Justice Department emergency alert system",
+    "score": -55,
+    "why": "AI-assisted tools helped hackers breach a federal emergency alert system and copy employee communications.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-17T17:53:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:53:02Z"
 }

@@ -1,17 +1,26 @@
 {
   "id": "s-bfc94a6a68f6",
   "slug": "799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-shower-and-run",
-  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+  "title": "Superheat unveils I2C water heater with two RTX 4090s for $799 a month",
   "date": "2026-12-16T16:24:50Z",
-  "category": "companies",
-  "tags": [],
-  "summary": "Superheat, the company behind the H1C water heater that mines Bitcoin, has unveiled a prototype of its latest creation, the Superheat I2C, which comes with the tagline...",
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "superheat",
+    "superheat i2c",
+    "rtx 4090"
+  ],
+  "summary": "TechSpot reports that Superheat, the firm behind the Bitcoin-mining H1C water heater, has shown a Superheat I2C prototype. The unit is priced at $799 a month and uses two RTX 4090s both to heat shower water and to run AI workloads.",
+  "key_points": [
+    "Superheat introduced a Superheat I2C prototype water heater",
+    "The device uses two RTX 4090s for heat and AI work",
+    "Pricing is set at $799 a month per TechSpot",
+    "Superheat previously shipped the Bitcoin-mining H1C heater"
+  ],
+  "why_it_matters": "Home hardware that burns GPU power for heat and AI raises energy-use questions for buyers and utilities.",
   "outlook": {
-    "side": "good",
-    "score": 15,
-    "why": "Reuses GPU waste heat for home water heating, turning AI compute energy into practical household utility",
+    "side": "bad",
+    "score": -20,
+    "why": "Dual GPU heating and AI loads point to higher energy demand",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +45,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T17:52:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:50Z"
 }

@@ -1,21 +1,26 @@
 {
   "id": "s-fbce9278e9b0",
   "slug": "google-launches-new-gemini-titanium-cyber-model-and-a-stricter-tier-for",
-  "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+  "title": "Google launches Gemini Titanium cyber model with a stricter access tier",
   "date": "2026-12-16T16:04:42Z",
   "category": "security",
   "tags": [
     "google",
-    "gemini",
+    "gemini titanium",
     "deepmind"
   ],
-  "summary": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "ZDNET and TechCrunch report that Google has released Gemini Titanium, its first dedicated frontier cyber model, along with a stricter access tier. DeepMind researchers also discussed the company's use of recursive self-improvement, according to ZDNET.",
+  "key_points": [
+    "Google released Gemini Titanium as a frontier cyber-focused model",
+    "Access comes with a stricter tier, per ZDNET",
+    "TechCrunch calls Titanium Google's first dedicated frontier cyber model",
+    "DeepMind staff discussed recursive self-improvement at the company"
+  ],
+  "why_it_matters": "A restricted cyber defense model changes who can use advanced AI for security work.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Google releases a dedicated cybersecurity AI model paired with stricter access controls to manage risk",
+    "score": 10,
+    "why": "Cyber defense focus and stricter access curb uncontrolled misuse risk",
     "by": "ai"
   },
   "sources": [
@@ -49,6 +54,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T11:23:39Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-17T17:52:50Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-17T17:52:50Z"
 }

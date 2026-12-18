@@ -1,20 +1,24 @@
 {
   "id": "s-7379159793ef",
   "slug": "global-post-election-report",
-  "title": "Global post-election report",
+  "title": "OpenAI publishes global post-election report on ChatGPT",
   "date": "2026-12-17T17:00:00Z",
   "category": "society",
   "tags": [
     "openai",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has released a global post-election report on ChatGPT’s role in the 2026 vote. According to OpenAI, the review looks at how the chatbot steered people toward trustworthy information and at steps taken to limit abuse and harden election-related systems.",
+  "key_points": [
+    "OpenAI issued a global post-election report on ChatGPT in 2026",
+    "The review addresses reliable voter information and AI misuse risks",
+    "Election-system protection is part of the report’s scope"
+  ],
+  "why_it_matters": "Builders and election officials get a lab’s account of how a major chatbot was used around voting.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Post-election reporting supports transparency and evaluation of AI impacts on society",
+    "score": 35,
+    "why": "Focus on reliable voter information and curbing election-related AI misuse",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T11:53:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:34Z"
 }

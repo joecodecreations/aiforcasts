@@ -1,20 +1,24 @@
 {
   "id": "s-773bfe3304b7",
   "slug": "google-suspended-our-whole-gcp-project-on-a-suspected-gemini-terms",
-  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "title": "Google suspends GCP project over suspected Gemini terms breach",
   "date": "2026-12-17T16:45:43Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
     "google",
+    "gcp",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to canarics.com, Google suspended an entire GCP project after suspecting a Gemini terms-of-service violation. The report says the suspension covered the whole project, not a single service.",
+  "key_points": [
+    "canarics.com says Google suspended a full GCP project",
+    "The stated reason was a suspected Gemini terms violation"
+  ],
+  "why_it_matters": "Cloud and Gemini users face project-wide downtime when Google flags suspected policy breaches.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Broad cloud project suspension over suspected AI terms violation highlights platform power risks",
+    "score": -20,
+    "why": "Sudden full-project suspension shows concentrated platform control over customers",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T11:53:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:34Z"
 }

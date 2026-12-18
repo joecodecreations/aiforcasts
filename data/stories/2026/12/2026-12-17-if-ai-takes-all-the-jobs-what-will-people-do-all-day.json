@@ -1,17 +1,22 @@
 {
   "id": "s-4838cb784b65",
   "slug": "if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-  "title": "If AI takes all the jobs, what will people do all day?",
+  "title": "The Economist asks what people would do if AI took all jobs",
   "date": "2026-12-17T13:40:46Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "the economist"
+  ],
+  "summary": "The Economist has published a piece on what people would do all day if AI took all the jobs. Coverage centers on that framing of full AI-driven job replacement.",
+  "key_points": [
+    "The Economist published on AI taking all jobs",
+    "The piece focuses on how people would spend their time"
+  ],
+  "why_it_matters": "Workers and policymakers get a major outlet’s framing of life after widespread AI job loss.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Focuses on societal disruption from widespread AI-driven job displacement",
+    "score": -25,
+    "why": "Centers on total AI job displacement and empty days for displaced workers",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T11:53:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:34Z"
 }

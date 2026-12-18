@@ -1,20 +1,24 @@
 {
   "id": "s-a4e1dcf22e4a",
   "slug": "people-are-going-viral-turning-gpt-6-3-astra-into-a-surveillance-machine",
-  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "title": "Users test OpenAI's GPT-6.3 Astra for surveillance tasks",
   "date": "2026-12-17T18:53:08Z",
   "category": "security",
   "tags": [
-    "gpt-6.3",
-    "openai"
+    "openai",
+    "gpt-6.3 astra"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Users are sharing viral examples of using OpenAI's flagship GPT-6.3 Astra model for surveillance tasks, according to The Verge. The outlet tested whether the model could reconstruct shredded documents, guess passwords, and read lips, finding mixed but concerning results.",
+  "key_points": [
+    "Viral posts show people using GPT-6.3 Astra for surveillance tasks",
+    "The Verge tested the model on shredded documents, password guessing, and lip reading",
+    "The Verge described its test results as mixed but concerning"
+  ],
+  "why_it_matters": "Consumer AI models capable of lip reading or document reconstruction raise new privacy and security risks for individuals and organizations.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "Users are repurposing a frontier AI model for widespread surveillance",
+    "score": -45,
+    "why": "Using a flagship model for lip reading, password guessing, and document recovery expands surveillance risks.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:06Z"
 }

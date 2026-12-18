@@ -1,17 +1,24 @@
 {
   "id": "s-224080d5625f",
   "slug": "introducing-embeddinggemma-for-biomedicine",
-  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "title": "Google introduces EmbeddingGemma for biomedicine",
   "date": "2026-12-17T17:00:00Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "google",
+    "embeddinggemma"
+  ],
+  "summary": "Google has introduced EmbeddingGemma for biomedicine, aimed at private multimodal search and classification. According to Google, the model works across text, images, and single-cell data.",
+  "key_points": [
+    "Google launched EmbeddingGemma for biomedicine use cases",
+    "It supports private multimodal search and classification",
+    "Covered modalities include text, images, and single-cell data"
+  ],
+  "why_it_matters": "Biomedical teams can build private search and classification over mixed scientific data types.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "New biomedical embedding model advances medical research and scientific discovery",
+    "score": 25,
+    "why": "Private biomedical search tools can aid research without exposing sensitive data",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T11:53:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:34Z"
 }

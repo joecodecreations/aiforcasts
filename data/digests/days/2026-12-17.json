@@ -1,21 +1,26 @@
 {
   "date": "2026-12-17",
-  "title": "AI news, December 17, 2026: Mistral 5 Flash and Nano",
-  "intro": "The day's top story: Mistral 5 Flash and Nano. Also notable: New Mistral Model; PerfectTed uses OpenAI tools to automate workflows and scale operations. AIForcasts tracked 15 stories across 9 categories.",
+  "title": "Claude Conjectures offers $100 million in biology grants as Opus5.5 safeguards trigger",
+  "intro": "Claude Conjectures pairs a public biology catalog of ideas discovered with Claude with research grants totaling up to $100 million. Elsewhere, a Hacker News post reports that Opus5.5 safeguards activated on a local model prompt about Huawei Atlas300i GPUs, routing the user to opus5. Meanwhile, Proofs and Prompts published an open call asking mathematicians to condemn Alpöge and Anthropic over alleged anti-scientific behavior.",
   "top": [
-    "s-4f282129605c",
-    "s-ed2ff309407a",
-    "s-3bf7f4bcfffb",
-    "s-5004236b2894",
-    "s-1f9beb9e47a2"
+    "s-50a40c75ee0d",
+    "s-5305cc29dec7",
+    "s-c0c6a7683368",
+    "s-1501d4588131",
+    "s-3bf7f4bcfffb"
   ],
   "by_category": {
     "models": [
-      "s-4f282129605c",
-      "s-ed2ff309407a"
+      "s-1501d4588131"
+    ],
+    "companies": [
+      "s-c0c6a7683368"
     ],
     "research": [
       "s-1f9beb9e47a2"
+    ],
+    "math": [
+      "s-50a40c75ee0d"
     ],
     "biology": [
       "s-0f92e16de66d",
@@ -31,19 +36,32 @@
       "s-df0f0f3de217"
     ],
     "policy": [
+      "s-ff72972c8eb8",
       "s-37aec233da59"
     ],
     "hardware": [
+      "s-c72a22ae8aa7",
       "s-bf9c80cb95f6"
     ],
     "robotics": [
       "s-2c1440efaab0"
     ],
+    "safety": [
+      "s-5305cc29dec7"
+    ],
     "products": [
       "s-3bf7f4bcfffb",
       "s-5004236b2894"
+    ],
+    "society": [
+      "s-c4b0537d737b"
     ]
   },
-  "ai": null,
-  "updated": "2026-12-17T23:55:19Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T11:54:31Z",
+    "version": "dig-v1"
+  },
+  "updated": "2026-12-18T11:54:31Z"
 }

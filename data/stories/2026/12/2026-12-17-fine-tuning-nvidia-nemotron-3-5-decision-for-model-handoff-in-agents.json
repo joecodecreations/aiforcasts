@@ -1,20 +1,24 @@
 {
   "id": "s-59f1bf3e6f68",
   "slug": "fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-in-agents",
-  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "title": "Fine-tuning NVIDIA Nemotron 3.5 Decision for model handoff in agents",
   "date": "2026-12-17T22:51:03Z",
-  "category": "hardware",
+  "category": "models",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "nemotron 3.5 decision",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA published a blog post on Hugging Face covering how to fine-tune its Nemotron 3.5 Decision model so AI agents can hand off tasks between models.",
+  "key_points": [
+    "NVIDIA shared a technical post on Hugging Face about fine-tuning Nemotron 3.5 Decision",
+    "The approach focuses on helping AI agents transfer work between different models"
+  ],
+  "why_it_matters": "Developers building multi-model agents can use this fine-tuning method to coordinate handoffs more effectively.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Technical guide on fine-tuning NVIDIA Nemotron for more efficient agent model handoffs",
+    "score": 10,
+    "why": "Sharing fine-tuning techniques on Hugging Face helps developers build more capable agent workflows.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:06Z"
 }

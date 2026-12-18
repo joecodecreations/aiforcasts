@@ -1,21 +1,25 @@
 {
   "id": "s-826ff95d406e",
   "slug": "adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3",
-  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "title": "Ai2 adds segmentation and text-free pointing to vLLM for Molmo 3",
   "date": "2026-12-17T19:24:18Z",
   "category": "open-source",
   "tags": [
-    "vllm",
     "ai2",
-    "hugging-face"
+    "vllm",
+    "molmo 3",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ai2 published a blog post on Hugging Face about adding segmentation and text-free pointing support to vLLM for Molmo 3. The update brings those visual capabilities into the vLLM serving stack for the model.",
+  "key_points": [
+    "Ai2 detailed vLLM updates for Molmo 3 in a Hugging Face post",
+    "The changes add segmentation and text-free pointing support"
+  ],
+  "why_it_matters": "Adding these features to vLLM makes it easier for developers to deploy Molmo 3 with visual pointing and segmentation.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Adds open-source vision capabilities to vLLM for Molmo 3, expanding accessible tooling",
+    "score": 15,
+    "why": "Expanding open-source serving tools like vLLM improves access to multimodal model features.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +46,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:06Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-694621226899",
   "slug": "the-shrinking-half-life-of-an-inference-advantage",
-  "title": "The Shrinking Half-Life of an Inference Advantage",
+  "title": "The shrinking half-life of an inference advantage",
   "date": "2026-12-17T17:02:18Z",
-  "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hardware",
+  "tags": [
+    "cuda"
+  ],
+  "summary": "A post on edwingao.com examines how AI agents are reshaping the cost and business dynamics behind custom silicon, CUDA, and inference software. It argues that competitive leads in AI inference are becoming harder to maintain over time.",
+  "key_points": [
+    "An essay on edwingao.com looks at how AI agents shift inference costs and competition",
+    "The piece covers effects on custom silicon, CUDA, and inference software"
+  ],
+  "why_it_matters": "Chipmakers and software vendors may face shorter windows to profit from technical leads as agent workloads grow.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Faster erosion of inference advantages suggests broader competition and cheaper AI access",
+    "score": 5,
+    "why": "Faster competition in inference software and chips could reduce costs and widen access to AI agents.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:06Z"
 }

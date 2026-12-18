@@ -1,20 +1,24 @@
 {
   "id": "s-9416cef38355",
   "slug": "google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement",
-  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "title": "Google to pay $1B and let schools opt out of AI in FTC deal",
   "date": "2026-12-16T15:54:59Z",
   "category": "legal",
   "tags": [
     "google",
     "ftc"
   ],
-  "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google will pay $1 billion and let U.S. schools turn off AI mode in Search under an FTC settlement, Reuters and others report. Google had argued AI and Search were too tightly linked for schools to disable AI features without losing Search.",
+  "key_points": [
+    "FTC settlement has Google paying $1 billion",
+    "Schools may opt out of AI mode while keeping Search",
+    "Google had said AI and Search were too integrated to split"
+  ],
+  "why_it_matters": "School districts gain a way to drop AI Search features without losing core search access.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "FTC settlement enforces accountability and gives schools the right to opt out of AI features",
+    "score": 45,
+    "why": "Schools can disable AI Search features and Google faces a large FTC penalty",
     "by": "ai"
   },
   "sources": [
@@ -78,6 +82,11 @@
   },
   "importance": 87,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T11:53:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:34Z"
 }

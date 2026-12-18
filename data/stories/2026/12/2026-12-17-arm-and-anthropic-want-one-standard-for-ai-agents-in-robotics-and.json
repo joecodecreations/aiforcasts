@@ -1,20 +1,29 @@
 {
   "id": "s-dfab742cb574",
   "slug": "arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and",
-  "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+  "title": "Arm and Anthropic expand Model Hardware Standard to robotics and industry",
   "date": "2026-12-17T17:41:20Z",
   "category": "robotics",
   "tags": [
+    "arm",
     "anthropic",
-    "aws"
+    "janelia research campus",
+    "aws",
+    "infineon",
+    "universal robots"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Arm, Anthropic, and the Janelia Research Campus are extending the Model Hardware Standard (MHS) into robotics and industrial automation, according to The Decoder. The model-agnostic specification enables AI agents to find and operate networked hardware built by different vendors. AWS, Infineon, and Universal Robots are currently testing MHS ahead of a planned open-source release in the first half of 2027.",
+  "key_points": [
+    "Arm, Anthropic, and Janelia Research Campus are expanding MHS to robotics and industry",
+    "The model-agnostic standard lets agents discover and control multi-vendor networked devices",
+    "AWS, Infineon, and Universal Robots are testing MHS",
+    "An open-source release is scheduled for the first half of 2027"
+  ],
+  "why_it_matters": "A shared open standard could simplify connecting AI agents to industrial robots and factory hardware from multiple manufacturers.",
   "outlook": {
     "side": "good",
     "score": 25,
-    "why": "Standardizing AI agents in robotics and industry supports safer, interoperable deployment",
+    "why": "An open-source, vendor-neutral hardware standard lowers integration barriers for robotics and industrial automation.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +50,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T11:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:06Z"
 }

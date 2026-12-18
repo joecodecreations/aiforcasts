@@ -1,19 +1,24 @@
 {
   "id": "s-ed2ff309407a",
   "slug": "new-mistral-model",
-  "title": "New Mistral Model",
+  "title": "NemoChonk 2026 Nano and Flash Mistral builds circulate",
   "date": "2026-12-17T15:30:01Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral",
+    "nemochonk.2026.nano",
+    "nemochonk.2026.flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on X flagged a new Mistral-related release tied to NemoChonk.2026.Nano and NemoChonk.2026.Flash. The shared names also carry MXFP4-MiSTRAL labels.",
+  "key_points": [
+    "An X post pointed to NemoChonk.2026.Nano and NemoChonk.2026.Flash",
+    "The names include MXFP4-MiSTRAL labeling"
+  ],
+  "why_it_matters": "Builders tracking Mistral weights may encounter new Nano and Flash NemoChonk builds.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Routine release of a new AI model from Mistral",
+    "score": 10,
+    "why": "New model builds can widen access for people experimenting with Mistral variants",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-17T23:23:13Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T11:53:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T11:53:34Z"
 }

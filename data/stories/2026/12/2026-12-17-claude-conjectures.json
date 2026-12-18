@@ -1,19 +1,26 @@
 {
   "id": "s-50a40c75ee0d",
   "slug": "claude-conjectures",
-  "title": "Claude Conjectures",
+  "title": "Anthropic launches Claude Conjectures with up to $100M in grants",
   "date": "2026-12-17T17:05:34Z",
-  "category": "math",
+  "category": "biology",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "claude conjectures"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic released Claude Conjectures, a public catalog of biology ideas its scientists found with Claude, plus grants of up to $100 million for researchers to pursue them. Latent Space says the work draws on 2.3 million AI-generated leads. New Scientist argues the conjectures do not tackle biology's major problems.",
+  "key_points": [
+    "Anthropic published a public catalog of Claude-found biology ideas",
+    "Grants of up to $100 million support follow-up research",
+    "Latent Space cites 2.3 million AI-generated leads behind the effort",
+    "New Scientist says the ideas miss biology's biggest problems"
+  ],
+  "why_it_matters": "Biologists gain a shared idea list and grant funding to test AI-suggested research leads.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "AI generating mathematical conjectures points toward accelerating scientific and mathematical discovery",
+    "score": 40,
+    "why": "Open biology leads plus large grants can speed scientific follow-up",
     "by": "ai"
   },
   "sources": [
@@ -53,6 +60,11 @@
   },
   "importance": 85,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:53:10Z"
 }

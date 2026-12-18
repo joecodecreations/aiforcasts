@@ -1,17 +1,22 @@
 {
   "id": "s-8a086d7abc34",
   "slug": "how-to-prove-your-ai-guardrails-stop-real-attacks",
-  "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+  "title": "Picus Attacker AI bypasses model guardrails in 3 rounds",
   "date": "2026-12-18T11:25:19Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "picus attacker ai"
+  ],
+  "summary": "Picus Attacker AI defeated both a guardrail and underlying model defenses within 3 rounds, according to The Hacker News. The system drew out instructions for a SQL injection without carrying out the attack itself.",
+  "key_points": [
+    "Picus Attacker AI bypassed guardrail and model protections in 3 rounds",
+    "The test extracted SQL injection instructions without executing an actual attack"
+  ],
+  "why_it_matters": "Multi-turn automated testing shows that standard AI guardrails can still be bypassed to produce exploit guidance.",
   "outlook": {
-    "side": "good",
-    "score": 35,
-    "why": "Focuses on verifying that AI security guardrails effectively stop real-world attacks",
+    "side": "bad",
+    "score": -15,
+    "why": "Automated attacks can still defeat AI guardrails in a few turns to extract exploit instructions.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T23:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:52:46Z"
 }

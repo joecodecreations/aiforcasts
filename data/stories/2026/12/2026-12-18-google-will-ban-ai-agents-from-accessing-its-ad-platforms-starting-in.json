@@ -1,19 +1,24 @@
 {
   "id": "s-73558217ed27",
   "slug": "google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in",
-  "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+  "title": "Google to ban unauthorized AI agents from its ad platforms in January 2027",
   "date": "2026-12-18T08:55:23Z",
-  "category": "policy",
+  "category": "companies",
   "tags": [
-    "google"
+    "google",
+    "google ad manager"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google plans to block unauthorized AI agents and autonomous browsers from its advertising platforms beginning in January 2027, according to The Decoder. Users relying on custom scripts, cloud virtual machines, or third-party tools to operate Google Ad Manager's web interface will need to migrate to official APIs. Google stated that the restriction is meant to curb malicious activity and maintain platform stability.",
+  "key_points": [
+    "Google will bar unauthorized AI agents and autonomous browsers from its ad platforms in January 2027",
+    "Users automating Google Ad Manager's web interface must move to official APIs",
+    "Google cited platform stability and preventing malicious activity as the reasons for the policy"
+  ],
+  "why_it_matters": "Major platforms are beginning to restrict browser-based AI agents in favor of controlled APIs, limiting how autonomous tools interact with web services.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Google plans to restrict AI agents from accessing its ad platforms starting in 2027",
+    "side": "good",
+    "score": 5,
+    "why": "Requiring official APIs improves platform security and stability, though it limits open browser automation.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T23:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:52:46Z"
 }

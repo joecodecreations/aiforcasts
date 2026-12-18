@@ -1,17 +1,20 @@
 {
   "id": "s-1ac17e5a29e6",
   "slug": "lies-damned-lies-and-ai-benchmarks",
-  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "title": "Borrowed AI benchmark scores are a poor way to pick models",
   "date": "2026-12-18T08:44:07Z",
   "category": "models",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Hamel's Blog, buyers should not choose an AI model from scores someone else reported. The post argues that relying on those third-party results is a weak basis for selection.",
+  "key_points": [
+    "Hamel's Blog says not to pick models from other people's scores",
+    "Third-party benchmark results are a weak guide for selection"
+  ],
+  "why_it_matters": "Teams that buy or deploy models may choose poorly if they trust scores they did not run themselves.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Critiques misleading AI benchmarks, highlighting unreliable evaluation and potential deception in reported model capabilities",
+    "side": "good",
+    "score": 15,
+    "why": "Skepticism about borrowed scores can lead to better model choices",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:53:10Z"
 }

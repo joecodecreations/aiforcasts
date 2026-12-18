@@ -1,20 +1,27 @@
 {
   "id": "s-44e6186653d1",
   "slug": "uk-parliament-isn-t-letting-anthropic-off-the-hook-over-that-redacted",
-  "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+  "title": "UK Parliament presses Anthropic over redacted METR safety report",
   "date": "2026-12-18T15:10:36Z",
   "category": "policy",
   "tags": [
+    "uk parliament",
     "anthropic",
-    "metr"
+    "metr",
+    "liam byrne",
+    "pip white"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Lawmakers in the UK Parliament are increasing pressure on Anthropic regarding a redacted safety evaluation from METR, according to The Decoder. Committee chair Liam Byrne is requesting to view the document inside a secure reading room and has summoned Pip White, Anthropic's UK chief, to testify again. Anthropic had earlier declined to provide the report or grant lawmakers confidential access.",
+  "key_points": [
+    "Committee chair Liam Byrne wants to inspect the METR report in a secure reading room",
+    "Anthropic's UK chief Pip White has been called back to testify before lawmakers",
+    "Anthropic earlier refused to share the report or allow confidential parliamentary review"
+  ],
+  "why_it_matters": "Disputes over confidential safety evaluations test how much oversight governments can exercise over leading AI labs.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Centers on parliamentary scrutiny over a redacted AI safety evaluation report",
+    "score": -15,
+    "why": "Withholding safety evaluations from lawmakers weakens independent oversight of frontier AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +48,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T23:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:52:46Z"
 }

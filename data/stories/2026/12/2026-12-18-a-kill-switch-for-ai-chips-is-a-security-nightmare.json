@@ -1,19 +1,23 @@
 {
   "id": "s-2e360d138e17",
   "slug": "a-kill-switch-for-ai-chips-is-a-security-nightmare",
-  "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+  "title": "US considers kill switch mandate for AI chips, drawing opposition",
   "date": "2026-12-18T16:00:00Z",
-  "category": "hardware",
+  "category": "policy",
   "tags": [
+    "us government",
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The US government is weighing a requirement that would disable AI chips if they enter blacklisted territories, according to WIRED. Both security experts and Nvidia oppose the proposed measure.",
+  "key_points": [
+    "US officials are considering a rule to brick AI chips in blacklisted regions",
+    "Security specialists and Nvidia have pushed back against the concept"
+  ],
+  "why_it_matters": "Mandating remote disablement in hardware could introduce new security risks for chipmakers and data center operators worldwide.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Highlights serious security vulnerabilities introduced by proposed hardware kill switches on AI chips",
+    "score": -20,
+    "why": "Hardware kill switches could create systemic security vulnerabilities across critical AI infrastructure.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T23:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:52:46Z"
 }

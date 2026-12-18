@@ -1,17 +1,23 @@
 {
   "id": "s-08328fcc73e8",
   "slug": "ai-used-to-recover-shredded-documents",
-  "title": "AI Used to Recover Shredded Documents",
+  "title": "AI tool reconstructs cross-cut shredded documents in 20 minutes",
   "date": "2026-12-18T12:01:55Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "6.3 astra"
+  ],
+  "summary": "A widely available AI tool called 6.3 astra can reassemble shredded papers using only an overhead scan of the strips, according to a report highlighted by Schneier on Security. In one test, 4 documents destroyed with a cross-cut shredder were fully restored in 20 minutes. The system completed the reconstruction without knowing the contents or even the number of original documents.",
+  "key_points": [
+    "The 6.3 astra tool reassembles shredded pages from a single overhead scan",
+    "Four cross-cut shredded documents were reconstructed without error in 20 minutes",
+    "The system required no prior context about the documents or their count"
+  ],
+  "why_it_matters": "Accessible AI reconstruction undermines standard cross-cut shredding as a reliable method for destroying sensitive physical records.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Demonstrates AI being used to reconstruct shredded documents, raising privacy and security risks",
+    "score": -25,
+    "why": "Widely available AI makes it easier to recover sensitive information from physically shredded documents.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T23:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:52:46Z"
 }

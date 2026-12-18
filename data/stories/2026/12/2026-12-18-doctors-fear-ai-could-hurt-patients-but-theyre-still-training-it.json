@@ -1,17 +1,20 @@
 {
   "id": "s-e23e54573330",
   "slug": "doctors-fear-ai-could-hurt-patients-but-theyre-still-training-it",
-  "title": "Doctors fear AI could hurt patients, but they’re still training it",
+  "title": "Doctors train medical AI chatbots despite concerns over patient harm",
   "date": "2026-12-18T12:51:48Z",
   "category": "biology",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Physicians are using new AI platforms to train chatbots to produce expert-approved answers, interpret medical scans, and assist with diagnosing disease, according to The Guardian. They are taking on this work even while expressing concern that AI could harm patients.",
+  "key_points": [
+    "Doctors are coaching chatbots on new platforms to interpret scans and aid diagnosis",
+    "Participating physicians still worry that AI tools could injure patients"
+  ],
+  "why_it_matters": "Clinician-trained chatbots may improve medical AI accuracy, but unresolved safety concerns highlight risks in clinical deployment.",
   "outlook": {
-    "side": "bad",
-    "score": -45,
-    "why": "Doctors express concern that AI could harm patients despite continuing to train the systems",
+    "side": "good",
+    "score": 5,
+    "why": "Doctor involvement could improve diagnostic tools, though patient safety risks remain a concern.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T23:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:52:46Z"
 }

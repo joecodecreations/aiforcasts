@@ -1,17 +1,23 @@
 {
   "id": "s-5dc4fb0b6588",
   "slug": "what-should-students-of-machine-learning-still-learn",
-  "title": "What Should Students of Machine Learning Still Learn?",
+  "title": "Machine learning courses should teach judging over producing",
   "date": "2026-12-18T07:55:04Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "arxiv"
+  ],
+  "summary": "An arXiv paper argues introductory machine learning classes must change now that AI agents, since 2025, can apply and partly implement methods students once handled. The authors say understanding still matters, hands-on producing fades, and judging grows, covering goals, result checks, and accountability.",
+  "key_points": [
+    "arXiv authors say agents can do much student ML work since 2025",
+    "Understanding remains central while routine producing shrinks",
+    "Judging means setting goals, checking results, and owning answers"
+  ],
+  "why_it_matters": "Educators and students must redesign ML training around judgment as agents take over routine coursework.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Explores how machine learning education should adapt to help students build durable skills alongside modern AI tools",
+    "score": 12,
+    "why": "Shifting courses toward judgment matches skills needed when agents code",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:53:10Z"
 }

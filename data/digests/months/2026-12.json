@@ -1,23 +1,33 @@
 {
   "month": "2026-12",
-  "title": "GPT-6.3 Astra and new Google models arrive alongside a $1B FTC deal and cyber warnings",
-  "intro": "December 2026 brought a wave of flagship model releases from major labs alongside mounting security and legal pressures. OpenAI launched GPT-6.3 Astra, which handles audio and video directly, adds a day-long persistent mode, and stood out in early reports for 3D modeling and video creation. Google and Google DeepMind answered with Nano Banana 3 for transparent image editing, Lyria 4 for music co-production, Gemini Decision 2, Gemini Live 1, Gemini Live Duplex 1, and Gemini Transcribe 1. Mistral AI added mistral-5-0-flash with a 1M token context window and mistral-5-0-nano, while DeepSeek posted DeepSeek-v4.1-Flash-1214. Outside proprietary releases, Amazon Ergo, Qwen4-35B-A3B, and Cohere Transcribe 2 expanded open-weight choices. Cybersecurity became a central concern as AI cyberattack platforms drove breaches, Google pitched Gemini Titanium for defense, and major tech firms backed a faster shift to post-quantum cryptography. Meanwhile, Google agreed to a $1 billion FTC settlement letting U.S. schools disable AI mode in Search, and publishers expanded a copyright lawsuit against Anthropic.",
+  "title": "GPT-6.3 Astra, Nano Banana 3 and Mistral 5 lead December 2026 releases",
+  "intro": "In December 2026, major AI labs shipped a wave of new models across image, audio, video and coding workflows. Google and Google DeepMind released Nano Banana 3 with transparency support, along with Gemini Helium, Gemini Decision 2, Lyria 4 and real-time audio and video models including Gemini Live 1, Gemini Live Duplex 1 and Gemini Transcribe 1. OpenAI launched GPT-6.3 Astra with native audio and video processing, GPT-Live-1.2 for full-duplex video and Skydive for real-time ChatGPT control on Mac, while reports noted a slowdown in OpenAI revenue growth. Open-weight releases also expanded through Mistral 5 Flash and Nano, Amazon Ergo, DeepSeek-v4.1-Flash-1214, Qwen4-35B-A3B and Cohere Transcribe 2. Beyond model launches, security and legal pressures rose as Google agreed to pay $1 billion in an FTC settlement, publishers expanded their copyright suit against Anthropic, and major companies backed a faster shift to post-quantum cryptography while AI biology efforts advanced with Claude Conjectures, AlphaFold Kinome and CellGemma.",
   "themes": [
     {
-      "name": "Flagship and multimodal model releases",
+      "name": "New flagship and real-time models",
       "story_ids": [
         "s-babec62046a1",
         "s-a0beaac744c1",
-        "s-ee9a46c1cdca",
-        "s-4f282129605c",
+        "s-fb9ba942e81c",
         "s-057414f2b5dc",
         "s-547eb3e54a83",
         "s-943cb21e642c",
+        "s-3aeade938fba",
         "s-ae32fbd774cb"
       ]
     },
     {
-      "name": "Cybersecurity and post-quantum cryptography",
+      "name": "Open-weight models expand options",
+      "story_ids": [
+        "s-4f282129605c",
+        "s-2fab1b5d17b3",
+        "s-cf9e7f8b7e08",
+        "s-d7c31a933606",
+        "s-a309e17eedca"
+      ]
+    },
+    {
+      "name": "Cryptography and cyber defense risks",
       "story_ids": [
         "s-6d1aade10c4e",
         "s-cf520d8e4c13",
@@ -29,25 +39,21 @@
       ]
     },
     {
-      "name": "Agents, coding tools and open weights",
+      "name": "AI pushes into biology research",
       "story_ids": [
-        "s-250fe17bbcbb",
-        "s-2fab1b5d17b3",
-        "s-14fd495f21ac",
-        "s-d7c31a933606",
-        "s-5e0b8e738453",
-        "s-a309e17eedca"
+        "s-50a40c75ee0d",
+        "s-309d0c9ecfc1",
+        "s-15bdad2e1628"
       ]
     },
     {
-      "name": "Legal, safety and science milestones",
+      "name": "Legal, safety and business pressures",
       "story_ids": [
         "s-9416cef38355",
         "s-5f4091683812",
         "s-53dcdd769bcd",
         "s-8b15b12db47f",
-        "s-309d0c9ecfc1",
-        "s-15bdad2e1628"
+        "s-ee664cb86545"
       ]
     }
   ],
@@ -55,19 +61,19 @@
     "s-babec62046a1",
     "s-a0beaac744c1",
     "s-4f282129605c",
+    "s-fb9ba942e81c",
     "s-6d1aade10c4e",
     "s-9416cef38355",
     "s-057414f2b5dc",
     "s-50a40c75ee0d",
     "s-547eb3e54a83",
-    "s-250fe17bbcbb",
-    "s-943cb21e642c"
+    "s-250fe17bbcbb"
   ],
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-18T17:54:48Z",
+    "at": "2026-12-18T23:55:00Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-18T17:54:48Z"
+  "updated": "2026-12-18T23:55:00Z"
 }

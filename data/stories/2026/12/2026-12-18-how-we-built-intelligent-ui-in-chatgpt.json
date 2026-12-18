@@ -1,20 +1,25 @@
 {
   "id": "s-d7e1ba763c15",
   "slug": "how-we-built-intelligent-ui-in-chatgpt",
-  "title": "How we built Intelligent UI in ChatGPT",
+  "title": "How OpenAI built Intelligent UI in ChatGPT",
   "date": "2026-12-18T08:00:00Z",
   "category": "products",
   "tags": [
+    "openai",
     "chatgpt",
-    "openai"
+    "intelligent ui"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI explained how it added Intelligent UI to ChatGPT. The design pairs a new response format with a server-side compiler, a client runtime, and renderers built for each platform.",
+  "key_points": [
+    "OpenAI added Intelligent UI to ChatGPT",
+    "The stack uses a new response format and server-side compiler",
+    "A client runtime and platform-native renderers drive display"
+  ],
+  "why_it_matters": "ChatGPT users and builders get richer on-screen responses from OpenAI's new UI rendering path.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Routine product update detailing improvements to user interface design in ChatGPT",
+    "score": 18,
+    "why": "A richer ChatGPT interface expands what the product can show users",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:53:10Z"
 }

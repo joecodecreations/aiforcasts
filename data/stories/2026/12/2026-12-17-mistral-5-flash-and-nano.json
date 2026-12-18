@@ -5,15 +5,23 @@
   "date": "2026-12-17T16:05:10Z",
   "category": "models",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "mistral-5-0-flash",
+    "mistral-5-0-nano",
+    "intelligence index"
   ],
-  "summary": "Mistral AI added mistral-5-0-flash and mistral-5-0-nano to its API. The Flash model features a 1M token context window and supports tool use and image input. T…",
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI's API now includes the Flash and Nano releases from the mistral-5-0 line. Flash accepts up to 1M tokens of context and can call tools or take images as input. The Decoder says Flash posted a 40 on the Intelligence Index, placing it first among open models developed outside China.",
+  "key_points": [
+    "mistral-5-0-flash is live on the API with 1M-token context",
+    "mistral-5-0-nano is also reachable through the same API",
+    "Flash scored 40 on the Intelligence Index according to The Decoder",
+    "The Decoder ranks it highest among open models built outside China"
+  ],
+  "why_it_matters": "Developers gain faster open models with long context, tools, and vision through Mistral's API.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "New compact model releases expand faster, lower-cost AI access",
+    "score": 22,
+    "why": "Strong open Flash release widens capable long-context options outside China.",
     "by": "ai"
   },
   "sources": [
@@ -59,6 +67,11 @@
   },
   "importance": 100,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:53:10Z"
 }

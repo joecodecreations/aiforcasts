@@ -6,16 +6,23 @@
   "category": "open-source",
   "tags": [
     "openai",
+    "skydive",
     "qwen",
-    "gemini"
+    "gemini live",
+    "ollama",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A lightweight Go program on GitHub aims to replace OpenAI Skydive at roughly 30 MB, with builds for macOS 14 and newer plus Windows and Linux. It handles spoken chat as events arrive, draws notes on the display without intercepting mouse input, and starts in a view-only mode. Developers supply their own API keys for Qwen, Gemini Live, OpenAI, and Ollama.",
+  "key_points": [
+    "GitHub hosts a ~30 MB Go substitute for OpenAI Skydive",
+    "Runs on macOS 14+, Windows, and Linux",
+    "Defaults to observation only with BYOK for Qwen, Gemini Live, OpenAI, Ollama"
+  ],
+  "why_it_matters": "Builders get a small, cross-platform desktop agent they can self-host with their own model keys.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Provides a lightweight, open-source Go alternative to a proprietary OpenAI tool, broadening accessible developer options",
+    "score": 20,
+    "why": "Open lightweight desktop agent expands access beyond a closed Skydive product.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-18T23:53:10Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:53:10Z"
 }

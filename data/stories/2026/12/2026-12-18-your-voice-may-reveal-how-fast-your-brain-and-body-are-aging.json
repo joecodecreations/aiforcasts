@@ -1,17 +1,21 @@
 {
   "id": "s-d024ce5dae4a",
   "slug": "your-voice-may-reveal-how-fast-your-brain-and-body-are-aging",
-  "title": "Your voice may reveal how fast your brain and body are aging",
+  "title": "AI speech clock links voice patterns to biological aging and brain health",
   "date": "2026-12-18T10:47:39Z",
   "category": "biology",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers have built an AI-powered speech clock that extracts signals about biological aging, brain health, and dementia from vocal recordings, according to ScienceDaily. After studying speech samples from nearly 3,000 participants, the team observed that people whose voices sounded older than their chronological age also exhibited faster biological aging and weaker cognitive performance.",
+  "key_points": [
+    "Scientists trained an AI speech clock on recordings from nearly 3,000 people",
+    "Older-sounding speech patterns correlated with accelerated aging and lower cognitive function",
+    "The method offers clues related to brain health and dementia"
+  ],
+  "why_it_matters": "Non-invasive voice analysis could eventually help clinicians screen for cognitive decline and dementia earlier.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Uses voice analysis to help detect brain and body aging, advancing health diagnostics",
+    "score": 35,
+    "why": "AI voice biomarkers could enable earlier, non-invasive detection of cognitive decline and dementia.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T17:24:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T23:52:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T23:52:46Z"
 }

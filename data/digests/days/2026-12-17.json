@@ -1,38 +1,39 @@
 {
   "date": "2026-12-17",
-  "title": "Claude Conjectures offers $100 million in biology grants as Opus5.5 safeguards trigger",
-  "intro": "Claude Conjectures pairs a public biology catalog of ideas discovered with Claude with research grants totaling up to $100 million. Elsewhere, a Hacker News post reports that Opus5.5 safeguards activated on a local model prompt about Huawei Atlas300i GPUs, routing the user to opus5. Meanwhile, Proofs and Prompts published an open call asking mathematicians to condemn Alpöge and Anthropic over alleged anti-scientific behavior.",
+  "title": "Opus5.5 safeguards trigger on Huawei GPU query as Google suspends a GCP project",
+  "intro": "A Hacker News post reports that Opus5.5 safeguards triggered on a query about running local models on Huawei Atlas300i GPUs, flagging the prompt for Frontier AI and redirecting the user to opus5. Elsewhere, Google suspended an entire GCP project over a suspected Gemini terms-of-service violation, rather than limiting the action to a single service. Proofs and Prompts also issued an open call urging mathematicians to condemn Alpöge and Anthropic over what it calls anti-scientific behavior.",
   "top": [
-    "s-50a40c75ee0d",
     "s-5305cc29dec7",
+    "s-773bfe3304b7",
     "s-c0c6a7683368",
-    "s-1501d4588131",
-    "s-3bf7f4bcfffb"
+    "s-4838cb784b65",
+    "s-ed2ff309407a"
   ],
   "by_category": {
     "models": [
-      "s-1501d4588131"
+      "s-ed2ff309407a",
+      "s-59f1bf3e6f68"
     ],
     "companies": [
+      "s-773bfe3304b7",
       "s-c0c6a7683368"
     ],
     "research": [
       "s-1f9beb9e47a2"
     ],
-    "math": [
-      "s-50a40c75ee0d"
-    ],
     "biology": [
-      "s-0f92e16de66d",
+      "s-224080d5625f",
       "s-eb17e396c005",
       "s-2a20b4b80463"
     ],
     "security": [
       "s-2c57eeb72e34",
+      "s-a4e1dcf22e4a",
       "s-7f2defb0adf2",
       "s-13cb8a387c28"
     ],
     "legal": [
+      "s-65e6816bf0c9",
       "s-df0f0f3de217"
     ],
     "policy": [
@@ -40,28 +41,37 @@
       "s-37aec233da59"
     ],
     "hardware": [
+      "s-694621226899",
       "s-c72a22ae8aa7",
       "s-bf9c80cb95f6"
     ],
     "robotics": [
-      "s-2c1440efaab0"
+      "s-2c1440efaab0",
+      "s-dfab742cb574"
+    ],
+    "open-source": [
+      "s-f4110be563fa",
+      "s-826ff95d406e"
     ],
     "safety": [
       "s-5305cc29dec7"
     ],
     "products": [
       "s-3bf7f4bcfffb",
-      "s-5004236b2894"
+      "s-5004236b2894",
+      "s-1247825fcbf5"
     ],
     "society": [
-      "s-c4b0537d737b"
+      "s-4838cb784b65",
+      "s-c4b0537d737b",
+      "s-7379159793ef"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-18T11:54:31Z",
+    "at": "2026-12-18T17:53:19Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-18T11:54:31Z"
+  "updated": "2026-12-18T17:53:19Z"
 }

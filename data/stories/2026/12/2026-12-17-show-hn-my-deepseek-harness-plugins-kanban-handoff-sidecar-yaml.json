@@ -1,19 +1,23 @@
 {
   "id": "s-c2ba6bfb72c2",
   "slug": "show-hn-my-deepseek-harness-plugins-kanban-handoff-sidecar-yaml",
-  "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+  "title": "Developer releases workspace plugins and utilities for DeepSeek Harness",
   "date": "2026-12-17T22:30:17Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "deepseek"
+    "deepseek harness",
+    "lukstei"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer published a user guide on lukstei.com for @lukstei/dsh-plugins, a suite of workspace plugins and utilities built for DeepSeek Harness. The collection adds support for Kanban, Handoff, Sidecar, and YAML workflows.",
+  "key_points": [
+    "The @lukstei/dsh-plugins suite provides workspace utilities for DeepSeek Harness",
+    "Included plugins cover Kanban, Handoff, Sidecar, and YAML workflows"
+  ],
+  "why_it_matters": "Third-party plugins give DeepSeek Harness users more ways to organize tasks and structure automated workflows.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Introduces community-built DeepSeek workflow plugins that expand open developer tooling and productivity",
+    "score": 10,
+    "why": "Community-built plugins expand workflow tooling around AI development harnesses.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T17:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T17:52:40Z"
 }

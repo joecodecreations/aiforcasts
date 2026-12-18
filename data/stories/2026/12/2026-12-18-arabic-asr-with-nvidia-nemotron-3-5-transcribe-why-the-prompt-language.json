@@ -1,20 +1,24 @@
 {
   "id": "s-e86c773126ef",
   "slug": "arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language",
-  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "title": "NVIDIA explains why prompt language matters for Arabic speech recognition",
   "date": "2026-12-18T05:00:13Z",
-  "category": "hardware",
+  "category": "models",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "nemotron 3.5 transcribe",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA published a blog post on Hugging Face examining Arabic automatic speech recognition using NVIDIA Nemotron 3.5 Transcribe. The post focuses on how the choice of prompt language affects the model's transcription results.",
+  "key_points": [
+    "NVIDIA shared a technical post on Hugging Face about Arabic ASR",
+    "The post covers NVIDIA Nemotron 3.5 Transcribe and the role of prompt language"
+  ],
+  "why_it_matters": "Developers building Arabic speech recognition tools with NVIDIA Nemotron 3.5 Transcribe can use prompt language settings to guide performance.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Improves Arabic automatic speech recognition with NVIDIA Nemotron 3.5, advancing multilingual AI accessibility",
+    "score": 10,
+    "why": "Sharing practical guidance on Arabic speech recognition helps developers build better multilingual AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T17:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T17:52:40Z"
 }

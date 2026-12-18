@@ -1,20 +1,24 @@
 {
   "id": "s-91706a6749a5",
   "slug": "how-github-copilot-fusion-picks-a-model-and-other-questions-from-github",
-  "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+  "title": "GitHub answers Copilot Day questions on Copilot Fusion model selection",
   "date": "2026-12-17T23:34:10Z",
-  "category": "science",
+  "category": "products",
   "tags": [
     "github",
-    "copilot"
+    "github copilot",
+    "copilot fusion"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "GitHub published a recap addressing questions from GitHub Copilot Day, including how GitHub Copilot Fusion selects models. The post also covers tuning code reviews, creating automations, and managing AI spending more predictably.",
+  "key_points": [
+    "GitHub explained how Copilot Fusion chooses which model to use",
+    "The Copilot Day recap also addresses code review tuning, automations, and predictable AI costs"
+  ],
+  "why_it_matters": "Software teams using GitHub Copilot get clearer guidance on model routing, workflow automation, and cost control.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Explains how GitHub Copilot Fusion selects models to improve developer productivity and transparency",
+    "why": "Clearer model selection and cost controls make coding assistants more practical for development teams.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-18T17:52:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-18T17:52:40Z"
 }

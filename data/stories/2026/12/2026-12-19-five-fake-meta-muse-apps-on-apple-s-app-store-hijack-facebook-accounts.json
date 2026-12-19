@@ -1,20 +1,25 @@
 {
   "id": "s-2bccd7938749",
   "slug": "five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts",
-  "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+  "title": "Five fake Meta Muse apps on Apple's App Store hijack Facebook accounts",
   "date": "2026-12-19T06:57:04Z",
   "category": "security",
   "tags": [
-    "meta",
-    "apple"
+    "meta muse",
+    "apple",
+    "app store",
+    "facebook"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Five fraudulent iOS apps posing as Meta Muse bypassed Apple's App Store review process, according to The Hacker News. The apps steal Facebook session data, allowing attackers to take over user accounts even when two-factor authentication is enabled.",
+  "key_points": [
+    "Five fake Meta Muse iOS apps passed Apple's App Store review",
+    "The apps steal Facebook sessions to hijack accounts even with two-factor authentication enabled"
+  ],
+  "why_it_matters": "Fraudulent AI-branded apps that bypass app store reviews put everyday users at risk of account theft even with 2FA enabled.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Malicious apps impersonating an AI product bypassed two-factor authentication to hijack user accounts",
+    "score": -45,
+    "why": "Malicious apps impersonating AI products are bypassing platform reviews to steal user accounts.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-19T11:22:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T17:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T17:52:36Z"
 }

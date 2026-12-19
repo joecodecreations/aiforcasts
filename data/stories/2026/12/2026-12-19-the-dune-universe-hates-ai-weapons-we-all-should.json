@@ -1,19 +1,24 @@
 {
   "id": "s-155416ba6d6d",
   "slug": "the-dune-universe-hates-ai-weapons-we-all-should",
-  "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+  "title": "WIRED commentary argues against AI weapons, citing Frank Herbert's Dune",
   "date": "2026-12-19T11:00:00Z",
   "category": "policy",
   "tags": [
-    "thinking-machines"
+    "wired",
+    "dune",
+    "frank herbert"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A commentary published by WIRED argues that people should oppose AI weapons. The piece points to Frank Herbert's Dune novels, which are set in a world that bans thinking machines, and suggests modern society should take that warning seriously.",
+  "key_points": [
+    "WIRED published an opinion piece urging opposition to AI weapons",
+    "The article cites the ban on thinking machines in Frank Herbert's Dune novels"
+  ],
+  "why_it_matters": "Public debate over autonomous weapons shapes how governments and the defense industry approach military AI.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Highlights the risks and dangers associated with developing and deploying AI-powered weapons",
+    "score": -20,
+    "why": "Concerns over AI weapons highlight military risks, though the piece argues against them.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-19T11:22:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T17:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T17:52:36Z"
 }

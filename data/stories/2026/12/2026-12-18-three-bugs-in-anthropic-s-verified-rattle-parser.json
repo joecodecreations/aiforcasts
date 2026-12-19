@@ -1,19 +1,23 @@
 {
   "id": "s-0aac0c93d4c4",
   "slug": "three-bugs-in-anthropic-s-verified-rattle-parser",
-  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "title": "Three bugs found in Anthropic's formally verified Rattle parser",
   "date": "2026-12-18T23:17:24Z",
-  "category": "companies",
+  "category": "research",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "rattle"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on modulovalue identifies 3 bugs in Anthropic's Rattle parser. Although the parser is formally verified against its grammar, the grammar itself rejects 3 types of programs that it was likely intended to accept.",
+  "key_points": [
+    "Anthropic's Rattle parser is formally verified against its grammar",
+    "The grammar rejects 3 types of programs it was likely meant to accept, according to modulovalue"
+  ],
+  "why_it_matters": "Even formally verified software can contain specification flaws if the underlying grammar or rules are incomplete.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Identifies three bugs in a software parser that was claimed to be formally verified",
+    "side": "good",
+    "score": 5,
+    "why": "External scrutiny of formally verified tools helps catch specification bugs early.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-19T11:22:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T17:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T17:52:36Z"
 }

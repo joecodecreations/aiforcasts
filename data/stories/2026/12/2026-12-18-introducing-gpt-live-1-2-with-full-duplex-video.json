@@ -1,21 +1,25 @@
 {
   "id": "s-3aeade938fba",
   "slug": "introducing-gpt-live-1-2-with-full-duplex-video",
-  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
   "date": "2026-12-18T08:00:00Z",
   "category": "models",
   "tags": [
-    "gpt",
+    "openai",
+    "gpt-live-1.2",
     "chatgpt",
-    "openai"
+    "openai api"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has released GPT-Live-1.2, adding full-duplex video capabilities to both ChatGPT and the OpenAI API, according to the company. The model can view shared video while simultaneously listening to users and speaking back in real time.",
+  "key_points": [
+    "GPT-Live-1.2 is available in ChatGPT and through the OpenAI API",
+    "The model supports full-duplex video alongside live audio input and responses"
+  ],
+  "why_it_matters": "Developers and ChatGPT users can now build and use interactive tools that process live video and audio simultaneously.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Routine model launch adding full-duplex video capabilities",
+    "score": 15,
+    "why": "Adds real-time video and audio interaction to ChatGPT and the OpenAI API for everyday and developer use.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +46,11 @@
   },
   "importance": 76,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T11:52:18Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:52:18Z"
 }

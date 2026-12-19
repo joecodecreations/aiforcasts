@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -25,
+    "why": "Identifies three bugs in a software parser that was claimed to be formally verified",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",

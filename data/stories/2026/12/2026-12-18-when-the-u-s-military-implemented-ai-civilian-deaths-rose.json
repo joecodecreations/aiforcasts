@@ -1,17 +1,25 @@
 {
   "id": "s-e9aa80ce53e9",
   "slug": "when-the-u-s-military-implemented-ai-civilian-deaths-rose",
-  "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+  "title": "Civilian deaths rose after U.S. military adopted AI targeting",
   "date": "2026-12-18T09:50:47Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "policy",
+  "tags": [
+    "project maven",
+    "u.s. military",
+    "the intercept"
+  ],
+  "summary": "A report from The Intercept says civilian deaths rose after the U.S. military implemented AI. It finds no evidence that Project Maven’s AI targeting cut harm or improved targeting accuracy, contrary to advocates’ claims.",
+  "key_points": [
+    "The Intercept links U.S. military AI adoption to higher civilian deaths",
+    "Project Maven’s AI targeting is the system under review",
+    "The report finds no evidence of reduced harm or better accuracy"
+  ],
+  "why_it_matters": "Military AI targeting that fails to cut civilian harm raises urgent oversight and accountability questions.",
   "outlook": {
     "side": "bad",
     "score": -85,
-    "why": "Links U.S. military adoption of AI systems to a rise in civilian deaths",
+    "why": "AI targeting tied to rising civilian deaths and no proven accuracy gain is a severe harm signal.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +44,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-19T11:52:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:52:38Z"
 }

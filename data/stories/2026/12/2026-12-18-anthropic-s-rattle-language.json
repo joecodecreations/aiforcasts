@@ -5,15 +5,19 @@
   "date": "2026-12-18T16:15:01Z",
   "category": "open-source",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "rattle language",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, Anthropic has a project titled Rattle Language. Coverage is limited to that listing.",
+  "key_points": [
+    "GitHub lists a project called Anthropic's Rattle Language"
+  ],
+  "why_it_matters": "Developers watching Anthropic open work may want to inspect what Rattle Language offers.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open-source language release expands publicly available developer tooling",
+    "score": 10,
+    "why": "An Anthropic language project appearing on GitHub suggests open developer access.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-19T11:52:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:52:38Z"
 }

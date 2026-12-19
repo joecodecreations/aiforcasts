@@ -3,17 +3,23 @@
   "slug": "using-apple-s-foundation-models-in-wolfram-language-sessions",
   "title": "Using Apple's foundation models in Wolfram Language sessions",
   "date": "2026-12-18T13:52:56Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "apple"
+    "apple",
+    "wolfram language",
+    "wolfram",
+    "foundation models"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Wolfram Community, Apple's foundation models can be used inside Wolfram Language sessions. A related desktop notebook is offered for download.",
+  "key_points": [
+    "Wolfram Community covers Apple foundation models in Wolfram Language sessions",
+    "A desktop notebook download is available alongside the post"
+  ],
+  "why_it_matters": "Wolfram users can call Apple on-device foundation models from familiar language sessions.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Integrates foundation models into Wolfram Language for computational and scientific workflows",
+    "score": 15,
+    "why": "Tying Apple foundation models into Wolfram sessions widens practical local AI use.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-19T11:52:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:52:38Z"
 }

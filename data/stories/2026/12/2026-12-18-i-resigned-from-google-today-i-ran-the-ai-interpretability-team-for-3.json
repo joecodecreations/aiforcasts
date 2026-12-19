@@ -1,19 +1,22 @@
 {
   "id": "s-a112d738e686",
   "slug": "i-resigned-from-google-today-i-ran-the-ai-interpretability-team-for-3",
-  "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+  "title": "Head of Google AI interpretability team resigns after 3 years",
   "date": "2026-12-18T20:30:37Z",
-  "category": "research",
+  "category": "safety",
   "tags": [
     "google"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The leader of Google's AI interpretability team announced their resignation in a post on X. According to the post, they had led the team at Google for 3 years.",
+  "key_points": [
+    "The head of Google's AI interpretability team announced their resignation on X",
+    "They had led the interpretability group for 3 years"
+  ],
+  "why_it_matters": "Leadership departures from interpretability teams can affect how major labs study and explain model behavior.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Resignation of a major lab's interpretability lead signals potential setbacks for AI safety and oversight",
+    "score": -10,
+    "why": "Losing a long-tenured interpretability leader may slow internal research into understanding AI models.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T11:53:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:53:01Z"
 }

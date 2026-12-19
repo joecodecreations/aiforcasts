@@ -1,20 +1,24 @@
 {
   "id": "s-7937d54a3be5",
   "slug": "staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai",
-  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "title": "OpenAI measures human oversight of agent-mediated AI research",
   "date": "2026-12-18T11:30:00Z",
-  "category": "research",
+  "category": "safety",
   "tags": [
     "openai",
     "codex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI published work on measuring human oversight when AI agents help run research. The company tracks decisions Codex makes while designing experiments and how often researchers can spot those choices.",
+  "key_points": [
+    "OpenAI is measuring human oversight in agent-mediated AI research",
+    "The work tracks Codex decisions when designing experiments",
+    "It also tracks how often researchers identify those decisions"
+  ],
+  "why_it_matters": "Labs relying on coding agents for research need clearer measures of when humans stay in control.",
   "outlook": {
     "side": "good",
     "score": 35,
-    "why": "Research measuring human oversight of AI agents supports safer, more controllable autonomous workflows",
+    "why": "Measuring researcher oversight of agent experiment design supports safer AI research practice.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-19T11:52:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:52:38Z"
 }

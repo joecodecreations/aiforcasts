@@ -1,20 +1,27 @@
 {
   "id": "s-4dd9438ca941",
   "slug": "show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b",
-  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "title": "Open-source project runs Mistral 5 Nano (95B) at 107.9 tok/s on one RTX 3090",
   "date": "2026-12-18T19:57:18Z",
   "category": "open-source",
   "tags": [
-    "mistral",
-    "llama-cpp"
+    "mistral 5 nano",
+    "rtx 3090",
+    "llama.cpp",
+    "chonk.cpp",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project named V3sr/chonk.cpp achieves 107.9 tokens per second running Mistral 5 Nano (95B) on a single 24 GB RTX 3090 GPU. Built on llama.cpp, the software combines MTP-2 rollback and compact GDP3 with async PCIe prefetch and a CUDA MoE hot-expert cache.",
+  "key_points": [
+    "V3sr/chonk.cpp reaches 107.9 tokens per second on a single 24 GB RTX 3090",
+    "The llama.cpp-based project runs the 95B-parameter Mistral 5 Nano model locally",
+    "Optimizations include async PCIe prefetch, compact GDP3, MTP-2 rollback, and a CUDA MoE hot-expert cache"
+  ],
+  "why_it_matters": "Higher inference speeds on consumer GPUs lower hardware barriers for developers running large open-weight models locally.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Fast inference of a 95B open model on a single consumer GPU expands local AI access",
+    "score": 25,
+    "why": "Open-source optimizations make large models faster and cheaper to run on consumer hardware.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +46,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T11:53:01Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:53:01Z"
 }

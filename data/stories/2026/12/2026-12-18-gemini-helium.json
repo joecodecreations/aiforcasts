@@ -1,19 +1,25 @@
 {
   "id": "s-fb9ba942e81c",
   "slug": "gemini-helium",
-  "title": "Gemini Helium",
+  "title": "Google launches Gemini Helium, replacing Gemini 4 Hydrogen",
   "date": "2026-12-18T16:33:12Z",
   "category": "models",
   "tags": [
-    "gemini"
+    "google",
+    "gemini helium",
+    "gemini 4 hydrogen"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has released Gemini Helium, a new model aimed at high-volume workloads, parallel subagents, and routine tasks. According to Ars Technica, it is available today and replaces the month-old Gemini 4 Hydrogen. The Decoder reports it is positioned as a fast model for everyday work and AI agents.",
+  "key_points": [
+    "Google released Gemini Helium for high-volume work and parallel subagents",
+    "Ars Technica says it is available today and replaces Gemini 4 Hydrogen",
+    "The Decoder describes it as a fast model for everyday work and agents"
+  ],
+  "why_it_matters": "Builders and users get a newer Google model tuned for speed, agents, and high-volume tasks.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Routine model release replacing a previous version with an updated offering",
+    "score": 18,
+    "why": "A faster model release expands practical options for everyday and agent workloads.",
     "by": "ai"
   },
   "sources": [
@@ -60,6 +66,11 @@
   },
   "importance": 100,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-18T23:22:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-19T11:52:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T11:52:38Z"
 }

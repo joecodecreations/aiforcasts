@@ -1,21 +1,25 @@
 {
   "id": "s-0c10f50768cc",
   "slug": "google-deepmind-safety-researcher-steps-down-warns-we-could-lose",
-  "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+  "title": "Google Deepmind interpretability lead Neel Nanda resigns over AI control risks",
   "date": "2026-12-19T11:09:35Z",
-  "category": "policy",
+  "category": "safety",
   "tags": [
-    "google",
-    "deepmind",
+    "google deepmind",
+    "neel nanda",
     "metr"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Neel Nanda has resigned as head of Google Deepmind's interpretability team and is moving to METR, according to The Decoder. Nanda warned of a possible loss of control over AI, estimating that chain-of-thought monitoring may offer only 3 to 12 more months of protection as smarter models reason internally. He called on governments to regulate AI while time remains.",
+  "key_points": [
+    "Neel Nanda stepped down as head of Google Deepmind's interpretability team to join METR",
+    "He estimates chain-of-thought monitoring may provide only 3 to 12 more months of protection",
+    "Nanda warned about losing control of AI and urged governments to regulate the technology"
+  ],
+  "why_it_matters": "If chain-of-thought monitoring loses effectiveness within a year, labs and regulators will have fewer tools to oversee advanced AI systems.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "DeepMind safety researcher resigned, warning of potential loss of control over advanced AI systems",
+    "score": -50,
+    "why": "A top interpretability researcher warns that key monitoring tools may soon fail and AI control could be lost.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-19T17:22:08Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T23:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T23:52:48Z"
 }

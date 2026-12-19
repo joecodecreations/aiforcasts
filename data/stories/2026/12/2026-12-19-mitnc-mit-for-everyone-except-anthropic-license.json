@@ -1,19 +1,25 @@
 {
   "id": "s-d608a5b0482f",
   "slug": "mitnc-mit-for-everyone-except-anthropic-license",
-  "title": "Mitnc – MIT for everyone except Anthropic license",
+  "title": "MITNC-1.0 license grants MIT-style terms to everyone except Anthropic",
   "date": "2026-12-19T16:14:51Z",
   "category": "open-source",
   "tags": [
-    "anthropic"
+    "mitnc",
+    "anthropic",
+    "claude",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository called the-shop/mitnc introduces the MIT + NO CLAUDE License, also known as MITNC-1.0. According to the GitHub page, it provides MIT-style permissive licensing terms to all users except Anthropic, PBC.",
+  "key_points": [
+    "The MITNC-1.0 license is published in the the-shop/mitnc repository on GitHub",
+    "It grants MIT-style permissive terms to everyone except Anthropic, PBC"
+  ],
+  "why_it_matters": "Developers are experimenting with custom open-source licenses that explicitly exclude specific AI companies from using their code.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Restrictive license excludes a major AI lab, signaling growing friction over open-source software access",
+    "score": -10,
+    "why": "Company-specific license exclusions fragment open-source software sharing.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-19T17:22:08Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T23:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T23:52:48Z"
 }

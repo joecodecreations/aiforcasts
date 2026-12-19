@@ -1,21 +1,26 @@
 {
   "id": "s-d7d9e379627d",
   "slug": "ai-chernobyl-inside-the-safety-brain-drain-hitting-openai-anthropic-and",
-  "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+  "title": "Safety researchers and ethics leaders leave OpenAI, Anthropic and Google",
   "date": "2026-12-19T15:05:51Z",
-  "category": "biology",
+  "category": "safety",
   "tags": [
     "openai",
     "anthropic",
-    "google"
+    "google",
+    "axios"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Since June, roughly two dozen senior staff working in safety research, engineering and ethics have departed major U.S. AI firms, including OpenAI, Anthropic and Google, according to Axios. The wave of exits continued Friday when a high-ranking Google leader stepped down and warned of an AI Chernobyl. Axios reports that these departures reflect a pattern it has tracked for months as frontier AI advances rapidly.",
+  "key_points": [
+    "Roughly two dozen senior safety, engineering and ethics staff left major U.S. AI firms since June",
+    "Departures have affected OpenAI, Anthropic and Google, according to Axios",
+    "A senior Google leader resigned Friday and warned of an AI Chernobyl"
+  ],
+  "why_it_matters": "Losing experienced safety and ethics leaders at OpenAI, Anthropic and Google could weaken oversight as frontier AI models advance.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Safety researchers leaving top AI labs weakens oversight and raises risks of reckless development",
+    "score": -45,
+    "why": "Senior safety and ethics leaders leaving top AI labs signals growing risk as frontier systems advance",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +47,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-19T17:22:08Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-19T23:52:48Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-19T23:52:48Z"
 }

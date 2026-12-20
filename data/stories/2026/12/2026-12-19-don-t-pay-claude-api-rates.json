@@ -1,19 +1,21 @@
 {
   "id": "s-7bbd39d1de25",
   "slug": "don-t-pay-claude-api-rates",
-  "title": "Don't Pay Claude API Rates",
+  "title": "Post on lukasschwab.me advises against paying Claude API rates",
   "date": "2026-12-19T22:47:07Z",
   "category": "products",
   "tags": [
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on lukasschwab.me urges developers and users not to pay Claude API rates, according to the site's headline.",
+  "key_points": [
+    "An article on lukasschwab.me argues against paying Claude API rates"
+  ],
+  "why_it_matters": "API pricing remains a key concern for developers deciding how to integrate commercial AI models into their software.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Promotes lower-cost alternatives to proprietary AI API rates, pointing toward cheaper access",
+    "score": 5,
+    "why": "Discussion around reducing API costs encourages more accessible and affordable AI usage.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +36,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T11:22:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T17:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T17:52:59Z"
 }

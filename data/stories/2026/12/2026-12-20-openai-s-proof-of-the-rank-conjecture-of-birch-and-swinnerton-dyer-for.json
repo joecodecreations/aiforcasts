@@ -1,19 +1,24 @@
 {
   "id": "s-1718d8664132",
   "slug": "openai-s-proof-of-the-rank-conjecture-of-birch-and-swinnerton-dyer-for",
-  "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+  "title": "OpenAI posts proof of Birch and Swinnerton-Dyer rank conjecture on GitHub",
   "date": "2026-12-20T01:22:26Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "birch and swinnerton-dyer",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository has been published containing a proof from OpenAI for the Birch and Swinnerton-Dyer rank conjecture regarding EC over ℚ.",
+  "key_points": [
+    "OpenAI published a proof on GitHub for the Birch and Swinnerton-Dyer rank conjecture",
+    "The mathematical result specifically addresses EC over ℚ"
+  ],
+  "why_it_matters": "Publicly sharing an AI-assisted mathematical proof on GitHub lets researchers inspect and verify the work directly.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "AI-assisted proof addressing the Birch and Swinnerton-Dyer rank conjecture represents a major advance in mathematical research",
+    "score": 60,
+    "why": "Openly sharing a proof for a major mathematical conjecture advances scientific verification and discovery.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T11:22:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T17:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T17:52:59Z"
 }

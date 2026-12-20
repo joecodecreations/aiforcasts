@@ -1,27 +1,42 @@
 {
   "date": "2026-12-19",
-  "title": "Anthropic expands Opus safety limits as MITNC-1.0 license excludes the company",
-  "intro": "Anthropic is expanding safeguards on its next Opus model by blocking pretraining research and slowing how fast Claude improves at LLM research and development. Elsewhere, a new GitHub repository introduces the MITNC-1.0 license, which grants MIT-style permissive terms to everyone except Anthropic, PBC. In security news, 5 fake Meta Muse apps bypassed Apple's App Store review process to hijack Facebook accounts, even with two-factor authentication enabled.",
+  "title": "Anthropic expands Opus research safeguards as Opus 5.5 refuses biology-adjacent code",
+  "intro": "Anthropic says it will block pretraining research on its next Opus model and slow the pace at which Claude improves at LLM research and development, with Responsible Scaling Officer Sam McCandlish outlining the expanded safeguards. Meanwhile, a biomedical researcher reported on Hacker News that Opus 5.5 refuses to assist with biology-adjacent code after adopting Claude For Science. In a separate NPR report, former employees of OpenAI and Anthropic say both companies prioritized winning over safety.",
   "top": [
     "s-64dacc568130",
-    "s-d608a5b0482f",
-    "s-155416ba6d6d",
-    "s-037eb6fe043c",
-    "s-2bccd7938749"
+    "s-c8674f293dc3",
+    "s-dbac23fc743d",
+    "s-92c3c7709d0a",
+    "s-d608a5b0482f"
   ],
   "by_category": {
+    "companies": [
+      "s-c8674f293dc3",
+      "s-682b1e9d3210"
+    ],
+    "math": [
+      "s-a1a197df4e34"
+    ],
+    "biology": [
+      "s-dbac23fc743d"
+    ],
     "security": [
+      "s-2a0b03d4cf0d",
       "s-037eb6fe043c",
+      "s-f24c8d6375bf",
       "s-2bccd7938749"
     ],
     "policy": [
       "s-155416ba6d6d"
     ],
     "open-source": [
-      "s-d608a5b0482f"
+      "s-d608a5b0482f",
+      "s-51792dbb7157",
+      "s-3068c01f1c20"
     ],
     "safety": [
       "s-64dacc568130",
+      "s-92c3c7709d0a",
       "s-d23bd95d299f",
       "s-0c10f50768cc",
       "s-d7d9e379627d"
@@ -30,8 +45,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-20T11:53:13Z",
+    "at": "2026-12-20T17:53:30Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-20T11:53:13Z"
+  "updated": "2026-12-20T17:53:30Z"
 }

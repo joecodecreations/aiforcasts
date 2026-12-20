@@ -1,17 +1,22 @@
 {
   "id": "s-a23db0bd849a",
   "slug": "claudnt-a-chatbot-that-refuses-every-request",
-  "title": "Claudnt: A chatbot that refuses every request",
+  "title": "Claudnt launches as a chatbot that refuses every request",
   "date": "2026-12-20T02:16:33Z",
   "category": "products",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "claudnt"
+  ],
+  "summary": "A project called Claudnt has been introduced on daniellitt.com as a chatbot designed to decline every user request. It is presented as a new model aimed at researchers working in artificial intelligence and cryptography.",
+  "key_points": [
+    "Claudnt is a chatbot built to refuse every request it receives",
+    "The project is described as a model for AI and cryptography researchers"
+  ],
+  "why_it_matters": "Minimal refusal models highlight ongoing discussions around AI safety guardrails and over-refusal behavior.",
   "outlook": {
     "side": "good",
     "score": 5,
-    "why": "Satirical chatbot project poking fun at overly cautious AI refusals; harmless novelty product with minimal real-world impact",
+    "why": "A humorous or minimal refusal chatbot poses no harm and lightly comments on AI behavior.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T11:22:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T17:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T17:52:59Z"
 }

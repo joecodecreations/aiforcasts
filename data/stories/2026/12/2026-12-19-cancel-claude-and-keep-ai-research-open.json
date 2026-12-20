@@ -1,20 +1,25 @@
 {
   "id": "s-23904829fbf7",
   "slug": "cancel-claude-and-keep-ai-research-open",
-  "title": "Cancel Claude and Keep AI Research Open",
+  "title": "Dump Claude campaign urges users to cancel subscriptions over Anthropic research limits",
   "date": "2026-12-19T21:29:21Z",
   "category": "research",
   "tags": [
+    "anthropic",
     "claude",
-    "anthropic"
+    "dump claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A campaign called Dump Claude is urging users to cancel their Claude subscriptions in opposition to Anthropic's limits on AI research, according to the site. The website cites sources explaining its stance and invites participants to add self-reported cancellations to a ledger.",
+  "key_points": [
+    "Dump Claude opposes limits placed by Anthropic on AI research",
+    "The campaign encourages subscribers to cancel their Claude plans",
+    "Participants can record self-reported cancellations on the site's ledger"
+  ],
+  "why_it_matters": "Organized subscription boycotts show how disputes over research restrictions can create direct user pushback against major AI labs.",
   "outlook": {
-    "side": "good",
-    "score": 25,
-    "why": "Advocates keeping AI research open rather than closed behind proprietary labs",
+    "side": "bad",
+    "score": -10,
+    "why": "Restrictions on AI research and resulting boycotts point to friction over openness in the field.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T11:22:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T17:52:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T17:52:27Z"
 }

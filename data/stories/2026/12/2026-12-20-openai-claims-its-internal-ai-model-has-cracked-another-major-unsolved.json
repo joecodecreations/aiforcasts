@@ -1,20 +1,28 @@
 {
   "id": "s-75265be231d4",
   "slug": "openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved",
-  "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+  "title": "OpenAI claims internal AI model solved weak Birch and Swinnerton-Dyer conjecture",
   "date": "2026-12-20T11:15:08Z",
   "category": "math",
   "tags": [
     "openai",
+    "birch and swinnerton-dyer conjecture",
+    "millennium prize problem",
+    "lean",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to OpenAI, an internal AI model generated a proof for the Birch and Swinnerton-Dyer conjecture in its weak form. That Millennium Prize Problem has remained open for over 60 years, The Decoder reported. OpenAI posted both a natural-language write-up and a Lean formalization on GitHub, though peer review has not yet occurred.",
+  "key_points": [
+    "An internal OpenAI model produced a proof for the weak Birch and Swinnerton-Dyer conjecture",
+    "The Millennium Prize Problem has been unsolved for more than 60 years",
+    "OpenAI published a Lean formalization alongside a natural-language proof on GitHub",
+    "The claimed proof has not yet undergone peer review"
+  ],
+  "why_it_matters": "If peer review confirms the result, AI systems could help mathematicians tackle long-standing open problems and verify proofs formally in Lean.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "AI model reportedly solved a major unsolved mathematics problem, signaling strong progress in scientific and mathematical discovery",
+    "score": 45,
+    "why": "AI-assisted proofs of long-standing math problems and formal Lean verification point to stronger scientific discovery.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +49,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-20T11:22:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T17:52:59Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T17:52:59Z"
 }

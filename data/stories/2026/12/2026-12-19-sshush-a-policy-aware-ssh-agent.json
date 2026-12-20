@@ -1,17 +1,27 @@
 {
   "id": "s-7517a8673365",
   "slug": "sshush-a-policy-aware-ssh-agent",
-  "title": "SSHush – a policy-aware SSH agent",
+  "title": "SSHush offers a policy-aware SSH agent for macOS",
   "date": "2026-12-19T22:27:57Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "sshush",
+    "macos",
+    "touch id",
+    "secure enclave",
+    "yubikey"
+  ],
+  "summary": "SSHush is a policy-aware SSH agent for macOS that identifies which programs, including AI coding agents, request access to SSH keys, according to sshu.sh. Users approve access once per session with Touch ID, while keys remain stored in the Secure Enclave or on a YubiKey.",
+  "key_points": [
+    "The macOS tool identifies requesters, including AI coding agents, seeking SSH key access",
+    "Users grant session-level permission with a single Touch ID confirmation",
+    "Hardware protection for keys relies on the Secure Enclave or a YubiKey"
+  ],
+  "why_it_matters": "Developers using AI coding agents on macOS get visibility and hardware-backed approval controls over which tools can use their SSH credentials.",
   "outlook": {
     "side": "good",
     "score": 20,
-    "why": "Introduces a policy-aware SSH agent, strengthening access controls and defensive security practices",
+    "why": "Hardware-backed key approval gives developers stronger security controls when running AI coding agents.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T11:22:18Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T17:52:27Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T17:52:27Z"
 }

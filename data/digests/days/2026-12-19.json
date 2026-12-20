@@ -1,18 +1,22 @@
 {
   "date": "2026-12-19",
   "title": "Anthropic expands Opus research safeguards as Opus 5.5 refuses biology-adjacent code",
-  "intro": "Anthropic says it will block pretraining research on its next Opus model and slow the pace at which Claude improves at LLM research and development, with Responsible Scaling Officer Sam McCandlish outlining the expanded safeguards. Meanwhile, a biomedical researcher reported on Hacker News that Opus 5.5 refuses to assist with biology-adjacent code after adopting Claude For Science. In a separate NPR report, former employees of OpenAI and Anthropic say both companies prioritized winning over safety.",
+  "intro": "Anthropic announced it will block pretraining research on its next Opus model and slow how fast Claude improves at LLM research and development, with Responsible Scaling Officer Sam McCandlish outlining the expanded safeguards. Meanwhile, a biomedical postdoc reported on Hacker News that Opus 5.5 refuses to assist with biology-adjacent code after their group adopted Claude For Science. Elsewhere, an NPR report says former OpenAI and Anthropic employees claim both companies put winning ahead of safety.",
   "top": [
     "s-64dacc568130",
     "s-c8674f293dc3",
     "s-dbac23fc743d",
-    "s-92c3c7709d0a",
-    "s-d608a5b0482f"
+    "s-7bbd39d1de25",
+    "s-92c3c7709d0a"
   ],
   "by_category": {
     "companies": [
       "s-c8674f293dc3",
+      "s-d41899702e70",
       "s-682b1e9d3210"
+    ],
+    "research": [
+      "s-23904829fbf7"
     ],
     "math": [
       "s-a1a197df4e34"
@@ -21,6 +25,7 @@
       "s-dbac23fc743d"
     ],
     "security": [
+      "s-7517a8673365",
       "s-2a0b03d4cf0d",
       "s-037eb6fe043c",
       "s-f24c8d6375bf",
@@ -40,13 +45,16 @@
       "s-d23bd95d299f",
       "s-0c10f50768cc",
       "s-d7d9e379627d"
+    ],
+    "products": [
+      "s-7bbd39d1de25"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-20T17:53:30Z",
+    "at": "2026-12-20T23:53:33Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-20T17:53:30Z"
+  "updated": "2026-12-20T23:53:33Z"
 }

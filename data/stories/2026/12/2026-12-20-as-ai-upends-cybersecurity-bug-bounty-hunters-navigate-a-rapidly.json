@@ -1,17 +1,20 @@
 {
   "id": "s-d4d0e3ed1ca7",
   "slug": "as-ai-upends-cybersecurity-bug-bounty-hunters-navigate-a-rapidly",
-  "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+  "title": "AI reshapes cybersecurity as bug bounty hunters face a changing industry",
   "date": "2026-12-20T14:00:07Z",
   "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Bug bounty hunters are adapting to rapid shifts in cybersecurity driven by AI, according to The Guardian. The report notes that software maintainers are concerned that a rising volume of bugs could result in major security breaches.",
+  "key_points": [
+    "AI is rapidly reshaping the cybersecurity field for bug bounty hunters, according to The Guardian",
+    "Software maintainers fear a growing number of bugs will cause major cybersecurity breaches"
+  ],
+  "why_it_matters": "Higher volumes of software vulnerabilities could strain maintainers and increase the risk of serious breaches across digital infrastructure.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "AI is disrupting the cybersecurity sector and forcing bug bounty hunters to adapt to rapid industry changes",
+    "score": -30,
+    "why": "Software maintainers warn that rising bug counts driven by AI could trigger major breaches.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-20T17:25:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T23:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T23:52:33Z"
 }

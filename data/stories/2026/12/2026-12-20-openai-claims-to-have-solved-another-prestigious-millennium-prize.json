@@ -1,20 +1,26 @@
 {
   "id": "s-78227ba9ce8c",
   "slug": "openai-claims-to-have-solved-another-prestigious-millennium-prize",
-  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "title": "OpenAI claims to have solved the Birch and Swinnerton-Dyer Millennium Prize problem",
   "date": "2026-12-20T11:59:15Z",
   "category": "math",
   "tags": [
     "openai",
-    "anthropic"
+    "anthropic",
+    "millennium prize",
+    "birch and swinnerton-dyer",
+    "riemann hypothesis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says it has solved the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem in mathematics, according to The Verge. The report notes that the claim arrives weeks after Anthropic said it had solved the Riemann hypothesis.",
+  "key_points": [
+    "OpenAI claims it solved the Birch and Swinnerton-Dyer Millennium Prize problem, according to The Verge",
+    "The announcement follows Anthropic's claim weeks earlier that it solved the Riemann hypothesis"
+  ],
+  "why_it_matters": "If verified, AI solutions to longstanding Millennium Prize problems would signal major advances in automated mathematical reasoning.",
   "outlook": {
     "side": "good",
-    "score": 75,
-    "why": "OpenAI claims its AI solved a Millennium Prize problem, signaling major progress in mathematical discovery",
+    "score": 45,
+    "why": "Claimed solutions to major mathematical problems point to rapid progress in AI-assisted discovery.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-20T17:25:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T23:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T23:52:33Z"
 }

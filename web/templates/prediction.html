@@ -4,6 +4,7 @@
 <meta property="article:published_time" content="{{ iso(p.dt) }}">
 <meta property="article:modified_time" content="{{ iso(p.updated_dt) }}">
 <meta property="article:section" content="Predictions">
+<meta name="author" content="{{ p.author or 'Joey Sanchez' }}">
 {% endblock %}
 {% block main %}
 {% if calls %}
@@ -103,6 +104,7 @@
   <header class="story-head">
     <p class="kicker">Prediction</p>
     <h1 class="story-title">{{ p.title }}</h1>
+    {% if p.subtitle %}<p class="story-dek">{{ p.subtitle }}</p>{% endif %}
     <p class="meta"><span>By {{ p.author or 'Joey Sanchez' }}</span><span class="dot">·</span><time datetime="{{ iso(p.dt) }}">{{ fmt_date(p.dt, 'day') }}</time></p>
   </header>
   {% if p.horizon or p.confidence or p.status %}

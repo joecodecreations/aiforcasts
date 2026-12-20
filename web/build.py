@@ -765,6 +765,8 @@ def main() -> None:
             "publisher": {"@id": f"{SITE_URL}/#org"},
             "image": [abs_url(u(p.get("image") or "/static/img/og-predictions.png"))],
         }
+        if p.get("subtitle"):
+            posting["alternativeHeadline"] = p["subtitle"]
         calls = prediction_signals(p, stories)
         areas = list(dict.fromkeys(c.get("area") or "Other" for c in calls))
         tracked = [x for x in tracker_index() if x["id"] in (p.get("tracks") or []) or "all" in (p.get("tracks") or [])]

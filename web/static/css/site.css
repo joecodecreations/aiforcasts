@@ -190,6 +190,7 @@ img { max-width: 100%; display: block; }
 .story-title { font: 700 clamp(30px, 4.2vw, 48px)/1.08 var(--serif); letter-spacing: -.016em; margin: 6px 0 12px; }
 .story-dek:empty { display: none; }
 .story-dek { font-size: 20px; color: var(--ink-2); margin: 0; }
+.story-dek + .meta { margin-top: 12px; }
 .story-figure { margin: 20px 0 8px; max-width: 980px; }
 .story-figure img { width: 100%; max-height: 470px; object-fit: cover; border-radius: var(--radius); background: var(--rule-2); }
 .story-figure figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }

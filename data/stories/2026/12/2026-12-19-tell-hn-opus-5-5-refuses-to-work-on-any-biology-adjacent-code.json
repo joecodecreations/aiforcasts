@@ -1,21 +1,27 @@
 {
   "id": "s-dbac23fc743d",
   "slug": "tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-code",
-  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "title": "Biomedical researcher reports Opus 5.5 refuses biology-adjacent code",
   "date": "2026-12-19T18:29:30Z",
   "category": "biology",
   "tags": [
-    "claude-opus-5.5",
+    "opus 5.5",
+    "claude for science",
     "openai",
-    "claude"
+    "opencode",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A biomedical postdoc reported on Hacker News that Opus 5.5 refuses to assist with any biology-adjacent code. The researcher's group analyzes human blood cells and trains deep learning models, having previously relied on OpenAI and OpenCode. They recently adopted Claude For Science, which offers scientific teams a discounted $100 pro subscription, before encountering the refusals.",
+  "key_points": [
+    "A biomedical postdoc on Hacker News said Opus 5.5 blocks biology-adjacent coding tasks",
+    "The research team analyzes human blood cells and trains deep learning models",
+    "The group switched from OpenAI and OpenCode to a discounted $100 Claude For Science plan"
+  ],
+  "why_it_matters": "Overly broad safety refusals in AI coding models can disrupt legitimate biomedical research even on plans marketed to scientific teams.",
   "outlook": {
     "side": "bad",
     "score": -15,
-    "why": "Overly broad model refusals block legitimate biology-adjacent coding and research",
+    "why": "Overly broad model refusals can slow down legitimate biomedical research.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-19T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T11:52:35Z"
 }

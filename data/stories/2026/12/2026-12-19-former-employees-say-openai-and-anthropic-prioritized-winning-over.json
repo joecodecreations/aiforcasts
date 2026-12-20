@@ -6,15 +6,18 @@
   "category": "safety",
   "tags": [
     "openai",
-    "anthropic"
+    "anthropic",
+    "npr"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Former employees of OpenAI and Anthropic say both companies put winning ahead of safety, according to a report from NPR. The report highlights internal criticism from ex-staffers.",
+  "key_points": [
+    "Ex-employees told NPR that OpenAI and Anthropic prioritized winning over safety"
+  ],
+  "why_it_matters": "Warnings from former insiders raise questions about whether leading AI labs maintain strong safety standards under competitive pressure.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Former staff allege leading AI labs prioritized competitive speed over safety safeguards",
+    "score": -45,
+    "why": "Claims that top AI labs put competition ahead of safety heighten concerns about AI risk.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-19T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T11:52:35Z"
 }

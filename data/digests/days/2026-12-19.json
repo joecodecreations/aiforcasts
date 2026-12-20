@@ -1,30 +1,37 @@
 {
   "date": "2026-12-19",
-  "title": "Anthropic expands AI research safeguards as fake Meta Muse apps bypass Apple's App Store",
-  "intro": "Anthropic announced that it will block pretraining research on its next Opus model and slow the pace at which Claude improves at LLM research and development, with Responsible Scaling Officer Sam McCandlish outlining the reasons for expanding these safeguards. Elsewhere, 5 fraudulent iOS apps posing as Meta Muse bypassed Apple's App Store review process to steal Facebook session data and take over accounts even with two-factor authentication enabled. Meanwhile, OpenAI's GPT-6.3 Astra led Andon Labs' Vending-Bench 3 business simulation without using glitches.",
+  "title": "Anthropic expands Opus safety limits as MITNC-1.0 license excludes the company",
+  "intro": "Anthropic is expanding safeguards on its next Opus model by blocking pretraining research and slowing how fast Claude improves at LLM research and development. Elsewhere, a new GitHub repository introduces the MITNC-1.0 license, which grants MIT-style permissive terms to everyone except Anthropic, PBC. In security news, 5 fake Meta Muse apps bypassed Apple's App Store review process to hijack Facebook accounts, even with two-factor authentication enabled.",
   "top": [
     "s-64dacc568130",
+    "s-d608a5b0482f",
     "s-155416ba6d6d",
-    "s-2bccd7938749",
-    "s-d23bd95d299f"
+    "s-037eb6fe043c",
+    "s-2bccd7938749"
   ],
   "by_category": {
     "security": [
+      "s-037eb6fe043c",
       "s-2bccd7938749"
     ],
     "policy": [
       "s-155416ba6d6d"
     ],
+    "open-source": [
+      "s-d608a5b0482f"
+    ],
     "safety": [
       "s-64dacc568130",
-      "s-d23bd95d299f"
+      "s-d23bd95d299f",
+      "s-0c10f50768cc",
+      "s-d7d9e379627d"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-19T23:53:27Z",
+    "at": "2026-12-20T11:53:13Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-19T23:53:27Z"
+  "updated": "2026-12-20T11:53:13Z"
 }

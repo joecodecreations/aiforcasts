@@ -1,17 +1,24 @@
 {
   "id": "s-2a0b03d4cf0d",
   "slug": "manifold-open-sources-chicane-to-help-defend-against-ai-powered-attacks",
-  "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+  "title": "Manifold open-sources Chicane to defend against AI-powered attacks",
   "date": "2026-12-19T17:41:33Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "manifold",
+    "chicane"
+  ],
+  "summary": "Manifold has released Chicane, a free, open-source security tool designed to defend websites and APIs against AI-powered attacks, according to the company. Chicane deploys decoys to slow down automated intrusions and lets defenders monitor what AI agents attempt to read or modify.",
+  "key_points": [
+    "Manifold released Chicane as a free, open-source defensive tool",
+    "The software uses decoys to slow AI-driven attacks on websites and APIs",
+    "Chicane shows defenders what automated agents try to read or alter"
+  ],
+  "why_it_matters": "Open-source defensive tools give website and API operators a low-cost way to detect and hinder automated AI intrusions.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Open-sources a defensive security tool to counter AI-powered cyberattacks",
+    "score": 25,
+    "why": "Open-source defensive tools help organizations detect and slow AI-powered cyberattacks.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-19T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T11:52:35Z"
 }

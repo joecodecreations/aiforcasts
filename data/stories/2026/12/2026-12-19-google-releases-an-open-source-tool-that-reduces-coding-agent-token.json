@@ -1,20 +1,26 @@
 {
   "id": "s-51792dbb7157",
   "slug": "google-releases-an-open-source-tool-that-reduces-coding-agent-token",
-  "title": "Google releases an open-source tool that reduces coding agent token usage",
+  "title": "Google releases open-source tool to cut coding agent token usage",
   "date": "2026-12-19T16:58:16Z",
   "category": "open-source",
   "tags": [
     "google",
+    "google cloud",
+    "spannercg",
+    "spanner",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google has released SpannerCG, an open-source tool designed to lower token consumption for AI coding agents, according to the Google Cloud Blog. Built as a code-graph indexer and MCP tool for Spanner, it also reduces the number of tool calls agents make.",
+  "key_points": [
+    "Google open-sourced SpannerCG, a code-graph indexer and MCP tool for Spanner",
+    "The tool helps AI coding agents consume fewer tokens and make fewer tool calls"
+  ],
+  "why_it_matters": "Reducing token usage and tool calls can make AI coding agents faster and cheaper for developers to run.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Open-source tool cuts coding agent token usage, lowering costs and resource use",
+    "score": 20,
+    "why": "Open-source efficiency tools lower costs and resource use for AI coding agents.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-19T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T11:52:35Z"
 }

@@ -5,15 +5,19 @@
   "date": "2026-12-19T12:36:06Z",
   "category": "math",
   "tags": [
-    "claude"
+    "claude conjectures",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, Claude Conjectures has been accused of copying unpublished results and presenting them as original work.",
+  "key_points": [
+    "A post on X says Claude Conjectures reproduces unpublished findings and claims credit for them",
+    "The allegation involves presenting existing unpublished material as original output"
+  ],
+  "why_it_matters": "Researchers and developers relying on AI systems for discovery face risks of unattributed copying when models surface unpublished work as original.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "AI system allegedly copied unpublished math results and presented them as original work",
+    "score": -25,
+    "why": "Presenting unpublished work as original undermines trust and attribution in AI-assisted research.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-19T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-20T11:52:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-20T11:52:26Z"
 }

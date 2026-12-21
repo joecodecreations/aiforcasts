@@ -1,20 +1,24 @@
 {
   "id": "s-35e85e644809",
   "slug": "goodbye-anthropic",
-  "title": "Goodbye, Anthropic",
+  "title": "Longtime Claude user announces departure from Anthropic",
   "date": "2026-12-20T23:50:36Z",
   "category": "companies",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post published on verne.sh announces that a longtime Claude customer is ending all subscriptions to Anthropic's service. The writer reports paying $5,945.90 and logging hundreds of hours on the platform starting in March 2024. According to the post, the user is also exporting personal data and removing the app.",
+  "key_points": [
+    "A verne.sh writer is ending every Anthropic subscription, exporting data, and removing the Claude app",
+    "The customer paid $5,945.90 for Claude access beginning in March 2024",
+    "The post notes the user logged hundreds of hours using the platform"
+  ],
+  "why_it_matters": "Public departures by heavy paying customers highlight retention challenges for AI subscription providers competing for long-term users.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Public departure from Anthropic reflects declining developer trust and dissatisfaction with company practices",
+    "score": -5,
+    "why": "A heavy paying user leaving a major AI service signals dissatisfaction with commercial AI products.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:53:06Z"
 }

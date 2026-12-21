@@ -1,22 +1,27 @@
 {
   "id": "s-d75d996ccc67",
   "slug": "microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges",
-  "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+  "title": "Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
   "date": "2026-12-20T16:38:16Z",
   "category": "security",
   "tags": [
     "microsoft",
-    "satya-nadella",
-    "china",
+    "satya nadella",
+    "jpmorgan",
+    "jamie dimon",
     "deepseek"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsoft CEO Satya Nadella warned that AI currently gives an advantage to cyberattackers and called on AI labs to make defense a priority, according to The Decoder and Tech Xplore. Echoing JPMorgan CEO Jamie Dimon's criticism of paying AI labs for cyber defense, Nadella urged labs to give security teams early model access and price defensive tools at compute cost. Reports also noted that freely available Chinese models such as Deepseek are giving hackers cheaper tools.",
+  "key_points": [
+    "Satya Nadella agreed with Jamie Dimon's criticism of how AI labs price cyber defense",
+    "Nadella wants early model access for cybersecurity teams and defenses priced at compute cost",
+    "Freely available Chinese models such as Deepseek are lowering costs for hackers"
+  ],
+  "why_it_matters": "If AI lowers the cost of cyberattacks faster than defenders can adapt, organizations will face higher security risks and pressure for cheaper defensive tools.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "A major tech leader warns that AI currently gives cyberattackers an advantage over defenders",
+    "score": -40,
+    "why": "AI models are making cyberattacks cheaper and easier while defenders struggle with access and pricing.",
     "by": "ai"
   },
   "sources": [
@@ -50,6 +55,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:53:06Z"
 }

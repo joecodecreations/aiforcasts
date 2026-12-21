@@ -4,14 +4,21 @@
   "title": "Template-based RNA structure prediction advanced through a blind code competition",
   "date": "2026-12-21T00:00:00Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kaggle",
+    "nature"
+  ],
+  "summary": "Over 1,700 teams participated in a Kaggle blind code competition focused on predicting 3D RNA structures from sequence data, according to Nature. The highest-performing automated systems matched the accuracy of human experts. Rather than relying on deep learning, the winning approach worked by searching for similar previously known structures.",
+  "key_points": [
+    "More than 1,700 teams entered a Kaggle competition on 3D RNA structure prediction",
+    "Top automated submissions achieved results comparable to human experts",
+    "The winning method searched for similar known structures instead of using deep learning"
+  ],
+  "why_it_matters": "Automated RNA structure prediction that rivals human experts can speed up biological research while showing that template-based methods remain competitive with deep learning.",
   "outlook": {
     "side": "good",
-    "score": 60,
-    "why": "Advances RNA structure prediction through an open blind competition, accelerating biological research",
+    "score": 40,
+    "why": "Automated 3D RNA structure prediction matching human experts can accelerate biological discovery and medical research.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:53:06Z"
 }

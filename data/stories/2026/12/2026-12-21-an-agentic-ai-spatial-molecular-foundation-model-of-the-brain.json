@@ -4,14 +4,20 @@
   "title": "An agentic AI spatial molecular foundation model of the brain",
   "date": "2026-12-21T00:00:00Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "molccf",
+    "nature"
+  ],
+  "summary": "Researchers introduced molCCF, a foundation model that maps spatial gene expression in the mouse brain, according to Nature. Built from multiple spatial transcriptomics atlases, the system is designed so users can explore its brain data through agentic AI.",
+  "key_points": [
+    "Nature published work on molCCF, a spatial molecular foundation model of the mouse brain",
+    "The model was built from several spatial transcriptomics atlases and supports agentic exploration"
+  ],
+  "why_it_matters": "Agentic foundation models for brain gene expression give neuroscientists a faster way to query complex molecular atlases.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "New AI molecular foundation model of the brain accelerates neuroscience and biomedical discovery",
+    "score": 45,
+    "why": "Foundation models for brain gene expression can accelerate neuroscience research and understanding of biological systems.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:53:06Z"
 }

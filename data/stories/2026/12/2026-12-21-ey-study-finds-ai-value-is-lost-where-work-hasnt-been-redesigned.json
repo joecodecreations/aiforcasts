@@ -1,17 +1,24 @@
 {
   "id": "s-0bd5b6e3d3ee",
   "slug": "ey-study-finds-ai-value-is-lost-where-work-hasnt-been-redesigned",
-  "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "title": "EY study finds AI value is lost where work has not been redesigned",
   "date": "2026-12-21T01:58:31Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "ey",
+    "work reimagined"
+  ],
+  "summary": "Organizations are losing potential value from artificial intelligence because they are not redesigning workflows to match how quickly staff adopt the tools, according to EY's 2026 Work Reimagined study. The report, which surveyed 21,500 workers across 19 industries and more than 70 countries, highlights a widening gap between employee usage and measurable business gains.",
+  "key_points": [
+    "EY surveyed 21,500 employees across 19 sectors and more than 70 countries",
+    "Workers are adopting AI tools faster than employers are redesigning jobs around them",
+    "The lag in workflow redesign creates a gap between AI adoption and value creation"
+  ],
+  "why_it_matters": "Companies investing in AI tools may see limited returns unless they also change how teams structure and execute daily work.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Study finds organizations lose AI productivity value without redesigning existing workflows",
+    "side": "good",
+    "score": 10,
+    "why": "Widespread worker adoption of AI points to productivity gains once organizations redesign workflows.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:52:41Z"
 }

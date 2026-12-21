@@ -3,18 +3,21 @@
   "slug": "anthropic-to-block-claude-from-being-used-to-pretrain-new-ai-models",
   "title": "Anthropic to block Claude from being used to pretrain new AI models",
   "date": "2026-12-21T01:30:52Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic plans to prevent its Claude models from being used to pretrain new AI systems, according to CNBC. The company has been linked with the AI safety movement since it was founded.",
+  "key_points": [
+    "Anthropic is restricting Claude from being used to pretrain competing or new AI models",
+    "The company has maintained close ties to the AI safety movement since its founding"
+  ],
+  "why_it_matters": "AI developers who rely on outputs from frontier models to train new systems will face tighter usage restrictions from Anthropic.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Blocking Claude from pretraining new models restricts competition and concentrates AI development power",
+    "score": -5,
+    "why": "Restricting how models can be used to train others could limit open competition and downstream development.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:53:06Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:53:06Z"
 }

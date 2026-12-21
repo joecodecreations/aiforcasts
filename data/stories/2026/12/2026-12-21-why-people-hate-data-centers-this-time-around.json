@@ -1,19 +1,22 @@
 {
   "id": "s-f648afe645dd",
   "slug": "why-people-hate-data-centers-this-time-around",
-  "title": "Why People Hate Data Centers This Time Around",
+  "title": "Public opposition to data centers shifts toward AI systems in 2026",
   "date": "2026-12-21T11:00:00Z",
   "category": "hardware",
   "tags": [
-    "data-centers"
+    "wired"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Public pushback against data centers has shifted beyond their heavy electricity and water consumption, according to WIRED. After nearly two years of opposition centered on resource use, critics in 2026 increasingly targeted the powerful artificial intelligence systems those facilities support.",
+  "key_points": [
+    "Opposition to data centers focused on heavy water and electricity use for nearly two years",
+    "WIRED reports that backlash in 2026 increasingly targets the AI systems those facilities power"
+  ],
+  "why_it_matters": "Growing public resistance to both resource strain and AI itself could complicate permitting and expansion for new compute infrastructure.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Reflects growing public backlash against AI data centers over local resource and infrastructure strain",
+    "score": -25,
+    "why": "Data centers draw backlash over heavy water and electricity use as well as the AI systems they power.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:52:41Z"
 }

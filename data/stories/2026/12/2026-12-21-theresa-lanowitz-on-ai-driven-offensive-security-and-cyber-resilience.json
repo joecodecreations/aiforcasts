@@ -4,14 +4,21 @@
   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
   "date": "2026-12-21T11:14:11Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "theresa lanowitz",
+    "omdia",
+    "dark reading"
+  ],
+  "summary": "Omdia analyst Theresa Lanowitz discussed how artificial intelligence speeds up the exploitation of security flaws, according to Dark Reading. She noted that conventional penetration testing is no longer sufficient and argued that ongoing, results-focused security practices are needed to establish lasting cyber resilience.",
+  "key_points": [
+    "Omdia's Theresa Lanowitz says AI makes exploiting security vulnerabilities faster",
+    "She argues that continuous, outcome-focused security outperforms traditional penetration testing"
+  ],
+  "why_it_matters": "Security teams may need to move beyond periodic penetration testing toward continuous defenses as AI lowers the time required to exploit flaws.",
   "outlook": {
-    "side": "good",
-    "score": 10,
-    "why": "Focuses on building cyber resilience alongside AI-driven offensive security testing",
+    "side": "bad",
+    "score": -15,
+    "why": "AI speeds up vulnerability exploitation, forcing defenders to abandon traditional penetration testing.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +41,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:52:41Z"
 }

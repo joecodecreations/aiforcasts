@@ -5,15 +5,19 @@
   "date": "2026-12-21T03:09:08Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "rattle",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post shared on X, Anthropic designed Rattle specifically to prevent machine learning research from taking place.",
+  "key_points": [
+    "A post on X states that Anthropic designed Rattle to prevent machine learning research"
+  ],
+  "why_it_matters": "If confirmed, an effort by a major lab to block machine learning research would signal stricter internal or external controls on AI development.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Designing tools to prevent machine learning research restricts open scientific progress and concentrates power",
+    "score": -5,
+    "why": "Restricting machine learning research could slow scientific progress, though the goal and context remain unclear.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-21T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T17:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T17:52:41Z"
 }

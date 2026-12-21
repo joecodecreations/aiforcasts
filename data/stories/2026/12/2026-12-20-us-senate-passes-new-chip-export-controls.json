@@ -5,15 +5,19 @@
   "date": "2026-12-20T21:05:06Z",
   "category": "policy",
   "tags": [
-    "export-controls"
+    "us senate",
+    "us house"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The US Senate has passed legislation introducing new chip export controls, according to TechCrunch. The US House of Representatives could consider the bill on Monday.",
+  "key_points": [
+    "The US Senate approved a bill establishing new chip export controls",
+    "TechCrunch reports the House could take up the legislation on Monday"
+  ],
+  "why_it_matters": "Tighter export controls could reshape how AI hardware makers and buyers access advanced chips across international markets.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Chip export controls restrict global access to AI hardware and reflect escalating geopolitical competition over compute",
+    "score": -10,
+    "why": "New export controls may restrict hardware access and increase geopolitical friction in AI.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-20T23:23:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T11:52:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T11:52:31Z"
 }

@@ -1,20 +1,25 @@
 {
   "id": "s-293a93e68933",
   "slug": "block-anthropic-traffic-from-your-websites",
-  "title": "Block Anthropic traffic from your websites",
+  "title": "GitHub project offers tool to block Anthropic traffic from websites",
   "date": "2026-12-20T12:37:23Z",
   "category": "open-source",
   "tags": [
     "anthropic",
+    "lexuge",
+    "robotic",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository named LEXUGE/robotic provides a tool for website operators to block incoming traffic originating from known Anthropic source networks.",
+  "key_points": [
+    "The LEXUGE/robotic repository on GitHub targets known Anthropic source networks",
+    "Website owners can use the project to block Anthropic traffic from their sites"
+  ],
+  "why_it_matters": "Tools that block AI company crawlers give site owners more control over how their web content is accessed.",
   "outlook": {
-    "side": "bad",
-    "score": -25,
-    "why": "Website operators are moving to block Anthropic crawlers, reflecting friction over AI web scraping",
+    "side": "good",
+    "score": 5,
+    "why": "Open tools give website operators more control over automated AI traffic to their sites.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T23:23:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T11:52:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T11:52:31Z"
 }

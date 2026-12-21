@@ -1,20 +1,24 @@
 {
   "id": "s-a0e914825c36",
   "slug": "i-got-a-live-feed-of-everyone-s-gemini-chat-titles",
-  "title": "I got a live feed of everyone's Gemini chat titles",
+  "title": "Researcher accesses live feed of Gemini chat titles without authentication",
   "date": "2026-12-20T19:52:05Z",
-  "category": "models",
+  "category": "security",
   "tags": [
     "gemini",
-    "google"
+    "google",
+    "paul koeck"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Paul Koeck reported obtaining a live feed displaying other users' Gemini chat titles directly in a web browser. According to the post, any chat title update transmitted over the feed could appear without requiring a Google account, a chat link, or a user ID.",
+  "key_points": [
+    "Paul Koeck reported viewing a live stream of other users' Gemini chat titles in a browser",
+    "Accessing the feed did not require a Google account, user ID, or direct chat link"
+  ],
+  "why_it_matters": "Exposing private chat titles without authentication creates a privacy risk for Gemini users who expect their conversations to remain confidential.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Exposing other users' chat titles represents a serious privacy and security failure in an AI product",
+    "score": -45,
+    "why": "Unauthenticated access to user chat titles represents a significant privacy leak in a major AI assistant.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T23:23:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T11:52:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T11:52:31Z"
 }

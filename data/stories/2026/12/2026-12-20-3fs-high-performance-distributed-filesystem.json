@@ -1,19 +1,24 @@
 {
   "id": "s-dc955f0de454",
   "slug": "3fs-high-performance-distributed-filesystem",
-  "title": "3FS: High Performance Distributed Filesystem",
+  "title": "DeepSeek releases 3FS high-performance distributed filesystem on GitHub",
   "date": "2026-12-20T18:22:56Z",
   "category": "open-source",
   "tags": [
-    "deepseek"
+    "deepseek-ai",
+    "3fs",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "DeepSeek published 3FS, a distributed file system hosted under the deepseek-ai/3FS repository on GitHub. The project is built to handle the storage demands of AI training and inference workloads.",
+  "key_points": [
+    "The deepseek-ai/3FS repository on GitHub hosts a high-performance distributed file system",
+    "The system is designed specifically for AI training and inference workloads"
+  ],
+  "why_it_matters": "Open-source storage infrastructure tailored for training and inference can help developers and labs run large AI workloads more efficiently.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Releasing a high-performance distributed filesystem as open source expands access to scalable AI infrastructure",
+    "score": 20,
+    "why": "Open-source infrastructure for AI training and inference lowers barriers for developers and researchers.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T23:23:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T11:52:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T11:52:31Z"
 }

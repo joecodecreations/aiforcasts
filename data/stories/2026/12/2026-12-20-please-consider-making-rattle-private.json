@@ -1,17 +1,23 @@
 {
   "id": "s-ea0203c31001",
   "slug": "please-consider-making-rattle-private",
-  "title": "Please consider making Rattle private",
+  "title": "GitHub post asks maintainers to consider making Rattle private",
   "date": "2026-12-20T17:55:52Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "rattle",
+    "github"
+  ],
+  "summary": "A post on GitHub asks maintainers to consider making the Rattle project private. The author praised Rattle's design after spending much of 2 days reviewing its implementation.",
+  "key_points": [
+    "A GitHub user requested that Rattle be made private",
+    "The author described Rattle as well-crafted after spending 2 days studying its implementation"
+  ],
+  "why_it_matters": "Debates over keeping projects public or private highlight ongoing tensions around open-source software access and security.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "A request to take an open-source project private signals pressure against open sharing and public code access",
+    "score": -5,
+    "why": "Requests to take open-source projects private reflect concerns about the risks of public code.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-20T23:23:00Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T11:52:31Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T11:52:31Z"
 }

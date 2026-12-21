@@ -1,20 +1,26 @@
 {
   "id": "s-d7185ea5b9e1",
   "slug": "from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and",
-  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "title": "NVIDIA details agentic control of Microduck in Isaac Sim and Jetson Orin Nano",
   "date": "2026-12-21T17:08:49Z",
-  "category": "open-source",
+  "category": "robotics",
   "tags": [
     "nvidia",
-    "hugging-face"
+    "hugging face",
+    "microduck",
+    "isaac sim",
+    "jetson orin nano"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "NVIDIA published a blog post on Hugging Face describing agentic control of Microduck using Isaac Sim and Jetson Orin Nano. The post outlines moving from prompts to actions across those tools, according to Hugging Face.",
+  "key_points": [
+    "NVIDIA published a blog post on Hugging Face about Microduck",
+    "The post covers agentic control using Isaac Sim and Jetson Orin Nano"
+  ],
+  "why_it_matters": "Developers building robotics systems can see how NVIDIA pairs simulation in Isaac Sim with edge hardware like Jetson Orin Nano.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Open-source agentic robotics control on accessible Jetson hardware advances practical AI development",
+    "score": 15,
+    "why": "Openly shared robotics workflows help developers build and test physical systems.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T17:22:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-21T23:52:26Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-21T23:52:26Z"
 }

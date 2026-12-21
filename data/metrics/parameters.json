@@ -8,8 +8,8 @@
   "axis_label": "Parameters",
   "scale": "log",
   "format": "sci",
-  "source": {"name": "Epoch AI", "dataset": "Data on AI models (Notable and Frontier AI models)", "url": "https://epoch.ai/data/ai-models", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 2026-12-11."},
-  "fetched": "2026-12-11",
+  "source": {"name": "Epoch AI", "dataset": "Data on AI models (Notable and Frontier AI models)", "url": "https://epoch.ai/data/ai-models", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 2026-12-21."},
+  "fetched": "2026-12-21",
   "points": [
     {"d": "2010-01-01", "v": 1025.0, "label": "Super-vector coding", "org": "University of Illinois Urbana-Champaign (UIUC), NEC Laboratories, Rutgers University", "frontier": false},
     {"d": "2010-05-13", "v": 7082000.0, "label": "Feedforward NN", "org": "University of Montreal / Université de Montréal", "frontier": false},
@@ -558,6 +558,7 @@
     {"d": "2024-10-08", "v": 230000000.0, "label": "GR-2", "org": "ByteDance", "frontier": false},
     {"d": "2024-10-09", "v": 150000000000.0, "label": "Palmyra X 004", "org": "Writer", "frontier": false},
     {"d": "2024-10-10", "v": 1200000000.0, "label": "RDT-1B", "org": "Tsinghua University", "frontier": false},
+    {"d": "2024-10-12", "v": 70000000000.0, "label": "Llama-3.1-Nemotron-70B-Instruct", "org": "Nvidia, Meta AI", "frontier": false},
     {"d": "2024-10-22", "v": 72000000000.0, "label": "NVLM-D 72B", "org": "Nvidia", "frontier": false},
     {"d": "2024-10-22", "v": 72000000000.0, "label": "NVLM-H 72B", "org": "Nvidia", "frontier": false},
     {"d": "2024-10-22", "v": 72000000000.0, "label": "NVLM-X 72B", "org": "Nvidia", "frontier": false},
@@ -679,7 +680,13 @@
     {"d": "2026-10-15", "v": 2800000000000.0, "label": "MAI-Base-2", "org": "Microsoft", "frontier": false},
     {"d": "2026-10-17", "v": 552000000000.0, "label": "DeepSeek V4.1 Flash 1017", "org": "DeepSeek", "frontier": false},
     {"d": "2026-11-04", "v": 65000000000.0, "label": "Ripple-65B Preview", "org": "Ricursive Intelligence", "frontier": false},
-    {"d": "2026-11-05", "v": 594000000000.0, "label": "Inkling 2 Small", "org": "Thinking Machines", "frontier": false}
+    {"d": "2026-11-04", "v": 771200000000.0, "label": "Tencent Hy4", "org": "Tencent", "frontier": false},
+    {"d": "2026-11-05", "v": 594000000000.0, "label": "Inkling 2 Small", "org": "Thinking Machines", "frontier": false},
+    {"d": "2026-11-20", "v": 26400000000.0, "label": "Inkling 2 Mini", "org": "Thinking Machines", "frontier": false},
+    {"d": "2026-12-01", "v": 1100000000000.0, "label": "Amazon Ergo", "org": "Amazon", "frontier": false},
+    {"d": "2026-12-04", "v": 35000000000.0, "label": "Qwen4-35B-A3B", "org": "Alibaba", "frontier": false},
+    {"d": "2026-12-17", "v": 422100000000.0, "label": "Mistral 5 Flash Preview", "org": "Mistral AI, Nvidia", "frontier": false},
+    {"d": "2026-12-17", "v": 95200000000.0, "label": "Mistral 5 Nano Preview", "org": "Mistral AI, Nvidia", "frontier": false}
   ],
   "series": [],
   "trend": {
@@ -689,7 +696,7 @@
     "per_year": 3.93,
     "doubling_months": 6.1,
     "r2": 0.69,
-    "line": [["2018-01-01", 300300000.0], ["2028-11-05", 826500000000000.0]]
+    "line": [["2018-01-01", 300300000.0], ["2028-12-17", 967400000000000.0]]
   },
   "milestones": [],
   "headline": {"value": "3.9×", "text": "more parameters in frontier AI models every year", "latest": {"label": "Grok 3", "v": 3000000000000.0, "d": "2025-02-17"}},

@@ -8,8 +8,8 @@
   "axis_label": "Compute capacity (H100-equivalent GPUs)",
   "scale": "log",
   "format": "int",
-  "source": {"name": "Epoch AI", "dataset": "Data on GPU clusters; AI data centers", "url": "https://epoch.ai/data/ai-data-centers", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on GPU clusters'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/gpu-clusters' [online resource]; Epoch AI, 'AI data centers'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-data-centers'. Accessed 2026-12-11."},
-  "fetched": "2026-12-11",
+  "source": {"name": "Epoch AI", "dataset": "Data on GPU clusters; AI data centers", "url": "https://epoch.ai/data/ai-data-centers", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on GPU clusters'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/gpu-clusters' [online resource]; Epoch AI, 'AI data centers'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-data-centers'. Accessed 2026-12-21."},
+  "fetched": "2026-12-21",
   "points": [],
   "series": [
     {
@@ -49,6 +49,7 @@
         {"d": "2025-06-23", "v": 300200.0, "label": "Anthropic-Amazon New Carlisle", "org": "Amazon", "frontier": true},
         {"d": "2025-10-14", "v": 388000.0, "label": "Microsoft Fairwater Atlanta", "org": "Microsoft", "frontier": true},
         {"d": "2025-12-23", "v": 471500.0, "label": "Anthropic-Amazon New Carlisle", "org": "Amazon", "frontier": true},
+        {"d": "2026-01-18", "v": 631800.0, "label": "Meta Prometheus", "org": "Meta", "frontier": true},
         {"d": "2026-03-23", "v": 685900.0, "label": "Anthropic-Amazon New Carlisle", "org": "Amazon", "frontier": true},
         {"d": "2026-06-14", "v": 768800.0, "label": "Microsoft Fairwater Atlanta", "org": "Microsoft", "frontier": true},
         {"d": "2026-06-15", "v": 1112000.0, "label": "Colossus 2", "org": "SpaceXAI", "frontier": true},

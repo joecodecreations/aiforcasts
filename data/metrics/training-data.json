@@ -3,13 +3,13 @@
   "group": "general",
   "title": "Training data used by language models",
   "question": "How fast is the amount of data used to train AI language models growing?",
-  "answer": "Frontier language models have been trained on about 3.4× more data each year since 2018, doubling roughly every 7 months. The largest dataset in Epoch AI's records is 45 trillion data points (mostly tokens) for Inkling (Jul 2026).",
+  "answer": "Frontier language models have been trained on about 3.4× more data each year since 2018, doubling roughly every 7 months. The largest dataset in Epoch AI's records is 50 trillion data points (mostly tokens) for MAI-Base-2 (Oct 2026).",
   "unit": "tokens",
   "axis_label": "Training dataset size (tokens; some older entries in words)",
   "scale": "log",
   "format": "sci",
-  "source": {"name": "Epoch AI", "dataset": "Data on AI models (Notable and Frontier AI models)", "url": "https://epoch.ai/data/ai-models", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 2026-12-11."},
-  "fetched": "2026-12-11",
+  "source": {"name": "Epoch AI", "dataset": "Data on AI models (Notable and Frontier AI models)", "url": "https://epoch.ai/data/ai-models", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 2026-12-21."},
+  "fetched": "2026-12-21",
   "points": [
     {"d": "2010-09-26", "v": 6400000.0, "label": "RNN LM", "org": "Johns Hopkins University", "frontier": true},
     {"d": "2011-06-19", "v": 5650000.0, "label": "Vector Space Model", "org": "Stanford University", "frontier": false},
@@ -277,8 +277,11 @@
     {"d": "2026-07-15", "v": 45000000000000.0, "label": "Inkling", "org": "Thinking Machines", "frontier": false},
     {"d": "2026-08-20", "v": 30000000000000.0, "label": "GLM-5.3-Flash", "org": "Z.ai (Zhipu AI)", "frontier": false},
     {"d": "2026-09-09", "v": 45000000000000.0, "label": "DeepSeek V4.1 Flash", "org": "DeepSeek", "frontier": false},
+    {"d": "2026-10-15", "v": 50000000000000.0, "label": "MAI-Base-2", "org": "Microsoft", "frontier": false},
     {"d": "2026-10-17", "v": 45000000000000.0, "label": "DeepSeek V4.1 Flash 1017", "org": "DeepSeek", "frontier": false},
-    {"d": "2026-11-05", "v": 12550000000000.0, "label": "Inkling 2 Small", "org": "Thinking Machines", "frontier": false}
+    {"d": "2026-11-05", "v": 12550000000000.0, "label": "Inkling 2 Small", "org": "Thinking Machines", "frontier": false},
+    {"d": "2026-12-17", "v": 30000000000000.0, "label": "Mistral 5 Flash Preview", "org": "Mistral AI, Nvidia", "frontier": false},
+    {"d": "2026-12-17", "v": 21000000000000.0, "label": "Mistral 5 Nano Preview", "org": "Mistral AI, Nvidia", "frontier": false}
   ],
   "series": [],
   "trend": {
@@ -288,9 +291,9 @@
     "per_year": 3.43,
     "doubling_months": 6.7,
     "r2": 0.85,
-    "line": [["2018-01-01", 4706000000.0], ["2028-11-05", 3013000000000000.0]]
+    "line": [["2018-01-01", 4706000000.0], ["2028-12-17", 3472000000000000.0]]
   },
   "milestones": [],
-  "headline": {"value": "3.4×", "text": "more training data for frontier language models every year", "latest": {"label": "Inkling", "v": 45000000000000.0, "d": "2026-07-15"}},
+  "headline": {"value": "3.4×", "text": "more training data for frontier language models every year", "latest": {"label": "MAI-Base-2", "v": 50000000000000.0, "d": "2026-10-15"}},
   "notes": "Pre-trained language and multimodal-language models only; fine-tunes are left out because Epoch records only their fine-tuning data. Epoch records recent models in tokens and some older ones in words (about 0.75 words per token), which is small next to the orders-of-magnitude growth. Many recent frontier labs no longer disclose dataset size."
 }

@@ -8,8 +8,8 @@
   "axis_label": "Training compute (FLOP)",
   "scale": "log",
   "format": "sci",
-  "source": {"name": "Epoch AI", "dataset": "Data on AI models (Notable and Frontier AI models)", "url": "https://epoch.ai/data/ai-models", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 2026-12-11."},
-  "fetched": "2026-12-11",
+  "source": {"name": "Epoch AI", "dataset": "Data on AI models (Notable and Frontier AI models)", "url": "https://epoch.ai/data/ai-models", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "citation": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 2026-12-21."},
+  "fetched": "2026-12-21",
   "points": [
     {"d": "2010-05-13", "v": 350000000000000.0, "label": "Feedforward NN", "org": "University of Montreal / Université de Montréal", "frontier": false},
     {"d": "2010-06-13", "v": 1080000000000000.0, "label": "iCCCP", "org": "Massachusetts Institute of Technology (MIT)", "frontier": false},
@@ -509,7 +509,9 @@
     {"d": "2026-10-15", "v": 2.4e+25, "label": "MAI-Base-2", "org": "Microsoft", "frontier": false},
     {"d": "2026-10-17", "v": 4.32e+24, "label": "DeepSeek V4.1 Flash 1017", "org": "DeepSeek", "frontier": false},
     {"d": "2026-11-04", "v": 4.837e+24, "label": "Ripple-65B Preview", "org": "Ricursive Intelligence", "frontier": false},
-    {"d": "2026-11-05", "v": 2.134e+23, "label": "Inkling 2 Small", "org": "Thinking Machines", "frontier": false}
+    {"d": "2026-11-05", "v": 2.134e+23, "label": "Inkling 2 Small", "org": "Thinking Machines", "frontier": false},
+    {"d": "2026-12-17", "v": 4.34e+24, "label": "Mistral 5 Flash Preview", "org": "Mistral AI, Nvidia", "frontier": false},
+    {"d": "2026-12-17", "v": 8.44e+23, "label": "Mistral 5 Nano Preview", "org": "Mistral AI, Nvidia", "frontier": false}
   ],
   "series": [],
   "trend": {
@@ -519,7 +521,7 @@
     "per_year": 4.93,
     "doubling_months": 5.2,
     "r2": 0.94,
-    "line": [["2018-01-01", 1.362e+21], ["2028-11-05", 4.413e+28]]
+    "line": [["2018-01-01", 1.362e+21], ["2028-12-17", 5.302e+28]]
   },
   "milestones": [
     {"label": "10²⁷ FLOP", "v": 1e+27, "eta": "2026-06", "note": "The trend line passed this level, but no model in Epoch's data has reached it yet"},

@@ -1,19 +1,23 @@
 {
   "id": "s-6d7f51d51a1d",
   "slug": "openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "title": "OpenAI loosens model restrictions for cybersecurity professionals",
   "date": "2026-12-21T21:35:40Z",
   "category": "security",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is easing model restrictions for cybersecurity professionals after receiving complaints from enterprise customers, according to TechCrunch. The company also introduced a new cybersecurity model built to help defenders patch vulnerabilities faster.",
+  "key_points": [
+    "OpenAI responded to enterprise complaints by relaxing restrictions for security workers",
+    "The company released a dedicated cybersecurity model",
+    "The new model is intended to help defenders patch systems more rapidly"
+  ],
+  "why_it_matters": "Relaxed guardrails and specialized models could let security teams use AI more effectively to find and fix flaws.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Giving cybersecurity professionals broader model access supports defensive security work",
+    "score": 20,
+    "why": "Dedicated AI tools help cybersecurity defenders patch vulnerable systems more quickly.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:53:03Z"
 }

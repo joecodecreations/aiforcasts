@@ -1,20 +1,23 @@
 {
   "id": "s-73ecc1a3f729",
   "slug": "deepseek-prices-may-be-causing-anthropic-to-influence-government",
-  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "title": "DeepSeek pricing may be pushing Anthropic to seek government regulation",
   "date": "2026-12-22T02:18:16Z",
   "category": "policy",
   "tags": [
     "deepseek",
-    "anthropic"
+    "anthropic",
+    "mutable.cc"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An article published on mutable.cc argues that competitive pricing from DeepSeek may be motivating Anthropic to try to influence government regulations.",
+  "key_points": [
+    "DeepSeek's pricing may be influencing Anthropic's regulatory stance, according to mutable.cc"
+  ],
+  "why_it_matters": "Competitive pricing pressure between AI labs could shape how companies lobby for government rules.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Allegations of regulatory capture suggest incumbent labs may use policy to stifle cheaper competition",
+    "score": -15,
+    "why": "Labs lobbying for regulation in response to cheaper rivals could entrench market power and limit competition.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:52:56Z"
 }

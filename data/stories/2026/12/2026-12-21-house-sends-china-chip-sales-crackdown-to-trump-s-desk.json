@@ -3,19 +3,25 @@
   "slug": "house-sends-china-chip-sales-crackdown-to-trump-s-desk",
   "title": "House sends China chip sales crackdown to Trump's desk",
   "date": "2026-12-21T21:34:59Z",
-  "category": "hardware",
+  "category": "policy",
   "tags": [
+    "us house",
+    "us senate",
     "china",
-    "donald-trump",
-    "nvidia"
+    "nvidia",
+    "trump"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The US House voted 331-0 on Monday to approve legislation restricting China from obtaining advanced AI chips, sending the bill to President Trump after unanimous Senate passage, according to Axios. Lawmakers moved to tighten export rules following the Nvidia scandal. The vote reflects bipartisan concern in Congress over how the Trump administration has managed export policy for sensitive AI hardware.",
+  "key_points": [
+    "The House approved the chip export bill in a 331-0 vote on Monday",
+    "The Senate had already passed the measure unanimously",
+    "The legislation follows the Nvidia scandal and bipartisan concerns over export policy"
+  ],
+  "why_it_matters": "Congress is asserting direct authority over AI chip exports, which could tighten restrictions on hardware makers selling to China.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Tighter chip export restrictions heighten geopolitical tensions and constrain global AI hardware supply",
+    "side": "good",
+    "score": 5,
+    "why": "Bipartisan legislative oversight strengthens accountability over sensitive AI chip export rules.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +48,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:53:03Z"
 }

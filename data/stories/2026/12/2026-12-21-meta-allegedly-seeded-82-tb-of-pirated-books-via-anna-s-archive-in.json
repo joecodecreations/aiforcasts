@@ -1,19 +1,25 @@
 {
   "id": "s-89d6e81a2452",
   "slug": "meta-allegedly-seeded-82-tb-of-pirated-books-via-anna-s-archive-in",
-  "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+  "title": "Meta accused of seeding 82 TB of pirated books via Anna's Archive",
   "date": "2026-12-21T22:00:36Z",
-  "category": "companies",
+  "category": "legal",
   "tags": [
-    "meta"
+    "meta",
+    "facebook",
+    "anna's archive",
+    "tom's hardware"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Meta, the parent company of Facebook, faces accusations that it seeded 82 TB of pirated books through the piracy repository Anna's Archive, according to Tom's Hardware. The report ties the allegations to ongoing AI-related challenges at the company.",
+  "key_points": [
+    "Meta is accused of seeding 82 TB of pirated books through Anna's Archive",
+    "Tom's Hardware links the allegations to continuing AI-related issues for the Facebook parent company"
+  ],
+  "why_it_matters": "Allegations of distributing pirated books raise legal and copyright risks for AI companies collecting large training datasets.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Alleged large-scale book piracy by Meta highlights copyright violations and unethical data practices in AI training",
+    "score": -35,
+    "why": "Alleged large-scale distribution of pirated books points to copyright violations in AI data gathering.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:52:56Z"
 }

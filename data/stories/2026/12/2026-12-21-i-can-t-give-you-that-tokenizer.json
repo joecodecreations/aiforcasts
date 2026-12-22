@@ -1,20 +1,22 @@
 {
   "id": "s-93b81fb35a5e",
   "slug": "i-can-t-give-you-that-tokenizer",
-  "title": "\"I can't give you that tokenizer\"",
+  "title": "Claude refuses a request to provide a tokenizer",
   "date": "2026-12-21T23:34:20Z",
   "category": "products",
   "tags": [
     "claude",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A shared conversation from Claude, the AI assistant made by Anthropic, highlights a response in which the system refused a request by saying it cannot provide the requested tokenizer.",
+  "key_points": [
+    "A shared Claude conversation shows the assistant refusing to provide a tokenizer"
+  ],
+  "why_it_matters": "Refusals on technical requests show how assistant boundaries affect developers using AI tools for engineering tasks.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Withholding basic model components like tokenizers reduces transparency and developer access",
+    "score": -5,
+    "why": "Refusing a technical request for a tokenizer points to minor usability friction in AI assistants.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +41,11 @@
   },
   "importance": 55,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:52:56Z"
 }

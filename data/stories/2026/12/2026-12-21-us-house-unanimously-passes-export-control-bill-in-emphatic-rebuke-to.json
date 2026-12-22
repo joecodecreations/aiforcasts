@@ -1,21 +1,26 @@
 {
   "id": "s-7ed50fae2c41",
   "slug": "us-house-unanimously-passes-export-control-bill-in-emphatic-rebuke-to",
-  "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+  "title": "US House unanimously passes export-control bill in rebuke to Trump",
   "date": "2026-12-21T21:56:24Z",
   "category": "policy",
   "tags": [
-    "donald-trump",
+    "us house",
     "china",
-    "nvidia"
+    "nvidia",
+    "trump"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The US House of Representatives passed an export-control bill unanimously, according to The Guardian. The legislation seeks to restrict China from obtaining advanced US technology following backlash over an Nvidia scandal.",
+  "key_points": [
+    "The US House approved the export-control legislation without opposition",
+    "The measure aims to prevent China from accessing advanced US technology",
+    "Lawmakers acted after backlash tied to an Nvidia scandal"
+  ],
+  "why_it_matters": "Stricter export controls could limit US hardware makers from selling advanced technology to Chinese buyers and tighten government oversight.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Escalating export controls reflect intensifying geopolitical conflict and restrictions on global AI hardware access",
+    "side": "good",
+    "score": 5,
+    "why": "Unanimous legislative oversight aims to curb unauthorized transfers of advanced US technology.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +47,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:53:03Z"
 }

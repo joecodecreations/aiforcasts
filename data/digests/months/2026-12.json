@@ -1,66 +1,69 @@
 {
   "month": "2026-12",
-  "title": "AI news in December 2026: Claude Opus 5.6 and Claude Sonnet 5.6 System Card",
-  "intro": "In December 2026, AIForcasts tracked 518 stories about artificial intelligence. The busiest areas were Security (61), Apps & Agents (57) and Open Source (51). The month's top stories: Claude Opus 5.6 and Claude Sonnet 5.6 System Card; Google releases Nano Banana 3 image model with transparency support; OpenAI launches GPT-6.3 Astra with native audio, video and lower task costs; Mistral 5 Flash and Nano.",
+  "title": "OpenAI ships GPT-6.3 Astra as Google launches Nano Banana 3 and Gemini Helium",
+  "intro": "In December 2026, major labs released new flagship and multimodal systems while expanding into science, security, and everyday agent workflows. OpenAI introduced GPT-6.3 Astra for demanding work, adding a day-long persistent mode alongside audio and video handling, and also launched GPT-Live-1.2 and Skydive for Mac control. Google and Google DeepMind answered with the Nano Banana 3 image model, Gemini Helium for routine agent tasks, Gemini Live 1, Gemini Live Duplex 1, Gemini Decision 2, and Lyria 4 for music. Outside those labs, Mistral AI released Mistral 5 Flash with a 1M token context window alongside Nano, while Amazon, DeepSeek, Cohere, and Kimi shipped new fast or open-weight models. Beyond model releases, Google agreed to pay $1 billion and let U.S. schools opt out of AI mode in Search to settle with the FTC. Anthropic launched Claude Conjectures with up to $100 million in biology grants and tightened safeguards on its next Opus model, while labs and researchers also confronted AI-driven cyberattacks, 4,980 fake agent skills, and post-quantum cryptography.",
   "themes": [
     {
-      "name": "Models & Releases",
+      "name": "Flagship and real-time multimodal models",
       "story_ids": [
-        "s-cd8a3e583269",
         "s-babec62046a1",
         "s-a0beaac744c1",
+        "s-057414f2b5dc",
+        "s-943cb21e642c",
+        "s-3aeade938fba",
+        "s-ae32fbd774cb",
+        "s-ee9a46c1cdca"
+      ]
+    },
+    {
+      "name": "Fast and open-weight agent models",
+      "story_ids": [
         "s-4f282129605c",
         "s-fb9ba942e81c",
-        "s-057414f2b5dc"
+        "s-547eb3e54a83",
+        "s-cbf4bdeb4754",
+        "s-2fab1b5d17b3",
+        "s-cf9e7f8b7e08",
+        "s-d7c31a933606",
+        "s-a309e17eedca"
       ]
     },
     {
-      "name": "Security",
+      "name": "AI tools for science and biology",
+      "story_ids": [
+        "s-6c6bf9729b70",
+        "s-50a40c75ee0d",
+        "s-161319e6b534",
+        "s-309d0c9ecfc1",
+        "s-15bdad2e1628"
+      ]
+    },
+    {
+      "name": "Cybersecurity, cryptography, and safety safeguards",
       "story_ids": [
         "s-6d1aade10c4e",
+        "s-53dcdd769bcd",
         "s-cf520d8e4c13",
         "s-4474ad40f155",
-        "s-97eeb16efc6f",
-        "s-9e5d683e023b",
-        "s-28b623dd60bf"
+        "s-69aa693c4a92",
+        "s-e28c0645ad00",
+        "s-64dacc568130",
+        "s-97eeb16efc6f"
       ]
     },
     {
-      "name": "Apps & Agents",
+      "name": "Agent products, regulation, and industry impact",
       "story_ids": [
+        "s-9416cef38355",
         "s-250fe17bbcbb",
         "s-14fd495f21ac",
         "s-5e0b8e738453",
-        "s-00183b004892",
-        "s-ee15c5b8f713",
-        "s-2ced144ca303"
-      ]
-    },
-    {
-      "name": "Open Source",
-      "story_ids": [
-        "s-5a77f8cdd42c",
-        "s-2fab1b5d17b3",
-        "s-d7c31a933606",
-        "s-a309e17eedca",
-        "s-293a93e68933",
-        "s-eccf946fc529"
-      ]
-    },
-    {
-      "name": "Company Announcements",
-      "story_ids": [
-        "s-f63c4d8b71c5",
-        "s-c8674f293dc3",
-        "s-35e85e644809",
-        "s-ee664cb86545",
-        "s-61da5091a3f2",
-        "s-3693af3a2655"
+        "s-bb3d53942d34",
+        "s-e76431827bf2"
       ]
     }
   ],
   "top": [
-    "s-cd8a3e583269",
     "s-babec62046a1",
     "s-a0beaac744c1",
     "s-4f282129605c",
@@ -68,9 +71,15 @@
     "s-6d1aade10c4e",
     "s-9416cef38355",
     "s-057414f2b5dc",
+    "s-6c6bf9729b70",
     "s-50a40c75ee0d",
     "s-547eb3e54a83"
   ],
-  "ai": null,
-  "updated": "2026-12-22T11:58:54Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:55:16Z",
+    "version": "dig-v1"
+  },
+  "updated": "2026-12-22T17:55:16Z"
 }

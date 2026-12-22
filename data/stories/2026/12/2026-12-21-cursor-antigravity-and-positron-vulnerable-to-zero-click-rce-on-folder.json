@@ -5,15 +5,23 @@
   "date": "2026-12-21T21:46:34Z",
   "category": "security",
   "tags": [
-    "cursor"
+    "cursor",
+    "antigravity",
+    "positron",
+    "vs code",
+    "pluto security"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cursor, Antigravity and Positron contain a zero-click remote code execution flaw triggered when a user opens a folder, according to Pluto Security. Although VS Code patched the issue a month earlier, the forked AI coding editors had not integrated the update.",
+  "key_points": [
+    "Opening a folder in Cursor, Antigravity or Positron can execute attacker code",
+    "VS Code resolved the underlying vulnerability a month earlier",
+    "The forked AI editors did not pull in the upstream security patch"
+  ],
+  "why_it_matters": "Developers using forked AI coding tools face severe security risks when maintainers lag behind upstream patches.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Critical zero-click remote code execution vulnerabilities expose users of popular AI coding editors to attack",
+    "score": -40,
+    "why": "Zero-click remote code execution flaws in popular coding tools expose developers to attacks.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:53:03Z"
 }

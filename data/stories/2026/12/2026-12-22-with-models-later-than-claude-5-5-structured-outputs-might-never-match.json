@@ -5,15 +5,19 @@
   "date": "2026-12-22T01:24:01Z",
   "category": "models",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude 5.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic warns that models released after Claude 5.5 may produce structured outputs that fail to conform to a requested schema. According to Anthropic, developers should check for the schema_enforcement_failed stop reason, build recovery paths, and verify that their error handling works as expected.",
+  "key_points": [
+    "Anthropic says models newer than Claude 5.5 may return structured outputs that do not follow a schema",
+    "Developers are advised to watch for the schema_enforcement_failed stop reason and test recovery logic"
+  ],
+  "why_it_matters": "Applications relying on strict schema compliance from newer Anthropic models will need explicit fallback handling to avoid breaking when structured output enforcement fails.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Reliability regressions in structured outputs make newer models harder to use dependably in software",
+    "score": -5,
+    "why": "Less reliable schema compliance in newer models can break downstream software unless developers add extra error handling.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T11:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T17:52:56Z"
 }

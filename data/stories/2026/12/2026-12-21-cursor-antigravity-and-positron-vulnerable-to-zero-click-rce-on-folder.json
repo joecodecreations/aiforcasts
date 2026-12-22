@@ -1,0 +1,38 @@
+{
+  "id": "s-36e4185433d9",
+  "slug": "cursor-antigravity-and-positron-vulnerable-to-zero-click-rce-on-folder",
+  "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+  "date": "2026-12-21T21:46:34Z",
+  "category": "security",
+  "tags": [
+    "cursor"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "publisher": "Pluto Security",
+      "date": "2026-12-21T21:46:34Z"
+    }
+  ],
+  "image": {
+    "url": "https://pluto.security/wp-content/uploads/2026/12/blog.png",
+    "alt": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+    "credit": "Pluto Security"
+  },
+  "signals": {
+    "hn_id": "50997945",
+    "hn_points": 64,
+    "hn_comments": 6,
+    "feed_ids": [],
+    "description": "Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix."
+  },
+  "importance": 29,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-22T11:23:01Z"
+}

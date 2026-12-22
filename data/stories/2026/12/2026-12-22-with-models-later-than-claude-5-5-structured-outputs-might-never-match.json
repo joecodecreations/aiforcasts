@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -15,
+    "why": "Reliability regressions in structured outputs make newer models harder to use dependably in software",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",

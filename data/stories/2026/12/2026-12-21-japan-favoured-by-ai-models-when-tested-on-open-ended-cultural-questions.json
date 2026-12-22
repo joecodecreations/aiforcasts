@@ -1,17 +1,23 @@
 {
   "id": "s-5e5f07dcdb1a",
   "slug": "japan-favoured-by-ai-models-when-tested-on-open-ended-cultural-questions",
-  "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+  "title": "AI models favored Japan in tests on open-ended cultural questions",
   "date": "2026-12-21T16:49:21Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "cardiff",
+    "japan"
+  ],
+  "summary": "AI models favored Japan when they were tested on open-ended cultural questions, according to Cardiff. The reported preference showed up in how the models answered those questions.",
+  "key_points": [
+    "Cardiff reports that AI models favored Japan on cultural questions",
+    "The questions used in the test were open-ended"
+  ],
+  "why_it_matters": "People using models for cultural questions may see answers that favor Japan, Cardiff reported.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Testing reveals cultural bias in AI models favoring one country on open-ended questions",
+    "score": -20,
+    "why": "Models favored Japan when answering open-ended cultural questions",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-21T23:22:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-22T11:56:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T11:56:37Z"
 }

@@ -1,19 +1,25 @@
 {
   "id": "s-e28c0645ad00",
   "slug": "nearly-5-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a",
-  "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+  "title": "JFrog links 4,980 fake skills on skills.sh to a Windows infostealer",
   "date": "2026-12-21T12:29:54Z",
   "category": "security",
   "tags": [
-    "agent-skills"
+    "jfrog",
+    "windows"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "JFrog links at least 4,980 fake skills for AI agents to a Windows infostealer campaign on skills.sh. The Hacker News reported the figure as nearly 5,000 entries pushed up the site's rankings. JFrog says no victims are known.",
+  "key_points": [
+    "JFrog ties at least 4,980 fake agent skills to the campaign",
+    "The skills on skills.sh were used to spread a Windows infostealer",
+    "No victims of the campaign are known",
+    "The Hacker News put the count at nearly 5,000"
+  ],
+  "why_it_matters": "People who install agent skills from skills.sh could pick up a Windows infostealer, JFrog found, though no victims are known.",
   "outlook": {
     "side": "bad",
-    "score": -75,
-    "why": "Thousands of malicious AI agent skills abuse rankings to distribute Windows infostealer malware",
+    "score": -60,
+    "why": "Fake skills on skills.sh were tied to a Windows infostealer",
     "by": "ai"
   },
   "sources": [
@@ -46,6 +52,11 @@
   },
   "importance": 60,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T23:22:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-22T11:56:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T11:56:37Z"
 }

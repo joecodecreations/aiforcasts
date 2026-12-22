@@ -3,17 +3,22 @@
   "slug": "gpt-ada-helps-physicists-make-progress-on-decades-old-problems",
   "title": "GPT-Ada helps physicists make progress on decades-old problems",
   "date": "2026-12-21T06:00:00Z",
-  "category": "models",
+  "category": "science",
   "tags": [
-    "gpt"
+    "openai",
+    "gpt-ada",
+    "standard model"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Physicists used OpenAI's GPT-Ada model to advance work on long-standing theoretical challenges, according to OpenAI. Across 2 preprints, researchers detailed how the model aided in modeling an accelerating universe and brought real-time simulation of the Standard Model closer.",
+  "key_points": [
+    "Researchers published 2 preprints detailing physics work assisted by OpenAI's GPT-Ada",
+    "The model helped with modeling an accelerating universe and advancing real-time Standard Model simulations"
+  ],
+  "why_it_matters": "The preprints show frontier AI models beginning to assist researchers with complex theoretical physics and large-scale scientific simulations.",
   "outlook": {
     "side": "good",
-    "score": 70,
-    "why": "AI model helps physicists make progress on long-standing scientific problems",
+    "score": 45,
+    "why": "AI assisting physicists on long-standing problems points toward faster scientific discovery.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 75,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T23:22:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T11:52:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T11:52:28Z"
 }

@@ -1,17 +1,21 @@
 {
   "id": "s-d4ba9351ec99",
   "slug": "epic-games-prohibits-ai-models-to-train-on-their-content",
-  "title": "Epic Games Prohibits AI Models to Train on Their Content",
+  "title": "Epic Games prohibits AI models from training on its content",
   "date": "2026-12-21T09:38:13Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "legal",
+  "tags": [
+    "epic games"
+  ],
+  "summary": "Epic Games has barred AI models from using its content for training, according to a notice published on legal.epicgames.com. The policy restricts model developers from ingesting Epic Games material.",
+  "key_points": [
+    "Epic Games banned AI training on its content, according to legal.epicgames.com"
+  ],
+  "why_it_matters": "The restriction limits the datasets available to AI developers and reflects ongoing efforts by content owners to control how their work is used in training.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Content training ban reflects ongoing friction and concern over unauthorized AI data use",
+    "side": "good",
+    "score": 5,
+    "why": "Clearer training boundaries help content creators retain control over how their work is used.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-21T23:22:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T11:52:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T11:52:28Z"
 }

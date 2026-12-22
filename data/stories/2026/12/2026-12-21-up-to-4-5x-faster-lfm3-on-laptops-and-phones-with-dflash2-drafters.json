@@ -1,19 +1,25 @@
 {
   "id": "s-a1a890e0b687",
   "slug": "up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-drafters",
-  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "title": "Liquid AI reports up to 4.5x faster LFM3 on laptops and phones with DFlash2",
   "date": "2026-12-21T18:12:39Z",
   "category": "open-source",
   "tags": [
-    "hugging-face"
+    "liquid ai",
+    "lfm3",
+    "dflash2",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Liquid AI published a blog post on Hugging Face describing how DFlash2 drafters can run its LFM3 model up to 4.5x faster on laptops and phones.",
+  "key_points": [
+    "Liquid AI shared a post on Hugging Face detailing speed gains for LFM3",
+    "Using DFlash2 drafters speeds up LFM3 by up to 4.5x on laptops and phones"
+  ],
+  "why_it_matters": "Faster on-device inference lets developers run capable models locally on consumer laptops and phones.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Faster local model inference on laptops and phones expands accessible, efficient open-source AI",
+    "score": 20,
+    "why": "Faster local execution on consumer devices makes AI more accessible and less dependent on cloud servers.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 24,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T23:22:49Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T11:52:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T11:52:43Z"
 }

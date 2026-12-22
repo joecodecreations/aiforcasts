@@ -1,19 +1,25 @@
 {
   "id": "s-6c6bf9729b70",
   "slug": "openai-voyager",
-  "title": "OpenAI Voyager",
+  "title": "OpenAI starts Voyager and limits GPT-Ada to select partners",
   "date": "2026-12-21T13:58:01Z",
   "category": "companies",
   "tags": [
-    "openai"
+    "openai",
+    "voyager",
+    "gpt-ada"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI has started Voyager, a program that lets companies and researchers use what it calls coming jumps in AI capability on longstanding problems. The Decoder reports that OpenAI is keeping its new GPT-Ada research model for chosen Voyager partners only.",
+  "key_points": [
+    "Voyager is a new OpenAI program for companies and researchers",
+    "OpenAI says the access is meant for longstanding problems",
+    "The Decoder says GPT-Ada is limited to select Voyager partners"
+  ],
+  "why_it_matters": "Researchers and companies outside Voyager may not receive OpenAI's GPT-Ada model.",
   "outlook": {
-    "side": "good",
-    "score": 15,
-    "why": "Routine product or research initiative announcement from OpenAI with no reported harm",
+    "side": "bad",
+    "score": -15,
+    "why": "A new research model is limited to select Voyager partners",
     "by": "ai"
   },
   "sources": [
@@ -47,6 +53,11 @@
   },
   "importance": 87,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-21T23:22:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-22T11:56:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T11:56:37Z"
 }

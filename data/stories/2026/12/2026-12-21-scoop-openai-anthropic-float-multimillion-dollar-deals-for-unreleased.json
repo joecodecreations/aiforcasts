@@ -1,20 +1,25 @@
 {
   "id": "s-09cc8e52a25b",
   "slug": "scoop-openai-anthropic-float-multimillion-dollar-deals-for-unreleased",
-  "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+  "title": "OpenAI and Anthropic propose multimillion-dollar deals for unreleased AI",
   "date": "2026-12-21T13:45:22Z",
-  "category": "companies",
+  "category": "funding",
   "tags": [
     "openai",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI and Anthropic have discussed selling partners access to unreleased frontier models that they say bring new capabilities, Axios reported, citing sources. Some businesses view those offers as coercive. Some talks reached nine-figure sums, with terms that differ by partner and usage, and The Decoder describes the access as exclusive.",
+  "key_points": [
+    "Sources told Axios the labs floated access to unreleased models",
+    "Some potential partners saw the proposals as coercive",
+    "Some discussions reached nine-figure, partner-specific deal terms",
+    "The Decoder says the floated access would be exclusive"
+  ],
+  "why_it_matters": "Companies may face coercive nine-figure offers for frontier models that are still unreleased.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Nine-figure deals for exclusive access to unreleased frontier models risk concentrating AI power among wealthy buyers",
+    "score": -40,
+    "why": "Sources describe coercive, exclusive deals for unreleased models",
     "by": "ai"
   },
   "sources": [
@@ -48,6 +53,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-21T23:22:49Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-22T11:56:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T11:56:37Z"
 }

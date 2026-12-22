@@ -10,7 +10,12 @@
   "summary": null,
   "key_points": [],
   "why_it_matters": null,
-  "outlook": null,
+  "outlook": {
+    "side": "bad",
+    "score": -65,
+    "why": "Critical zero-click remote code execution vulnerabilities expose users of popular AI coding editors to attack",
+    "by": "ai"
+  },
   "sources": [
     {
       "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",

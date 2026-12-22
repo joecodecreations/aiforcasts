@@ -1,17 +1,23 @@
 {
   "id": "s-520c04e3cccb",
   "slug": "are-we-in-the-middle-of-the-next-crypto-war",
-  "title": "Are we in the middle of the next crypto war?",
+  "title": "AI lab restrictions on cryptanalysis spark backlash from US cryptographers",
   "date": "2026-12-22T15:00:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "united states"
+  ],
+  "summary": "Major AI labs have recently placed new limits on cryptanalysis, drawing criticism from American cryptographers, according to TechCrunch. Many in the field view the restrictions as a new chapter in a long-running dispute over control of encryption.",
+  "key_points": [
+    "Major AI labs recently introduced new restrictions on cryptanalysis",
+    "The limits have drawn backlash from the American cryptography community",
+    "Observers compare the dispute to earlier battles over who controls encryption"
+  ],
+  "why_it_matters": "Limits on AI-assisted cryptanalysis could hinder security researchers who rely on these tools to test and strengthen encryption systems.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Framing current policy tensions as a new crypto war points to risks around encryption and surveillance",
+    "score": -15,
+    "why": "Restrictions on cryptanalysis risk hampering defensive security research and reigniting disputes over encryption control.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T17:23:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T23:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T23:52:55Z"
 }

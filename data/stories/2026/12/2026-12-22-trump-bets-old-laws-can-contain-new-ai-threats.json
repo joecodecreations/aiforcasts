@@ -5,15 +5,20 @@
   "date": "2026-12-22T17:12:23Z",
   "category": "policy",
   "tags": [
-    "donald-trump"
+    "trump",
+    "washington"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "President Trump's AI task force has urged federal agencies to rely on existing statutes to counter artificial intelligence risks, according to Axios. The push comes as Washington faces growing demands to enact new legislation. Axios notes that AI has lowered barriers to financial theft, child exploitation, and attacks on critical infrastructure, while raising difficult questions about legal accountability.",
+  "key_points": [
+    "President Trump's AI task force told federal agencies to apply existing laws to AI threats",
+    "Washington is facing increasing pressure to pass new artificial intelligence legislation",
+    "Axios highlights AI-assisted financial theft, child exploitation, and critical infrastructure attacks as key dangers"
+  ],
+  "why_it_matters": "Federal regulators and AI companies may face enforcement under existing statutes rather than waiting for Congress to pass dedicated AI legislation.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Relying on existing laws rather than updated rules may leave novel AI threats inadequately addressed",
+    "score": -15,
+    "why": "Relying on existing laws may struggle to curb AI-enabled fraud, child exploitation, and infrastructure attacks.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T17:23:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T23:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T23:52:55Z"
 }

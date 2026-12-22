@@ -1,15 +1,18 @@
 {
   "date": "2026-12-21",
-  "title": "OpenAI starts Voyager for GPT-Ada partners as JFrog links 4,980 fake skills",
-  "intro": "OpenAI has started Voyager, a program that limits access to its new GPT-Ada research model to select partners working on longstanding problems. OpenAI also reported that physicists used GPT-Ada across 2 preprints to model an accelerating universe and bring real-time simulation of the Standard Model closer. In security news, JFrog linked at least 4,980 fake AI agent skills on skills.sh to a Windows infostealer campaign, though no victims are known.",
+  "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 as OpenAI starts Voyager",
+  "intro": "Anthropic has shipped Claude Opus 5.6 along with Claude Sonnet 5.6, adding stronger spatial reasoning and computer use while introducing cryptography restrictions, and AWS made both models available. OpenAI also launched its Voyager program, reserving the new GPT-Ada research model for selected partners as physicists used it across 2 preprints. In security news, JFrog tied 4,980 fake AI agent skills on skills.sh to a Windows infostealer campaign, with no known victims.",
   "top": [
+    "s-cd8a3e583269",
     "s-6c6bf9729b70",
     "s-161319e6b534",
     "s-f63c4d8b71c5",
-    "s-e28c0645ad00",
-    "s-61da5091a3f2"
+    "s-e28c0645ad00"
   ],
   "by_category": {
+    "models": [
+      "s-cd8a3e583269"
+    ],
     "companies": [
       "s-6c6bf9729b70",
       "s-f63c4d8b71c5",
@@ -39,17 +42,25 @@
     ],
     "security": [
       "s-e28c0645ad00",
+      "s-df811de4e4c4",
+      "s-36e4185433d9",
+      "s-6d7f51d51a1d",
+      "s-50c18b99e2fd",
       "s-b88e6503bb2d",
       "s-70218235729c"
     ],
     "legal": [
+      "s-89d6e81a2452",
       "s-d4ba9351ec99"
     ],
     "policy": [
       "s-eac6358bcb59",
       "s-a64fad56fc88",
+      "s-7ed50fae2c41",
+      "s-fac3ad5b6d62",
       "s-09dcaf8013de",
-      "s-d5dc1eecb88d"
+      "s-d5dc1eecb88d",
+      "s-6257b181a45c"
     ],
     "hardware": [
       "s-c475bf42f1f4",
@@ -68,6 +79,7 @@
       "s-eea8360e369a"
     ],
     "products": [
+      "s-93b81fb35a5e",
       "s-7a9108268539",
       "s-b2314f97e658",
       "s-5ee45df49d7e"
@@ -80,8 +92,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-22T17:54:02Z",
+    "at": "2026-12-22T23:56:51Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-22T17:54:02Z"
+  "updated": "2026-12-22T23:56:51Z"
 }

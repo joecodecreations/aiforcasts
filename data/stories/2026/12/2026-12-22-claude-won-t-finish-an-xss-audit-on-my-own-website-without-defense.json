@@ -1,19 +1,23 @@
 {
   "id": "s-6a204b9f7d4e",
   "slug": "claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense",
-  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "title": "Claude refuses to finish an XSS audit without Defense Access",
   "date": "2026-12-22T06:05:14Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude"
+    "claude",
+    "defense-access"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to comentr.com, Claude will not finish an XSS audit on a website the author says they own without Defense Access. The author says they wanted to check that site's security.",
+  "key_points": [
+    "Claude will not finish an XSS audit without Defense Access",
+    "The author says the audited website is their own"
+  ],
+  "why_it_matters": "Someone trying to audit their own website with Claude can be stopped without Defense Access.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Restrictive gating blocks legitimate developers from using AI for defensive security audits on their own sites",
+    "score": -15,
+    "why": "An XSS audit of a site the author owns is blocked without Defense Access",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T17:23:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-22T23:55:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T23:55:39Z"
 }

@@ -1,21 +1,25 @@
 {
   "id": "s-4df21df891e2",
   "slug": "ask-hn-where-did-you-move-to-from-claude-code",
-  "title": "Ask HN: Where did you move to from Claude Code",
+  "title": "Hacker News users discuss alternatives to Anthropic's Claude Code",
   "date": "2026-12-22T07:21:28Z",
   "category": "products",
   "tags": [
-    "claude",
-    "claude-code",
-    "anthropic"
+    "anthropic",
+    "claude code",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A paying Anthropic Max subscriber posted on Hacker News asking developers where they have migrated their agentic coding workflows after leaving Claude Code. The user said they had been satisfied with the subscription for the past year, but recent guardrail changes eroded their trust in the model's ability to write secure code. The post also asked about subscription versus per-token pricing and alternative coding harnesses.",
+  "key_points": [
+    "A year-long Anthropic Max subscriber asked Hacker News for alternatives to Claude Code",
+    "The user said recent guardrail changes reduced their trust in the model writing secure code",
+    "The discussion sought feedback on pricing models and agentic coding harnesses"
+  ],
+  "why_it_matters": "Changes to model guardrails can push developers to reevaluate their coding tools and switch to competing agentic platforms.",
   "outlook": {
-    "side": "good",
-    "score": 5,
-    "why": "Shows active competition and multiple alternatives available among AI coding tools",
+    "side": "bad",
+    "score": -10,
+    "why": "Guardrail changes are eroding developer trust in AI coding tools for secure software work.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 51,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T17:23:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T23:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T23:52:55Z"
 }

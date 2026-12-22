@@ -1,20 +1,27 @@
 {
   "id": "s-fd53a814b1e8",
   "slug": "show-hn-pi-claude-code-and-opencode-plugin-that-switches-when-you-hit",
-  "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+  "title": "Plugin for Pi, Claude Code and OpenCode switches after refusals",
   "date": "2026-12-22T03:39:25Z",
   "category": "open-source",
   "tags": [
-    "claude",
-    "claude-code"
+    "unrefuse",
+    "day50-dev",
+    "pi",
+    "claude-code",
+    "opencode"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to GitHub, day50-dev has a plugin called unrefuse for Pi, Claude Code and OpenCode. It switches on its own when a refusal comes up, and confirmation can be required first.",
+  "key_points": [
+    "unrefuse comes from the GitHub account day50-dev",
+    "It works with Pi, Claude Code and OpenCode",
+    "Switching after a refusal can require confirmation"
+  ],
+  "why_it_matters": "Users of Pi, Claude Code and OpenCode can let a plugin switch after a refusal, with a chance to confirm.",
   "outlook": {
-    "side": "good",
-    "score": 15,
-    "why": "An open-source plugin helps developers work around overly restrictive model refusals by switching providers",
+    "side": "bad",
+    "score": -20,
+    "why": "A plugin automatically switches after Pi, Claude Code or OpenCode refuses",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +46,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T17:23:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-22T23:55:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T23:55:39Z"
 }

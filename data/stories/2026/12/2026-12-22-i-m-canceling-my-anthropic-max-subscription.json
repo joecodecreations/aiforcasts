@@ -1,19 +1,24 @@
 {
   "id": "s-b441cd3bb972",
   "slug": "i-m-canceling-my-anthropic-max-subscription",
-  "title": "I'm canceling my Anthropic Max subscription",
+  "title": "User cancels Anthropic Max subscription over new domain restrictions",
   "date": "2026-12-22T07:34:38Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "anthropic max",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Hacker News announced the author's decision to cancel an Anthropic Max subscription. The user cited Anthropic's recent restrictions covering mathematics, research, biology, and security as the reason for stopping payments to the company.",
+  "key_points": [
+    "A Hacker News post detailed a subscriber's decision to cancel Anthropic Max",
+    "The user pointed to recent Anthropic restrictions on mathematics, research, biology, and security"
+  ],
+  "why_it_matters": "Tighter usage restrictions on technical domains can prompt paying subscribers to leave an AI provider.",
   "outlook": {
     "side": "bad",
     "score": -10,
-    "why": "Indicates user dissatisfaction with the value or experience of a paid AI subscription",
+    "why": "Broad restrictions on technical and scientific domains are frustrating paying users.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T17:23:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-22T23:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T23:52:55Z"
 }

@@ -5,15 +5,19 @@
   "date": "2026-12-22T03:33:41Z",
   "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "congress"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to kevinnbass.github.io, Anthropic has connections to people currently serving in Congress. The site walks through that network from the public record in 5 slides.",
+  "key_points": [
+    "Anthropic has ties to people now serving in Congress",
+    "The public-record account is presented in 5 slides"
+  ],
+  "why_it_matters": "The public record of Anthropic's ties to sitting members of Congress is laid out for anyone following AI policy.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Ties between sitting lawmakers and a major AI lab raise concentration-of-power and governance concerns",
+    "score": -20,
+    "why": "Public records are said to link Anthropic with sitting members of Congress",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T17:23:23Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-22T23:55:39Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-22T23:55:39Z"
 }

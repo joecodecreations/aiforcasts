@@ -1,20 +1,27 @@
 {
   "id": "s-69d81255c437",
   "slug": "how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai",
-  "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+  "title": "Stanford researcher uses Lean 4 to expose flaw in Anthropic's Claude Conjecture",
   "date": "2026-12-23T08:35:56Z",
   "category": "math",
   "tags": [
+    "stanford",
+    "tuomo kiiskinen",
+    "lean 4",
     "anthropic",
-    "claude"
+    "claude conjecture"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Stanford researcher Tuomo Kiiskinen used the Lean 4 proof assistant to formally verify his reading of Anthropic's first Claude Conjecture without conducting any laboratory experiments, according to The Decoder. By defining the word \"may\" in terms of epistemic possibility, Kiiskinen proved the claim through computation alone. His satirical proof highlights potential weaknesses in how AI-generated scientific hypotheses are framed.",
+  "key_points": [
+    "Tuomo Kiiskinen used Lean 4 to verify an interpretation of Anthropic's first Claude Conjecture",
+    "Defining \"may\" as epistemic possibility allowed verification through computation without any lab experiments",
+    "The satirical proof points to ambiguity risks in AI-generated hypotheses"
+  ],
+  "why_it_matters": "Loosely worded AI-generated hypotheses can be formally verified in trivial ways, complicating efforts to evaluate AI scientific claims.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Research shows AI-generated scientific hypotheses contain subtle reliability flaws",
+    "side": "good",
+    "score": 10,
+    "why": "Formal verification scrutiny helps expose flaws and tighten standards for AI-generated scientific claims.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +48,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T17:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T17:52:45Z"
 }

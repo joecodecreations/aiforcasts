@@ -1,17 +1,23 @@
 {
   "id": "s-1f2a872a86ba",
   "slug": "cloudflare-s-responsible-ai-page-stops-saying-they-don-t-train-llms-on",
-  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "title": "Cloudflare removes pledge not to train LLMs on customer data",
   "date": "2026-12-23T00:28:03Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "companies",
+  "tags": [
+    "cloudflare"
+  ],
+  "summary": "Cloudflare removed a statement from its Responsible AI page promising that it does not train large language models on customer data, according to a post on Hacker News. An archive.org snapshot from December 8 included the commitment that customers did not need to worry about their data being used for LLM training. By the following snapshot on December 15, that sentence was gone.",
+  "key_points": [
+    "Cloudflare's Responsible AI page previously stated it does not train LLMs itself",
+    "The statement appeared in a December 8 archive.org snapshot of the page",
+    "By December 15, the pledge regarding customer data and LLM training was removed"
+  ],
+  "why_it_matters": "Quiet changes to data-training commitments raise privacy and trust concerns for customers relying on cloud infrastructure providers.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Cloudflare removed its commitment not to train LLMs on user data, raising privacy concerns",
+    "score": -20,
+    "why": "Removing a public commitment against training models on customer data weakens transparency and user trust.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T17:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T17:52:45Z"
 }

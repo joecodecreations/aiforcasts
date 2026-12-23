@@ -1,19 +1,22 @@
 {
   "id": "s-c0efd3bb69fc",
   "slug": "an-update-on-openais-approach-to-safety-cases",
-  "title": "An update on OpenAI’s approach to safety cases",
+  "title": "An update on OpenAI's approach to safety cases",
   "date": "2026-12-22T12:00:00Z",
   "category": "safety",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI says it relies on safety cases when choosing whether a training run should begin or stop. The update describes how teams review alignment, containment, and monitoring.",
+  "key_points": [
+    "Safety cases gate the start and pause of training runs",
+    "Reviews cover alignment, containment, and monitoring"
+  ],
+  "why_it_matters": "Builders can see how OpenAI decides to start or pause a training run.",
   "outlook": {
     "side": "good",
     "score": 30,
-    "why": "Updating structured safety cases represents progress toward rigorous AI risk evaluation",
+    "why": "Safety cases guide whether OpenAI training runs start or pause",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 63,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T11:23:03Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T17:54:02Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T17:54:02Z"
 }

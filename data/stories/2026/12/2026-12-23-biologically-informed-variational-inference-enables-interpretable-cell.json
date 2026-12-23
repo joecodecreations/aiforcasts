@@ -1,17 +1,25 @@
 {
   "id": "s-fb6c09580b18",
   "slug": "biologically-informed-variational-inference-enables-interpretable-cell",
-  "title": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+  "title": "NetworkVI model integrates biological knowledge for single-cell analysis",
   "date": "2026-12-23T00:00:00Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "networkvi",
+    "nature",
+    "crispr"
+  ],
+  "summary": "Researchers Arnoldt et al. introduced NetworkVI, a deep learning model designed to integrate single-cell multi-omics data, according to Nature. By incorporating biological knowledge directly into its architecture, the model supports interpretable cell phenotyping and identifies immune cell substates, aging signatures and CRISPR perturbation effects.",
+  "key_points": [
+    "Arnoldt et al. developed NetworkVI to integrate single-cell multi-omics data using deep learning",
+    "The model builds biological knowledge into its architecture for interpretable cell phenotyping",
+    "NetworkVI uncovers immune cell substates, aging signatures and CRISPR perturbation effects"
+  ],
+  "why_it_matters": "Interpretable deep learning models that combine biological knowledge with multi-omics data can help researchers study cells and genetic perturbations more effectively.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "Biologically informed AI enables interpretable cell phenotyping and accelerates biological discovery",
+    "score": 35,
+    "why": "Interpretable AI models for single-cell biology can accelerate discovery in immunology, aging and genetics.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T17:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T17:52:45Z"
 }

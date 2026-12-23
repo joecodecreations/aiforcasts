@@ -1,17 +1,25 @@
 {
   "id": "s-e3abff9e46f6",
   "slug": "scoop-new-ai-breakthroughs-cut-encryption-s-survival-clock",
-  "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+  "title": "New AI breakthroughs shorten timeline to replace modern encryption",
   "date": "2026-12-23T10:20:06Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "axios",
+    "cryptography",
+    "encryption"
+  ],
+  "summary": "Senior security leaders are privately preparing for a scenario in which they have under 6 months to transition away from current encryption standards, according to Axios. Recent AI-assisted cryptography research is speeding up a migration timeline that many organizations were already finding difficult to meet. The shift leaves far less time than security teams previously expected.",
+  "key_points": [
+    "Security leaders are preparing to potentially replace modern encryption within 6 months",
+    "New AI-assisted cryptography research is compressing migration timelines for organizations",
+    "Many organizations were already struggling to meet earlier encryption transition schedules"
+  ],
+  "why_it_matters": "A much shorter window to replace modern encryption increases the risk that organizations fail to secure sensitive systems in time.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "AI breakthroughs accelerating the breakdown of encryption threaten global cybersecurity and data privacy",
+    "score": -45,
+    "why": "Faster AI-assisted threats to modern encryption could leave organizations exposed before they can migrate.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T17:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T17:52:45Z"
 }

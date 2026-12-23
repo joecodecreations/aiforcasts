@@ -3,17 +3,23 @@
   "slug": "china-reportedly-considering-rare-earth-export-ban-after-us-curbs-on-ai",
   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
   "date": "2026-12-23T10:23:24Z",
-  "category": "hardware",
+  "category": "policy",
   "tags": [
-    "china"
+    "china",
+    "us",
+    "rare earth",
+    "export controls"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "China is reportedly weighing an export ban on rare earth minerals in response to US restrictions on AI chips, according to The Guardian. The report notes that Beijing has previously shown readiness to use its control over critical minerals to counter tech curbs from Washington.",
+  "key_points": [
+    "China is reportedly considering restricting rare earth exports following US limits on AI chips",
+    "Beijing has demonstrated willingness to leverage its critical mineral dominance against Washington tech restrictions"
+  ],
+  "why_it_matters": "A ban on rare earth exports could disrupt hardware supply chains and escalate trade tensions between the US and China over AI chips.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Escalating US-China AI chip and rare earth export restrictions heighten geopolitical tension and supply chain disruption",
+    "score": -25,
+    "why": "Escalating trade restrictions on critical minerals and chips could disrupt global AI hardware supply chains.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T17:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T17:52:45Z"
 }

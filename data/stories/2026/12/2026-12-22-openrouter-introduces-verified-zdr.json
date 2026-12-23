@@ -1,19 +1,23 @@
 {
   "id": "s-3af358c9e889",
   "slug": "openrouter-introduces-verified-zdr",
-  "title": "OpenRouter Introduces \"Verified ZDR\"",
+  "title": "OpenRouter introduces Verified ZDR tier for Zero Data Retention",
   "date": "2026-12-22T20:33:31Z",
-  "category": "safety",
+  "category": "security",
   "tags": [
-    "openrouter"
+    "openrouter",
+    "verified zdr"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenRouter has launched Verified ZDR, a Zero Data Retention tier for model providers, according to the OpenRouter Blog. To qualify, providers must pass either a quarterly independent audit or a strict third-party risk management review.",
+  "key_points": [
+    "OpenRouter added a Verified ZDR tier for Zero Data Retention providers",
+    "Qualifying providers must pass quarterly independent audits or third-party risk reviews"
+  ],
+  "why_it_matters": "Audited Zero Data Retention options give organizations stronger assurance that prompts and outputs are not stored by third-party AI model providers.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Verified Zero Data Retention strengthens user privacy and data safety controls on OpenRouter",
+    "score": 20,
+    "why": "Independent audits for zero data retention strengthen user privacy and accountability among AI providers.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:52:42Z"
 }

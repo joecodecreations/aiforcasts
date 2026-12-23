@@ -1,20 +1,25 @@
 {
   "id": "s-bc5ac5f251f8",
   "slug": "google-got-gemini-back-to-the-frontier",
-  "title": "Google got Gemini back to the frontier",
+  "title": "Google details how it rebuilt Gemini post-training",
   "date": "2026-12-22T19:47:35Z",
   "category": "models",
   "tags": [
     "google",
-    "gemini"
+    "gemini",
+    "melvin johnson"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google's Melvin Johnson detailed how his team overhauled post-training for Gemini to return the model to the frontier, according to Google. He also described the team's approach to building safe agents and running daily tests with 100,000 Google engineers.",
+  "key_points": [
+    "Melvin Johnson explained how his team rebuilt Gemini's post-training process",
+    "The team focuses on developing safe agents",
+    "Google tests its systems daily with 100,000 company engineers"
+  ],
+  "why_it_matters": "Large-scale internal testing and rebuilt post-training pipelines show how major labs are trying to improve both model performance and agent safety.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Gemini's return to frontier performance reflects continued capability progress and competition",
+    "why": "Rebuilding post-training with a focus on safe agents and daily engineering tests supports more reliable AI.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:52:42Z"
 }

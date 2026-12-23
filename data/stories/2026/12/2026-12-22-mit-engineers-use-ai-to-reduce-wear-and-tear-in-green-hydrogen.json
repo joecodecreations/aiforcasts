@@ -3,15 +3,23 @@
   "slug": "mit-engineers-use-ai-to-reduce-wear-and-tear-in-green-hydrogen",
   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
   "date": "2026-12-22T10:00:00Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "mit",
+    "green hydrogen",
+    "water electrolyzers"
+  ],
+  "summary": "Engineers at MIT have developed an AI method to optimize electrochemical systems such as water electrolyzers for green hydrogen production, according to MIT News and Tech Xplore. The models learn how repeated startups and power fluctuations wear down device materials over time. They use that knowledge to balance equipment longevity against electricity costs and output demand.",
+  "key_points": [
+    "MIT engineers created an AI method to optimize water electrolyzers and similar electrochemical systems",
+    "The models track how repeated restarts and ramp-ups degrade internal device materials over time",
+    "The system balances hardware wear against changing electricity prices and hydrogen production demand"
+  ],
+  "why_it_matters": "Extending the lifespan of water electrolyzers while managing power costs could make green hydrogen production more reliable and economical.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Using AI to improve green hydrogen durability advances clean energy science and sustainability",
+    "score": 35,
+    "why": "AI optimization helps cut hardware degradation and improve the economics of clean green hydrogen production.",
     "by": "ai"
   },
   "sources": [
@@ -45,6 +53,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:52:41Z"
 }

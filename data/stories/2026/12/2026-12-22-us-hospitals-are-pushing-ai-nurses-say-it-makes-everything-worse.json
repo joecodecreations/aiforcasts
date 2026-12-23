@@ -3,15 +3,19 @@
   "slug": "us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-worse",
   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
   "date": "2026-12-22T11:00:03Z",
-  "category": "biology",
+  "category": "society",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Guardian reports that US hospitals are rolling out AI and that nurses say the change makes work worse. Programs offered as a way to streamline have instead produced confusion, pressure, and worries about privacy.",
+  "key_points": [
+    "Nurses say AI in US hospitals is making work worse",
+    "Software meant to streamline created confusion and pressure",
+    "The same software brought privacy concerns"
+  ],
+  "why_it_matters": "Nurses using hospital AI tools face confusion, pressure, and privacy concerns in daily work.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Nurses report that hospital AI deployments are worsening clinical workflows and patient care",
+    "score": -40,
+    "why": "Nurses say hospital AI brought confusion, pressure, and privacy concerns",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 50,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T11:55:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:55:46Z"
 }

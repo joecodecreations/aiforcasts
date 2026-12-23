@@ -3,18 +3,22 @@
   "slug": "claude-opus-5-6-requires-data-retention-by-default",
   "title": "Claude Opus 5.6 requires data retention by default",
   "date": "2026-12-22T17:21:32Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
-    "claude-opus-5.6",
-    "claude"
+    "anthropic",
+    "claude",
+    "claude opus 5.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic says business use of Claude Opus 5.6 keeps data on by default. Its note explains how retention works for that model. Consumer plans stay as they are.",
+  "key_points": [
+    "Business use of Opus 5.6 retains data by default",
+    "Consumer plans stay the same"
+  ],
+  "why_it_matters": "Firms using Claude Opus 5.6 should expect data to be kept by default, unlike unchanged consumer plans.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Requiring data retention by default reduces user privacy and control over sensitive inputs",
+    "score": -15,
+    "why": "Business use of Opus 5.6 keeps data by default",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +43,11 @@
   },
   "importance": 60,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T11:55:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:55:46Z"
 }

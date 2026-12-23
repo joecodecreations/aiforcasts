@@ -1,17 +1,23 @@
 {
   "id": "s-1f76f061d2a9",
   "slug": "a-language-model-built-by-hand",
-  "title": "A Language Model Built by Hand",
+  "title": "Agents hand-built a 1,024-layer transformer without training",
   "date": "2026-12-22T11:50:33Z",
   "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "enwik8"
+  ],
+  "summary": "According to vals.ai, 200 agents hand-built a transformer that has 1,024 layers and never went through training. The account also covers the rules used, scores on enwik8 and on standard benchmarks, the appearance of the weights, and behavior on new problems.",
+  "key_points": [
+    "Two hundred agents built the transformer by hand, with no training",
+    "The model stacks 1,024 layers",
+    "vals.ai discusses rules, enwik8, benchmarks, weights, and new problems"
+  ],
+  "why_it_matters": "Researchers can examine a 1,024-layer transformer assembled by agents without any training run.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Building a language model by hand demystifies how models work and broadens technical understanding",
+    "score": 15,
+    "why": "A 1,024-layer transformer was assembled by hand with no training",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T11:55:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:55:46Z"
 }

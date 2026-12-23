@@ -1,17 +1,23 @@
 {
   "id": "s-93cc9d30d67c",
   "slug": "please-stop-talking-to-me-with-ai",
-  "title": "Please Stop Talking to Me with AI",
+  "title": "404 Media writer says AI messages now flood Signal",
   "date": "2026-12-22T14:00:00Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "signal",
+    "404 media"
+  ],
+  "summary": "A writer at 404 Media says people now use AI to speak with them on Signal, which they had kept apart from AI. The column asks people to stop sending those machine-written messages.",
+  "key_points": [
+    "Signal messages to the writer are now full of AI talk",
+    "The writer had kept Signal apart from AI"
+  ],
+  "why_it_matters": "People seeking a human-only chat now receive AI-written messages on Signal as well.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Reflects growing frustration with unwanted AI-generated messages degrading everyday human communication",
+    "score": -30,
+    "why": "AI-written chat is crowding a channel kept apart from AI",
     "by": "ai"
   },
   "sources": [
@@ -44,6 +50,11 @@
   },
   "importance": 44,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T11:55:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:55:46Z"
 }

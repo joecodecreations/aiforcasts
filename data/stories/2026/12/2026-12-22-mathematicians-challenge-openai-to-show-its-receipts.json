@@ -1,19 +1,22 @@
 {
   "id": "s-a9332cfb44ad",
   "slug": "mathematicians-challenge-openai-to-show-its-receipts",
-  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "title": "Mathematicians challenge OpenAI to provide proof of its claims",
   "date": "2026-12-22T19:43:10Z",
   "category": "math",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mathematicians are pressing OpenAI to back up its claims with evidence, according to The Verge. Some mathematicians told the outlet they doubt anyone inside AI companies truly understands the outputs their models generate.",
+  "key_points": [
+    "Mathematicians are asking OpenAI to substantiate its claims",
+    "Some told The Verge that AI company staff may not understand their own models' outputs"
+  ],
+  "why_it_matters": "Skepticism from mathematicians highlights the gap between bold capability claims and verifiable proof, raising the bar for transparency in AI research.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Mathematicians questioning OpenAI's claims highlights concerns about transparency and overstated capabilities",
+    "score": -15,
+    "why": "Doubts over whether AI labs understand their own models' outputs point to transparency and reliability risks.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:52:42Z"
 }

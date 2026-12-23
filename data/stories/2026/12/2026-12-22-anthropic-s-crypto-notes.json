@@ -1,19 +1,23 @@
 {
   "id": "s-cb810989b9de",
   "slug": "anthropic-s-crypto-notes",
-  "title": "Anthropic's Crypto-Notes",
+  "title": "Anthropic publishes Crypto-Notes on GitHub",
   "date": "2026-12-22T19:56:29Z",
   "category": "open-source",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "crypto-notes",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has made a repository called Crypto-Notes available on GitHub, according to a GitHub page bearing the company's name and project title.",
+  "key_points": [
+    "Anthropic's Crypto-Notes appears as a project on GitHub"
+  ],
+  "why_it_matters": "Publicly sharing cryptography notes on GitHub makes Anthropic's technical material accessible to developers and security researchers.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Open-source cryptographic notes contribute to transparency and technical tooling",
+    "score": 10,
+    "why": "Sharing technical notes publicly on GitHub supports open access to engineering knowledge.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:52:42Z"
 }

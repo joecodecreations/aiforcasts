@@ -1,17 +1,22 @@
 {
   "id": "s-365713c2ed56",
   "slug": "does-software-architecture-still-matter-when-ai-writes-all-the-code",
-  "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+  "title": "Software architecture remains key to shipping speed with coding agents",
   "date": "2026-12-22T10:00:52Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "rexide"
+  ],
+  "summary": "According to RexIDE, minor code-style choices become less important once coding agents generate all the code. Instead, shipping velocity depends on automated checks, clear security boundaries, consistent technology stacks, domain modeling, and overall system design.",
+  "key_points": [
+    "RexIDE argues that fine-grained code styling matters less when AI agents write every line",
+    "Shipping speed hinges on automated gates, security boundaries, and strong architectural foundations"
+  ],
+  "why_it_matters": "Engineering teams adopting coding agents may need to focus more on high-level design, security, and automated verification rather than manual code formatting.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Explores how software engineering practices adapt as AI takes on more code generation",
+    "score": 15,
+    "why": "Stronger architecture and automated security checks can help teams ship AI-generated software more safely and reliably.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:52:41Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-1d334f1fc6a5",
   "slug": "ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage",
-  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+  "title": "Hacker News user asks for a separate frontpage without AI posts",
   "date": "2026-12-22T09:36:14Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "hacker news"
+  ],
+  "summary": "A post on Hacker News requests an optional frontpage that excludes AI-related discussions. The author says such a filter would help restore the broader mix of topics previously seen on the site.",
+  "key_points": [
+    "A Hacker News user proposed adding a separate frontpage that filters out AI discussions",
+    "The request aims to bring back the wider variety of topics previously found on the site"
+  ],
+  "why_it_matters": "The request reflects growing fatigue among some tech readers over the volume of AI coverage dominating community forums.",
   "outlook": {
     "side": "bad",
-    "score": -10,
-    "why": "Signals user fatigue with AI topics saturating online communities and news feeds",
+    "score": -5,
+    "why": "Heavy AI coverage is creating fatigue and crowding out other topics in online technical communities.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:52:41Z"
 }

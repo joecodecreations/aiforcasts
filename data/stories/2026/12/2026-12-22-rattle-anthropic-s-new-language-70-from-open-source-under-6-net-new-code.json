@@ -1,19 +1,25 @@
 {
   "id": "s-a43f31c48af5",
   "slug": "rattle-anthropic-s-new-language-70-from-open-source-under-6-net-new-code",
-  "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+  "title": "Most of Anthropic's Rattle restates open-source code and specs",
   "date": "2026-12-22T17:56:45Z",
   "category": "open-source",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "rattle",
+    "mathlib"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from Gary Gitton measures Anthropic's new language, Rattle, at 13.28 million lines, or 6.67 million once Mathlib is excluded. Translated or re-implemented open-source code and specs make up 70.3%, new Rattle proofs and tests make up 29.7%, and literal overlap is 0.003%.",
+  "key_points": [
+    "Rattle contains 13.28 million lines, 6.67 million without Mathlib",
+    "Open-source translations and specs account for 70.3% of lines",
+    "New proofs and tests are 29.7%, with 0.003% literal overlap"
+  ],
+  "why_it_matters": "People adopting Rattle can judge how much is reused open source versus new proof code.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Questions over how much of Rattle is borrowed from open source raise attribution concerns",
+    "side": "good",
+    "score": 20,
+    "why": "Rattle is mostly reused open source with almost no literal copying",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T11:55:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:55:46Z"
 }

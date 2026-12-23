@@ -1,59 +1,74 @@
 {
   "date": "2026-12-22",
-  "title": "Mistral Discovery launches science team as Anthropic users discuss alternatives",
-  "intro": "Mistral Discovery is a new research team for science, building open models, datasets, and tools with scientists in physics, chemistry, and mathematics. On Hacker News, paying Anthropic Max subscribers are canceling plans and discussing alternatives to Claude Code after recent domain restrictions and guardrail changes. Elsewhere, nurses at US hospitals report that AI software meant to streamline work has instead brought confusion, pressure, and privacy concerns.",
+  "title": "Kimi K3.2 Flash matches Pro benchmarks as OpenAI updates its safety cases",
+  "intro": "Moonshot's Kimi K3.2 Flash brings a 1M context with native image and video input, matching Pro on benchmarks while using far more tokens. OpenAI also shared an update on how it uses safety cases to assess alignment, containment, and monitoring when deciding to start or pause a training run. Elsewhere, a site owner reported that Claude refused to finish an XSS audit without Defense Access.",
   "top": [
-    "s-89ef39eb0c8b",
+    "s-cbf4bdeb4754",
+    "s-c0efd3bb69fc",
+    "s-6a204b9f7d4e",
     "s-1d334f1fc6a5",
-    "s-b441cd3bb972",
-    "s-4df21df891e2",
-    "s-26e178db62bc"
+    "s-b441cd3bb972"
   ],
   "by_category": {
     "models": [
-      "s-0a59669c855c",
-      "s-1f76f061d2a9"
+      "s-cbf4bdeb4754",
+      "s-bc5ac5f251f8",
+      "s-0a59669c855c"
     ],
     "companies": [
-      "s-1d334f1fc6a5",
-      "s-b441cd3bb972",
-      "s-93cc9d30d67c"
+      "s-b441cd3bb972"
     ],
-    "research": [
-      "s-365713c2ed56"
+    "math": [
+      "s-a9332cfb44ad"
     ],
     "biology": [
-      "s-26e178db62bc",
       "s-a7b8cacc12d7"
     ],
     "science": [
-      "s-89ef39eb0c8b"
+      "s-5d946535ff75",
+      "s-2f219fe51284"
     ],
     "security": [
+      "s-6a204b9f7d4e",
+      "s-3af358c9e889",
       "s-05b4320b4b5f",
       "s-520c04e3cccb",
       "s-4fe5b4296893"
     ],
+    "legal": [
+      "s-2a37ba5cedea"
+    ],
     "policy": [
       "s-73ecc1a3f729",
+      "s-dabee13d6878",
+      "s-a721a295ca1e",
       "s-8623c0de10b7",
       "s-49bfc7ddcbf5"
     ],
     "open-source": [
+      "s-cb810989b9de",
+      "s-fd53a814b1e8",
       "s-dbd5e947011a"
     ],
     "safety": [
+      "s-c0efd3bb69fc",
       "s-beabcd4d735e"
     ],
     "products": [
-      "s-4df21df891e2"
+      "s-4df21df891e2",
+      "s-365713c2ed56",
+      "s-aeb6ccc70b9b"
+    ],
+    "society": [
+      "s-1d334f1fc6a5",
+      "s-eabb91c16847"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-22T23:56:16Z",
+    "at": "2026-12-23T11:56:25Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-22T23:56:16Z"
+  "updated": "2026-12-23T11:56:25Z"
 }

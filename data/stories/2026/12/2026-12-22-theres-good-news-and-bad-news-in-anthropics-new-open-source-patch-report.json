@@ -1,20 +1,23 @@
 {
   "id": "s-45c337c07293",
   "slug": "theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
-  "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+  "title": "Claude writes better vulnerability patches as defenders stay overwhelmed",
   "date": "2026-12-22T18:00:43Z",
   "category": "security",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to WIRED, Anthropic's Claude is improving at writing usable fixes for software flaws, rather than only locating bugs. The lab's new open-source patch report still finds defenders overwhelmed by those flaws.",
+  "key_points": [
+    "Claude now produces more usable fixes for software vulnerabilities",
+    "The patch report says defenders are still overwhelmed by flaws"
+  ],
+  "why_it_matters": "Teams fixing software can get better Claude patches, yet defenders remain overwhelmed by flaws.",
   "outlook": {
     "side": "good",
     "score": 10,
-    "why": "Open-source patch report shows defensive security progress alongside remaining challenges",
+    "why": "Claude writes better patches, but defenders stay overwhelmed by flaws",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T11:55:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:55:46Z"
 }

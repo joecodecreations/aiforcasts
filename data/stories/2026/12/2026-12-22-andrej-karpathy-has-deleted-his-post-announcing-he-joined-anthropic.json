@@ -5,16 +5,19 @@
   "date": "2026-12-22T15:18:47Z",
   "category": "companies",
   "tags": [
-    "andrej-karpathy",
+    "andrej karpathy",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to X, Andrej Karpathy deleted a post that announced he had joined Anthropic, removing that joining claim from public view.",
+  "key_points": [
+    "Karpathy deleted his post announcing he joined Anthropic",
+    "The deletion was reported on X"
+  ],
+  "why_it_matters": "Anyone following whether Karpathy joined Anthropic now has only a deleted announcement to go on.",
   "outlook": {
-    "side": "bad",
-    "score": -10,
-    "why": "Deletion of a high-profile hiring announcement signals possible internal friction or abrupt changes",
+    "side": "good",
+    "score": 0,
+    "why": "Karpathy's public announcement of joining Anthropic was deleted",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-22T23:22:25Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T11:55:46Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T11:55:46Z"
 }

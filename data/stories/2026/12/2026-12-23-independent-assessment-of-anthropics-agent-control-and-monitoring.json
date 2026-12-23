@@ -1,20 +1,29 @@
 {
   "id": "s-bc202e7e6a58",
   "slug": "independent-assessment-of-anthropics-agent-control-and-monitoring",
-  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+  "title": "METR reviews Anthropic's agent control and monitoring systems",
   "date": "2026-12-23T00:45:09Z",
   "category": "safety",
   "tags": [
     "anthropic",
-    "metr"
+    "metr",
+    "david rein",
+    "asa cooper stickland",
+    "hjalmar wijk",
+    "ai alignment forum"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "METR and the AI Alignment Forum have posted an independent review of how Anthropic controls and monitors agents. David Rein and Asa Cooper Stickland wrote it with Hjalmar Wijk. The review window runs from mid-October to early December.",
+  "key_points": [
+    "METR reviewed Anthropic systems that control and monitor agents",
+    "David Rein and Asa Cooper Stickland are among the authors",
+    "Hjalmar Wijk is listed with them as an author",
+    "Primary window runs from mid-October to early December"
+  ],
+  "why_it_matters": "Teams that build or oversee agents can read an outside review of Anthropic's controls.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Independent METR evaluation of Anthropic's agent control and monitoring systems advances AI safety oversight",
+    "score": 18,
+    "why": "An outside review looks at Anthropic's controls for its agents.",
     "by": "ai"
   },
   "sources": [
@@ -47,6 +56,11 @@
   },
   "importance": 59,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T23:54:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:54:14Z"
 }

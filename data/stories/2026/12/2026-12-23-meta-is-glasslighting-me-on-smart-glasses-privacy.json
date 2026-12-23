@@ -1,19 +1,22 @@
 {
   "id": "s-fe85257f61fe",
   "slug": "meta-is-glasslighting-me-on-smart-glasses-privacy",
-  "title": "Meta is glasslighting me on smart glasses privacy",
+  "title": "Report questions Meta claims on smart glasses bystander privacy",
   "date": "2026-12-23T12:30:00Z",
   "category": "security",
   "tags": [
     "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from The Verge questions Meta's messaging around privacy protections for its smart glasses. The piece scrutinizes Meta's claim that it redacts facial and audio data captured from bystanders.",
+  "key_points": [
+    "The Verge raised doubts about Meta's privacy disclosures for smart glasses",
+    "The report examines Meta's statement that it redacts bystander facial and audio data"
+  ],
+  "why_it_matters": "Unclear privacy practices for wearable cameras affect bystander consent and public trust in consumer AI hardware.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "Alleges misleading privacy assurances around Meta's camera-equipped smart glasses",
+    "score": -25,
+    "why": "Questions over bystander data redaction highlight ongoing surveillance and privacy risks in wearable AI.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T23:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:53:03Z"
 }

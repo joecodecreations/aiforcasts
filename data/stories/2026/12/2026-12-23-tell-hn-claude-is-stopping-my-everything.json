@@ -1,20 +1,24 @@
 {
   "id": "s-1dbe473a8056",
   "slug": "tell-hn-claude-is-stopping-my-everything",
-  "title": "Tell HN: Claude Is Stopping My Everything",
+  "title": "Developer quits Claude over blocks on fuzzing own protocol and board",
   "date": "2026-12-23T08:07:08Z",
   "category": "products",
   "tags": [
     "claude",
-    "open-weights"
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer and former investor posted on Hacker News that they are leaving Claude after its models stopped allowing them to fuzz a protocol and hardware board they created. The user said the restrictions apply across all Claude models and have prompted them to evaluate open-weight alternatives for the first time.",
+  "key_points": [
+    "A developer and past investor announced plans to quit Claude on Hacker News",
+    "All Claude models now block the user from fuzzing their own protocol and board",
+    "The restrictions pushed the developer to begin exploring open-weight AI models"
+  ],
+  "why_it_matters": "Strict refusal policies on security testing can drive developers toward open-weight models with fewer usage restrictions.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "User reports aggressive refusals or interruptions disrupting everyday workflows in Claude",
+    "score": -15,
+    "why": "Overbroad refusals are blocking developers from testing their own software and hardware security.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T23:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:53:03Z"
 }

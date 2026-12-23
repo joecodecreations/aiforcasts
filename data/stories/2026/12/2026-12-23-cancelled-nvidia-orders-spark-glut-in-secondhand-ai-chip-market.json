@@ -1,21 +1,26 @@
 {
   "id": "s-0d58bc9facc2",
   "slug": "cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-  "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+  "title": "Cancelled Nvidia orders create secondhand AI chip glut",
   "date": "2026-12-23T14:38:20Z",
   "category": "hardware",
   "tags": [
     "nvidia",
-    "jensen-huang",
+    "jensen huang",
+    "us",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Cancelled orders for Nvidia hardware have triggered a surplus in the secondhand AI chip market, according to The Guardian. The supply shock follows a US export crackdown that came after Nvidia chief Jensen Huang acknowledged an affair with an alleged Chinese spy.",
+  "key_points": [
+    "Cancelled Nvidia chip orders have flooded the secondhand AI hardware market",
+    "The glut followed a US export crackdown on AI chips",
+    "Nvidia chief Jensen Huang admitted to an affair with an alleged Chinese spy"
+  ],
+  "why_it_matters": "Sudden export restrictions and order cancellations disrupt AI hardware supply chains and shift secondary-market chip availability.",
   "outlook": {
-    "side": "good",
-    "score": 15,
-    "why": "A secondhand AI chip glut can lower hardware costs and broaden compute access",
+    "side": "bad",
+    "score": -25,
+    "why": "Export crackdowns and espionage allegations are destabilizing AI chip supply chains.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +47,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T23:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:53:03Z"
 }

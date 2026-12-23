@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
-  "title": "METR evaluates Anthropic agent controls as Cloudflare drops AI training pledge",
-  "intro": "METR published an independent review of Anthropic's agent control and monitoring systems by David Rein, Asa Cooper Stickland, and Hjalmar Wijk. Elsewhere, Cloudflare deleted a line from its Responsible AI page that promised customer data would not be used to train large language models. Moonshot also introduced the Kimi K3.2 Flash API, offering vision input, tool calling, streaming, and a 1M-token context window.",
+  "title": "Developer leaves Claude over fuzzing blocks as GLM-5.4 weights ship",
+  "intro": "A developer and former investor is stepping away from Claude after all of its models blocked fuzzing on a custom protocol and hardware board, pushing the user to test open-weight alternatives. Elsewhere, the weights for GLM-5.4 have been released alongside work on a loop transformer for generalized coding. Meanwhile, Claude 5.6 drops guaranteed JSON output formatting while charging users for failed responses and adding new rate limits.",
   "top": [
-    "s-bc202e7e6a58",
+    "s-1dbe473a8056",
+    "s-8d83c6f157ba",
+    "s-a1fa4feb96a2",
     "s-1f2a872a86ba",
-    "s-e73662f8cc69",
-    "s-eff1885a89de",
-    "s-d074c66a6dbd"
+    "s-e73662f8cc69"
   ],
   "by_category": {
     "models": [
@@ -16,10 +16,12 @@
     "companies": [
       "s-1f2a872a86ba"
     ],
-    "funding": [
-      "s-eff1885a89de"
+    "research": [
+      "s-d284682679f5"
     ],
     "math": [
+      "s-dfab52972b91",
+      "s-daf82a73771f",
       "s-69d81255c437"
     ],
     "biology": [
@@ -27,16 +29,31 @@
       "s-fb6c09580b18"
     ],
     "security": [
+      "s-fe85257f61fe",
       "s-e3abff9e46f6"
     ],
     "hacking": [
+      "s-a7524814d28b",
       "s-e7dcba7f02f4"
     ],
     "policy": [
-      "s-d074c66a6dbd"
+      "s-a1fa4feb96a2",
+      "s-d074c66a6dbd",
+      "s-00c6b5b8fed3"
+    ],
+    "hardware": [
+      "s-0d58bc9facc2"
+    ],
+    "open-source": [
+      "s-8d83c6f157ba",
+      "s-caf11fb46704"
     ],
     "safety": [
-      "s-bc202e7e6a58"
+      "s-634cdff1e077"
+    ],
+    "products": [
+      "s-1dbe473a8056",
+      "s-4d7c5837581b"
     ],
     "society": [
       "s-31b2b0c17418"
@@ -45,8 +62,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-23T17:54:54Z",
+    "at": "2026-12-23T23:55:15Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-23T17:54:54Z"
+  "updated": "2026-12-23T23:55:15Z"
 }

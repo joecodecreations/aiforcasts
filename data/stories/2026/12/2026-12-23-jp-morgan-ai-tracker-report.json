@@ -1,17 +1,22 @@
 {
   "id": "s-175bd0a02ead",
   "slug": "jp-morgan-ai-tracker-report",
-  "title": "JP Morgan AI Tracker report",
+  "title": "JP Morgan publishes its AI Tracker report",
   "date": "2026-12-23T05:03:17Z",
   "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "jp morgan"
+  ],
+  "summary": "JP Morgan is out with a report titled AI Tracker, according to a posting from the bank. The document is presented under the JP Morgan name.",
+  "key_points": [
+    "The report is titled AI Tracker and comes from JP Morgan",
+    "It is presented under the bank's own name"
+  ],
+  "why_it_matters": "Readers who follow JP Morgan can consult its AI Tracker report.",
   "outlook": {
     "side": "good",
     "score": 5,
-    "why": "Routine industry report tracking AI adoption and market developments",
+    "why": "Publishing an AI Tracker report is a routine step by JP Morgan.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-23T23:54:14Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:54:14Z"
 }

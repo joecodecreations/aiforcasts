@@ -1,13 +1,13 @@
 {
   "date": "2026-12-22",
-  "title": "Mistral AI launches Mistral Discovery as Kimi K3.2 Flash matches Pro benchmarks",
-  "intro": "Mistral AI has launched Mistral Discovery, a new science research team building open models, datasets, and tools with scientists in physics, chemistry, and mathematics. Meanwhile, Moonshot introduced Kimi K3.2 Flash with a 1M context and native image and video input, matching Pro on benchmarks while using far more tokens. Elsewhere, Anthropic noted that business use of Claude Opus 5.6 keeps data retention on by default, while consumer plans stay as they are.",
+  "title": "Mistral AI launches Discovery for science as Kimi K3.2 Flash matches Pro benchmarks",
+  "intro": "Mistral AI launched Mistral Discovery, a new research team for science that builds open models, datasets, and tools with scientists in physics, chemistry, and mathematics. Elsewhere, Moonshot's Kimi K3.2 Flash offers a 1M context and native image and video input, matching Pro on benchmarks while using far more tokens. OpenAI also shared an update on how it uses safety cases to decide whether a training run should begin or stop.",
   "top": [
     "s-89ef39eb0c8b",
     "s-cbf4bdeb4754",
+    "s-c0efd3bb69fc",
     "s-817f3317d116",
-    "s-6a204b9f7d4e",
-    "s-1d334f1fc6a5"
+    "s-b25022c8760d"
   ],
   "by_category": {
     "models": [
@@ -19,7 +19,8 @@
     "companies": [
       "s-817f3317d116",
       "s-b441cd3bb972",
-      "s-6944f04f6d49"
+      "s-6944f04f6d49",
+      "s-a721a295ca1e"
     ],
     "math": [
       "s-a9332cfb44ad"
@@ -56,9 +57,11 @@
       "s-dbd5e947011a"
     ],
     "safety": [
+      "s-c0efd3bb69fc",
       "s-beabcd4d735e"
     ],
     "products": [
+      "s-b25022c8760d",
       "s-4df21df891e2",
       "s-365713c2ed56",
       "s-aeb6ccc70b9b"
@@ -67,14 +70,15 @@
       "s-1d334f1fc6a5",
       "s-26e178db62bc",
       "s-93cc9d30d67c",
-      "s-eabb91c16847"
+      "s-eabb91c16847",
+      "s-3a89c2bb4497"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-23T17:55:11Z",
+    "at": "2026-12-23T23:55:34Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-23T17:55:11Z"
+  "updated": "2026-12-23T23:55:34Z"
 }

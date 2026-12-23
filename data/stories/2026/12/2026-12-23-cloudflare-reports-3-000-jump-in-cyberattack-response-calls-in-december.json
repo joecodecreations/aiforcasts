@@ -1,17 +1,23 @@
 {
   "id": "s-a7524814d28b",
   "slug": "cloudflare-reports-3-000-jump-in-cyberattack-response-calls-in-december",
-  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December",
   "date": "2026-12-23T16:43:29Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "cloudflare"
+  ],
+  "summary": "Cloudflare recorded a 3,000% increase in cyberattack response calls during December, according to TechCrunch. The surge reflects growing use of AI hacking tools that help attackers, including nation-state groups, speed up their operations and take advantage of missed security flaws.",
+  "key_points": [
+    "Cloudflare saw cyberattack response calls rise by 3,000% in December",
+    "Nation-state actors and other attackers are using AI tools to speed up campaigns",
+    "Automated tools are helping intruders target previously overlooked security weaknesses"
+  ],
+  "why_it_matters": "Security teams face faster, more frequent intrusions as attackers adopt AI tools to find and exploit weak points.",
   "outlook": {
     "side": "bad",
-    "score": -75,
-    "why": "Cloudflare reports a 3,000% surge in cyberattack response calls driven by AI-powered hacking",
+    "score": -65,
+    "why": "AI hacking tools are driving a sharp rise in cyberattacks by nation-states and other intruders.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T23:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:53:03Z"
 }

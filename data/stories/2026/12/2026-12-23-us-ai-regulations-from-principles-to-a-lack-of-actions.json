@@ -1,17 +1,23 @@
 {
   "id": "s-00c6b5b8fed3",
   "slug": "us-ai-regulations-from-principles-to-a-lack-of-actions",
-  "title": "US AI regulations, from principles to (a lack of) actions",
+  "title": "Dr. Alondra Nelson discusses the state of US AI regulation",
   "date": "2026-12-23T16:01:07Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "alondra nelson",
+    "us"
+  ],
+  "summary": "In an interview with Ars Technica, Dr. Alondra Nelson discussed how the US might approach regulating artificial intelligence. The coverage highlights a gap between stated US AI principles and concrete regulatory action.",
+  "key_points": [
+    "Dr. Alondra Nelson spoke with Ars Technica about potential US approaches to AI oversight",
+    "The report points to limited concrete action following earlier US AI principles"
+  ],
+  "why_it_matters": "Unclear or stalled US regulation leaves companies, developers, and the public without binding rules for AI deployment.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Highlights a lack of concrete US AI regulatory enforcement despite stated principles",
+    "score": -15,
+    "why": "Slow regulatory follow-through leaves gaps in oversight for rapidly advancing AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T23:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:53:03Z"
 }

@@ -5,17 +5,21 @@
   "date": "2026-12-23T06:27:34Z",
   "category": "models",
   "tags": [
-    "moonshot-ai",
-    "kimi",
-    "kimi-k3.2"
+    "moonshot",
+    "kimi 3.2 flash",
+    "kimi k3.2 flash",
+    "kimi api platform"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Kimi API Platform has made the Kimi K3.2 Flash API available as a quick, low-cost model built for routine tasks. According to Kimi API Platform, the release includes a 1M-token context window, streaming, vision support, reasoning effort, and tool calling.",
+  "key_points": [
+    "Built for everyday workloads with a focus on speed and lower API costs",
+    "Supports a 1M-token context window alongside tool calling, streaming, vision input, and reasoning effort"
+  ],
+  "why_it_matters": "Developers gain another low-cost API option that combines a 1M-token context window with vision, streaming, and tool calling for routine applications.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Routine release of a new fast AI model expanding available options",
+    "score": 12,
+    "why": "A fast, lower-cost API model with a 1M-token context window expands accessible options for everyday developer tasks.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T23:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:53:03Z"
 }

@@ -1,22 +1,25 @@
 {
   "id": "s-634cdff1e077",
   "slug": "claude-is-refusing-to-do-a-ton-of-math-now",
-  "title": "Claude is refusing to do a ton of math now",
+  "title": "Mathematicians say new Claude safeguards block research queries",
   "date": "2026-12-23T15:13:22Z",
-  "category": "math",
+  "category": "safety",
   "tags": [
-    "claude",
     "anthropic",
-    "claude-opus-5.6",
-    "claude-sonnet-5.6"
+    "claude",
+    "opus 5.6",
+    "sonnet 5.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mathematicians told The Verge that updated safeguards from Anthropic are causing Claude to refuse a large number of math requests. Researchers say the restrictions make Opus 5.6 and Sonnet 5.6 unusable for certain types of mathematical work.",
+  "key_points": [
+    "Anthropic updated safeguards on its Opus 5.6 and Sonnet 5.6 models",
+    "Mathematicians report that Claude now refuses many legitimate research math queries"
+  ],
+  "why_it_matters": "Overly broad safety filters can disrupt scientific workflows and push researchers away from commercial AI tools.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Reports over-refusals by Claude blocking routine mathematical problem-solving",
+    "score": -15,
+    "why": "Blunt safety filters are hindering legitimate mathematical research on leading AI models.",
     "by": "ai"
   },
   "sources": [
@@ -43,6 +46,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T17:23:14Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-23T23:53:03Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-23T23:53:03Z"
 }

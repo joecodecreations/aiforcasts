@@ -1,20 +1,24 @@
 {
   "id": "s-c5d3ce685068",
   "slug": "chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale",
-  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+  "title": "Chip shortage expected to worsen in 2027 amid trade war warning",
   "date": "2026-12-23T17:22:03Z",
   "category": "hardware",
   "tags": [
-    "donald-trump",
-    "china"
+    "trump",
+    "china",
+    "rare earths"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Ars Technica reports that the chip shortage is expected to grow worse in 2027 after Trump warned of a large-scale trade war. Concerns over a potential crackdown by China on rare earths could slow global chip production.",
+  "key_points": [
+    "Chip supply constraints are projected to intensify in 2027",
+    "Possible restrictions from China on rare earths threaten worldwide semiconductor manufacturing"
+  ],
+  "why_it_matters": "Tighter chip supplies could raise hardware costs and slow compute expansion for companies building and running AI systems.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "A worsening chip shortage and trade conflict threaten to restrict hardware supply and raise AI compute costs",
+    "score": -25,
+    "why": "Trade conflicts and rare earth restrictions could constrain global chip production.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:45Z"
 }

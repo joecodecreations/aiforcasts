@@ -1,19 +1,22 @@
 {
   "id": "s-d398d128310b",
   "slug": "auditors-got-a-peek-inside-anthropic-they-came-away-spooked",
-  "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+  "title": "Auditors report concerns after reviewing Anthropic's operations",
   "date": "2026-12-23T19:02:35Z",
   "category": "companies",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from The Atlantic, auditors who were given a look inside Anthropic came away spooked by what they saw.",
+  "key_points": [
+    "Auditors received internal access to review Anthropic, according to The Atlantic",
+    "The Atlantic reported that the auditors left the review alarmed"
+  ],
+  "why_it_matters": "Alarm from outside auditors could increase scrutiny of how major AI labs manage internal risks and governance.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "External auditors expressing alarm after inspecting a leading AI lab signals potential safety, governance, or capability risks",
+    "score": -25,
+    "why": "Outside auditors leaving an internal review of a major AI lab alarmed points to potential governance or safety risks.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:42Z"
 }

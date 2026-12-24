@@ -1,17 +1,21 @@
 {
   "id": "s-8825afb312e5",
   "slug": "no-human-or-ai-has-collected-our-security-bounty-yet",
-  "title": "No human or AI has collected our security bounty yet",
+  "title": "okTurtles says its security bounty remains unclaimed by humans or AI",
   "date": "2026-12-23T18:20:05Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "okturtles"
+  ],
+  "summary": "In a post on blog.okturtles.org, the organization reported that neither human researchers nor AI systems have yet claimed its security bounty.",
+  "key_points": [
+    "The security bounty on blog.okturtles.org has not been claimed by any human or AI"
+  ],
+  "why_it_matters": "Unclaimed bounties offer a practical benchmark for whether current AI tools can find real-world security flaws.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Existing security defenses have so far withstood attempts by both human researchers and AI systems to claim the bounty",
+    "score": 10,
+    "why": "An unclaimed security bounty suggests existing defenses are holding up against automated AI vulnerability discovery.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:42Z"
 }

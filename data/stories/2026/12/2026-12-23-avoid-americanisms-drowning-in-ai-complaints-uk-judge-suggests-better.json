@@ -1,17 +1,23 @@
 {
   "id": "s-15e02a7a9121",
   "slug": "avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better",
-  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "title": "UK judge suggests better prompts amid flood of AI-written complaints",
   "date": "2026-12-23T18:30:32Z",
   "category": "legal",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "uk"
+  ],
+  "summary": "According to Ars Technica, a UK judge dealing with a high volume of AI-generated complaints recommended that users write better prompts, including instructions to avoid Americanisms. The report noted that without strong prompting, AI systems produce too many words too quickly.",
+  "key_points": [
+    "A UK judge is facing a large volume of AI-generated complaints, Ars Technica reported",
+    "The judge advised users to improve their prompts and avoid Americanisms",
+    "Poorly prompted AI tools tend to generate overly long text rapidly"
+  ],
+  "why_it_matters": "Courts are beginning to confront the workload created by verbose, AI-generated filings and complaints.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "A flood of AI-generated legal complaints is straining UK courts and burdening the judicial system",
+    "score": -10,
+    "why": "High volumes of verbose AI-generated complaints can strain court systems and slow legal proceedings.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:42Z"
 }

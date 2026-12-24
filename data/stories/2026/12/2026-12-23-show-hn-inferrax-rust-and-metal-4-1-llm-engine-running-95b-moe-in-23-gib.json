@@ -1,19 +1,26 @@
 {
   "id": "s-caf11fb46704",
   "slug": "show-hn-inferrax-rust-and-metal-4-1-llm-engine-running-95b-moe-in-23-gib",
-  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "title": "Inferrax runs 95B MoE language models in 23 GiB on Apple Silicon",
   "date": "2026-12-23T13:43:24Z",
   "category": "open-source",
   "tags": [
-    "apple"
+    "inferrax",
+    "rust",
+    "metal 4.1",
+    "apple silicon",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Inferrax, published under erfanzar/inferrax, offers an independent inference and serving engine for large language models on Apple Silicon. Built with Rust and Metal 4.1, the software runs 95B MoE models in about 23 GiB of RAM.",
+  "key_points": [
+    "Inferrax is built with Rust and Metal 4.1 for Apple Silicon hardware",
+    "The engine runs 95B MoE models using approximately 23 GiB of RAM"
+  ],
+  "why_it_matters": "Lower memory requirements allow developers to run large models locally on consumer hardware rather than relying on cloud servers.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Open-source inference engine runs a 95B model in 23 GiB, lowering local hardware barriers",
+    "score": 20,
+    "why": "Efficient local inference engines make large models more accessible on consumer hardware.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:45Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-8d83c6f157ba",
   "slug": "glm-5-4-weights-released",
-  "title": "GLM-5.4 Weights Released",
+  "title": "GLM-5.4 model weights released on Hugging Face",
   "date": "2026-12-23T14:42:01Z",
   "category": "open-source",
   "tags": [
-    "glm-5.4"
+    "glm-5.4",
+    "hugging face",
+    "loop transformer"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Model weights for GLM-5.4 have been published on Hugging Face. The release describes GLM-5.4 as a step toward generalized coding built on the developers' first Loop Transformer architecture.",
+  "key_points": [
+    "GLM-5.4 weights are now available on Hugging Face",
+    "The model targets generalized coding using a Loop Transformer architecture"
+  ],
+  "why_it_matters": "Open model weights give developers and researchers direct access to test and build on new coding architectures.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Open-weight release of GLM-5.4 expands wider, cheaper access to capable AI models",
+    "score": 20,
+    "why": "Releasing open model weights expands community access to coding models.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:45Z"
 }

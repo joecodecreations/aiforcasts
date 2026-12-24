@@ -1,19 +1,23 @@
 {
   "id": "s-2e81f23ff368",
   "slug": "show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models",
-  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "title": "Developer builds classifier to track Hacker News sentiment on AI labs",
   "date": "2026-12-23T17:46:50Z",
   "category": "models",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "hacker news"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A developer writing on adriankrebs.ch built a simple classifier to measure Hacker News sentiment toward AI labs and their models. The project was created to quantify a recent shift in sentiment regarding Anthropic.",
+  "key_points": [
+    "A post on adriankrebs.ch introduced a classifier tracking HN sentiment by AI lab and model",
+    "The author built the tool to measure a recent shift in sentiment toward Anthropic"
+  ],
+  "why_it_matters": "Public sentiment trackers give developers and observers a structured way to follow community reactions to AI labs and releases.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "A community tool increases transparency by tracking public sentiment around AI labs and their models",
+    "score": 5,
+    "why": "Openly tracking community sentiment adds transparency around how developers react to AI labs and models.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:42Z"
 }

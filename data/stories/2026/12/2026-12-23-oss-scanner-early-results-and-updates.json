@@ -1,19 +1,25 @@
 {
   "id": "s-cba5c849331e",
   "slug": "oss-scanner-early-results-and-updates",
-  "title": "OSS Scanner: Early results and updates",
+  "title": "Anthropic shares early results and updates for OSS Scanner",
   "date": "2026-12-23T16:41:44Z",
   "category": "security",
   "tags": [
+    "anthropic",
+    "oss scanner",
     "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic has published early findings on patch rates, accuracy, and patch quality for OSS Scanner, its free, opt-in tool that detects vulnerabilities in open-source software and proposes fixes. The company also added new capabilities to the tool, including dependency alerts and GitHub Security Advisory reports.",
+  "key_points": [
+    "OSS Scanner is a free, opt-in tool from Anthropic that identifies bugs and suggests patches",
+    "Anthropic released initial metrics covering accuracy, patch quality, and patch rates",
+    "New features include dependency alerts and GitHub Security Advisory reports"
+  ],
+  "why_it_matters": "Automated vulnerability detection and patching can help open-source maintainers secure widely used software with less manual effort.",
   "outlook": {
     "side": "good",
     "score": 30,
-    "why": "Early results from an open-source security scanner point to improved automated defense for software ecosystems",
+    "why": "Free automated tools that find and patch open-source vulnerabilities strengthen software security.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:45Z"
 }

@@ -1,19 +1,24 @@
 {
   "id": "s-a1fa4feb96a2",
   "slug": "claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails",
-  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "title": "Claude 5.6 drops guaranteed JSON outputs and bills for failed replies",
   "date": "2026-12-23T13:19:20Z",
-  "category": "policy",
+  "category": "models",
   "tags": [
-    "claude"
+    "claude 5.6",
+    "claude 5.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Notebookcheck reports that Claude 5.6 removes guaranteed structured JSON outputs. Developers upgrading from Claude 5.5 face charges for failed responses and hidden text, along with new rate limits and choppier streaming, while receiving higher tool limits in return.",
+  "key_points": [
+    "Claude 5.6 no longer guarantees structured JSON formatting in its responses",
+    "Users upgrading from Claude 5.5 are billed for failed replies and hidden text",
+    "The release introduces new rate limits and choppier streaming alongside higher tool limits"
+  ],
+  "why_it_matters": "Developers relying on structured outputs and predictable billing may face higher costs and extra engineering work when migrating to Claude 5.6.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Removes reliable structured outputs while charging users for failed generations",
+    "score": -15,
+    "why": "Removing structured output guarantees and charging for failed replies makes developer tools less reliable.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:45Z"
 }

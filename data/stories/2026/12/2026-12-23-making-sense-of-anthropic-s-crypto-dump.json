@@ -1,20 +1,25 @@
 {
   "id": "s-dfab52972b91",
   "slug": "making-sense-of-anthropic-s-crypto-dump",
-  "title": "Making sense of Anthropic's crypto dump",
+  "title": "Symbolic Software reviews Anthropic's 222 Claude-authored cryptography notes",
   "date": "2026-12-23T12:58:14Z",
   "category": "math",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "lean 4",
+    "symbolic software"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Symbolic Software reviewed 222 cryptography notes written by Claude and published by Anthropic, most of which include Lean 4 proofs. After examining the full collection, the reviewers analyzed the 10 worst cases in detail.",
+  "key_points": [
+    "Anthropic published 222 cryptography notes authored by Claude, mostly backed by Lean 4 proofs",
+    "Symbolic Software audited the entire set and highlighted the 10 worst examples"
+  ],
+  "why_it_matters": "Independent audits of AI-generated mathematical and cryptographic work help clarify where automated formal proofs fall short.",
   "outlook": {
-    "side": "bad",
-    "score": -15,
-    "why": "Examines Anthropic releasing cryptography-related material, raising security and capability concerns",
+    "side": "good",
+    "score": 10,
+    "why": "Independent review of AI-authored formal proofs improves reliability in automated mathematics and cryptography.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:45Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-d284682679f5",
   "slug": "the-great-ai-freakout-is-coming",
-  "title": "The Great AI Freakout Is Coming",
+  "title": "Essay warns of growing concern over AI capability overhang",
   "date": "2026-12-23T13:24:42Z",
-  "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "fortress of doors"
+  ],
+  "summary": "An essay from Fortress of Doors examines the concept of an AI capability overhang, arguing that existing systems would still take years to fully reshape society even if technical progress halted immediately. The piece notes that this overhang and related factors are driving growing concern among AI safety researchers.",
+  "key_points": [
+    "Existing AI capabilities could take years to play out even without further advances",
+    "Safety researchers are growing more concerned about the effects of this overhang"
+  ],
+  "why_it_matters": "Even without new model breakthroughs, deploying current AI capabilities poses ongoing adjustment challenges for institutions and safety teams.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Anticipates widespread public anxiety and backlash over rapid AI disruption",
+    "score": -15,
+    "why": "Growing concern among safety researchers highlights unresolved risks from existing AI capabilities.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:45Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:45Z"
 }

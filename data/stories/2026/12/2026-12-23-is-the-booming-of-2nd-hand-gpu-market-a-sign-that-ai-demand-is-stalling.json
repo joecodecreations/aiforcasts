@@ -1,17 +1,22 @@
 {
   "id": "s-b78a12b81079",
   "slug": "is-the-booming-of-2nd-hand-gpu-market-a-sign-that-ai-demand-is-stalling",
-  "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+  "title": "GPU Mart examines whether second-hand GPU growth signals stalling AI demand",
   "date": "2026-12-23T19:34:22Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "gpu mart"
+  ],
+  "summary": "A post on gpumart.com raises the question of whether a growing market for second-hand GPUs indicates that demand for AI hardware is slowing down. GPU Mart lists GPUs, CPUs, memory, hardware components, and colocation services.",
+  "key_points": [
+    "A gpumart.com article examines growth in the used GPU market",
+    "The post asks whether rising second-hand GPU supply points to stalling AI demand"
+  ],
+  "why_it_matters": "Shifts in used GPU supply can give hardware buyers and data center operators early signals about compute demand.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "A growing secondhand GPU market could make AI compute hardware more affordable and accessible to smaller developers",
+    "score": 0,
+    "why": "More available second-hand GPUs could lower compute costs for smaller buyers if demand cools.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-23T23:22:36Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T11:52:42Z"
 }

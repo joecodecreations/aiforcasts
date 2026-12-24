@@ -6,15 +6,19 @@
   "category": "policy",
   "tags": [
     "openai",
-    "sam-altman"
+    "sam altman"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI CEO Sam Altman is advocating for a new federal agency to regulate the most capable AI systems, according to The Decoder. Under his proposal, the small group of companies developing models capable of catastrophic harm would have to prove their systems are safe. Altman also supports long-term caps on how intelligent AI systems can become compared with humans.",
+  "key_points": [
+    "Sam Altman wants a federal regulator to require safety demonstrations from leading AI developers",
+    "Oversight would apply only to the few companies building models that could cause catastrophic harm",
+    "Altman also favors eventual limits on AI intelligence relative to human capability"
+  ],
+  "why_it_matters": "A federal oversight agency could set mandatory safety standards for top AI labs while shaping how governments cap future model capabilities.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "OpenAI is advocating for a federal agency to provide safety oversight for the most powerful AI systems",
+    "score": 20,
+    "why": "Mandatory safety testing and capability limits for the most powerful models could reduce catastrophic AI risks.",
     "by": "ai"
   },
   "sources": [
@@ -37,6 +41,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T17:22:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T23:52:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T23:52:43Z"
 }

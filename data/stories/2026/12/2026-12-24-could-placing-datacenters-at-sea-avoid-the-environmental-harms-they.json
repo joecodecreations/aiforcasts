@@ -1,19 +1,22 @@
 {
   "id": "s-fcd39ed47008",
   "slug": "could-placing-datacenters-at-sea-avoid-the-environmental-harms-they",
-  "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+  "title": "Ocean-powered AI datacenters raise wildlife and regulatory questions",
   "date": "2026-12-24T12:00:22Z",
   "category": "hardware",
   "tags": [
     "data-centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Placing AI datacenters at sea is being considered as a way to reduce their environmental impact on land, according to The Guardian. While ocean-powered facilities could pose risks to whales and birds under unclear regulations, some experts argue the trade-offs are worthwhile.",
+  "key_points": [
+    "Ocean-powered AI datacenters could harm marine wildlife including whales and birds",
+    "Regulatory rules for offshore datacenters remain unclear, though some experts view the trade-offs as acceptable"
+  ],
+  "why_it_matters": "Moving AI compute offshore could shift environmental strain from land to marine ecosystems before clear regulations exist.",
   "outlook": {
-    "side": "good",
-    "score": 15,
-    "why": "Explores placing datacenters at sea as a potential way to reduce land-based environmental harms",
+    "side": "bad",
+    "score": -15,
+    "why": "Offshore AI datacenters could threaten whales and birds while operating under unclear environmental regulations.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T17:22:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T23:52:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T23:52:43Z"
 }

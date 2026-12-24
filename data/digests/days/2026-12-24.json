@@ -1,24 +1,40 @@
 {
   "date": "2026-12-24",
-  "title": "Neutrino-2 fits a 26.4B model into 4.8 GB alongside a policy story on OpenAI and Codex",
-  "intro": "Neutrino-2 brings a 26.4B reasoning model down 11× to 4.8 GB while retaining 98.8% of official accuracy. It delivers 102.1 tok/s sustained on a 16 GB MacBook Air without a fan and 2,073 tok/s on an H100, with Fermion-KV fitting 131K context into 6.3 GB of RAM. In policy coverage, another story examines whether OpenAI has barred Codex from composing music through code.",
+  "title": "OpenAI studies AI agent team behaviors as Nvidia releases Nemotron Dory2.0 4B",
+  "intro": "OpenAI is studying unexpected creative and social behaviors that emerge in AI agent teams, examining what they mean for alignment and control. Elsewhere, Nvidia released Nemotron Dory2.0 4B, a 4-billion-parameter open text-generation model on Hugging Face that is competitive with larger models including Gemma 4 26B and Qwen 3.6 35B. In security news, open-source maintainers have fixed more than 21,000 issues flagged by Anthropic's OSS Scanner.",
   "top": [
-    "s-a768abdb72be",
-    "s-8d4483d5f38e"
+    "s-11af01232ac1",
+    "s-de4fc503b115",
+    "s-1b4114ac26e3",
+    "s-595cd2c0e438",
+    "s-5d6d007f96a1"
   ],
   "by_category": {
-    "policy": [
-      "s-8d4483d5f38e"
+    "math": [
+      "s-832cc4354cbf"
     ],
-    "hardware": [
-      "s-a768abdb72be"
+    "security": [
+      "s-595cd2c0e438",
+      "s-5d6d007f96a1"
+    ],
+    "policy": [
+      "s-1b4114ac26e3"
+    ],
+    "robotics": [
+      "s-2c0f594727af"
+    ],
+    "open-source": [
+      "s-de4fc503b115"
+    ],
+    "safety": [
+      "s-11af01232ac1"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-24T17:54:44Z",
+    "at": "2026-12-24T23:53:15Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-24T17:54:44Z"
+  "updated": "2026-12-24T23:53:15Z"
 }

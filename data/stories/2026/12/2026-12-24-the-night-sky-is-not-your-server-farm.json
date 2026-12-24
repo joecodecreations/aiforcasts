@@ -1,19 +1,22 @@
 {
   "id": "s-1d5c685be1a2",
   "slug": "the-night-sky-is-not-your-server-farm",
-  "title": "The night sky is not your server farm",
+  "title": "SpaceX plans to put 1 million data centers in orbit",
   "date": "2026-12-24T12:00:00Z",
   "category": "hardware",
   "tags": [
-    "data-centers"
+    "spacex"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SpaceX wants to place 1 million data centers in orbit to avoid local opposition to building them on land, according to The Verge.",
+  "key_points": [
+    "SpaceX aims to deploy 1 million orbital data centers, according to The Verge",
+    "The proposal responds to public resistance against placing data centers near residential areas"
+  ],
+  "why_it_matters": "Placing 1 million servers in orbit would shift data center infrastructure debates from local land use to space.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Highlights concerns that orbital server farms for AI infrastructure threaten the night sky",
+    "score": -10,
+    "why": "Launching 1 million data centers into orbit raises concerns about crowding the night sky.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T17:22:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T23:52:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T23:52:43Z"
 }

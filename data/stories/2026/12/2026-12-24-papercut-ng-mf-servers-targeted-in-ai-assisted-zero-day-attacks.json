@@ -4,14 +4,21 @@
   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
   "date": "2026-12-24T13:02:50Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "papercut",
+    "papercut ng",
+    "papercut mf"
+  ],
+  "summary": "Printing software maker PaperCut warned that attackers are using AI tools to carry out zero-day exploits against internet-facing NG and MF servers, according to BleepingComputer and The Hacker News. The attacks rely on AI-generated methods to chain multiple software vulnerabilities together.",
+  "key_points": [
+    "Attackers are chaining vulnerabilities in exposed PaperCut NG and MF servers using AI tools",
+    "BleepingComputer and The Hacker News reported the zero-day campaign following a warning from PaperCut"
+  ],
+  "why_it_matters": "Security teams defending internet-facing enterprise software now face faster, AI-assisted exploitation of complex vulnerability chains.",
   "outlook": {
     "side": "bad",
-    "score": -75,
-    "why": "AI-assisted zero-day attacks are actively targeting internet-facing PaperCut servers, demonstrating offensive cyber risk",
+    "score": -45,
+    "why": "Hackers are using AI tools to automate and chain zero-day exploits against internet-facing servers.",
     "by": "ai"
   },
   "sources": [
@@ -45,6 +52,11 @@
   },
   "importance": 20,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T17:22:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T23:52:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T23:52:43Z"
 }

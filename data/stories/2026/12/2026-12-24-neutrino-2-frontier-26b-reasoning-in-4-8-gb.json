@@ -1,19 +1,28 @@
 {
   "id": "s-a768abdb72be",
   "slug": "neutrino-2-frontier-26b-reasoning-in-4-8-gb",
-  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "title": "Neutrino-2 compresses 26B reasoning model to 4.8 GB",
   "date": "2026-12-24T06:01:58Z",
-  "category": "hardware",
+  "category": "models",
   "tags": [
+    "fermion research",
+    "neutrino-2",
+    "fermion-kv",
+    "macbook air",
     "h100"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Fermion Research announced Neutrino-2, which shrinks a 26.4B looped reasoning model by 11 times to 4.8 GB while retaining 98.8% of the original release's accuracy. The compressed model reaches a sustained speed of 102.1 tok/s on a fanless 16 GB MacBook Air and 2,073 tok/s on a single H100 GPU. Using Fermion-KV, it also handles a full 131K context window in 6.3 GB of RAM.",
+  "key_points": [
+    "Neutrino-2 shrinks a 26.4B looped reasoning model by 11 times to 4.8 GB",
+    "The compressed model retains 98.8% of the official release's accuracy",
+    "Speeds reach 102.1 tok/s on a 16 GB MacBook Air and 2,073 tok/s on one H100",
+    "Fermion-KV enables a full 131K context window using 6.3 GB of RAM"
+  ],
+  "why_it_matters": "High-ratio model compression lets developers and users run large reasoning models locally on consumer laptops instead of expensive server hardware.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Compressing a 26B reasoning model into 4.8 GB expands affordable local access to capable AI",
+    "score": 30,
+    "why": "Compressing a 26.4B reasoning model to run fast on consumer laptops makes capable AI more accessible.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +47,11 @@
   },
   "importance": 48,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-24T17:22:23Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T23:52:43Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T23:52:43Z"
 }

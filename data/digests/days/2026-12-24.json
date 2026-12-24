@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "title": "Neutrino-2 fits a 26.4B model into 4.8 GB alongside a policy story on OpenAI and Codex",
+  "intro": "Neutrino-2 brings a 26.4B reasoning model down 11× to 4.8 GB while retaining 98.8% of official accuracy. It delivers 102.1 tok/s sustained on a 16 GB MacBook Air without a fan and 2,073 tok/s on an H100, with Fermion-KV fitting 131K context into 6.3 GB of RAM. In policy coverage, another story examines whether OpenAI has barred Codex from composing music through code.",
+  "top": [
+    "s-a768abdb72be",
+    "s-8d4483d5f38e"
+  ],
+  "by_category": {
+    "policy": [
+      "s-8d4483d5f38e"
+    ],
+    "hardware": [
+      "s-a768abdb72be"
+    ]
+  },
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T17:54:44Z",
+    "version": "dig-v1"
+  },
+  "updated": "2026-12-24T17:54:44Z"
+}

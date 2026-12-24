@@ -1,21 +1,24 @@
 {
   "id": "s-6c91f7592eaf",
   "slug": "neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you",
-  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "title": "Devin tests Gemini 4 Neon and Opus 5.5 on live coding sessions",
   "date": "2026-12-23T23:51:07Z",
   "category": "models",
   "tags": [
-    "gemini-4",
-    "gemini",
-    "claude-opus-5.5"
+    "devin",
+    "gemini 4 neon",
+    "opus 5.5"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Devin routed live coding sessions to both Gemini 4 Neon and Opus 5.5 to investigate why many users report a better experience with Neon despite similar coding benchmark scores, according to Devin. The evaluation aimed to measure differences that standard benchmarks miss.",
+  "key_points": [
+    "Gemini 4 Neon and Opus 5.5 achieve similar scores on coding benchmarks",
+    "Devin routed live user sessions to both models to study why many users prefer Neon"
+  ],
+  "why_it_matters": "Live production testing highlights gaps between standard coding benchmarks and actual developer experience.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Independent model evaluation beyond standard benchmarks helps users understand real-world AI capabilities",
+    "score": 10,
+    "why": "Real-world evaluations help developers choose models beyond narrow benchmark scores",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-24T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T17:53:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T17:53:08Z"
 }

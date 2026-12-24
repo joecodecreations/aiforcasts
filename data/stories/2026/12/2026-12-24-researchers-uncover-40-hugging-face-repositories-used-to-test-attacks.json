@@ -1,19 +1,23 @@
 {
   "id": "s-5d6d007f96a1",
   "slug": "researchers-uncover-40-hugging-face-repositories-used-to-test-attacks",
-  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+  "title": "JFrog finds over 40 Hugging Face repositories testing attacks on AI infrastructure",
   "date": "2026-12-24T09:24:19Z",
   "category": "security",
   "tags": [
-    "hugging-face"
+    "jfrog",
+    "hugging face"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Security researchers at JFrog discovered more than 40 repositories on Hugging Face containing probes built to test attacks against AI infrastructure, according to The Hacker News. The report says those probes were crafted to gather sensitive environment details and access internal services.",
+  "key_points": [
+    "JFrog identified more than 40 Hugging Face repositories containing attack probes",
+    "The probes aimed to access internal systems and gather sensitive environment details"
+  ],
+  "why_it_matters": "Public model hubs like Hugging Face can be abused to probe AI infrastructure, raising security risks for teams deploying hosted models.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Over 40 Hugging Face repositories were found being used to test attacks against AI infrastructure",
+    "score": -30,
+    "why": "Probes hosted on public AI repositories show attackers actively testing ways to compromise AI infrastructure.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T17:53:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T17:53:08Z"
 }

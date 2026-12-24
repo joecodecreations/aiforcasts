@@ -1,19 +1,23 @@
 {
   "id": "s-595cd2c0e438",
   "slug": "open-source-projects-fix-21-000-issues-reported-by-anthropics-ai-scanner",
-  "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+  "title": "Open-source projects fix over 21,000 issues found by Anthropic's OSS Scanner",
   "date": "2026-12-24T06:29:15Z",
   "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "oss scanner"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Maintainers of open-source projects have resolved more than 21,000 issues flagged by Anthropic's OSS Scanner, according to SecurityWeek. Anthropic reported that the fixes include 36% of the critical and high-severity findings identified by the tool.",
+  "key_points": [
+    "Open-source maintainers resolved more than 21,000 issues reported by Anthropic's OSS Scanner",
+    "The resolved bugs include 36% of the scanner's critical and high-severity findings"
+  ],
+  "why_it_matters": "Automated AI code scanning is helping open-source maintainers find and patch severe security vulnerabilities at scale.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "An AI security scanner helped open-source projects identify and fix 21,000 software issues",
+    "score": 35,
+    "why": "AI security scanning helped open-source maintainers patch thousands of bugs, including severe flaws",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T17:53:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T17:53:08Z"
 }

@@ -1,34 +1,43 @@
 {
   "date": "2026-12-23",
-  "title": "METR reviews Anthropic's agent controls as Cloudflare drops LLM training pledge",
-  "intro": "METR and the AI Alignment Forum posted an independent review of how Anthropic controls and monitors agents. Elsewhere, a developer said they are leaving Claude after its models stopped allowing them to fuzz a protocol and hardware board they created. Cloudflare also removed a statement from its Responsible AI page promising that it does not train large language models on customer data.",
+  "title": "METR reviews Anthropic's agent controls as developer quits Claude",
+  "intro": "METR and the AI Alignment Forum posted an independent review of how Anthropic controls and monitors agents. On Hacker News, a developer said they are leaving Claude after restrictions across all Claude models blocked them from fuzzing a protocol and hardware board they created. Model weights for GLM-5.4 also arrived on Hugging Face, built on the developers' first Loop Transformer architecture as a step toward generalized coding.",
   "top": [
     "s-bc202e7e6a58",
     "s-1dbe473a8056",
-    "s-1f2a872a86ba",
-    "s-e73662f8cc69",
-    "s-eff1885a89de"
+    "s-8d83c6f157ba",
+    "s-a1fa4feb96a2",
+    "s-1f2a872a86ba"
   ],
   "by_category": {
     "models": [
-      "s-e73662f8cc69"
+      "s-a1fa4feb96a2",
+      "s-6c91f7592eaf",
+      "s-e73662f8cc69",
+      "s-2e81f23ff368"
     ],
     "companies": [
       "s-1f2a872a86ba",
+      "s-ed787b969499",
+      "s-d398d128310b",
       "s-175bd0a02ead"
     ],
     "funding": [
       "s-eff1885a89de"
     ],
     "math": [
+      "s-dfab52972b91",
       "s-daf82a73771f",
-      "s-69d81255c437"
+      "s-69d81255c437",
+      "s-960c2cbacf5f"
     ],
     "biology": [
       "s-a66f2b41c8f2",
       "s-fb6c09580b18"
     ],
     "security": [
+      "s-cba5c849331e",
+      "s-8825afb312e5",
       "s-fe85257f61fe",
       "s-e3abff9e46f6"
     ],
@@ -36,29 +45,42 @@
       "s-a7524814d28b",
       "s-e7dcba7f02f4"
     ],
+    "legal": [
+      "s-15e02a7a9121"
+    ],
     "policy": [
       "s-d074c66a6dbd",
-      "s-00c6b5b8fed3"
+      "s-00c6b5b8fed3",
+      "s-fa035a94507e"
     ],
     "hardware": [
-      "s-0d58bc9facc2"
+      "s-b78a12b81079",
+      "s-0d58bc9facc2",
+      "s-c5d3ce685068"
+    ],
+    "open-source": [
+      "s-8d83c6f157ba",
+      "s-caf11fb46704"
     ],
     "safety": [
       "s-bc202e7e6a58",
+      "s-d284682679f5",
       "s-634cdff1e077"
     ],
     "products": [
-      "s-1dbe473a8056"
+      "s-1dbe473a8056",
+      "s-3ac06279d1ef"
     ],
     "society": [
+      "s-4d7c5837581b",
       "s-31b2b0c17418"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-24T11:53:21Z",
+    "at": "2026-12-24T17:55:07Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-24T11:53:21Z"
+  "updated": "2026-12-24T17:55:07Z"
 }

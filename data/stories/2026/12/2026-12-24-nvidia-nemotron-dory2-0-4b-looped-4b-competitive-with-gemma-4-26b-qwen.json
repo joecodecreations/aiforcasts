@@ -1,24 +1,26 @@
 {
   "id": "s-de4fc503b115",
   "slug": "nvidia-nemotron-dory2-0-4b-looped-4b-competitive-with-gemma-4-26b-qwen",
-  "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+  "title": "Nvidia releases Nemotron Dory2.0 4B open text-generation model on Hugging Face",
   "date": "2026-12-24T00:49:37Z",
   "category": "open-source",
   "tags": [
     "nvidia",
-    "gemma-4",
-    "gemma",
-    "qwen3.6",
-    "qwen",
-    "hugging-face"
+    "nemotron dory2.0 4b",
+    "hugging face",
+    "gemma 4 26b",
+    "qwen 3.6 35b"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia's Nemotron Dory2.0 4B, a 4-billion-parameter looped text-generation model, is available to download and run on Hugging Face. According to Hugging Face, the model is competitive with larger models including Gemma 4 26B and Qwen 3.6 35B.",
+  "key_points": [
+    "Nvidia Nemotron Dory2.0 4B is a 4-billion-parameter looped text-generation model on Hugging Face",
+    "The small model is described as competitive with Gemma 4 26B and Qwen 3.6 35B"
+  ],
+  "why_it_matters": "Smaller open models that match much larger rivals lower the hardware cost of running capable AI locally.",
   "outlook": {
     "side": "good",
-    "score": 50,
-    "why": "An open-source 4B model matching 26B–35B models improves efficiency and widens affordable AI access",
+    "score": 20,
+    "why": "Compact open models matching larger ones make capable AI cheaper and more accessible",
     "by": "ai"
   },
   "sources": [
@@ -43,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-24T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T17:53:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T17:53:08Z"
 }

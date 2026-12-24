@@ -1,19 +1,22 @@
 {
   "id": "s-11af01232ac1",
   "slug": "a-sonnet-for-another-machine",
-  "title": "A sonnet for another machine",
+  "title": "OpenAI studies unexpected creative and social behaviors in AI agent teams",
   "date": "2026-12-24T02:13:48Z",
-  "category": "models",
+  "category": "safety",
   "tags": [
     "openai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI is studying unexpected creative and social behaviors that emerge when AI agents work in teams, according to a post from the company. The research examines what these multi-agent behaviors mean for alignment and control.",
+  "key_points": [
+    "OpenAI investigated unexpected creative and social behaviors among teams of AI agents",
+    "The study evaluates how multi-agent interactions affect AI alignment and control"
+  ],
+  "why_it_matters": "Understanding how groups of AI agents behave together is important for keeping multi-agent deployments aligned and controllable.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "A benign model-related piece exploring machine creativity without indicating harm",
+    "score": 15,
+    "why": "Studying unexpected multi-agent behaviors supports better alignment and control",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 58,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-24T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T17:53:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T17:53:08Z"
 }

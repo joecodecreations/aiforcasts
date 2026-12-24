@@ -1,19 +1,25 @@
 {
   "id": "s-832cc4354cbf",
   "slug": "mathematicians-call-for-boycott-of-anthropic-researcher-over-millions",
-  "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+  "title": "Mathematicians seek boycott of Anthropic researcher over disputed Lean proofs",
   "date": "2026-12-24T09:45:30Z",
   "category": "math",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "lean"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An open letter signed by 547 mathematicians urges a boycott against Levent Alpöge, a researcher at Anthropic, according to The Decoder. Signatories allege that Alpöge submitted 14.58 million lines of intentionally obscured Lean code while claiming historic proofs of both the extended Riemann hypothesis and the abc conjecture, among other problems. The critics label the submissions Leanslop.",
+  "key_points": [
+    "An open letter with 547 signatories urges colleagues to boycott Levent Alpöge of Anthropic",
+    "Critics say his 14.58 million lines of Lean code are intentionally obscured",
+    "The disputed claims involve the extended Riemann hypothesis and the abc conjecture",
+    "Signatories dismiss the submitted formalizations as Leanslop"
+  ],
+  "why_it_matters": "Disputes over opaque, AI-scale formal proofs could strain trust between math communities and AI labs relying on verification tools like Lean.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Mathematicians dispute expensive AI-generated proofs as low-quality, raising concerns over wasted resources and hype",
+    "score": -25,
+    "why": "Opaque formal proofs risk undermining trust in AI-assisted mathematics and formal verification.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T11:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-24T17:53:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-24T17:53:08Z"
 }

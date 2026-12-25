@@ -5,15 +5,22 @@
   "date": "2026-12-25T14:43:05Z",
   "category": "legal",
   "tags": [
-    "meta"
+    "meta",
+    "gdpr",
+    "netherlands"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A court in the Netherlands has instructed Meta to halt sales of its AI smart glasses at once and prohibited the company from using recordings from the devices for AI training, according to The Decoder. Judges ruled that the hardware's unobtrusive form facilitates recording people without their awareness and breaches the GDPR. Meta risks fines of up to €10 million if it does not follow the order.",
+  "key_points": [
+    "The ruling halts Meta's sales of AI smart glasses in the Netherlands immediately",
+    "Meta is barred from using recordings from the glasses to train AI systems",
+    "Judges cited discreet recording without consent and violations of the GDPR",
+    "Noncompliance carries potential financial penalties of up to €10 million"
+  ],
+  "why_it_matters": "The ruling signals that European privacy regulators and courts can block wearable AI hardware sales and data collection when devices enable covert recording.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "A Dutch court halted sales of Meta's AI smart glasses, highlighting legal and regulatory compliance concerns",
+    "score": -15,
+    "why": "AI smart glasses enabling covert recording without consent highlight privacy risks, even as courts step in to enforce GDPR.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-25T17:23:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-25T23:52:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-25T23:52:28Z"
 }

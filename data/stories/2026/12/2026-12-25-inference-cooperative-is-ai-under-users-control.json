@@ -3,15 +3,20 @@
   "slug": "inference-cooperative-is-ai-under-users-control",
   "title": "Inference Cooperative is AI under users' control",
   "date": "2026-12-25T15:49:54Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "inference cooperative"
+  ],
+  "summary": "Inference Cooperative describes itself as an AI service operated under user control, according to docs.inference.coop. Its documentation outlines membership and service usage, a model catalog, API access, governance, and policies.",
+  "key_points": [
+    "Inference Cooperative positions its AI service as operating under users' control",
+    "Documentation covers membership, service use, a model catalog, API access, governance, and policies"
+  ],
+  "why_it_matters": "User-governed cooperatives offer developers and users an alternative model for accessing AI APIs and models outside conventional commercial platforms.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Promotes user-controlled cooperative AI inference, expanding access and countering centralized control",
+    "score": 15,
+    "why": "User-controlled governance and API access point toward broader, more accountable access to AI services.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-25T17:23:09Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-25T23:52:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-25T23:52:28Z"
 }

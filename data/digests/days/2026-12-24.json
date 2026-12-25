@@ -1,15 +1,18 @@
 {
   "date": "2026-12-24",
-  "title": "OpenAI studies AI agent team behaviors as Nvidia releases Nemotron Dory2.0 4B",
-  "intro": "OpenAI is studying unexpected creative and social behaviors that emerge in AI agent teams, examining what they mean for alignment and control. Elsewhere, Nvidia released Nemotron Dory2.0 4B, a 4-billion-parameter open text-generation model on Hugging Face that is competitive with larger models including Gemma 4 26B and Qwen 3.6 35B. In security news, open-source maintainers have fixed more than 21,000 issues flagged by Anthropic's OSS Scanner.",
+  "title": "OpenAI studies AI agent team behaviors as Neutrino-2 shrinks 26.4B model to 4.8 GB",
+  "intro": "OpenAI is studying unexpected creative and social behaviors that emerge when AI agents work in teams, examining what those multi-agent behaviors mean for alignment and control. Elsewhere, Fermion Research announced Neutrino-2, compressing a 26.4B looped reasoning model to 4.8 GB while retaining 98.8% of the original accuracy. Nvidia also released Nemotron Dory2.0 4B, an open 4-billion-parameter looped text-generation model, on Hugging Face.",
   "top": [
     "s-11af01232ac1",
+    "s-a768abdb72be",
     "s-de4fc503b115",
-    "s-1b4114ac26e3",
-    "s-595cd2c0e438",
-    "s-5d6d007f96a1"
+    "s-8d4483d5f38e",
+    "s-13da42e35f02"
   ],
   "by_category": {
+    "models": [
+      "s-a768abdb72be"
+    ],
     "math": [
       "s-832cc4354cbf"
     ],
@@ -17,8 +20,17 @@
       "s-595cd2c0e438",
       "s-5d6d007f96a1"
     ],
+    "hacking": [
+      "s-13da42e35f02"
+    ],
     "policy": [
-      "s-1b4114ac26e3"
+      "s-8d4483d5f38e",
+      "s-1b4114ac26e3",
+      "s-5c932f931aa1"
+    ],
+    "hardware": [
+      "s-1d5c685be1a2",
+      "s-fcd39ed47008"
     ],
     "robotics": [
       "s-2c0f594727af"
@@ -33,8 +45,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-24T23:53:15Z",
+    "at": "2026-12-25T11:53:10Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-24T23:53:15Z"
+  "updated": "2026-12-25T11:53:10Z"
 }

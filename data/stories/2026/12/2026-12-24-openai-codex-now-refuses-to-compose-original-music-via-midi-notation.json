@@ -1,20 +1,26 @@
 {
   "id": "s-b37816112f40",
   "slug": "openai-codex-now-refuses-to-compose-original-music-via-midi-notation",
-  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "title": "OpenAI Codex refuses to compose original music via MIDI, notation, and code",
   "date": "2026-12-24T20:02:13Z",
-  "category": "open-source",
+  "category": "products",
   "tags": [
     "openai",
-    "codex"
+    "codex",
+    "codex-cli",
+    "astra-6.3",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report states that OpenAI Codex has stopped generating original music through MIDI, notation, and code. The issue was logged by a Pro 100 subscriber running codex-cli 0.179.0 with the Astra-6.3 model.",
+  "key_points": [
+    "OpenAI Codex declines requests to write original music using MIDI, notation, or code",
+    "The GitHub report cites codex-cli 0.179.0 on a Pro 100 plan with Astra-6.3"
+  ],
+  "why_it_matters": "Developers and musicians using coding agents for audio workflows face new limits on generating original compositions.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Broad refusal to generate original music restricts creative utility and user access",
+    "score": -10,
+    "why": "New restrictions limit creative coding and music workflows for users of the tool.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +45,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-24T23:22:33Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-25T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-25T11:52:42Z"
 }

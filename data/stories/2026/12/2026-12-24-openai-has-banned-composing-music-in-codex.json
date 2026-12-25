@@ -1,20 +1,23 @@
 {
   "id": "s-22c048dda326",
   "slug": "openai-has-banned-composing-music-in-codex",
-  "title": "OpenAI has banned composing music in Codex",
+  "title": "OpenAI bans music composition in Codex",
   "date": "2026-12-24T12:47:51Z",
-  "category": "policy",
+  "category": "products",
   "tags": [
     "openai",
-    "codex"
+    "codex",
+    "reddit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post shared on reddit.com, OpenAI has placed a ban on composing music within its Codex software tool.",
+  "key_points": [
+    "A reddit.com post reports that OpenAI banned music composition in Codex"
+  ],
+  "why_it_matters": "Users relying on Codex for creative tasks face new usage restrictions on generating musical content.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "OpenAI restricted users from composing music in Codex, narrowing creative uses of the tool",
+    "score": -10,
+    "why": "Banning music composition restricts how users can apply the tool for creative projects.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-24T23:22:33Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-25T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-25T11:52:42Z"
 }

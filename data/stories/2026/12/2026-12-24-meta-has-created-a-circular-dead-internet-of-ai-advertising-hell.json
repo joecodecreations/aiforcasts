@@ -1,19 +1,22 @@
 {
   "id": "s-7c332bec9a91",
   "slug": "meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
-  "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+  "title": "Meta actively helps advertisers generate AI-made ads",
   "date": "2026-12-24T14:00:00Z",
   "category": "companies",
   "tags": [
     "meta"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to 404 Media, Meta is not only encouraging low-quality AI-generated content on its platforms, but also directly assisting advertisers in producing it. The outlet characterizes the result as a self-reinforcing cycle of automated advertising.",
+  "key_points": [
+    "404 Media reports that Meta actively helps advertisers produce AI-generated ad content",
+    "The report says social media platforms are moving beyond merely incentivizing low-quality AI output"
+  ],
+  "why_it_matters": "Platform-backed ad generation could flood social feeds with automated promotional content and alter how digital marketing operates.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Automated AI advertising loops degrade the online information ecosystem and user experience",
+    "score": -25,
+    "why": "Automated low-quality advertising degrades online information ecosystems for everyday users.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 41,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-24T23:22:33Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-25T11:52:42Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-25T11:52:42Z"
 }

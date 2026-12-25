@@ -1,20 +1,26 @@
 {
   "date": "2026-12-24",
-  "title": "OpenAI studies AI agent team behaviors as Neutrino-2 shrinks 26.4B model to 4.8 GB",
-  "intro": "OpenAI is studying unexpected creative and social behaviors that emerge when AI agents work in teams, examining what those multi-agent behaviors mean for alignment and control. Elsewhere, Fermion Research announced Neutrino-2, compressing a 26.4B looped reasoning model to 4.8 GB while retaining 98.8% of the original accuracy. Nvidia also released Nemotron Dory2.0 4B, an open 4-billion-parameter looped text-generation model, on Hugging Face.",
+  "title": "OpenAI studies agent team behaviors as Nvidia plans to become a frontier AI model company",
+  "intro": "OpenAI is studying unexpected creative and social behaviors that emerge when AI agents work in teams, examining what these multi-agent behaviors mean for alignment and control. Elsewhere, Jensen Huang said in an interview that Nvidia will become a frontier AI model company and plans to rent rather than sell its chips where questions exist. Fermion Research also announced Neutrino-2, which compresses a 26.4B reasoning model to 4.8 GB while retaining 98.8% of the original release's accuracy.",
   "top": [
     "s-11af01232ac1",
+    "s-d259095bd86a",
     "s-a768abdb72be",
     "s-de4fc503b115",
-    "s-8d4483d5f38e",
-    "s-13da42e35f02"
+    "s-b37816112f40"
   ],
   "by_category": {
     "models": [
       "s-a768abdb72be"
     ],
+    "companies": [
+      "s-7c332bec9a91"
+    ],
     "math": [
       "s-832cc4354cbf"
+    ],
+    "biology": [
+      "s-a7aa053b64c0"
     ],
     "security": [
       "s-595cd2c0e438",
@@ -29,6 +35,7 @@
       "s-5c932f931aa1"
     ],
     "hardware": [
+      "s-d259095bd86a",
       "s-1d5c685be1a2",
       "s-fcd39ed47008"
     ],
@@ -40,13 +47,22 @@
     ],
     "safety": [
       "s-11af01232ac1"
+    ],
+    "products": [
+      "s-b37816112f40",
+      "s-22c048dda326"
+    ],
+    "society": [
+      "s-51e56dac23a3",
+      "s-2d874e8c9d36",
+      "s-958ba7e781f8"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-25T11:53:10Z",
+    "at": "2026-12-25T17:52:59Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-25T11:53:10Z"
+  "updated": "2026-12-25T17:52:59Z"
 }

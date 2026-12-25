@@ -1,19 +1,22 @@
 {
   "id": "s-4f51a83d38ad",
   "slug": "anthropic-took-265-62-locked-my-account-48h-later-and-refused-any-refund",
-  "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund",
+  "title": "User reports Anthropic locked account after $265.62 charge and refused refund",
   "date": "2026-12-24T22:16:21Z",
   "category": "companies",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on rockdesk.io alleges that Anthropic charged a customer $265.62, locked the account 48 hours later, and declined to issue a refund.",
+  "key_points": [
+    "A rockdesk.io post claims Anthropic charged $265.62 before locking the user's account 48 hours later",
+    "The author says Anthropic refused to refund the charge"
+  ],
+  "why_it_matters": "Account lockouts without refunds raise billing and reliability concerns for customers paying for commercial AI services.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Account lockout without refund highlights consumer harm and lack of recourse with AI providers",
+    "score": -15,
+    "why": "Reports of abrupt account lockouts without refunds highlight consumer trust risks in paid AI services.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-25T11:22:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-25T17:52:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-25T17:52:23Z"
 }

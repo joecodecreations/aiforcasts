@@ -3,18 +3,23 @@
   "slug": "trump-says-he-will-approve-crackdown-on-chinese-access-to-advanced-ai",
   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
   "date": "2026-12-25T00:33:24Z",
-  "category": "hardware",
+  "category": "policy",
   "tags": [
-    "donald-trump",
-    "china"
+    "trump",
+    "congress",
+    "china",
+    "cuba"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "President Trump said he will not veto a bill passed by Congress that restricts Chinese access to advanced AI chips, according to The Guardian. He also indicated that a decision regarding military action in Cuba is expected within a few weeks.",
+  "key_points": [
+    "Trump plans to let a congressional bill restricting Chinese AI chip access become law",
+    "The president also said a decision on military action in Cuba will arrive within weeks"
+  ],
+  "why_it_matters": "Tighter export restrictions on advanced AI chips would further limit hardware supply for Chinese AI developers and reshape global semiconductor trade.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Restricting advanced AI chip access reflects geopolitical competition and limits wider hardware availability",
+    "score": -10,
+    "why": "Tighter chip export restrictions signal rising geopolitical friction over AI hardware access.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-25T11:22:46Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-25T17:52:23Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-25T17:52:23Z"
 }

@@ -5,19 +5,24 @@
   "date": "2026-12-26T01:55:21Z",
   "category": "models",
   "tags": [
-    "claude-opus-5.6",
-    "claude",
-    "claude-opus-5.5",
-    "claude-sonnet-5.6",
-    "claude-sonnet-5.5"
+    "claude opus 5.6",
+    "opus 5.5",
+    "claude fable 5.2",
+    "sonnet 5.6",
+    "sonnet 5.5",
+    "artificial analysis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Claude Opus 5.6 has reached the top position on the Artificial Analysis Intelligence Index, according to artificialanalysis.ai. Opus 5.6 (max) achieved a score of 65, a 10-point increase over Opus 5.5, while Opus 5.6 (xhigh) matched Claude Fable 5.2 (max) at roughly 10% of its Cost per Task. Sonnet 5.6 (max) scored 59, rising 7 points from Sonnet 5.5.",
+  "key_points": [
+    "Opus 5.6 (max) scored 65 on the index, gaining 10 points over Opus 5.5",
+    "Opus 5.6 (xhigh) matched Claude Fable 5.2 (max) at roughly 10% of the Cost per Task",
+    "Sonnet 5.6 (max) reached a score of 59, improving by 7 points over Sonnet 5.5"
+  ],
+  "why_it_matters": "Higher benchmark scores at a fraction of previous task costs give developers stronger model performance for less money.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "A new frontier model reaching top benchmark performance represents routine capability progress in general-purpose AI tools",
+    "score": 20,
+    "why": "Stronger model performance at roughly 10% of previous task costs makes capable AI more accessible.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +47,11 @@
   },
   "importance": 34,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-26T11:22:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T17:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T17:52:53Z"
 }

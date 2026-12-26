@@ -5,13 +5,16 @@
   "date": "2026-12-26T08:08:11Z",
   "category": "policy",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A transatlantic survey reported by The Guardian found that public opinion toward AI in Western countries is largely characterized by distrust and pessimism. Respondents also expressed strong support for regulating the technology.",
+  "key_points": [
+    "A transatlantic poll found pessimistic attitudes and widespread distrust toward AI across Western countries",
+    "Survey respondents showed strong demand for government regulation of AI technology"
+  ],
+  "why_it_matters": "Widespread public distrust and support for oversight could increase pressure on Western policymakers to pass stricter AI regulations.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Widespread public distrust in AI reflects growing concern over societal harms and lack of confidence in AI governance",
+    "score": -15,
+    "why": "Widespread public distrust and pessimism indicate growing concern about how AI is being developed and deployed.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-26T11:22:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T17:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T17:52:53Z"
 }

@@ -7,15 +7,22 @@
   "tags": [
     "gpt",
     "claude",
-    "claude-opus-5.6"
+    "opus 5.6",
+    "bash",
+    "ytimesy"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A report from ytimesy tested removing read, write and edit tools from GPT and Claude coding agents, leaving only Bash. Every one of the 240 test runs succeeded while cutting input token use by up to 38%, and Opus 5.6 was already avoiding the edit tool.",
+  "key_points": [
+    "Removing read, write and edit tools left GPT and Claude with only Bash",
+    "All 240 test runs succeeded without those separate tools",
+    "Input token consumption dropped by as much as 38%",
+    "Opus 5.6 was no longer relying on the separate edit tool"
+  ],
+  "why_it_matters": "Developers building coding agents may be able to simplify tool setups and lower token costs by relying on Bash instead of separate editing tools.",
   "outlook": {
     "side": "good",
-    "score": 10,
-    "why": "Simplifying coding agent architectures around Bash points toward more accessible and practical developer productivity tools",
+    "score": 15,
+    "why": "Simpler coding agent setups that use fewer tokens could make AI development tools cheaper and more efficient.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-26T11:22:21Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T17:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T17:52:53Z"
 }

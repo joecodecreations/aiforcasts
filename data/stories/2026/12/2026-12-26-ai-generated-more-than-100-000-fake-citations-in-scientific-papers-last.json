@@ -1,17 +1,24 @@
 {
   "id": "s-1857bbc8e206",
   "slug": "ai-generated-more-than-100-000-fake-citations-in-scientific-papers-last",
-  "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+  "title": "AI generated over 100,000 fake citations in 2025 scientific papers",
   "date": "2026-12-26T11:32:50Z",
-  "category": "legal",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "science",
+  "tags": [
+    "nature",
+    "uc berkeley"
+  ],
+  "summary": "Language models produced an estimated 100,000 or more fabricated citations in scientific papers during 2025, according to a Nature study cited by The Decoder. Researchers at UC Berkeley reported that peer review fails to catch nearly half of those bogus references. The issue appears most often in AI-adjacent disciplines and among smaller research groups.",
+  "key_points": [
+    "A Nature study estimates language models created over 100,000 fake citations in 2025",
+    "UC Berkeley researchers say peer review misses nearly half of the fabricated references",
+    "The issue is most common in AI-related fields and among smaller research teams"
+  ],
+  "why_it_matters": "Unchecked fake citations erode trust in published science and show that existing peer-review processes struggle to catch AI errors.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Over 100,000 AI-generated fake citations polluted scientific literature, with nearly half slipping past peer review",
+    "score": -45,
+    "why": "Over 100,000 AI-fabricated citations entered scientific papers in 2025, with nearly half slipping past peer review.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-26T17:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T23:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T23:52:53Z"
 }

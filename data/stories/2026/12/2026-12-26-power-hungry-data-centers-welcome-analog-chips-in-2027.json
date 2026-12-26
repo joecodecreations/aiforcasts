@@ -1,19 +1,23 @@
 {
   "id": "s-618dd4f1eb2f",
   "slug": "power-hungry-data-centers-welcome-analog-chips-in-2027",
-  "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+  "title": "Power-hungry data centers welcome analog chips in 2027",
   "date": "2026-12-26T15:00:02Z",
   "category": "hardware",
   "tags": [
-    "data-centers"
+    "analog chips",
+    "data centers"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Data centers with high energy demands are set to adopt analog chips in 2027, according to IEEE Spectrum. Engineers are adapting the low-power hardware technology to run large language models.",
+  "key_points": [
+    "Analog chips are slated to enter data centers in 2027",
+    "Engineers are repurposing the low-power technology for large language models"
+  ],
+  "why_it_matters": "Low-power analog chips could help data center operators reduce electricity use when running large language models.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Analog chip adoption aims to reduce power consumption in energy-intensive AI data centers",
+    "score": 25,
+    "why": "Low-power analog chips could reduce the energy demands of running large language models.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-26T17:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T23:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T23:52:53Z"
 }

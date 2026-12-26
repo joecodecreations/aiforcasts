@@ -1,17 +1,24 @@
 {
   "id": "s-dc589a245df1",
   "slug": "congress-literally-can-t-keep-up-with-all-the-ai-bills",
-  "title": "Congress \"literally can't keep up\" with all the AI bills",
+  "title": "Congress struggles to keep pace with surge of AI-generated bills",
   "date": "2026-12-26T12:00:12Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "congress",
+    "capitol hill"
+  ],
+  "summary": "Widespread use of AI on Capitol Hill has produced a surge of legislation that Congress cannot handle with its current staff, according to Axios. Congressional administrators are now reconsidering core operational practices and plan to expand hiring substantially to manage the workload, including adding personnel to legislative support offices.",
+  "key_points": [
+    "AI use has triggered a sharp rise in the volume of bills on Capitol Hill",
+    "Congress plans to expand hiring to keep pace with the extra legislative workload",
+    "Administrators are rethinking basic aspects of how Congress operates"
+  ],
+  "why_it_matters": "AI-assisted bill drafting is straining legislative capacity, forcing government institutions to add staff and adjust workflows.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Lawmakers struggle to keep pace with AI legislation, leaving governance and oversight lagging behind",
+    "score": -15,
+    "why": "A flood of AI-generated bills is straining congressional capacity and forcing staffing increases.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-26T17:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T23:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T23:52:53Z"
 }

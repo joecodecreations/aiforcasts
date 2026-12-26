@@ -1,19 +1,25 @@
 {
   "id": "s-43919d176085",
   "slug": "show-hn-rogue-edit-open-weight-language-models-without-using-a-refusal",
-  "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+  "title": "Rogue edits open-weight language models without using a refusal vector",
   "date": "2026-12-25T17:48:18Z",
   "category": "open-source",
   "tags": [
-    "open-weights"
+    "rogue",
+    "roguelm",
+    "italianconcerto",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub project called Rogue, published under the repository italianconcerto/roguelm, removes refusals from open-weight language models. Rather than relying on a refusal vector, the tool modifies models by rotating MLP neurons.",
+  "key_points": [
+    "Rogue is a GitHub project for removing refusals in open-weight language models",
+    "The method rotates MLP neurons instead of applying a refusal vector"
+  ],
+  "why_it_matters": "Alternative techniques for stripping refusals make it easier to bypass built-in safety guardrails on open-weight models.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Tool enables stripping safety refusals from open-weight models using alternative editing methods",
+    "score": -15,
+    "why": "Tools that strip refusals from open-weight models make safety guardrails easier to bypass.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-25T23:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T11:52:41Z"
 }

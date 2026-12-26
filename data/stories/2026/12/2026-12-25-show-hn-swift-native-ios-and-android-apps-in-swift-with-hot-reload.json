@@ -1,17 +1,28 @@
 {
   "id": "s-3edf8d050480",
   "slug": "show-hn-swift-native-ios-and-android-apps-in-swift-with-hot-reload",
-  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+  "title": "Swift Native builds iOS and Android apps in Swift with hot reload",
   "date": "2026-12-25T14:02:29Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "swift native",
+    "swift",
+    "ios",
+    "android",
+    "github",
+    "cl3m"
+  ],
+  "summary": "A GitHub project called Swift Native, hosted at cl3m/swift-native, lets developers build both iOS and Android applications using Swift. The tool supports real native views and hot reload during development.",
+  "key_points": [
+    "Swift Native is a GitHub repository at cl3m/swift-native",
+    "Developers can write cross-platform iOS and Android apps in Swift",
+    "The framework uses native views and includes hot reload"
+  ],
+  "why_it_matters": "Cross-platform native frameworks with hot reload can simplify mobile app development and shorten iteration cycles for teams.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Open-source framework improves cross-platform mobile developer productivity with hot reload",
+    "score": 10,
+    "why": "Open-source developer tools with hot reload improve productivity for mobile app builders.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +47,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-25T23:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T11:52:41Z"
 }

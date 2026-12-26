@@ -1,17 +1,20 @@
 {
   "id": "s-2f7888b38015",
   "slug": "the-grug-brained-ai-developer-an-llm-appendix-2025",
-  "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+  "title": "Guide offers advice for coding with unreliable LLM assistants",
   "date": "2026-12-25T14:59:14Z",
-  "category": "robotics",
+  "category": "products",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A 2025 post on blog.remote-mcp.com titled The Grug Brained AI-Developer: An LLM Appendix offers a guide for programmers working with coding assistants. It frames the advice around surviving software development when automated helpers perform poorly.",
+  "key_points": [
+    "The 2025 post on blog.remote-mcp.com is an LLM appendix to a developer guide",
+    "It focuses on coping with coding assistants that provide poor help"
+  ],
+  "why_it_matters": "Practical guides for handling flawed AI coding tools reflect ongoing reliability gaps that software developers must manage.",
   "outlook": {
-    "side": "good",
-    "score": 10,
-    "why": "Shares practical, simplified engineering guidance for developers building with large language models",
+    "side": "bad",
+    "score": -5,
+    "why": "Developers still need workarounds to deal with unreliable output from AI coding assistants.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-25T23:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T11:52:41Z"
 }

@@ -1,19 +1,27 @@
 {
   "id": "s-63d5c09d54da",
   "slug": "show-hn-microsprite-pixel-art-editor-with-godot-phaser-export-and-mcp",
-  "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+  "title": "Microsprite launches browser pixel art editor with Godot, Phaser export and MCP",
   "date": "2026-12-25T17:03:56Z",
   "category": "products",
   "tags": [
+    "microsprite",
+    "godot",
+    "phaser",
     "mcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Microsprite is a free browser-based editor for creating pixel art and frame-by-frame sprite animations with onion skinning, according to its publisher. Users can export their work as GIFs, videos, or PNG sprite sheets, and the tool includes Godot and Phaser export options alongside MCP support.",
+  "key_points": [
+    "Microsprite runs in a web browser at no cost",
+    "It supports frame-by-frame sprite animation with onion skinning",
+    "Users can export to GIF, video, PNG sprite sheets, Godot, and Phaser",
+    "The editor includes support for MCP"
+  ],
+  "why_it_matters": "Free browser tools with game engine exports and MCP support lower the barrier for developers integrating AI into pixel art workflows.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "New pixel art editor integrates MCP to assist game developers with asset creation",
+    "score": 10,
+    "why": "Free browser-based creative tools with open protocol support help independent developers build games.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +42,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-25T23:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T11:52:41Z"
 }

@@ -3,17 +3,26 @@
   "slug": "nvidia-s-open-source-nano-code2video-agent-turns-code-into-editable-3d",
   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
   "date": "2026-12-25T18:45:28Z",
-  "category": "hardware",
+  "category": "open-source",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "nanolize",
+    "nano-code2video",
+    "blender",
+    "nano-skill"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia's Nanolize team has released nano-code2video, an open-source agent that converts code into editable 3D scenes inside Blender, according to The Decoder. Producing a rally racing demonstration with tire physics required 515 agents working for 33 hours at a cost of roughly $4,500. To lower those expenses, the project also introduces a new feature called nano-skill.",
+  "key_points": [
+    "Nvidia's Nanolize team open-sourced nano-code2video to build editable 3D Blender scenes from code",
+    "A rally racing demo with tire physics used 515 agents over 33 hours",
+    "Generating the racing demo cost approximately $4,500",
+    "A new nano-skill addition is designed to reduce the AI costs"
+  ],
+  "why_it_matters": "Open-source tools that generate editable 3D scenes could speed up animation workflows, though high compute costs remain a barrier.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open-source agent expands accessible 3D content creation and developer productivity",
+    "score": 20,
+    "why": "Open-source 3D generation tools expand creative access and include efforts to lower compute costs.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +49,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-25T23:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-26T11:52:41Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-26T11:52:41Z"
 }

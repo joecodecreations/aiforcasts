@@ -1,17 +1,24 @@
 {
   "id": "s-91b43cc492d4",
   "slug": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social",
-  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "title": "North Korean crypto hacks reportedly use AI and social engineering",
   "date": "2026-12-26T21:30:32Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "north korea",
+    "binance"
+  ],
+  "summary": "North Korean hackers reportedly rely on AI and social engineering to carry out cryptocurrency thefts, according to TechCrunch. Before a $6.3 billion breach forced Binance to halt withdrawals for several days in the fall, the attackers had reportedly infiltrated the computers of at least 5 employees at the exchange.",
+  "key_points": [
+    "TechCrunch reports North Korean hackers combine AI with social engineering for crypto thefts",
+    "Attackers reportedly compromised computers belonging to at least 5 Binance employees before a $6.3 billion hack",
+    "The fall breach caused Binance to suspend withdrawals for several days"
+  ],
+  "why_it_matters": "Cryptocurrency exchanges and security teams face heightened risks as state-linked attackers combine AI tools with social engineering to breach employee devices.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "State-backed hackers are reportedly using AI and social engineering to power cryptocurrency theft",
+    "score": -65,
+    "why": "State-backed hackers using AI to steal billions in cryptocurrency increases financial and cybersecurity harm.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-26T23:22:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-27T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-27T11:52:35Z"
 }

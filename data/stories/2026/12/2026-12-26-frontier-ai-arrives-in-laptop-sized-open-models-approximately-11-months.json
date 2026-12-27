@@ -1,19 +1,23 @@
 {
   "id": "s-a9af9ae6594c",
   "slug": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months",
-  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "title": "Laptop-sized open models match frontier AI roughly 11 months later",
   "date": "2026-12-26T16:19:19Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "open-weights"
+    "epoch ai",
+    "epoch capabilities index"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Open-weight AI models with fewer than 40 billion parameters reach frontier-level performance an average of 11.2 months after leading systems, according to Epoch AI. The finding is based on measurements from the Epoch Capabilities Index for models small enough to run on laptops.",
+  "key_points": [
+    "Epoch AI measured open-weight models under 40 billion parameters on the Epoch Capabilities Index",
+    "These laptop-sized models reach frontier capability an average of 11.2 months behind top systems"
+  ],
+  "why_it_matters": "Developers and organizations can expect frontier-level capabilities to become accessible on local consumer hardware within roughly a year.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Frontier capabilities rapidly reach laptop-sized open models, expanding affordable and decentralized access to AI",
+    "score": 30,
+    "why": "Smaller open-weight models catching up quickly expands affordable, local access to capable AI.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-26T23:22:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-27T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-27T11:52:35Z"
 }

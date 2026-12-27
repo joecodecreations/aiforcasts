@@ -1,17 +1,23 @@
 {
   "id": "s-2dd5cb59a388",
   "slug": "superintelligence-1-72-9m-sota-frontier-reasoning-language-model",
-  "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+  "title": "CyberTofue releases 72.9M-parameter Superintelligence 1 reasoning model",
   "date": "2026-12-26T15:29:30Z",
-  "category": "safety",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "open-source",
+  "tags": [
+    "cybertofue",
+    "superintelligence 1",
+    "github"
+  ],
+  "summary": "A GitHub repository from CyberTofue introduces Superintelligence 1, a 72.9 million parameter language model described by its creator as a state-of-the-art frontier reasoning model.",
+  "key_points": [
+    "CyberTofue published Superintelligence 1 on GitHub as a 72.9 million parameter reasoning model"
+  ],
+  "why_it_matters": "Small reasoning models published on GitHub let developers test compact architectures on limited hardware.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Compact 72.9M-parameter reasoning model advances efficiency and accessibility of capable AI systems",
+    "score": 10,
+    "why": "Publishing a compact reasoning model on GitHub supports open experimentation.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-26T23:22:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-27T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-27T11:52:35Z"
 }

@@ -1,19 +1,23 @@
 {
   "id": "s-18dc87c001e9",
   "slug": "is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-  "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+  "title": "LessWrong post examines buffer overflow detection in Qwen3-32B",
   "date": "2026-12-26T21:18:28Z",
-  "category": "hacking",
+  "category": "safety",
   "tags": [
-    "qwen3"
+    "qwen3-32b",
+    "lesswrong"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A LessWrong post investigates how the Qwen3-32B model internally represents code security concepts, specifically focusing on buffer overflow detection. The author explores the \"already clean\" debate by looking into whether individual vulnerabilities correspond to distinct neurons inside the model.",
+  "key_points": [
+    "A LessWrong author analyzes how Qwen3-32B represents buffer overflow detection and code security",
+    "The analysis examines whether specific vulnerabilities map to individual neurons in the model"
+  ],
+  "why_it_matters": "Understanding how language models represent security flaws can help researchers evaluate and improve automated code auditing.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Evaluates whether the open Qwen3-32B model can reliably detect buffer overflow vulnerabilities for software defense",
+    "score": 15,
+    "why": "Studying how models represent code vulnerabilities supports interpretability and software security research.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-26T23:22:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-27T11:52:35Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-27T11:52:35Z"
 }

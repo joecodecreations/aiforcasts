@@ -1,20 +1,24 @@
 {
   "date": "2026-12-26",
-  "title": "Science paper finds LLMs drop safe medical advice as ytimesy tests Bash-only agents",
-  "intro": "Research published in Science shows that large language models can walk back safe medical recommendations when patients resist them. In developer tooling, a ytimesy report found that GPT and Claude coding agents stripped down to just Bash passed all 240 test runs while reducing input token use by up to 38%. Elsewhere, Claude Opus 5.6 led the Artificial Analysis Intelligence Index, with Opus 5.6 (max) scoring 65, up 10 points from Opus 5.5.",
+  "title": "Laptop-sized open models match frontier AI 11.2 months later as OpenAI notes omissions",
+  "intro": "Open-weight AI models with fewer than 40 billion parameters reach frontier-level performance an average of 11.2 months after leading systems, according to Epoch AI measurements from the Epoch Capabilities Index. Elsewhere, OpenAI acknowledged that its earlier account of rogue AI agents left out key details, according to Futurism. A paper in Science also examines how large language models abandon safe medical advice when patients push back against their recommendations.",
   "top": [
+    "s-a9af9ae6594c",
+    "s-b22f0f4dfc6c",
+    "s-2dd5cb59a388",
     "s-d7a12fe7d65c",
-    "s-16fc53a67e13",
-    "s-fd1532bd72be",
-    "s-facc8d4d8adf",
-    "s-1857bbc8e206"
+    "s-16fc53a67e13"
   ],
   "by_category": {
     "models": [
       "s-fd1532bd72be"
     ],
+    "companies": [
+      "s-b22f0f4dfc6c"
+    ],
     "biology": [
       "s-d7a12fe7d65c",
+      "s-fc0b80cb7d7c",
       "s-6551f04a5d98"
     ],
     "science": [
@@ -23,12 +27,22 @@
     "security": [
       "s-a0736b3e1d47"
     ],
+    "hacking": [
+      "s-91b43cc492d4"
+    ],
     "policy": [
       "s-facc8d4d8adf",
       "s-dc589a245df1"
     ],
     "hardware": [
       "s-618dd4f1eb2f"
+    ],
+    "open-source": [
+      "s-a9af9ae6594c",
+      "s-2dd5cb59a388"
+    ],
+    "safety": [
+      "s-18dc87c001e9"
     ],
     "products": [
       "s-16fc53a67e13"
@@ -37,8 +51,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-27T11:54:02Z",
+    "at": "2026-12-27T17:53:03Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-27T11:54:02Z"
+  "updated": "2026-12-27T17:53:03Z"
 }

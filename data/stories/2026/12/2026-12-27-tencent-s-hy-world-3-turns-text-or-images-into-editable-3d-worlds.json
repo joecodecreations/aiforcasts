@@ -3,18 +3,24 @@
   "slug": "tencent-s-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
   "date": "2026-12-27T09:54:10Z",
-  "category": "hardware",
+  "category": "models",
   "tags": [
     "tencent",
+    "hy world 3",
+    "world labs",
     "nvidia"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Tencent has introduced Hy World 3, a model that generates navigable and editable 3D environments from text or image prompts, according to The Decoder. Users can reposition separate objects within those scenes through an integrated coding agent. In benchmarks released by Tencent, the system outperformed competing models from World Labs and Nvidia, though its 3D geometry did not yet meet Tencent's internal usability bar.",
+  "key_points": [
+    "Hy World 3 creates navigable 3D scenes from either text or image inputs",
+    "An included coding agent allows users to move individual objects inside the generated scenes",
+    "Tencent's comparison showed it outperforming World Labs and Nvidia models, though geometry missed usability standards"
+  ],
+  "why_it_matters": "Editable 3D world generation lowers the barrier to building interactive environments, though geometry limits show the technology is not yet fully production-ready.",
   "outlook": {
     "side": "good",
-    "score": 18,
-    "why": "New generative 3D world model expands creative and productivity tools for building editable environments",
+    "score": 15,
+    "why": "New 3D generation tools expand creative capabilities for developers and designers.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-27T11:23:15Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-27T17:52:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-27T17:52:32Z"
 }

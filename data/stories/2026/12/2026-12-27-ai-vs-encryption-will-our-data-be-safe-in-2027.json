@@ -1,17 +1,20 @@
 {
   "id": "s-05f5e4699d01",
   "slug": "ai-vs-encryption-will-our-data-be-safe-in-2027",
-  "title": "AI vs encryption – will our data be safe in 2027?",
+  "title": "AI advances raise concerns over internet encryption security in 2027",
   "date": "2026-12-27T06:00:00Z",
   "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Artificial intelligence has made notable progress in breaking the encryption systems used to protect internet data, according to a report from New Scientist. The report examines whether online data will remain secure in 2027.",
+  "key_points": [
+    "New Scientist reports that AI has advanced significantly in cracking internet encryption",
+    "The progress raises concerns about the security of online data in 2027"
+  ],
+  "why_it_matters": "Stronger AI-assisted codebreaking could force organizations to upgrade encryption standards to keep online communications and stored data secure.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Highlights potential AI threats to data encryption and future cybersecurity",
+    "score": -45,
+    "why": "AI progress in breaking encryption threatens the privacy and security of internet data.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-27T11:23:15Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-27T17:52:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-27T17:52:32Z"
 }

@@ -5,15 +5,22 @@
   "date": "2026-12-27T10:45:24Z",
   "category": "math",
   "tags": [
-    "openai"
+    "openai",
+    "birch and swinnerton-dyer conjecture",
+    "millennium prize problem",
+    "abhishek saha"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI reports that one of its AI models completed a proof for the stronger form of the Birch and Swinnerton-Dyer conjecture over 6 days, according to The Decoder. Mathematics professor Abhishek Saha stated that the system produced 2 original theories large enough to span substantial books. Saha also noted that he observes indications of recursive self-improvement, or something RSI-like, occurring at the company.",
+  "key_points": [
+    "OpenAI claims its system proved the stronger Birch and Swinnerton-Dyer conjecture in 6 days",
+    "Professor Abhishek Saha says the model created 2 new theories large enough to fill hefty books",
+    "Saha reports seeing indications of recursive self-improvement at OpenAI"
+  ],
+  "why_it_matters": "If confirmed, an AI system solving a major open mathematics problem and showing signs of recursive self-improvement would mark a major shift in research capabilities.",
   "outlook": {
     "side": "good",
-    "score": 85,
-    "why": "Claimed AI solution to a Millennium Prize Problem signals major acceleration in mathematical research",
+    "score": 50,
+    "why": "Solving a major open math problem could accelerate mathematical and scientific discovery.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-27T11:23:15Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-27T17:52:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-27T17:52:32Z"
 }

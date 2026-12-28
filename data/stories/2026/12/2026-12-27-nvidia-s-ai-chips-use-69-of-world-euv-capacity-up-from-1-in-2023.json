@@ -5,15 +5,19 @@
   "date": "2026-12-27T13:29:24Z",
   "category": "hardware",
   "tags": [
-    "nvidia"
+    "nvidia",
+    "epoch ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nvidia's AI chips accounted for an estimated 6% to 9% of global extreme ultraviolet lithography capacity in 2026, according to Epoch AI. That share represents a sharp increase from roughly 1% in 2023.",
+  "key_points": [
+    "Nvidia AI chips consumed an estimated 6% to 9% of global EUV lithography capacity in 2026",
+    "Epoch AI estimates that share grew from about 1% in 2023"
+  ],
+  "why_it_matters": "Growing demand for EUV lithography underscores how heavily AI chip production now relies on scarce, specialized semiconductor manufacturing capacity.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Shows growing concentration of global semiconductor manufacturing capacity in Nvidia's AI chips",
+    "side": "good",
+    "score": 5,
+    "why": "Rapidly expanding AI chip manufacturing reflects strong investment in compute capacity, though supply remains concentrated.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-27T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T11:52:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T11:52:37Z"
 }

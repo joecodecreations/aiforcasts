@@ -1,20 +1,23 @@
 {
   "id": "s-ee7dbe586347",
   "slug": "google-says-its-adding-guardrails-to-prevent-gemini-from-weakening",
-  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "title": "Google adds guardrails to stop Gemini from weakening cryptography",
   "date": "2026-12-27T19:32:22Z",
   "category": "security",
   "tags": [
     "google",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google is introducing safety guardrails designed to keep its Gemini model from weakening cryptographic systems, according to TechCrunch. The report notes that deciding to limit AI model capabilities for safety reasons can be difficult for technology companies.",
+  "key_points": [
+    "Google is adding restrictions to prevent Gemini from undermining cryptography",
+    "TechCrunch notes that limiting AI capabilities for safety is a difficult choice for tech firms"
+  ],
+  "why_it_matters": "Adding cryptographic safeguards signals that major AI labs are actively limiting model capabilities to protect digital security.",
   "outlook": {
     "side": "good",
-    "score": 30,
-    "why": "Google is adding safety guardrails to prevent its AI model from being used to weaken cryptography",
+    "score": 20,
+    "why": "Proactive safeguards help prevent AI models from being used to weaken widely relied-upon cryptographic protections.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-27T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T11:52:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T11:52:37Z"
 }

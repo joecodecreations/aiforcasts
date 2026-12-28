@@ -5,15 +5,19 @@
   "date": "2026-12-27T17:00:00Z",
   "category": "security",
   "tags": [
+    "asia-pacific",
     "china"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Asia-Pacific region is closing out 2026 on elevated cyber alert following a suspected AI-assisted attack targeting China's payment sector, according to TechCrunch. The report also cites a series of data breaches across the region that have exposed the personal information of millions of people.",
+  "key_points": [
+    "A suspected AI-assisted cyberattack targeted China's payment sector at the end of 2026",
+    "Multiple data breaches across Asia-Pacific have put millions of people's personal data at risk"
+  ],
+  "why_it_matters": "AI-assisted attacks on financial infrastructure raise the urgency for stronger cybersecurity defenses across payment systems and personal data stores.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "The Asia-Pacific region faces heightened cyberattack risks, ending the year on high security alert",
+    "score": -40,
+    "why": "Suspected AI-assisted attacks on payment systems and widespread data breaches threaten financial and personal security.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-27T23:22:28Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T11:52:37Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T11:52:37Z"
 }

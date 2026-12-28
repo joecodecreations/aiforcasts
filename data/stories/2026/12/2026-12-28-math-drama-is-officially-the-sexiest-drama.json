@@ -1,17 +1,22 @@
 {
   "id": "s-26d415c5631c",
   "slug": "math-drama-is-officially-the-sexiest-drama",
-  "title": "Math Drama Is Officially the Sexiest Drama",
+  "title": "WIRED examines AI's impact on mathematicians in 2026",
   "date": "2026-12-28T11:00:00Z",
   "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wired"
+  ],
+  "summary": "A report from WIRED examines how AI affected mathematicians during 2026. The article raises broader concerns about whether other fields can remain insulated from AI disruption.",
+  "key_points": [
+    "WIRED covered the growing impact of AI on mathematics in 2026",
+    "The report questions whether other professions can remain insulated from AI"
+  ],
+  "why_it_matters": "AI's rapid progress in mathematics signals that even highly specialized intellectual fields face growing automation pressure.",
   "outlook": {
-    "side": "good",
-    "score": 10,
-    "why": "Growing public interest and engagement around mathematics highlights enthusiasm for mathematical progress",
+    "side": "bad",
+    "score": -10,
+    "why": "AI encroaching on specialized human professions raises concerns about job displacement.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-28T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T17:52:56Z"
 }

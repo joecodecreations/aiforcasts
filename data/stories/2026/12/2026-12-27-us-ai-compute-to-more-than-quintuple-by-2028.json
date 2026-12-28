@@ -1,17 +1,23 @@
 {
   "id": "s-cbfeb43883fb",
   "slug": "us-ai-compute-to-more-than-quintuple-by-2028",
-  "title": "US AI Compute to More Than Quintuple by 2028",
+  "title": "US AI compute projected to more than quintuple by 2028",
   "date": "2026-12-27T21:24:28Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "us",
+    "apollo"
+  ],
+  "summary": "According to apollo.com, US AI compute is projected to more than quintuple by 2028. The report states that forecasts indicate a fivefold rise in the total cumulative compute delivered.",
+  "key_points": [
+    "Projections from apollo.com show US AI compute growing more than fivefold by 2028",
+    "The forecast measures the cumulative amount of compute delivered"
+  ],
+  "why_it_matters": "Rapidly expanding US compute capacity will support larger AI models and broader deployment across the industry.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Rapid expansion of US AI compute capacity supports faster model development and broader deployment",
+    "score": 15,
+    "why": "Expanding US compute capacity supports AI development and broader availability of computing resources.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T17:52:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T17:52:52Z"
 }

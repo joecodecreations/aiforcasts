@@ -1,19 +1,23 @@
 {
   "id": "s-a921d05809d1",
   "slug": "trump-says-he-will-not-veto-bill-to-toughen-controls-on-ai-chip-exports",
-  "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+  "title": "Trump says he will not veto bill toughening AI chip export controls",
   "date": "2026-12-28T00:39:46Z",
   "category": "policy",
   "tags": [
-    "donald-trump"
+    "trump",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "President Trump said he will not veto legislation that tightens controls on AI chip exports, according to The Guardian. He called the bill misguided and said he will decline to sign it because he views it as dangerous for the US, while still allowing it to advance.",
+  "key_points": [
+    "Trump said he will allow a bill toughening AI chip export controls to advance without a veto",
+    "He described the legislation as misguided and dangerous for the US and said he will not sign it"
+  ],
+  "why_it_matters": "Stricter US export controls on AI chips directly affect hardware supply chains, chipmakers, and international access to compute.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Stricter AI chip export controls aim to limit unchecked proliferation of advanced compute",
+    "score": 5,
+    "why": "Tighter chip export controls aim to manage strategic AI risks, though their economic impact remains disputed.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-28T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T17:52:56Z"
 }

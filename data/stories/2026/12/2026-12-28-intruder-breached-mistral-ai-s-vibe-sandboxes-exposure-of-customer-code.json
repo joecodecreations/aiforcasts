@@ -1,19 +1,24 @@
 {
   "id": "s-b8ecf05da1d9",
   "slug": "intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code",
-  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "title": "Intruder breaches Mistral AI Vibe sandboxes, risking customer code and secrets",
   "date": "2026-12-28T04:34:56Z",
   "category": "security",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "vibe"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI disclosed that an unauthorized party gained access to certain Vibe sandboxes, according to The Hacker News. Those environments may have contained customer source code, uploaded files, and session histories. Whether customer code and secrets were exposed remains unresolved.",
+  "key_points": [
+    "Mistral AI confirmed an intruder accessed some Vibe sandboxes",
+    "Affected sandboxes may have held source code, uploaded files, and session histories",
+    "Exposure of customer code and secrets remains unresolved"
+  ],
+  "why_it_matters": "Sandboxes used by AI coding tools often hold sensitive repositories and credentials, making breaches a direct supply-chain risk for customers.",
   "outlook": {
     "side": "bad",
-    "score": -75,
-    "why": "Unresolved breach of Mistral AI sandboxes exposed customer code and secrets",
+    "score": -35,
+    "why": "Unauthorized access to AI sandboxes containing customer code and secrets exposes users to data leaks.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-28T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T17:52:56Z"
 }

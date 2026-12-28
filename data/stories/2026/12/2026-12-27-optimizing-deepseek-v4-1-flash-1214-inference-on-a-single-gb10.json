@@ -5,16 +5,21 @@
   "date": "2026-12-27T22:55:25Z",
   "category": "models",
   "tags": [
-    "deepseek-v4.1",
-    "deepseek"
+    "deepseek-v4.1-flash-1214",
+    "gb10",
+    "runtime notes"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A technical guide from Runtime Notes details how to run DeepSeek-v4.1-Flash-1214 inference on one GB10 unit. To fit the 510 GB model within 128 GB of unified memory, the walkthrough covers SSD offloading, memory management, speculative decoding, and expert quantization.",
+  "key_points": [
+    "The 510 GB DeepSeek-v4.1-Flash-1214 model runs on a single GB10 with 128 GB of unified memory",
+    "Memory pressure is handled through SSD offloading and careful memory management",
+    "Inference speed and footprint are tuned using speculative decoding alongside expert quantization"
+  ],
+  "why_it_matters": "Running large models on constrained unified memory lowers the hardware barrier for local inference.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Optimizing DeepSeek inference on a single GB10 improves efficiency and lowers hardware barriers",
+    "score": 20,
+    "why": "Running larger models on limited hardware expands cheaper local access to AI.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T17:52:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T17:52:52Z"
 }

@@ -1,19 +1,26 @@
 {
   "id": "s-0c31ac91734c",
   "slug": "researchers-use-rh-lean-formalization-to-leap-frog-qwens-s-math",
-  "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+  "title": "Researchers use Riemann hypothesis Lean library to boost Qwen math skills",
   "date": "2026-12-28T01:49:16Z",
   "category": "math",
   "tags": [
-    "claude"
+    "arxiv",
+    "qwen",
+    "claude",
+    "lean"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Researchers published an arXiv paper showing how a Lean formalization of the Riemann hypothesis can substantially improve Qwen's mathematical performance. The underlying library contains over 17 million lines of Lean from a November 2026 proof that Levent Alpöge created with Claude, concluding a 167-year mathematical quest. By stepping through proofs to specific points, the team extracts each target goal and its available facts to build training material from partial proofs and intermediate results.",
+  "key_points": [
+    "Levent Alpöge and Claude produced a November 2026 Riemann hypothesis proof with over 17 million Lean lines",
+    "Stepping through the Lean codebase captures both the active goal and the supporting facts at any point",
+    "The arXiv team converts partial proofs and intermediate results into training data to strengthen Qwen in math"
+  ],
+  "why_it_matters": "Large formal proof libraries can serve as structured training data, helping AI models advance their mathematical reasoning.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "Researchers used Lean formalization to significantly advance Qwen's mathematical reasoning capabilities",
+    "score": 35,
+    "why": "Formal proof libraries are accelerating mathematical reasoning capabilities in AI models.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +41,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T17:52:56Z"
 }

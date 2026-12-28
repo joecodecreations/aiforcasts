@@ -3,15 +3,21 @@
   "slug": "running-neural-nets-in-super-mario-bros-via-arbitrary-code-execution",
   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
   "date": "2026-12-28T00:21:13Z",
-  "category": "math",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "super mario bros",
+    "echo.ls"
+  ],
+  "summary": "A post on echo.ls details how to run neural networks inside Super Mario Bros. using arbitrary code execution. The write-up appears as part of a collection of notes on mathematics and puzzles.",
+  "key_points": [
+    "A post on echo.ls demonstrates running neural networks inside Super Mario Bros",
+    "The technique relies on arbitrary code execution"
+  ],
+  "why_it_matters": "Running neural networks inside legacy game hardware shows how compactly AI models can be executed in constrained environments.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Creative technical demonstration runs neural networks inside a classic game, showcasing accessible experimentation",
+    "score": 10,
+    "why": "Creative technical demonstrations of compact neural networks expand understanding of computing and software limits.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +38,11 @@
   },
   "importance": 33,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T11:23:03Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-28T17:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-28T17:52:56Z"
 }

@@ -1,22 +1,53 @@
 {
   "date": "2026-12-28",
-  "title": "Anthropic engineer remarks on non-human leadership as company news leads",
-  "intro": "An Anthropic engineer stated that leaders holding authority need not be human. A second piece in the companies category argues that Anthropic should now move forward with constructing the tower. Both items fall under company news, accounting for all 2 stories tracked in the briefing.",
+  "title": "Mistral AI reports Vibe breach as Anthropic engineer confirms Claude Desktop trojan",
+  "intro": "Mistral AI disclosed a November security incident in which an attacker gained entry to certain Vibe sandboxes, potentially putting customer files, source code, and stored secrets at risk. In another security development, an Anthropic engineer stated on X that a trojan had been inserted into the Claude Desktop app. Elsewhere in product news, FastAPI has added support for MCP through FastMCP.",
   "top": [
-    "s-8c2938359d34",
-    "s-daa9afdc49cb"
+    "s-f2b7182f3c85",
+    "s-5837efec41d7",
+    "s-b5ded3646b57",
+    "s-fc4b1a397af4",
+    "s-014f70315948"
   ],
   "by_category": {
     "companies": [
-      "s-8c2938359d34",
-      "s-daa9afdc49cb"
+      "s-b5ded3646b57",
+      "s-fc4b1a397af4"
+    ],
+    "research": [
+      "s-c32f2225fc4d"
+    ],
+    "math": [
+      "s-0c31ac91734c",
+      "s-26d415c5631c"
+    ],
+    "security": [
+      "s-f2b7182f3c85",
+      "s-5837efec41d7",
+      "s-b8ecf05da1d9"
+    ],
+    "hacking": [
+      "s-b201f147c61e"
+    ],
+    "policy": [
+      "s-a921d05809d1"
+    ],
+    "safety": [
+      "s-502c2948c8af"
+    ],
+    "products": [
+      "s-014f70315948"
+    ],
+    "society": [
+      "s-3ad82c17e831",
+      "s-59847627a595"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-28T17:53:57Z",
+    "at": "2026-12-28T23:53:41Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-28T17:53:57Z"
+  "updated": "2026-12-28T23:53:41Z"
 }

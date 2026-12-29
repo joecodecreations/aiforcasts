@@ -1,17 +1,24 @@
 {
   "id": "s-2a48b3e683c2",
   "slug": "show-hn-stem-fission-a-new-music-source-separation-model",
-  "title": "Show HN: Stem Fission, a new music source separation model",
+  "title": "Stem Fission music source separation model released on GitHub",
   "date": "2026-12-28T21:28:47Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "stem fission",
+    "facebookresearch",
+    "github"
+  ],
+  "summary": "A GitHub repository under facebookresearch introduces Stem Fission, an audio source separation model for music. The model accepts a song as input and separates it into vocals, bass, drums, and other instruments.",
+  "key_points": [
+    "Stem Fission is an audio source separation model published under facebookresearch on GitHub",
+    "The model splits songs into vocals, bass, drums, and other instruments"
+  ],
+  "why_it_matters": "Openly available audio separation models give musicians, researchers, and developers new tools for isolating tracks from recorded songs.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "New open-source model expands accessible tools for music source separation",
+    "score": 15,
+    "why": "Releasing an open-source audio separation model expands accessible creative tools for developers and musicians.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 35,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T11:23:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T17:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T17:52:33Z"
 }

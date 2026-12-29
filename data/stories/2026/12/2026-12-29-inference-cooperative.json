@@ -1,17 +1,22 @@
 {
   "id": "s-7a2c01255566",
   "slug": "inference-cooperative",
-  "title": "Inference Cooperative",
+  "title": "Inference Cooperative launches member-governed model for AI inference",
   "date": "2026-12-29T00:18:46Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "companies",
+  "tags": [
+    "inference cooperative"
+  ],
+  "summary": "Inference Cooperative describes itself as a member-governed cooperative focused on AI inference. The organization allows members to collectively direct its models, values, and overall direction.",
+  "key_points": [
+    "Inference Cooperative operates as a member-governed cooperative for AI inference",
+    "Members jointly guide the cooperative's models, values, and direction"
+  ],
+  "why_it_matters": "Cooperative governance offers an alternative to centralized corporate control over how AI inference services are run.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Cooperative inference model aims to broaden and decentralize access to AI compute",
+    "score": 20,
+    "why": "Member-governed AI infrastructure broadens shared control and reduces concentration of power.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T11:23:25Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T17:52:33Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T17:52:33Z"
 }

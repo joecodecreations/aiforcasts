@@ -1,16 +1,18 @@
 {
   "date": "2026-12-28",
-  "title": "Anthropic engineer confirms Claude Desktop trojan as Royal Society looks to AI in 2050",
-  "intro": "An Anthropic engineer confirmed in a post on X that a trojan was placed inside the Claude Desktop application. Elsewhere, the Royal Society published an essay examining the long-term outlook for AI in 2050. In math research, a new arXiv paper shows how a Riemann hypothesis Lean library with over 17 million lines can improve Qwen's mathematical performance.",
+  "title": "Mistral AI discloses Vibe breach as Anthropic engineer confirms Claude Desktop trojan",
+  "intro": "Mistral AI disclosed a security breach in which a hacker accessed some Vibe sandboxes in November, potentially exposing customer source code, files, and stored secrets, and is asking users to rotate credentials. Meanwhile, an engineer at Anthropic confirmed in a post on X that a trojan was placed inside the Claude Desktop application. Separately, a GitHub repository named LayoutXML/Umber-Finch-check lets users check whether a hidden device check from Claude Desktop ran on their computers.",
   "top": [
+    "s-f2b7182f3c85",
     "s-5837efec41d7",
-    "s-3ad82c17e831",
-    "s-0c31ac91734c",
-    "s-502c2948c8af",
-    "s-c32f2225fc4d"
+    "s-b5ded3646b57",
+    "s-6d30b833ec75",
+    "s-fc4b1a397af4"
   ],
   "by_category": {
     "companies": [
+      "s-b5ded3646b57",
+      "s-0ee1ce9f9388",
       "s-daa9afdc49cb",
       "s-06270a9fe0c3"
     ],
@@ -22,8 +24,11 @@
       "s-26d415c5631c"
     ],
     "security": [
+      "s-f2b7182f3c85",
       "s-5837efec41d7",
+      "s-237cbba1f2ab",
       "s-c31255950974",
+      "s-c9f18b4d6afc",
       "s-b8ecf05da1d9"
     ],
     "hacking": [
@@ -33,28 +38,36 @@
       "s-4809c5a60fff"
     ],
     "policy": [
+      "s-252875d15aab",
       "s-a921d05809d1",
       "s-f6634ed47098"
     ],
     "hardware": [
       "s-e4f45ab82bef"
     ],
+    "open-source": [
+      "s-6d30b833ec75",
+      "s-014f70315948"
+    ],
     "safety": [
       "s-502c2948c8af",
       "s-8c2938359d34"
     ],
     "products": [
+      "s-fc4b1a397af4",
       "s-1710eb37c656"
     ],
     "society": [
-      "s-3ad82c17e831"
+      "s-eebd76522f50",
+      "s-3ad82c17e831",
+      "s-59847627a595"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-29T11:54:04Z",
+    "at": "2026-12-29T17:53:14Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-29T11:54:04Z"
+  "updated": "2026-12-29T17:53:14Z"
 }

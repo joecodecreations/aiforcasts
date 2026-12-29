@@ -1,20 +1,22 @@
 {
   "id": "s-35df7d19012b",
   "slug": "anthropic-under-fire-for-hoovering-up-metadata-on-claude-users",
-  "title": "Anthropic under fire for hoovering up metadata on Claude users",
+  "title": "Anthropic faces criticism over collecting metadata on Claude users",
   "date": "2026-12-29T05:03:20Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
     "anthropic",
     "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic is facing criticism for gathering metadata on people who use Claude, according to The Register. The report focuses on concerns over the company's collection of user metadata.",
+  "key_points": [
+    "The Register reports that Anthropic is drawing criticism for collecting metadata on Claude users"
+  ],
+  "why_it_matters": "Scrutiny over user metadata collection could pressure AI providers to tighten privacy practices and clarify what data they retain.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Extensive collection of user metadata raises privacy and surveillance concerns",
+    "score": -30,
+    "why": "Broad collection of user metadata raises privacy concerns for people relying on AI assistants.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +41,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T17:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T23:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T23:52:36Z"
 }

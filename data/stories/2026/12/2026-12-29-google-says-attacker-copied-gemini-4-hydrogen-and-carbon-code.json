@@ -3,19 +3,22 @@
   "slug": "google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code",
   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
   "date": "2026-12-29T14:16:35Z",
-  "category": "models",
+  "category": "security",
   "tags": [
     "google",
-    "gemini-4",
-    "gemini"
+    "gemini 4 hydrogen",
+    "gemini 4 carbon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Google reported that an outside attacker copied code for Gemini 4 Hydrogen and Carbon. According to the company, its security teams discovered unauthorized external access to an isolated testing environment.",
+  "key_points": [
+    "Google says an attacker copied code associated with Gemini 4 Hydrogen and Carbon",
+    "Security staff detected unauthorized outside entry into a standalone testing environment"
+  ],
+  "why_it_matters": "Unauthorized copying of proprietary model code highlights security risks around frontier AI development environments.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Confirms an attacker copied proprietary code for Gemini 4 Hydrogen and Carbon models",
+    "score": -45,
+    "why": "Unauthorized access and theft of frontier model code expose serious AI security vulnerabilities.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 62,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T17:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T23:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T23:52:36Z"
 }

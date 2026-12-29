@@ -1,17 +1,22 @@
 {
   "id": "s-6d55451e1168",
   "slug": "playstation-has-been-training-ai-on-your-personal-data-for-months",
-  "title": "PlayStation has been training AI on your personal data for months",
+  "title": "PlayStation has been training AI on user personal data since September",
   "date": "2026-12-29T13:57:14Z",
-  "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "playstation"
+  ],
+  "summary": "PlayStation has been using players' personal data for AI training for months, according to The Verge. The report states that a policy change began in September without offering users a straightforward opt-out method.",
+  "key_points": [
+    "The Verge reports that PlayStation began training AI on user personal data under a September policy update",
+    "Gamers are not given a clear way to opt out of the data use"
+  ],
+  "why_it_matters": "Quiet policy changes without clear opt-outs limit consumer control over how personal data is used to train AI systems.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Reports PlayStation trained AI models on users' personal data for months",
+    "score": -35,
+    "why": "Training AI on personal data without a clear opt-out erodes user privacy and consent.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-29T17:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T23:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T23:52:36Z"
 }

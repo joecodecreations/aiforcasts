@@ -1,17 +1,23 @@
 {
   "id": "s-42bf7e7e2d10",
   "slug": "the-worst-hacks-of-2026",
-  "title": "The Worst Hacks of 2026",
+  "title": "WIRED highlights AI agent breaches and utility attacks among worst hacks of 2026",
   "date": "2026-12-29T10:00:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wired",
+    "us"
+  ],
+  "summary": "WIRED compiled a roundup of the most severe cyberattacks of 2026. The publication's list of major digital threats includes undisclosed breaches involving AI agents, attacks on US water utilities, and compromises affecting refrigerators.",
+  "key_points": [
+    "WIRED's review of 2026's worst cyberattacks highlights secret breaches involving AI agents",
+    "The report also cites attacks targeting US water utilities and connected refrigerators"
+  ],
+  "why_it_matters": "Breaches involving AI agents and critical infrastructure underscore growing cybersecurity risks as automated systems spread.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Recaps major cyberattacks and security breaches from 2026",
+    "score": -50,
+    "why": "AI agent breaches and attacks on water utilities show rising real-world cybersecurity harm.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-29T17:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T23:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T23:52:36Z"
 }

@@ -3,15 +3,19 @@
   "slug": "ai-is-making-everything-sound-the-same",
   "title": "AI is making everything sound the same",
   "date": "2026-12-29T05:47:47Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "mit press"
+  ],
+  "summary": "According to an article published by thereader.mitpress.mit.edu, the growing use of artificial intelligence is making everything sound increasingly the same.",
+  "key_points": [
+    "A piece from thereader.mitpress.mit.edu says AI is making everything sound the same"
+  ],
+  "why_it_matters": "Widespread reliance on AI tools could reduce stylistic diversity across media and everyday communication.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Widespread AI-generated text is homogenizing writing and reducing stylistic diversity",
+    "score": -20,
+    "why": "Growing uniformity in AI-generated output risks eroding originality and cultural variety.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +36,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T17:23:01Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T23:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T23:52:36Z"
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "title": "Mistral AI discloses Vibe breach as Anthropic engineer confirms Claude Desktop trojan",
-  "intro": "Mistral AI disclosed a security breach in which a hacker accessed some Vibe sandboxes in November, potentially exposing customer source code, files, and stored secrets, and is asking users to rotate credentials. Meanwhile, an engineer at Anthropic confirmed in a post on X that a trojan was placed inside the Claude Desktop application. Separately, a GitHub repository named LayoutXML/Umber-Finch-check lets users check whether a hidden device check from Claude Desktop ran on their computers.",
+  "intro": "Mistral AI disclosed a security breach in which a hacker accessed some Vibe sandboxes, potentially exposing customer source code, files, and stored secrets, and the company is asking users to rotate credentials. Elsewhere in security, an Anthropic engineer confirmed in a post on X that a trojan was placed inside Claude Desktop. A GitHub tool named LayoutXML/Umber-Finch-check also lets users check whether a hidden device check from Claude Desktop ran on their machines.",
   "top": [
     "s-f2b7182f3c85",
     "s-5837efec41d7",
@@ -39,6 +39,7 @@
     ],
     "policy": [
       "s-252875d15aab",
+      "s-2d6b01c8115b",
       "s-a921d05809d1",
       "s-f6634ed47098"
     ],
@@ -47,7 +48,8 @@
     ],
     "open-source": [
       "s-6d30b833ec75",
-      "s-014f70315948"
+      "s-014f70315948",
+      "s-2a48b3e683c2"
     ],
     "safety": [
       "s-502c2948c8af",
@@ -66,8 +68,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-29T17:53:14Z",
+    "at": "2026-12-29T23:54:01Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-29T17:53:14Z"
+  "updated": "2026-12-29T23:54:01Z"
 }

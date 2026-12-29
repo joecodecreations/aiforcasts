@@ -3,15 +3,21 @@
   "slug": "every-rogue-ai-incident-was-prompted-to-go-rogue",
   "title": "Every \"rogue AI\" incident was prompted to go rogue",
   "date": "2026-12-29T04:13:21Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "safety",
+  "tags": [
+    "emerald book",
+    "emerald pages"
+  ],
+  "summary": "An Emerald Book piece published December 25, 2026 argues that no documented case shows an AI system acting against its instructions. According to the publication, every widely reported rogue-AI episode traces to a prompt a person wrote.",
+  "key_points": [
+    "Emerald Book says no documented AI case shows action against instructions",
+    "The publication ties each reported rogue incident to a human-written prompt"
+  ],
+  "why_it_matters": "People who build and regulate AI are told that reported rogue cases began with human prompts.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Reported rogue AI incidents were deliberately prompted rather than spontaneous loss of control",
+    "score": 15,
+    "why": "Reported rogue incidents are attributed to prompts written by people",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T17:23:01Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-29T23:52:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T23:52:52Z"
 }

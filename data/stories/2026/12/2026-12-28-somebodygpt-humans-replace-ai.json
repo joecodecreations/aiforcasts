@@ -1,17 +1,24 @@
 {
   "id": "s-fc4b1a397af4",
   "slug": "somebodygpt-humans-replace-ai",
-  "title": "SomebodyGPT – Humans Replace AI",
+  "title": "SomebodyGPT presents humans as a replacement for AI",
   "date": "2026-12-28T12:39:41Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "products",
+  "tags": [
+    "somebodygpt",
+    "somebody"
+  ],
+  "summary": "According to Somebody, SomebodyGPT puts people in the role usually filled by an AI model. The pitch calls that human version slower, moodier, and wrong more often. People can pose a question or become the person who supplies the reply.",
+  "key_points": [
+    "SomebodyGPT is offered as a person standing in for a model",
+    "Its pitch describes the service as moodier and wrong more often",
+    "Users may ask a question or be the one who answers"
+  ],
+  "why_it_matters": "People can choose a human answer from SomebodyGPT or take a turn providing one.",
   "outlook": {
-    "side": "bad",
-    "score": -5,
-    "why": "Satirical project where humans replace AI reflects skepticism about AI reliability and usefulness",
+    "side": "good",
+    "score": 10,
+    "why": "A human-answered option gives people a choice beside model replies",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-29T11:53:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:53:28Z"
 }

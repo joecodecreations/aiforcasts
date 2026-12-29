@@ -1,19 +1,25 @@
 {
   "id": "s-6d30b833ec75",
   "slug": "check-if-claude-s-trojan-ran-on-your-device",
-  "title": "Check if Claude's trojan ran on your device",
+  "title": "GitHub tool checks whether Claude Desktop ran a hidden device check",
   "date": "2026-12-28T20:36:56Z",
   "category": "open-source",
   "tags": [
-    "claude"
+    "claude desktop",
+    "claude",
+    "github",
+    "umber-finch-check"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository named LayoutXML/Umber-Finch-check offers a way for users to inspect their computers for activity tied to Claude Desktop. According to the GitHub listing, the tool checks whether a hidden device check from Claude Desktop ran on a machine and whether it was installed.",
+  "key_points": [
+    "The LayoutXML/Umber-Finch-check repository is available on GitHub",
+    "It detects whether Claude Desktop installed or executed a hidden device check on a computer"
+  ],
+  "why_it_matters": "Users who run desktop AI apps gain an independent way to verify whether background system checks occurred on their devices.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Reports of a trojan associated with an AI tool running on user devices raise security and trust concerns",
+    "score": -25,
+    "why": "Hidden device checks in a desktop AI app raise privacy and transparency concerns for users.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T11:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:52:53Z"
 }

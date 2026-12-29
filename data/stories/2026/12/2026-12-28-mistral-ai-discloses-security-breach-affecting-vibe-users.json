@@ -5,15 +5,20 @@
   "date": "2026-12-28T12:15:22Z",
   "category": "security",
   "tags": [
-    "mistral"
+    "mistral ai",
+    "vibe"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mistral AI says a hacker got into some Vibe sandboxes in November. The company says customer source code, files, and stored secrets may have been exposed. According to BleepingComputer, Mistral AI is asking users to rotate credentials.",
+  "key_points": [
+    "A hacker reached some Vibe sandboxes in November, Mistral AI says",
+    "Customers' source code, files, and stored secrets might have been exposed",
+    "Mistral AI is asking users to rotate their credentials"
+  ],
+  "why_it_matters": "Vibe users may need new credentials because code, files, and secrets might have been exposed.",
   "outlook": {
     "side": "bad",
     "score": -45,
-    "why": "Security breach at Mistral AI exposed Vibe users and required credential rotation",
+    "why": "Customer code and stored secrets may have been exposed in a sandbox breach",
     "by": "ai"
   },
   "sources": [
@@ -48,6 +53,11 @@
   },
   "importance": 55,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-29T11:53:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:53:28Z"
 }

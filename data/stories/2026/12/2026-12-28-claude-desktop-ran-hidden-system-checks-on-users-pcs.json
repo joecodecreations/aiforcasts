@@ -3,17 +3,20 @@
   "slug": "claude-desktop-ran-hidden-system-checks-on-users-pcs",
   "title": "Claude Desktop ran hidden system checks on users' PCs",
   "date": "2026-12-28T18:51:26Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude"
+    "claude desktop"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a report from neowin.net, the Claude Desktop application performed undisclosed system checks on personal computers. The report indicates that these inspections took place in the background without user awareness.",
+  "key_points": [
+    "The Claude Desktop app reportedly executed undisclosed checks on user computers, according to neowin.net",
+    "These background system inspections occurred on personal computers without being visible to users"
+  ],
+  "why_it_matters": "Undisclosed background checks by desktop AI software raise privacy and transparency concerns for users and organizations deploying local AI tools.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "An AI desktop app running undisclosed system checks on user computers raises privacy and surveillance concerns",
+    "score": -25,
+    "why": "Undisclosed background system checks by AI desktop software erode user trust and privacy",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T11:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:52:53Z"
 }

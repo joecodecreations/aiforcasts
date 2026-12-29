@@ -1,21 +1,24 @@
 {
   "id": "s-252875d15aab",
   "slug": "geoffrey-hinton-wants-open-weights-banned",
-  "title": "Geoffrey Hinton wants open weights banned",
+  "title": "Geoffrey Hinton calls for banning open weights on powerful AI models",
   "date": "2026-12-28T16:47:41Z",
   "category": "policy",
   "tags": [
-    "geoffrey-hinton",
-    "open-weights",
+    "geoffrey hinton",
     "amazon"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to TNW, Geoffrey Hinton supports banning open weights for powerful AI models and requiring AI systems to undergo testing similar to new drugs. The report also notes that Amazon's cloud chief criticized Hinton's comparison of AI to nuclear technology as dangerous.",
+  "key_points": [
+    "Geoffrey Hinton advocates prohibiting open weights on powerful AI models",
+    "Hinton proposes regulating and testing AI systems similarly to pharmaceuticals",
+    "Amazon's cloud chief called Hinton's nuclear comparison dangerous"
+  ],
+  "why_it_matters": "Stricter rules on open-weight models and mandatory pre-release testing could reshape how AI labs and open-source developers release software.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Calls to ban open-weight models could restrict public access and concentrate AI development among fewer actors",
+    "score": -5,
+    "why": "Debate over banning open weights reflects growing concern about powerful AI risks and access.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T11:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:52:53Z"
 }

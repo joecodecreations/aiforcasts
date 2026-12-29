@@ -1,19 +1,23 @@
 {
   "id": "s-b5ded3646b57",
   "slug": "anthropic-is-stealing-researchers-work-and-banning-their-accounts",
-  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "title": "X post questions whether Anthropic took research and banned accounts",
   "date": "2026-12-28T12:36:17Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, there is a question about whether Anthropic is taking researchers' work and banning their accounts.",
+  "key_points": [
+    "An X post questions whether Anthropic took researchers' work",
+    "The same post asks about bans on those researchers' accounts"
+  ],
+  "why_it_matters": "Researchers are the people named in an X post's claim about taken work and account bans.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Allegations of an AI lab appropriating researchers' work and banning accounts raise concerns over corporate power and fairness",
+    "score": -20,
+    "why": "The post alleges theft of research and bans on researcher accounts",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 54,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-29T11:53:28Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:53:28Z"
 }

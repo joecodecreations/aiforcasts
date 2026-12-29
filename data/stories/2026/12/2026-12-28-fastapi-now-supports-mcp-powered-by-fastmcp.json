@@ -1,19 +1,24 @@
 {
   "id": "s-014f70315948",
   "slug": "fastapi-now-supports-mcp-powered-by-fastmcp",
-  "title": "FastAPI now supports MCP (powered by FastMCP)",
+  "title": "FastAPI adds MCP support powered by FastMCP",
   "date": "2026-12-28T12:43:26Z",
-  "category": "products",
+  "category": "open-source",
   "tags": [
-    "mcp"
+    "fastapi",
+    "mcp",
+    "fastmcp"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The FastAPI web framework now includes support for MCP, powered by FastMCP, according to fastapi.tiangolo.com. FastAPI is a production-ready framework designed for high performance and rapid development.",
+  "key_points": [
+    "FastAPI now supports MCP through an integration powered by FastMCP",
+    "The announcement was published on fastapi.tiangolo.com"
+  ],
+  "why_it_matters": "Developers using FastAPI can more easily connect their production web services to AI agents and tools that use MCP.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Open-source FastAPI adding MCP support expands developer tooling and interoperable AI integration",
+    "score": 15,
+    "why": "Adding MCP support to a widely used web framework makes building AI integrations easier for developers.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T11:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:52:53Z"
 }

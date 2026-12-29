@@ -1,19 +1,24 @@
 {
   "id": "s-59847627a595",
   "slug": "ai-will-go-down-as-the-worst-invention-by-humankind",
-  "title": "AI will go down as the worst invention by humankind",
+  "title": "Essay argues OpenAI Blender capabilities discourage aspiring 3D modelers",
   "date": "2026-12-28T13:25:04Z",
   "category": "society",
   "tags": [
-    "openai"
+    "openai",
+    "blender"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "An essay on ivanca.github.io argues that AI could be remembered as humanity's worst invention, pointing to recent demonstrations of OpenAI's latest model generating complete, detailed scenes in Blender. The author expresses concern for teenagers inspired by films like Inside Out and How to Train Your Dragon who hoped to become 3D modelers.",
+  "key_points": [
+    "OpenAI's latest model was recently shown creating polished, complete scenes in Blender",
+    "The essay questions how aspiring teenage 3D modelers will be affected by automated scene generation",
+    "The author cites Inside Out and How to Train Your Dragon as inspirations for young artists"
+  ],
+  "why_it_matters": "Rapid improvements in automated 3D scene creation may discourage young people from pursuing careers in digital art and animation.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Opinion piece arguing AI will cause severe, lasting harm to humanity",
+    "score": -25,
+    "why": "Automated 3D scene generation threatens creative career paths and discourages aspiring young artists.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 30,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T11:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:52:53Z"
 }

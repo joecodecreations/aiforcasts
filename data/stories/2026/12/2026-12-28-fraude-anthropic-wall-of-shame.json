@@ -1,19 +1,22 @@
 {
   "id": "s-0ee1ce9f9388",
   "slug": "fraude-anthropic-wall-of-shame",
-  "title": "Fraude – Anthropic Wall of Shame",
+  "title": "Public archive collects community reports and sources criticizing Anthropic",
   "date": "2026-12-28T20:39:57Z",
   "category": "companies",
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A site hosted on edison-land.github.io titled Fraude – Anthropic Wall of Shame publishes a bilingual public archive focused on Anthropic. According to the site, the collection gathers primary sources alongside community reports.",
+  "key_points": [
+    "The archive is hosted on edison-land.github.io under the title Fraude – Anthropic Wall of Shame",
+    "It compiles primary sources and community reports in two languages"
+  ],
+  "why_it_matters": "Publicly compiled criticism and evidence archives can shape how users, developers and regulators view major AI companies.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "The story highlights allegations of fraud and corporate misconduct involving a major AI company",
+    "score": -10,
+    "why": "A public archive alleging misconduct points to trust and accountability concerns around a major AI company.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-28T23:23:07Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-29T11:52:53Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-29T11:52:53Z"
 }

@@ -1,17 +1,23 @@
 {
   "id": "s-70c27d3bbe64",
   "slug": "uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-  "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+  "title": "UK recruitment firm Reed boss warns AI is eroding graduate jobs",
   "date": "2026-12-29T10:09:46Z",
   "category": "society",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "reed",
+    "uk"
+  ],
+  "summary": "The head of UK recruitment firm Reed said artificial intelligence is devouring jobs in the country, according to The Guardian. Reed reported that graduate job listings posted on its website have fallen by nearly 80% over the past 4 years.",
+  "key_points": [
+    "Reed's chief executive warned that AI is heavily reducing UK employment opportunities",
+    "Graduate job postings on Reed's website dropped by nearly 80% over the past 4 years"
+  ],
+  "why_it_matters": "A steep decline in entry-level graduate listings signals that AI adoption may be narrowing early-career pathways for new workers.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "Major recruitment firm chief warns AI is rapidly displacing UK jobs",
+    "score": -55,
+    "why": "A nearly 80% drop in graduate job postings points to severe entry-level job displacement from AI.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 50,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:36Z"
 }

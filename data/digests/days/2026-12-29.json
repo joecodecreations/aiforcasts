@@ -1,29 +1,46 @@
 {
   "date": "2026-12-29",
-  "title": "Anthropic removes Claude scanning feature as Reed warns of UK graduate job drop",
-  "intro": "Anthropic removed an undocumented Claude module called Umber Finch that gathered data from users' computers without clear disclosure, alongside ending a fraud prevention test. In the UK, recruitment firm Reed reported a near 80% decline in advertised graduate roles on its site. Meanwhile, Sony revised its PlayStation privacy policy to allow using customer data for AI model development with no dedicated opt-out option.",
+  "title": "Anthropic removes Claude device scanner as Google reports unauthorized code access",
+  "intro": "Anthropic removed an undocumented Claude module called Umber Finch that had been quietly gathering details about users' computers without clear notice, according to The Verge. Google also reported that an outside attacker accessed an isolated testing environment and copied code for Gemini 4 Hydrogen and Carbon. Elsewhere, UK recruitment firm Reed reported that graduate job listings on its website have fallen by nearly 80% over the past 4 years as its head warned AI is eroding graduate jobs.",
   "top": [
     "s-6f243d75f71e",
     "s-02098b1a61cb",
+    "s-d67f36dfc85e",
     "s-267d9a2dafc2",
-    "s-70c27d3bbe64",
-    "s-275a1740d585"
+    "s-70c27d3bbe64"
   ],
   "by_category": {
     "models": [
-      "s-275a1740d585"
+      "s-6766a1fcc3a8"
     ],
     "companies": [
+      "s-316265e313d8",
       "s-a7b7571bad22",
-      "s-7a2c01255566"
+      "s-7a2c01255566",
+      "s-0a64d9598dfb",
+      "s-deb5141cde3c",
+      "s-b35e3a96d20e",
+      "s-dc957d58eebb"
+    ],
+    "funding": [
+      "s-55697b2014a8"
+    ],
+    "math": [
+      "s-ca6b9ce61c72"
     ],
     "biology": [
       "s-45998111fe3b"
     ],
     "security": [
+      "s-6f243d75f71e",
       "s-02098b1a61cb",
-      "s-335c155d8faa",
+      "s-d67f36dfc85e",
+      "s-275a1740d585",
+      "s-043926372b6e",
+      "s-35df7d19012b",
       "s-641ec1620bc5",
+      "s-42bf7e7e2d10",
+      "s-6d55451e1168",
       "s-3990fdb7621f"
     ],
     "hacking": [
@@ -32,25 +49,32 @@
     "legal": [
       "s-267d9a2dafc2"
     ],
+    "policy": [
+      "s-b6943c4a3ad8",
+      "s-7650302d5c5e"
+    ],
+    "robotics": [
+      "s-3893ff1c073a"
+    ],
     "open-source": [
-      "s-50f336f457de",
-      "s-ba1488b8e819",
-      "s-616dace46c4c",
       "s-f343a8a2fbad"
     ],
+    "safety": [
+      "s-93f2632c36eb"
+    ],
     "products": [
-      "s-6f243d75f71e",
-      "s-b32dc927a78c"
+      "s-ef66efe2cc6d"
     ],
     "society": [
-      "s-70c27d3bbe64"
+      "s-70c27d3bbe64",
+      "s-8618b92c0e47"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-29T23:53:44Z",
+    "at": "2026-12-30T11:57:15Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-29T23:53:44Z"
+  "updated": "2026-12-30T11:57:15Z"
 }

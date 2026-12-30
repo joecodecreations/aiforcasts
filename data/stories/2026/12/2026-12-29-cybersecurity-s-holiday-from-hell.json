@@ -1,17 +1,20 @@
 {
   "id": "s-043926372b6e",
   "slug": "cybersecurity-s-holiday-from-hell",
-  "title": "Cybersecurity's Holiday from Hell",
+  "title": "AI-enabled attacks overwhelm cybersecurity defenders during holiday season",
   "date": "2026-12-29T18:40:17Z",
   "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to groundlevel-ai.com, cybersecurity defenders and incident response firms were overwhelmed during the holiday season by the speed and scale of AI-enabled attacks. Industry experts cited in the report describe this heightened level of strain as the new normal for an already stretched sector.",
+  "key_points": [
+    "AI-enabled attacks strained cybersecurity defenders and incident response firms over the holidays",
+    "Experts cited by groundlevel-ai.com say this intense threat environment is now the new normal"
+  ],
+  "why_it_matters": "Faster, larger AI-driven cyberattacks increase operational risk and force organizations to invest more heavily in automated defense.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Describes severe cybersecurity incidents and heightened attack pressure during the holidays",
+    "score": -55,
+    "why": "AI-enabled cyberattacks are exhausting defenders and overwhelming incident response teams at scale.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +39,11 @@
   },
   "importance": 28,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:55Z"
 }

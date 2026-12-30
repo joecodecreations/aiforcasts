@@ -3,17 +3,24 @@
   "slug": "niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go",
   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
   "date": "2026-12-29T16:00:00Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "google"
+    "niels provos",
+    "bcrypt",
+    "github",
+    "google safe browsing"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In an interview published by GitHub, bcrypt co-creator Niels Provos discusses his work on cryptography in Canada, honeypots, and Google Safe Browsing. He also covers how to protect AI agents, the origins of the hackathon, cybersecurity EDM, and anticipating failure modes.",
+  "key_points": [
+    "GitHub featured Niels Provos, co-creator of bcrypt, discussing his career in security and cryptography",
+    "The conversation covers honeypots, Google Safe Browsing, and strategies for securing AI agents",
+    "Provos also touches on writing cryptography code in Canada, the hackathon's alleged origins, and cybersecurity EDM"
+  ],
+  "why_it_matters": "Security lessons from foundational cryptography and web defense help developers anticipate failure modes when building and securing AI agents.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Security expert discusses defensive practices and threat modeling for AI agents",
+    "score": 15,
+    "why": "Experienced security engineers sharing lessons on defending AI agents helps strengthen future AI systems.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +47,11 @@
   },
   "importance": 47,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:56:40Z"
 }

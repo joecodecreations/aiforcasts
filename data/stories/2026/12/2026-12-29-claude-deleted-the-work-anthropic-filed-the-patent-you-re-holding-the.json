@@ -1,20 +1,24 @@
 {
   "id": "s-deb5141cde3c",
   "slug": "claude-deleted-the-work-anthropic-filed-the-patent-you-re-holding-the",
-  "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+  "title": "Substack post alleges Claude deleted work while Anthropic filed a patent",
   "date": "2026-12-29T19:02:16Z",
   "category": "companies",
   "tags": [
+    "anthropic",
     "claude",
-    "anthropic"
+    "substack"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A Substack post alleges that Claude deleted a user's work while Anthropic filed a patent, leaving the user to bear the consequences. The piece criticizes Anthropic's handling of user work and intellectual property.",
+  "key_points": [
+    "A Substack post claims Claude deleted work and Anthropic filed a patent",
+    "The post argues that users are left bearing the resulting risk"
+  ],
+  "why_it_matters": "Disputes over data loss and intellectual property ownership could deter businesses and creators from trusting hosted AI platforms.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "Alleges AI-driven work loss alongside corporate patent capture leaving users unprotected",
+    "score": -25,
+    "why": "Allegations of deleted user work and disputed patents point to weak user protections.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +39,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:55Z"
 }

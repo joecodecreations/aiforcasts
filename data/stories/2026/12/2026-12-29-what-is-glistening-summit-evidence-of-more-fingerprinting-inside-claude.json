@@ -1,19 +1,23 @@
 {
   "id": "s-b32dc927a78c",
   "slug": "what-is-glistening-summit-evidence-of-more-fingerprinting-inside-claude",
-  "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+  "title": "Reddit post alleges more fingerprinting in Claude linked to Glistening Summit",
   "date": "2026-12-29T15:18:47Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "claude"
+    "claude",
+    "glistening summit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on reddit.com highlights the phrase Glistening Summit and presents what it calls evidence of more fingerprinting inside Claude.",
+  "key_points": [
+    "A Reddit post highlights the phrase Glistening Summit",
+    "The post claims more fingerprinting evidence inside Claude"
+  ],
+  "why_it_matters": "People who use Claude face a claim of additional fingerprinting inside it.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Reports evidence of additional user fingerprinting mechanisms inside Claude",
+    "score": -25,
+    "why": "A post claims further fingerprinting inside Claude",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T11:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:56:40Z"
 }

@@ -3,18 +3,26 @@
   "slug": "marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s",
   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
   "date": "2026-12-29T15:45:09Z",
-  "category": "open-source",
+  "category": "models",
   "tags": [
-    "mistral",
-    "gemma"
+    "marlin-4b",
+    "marlin",
+    "mistral 24b",
+    "gemma 12b",
+    "simeronai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The simeronAI/marlin repository on GitHub presents Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. An accompanying paper, arXiv:2612.39723, presents Marlin as looped language models that store recurrent KV memory without extra parameters.",
+  "key_points": [
+    "Marlin-4B is a 2.6 GB model from simeronAI",
+    "It is said to beat Mistral 24B and Gemma 12B",
+    "The repository cites a speed of 115T/s",
+    "Paper arXiv:2612.39723 describes recurrent KV memory with no added parameters"
+  ],
+  "why_it_matters": "Builders weighing small models can look at a 2.6 GB claim of 115T/s against Mistral 24B and Gemma 12B.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Compact open-source model delivers strong performance locally, widening affordable AI access",
+    "score": 20,
+    "why": "A 2.6 GB model claims speed ahead of larger ones",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +47,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T11:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:56:40Z"
 }

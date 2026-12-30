@@ -1,19 +1,22 @@
 {
   "id": "s-ef66efe2cc6d",
   "slug": "trust-in-claude-is-eroding",
-  "title": "Trust in Claude Is Eroding",
+  "title": "Trust in Claude is eroding, Daring Fireball reports",
   "date": "2026-12-29T20:46:58Z",
   "category": "products",
   "tags": [
-    "claude"
+    "claude",
+    "daring fireball"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on Daring Fireball, user trust in Claude is eroding. The publication highlighted growing skepticism surrounding the AI assistant.",
+  "key_points": [
+    "Daring Fireball published a piece stating that trust in Claude is declining"
+  ],
+  "why_it_matters": "Declining user confidence can slow adoption and push developers and consumers toward competing AI assistants.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Reports declining user trust in a major AI assistant",
+    "score": -15,
+    "why": "Eroding trust in a widely used AI assistant points to reliability or governance concerns.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:55Z"
 }

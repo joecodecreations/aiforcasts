@@ -1,17 +1,26 @@
 {
   "id": "s-f343a8a2fbad",
   "slug": "show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model",
-  "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+  "title": "Kanti AI releases 254 KB open-source neural text-to-speech model",
   "date": "2026-12-29T14:34:56Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "kanti ai",
+    "kanti tts",
+    "kanti tiny",
+    "apache-2.0"
+  ],
+  "summary": "Kanti AI released Kanti TTS, an open-source neural text-to-speech model designed to run on CPUs and small chips. According to Kanti AI, the Kanti Tiny version measures 254 KB including its engine, works directly in a web browser, and is free under the Apache-2.0 license.",
+  "key_points": [
+    "Kanti Tiny fits both the neural voice model and engine into 254 KB",
+    "The model runs on CPUs without specialized hardware and works inside a browser",
+    "Kanti AI released the software for free under the Apache-2.0 license"
+  ],
+  "why_it_matters": "Compact, open-source speech models that run on CPUs make voice synthesis accessible on low-power devices without cloud dependencies.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Ultra-small open-source CPU-only speech model expands accessible local AI tools",
+    "score": 25,
+    "why": "Lightweight, Apache-licensed voice software broadens open access to AI on small, low-cost hardware.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +45,11 @@
   },
   "importance": 39,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:36Z"
 }

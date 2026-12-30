@@ -1,20 +1,25 @@
 {
   "id": "s-ca6b9ce61c72",
   "slug": "someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics",
-  "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+  "title": "Anonymous GitHub post claims AI-assisted proof for part of the Langlands program",
   "date": "2026-12-29T19:06:07Z",
   "category": "math",
   "tags": [
+    "langlands program",
     "github",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Decoder, an unnamed contributor uploaded a proposed AI-assisted proof targeting part of the Langlands program to GitHub. The submission contains nearly 100 gigabytes of data across 18 million lines of code. Observers have speculated that Levent Alpöge, a mathematician at Anthropic, may be the author.",
+  "key_points": [
+    "An unnamed author uploaded the proposed AI-assisted Langlands program proof to GitHub",
+    "The GitHub submission totals nearly 100 gigabytes across 18 million lines of code",
+    "Some observers suspect Anthropic mathematician Levent Alpöge created the work"
+  ],
+  "why_it_matters": "If verified, the result would show AI tools can help mathematicians tackle large-scale formal proofs in advanced research.",
   "outlook": {
     "side": "good",
-    "score": 75,
-    "why": "AI potentially assisted in proving part of a major mathematical theory",
+    "score": 30,
+    "why": "AI-assisted formal proofs could accelerate progress on difficult problems in mathematics",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:55Z"
 }

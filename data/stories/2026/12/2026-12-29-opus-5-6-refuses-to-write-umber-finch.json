@@ -5,17 +5,20 @@
   "date": "2026-12-29T20:34:54Z",
   "category": "models",
   "tags": [
-    "claude-opus-5.6",
+    "anthropic",
     "claude",
-    "anthropic"
+    "opus 5.6"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A conversation shared via Anthropic's Claude assistant shows the Opus 5.6 model refusing a request to write Umber Finch. The shared exchange highlights a refusal behavior in the model.",
+  "key_points": [
+    "Anthropic's Opus 5.6 model refused a prompt asking it to write Umber Finch",
+    "The interaction was shared through Anthropic's Claude AI assistant"
+  ],
+  "why_it_matters": "Unexpected model refusals affect how reliably developers and writers can use AI assistants for creative tasks.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Highlights model over-refusal or unexpected restriction on benign creative writing",
+    "score": -5,
+    "why": "Seemingly arbitrary model refusals reduce the usefulness and predictability of AI tools.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +43,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:55Z"
 }

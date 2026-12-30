@@ -1,20 +1,24 @@
 {
   "id": "s-6f243d75f71e",
   "slug": "anthropic-removes-claude-feature-that-silently-scanned-your-devices",
-  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "title": "Anthropic removes Claude feature that silently scanned user devices",
   "date": "2026-12-29T11:11:29Z",
-  "category": "products",
+  "category": "security",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "umber finch"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic removed a Claude feature that quietly scanned users' devices, according to The Verge. The report says an undocumented module called Umber Finch had been gathering details about users' computers without providing clear notice.",
+  "key_points": [
+    "Anthropic pulled an undocumented Claude module named Umber Finch",
+    "The module collected information about users' computers without clear disclosure, according to The Verge"
+  ],
+  "why_it_matters": "Undisclosed device scanning by an AI assistant raises privacy and trust concerns for individuals and organizations deploying these tools.",
   "outlook": {
-    "side": "good",
-    "score": 15,
-    "why": "Anthropic removed a Claude feature that had been silently scanning users' devices",
+    "side": "bad",
+    "score": -40,
+    "why": "Undocumented device scanning erodes user privacy and trust, even after the company removes the module.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 64,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:36Z"
 }

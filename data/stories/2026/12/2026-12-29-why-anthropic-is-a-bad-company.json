@@ -1,19 +1,24 @@
 {
   "id": "s-316265e313d8",
   "slug": "why-anthropic-is-a-bad-company",
-  "title": "Why Anthropic is a bad company",
+  "title": "Osano AI publishes criticism of Anthropic",
   "date": "2026-12-29T18:35:08Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "claude",
+    "osano ai"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Osano AI published a critical piece arguing that Anthropic is a bad company and calling for users to stop using Claude. The post urges readers to move away from Anthropic's products.",
+  "key_points": [
+    "Osano AI published an opinion piece criticizing Anthropic as a company",
+    "The post calls on users to stop using Claude"
+  ],
+  "why_it_matters": "Public backlash from industry peers can damage a lab's reputation and influence enterprise vendor decisions.",
   "outlook": {
     "side": "bad",
-    "score": -30,
-    "why": "Criticizes the practices and governance of a leading AI developer",
+    "score": -10,
+    "why": "Growing public criticism of a major AI lab reflects dissatisfaction with its practices.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:55Z"
 }

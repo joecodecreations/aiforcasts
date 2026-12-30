@@ -7,13 +7,17 @@
   "tags": [
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A page preserved on web.archive.org reports that Anthropic skips a training opt-out when an account is flagged for safety review. Anthropic describes itself as a safety and research company working toward systems that are reliable, interpretable, and steerable.",
+  "key_points": [
+    "Safety-flagged accounts may lose Anthropic's training opt-out",
+    "The report is on a page saved at web.archive.org",
+    "Anthropic says it aims for reliable, interpretable, steerable systems"
+  ],
+  "why_it_matters": "People who opted out of training may lose that choice if a safety review flags their account.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Overrides user privacy opt-outs for training data when accounts are flagged",
+    "score": -40,
+    "why": "A safety flag can override a user's training opt-out",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 32,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T11:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:56:40Z"
 }

@@ -6,16 +6,21 @@
   "category": "security",
   "tags": [
     "google",
-    "gemini-4",
-    "gemini"
+    "gemini",
+    "gemini 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to BleepingComputer, Google has confirmed a theft of Gemini 4 model code. Google's disclosure says a threat actor entered a cloud testing environment and took code from 2 Gemini models. The Guardian and The Hacker News place the intrusion over Christmas, while SecurityWeek says Google is working to identify the attacker.",
+  "key_points": [
+    "Google confirmed theft of Gemini 4 model code",
+    "A threat actor entered a cloud environment used for testing",
+    "Code from 2 Gemini models was taken",
+    "Reports place the intrusion over Christmas"
+  ],
+  "why_it_matters": "Teams that depend on Gemini now know model code was taken from a cloud testing environment.",
   "outlook": {
     "side": "bad",
     "score": -55,
-    "why": "Hackers breached Google and stole code linked to Gemini 4 AI models",
+    "why": "Attackers stole Gemini model code from a Google cloud environment",
     "by": "ai"
   },
   "sources": [
@@ -71,6 +76,11 @@
   },
   "importance": 40,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T11:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:56:40Z"
 }

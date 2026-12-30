@@ -1,19 +1,22 @@
 {
   "id": "s-616dace46c4c",
   "slug": "be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open",
-  "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+  "title": "unixdigest.com says vibe coded projects are untrustworthy even when open source",
   "date": "2026-12-29T15:20:13Z",
   "category": "open-source",
   "tags": [
     "vibe-coding"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on unixdigest.com cautions that vibe coded projects should not be trusted. It says that releasing them as open source does not change that warning.",
+  "key_points": [
+    "unixdigest.com warns against trusting vibe coded projects",
+    "Open source release does not remove the caution"
+  ],
+  "why_it_matters": "People choosing open source projects are warned that vibe coded work may still be untrustworthy.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Warns that AI-generated open-source projects can carry hidden reliability and security risks",
+    "score": -18,
+    "why": "Open source is said not to make vibe coded projects trustworthy",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +37,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T11:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:56:40Z"
 }

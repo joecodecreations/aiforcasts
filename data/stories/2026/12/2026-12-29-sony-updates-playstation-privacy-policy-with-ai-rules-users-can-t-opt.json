@@ -1,17 +1,24 @@
 {
   "id": "s-275a1740d585",
   "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-can-t-opt",
-  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "title": "Sony updates PlayStation privacy policy with mandatory AI training rules",
   "date": "2026-12-29T11:37:46Z",
-  "category": "models",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "sony",
+    "playstation"
+  ],
+  "summary": "Sony revised its PlayStation Privacy Policy to allow the company to use players' personal data for training AI and machine learning models, according to Notebookcheck. Although the updated terms took effect in late September, many PlayStation users did not receive email notification until nearly 3 months later. The revised policy does not include a dedicated option for players to opt out of having their data used for AI training.",
+  "key_points": [
+    "Sony's updated PlayStation Privacy Policy permits using player personal data to train AI models",
+    "The policy took effect in late September, nearly 3 months before many users received email notice",
+    "Players have no dedicated mechanism to opt out of the AI data collection"
+  ],
+  "why_it_matters": "Delayed notices and missing opt-out controls reduce consumer agency over how personal gaming data is used to build commercial AI systems.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Sony's updated policy subjects PlayStation users to AI data rules without an opt-out",
+    "score": -35,
+    "why": "Using player personal data for AI training without an opt-out or timely notice weakens user privacy.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +43,11 @@
   },
   "importance": 49,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T11:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:52:36Z"
 }

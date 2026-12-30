@@ -5,13 +5,17 @@
   "date": "2026-12-29T16:30:26Z",
   "category": "models",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A media.ccc.de page discusses building language models from scratch and describes those models as small, quirky, and needy. It treats language as a system spread across people, carrying culture, knowledge, and personal beliefs.",
+  "key_points": [
+    "media.ccc.de covers building language models from scratch",
+    "Those models are called small, quirky, and needy",
+    "Language is tied to culture, knowledge, and personal beliefs"
+  ],
+  "why_it_matters": "People building models are offered a view of language as personal and tied to culture and knowledge.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Demonstrates accessible, independent building of small language models from scratch",
+    "score": 12,
+    "why": "Small from-scratch models are framed as personal and cultural",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +40,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-29T23:22:32Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T11:56:40Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T11:56:40Z"
 }

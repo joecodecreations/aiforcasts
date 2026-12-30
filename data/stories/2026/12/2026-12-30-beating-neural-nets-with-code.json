@@ -1,17 +1,23 @@
 {
   "id": "s-575dae7545d7",
   "slug": "beating-neural-nets-with-code",
-  "title": "Beating Neural Nets with Code",
+  "title": "Code-based approach outperforms AlexNet on ImageNet without neural networks",
   "date": "2026-12-30T06:35:19Z",
-  "category": "companies",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "research",
+  "tags": [
+    "alexnet",
+    "imagenet"
+  ],
+  "summary": "A post on trinkle23897.github.io describes an image classification approach built with code rather than neural networks. According to the post, the method scores nearly 10 points higher than AlexNet on the ImageNet benchmark.",
+  "key_points": [
+    "The reported approach avoids neural networks and relies on code instead",
+    "It outperforms AlexNet by nearly 10 points on the ImageNet benchmark"
+  ],
+  "why_it_matters": "Demonstrating competitive image recognition without neural networks shows that alternative algorithmic methods can still advance computer vision benchmarks.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Suggests code-based approaches can outperform neural networks, pointing to more efficient and interpretable computing methods",
+    "why": "Exploring non-neural methods broadens computer vision research and algorithmic efficiency.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-30T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T17:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T17:52:36Z"
 }

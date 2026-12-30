@@ -1,19 +1,25 @@
 {
   "id": "s-80f54ad76178",
   "slug": "two-new-anthropic-fingerprinting-software-found-sift-and-glistening",
-  "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+  "title": "Two new Anthropic fingerprinting tools named Sift and Glistening Summit discovered",
   "date": "2026-12-29T22:54:00Z",
   "category": "companies",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "sift",
+    "glistening summit",
+    "reddit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on reddit.com, two previously unknown Anthropic fingerprinting software tools have been discovered. The post identifies the two tools as Sift and Glistening Summit.",
+  "key_points": [
+    "A post on reddit.com reports the discovery of two new Anthropic fingerprinting tools",
+    "The software tools are named Sift and Glistening Summit"
+  ],
+  "why_it_matters": "New fingerprinting software from a major AI lab indicates ongoing investment in tracking, verifying, or monitoring model usage.",
   "outlook": {
-    "side": "bad",
-    "score": -35,
-    "why": "Discovery of new AI fingerprinting software raises concerns about tracking, surveillance, and user privacy",
+    "side": "good",
+    "score": 5,
+    "why": "Fingerprinting tools can support attribution and misuse tracking, though their full scope is unclear.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 27,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-30T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T17:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T17:52:36Z"
 }

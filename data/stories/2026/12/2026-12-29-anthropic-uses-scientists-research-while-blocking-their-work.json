@@ -3,17 +3,22 @@
   "slug": "anthropic-uses-scientists-research-while-blocking-their-work",
   "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
   "date": "2026-12-29T22:40:36Z",
-  "category": "science",
+  "category": "safety",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "martin steinegger",
+    "seoul national university"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Chosun Daily reports that Martin Steinegger, a professor at Seoul National University, says Anthropic's safety filters get in the way of ordinary research. He argues the company still makes free use of scientists' findings.",
+  "key_points": [
+    "Steinegger says the filters restrict basic research",
+    "Anthropic still uses scientists' results, he says"
+  ],
+  "why_it_matters": "Scientists can lose access to basic research when Anthropic's safety filters stay up while the company uses their results.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Alleges an AI company benefits from scientific research while obstructing researchers, pointing to power concentration",
+    "score": -35,
+    "why": "Safety filters limit scientists' research while Anthropic uses their results",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 24,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-30T11:22:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T17:54:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T17:54:08Z"
 }

@@ -1,17 +1,22 @@
 {
   "id": "s-9970e3dd8422",
   "slug": "ai-speeds-up-fab-investigations-but-engineers-still-determine-the-root",
-  "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+  "title": "AI speeds up chip fab investigations while engineers determine root causes",
   "date": "2026-12-29T23:09:36Z",
   "category": "hardware",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "ieee spectrum"
+  ],
+  "summary": "According to IEEE Spectrum, AI tools are helping semiconductor fabrication plants shorten the time required for failure analysis investigations. Despite the faster workflows, human engineers remain in control and continue to identify the underlying root causes of manufacturing issues.",
+  "key_points": [
+    "IEEE Spectrum reports that AI shortens failure analysis timelines in chip fabs",
+    "Human engineers remain in control and still determine the root causes of failures"
+  ],
+  "why_it_matters": "Semiconductor manufacturers can diagnose production issues faster without removing human engineering oversight from critical quality decisions.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "AI accelerates semiconductor fab troubleshooting while keeping human engineers in charge of root-cause decisions",
+    "score": 25,
+    "why": "AI assists engineers with faster chip failure analysis while keeping human experts in control.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-30T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T17:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T17:52:36Z"
 }

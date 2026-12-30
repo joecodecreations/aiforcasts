@@ -5,19 +5,24 @@
   "date": "2026-12-29T15:57:08Z",
   "category": "policy",
   "tags": [
-    "dario-amodei",
-    "sam-altman",
-    "elon-musk",
-    "mark-zuckerberg",
-    "sundar-pichai"
+    "dario amodei",
+    "sam altman",
+    "mark zuckerberg",
+    "elon musk",
+    "sundar pichai",
+    "frank pallone"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Axios reports the Feb. 9 hearing will include Dario Amodei and Sam Altman along with Mark Zuckerberg. Elon Musk and Sundar Pichai are also scheduled to appear. Frank Pallone, incoming chair of the House Energy and Commerce Committee and a New Jersey Democrat, announced that the executives will testify in February about AI, and lawmakers intend to press them on risks.",
+  "key_points": [
+    "Witnesses include Amodei, Altman, Zuckerberg, Musk and Pichai",
+    "The hearing is before the House Energy and Commerce Committee",
+    "Pallone, a New Jersey Democrat, announced the February testimony"
+  ],
+  "why_it_matters": "Builders, buyers and regulators will see leading AI executives answer Congress on technology risks.",
   "outlook": {
     "side": "good",
     "score": 15,
-    "why": "Congressional oversight hearing brings major AI executives to answer for governance",
+    "why": "Lawmakers will question top AI executives about technology risks",
     "by": "ai"
   },
   "sources": [
@@ -58,6 +63,11 @@
   },
   "importance": 32,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-30T11:22:58Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-30T17:54:08Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T17:54:08Z"
 }

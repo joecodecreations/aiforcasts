@@ -1,17 +1,22 @@
 {
   "id": "s-2bb39e2f20a1",
   "slug": "ai-agents-are-destroying-online-privacy-in-entirely-new-ways",
-  "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+  "title": "AI agents create new risks for online privacy",
   "date": "2026-12-30T11:00:00Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wired"
+  ],
+  "summary": "According to WIRED, AI agents are undermining online privacy in ways that go beyond traditional targeted advertising. The report examines the privacy consequences that emerge when users rely on AI agents to manage personal aspects of their lives.",
+  "key_points": [
+    "WIRED reports that AI agents introduce new threats to online privacy",
+    "Delegating personal tasks to agents creates privacy risks beyond targeted advertising"
+  ],
+  "why_it_matters": "Users and developers adopting autonomous AI agents face new data exposure risks that existing privacy protections may not address.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "AI agents are eroding online privacy in new ways, increasing surveillance and personal data exposure risks",
+    "score": -35,
+    "why": "AI agents handling personal tasks expand online privacy risks beyond traditional targeted advertising.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-30T11:22:58Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-30T17:52:36Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-30T17:52:36Z"
 }

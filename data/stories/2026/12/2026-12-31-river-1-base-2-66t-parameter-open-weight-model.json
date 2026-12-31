@@ -1,0 +1,40 @@
+{
+  "id": "s-90f724a692a3",
+  "slug": "river-1-base-2-66t-parameter-open-weight-model",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "date": "2026-12-31T18:35:42Z",
+  "category": "models",
+  "tags": [
+    "open-weights",
+    "nvidia",
+    "blackwell"
+  ],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://river.ai/river-1-base",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "publisher": "River AI",
+      "date": "2026-12-31T18:35:42Z"
+    }
+  ],
+  "image": {
+    "url": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+    "alt": "Pretraining compute versus held-out code loss in bits per byte on River’s Dec 2026 private eval set across open-weight models, showing River-1-Base reaching 0.1856 BPB at 4.88 × 10^24 FLOPs",
+    "credit": "River AI"
+  },
+  "signals": {
+    "hn_id": "51136885",
+    "hn_points": 422,
+    "hn_comments": 91,
+    "feed_ids": [],
+    "description": "A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU."
+  },
+  "importance": 44,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2026-12-31T23:22:31Z"
+}

@@ -1,17 +1,22 @@
 {
   "id": "s-040b37c7df04",
   "slug": "the-year-ai-hacked-it-all",
-  "title": "The year AI hacked it all",
+  "title": "AI security failures grow as safety auditors face limits",
   "date": "2026-12-30T12:00:00Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "the verge"
+  ],
+  "summary": "A year of mounting AI security failures has pushed safety auditors into a prominent role, though their ability to prevent harm remains limited, according to The Verge.",
+  "key_points": [
+    "AI-related security incidents accumulated over the past year",
+    "Safety auditors have stepped forward, but their authority and impact have limits"
+  ],
+  "why_it_matters": "Organizations deploying AI cannot rely solely on external safety auditors to stop security failures.",
   "outlook": {
     "side": "bad",
-    "score": -65,
-    "why": "Summarizes widespread AI-powered hacking and cybersecurity breaches",
+    "score": -40,
+    "why": "Rising AI security failures and limited oversight from auditors increase the risk of widespread exploits.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-30T23:22:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T11:52:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T11:52:38Z"
 }

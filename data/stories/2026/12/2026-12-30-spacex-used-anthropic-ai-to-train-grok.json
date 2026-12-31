@@ -5,16 +5,19 @@
   "date": "2026-12-30T18:09:34Z",
   "category": "models",
   "tags": [
+    "spacex",
     "anthropic",
     "grok"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SpaceX used Anthropic AI systems to help train Grok, according to a report from The New York Times. The newspaper reported on the connection between the two companies' AI efforts.",
+  "key_points": [
+    "The New York Times reports that SpaceX used Anthropic AI to train Grok"
+  ],
+  "why_it_matters": "Using a rival lab's models for training raises competitive and licensing questions across the AI industry.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Training a rival model on a competitor's AI raises competitive and ethical concerns",
+    "score": -15,
+    "why": "Training a competing model on a rival's AI raises commercial and governance concerns.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-30T23:22:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T11:52:56Z"
 }

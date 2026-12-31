@@ -1,17 +1,20 @@
 {
   "id": "s-2621724d6d3f",
   "slug": "how-llms-work-an-intuitive-and-visual-guide",
-  "title": "How LLMs work, an intuitive and visual guide",
+  "title": "Visual guide explains how large language models work",
   "date": "2026-12-30T16:38:29Z",
-  "category": "companies",
+  "category": "models",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A visual guide published on jonathanlhuang.com offers an intuitive explanation of how large language models operate. The post walks readers through how a program can complete a prompt like the capital of France by sampling 1 token at a time.",
+  "key_points": [
+    "The guide on jonathanlhuang.com uses visuals to explain how large language models function",
+    "It illustrates text generation by sampling 1 token at a time to complete a prompt"
+  ],
+  "why_it_matters": "Clear visual explainers help non-specialists and developers build accurate mental models of how language models generate text.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Visual educational guides make AI technology more understandable and accessible",
+    "score": 15,
+    "why": "Accessible educational guides help more people understand how language models work.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 47,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-30T23:22:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T11:52:56Z"
 }

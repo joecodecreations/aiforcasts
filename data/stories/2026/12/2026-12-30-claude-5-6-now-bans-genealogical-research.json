@@ -1,19 +1,22 @@
 {
   "id": "s-0202f7295877",
   "slug": "claude-5-6-now-bans-genealogical-research",
-  "title": "Claude 5.6 now bans genealogical research?",
+  "title": "Imgur post questions whether Claude 5.6 blocks genealogical research",
   "date": "2026-12-30T19:13:52Z",
-  "category": "policy",
+  "category": "products",
   "tags": [
-    "claude"
+    "claude 5.6",
+    "imgur"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on Imgur suggests that Claude 5.6 may now restrict genealogical research. The claim was shared on the image-hosting platform.",
+  "key_points": [
+    "An Imgur post suggests Claude 5.6 may ban genealogical research"
+  ],
+  "why_it_matters": "Unexpected content restrictions can disrupt everyday research uses for people who rely on AI assistants.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "Overbroad AI restrictions appear to block benign genealogical research",
+    "score": -10,
+    "why": "Restricting benign genealogy queries would limit the usefulness of AI assistants.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +41,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-30T23:22:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T11:52:56Z"
 }

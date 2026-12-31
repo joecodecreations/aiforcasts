@@ -4,14 +4,21 @@
   "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
   "date": "2026-12-30T18:17:47Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nejm ai"
+  ],
+  "summary": "Beginning in 2027, the medical journal NEJM AI will integrate AI-assisted editorial checks into its standard peer review process and cut its requirement for outside reviewers from 2 to 1, according to The Decoder. The journal is making the shift because a rise in submissions has made it difficult to recruit enough human reviewers. Under the policy, AI tools can identify errors, while human editors retain full authority over recommendations and final decisions.",
+  "key_points": [
+    "NEJM AI will require 1 outside reviewer instead of 2 starting in 2027",
+    "A surge in submissions has made recruiting enough human reviewers difficult",
+    "AI tools may flag errors during editorial checks but cannot make recommendations",
+    "Human editors will continue to make every publication decision"
+  ],
+  "why_it_matters": "Standardizing AI checks in medical peer review could ease reviewer bottlenecks while testing how journals keep humans in charge of quality.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Integrating AI checks into medical peer review strengthens scientific quality and oversight",
+    "score": 20,
+    "why": "Using AI to flag errors while keeping human editors in charge could strengthen medical publishing.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-30T23:22:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T11:52:56Z"
 }

@@ -4,14 +4,19 @@
   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
   "date": "2026-12-30T15:42:51Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "spain"
+  ],
+  "summary": "Spanish authorities have arrested a man suspected of carrying out an AI-powered cyberattack against the country's traffic authority, according to Reuters.",
+  "key_points": [
+    "Authorities in Spain detained a suspect linked to an AI-driven cyberattack",
+    "The alleged attack targeted the national traffic authority"
+  ],
+  "why_it_matters": "The arrest highlights growing law enforcement focus on suspects accused of using AI tools to target public infrastructure.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Involves an AI-powered cyberattack targeting a national traffic authority",
+    "score": -35,
+    "why": "AI-powered cyberattacks against public infrastructure increase security risks for essential services.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +37,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-30T23:22:51Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T11:52:38Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T11:52:38Z"
 }

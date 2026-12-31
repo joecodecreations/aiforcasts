@@ -1,17 +1,22 @@
 {
   "id": "s-9e0dc98209db",
   "slug": "wireds-2026-news-quiz-from-robotic-ducks-to-viral-raccoons",
-  "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+  "title": "WIRED publishes 12-question 2026 tech news quiz",
   "date": "2026-12-31T11:00:00Z",
-  "category": "robotics",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "society",
+  "tags": [
+    "wired"
+  ],
+  "summary": "WIRED published a 12-question news quiz covering tech stories from 2026. According to WIRED, the quiz includes topics ranging from robotic ducks to viral raccoons.",
+  "key_points": [
+    "WIRED released a 12-question quiz reviewing 2026 tech news",
+    "Topics in the quiz range from robotic ducks to viral raccoons"
+  ],
+  "why_it_matters": "The quiz offers readers a brief review of notable technology and robotics stories from 2026.",
   "outlook": {
     "side": "good",
-    "score": 5,
-    "why": "Lighthearted year-end news quiz covering benign robotics and viral tech stories",
+    "score": 0,
+    "why": "A year-end news quiz is a neutral media feature with no direct impact on AI outcomes.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T11:23:04Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T17:52:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T17:52:54Z"
 }

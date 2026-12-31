@@ -1,17 +1,22 @@
 {
   "id": "s-99c9be6c8bf6",
   "slug": "im-a-nurse-this-is-what-i-wish-patients-knew-about-ai-medical-scribes",
-  "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+  "title": "Nurse outlines benefits, risks, and patient rights for AI medical scribes",
   "date": "2026-12-31T10:30:00Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "wired"
+  ],
+  "summary": "A nurse writing for WIRED outlines what patients should know as AI medical scribes become more common in exam rooms. The article notes that AI tools are likely to record and transcribe upcoming doctor appointments, and it covers the benefits, risks, and patient rights involved.",
+  "key_points": [
+    "AI tools are increasingly used to record and transcribe doctor appointments",
+    "A nurse wrote in WIRED about the benefits, risks, and patient rights tied to medical scribes"
+  ],
+  "why_it_matters": "Patients and clinicians face new privacy and consent questions as automated recording and transcription tools enter routine medical visits.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "A nurse highlights patient-facing concerns and caveats surrounding AI medical scribes in healthcare",
+    "side": "good",
+    "score": 5,
+    "why": "AI medical scribes offer clinical documentation benefits while raising manageable patient rights and privacy risks.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T11:23:04Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T17:52:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T17:52:54Z"
 }

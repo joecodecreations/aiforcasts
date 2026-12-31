@@ -1,17 +1,26 @@
 {
   "id": "s-928245ecb2eb",
   "slug": "ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-halo2shell",
-  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "title": "AI-assisted hackers abused HaloPSA ticket API before Halo2Shell disclosure",
   "date": "2026-12-31T01:14:13Z",
-  "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "hacking",
+  "tags": [
+    "halopsa",
+    "halo2shell",
+    "numa",
+    "lupovis"
+  ],
+  "summary": "According to The Hacker News, AI-assisted hackers abused the HaloPSA ticket API weeks before the Halo2Shell vulnerability was publicly disclosed. An operator called Numa created HaloPSA tickets without logging in, though Lupovis found no evidence that Numa knew about the Halo2Shell flaw.",
+  "key_points": [
+    "AI-assisted hackers abused the HaloPSA ticket API weeks before Halo2Shell became public",
+    "Numa created HaloPSA tickets without authentication",
+    "Lupovis found no evidence that Numa knew of the Halo2Shell vulnerability"
+  ],
+  "why_it_matters": "AI-assisted attackers are probing and abusing exposed software APIs even before related vulnerabilities are publicly disclosed.",
   "outlook": {
     "side": "bad",
-    "score": -70,
-    "why": "AI-assisted attackers exploited a HaloPSA API vulnerability weeks before public disclosure",
+    "score": -35,
+    "why": "AI-assisted hackers abusing enterprise software APIs increases the risk of unauthorized access and exploitation.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +47,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T11:23:04Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T17:52:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T17:52:54Z"
 }

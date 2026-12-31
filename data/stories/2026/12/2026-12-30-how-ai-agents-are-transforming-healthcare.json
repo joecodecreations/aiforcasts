@@ -1,17 +1,24 @@
 {
   "id": "s-24f592463e8d",
   "slug": "how-ai-agents-are-transforming-healthcare",
-  "title": "How AI Agents are Transforming Healthcare",
+  "title": "Latent Space examines AI agents in healthcare billing and insurance",
   "date": "2026-12-30T22:45:31Z",
   "category": "biology",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "general catalyst",
+    "latent space"
+  ],
+  "summary": "Latent Space reports on how AI agents are changing healthcare operations, including billing and insurance disputes. The piece covers General Catalyst acquiring a $515 million hospital system as a test bed, AI agents handling healthcare billing, and insurers deploying their own agents in response.",
+  "key_points": [
+    "General Catalyst acquired a $515 million hospital system to serve as a test bed",
+    "AI agents are increasingly taking over healthcare billing tasks",
+    "Insurance companies are deploying their own AI agents to push back"
+  ],
+  "why_it_matters": "Automated agents on both the provider and insurer sides could reshape administrative costs and billing disputes across healthcare.",
   "outlook": {
     "side": "good",
-    "score": 40,
-    "why": "Article highlights how AI agents are being adopted to improve healthcare delivery",
+    "score": 10,
+    "why": "AI agents may streamline healthcare administration, though competing provider and insurer agents could complicate billing.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T11:23:04Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T17:52:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T17:52:54Z"
 }

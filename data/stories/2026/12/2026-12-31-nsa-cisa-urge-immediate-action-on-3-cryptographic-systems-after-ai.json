@@ -1,17 +1,27 @@
 {
   "id": "s-d5dcffe004b1",
   "slug": "nsa-cisa-urge-immediate-action-on-3-cryptographic-systems-after-ai",
-  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "title": "NSA and CISA urge immediate action on 3 cryptographic systems after AI discoveries",
   "date": "2026-12-31T02:17:50Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "nsa",
+    "cisa",
+    "nist",
+    "p-256",
+    "ed25519"
+  ],
+  "summary": "Following AI discoveries, the NSA and CISA are urging prompt steps on 3 cryptographic systems, according to The Hacker News. NIST plans to prohibit new signatures using P-256 or Ed25519, along with P-256 key establishment, starting after 2027. That deadline moves the phaseout up by 8 years compared with prior plans.",
+  "key_points": [
+    "The NSA and CISA advised organizations to act quickly on 3 cryptographic systems following AI findings",
+    "After 2027, NIST plans to ban new signatures based on P-256 and Ed25519",
+    "New P-256 key establishment will also be barred by NIST on a timeline accelerated by 8 years"
+  ],
+  "why_it_matters": "AI discoveries are forcing security agencies to accelerate cryptographic transitions by 8 years, shortening the time organizations have to replace P-256 and Ed25519.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "AI discoveries exposed urgent risks in three cryptographic systems, prompting NSA and CISA warnings",
+    "score": -35,
+    "why": "AI discoveries are accelerating the phaseout of widely used cryptographic systems by 8 years.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +48,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T11:23:04Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T17:52:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T17:52:54Z"
 }

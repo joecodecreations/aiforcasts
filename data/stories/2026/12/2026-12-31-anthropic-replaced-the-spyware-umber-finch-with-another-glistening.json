@@ -1,19 +1,25 @@
 {
   "id": "s-c6b54fbaf2c4",
   "slug": "anthropic-replaced-the-spyware-umber-finch-with-another-glistening",
-  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "title": "Reddit post claims Anthropic replaced Umber Finch with Glistening Summit",
   "date": "2026-12-31T01:14:32Z",
   "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "umber finch",
+    "glistening summit",
+    "reddit"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A post on reddit.com claims that Anthropic replaced software described as spyware called Umber Finch with another tool named Glistening Summit.",
+  "key_points": [
+    "A reddit.com post alleges Anthropic swapped out a tool called Umber Finch",
+    "The replacement is named Glistening Summit, according to the post"
+  ],
+  "why_it_matters": "Allegations of surveillance or tracking tools in AI products raise privacy and trust concerns for users.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Report alleges Anthropic replaced one tracking or spyware component with another",
+    "score": -25,
+    "why": "Claims of spyware-like software in AI products point to potential user surveillance and privacy harms.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +40,11 @@
   },
   "importance": 46,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T11:23:04Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T17:52:54Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T17:52:54Z"
 }

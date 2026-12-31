@@ -4,14 +4,19 @@
   "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
   "date": "2026-12-31T16:00:00Z",
   "category": "science",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "mit"
+  ],
+  "summary": "Researchers at MIT created an AI-based method to model how tiny structural flaws affect superconducting magnets, according to MIT News. Those magnets are used to build more compact fusion reactors, and the approach could help produce stronger magnets for fusion energy.",
+  "key_points": [
+    "MIT researchers built an AI simulation for microstructural defects in superconducting magnets",
+    "Superconducting magnets are key components for smaller fusion reactors"
+  ],
+  "why_it_matters": "Better magnet simulations could speed up the design of compact fusion reactors and advance clean energy research.",
   "outlook": {
     "side": "good",
-    "score": 65,
-    "why": "AI accelerates fusion magnet research, advancing clean energy science",
+    "score": 45,
+    "why": "AI-assisted magnet design could help advance smaller, more practical fusion energy reactors.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:53:00Z"
 }

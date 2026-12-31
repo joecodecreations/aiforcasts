@@ -1,20 +1,28 @@
 {
   "id": "s-e2001c438e9a",
   "slug": "washington-s-latest-encryption-warning-names-the-algorithms-companies",
-  "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+  "title": "US agencies name encryption algorithms for companies to replace first",
   "date": "2026-12-31T09:55:57Z",
   "category": "security",
   "tags": [
+    "nsa",
+    "cisa",
+    "nist",
     "anthropic",
-    "openai"
+    "openai",
+    "post-quantum cryptography"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A group of 5 US government agencies, among them the NSA, CISA, and NIST, issued guidance on which cryptographic algorithms businesses should prioritize replacing during the shift to post-quantum cryptography, according to The Decoder. Beyond high-risk targets such as DSA, officials urged rapid retirement of P-256 and Ed25519. The Decoder reports that mathematical work from Anthropic and OpenAI contributed to the warnings.",
+  "key_points": [
+    "The NSA, CISA, and NIST joined other federal agencies to rank encryption replacement priorities",
+    "Officials want organizations to replace DSA along with P-256 and Ed25519 rapidly",
+    "Mathematical findings from Anthropic and OpenAI helped trigger the federal encryption alert"
+  ],
+  "why_it_matters": "AI-driven mathematical advances may accelerate threats to standard encryption, forcing enterprises to migrate to post-quantum cryptography sooner.",
   "outlook": {
-    "side": "good",
-    "score": 30,
-    "why": "Government guidance helps organizations proactively strengthen encryption defenses",
+    "side": "bad",
+    "score": -30,
+    "why": "AI mathematical research is prompting urgent warnings that widely used encryption algorithms need rapid replacement.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +49,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:53:00Z"
 }

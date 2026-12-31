@@ -1,20 +1,26 @@
 {
   "id": "s-74b0ea3faeb5",
   "slug": "frontier-radar-6-thinking-in-the-age-of-its-technological",
-  "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+  "title": "Anthropic mathematician proves Riemann hypothesis with Claude, sparking debate",
   "date": "2026-12-31T13:59:56Z",
   "category": "math",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "riemann hypothesis"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Levent Alpöge, a mathematician at Anthropic, used Claude to prove the Riemann hypothesis, according to The Decoder. Despite the result, Alpöge characterized the milestone as losing a central guiding light. The Decoder's Frontier Radar #6 examines how prompt-driven mathematical proofs are creating a crisis of purpose and raising questions about who can still afford time for independent thought.",
+  "key_points": [
+    "Levent Alpöge of Anthropic used Claude to establish a proof of the Riemann hypothesis",
+    "Alpöge called the result a loss of a central guiding light for his field",
+    "The Decoder notes that prompt-generated proofs follow similar shifts in art and coding",
+    "Frontier Radar #6 asks who will retain the resources to spend time thinking"
+  ],
+  "why_it_matters": "Automating high-level mathematical proofs signals a major capability jump for AI while challenging how researchers define intellectual work and purpose.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Explores AI progress in mathematical reasoning and cognitive capabilities",
+    "score": 55,
+    "why": "Proving the Riemann hypothesis with Claude marks a major mathematical advance despite concerns over human purpose.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +47,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:53:00Z"
 }

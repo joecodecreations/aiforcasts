@@ -1,20 +1,25 @@
 {
   "id": "s-d4e6b146874f",
   "slug": "anthropic-claude-desktop-privacy-class-action-complaint",
-  "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+  "title": "Anthropic Claude Desktop privacy class action complaint",
   "date": "2026-12-31T05:56:02Z",
   "category": "legal",
   "tags": [
     "anthropic",
-    "claude"
+    "claude desktop",
+    "umber finch",
+    "california"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to Hall Attorneys, a 56-page class action names the company Anthropic, PBC under docket 3:26-cv-17205. Submitted on December 30, 2026, the federal case in California's Northern District claims Umber Finch, via Claude Desktop, looked at the machines of certain selected customers who had not first been asked for permission.",
+  "key_points": [
+    "The court filing is 56 pages long",
+    "Umber Finch is accused of checking computers without permission"
+  ],
+  "why_it_matters": "Buyers of Claude Desktop are affected by a suit claiming unasked inspections of some customer computers.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Class action lawsuit alleges privacy violations in Anthropic's Claude Desktop application",
+    "score": -30,
+    "why": "The filing alleges computer inspections through Claude Desktop without customer permission.",
     "by": "ai"
   },
   "sources": [
@@ -45,6 +50,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2026-12-31T23:54:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:54:34Z"
 }

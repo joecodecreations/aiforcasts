@@ -1,17 +1,28 @@
 {
   "id": "s-badcad045c5b",
   "slug": "show-hn-picgrep-ripgrep-for-images-cat-2-on-sofa-dog-ocr-clip",
-  "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+  "title": "Picgrep brings Rust-based image search to terminals and AI agents",
   "date": "2026-12-31T07:55:34Z",
   "category": "open-source",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "picgrep",
+    "rust",
+    "clip",
+    "ocr",
+    "github",
+    "sunmodza"
+  ],
+  "summary": "A GitHub project called Picgrep, published under sunmodza/picgrep, offers a Rust-based tool for searching local image files. Built for both command-line terminals and AI agents, the utility supports queries by object count, spatial layout, OCR text, and CLIP matching.",
+  "key_points": [
+    "Picgrep is written in Rust and hosted on GitHub under sunmodza/picgrep",
+    "The tool searches local images using object queries, layout rules, OCR, and CLIP",
+    "It is designed for use in both terminals and AI agent workflows"
+  ],
+  "why_it_matters": "Local, scriptable image search gives developers and AI agents a faster way to filter visual files directly from the command line.",
   "outlook": {
     "side": "good",
-    "score": 25,
-    "why": "Open-source tool uses OCR and CLIP to enable fast, local image search",
+    "score": 15,
+    "why": "Open-source local tools make image search more accessible for developers and AI agents.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +47,11 @@
   },
   "importance": 36,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:54:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:54:34Z"
 }

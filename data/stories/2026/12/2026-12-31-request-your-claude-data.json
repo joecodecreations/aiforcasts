@@ -1,20 +1,23 @@
 {
   "id": "s-390e8a7e6904",
   "slug": "request-your-claude-data",
-  "title": "Request Your Claude Data",
+  "title": "Tool helps users draft Claude data requests to Anthropic",
   "date": "2026-12-31T04:22:03Z",
   "category": "products",
   "tags": [
-    "claude",
-    "anthropic"
+    "anthropic",
+    "claude"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A site called declauding.org offers a tool that helps Claude users submit formal data requests to Anthropic. According to declauding.org, the tool runs locally on a user's device to draft an email tailored to their location.",
+  "key_points": [
+    "The declauding.org tool generates data-request emails addressed to Anthropic",
+    "Emails are created on the user's device and tailored to where they live"
+  ],
+  "why_it_matters": "Location-aware request tools make it easier for consumers to exercise data privacy rights with AI providers.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "Tool lets users request and inspect their personal data from Claude",
+    "score": 10,
+    "why": "Tools that help users request their personal data support greater transparency and user control.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +42,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:54:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:54:34Z"
 }

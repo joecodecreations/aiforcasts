@@ -1,22 +1,24 @@
 {
   "id": "s-e18599940cbb",
   "slug": "anthropic-also-faced-cyberattack-similar-to-one-that-led-to-googles",
-  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+  "title": "Anthropic says it blocked cyberattack similar to Google Gemini 4 code theft",
   "date": "2026-12-31T08:51:31Z",
   "category": "security",
   "tags": [
     "anthropic",
     "google",
-    "gemini-4",
-    "gemini"
+    "gemini 4"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic reported that it stopped a cyberattack resembling the intrusion that resulted in stolen code from two of Google's Gemini 4 models, according to The Hacker News.",
+  "key_points": [
+    "Anthropic said it fended off a cyberattack targeting the company",
+    "The attempt resembled an earlier breach that stole code from two Google Gemini 4 models"
+  ],
+  "why_it_matters": "Repeated cyberattacks on leading AI labs underscore the high value and security risks surrounding frontier model code.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Targeted cyberattacks on major AI labs threaten model security and intellectual property",
+    "score": -30,
+    "why": "Targeted cyberattacks on major AI labs show growing risks of model code theft.",
     "by": "ai"
   },
   "sources": [
@@ -43,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:53:00Z"
 }

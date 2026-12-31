@@ -1,37 +1,65 @@
 {
   "date": "2026-12-31",
-  "title": "Claude Sift Beacon Evidence leads as Anthropic faces a Claude Desktop privacy lawsuit",
-  "intro": "Claude Sift Beacon Evidence leads the day's open-source coverage. Other reporting examines a Sri Lanka-based group training people to target Britain with AI-generated hate. Meanwhile, a 56-page lawsuit filed in the Northern District of California accuses Anthropic, PBC of using Umber Finch via Claude Desktop to inspect certain customers' computers without permission.",
+  "title": "ChatGPT Desktop sends local Git diffs while Claude Desktop shares chat titles with Sift",
+  "intro": "ChatGPT Desktop version 26.1218.102019 transmits plaintext Git diffs of up to 1 MiB from local machines via codex_turn_diff_event even when users opt out of analytics and training. Separately, Claude Desktop passed plaintext chat titles through a cloaked subdomain to Sift, a third-party tracker. Meanwhile, OpenAI lost more money over 3 months than Anthropic has across its history, with Oracle, NVIDIA and Broadcom tied to the bill.",
   "top": [
+    "s-4ec137916908",
     "s-30ad3e9051d1",
+    "s-c6b54fbaf2c4",
     "s-59a42502f575",
-    "s-390e8a7e6904",
-    "s-d4e6b146874f",
-    "s-5217b11db7ee"
+    "s-c0031e9907d3"
   ],
   "by_category": {
-    "companies": [
-      "s-59a42502f575"
+    "models": [
+      "s-fd82ef929fc6",
+      "s-f198a53ac9f7"
     ],
-    "legal": [
-      "s-d4e6b146874f"
+    "companies": [
+      "s-c0031e9907d3",
+      "s-f0f5e73fa2f2"
+    ],
+    "math": [
+      "s-74b0ea3faeb5"
+    ],
+    "biology": [
+      "s-99c9be6c8bf6",
+      "s-198b7699f6be"
+    ],
+    "science": [
+      "s-906af0ccad1a"
+    ],
+    "security": [
+      "s-c6b54fbaf2c4",
+      "s-d5dcffe004b1",
+      "s-e18599940cbb",
+      "s-e2001c438e9a"
+    ],
+    "hacking": [
+      "s-928245ecb2eb"
     ],
     "policy": [
       "s-5217b11db7ee"
     ],
     "open-source": [
-      "s-30ad3e9051d1",
-      "s-badcad045c5b"
+      "s-30ad3e9051d1"
+    ],
+    "safety": [
+      "s-19fe9ed6aa44"
     ],
     "products": [
-      "s-390e8a7e6904"
+      "s-4ec137916908",
+      "s-6f655316353f"
+    ],
+    "society": [
+      "s-59a42502f575",
+      "s-9e0dc98209db"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-31T17:53:46Z",
+    "at": "2026-12-31T23:55:27Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-31T17:53:46Z"
+  "updated": "2026-12-31T23:55:27Z"
 }

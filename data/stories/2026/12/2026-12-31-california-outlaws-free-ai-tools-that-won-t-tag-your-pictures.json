@@ -1,17 +1,22 @@
 {
   "id": "s-5217b11db7ee",
   "slug": "california-outlaws-free-ai-tools-that-won-t-tag-your-pictures",
-  "title": "California outlaws free AI tools that won't tag your pictures",
+  "title": "California bans free AI tools that do not tag generated images",
   "date": "2026-12-31T08:00:01Z",
   "category": "policy",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "california"
+  ],
+  "summary": "California has outlawed free AI tools that fail to tag generated images, according to Reclaim The Net. Lawmakers passed the measure despite warnings that taking a screenshot can strip tags from fake images and that authentic photos can mistakenly receive them.",
+  "key_points": [
+    "California outlawed free AI tools that do not add tags to images",
+    "Critics warned lawmakers that screenshots can remove tags and real photos can be mislabeled"
+  ],
+  "why_it_matters": "State-level tagging mandates force AI toolmakers to add watermarking features even when technical limits make enforcement unreliable.",
   "outlook": {
     "side": "bad",
-    "score": -15,
-    "why": "State law restricts free AI image tools that lack mandatory tagging, limiting open access",
+    "score": -10,
+    "why": "Mandating flawed image-tagging rules could restrict free AI tools without reliably stopping fake media.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +41,11 @@
   },
   "importance": 38,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:53:00Z"
 }

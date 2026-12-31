@@ -1,19 +1,25 @@
 {
   "id": "s-6f655316353f",
   "slug": "changing-one-word-flips-ai-detector-pangram-s-verdict-from-100-percent",
-  "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+  "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
   "date": "2026-12-31T12:33:29Z",
-  "category": "legal",
+  "category": "products",
   "tags": [
-    "claude"
+    "pangram",
+    "max spero",
+    "claude",
+    "chrome"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Swapping the word Claude for Chrome in a single post caused the AI detector Pangram to change its assessment from 100% AI to 100% human, according to The Decoder. CEO Max Spero said the company is working on updates, though the system remains a black box even to its developers.",
+  "key_points": [
+    "Changing Claude to Chrome in one post reversed Pangram's classification from 100% AI to 100% human",
+    "Pangram CEO Max Spero said improvements are underway despite the tool remaining a black box"
+  ],
+  "why_it_matters": "Fragile AI detection tools risk misclassifying human or machine-written text for schools, publishers, and organizations relying on them.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Brittle AI detection tools risk false accusations and unreliable verification",
+    "score": -15,
+    "why": "Unreliable, opaque AI detectors can produce false accusations and undermine trust in content verification.",
     "by": "ai"
   },
   "sources": [
@@ -36,6 +42,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T17:22:35Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2026-12-31T23:53:00Z",
+    "version": "summ-v1"
+  },
+  "updated": "2026-12-31T23:53:00Z"
 }

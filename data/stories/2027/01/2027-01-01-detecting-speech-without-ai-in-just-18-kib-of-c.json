@@ -1,0 +1,32 @@
+{
+  "id": "s-16424d3f7c68",
+  "slug": "detecting-speech-without-ai-in-just-18-kib-of-c",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "date": "2027-01-01T20:54:03Z",
+  "category": "research",
+  "tags": [],
+  "summary": null,
+  "key_points": [],
+  "why_it_matters": null,
+  "outlook": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2612.49265",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "publisher": "arXiv",
+      "date": "2027-01-01T20:54:03Z"
+    }
+  ],
+  "image": null,
+  "signals": {
+    "hn_id": "51152038",
+    "hn_points": 79,
+    "hn_comments": 19,
+    "feed_ids": [],
+    "description": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532…"
+  },
+  "importance": 31,
+  "origin": "hn",
+  "ai": null,
+  "updated": "2027-01-01T23:22:53Z"
+}

@@ -1,20 +1,25 @@
 {
   "id": "s-fd82ef929fc6",
   "slug": "good-enough-local-inference-on-mac",
-  "title": "\"Good Enough\" Local Inference on Mac",
+  "title": "Local Qwen 3.6 inference called good enough on a Mac",
   "date": "2026-12-31T14:04:36Z",
-  "category": "models",
+  "category": "products",
   "tags": [
-    "qwen3.6",
-    "qwen"
+    "qwen",
+    "qwen-3.6",
+    "splash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Nightwatch Cybersecurity says recent gains in models and runtimes make local inference workable on a consumer Mac. The setup is Splash desktop on an M4 CPU with 24 GB of RAM, using Qwen 3.6 and the Pi harness.",
+  "key_points": [
+    "Runs on a consumer Mac with an M4 CPU and 24 GB RAM",
+    "Uses Splash desktop, Qwen 3.6, and the Pi harness",
+    "Nightwatch Cybersecurity calls that local setup good enough"
+  ],
+  "why_it_matters": "People can run Qwen 3.6 locally on a consumer Mac with 24 GB of RAM.",
   "outlook": {
     "side": "good",
-    "score": 35,
-    "why": "Viable local inference on consumer hardware expands private, accessible AI",
+    "score": 20,
+    "why": "Qwen 3.6 runs locally on ordinary Mac hardware",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 41,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-01T11:56:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:56:19Z"
 }

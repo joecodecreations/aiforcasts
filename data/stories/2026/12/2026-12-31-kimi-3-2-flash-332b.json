@@ -5,15 +5,19 @@
   "date": "2026-12-31T13:13:51Z",
   "category": "models",
   "tags": [
-    "kimi"
+    "kimi",
+    "kimi-3.2-flash"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a post on X, Kimi 3.2 Flash appears with a 332B label. The post pairs the name Kimi 3.2 Flash with that 332B figure.",
+  "key_points": [
+    "A post on X names Kimi 3.2 Flash",
+    "The name is shown with a 332B label"
+  ],
+  "why_it_matters": "Builders tracking model names can record Kimi 3.2 Flash at the 332B mark.",
   "outlook": {
     "side": "good",
-    "score": 15,
-    "why": "New large model release expands available AI capabilities",
+    "score": 10,
+    "why": "A named 332B model, Kimi 3.2 Flash, appears",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-01T11:56:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:56:19Z"
 }

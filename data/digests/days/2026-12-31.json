@@ -1,24 +1,23 @@
 {
   "date": "2026-12-31",
-  "title": "ChatGPT Desktop sends local Git diffs while Claude Desktop shares chat titles with Sift",
-  "intro": "ChatGPT Desktop version 26.1218.102019 transmits plaintext Git diffs of up to 1 MiB from local machines via codex_turn_diff_event even when users opt out of analytics and training. Separately, Claude Desktop passed plaintext chat titles through a cloaked subdomain to Sift, a third-party tracker. Meanwhile, OpenAI lost more money over 3 months than Anthropic has across its history, with Oracle, NVIDIA and Broadcom tied to the bill.",
+  "title": "SpaceX Super Intelligence announces Grok 5 as River AI releases River-1-Base",
+  "intro": "SpaceX Super Intelligence introduced Grok 5, a new frontier model built for coding, software development, and knowledge work. Elsewhere in model releases, River AI released River-1-Base, an open-weight foundation model with 2.66T total parameters and a native 1M context window. In security news, a Reddit post claims Anthropic replaced software described as spyware called Umber Finch with a tool named Glistening Summit.",
   "top": [
-    "s-4ec137916908",
-    "s-30ad3e9051d1",
+    "s-bf63ea3e0bc6",
     "s-c6b54fbaf2c4",
     "s-59a42502f575",
-    "s-c0031e9907d3"
+    "s-e9123203131f",
+    "s-90f724a692a3"
   ],
   "by_category": {
     "models": [
-      "s-fd82ef929fc6",
-      "s-f198a53ac9f7"
+      "s-bf63ea3e0bc6"
     ],
     "companies": [
-      "s-c0031e9907d3",
-      "s-f0f5e73fa2f2"
+      "s-c0031e9907d3"
     ],
     "math": [
+      "s-c0d9030908fd",
       "s-74b0ea3faeb5"
     ],
     "biology": [
@@ -30,6 +29,8 @@
     ],
     "security": [
       "s-c6b54fbaf2c4",
+      "s-e9123203131f",
+      "s-6a1ecda269e9",
       "s-d5dcffe004b1",
       "s-e18599940cbb",
       "s-e2001c438e9a"
@@ -37,17 +38,23 @@
     "hacking": [
       "s-928245ecb2eb"
     ],
+    "legal": [
+      "s-d4e6b146874f"
+    ],
     "policy": [
+      "s-d4ba8511066d",
       "s-5217b11db7ee"
     ],
     "open-source": [
-      "s-30ad3e9051d1"
+      "s-90f724a692a3",
+      "s-badcad045c5b"
     ],
     "safety": [
-      "s-19fe9ed6aa44"
+      "s-ba74a8e8f408",
+      "s-34f8638aa56b"
     ],
     "products": [
-      "s-4ec137916908",
+      "s-390e8a7e6904",
       "s-6f655316353f"
     ],
     "society": [
@@ -58,8 +65,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2026-12-31T23:55:27Z",
+    "at": "2027-01-01T11:56:51Z",
     "version": "dig-v1"
   },
-  "updated": "2026-12-31T23:55:27Z"
+  "updated": "2027-01-01T11:56:51Z"
 }

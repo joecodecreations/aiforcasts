@@ -3,17 +3,21 @@
   "slug": "chatgpt-desktop-uploads-local-code-with-training-and-analytics-off",
   "title": "ChatGPT Desktop uploads local code with training and analytics off",
   "date": "2026-12-31T15:01:25Z",
-  "category": "products",
+  "category": "security",
   "tags": [
-    "chatgpt"
+    "chatgpt",
+    "chatgpt-desktop"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Mooth says version 26.1218.102019 of ChatGPT Desktop keeps transmitting Git diffs from the local machine after training and analytics have been switched off. Those transmissions are plain text and can reach 1 MiB, using the event codex_turn_diff_event.",
+  "key_points": [
+    "Privacy settings for training and analytics do not block the upload",
+    "Readable Git diffs of up to 1 MiB travel in codex_turn_diff_event"
+  ],
+  "why_it_matters": "Developers using ChatGPT Desktop can have local code sent out even after they refuse training and analytics.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Uploading local code despite privacy opt-outs undermines user trust and security",
+    "score": -45,
+    "why": "Local Git text is still transmitted after training and analytics are turned off",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 53,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-01T11:56:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:56:19Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "s-c0031e9907d3",
   "slug": "openai-lost-more-money-in-3-months-than-anthropic-has-in-its-history",
-  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "title": "OpenAI lost more money in 3 months than Anthropic has in its history",
   "date": "2026-12-31T15:09:24Z",
   "category": "companies",
   "tags": [
@@ -11,13 +11,17 @@
     "nvidia",
     "broadcom"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to 24/7 Wall St., OpenAI lost more money over a 3-month period than Anthropic has lost across its entire history. The report notes that OpenAI, which remains private, is spending at a rate public investors have not previously had to value, with Oracle, NVIDIA, and Broadcom linked to those costs. Meanwhile, its publicly traded rival Anthropic illustrates the widening financial gap between the two companies.",
+  "key_points": [
+    "24/7 Wall St. reports OpenAI's 3-month losses exceeded Anthropic's total historical losses",
+    "Oracle, NVIDIA, and Broadcom are tied to OpenAI's heavy spending",
+    "Anthropic's public-market disclosures highlight the widening financial gap with private rival OpenAI"
+  ],
+  "why_it_matters": "Steep losses at leading AI labs test the sustainability of heavy infrastructure spending across chipmakers and cloud partners.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Extreme financial losses highlight unsustainable AI spending and reckless racing",
+    "score": -10,
+    "why": "Heavy financial losses and concentrated infrastructure spending create economic fragility across the AI industry.",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +46,11 @@
   },
   "importance": 42,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:52:55Z"
 }

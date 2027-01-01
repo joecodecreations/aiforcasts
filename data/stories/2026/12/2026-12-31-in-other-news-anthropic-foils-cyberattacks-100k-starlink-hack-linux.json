@@ -1,20 +1,26 @@
 {
   "id": "s-a57d61eef96b",
   "slug": "in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux",
-  "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+  "title": "Anthropic reports failed hacks, $100,000 Starlink reward, Linux backdoor",
   "date": "2026-12-31T10:47:21Z",
   "category": "security",
   "tags": [
     "anthropic",
-    "google"
+    "starlink",
+    "google",
+    "linux"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SecurityWeek reports that Anthropic has confirmed hacking attempts that failed. The same report says researchers were paid $100,000 after hacking a Starlink terminal, and that Google found a backdoor in Linux.",
+  "key_points": [
+    "Anthropic confirmed hacking attempts that failed",
+    "Researchers were paid $100,000 for a Starlink terminal hack",
+    "Google found a backdoor in Linux"
+  ],
+  "why_it_matters": "Security teams can note failed hacks Anthropic confirmed, a $100,000 Starlink hack, and a Linux backdoor.",
   "outlook": {
-    "side": "good",
-    "score": 20,
-    "why": "AI lab foiling cyberattacks highlights defensive security gains alongside ongoing cyber threats",
+    "side": "bad",
+    "score": -20,
+    "why": "Anthropic confirmed failed hacks, beside a Starlink breach and Linux backdoor",
     "by": "ai"
   },
   "sources": [
@@ -42,6 +48,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-01T11:56:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:56:19Z"
 }

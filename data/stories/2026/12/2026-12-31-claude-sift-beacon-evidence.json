@@ -1,19 +1,25 @@
 {
   "id": "s-30ad3e9051d1",
   "slug": "claude-sift-beacon-evidence",
-  "title": "Claude Sift Beacon Evidence",
+  "title": "Claude Desktop sent plaintext chat titles to Sift",
   "date": "2026-12-31T08:50:46Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "claude"
+    "claude",
+    "claude-desktop",
+    "sift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a GitHub report, Claude Desktop sent chat titles in plaintext to Sift, a third-party tracker. The titles went out through a subdomain that was cloaked.",
+  "key_points": [
+    "Claude Desktop sent chat titles to Sift in plaintext",
+    "Sift is a third-party tracker",
+    "Delivery used a cloaked subdomain"
+  ],
+  "why_it_matters": "Claude Desktop users can have chat titles reach a third-party tracker in plaintext.",
   "outlook": {
     "side": "bad",
-    "score": -25,
-    "why": "Report examines evidence of tracking beacon behavior in Claude software",
+    "score": -50,
+    "why": "Plaintext chat titles went to third-party tracker Sift",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 52,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-01T11:56:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:56:19Z"
 }

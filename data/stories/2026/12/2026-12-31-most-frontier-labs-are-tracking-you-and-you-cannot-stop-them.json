@@ -1,17 +1,20 @@
 {
   "id": "s-e9123203131f",
   "slug": "most-frontier-labs-are-tracking-you-and-you-cannot-stop-them",
-  "title": "Most frontier labs are tracking you, and you cannot stop them",
+  "title": "Report claims most frontier AI labs track users without an opt-out",
   "date": "2026-12-31T17:22:05Z",
-  "category": "companies",
+  "category": "security",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to awfulaitools.com, most frontier AI labs are tracking their users. The report states that users have no way to stop the tracking.",
+  "key_points": [
+    "A report from awfulaitools.com alleges that most frontier AI labs track users",
+    "The report claims users cannot opt out of or stop this tracking"
+  ],
+  "why_it_matters": "Unavoidable user tracking across major AI labs creates privacy risks for individuals and organizations sharing sensitive prompts.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Unavoidable user tracking across most frontier AI labs points toward pervasive surveillance and loss of privacy",
+    "score": -35,
+    "why": "Widespread user tracking without an opt-out weakens privacy and increases surveillance risks.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 45,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:52:55Z"
 }

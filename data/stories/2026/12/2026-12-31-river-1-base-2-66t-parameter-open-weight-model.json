@@ -3,19 +3,24 @@
   "slug": "river-1-base-2-66t-parameter-open-weight-model",
   "title": "River-1-Base: 2.66T-parameter open-weight model",
   "date": "2026-12-31T18:35:42Z",
-  "category": "models",
+  "category": "open-source",
   "tags": [
-    "open-weights",
+    "river ai",
+    "river-1-base",
     "nvidia",
-    "blackwell"
+    "gb300"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "River AI released River-1-Base, an open-weight foundation model with 2.66T total parameters and 52.8B active parameters, according to the company. The model features 50.4x sparsity and supports a native 1M context window. Pretraining used 15.42T tokens and reached 57.3% MFU on 2,304 NVIDIA GB300 GPUs.",
+  "key_points": [
+    "Active parameter count sits at 52.8B out of 2.66T total, giving 50.4x sparsity",
+    "Native context length reaches 1M tokens for the open-weight release",
+    "Training ran on 2,304 NVIDIA GB300 GPUs with 57.3% MFU over 15.42T tokens"
+  ],
+  "why_it_matters": "Open-weight access to a sparse, 2.66T-parameter model with a 1M context window gives developers another large foundation model they can inspect and deploy.",
   "outlook": {
     "side": "good",
-    "score": 45,
-    "why": "Releasing a 2.66-trillion-parameter open-weight model expands access to frontier-scale AI",
+    "score": 20,
+    "why": "Open-weight access to a large, sparse model expands availability for developers and researchers.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +45,11 @@
   },
   "importance": 44,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:52:55Z"
 }

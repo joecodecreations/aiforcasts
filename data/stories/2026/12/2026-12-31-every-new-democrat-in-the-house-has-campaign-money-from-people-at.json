@@ -1,19 +1,27 @@
 {
   "id": "s-d4ba8511066d",
   "slug": "every-new-democrat-in-the-house-has-campaign-money-from-people-at",
-  "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+  "title": "Public records link Anthropic donors to every new House Democrat",
   "date": "2026-12-31T19:00:34Z",
-  "category": "open-source",
+  "category": "policy",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "congress",
+    "house",
+    "github",
+    "kevinnbass"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub repository published by kevinnbass compiles public records tracking political donations and networks tied to Anthropic across Congress and state governments. According to the project, every new Democrat in the House has received campaign contributions from people at Anthropic. The repository includes data, code, verification checks, and an audit record.",
+  "key_points": [
+    "A GitHub project by kevinnbass tracks Anthropic-linked political donations using public records",
+    "The project reports that every new House Democrat received campaign money from Anthropic personnel",
+    "The repository publishes its underlying data, code, checks, and audit record"
+  ],
+  "why_it_matters": "Public tracking of AI industry campaign donations gives voters and policymakers clearer visibility into how major labs engage with lawmakers.",
   "outlook": {
     "side": "bad",
-    "score": -35,
-    "why": "Broad campaign funding from a frontier AI lab's personnel signals growing political influence and concentration of power",
+    "score": -10,
+    "why": "Widespread political donations from major AI labs can raise concerns about concentrated influence over regulation.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +46,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T11:52:55Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:52:55Z"
 }

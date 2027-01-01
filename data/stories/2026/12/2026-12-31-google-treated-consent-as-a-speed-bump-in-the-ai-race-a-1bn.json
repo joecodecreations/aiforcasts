@@ -1,20 +1,24 @@
 {
   "id": "s-26cf138d18d0",
   "slug": "google-treated-consent-as-a-speed-bump-in-the-ai-race-a-1bn",
-  "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+  "title": "Google treated consent as a speed bump, a $1 billion miscalculation",
   "date": "2026-12-31T12:00:49Z",
   "category": "companies",
   "tags": [
     "google",
     "gemini"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Guardian reports that Google treated user consent as a speed bump while trying to move Gemini out of an underdog spot. In that rush, the company overrode users' consent, and The Guardian calls the result a $1 billion miscalculation.",
+  "key_points": [
+    "Google overrode users' consent while pushing Gemini",
+    "Gemini was described as being in an underdog position",
+    "The Guardian calls the outcome a $1 billion miscalculation"
+  ],
+  "why_it_matters": "People's consent was overridden as Google tried to lift Gemini, a $1 billion miscalculation.",
   "outlook": {
     "side": "bad",
     "score": -55,
-    "why": "Bypassing user consent to move faster in the AI race reflects reckless racing and privacy harm",
+    "why": "Google overrode user consent while pushing Gemini",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 49,
   "origin": "rss",
-  "ai": null,
-  "updated": "2026-12-31T23:22:31Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-01T11:56:19Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T11:56:19Z"
 }

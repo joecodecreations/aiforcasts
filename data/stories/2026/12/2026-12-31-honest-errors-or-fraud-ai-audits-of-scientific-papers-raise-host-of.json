@@ -1,17 +1,20 @@
 {
   "id": "s-6a1ecda269e9",
   "slug": "honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of",
-  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "title": "AI audits of papers raise questions on errors versus fraud",
   "date": "2026-12-31T22:05:10Z",
-  "category": "security",
+  "category": "research",
   "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "On December 31, 2026, Science reported that scientific papers are being audited with AI, prompting questions over honest errors and fraud.",
+  "key_points": [
+    "Science published the report on December 31, 2026",
+    "The subject is AI audits of scientific papers and fraud or error"
+  ],
+  "why_it_matters": "Scientists whose papers face AI audits now have questions about error versus fraud.",
   "outlook": {
-    "side": "good",
-    "score": 20,
-    "why": "AI audits of scientific papers can catch errors and strengthen research integrity despite interpretation questions",
+    "side": "bad",
+    "score": -10,
+    "why": "The story leaves open whether AI paper audits show error or fraud",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +35,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-01T11:23:24Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-01T17:53:32Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T17:53:32Z"
 }

@@ -1,17 +1,24 @@
 {
   "id": "s-888326b900ea",
   "slug": "threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-and",
-  "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+  "title": "ThreatsDay roundup covers AI-run ransomware, FBI data breach, and OpenSSH fixes",
   "date": "2027-01-01T02:03:26Z",
   "category": "security",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "the hacker news",
+    "fbi",
+    "openssh"
+  ],
+  "summary": "The Hacker News published its weekly ThreatsDay roundup, highlighting AI-run ransomware alongside an FBI data breach and record OpenSSH bug fixes. The edition also covers a $36 million crypto heist and 17 additional security stories.",
+  "key_points": [
+    "The Hacker News ThreatsDay roundup features reporting on AI-run ransomware",
+    "The briefing also covers an FBI data breach, record OpenSSH fixes, and a $36 million crypto heist"
+  ],
+  "why_it_matters": "The appearance of AI-linked ransomware in weekly threat briefings shows attackers are incorporating AI into active cybercrime.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Reports AI-run ransomware alongside major breaches, illustrating AI-powered cyberattacks",
+    "score": -30,
+    "why": "AI-run ransomware appearing alongside major breaches points to growing AI-assisted cyber threats.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +45,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T11:23:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T17:52:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T17:52:49Z"
 }

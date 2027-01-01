@@ -1,19 +1,22 @@
 {
   "date": "2026-12-31",
-  "title": "SpaceX Super Intelligence announces Grok 5 as River AI releases River-1-Base",
-  "intro": "SpaceX Super Intelligence introduced Grok 5, a new frontier model built for coding, software development, and knowledge work. Elsewhere in model releases, River AI released River-1-Base, an open-weight foundation model with 2.66T total parameters and a native 1M context window. In security news, a Reddit post claims Anthropic replaced software described as spyware called Umber Finch with a tool named Glistening Summit.",
+  "title": "Grok 5 and River-1-Base launch as ChatGPT Desktop faces code upload scrutiny",
+  "intro": "Grok 5 and River-1-Base arrived from separate labs, with SpaceX Super Intelligence aiming its new model at software development and coding. In security news, reports showed ChatGPT Desktop uploading local Git diffs up to 1 MiB after users disabled training and analytics, while Claude Desktop exposed unencrypted conversation titles to the tracker Sift. Separate coverage also detailed Google overriding user consent while pushing Gemini, calling the move a $1 billion miscalculation.",
   "top": [
-    "s-bf63ea3e0bc6",
-    "s-c6b54fbaf2c4",
-    "s-59a42502f575",
-    "s-e9123203131f",
-    "s-90f724a692a3"
+    "s-8b75178096b7",
+    "s-4ec137916908",
+    "s-30ad3e9051d1",
+    "s-26cf138d18d0",
+    "s-bf63ea3e0bc6"
   ],
   "by_category": {
     "models": [
-      "s-bf63ea3e0bc6"
+      "s-8b75178096b7",
+      "s-bf63ea3e0bc6",
+      "s-f198a53ac9f7"
     ],
     "companies": [
+      "s-26cf138d18d0",
       "s-c0031e9907d3"
     ],
     "math": [
@@ -28,12 +31,14 @@
       "s-906af0ccad1a"
     ],
     "security": [
+      "s-4ec137916908",
+      "s-30ad3e9051d1",
       "s-c6b54fbaf2c4",
       "s-e9123203131f",
-      "s-6a1ecda269e9",
       "s-d5dcffe004b1",
       "s-e18599940cbb",
-      "s-e2001c438e9a"
+      "s-e2001c438e9a",
+      "s-a57d61eef96b"
     ],
     "hacking": [
       "s-928245ecb2eb"
@@ -47,13 +52,16 @@
     ],
     "open-source": [
       "s-90f724a692a3",
-      "s-badcad045c5b"
+      "s-badcad045c5b",
+      "s-f0f5e73fa2f2"
     ],
     "safety": [
       "s-ba74a8e8f408",
+      "s-19fe9ed6aa44",
       "s-34f8638aa56b"
     ],
     "products": [
+      "s-fd82ef929fc6",
       "s-390e8a7e6904",
       "s-6f655316353f"
     ],
@@ -65,8 +73,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2027-01-01T11:56:51Z",
+    "at": "2027-01-01T17:54:58Z",
     "version": "dig-v1"
   },
-  "updated": "2027-01-01T11:56:51Z"
+  "updated": "2027-01-01T17:54:58Z"
 }

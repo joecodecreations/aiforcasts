@@ -5,15 +5,20 @@
   "date": "2027-01-01T02:25:31Z",
   "category": "security",
   "tags": [
-    "claude"
+    "anthropic",
+    "claude",
+    "sift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "In an announcement from Anthropic, the company reported that chat titles and location data were mistakenly shared with a fraud prevention provider. The notice references an ongoing thread titled Claude Sift Beacon Evidence.",
+  "key_points": [
+    "Anthropic reported that chat titles and location data were mistakenly sent to a fraud prevention provider",
+    "The disclosure points to an ongoing thread titled Claude Sift Beacon Evidence"
+  ],
+  "why_it_matters": "Unintended sharing of chat titles and location data underscores privacy risks when AI platforms integrate external fraud prevention tools.",
   "outlook": {
     "side": "bad",
-    "score": -40,
-    "why": "Erroneous sharing of user chat titles and location data with a third party exposes sensitive personal information",
+    "score": -30,
+    "why": "Mistakenly sharing user chat titles and location data with an outside provider reflects a privacy failure.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +39,11 @@
   },
   "importance": 43,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-01T11:23:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T17:52:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T17:52:49Z"
 }

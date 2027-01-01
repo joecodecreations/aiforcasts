@@ -6,15 +6,20 @@
   "category": "security",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "sift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to The Decoder, Anthropic has reported a second data leak affecting Claude, this time involving the fraud detection vendor Sift. The incident, which originated in summer 2024, exposed page URLs alongside the titles of chats, projects, and artifacts. Full user prompts or search terms may also have been inadvertently sent to Sift.",
+  "key_points": [
+    "Anthropic reported a second data leak involving Claude and fraud detection vendor Sift",
+    "The exposure dates to summer 2024 and included page URLs plus chat, project, and artifact titles",
+    "Full prompts or search terms may have been inadvertently shared with Sift"
+  ],
+  "why_it_matters": "Accidental data sharing with third-party vendors raises privacy concerns for users and organizations relying on Claude for sensitive work.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "A second Claude data leak through a third-party vendor highlights recurring privacy and data-handling failures",
+    "score": -35,
+    "why": "Accidental exposure of user chat metadata and possible prompts to a third party highlights AI privacy risks.",
     "by": "ai"
   },
   "sources": [
@@ -37,6 +42,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T11:23:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T17:52:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T17:52:49Z"
 }

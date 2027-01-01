@@ -1,17 +1,23 @@
 {
   "id": "s-a23dc080920b",
   "slug": "becoming-an-ai-hacker-and-breaking-the-frontier",
-  "title": "Becoming an AI Hacker and Breaking the Frontier",
+  "title": "Security researcher shares Prompt2Pwn keynote on AI hacking and breaking agents",
   "date": "2027-01-01T02:22:22Z",
   "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "embrace the red",
+    "prompt2pwn"
+  ],
+  "summary": "A post on Embrace The Red discusses a November keynote delivered at Prompt2Pwn on becoming an AI hacker. The talk covered the author's path into hacking, the use of AI in security research, and lessons from breaking AI-powered agents.",
+  "key_points": [
+    "Embrace The Red published a post about a November keynote given at Prompt2Pwn",
+    "The talk covered using AI for security research and lessons from breaking AI-powered agents"
+  ],
+  "why_it_matters": "Sharing lessons from breaking AI agents helps security teams understand real-world vulnerabilities in agent-based systems.",
   "outlook": {
-    "side": "bad",
-    "score": -20,
-    "why": "Focuses on offensive techniques for hacking and breaking frontier AI systems",
+    "side": "good",
+    "score": 10,
+    "why": "Security researchers publicly sharing lessons from testing AI agents helps strengthen defenses against exploits.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T11:23:24Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T17:52:49Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T17:52:49Z"
 }

@@ -1,19 +1,23 @@
 {
   "id": "s-0196a0ab860b",
   "slug": "anthropic-says-it-sent-2-years-of-user-data-to-outside-firm",
-  "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+  "title": "Anthropic says it sent 2 years of user data to outside firm",
   "date": "2027-01-01T06:52:09Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "sift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic notified some users by email that it unintentionally sent 2 years of user data to an outside company, according to Business Insider. The recipient was Sift, a third-party vendor Anthropic uses for fraud and fake-account detection.",
+  "key_points": [
+    "Anthropic emailed affected users about an unintentional 2-year data transfer",
+    "The user data was sent to Sift, a vendor used to detect fake accounts and fraud"
+  ],
+  "why_it_matters": "Unintentional long-term data transfers to third-party vendors highlight ongoing privacy and data-handling risks at major AI labs.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Anthropic disclosed sending two years of user data to an outside firm, raising data privacy and governance concerns",
+    "score": -35,
+    "why": "Unintentionally sending 2 years of user data to an external vendor points to weak data-privacy safeguards.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +42,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-01T17:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T23:52:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T23:52:34Z"
 }

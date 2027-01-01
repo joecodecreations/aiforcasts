@@ -5,15 +5,21 @@
   "date": "2027-01-01T14:11:33Z",
   "category": "policy",
   "tags": [
-    "china"
+    "china",
+    "beijing",
+    "us"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "China has proposed draft legislation that would grant Beijing the authority to shut down runaway AI systems, according to The Guardian. The proposal has raised hopes for a US safety pact, though it does not include mandatory independent safety testing.",
+  "key_points": [
+    "Proposed Chinese legislation would let Beijing shut down runaway AI systems",
+    "The draft law omits a requirement for mandatory independent safety testing",
+    "The proposal has raised hopes for a potential AI safety pact with the US"
+  ],
+  "why_it_matters": "Formal shutdown powers in China could advance international AI safety coordination, though the lack of required independent testing leaves oversight gaps.",
   "outlook": {
     "side": "good",
-    "score": 55,
-    "why": "Proposed Chinese legislation targets runaway AI risks and raises prospects for a US-China AI safety pact",
+    "score": 25,
+    "why": "Government shutdown powers and possible US-China safety cooperation point toward stronger oversight of AI risks.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +46,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T17:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T23:52:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T23:52:34Z"
 }

@@ -1,20 +1,20 @@
 {
   "month": "2027-01",
-  "title": "Data leaks at OpenAI and Anthropic lead January 2027 alongside new AI rules",
-  "intro": "January 2027 centered on privacy failures at major AI labs, as both Anthropic and OpenAI disclosed unintended data transfers. Anthropic reported that it mistakenly sent user records spanning 2 years, including chat titles, project names, and location details, to fraud detection firm Sift in an issue dating back to summer 2024. Meanwhile, OpenAI disabled a feature in its ChatGPT and Codex desktop app after reports showed it transmitted raw Git diffs and unredacted workspace data to analytics servers even when users opted out. Beyond privacy, security concerns grew around AI-run ransomware and agent-breaking techniques shared at Prompt2Pwn. On the technical front, PathGuided researchers showed that 3 low-cost models using runtime guidance beat Claude Opus 5.5 in 28 programming tests, lifting average completion by 18.5 percentage points, though without statistical significance. Lawmakers and courts also increased pressure, with China drafting shutdown powers for runaway systems, new 2027 tech laws taking effect, and dozens of 2026 chatbot harm lawsuits shaping debates over executive accountability, robotics, and healthcare.",
+  "title": "Data leaks at OpenAI and Anthropic lead January 2027 as new laws take effect",
+  "intro": "Privacy and security disclosures dominated January 2027 after both OpenAI and Anthropic reported unintended data sharing. Reports showed that OpenAI's desktop app for ChatGPT and Codex transmitted raw Git diffs and about 1 megabyte of unredacted plain-text local code per chat turn even when users disabled analytics, before OpenAI turned off the feature. Anthropic disclosed that it mistakenly sent 2 years of user data, including chat titles, location data, page URLs, project and artifact titles, and possibly full prompts or search terms, to fraud detection vendor Sift. In model benchmarks, 3 low-cost models using runtime guidance outperformed Claude Opus 5.5 across 28 coding tasks, lifting average completion by 18.5 percentage points without reaching statistical significance. Elsewhere, new technology laws took effect in 2027, China proposed draft legislation to shut down runaway AI systems, and reports highlighted dozens of 2026 chatbot lawsuits, AI-run ransomware, physical AI slowdown signs, and 2027 health diagnostics outlooks.",
   "themes": [
     {
-      "name": "Data leaks and privacy failures",
+      "name": "Data leaks at Anthropic and OpenAI",
       "story_ids": [
         "s-32cc0a7aa8e2",
-        "s-ff673f04982c",
         "s-339c32c64d93",
         "s-0196a0ab860b",
-        "s-48810b28faad"
+        "s-48810b28faad",
+        "s-ff673f04982c"
       ]
     },
     {
-      "name": "Policy, lawsuits, and oversight",
+      "name": "Policy, lawsuits, and AI oversight",
       "story_ids": [
         "s-c2b8e074d078",
         "s-1f48316b6bed",
@@ -22,18 +22,23 @@
       ]
     },
     {
-      "name": "Security threats and agent hacking",
+      "name": "Security threats and AI hacking",
       "story_ids": [
         "s-a23dc080920b",
         "s-888326b900ea"
       ]
     },
     {
-      "name": "Industry culture and sector outlooks",
+      "name": "Industry criticism and shifting expectations",
       "story_ids": [
         "s-c988cf4f6af0",
-        "s-fa35ced1d3e0",
         "s-0d418c92aa20",
+        "s-fa35ced1d3e0"
+      ]
+    },
+    {
+      "name": "Models, robotics, and health outlooks",
+      "story_ids": [
         "s-7096ae37dff8",
         "s-2db4ff0ac49d",
         "s-5085c481458e"
@@ -42,10 +47,10 @@
   ],
   "top": [
     "s-32cc0a7aa8e2",
-    "s-339c32c64d93",
     "s-c988cf4f6af0",
-    "s-fa35ced1d3e0",
+    "s-339c32c64d93",
     "s-0d418c92aa20",
+    "s-fa35ced1d3e0",
     "s-7096ae37dff8",
     "s-0196a0ab860b",
     "s-a23dc080920b",
@@ -55,8 +60,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2027-01-01T17:55:56Z",
+    "at": "2027-01-01T23:54:09Z",
     "version": "dig-v1"
   },
-  "updated": "2027-01-01T17:55:56Z"
+  "updated": "2027-01-01T23:54:09Z"
 }

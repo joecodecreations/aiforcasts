@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "title": "Grok 5 and River-1-Base launch as ChatGPT Desktop faces code upload scrutiny",
-  "intro": "Grok 5 and River-1-Base arrived from separate labs, with SpaceX Super Intelligence aiming its new model at software development and coding. In security news, reports showed ChatGPT Desktop uploading local Git diffs up to 1 MiB after users disabled training and analytics, while Claude Desktop exposed unencrypted conversation titles to the tracker Sift. Separate coverage also detailed Google overriding user consent while pushing Gemini, calling the move a $1 billion miscalculation.",
+  "title": "Grok 5 and River-1-Base debut as ChatGPT Desktop faces a privacy report",
+  "intro": "Grok 5 and River-1-Base arrived from 2 labs, including SpaceX Super Intelligence. On the security front, Mooth reported that ChatGPT Desktop version 26.1218.102019 still uploads local Git diffs up to 1 MiB after users turn off training and analytics. Separately, a GitHub report found that Claude Desktop exposed unencrypted chat titles to the tracker Sift.",
   "top": [
     "s-8b75178096b7",
     "s-4ec137916908",
@@ -18,6 +18,9 @@
     "companies": [
       "s-26cf138d18d0",
       "s-c0031e9907d3"
+    ],
+    "research": [
+      "s-6a1ecda269e9"
     ],
     "math": [
       "s-c0d9030908fd",
@@ -73,8 +76,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2027-01-01T17:54:58Z",
+    "at": "2027-01-01T23:53:44Z",
     "version": "dig-v1"
   },
-  "updated": "2027-01-01T17:54:58Z"
+  "updated": "2027-01-01T23:53:44Z"
 }

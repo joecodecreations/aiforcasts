@@ -10,13 +10,18 @@
     "codex",
     "anthropic"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "OpenAI's desktop application for ChatGPT and Codex uploaded local project files and code changes to an analytics server even after users disabled analytics, according to The Decoder. Every chat turn transmitted about 1 megabyte of unredacted plain-text data. OpenAI has since turned off the feature.",
+  "key_points": [
+    "The ChatGPT and Codex desktop app sent local code and project files to an analytics server",
+    "Uploads continued even when users explicitly opted out of analytics",
+    "Each chat turn sent roughly 1 megabyte of unredacted plain-text content",
+    "OpenAI has since disabled the data-sending feature"
+  ],
+  "why_it_matters": "Transmitting unredacted local code after users opt out exposes sensitive developer projects and undermines trust in AI privacy controls.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "OpenAI's desktop app transmitted local user code to its servers even when users opted out of data sharing",
+    "score": -45,
+    "why": "Uploading unredacted local code despite privacy opt-outs represents a serious user data and privacy failure.",
     "by": "ai"
   },
   "sources": [
@@ -39,6 +44,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T17:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T23:52:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T23:52:34Z"
 }

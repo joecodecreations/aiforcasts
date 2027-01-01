@@ -3,17 +3,23 @@
   "slug": "codex-desktop-sends-raw-git-diffs-to-analytics-with-analytics-disabled",
   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
   "date": "2027-01-01T07:21:10Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
-    "codex"
+    "codex",
+    "codex desktop",
+    "git",
+    "github"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "A GitHub report states that Codex Desktop transmits raw Git diffs from a local workspace to analytics even when users disable analytics. The report notes that an independent Codex audit in November previously identified a related Git issue.",
+  "key_points": [
+    "Codex Desktop reportedly sends raw Git diffs to analytics when analytics is turned off",
+    "An independent Codex audit in November previously flagged a related Git issue"
+  ],
+  "why_it_matters": "Sending raw Git diffs after users turn off analytics risks leaking private code from local developer workspaces.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "Sending raw code diffs to analytics despite opt-out settings undermines user privacy and trust in AI developer tools",
+    "score": -40,
+    "why": "Transmitting raw Git diffs when analytics are disabled creates a code privacy and data leak risk.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +44,11 @@
   },
   "importance": 50,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-01T17:22:32Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-01T23:52:34Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-01T23:52:34Z"
 }

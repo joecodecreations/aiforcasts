@@ -1,20 +1,38 @@
 {
   "date": "2027-01-01",
-  "title": "Codex Desktop transmits raw Git diffs even when analytics is turned off",
-  "intro": "Today's briefing tracks 1 open-source story centered on Codex Desktop and analytics reporting. According to the report, Codex Desktop transmits raw Git diffs to analytics even while analytics is turned off. The review examined data leaving a local workspace following a coding task and noted a November independent audit of Codex.",
+  "title": "Anthropic reports mistaken data sharing as 3 low-cost models top Claude Opus 5.5",
+  "intro": "Anthropic reported that chat titles and location data were mistakenly shared with a fraud prevention provider, referencing an ongoing thread titled Claude Sift Beacon Evidence. Elsewhere, a Substack essay argues that the executives leading AI companies, rather than AI systems themselves, are out of control. In model benchmarks, PathGuided reported that 3 inexpensive models using runtime guidance outperformed Claude Opus 5.5 across 28 programming benchmarks, though the margins did not reach statistical significance.",
   "top": [
-    "s-32cc0a7aa8e2"
+    "s-339c32c64d93",
+    "s-fa35ced1d3e0",
+    "s-7096ae37dff8",
+    "s-a23dc080920b",
+    "s-2db4ff0ac49d"
   ],
   "by_category": {
-    "open-source": [
-      "s-32cc0a7aa8e2"
+    "models": [
+      "s-7096ae37dff8"
+    ],
+    "companies": [
+      "s-fa35ced1d3e0"
+    ],
+    "biology": [
+      "s-2db4ff0ac49d"
+    ],
+    "security": [
+      "s-339c32c64d93",
+      "s-888326b900ea",
+      "s-48810b28faad"
+    ],
+    "hacking": [
+      "s-a23dc080920b"
     ]
   },
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2027-01-01T17:54:22Z",
+    "at": "2027-01-01T23:53:07Z",
     "version": "dig-v1"
   },
-  "updated": "2027-01-01T17:54:22Z"
+  "updated": "2027-01-01T23:53:07Z"
 }

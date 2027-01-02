@@ -1,22 +1,26 @@
 {
   "id": "s-4cb40bcf84a4",
   "slug": "gemini-4-neon-is-in-a-sustained-nerf",
-  "title": "Gemini 4 Neon is in a sustained nerf",
+  "title": "NerfCheck reports sustained quality drop for Gemini 4 Neon",
   "date": "2027-01-02T01:39:18Z",
   "category": "models",
   "tags": [
-    "gemini-4",
+    "gemini 4 neon",
     "gemini",
+    "nerfcheck",
     "claude",
     "chatgpt"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to NerfCheck, Gemini 4 Neon is experiencing a sustained performance decline. NerfCheck is a community-run tracker that monitors Claude, ChatGPT, and Gemini in real time using crowd consensus, false refusal rates, usage limit consumption, degraded output quality, and official provider status.",
+  "key_points": [
+    "NerfCheck flags Gemini 4 Neon as undergoing a sustained performance drop",
+    "The tracker evaluates models using crowd consensus, false refusals, usage limits, and output quality"
+  ],
+  "why_it_matters": "Sustained degradation in a major model affects developers and users who rely on consistent output quality and predictable usage limits.",
   "outlook": {
     "side": "bad",
-    "score": -20,
-    "why": "Reports indicate a sustained degradation in Gemini 4 Neon's performance, reducing utility for users",
+    "score": -15,
+    "why": "Reported drops in model quality and higher false refusals reduce reliability for everyday users.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +45,11 @@
   },
   "importance": 29,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-02T11:22:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-02T17:52:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T17:52:52Z"
 }

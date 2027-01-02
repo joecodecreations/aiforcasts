@@ -1,19 +1,24 @@
 {
   "id": "s-51ae959e4bf7",
   "slug": "grok-tou-claims-irrevocable-right-to-use-reproduce-and-redistribute",
-  "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+  "title": "Grok terms of use claim irrevocable rights to user work",
   "date": "2027-01-01T21:44:14Z",
-  "category": "models",
+  "category": "legal",
   "tags": [
-    "grok"
+    "grok",
+    "spacexsi",
+    "spacex super intelligence"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "According to a SpaceX Super Intelligence headline, the terms of use for Grok assert an irrevocable right to use, copy, and redistribute user content. SpaceXSI develops the AI chatbot, which offers reasoning features, live search, voice conversations, and tools for creating images and videos.",
+  "key_points": [
+    "Grok terms of use reportedly claim irrevocable rights to reuse and redistribute user work",
+    "SpaceXSI builds Grok with reasoning, live search, voice, image, and video capabilities"
+  ],
+  "why_it_matters": "Broad content licensing terms can deter individuals and businesses from sharing proprietary or creative work with an AI assistant.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Terms of use assert broad, irrevocable rights to use, reproduce, and redistribute user-created work",
+    "score": -15,
+    "why": "Broad irrevocable rights over user submissions reduce user control over their own work",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 37,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-02T11:22:16Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-02T17:52:52Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T17:52:52Z"
 }

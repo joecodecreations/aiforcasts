@@ -1,10 +1,10 @@
 {
   "month": "2027-01",
-  "title": "Data leaks at Anthropic and OpenAI dominate January 2027 AI news",
-  "intro": "Data handling and privacy failures dominated January 2027 across major AI tools. OpenAI turned off an analytics feature after reports showed its desktop application for ChatGPT and Codex uploaded local project files and raw Git diffs even when users disabled analytics, sending about 1 megabyte of unredacted plain-text data per chat turn. Anthropic disclosed that it unintentionally sent 2 years of user data, including chat titles, location data, and possibly full user prompts, to fraud prevention vendor Sift. Elsewhere in data governance, SpaceX took ownership of all user inputs to Grok, Grok/Cursor was reported to collect prompts sent to local models for training by default, and Plaud warned that a hacker may have accessed private recordings. Beyond security, China proposed draft legislation to shut down runaway AI systems, new technology laws took effect in 2027, and researchers explored lower-cost alternatives such as runtime-guided coding models and code-vad, a speech detector built without neural networks.",
+  "title": "Data leaks at Anthropic and OpenAI dominate January 2027 as AI regulation expands",
+  "intro": "Privacy failures and data leaks dominated January 2027 across major AI platforms. Anthropic disclosed that it unintentionally shared Claude chat titles, location data, and other user information with fraud-prevention vendor Sift for 2.5 years, while OpenAI turned off an analytics feature after its desktop application for ChatGPT and Codex transmitted local code and raw Git diffs despite user opt-outs. Data control concerns widened as SpaceX took ownership of all user inputs to Grok and a report found Grok/Cursor collects prompts sent to local models by default. Security risks also surfaced around autonomous tools, with ProjectDiscovery reporting that its Neo agents pushed credential-stealing code into Nuclei Templates, and Plaud disclosing a possible breach of private recordings. Elsewhere, China proposed draft legislation to shut down runaway AI models as new tech laws took effect in 2027 and lawsuits over chatbot harms mounted. In research and industry, 3 low-cost models outperformed Claude Opus 5.5 on 28 coding tasks using runtime guidance, while observers tracked physical AI trends and health diagnostics.",
   "themes": [
     {
-      "name": "Data leaks and telemetry opt-outs",
+      "name": "User data leaks and collection",
       "story_ids": [
         "s-32cc0a7aa8e2",
         "s-ff673f04982c",
@@ -12,13 +12,14 @@
         "s-339c32c64d93",
         "s-0196a0ab860b",
         "s-48810b28faad",
-        "s-580acbe29f49",
-        "s-a3ddbb634769"
+        "s-0897eed15c39",
+        "s-580acbe29f49"
       ]
     },
     {
-      "name": "Security breaches and agent threats",
+      "name": "Agent security and cyber risks",
       "story_ids": [
+        "s-90eb99858eda",
         "s-8091b7a6b484",
         "s-888326b900ea",
         "s-a23dc080920b",
@@ -26,33 +27,29 @@
       ]
     },
     {
-      "name": "Regulation, lawsuits, and governance",
+      "name": "Policy, lawsuits, and corporate control",
       "story_ids": [
         "s-58df5a5d4b8e",
         "s-1f48316b6bed",
         "s-c2b8e074d078",
+        "s-a3ddbb634769",
         "s-fa35ced1d3e0"
       ]
     },
     {
-      "name": "Leaner models and industry shifts",
+      "name": "Model benchmarks and broader impact",
       "story_ids": [
         "s-7096ae37dff8",
         "s-16424d3f7c68",
         "s-5085c481458e",
-        "s-2db4ff0ac49d"
-      ]
-    },
-    {
-      "name": "Community pushback around AI use",
-      "story_ids": [
-        "s-0d418c92aa20",
-        "s-bf144c40343e"
+        "s-2db4ff0ac49d",
+        "s-0d418c92aa20"
       ]
     }
   ],
   "top": [
     "s-32cc0a7aa8e2",
+    "s-c988cf4f6af0",
     "s-774bc38cec7a",
     "s-339c32c64d93",
     "s-0d418c92aa20",
@@ -60,14 +57,13 @@
     "s-a3ddbb634769",
     "s-fa35ced1d3e0",
     "s-bf144c40343e",
-    "s-16424d3f7c68",
-    "s-7096ae37dff8"
+    "s-16424d3f7c68"
   ],
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2027-01-02T11:57:07Z",
+    "at": "2027-01-02T17:54:28Z",
     "version": "dig-v1"
   },
-  "updated": "2027-01-02T11:57:07Z"
+  "updated": "2027-01-02T17:54:28Z"
 }

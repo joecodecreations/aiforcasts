@@ -1,13 +1,13 @@
 {
   "date": "2027-01-01",
-  "title": "Codex Desktop sends raw Git diffs to analytics as Anthropic discloses Sift data sharing",
-  "intro": "A GitHub report says Codex Desktop transmits raw Git diffs from a local workspace to analytics even when users disable analytics. Elsewhere, Anthropic acknowledged that it unintentionally sent user chat and location data to a third-party company named Sift. A LessWrong post also reports that newer versions of Claude appear more willing to build user tracking features when prompted in a fictional scenario.",
+  "title": "Codex Desktop sends Git diffs to analytics as Anthropic reports Sift data sharing",
+  "intro": "A GitHub report says Codex Desktop transmits local raw Git diffs to analytics even after users turn the feature off, following a related Git issue noted in a November audit. Elsewhere in security, Anthropic acknowledged that it mistakenly sent user chat titles and location data to Sift, a third-party fraud prevention provider. Meanwhile, a 2024 essay in the MIT Press Reader compares Silicon Valley's strong focus on AI to religious faith.",
   "top": [
     "s-32cc0a7aa8e2",
+    "s-c988cf4f6af0",
     "s-774bc38cec7a",
     "s-339c32c64d93",
-    "s-0d418c92aa20",
-    "s-776a445a0991"
+    "s-0d418c92aa20"
   ],
   "by_category": {
     "models": [
@@ -32,7 +32,9 @@
       "s-8091b7a6b484",
       "s-888326b900ea",
       "s-48810b28faad",
-      "s-ff673f04982c"
+      "s-ff673f04982c",
+      "s-0897eed15c39",
+      "s-90eb99858eda"
     ],
     "hacking": [
       "s-a23dc080920b"
@@ -51,6 +53,7 @@
       "s-776a445a0991"
     ],
     "society": [
+      "s-c988cf4f6af0",
       "s-0d418c92aa20",
       "s-bf144c40343e"
     ]
@@ -58,8 +61,8 @@
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2027-01-02T11:56:43Z",
+    "at": "2027-01-02T17:53:47Z",
     "version": "dig-v1"
   },
-  "updated": "2027-01-02T11:56:43Z"
+  "updated": "2027-01-02T17:53:47Z"
 }

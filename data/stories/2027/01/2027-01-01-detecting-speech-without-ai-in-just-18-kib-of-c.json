@@ -1,17 +1,26 @@
 {
   "id": "s-16424d3f7c68",
   "slug": "detecting-speech-without-ai-in-just-18-kib-of-c",
-  "title": "Detecting speech without AI in just 18 KiB of C",
+  "title": "Detecting speech without AI in 18 KiB of C",
   "date": "2027-01-01T20:54:03Z",
   "category": "research",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "tags": [
+    "code-vad",
+    "silero v5",
+    "onnx",
+    "arxiv"
+  ],
+  "summary": "Researchers published an arXiv paper introducing code-vad, a 16 kHz streaming voice activity detector written in 18 KiB of C without neural networks or external runtimes. Unlike black-box machine learning detectors, the tool is fully inspectable and uses its transparent design to illustrate how streaming speech detection operates. According to the authors, code-vad matches top-tier accuracy while requiring less than 1% of the ONNX weight footprint of Silero v5.",
+  "key_points": [
+    "The code-vad system detects 16 kHz conversational speech in 18 KiB of C without neural networks",
+    "Its footprint is under 1% of the ONNX weights used by Silero v5 while maintaining comparable accuracy",
+    "Pure-code construction removes external runtime dependencies and allows developers to audit every detection decision"
+  ],
+  "why_it_matters": "Lightweight, auditable C code gives developers a transparent alternative to neural voice detectors for resource-constrained audio applications.",
   "outlook": {
     "side": "good",
-    "score": 20,
-    "why": "Lightweight non-AI speech detection reduces compute requirements and broadens accessible edge software",
+    "score": 15,
+    "why": "Smaller, inspectable audio software reduces reliance on opaque models and heavy runtimes.",
     "by": "ai"
   },
   "sources": [
@@ -32,6 +41,11 @@
   },
   "importance": 31,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-01T23:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-02T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T11:52:56Z"
 }

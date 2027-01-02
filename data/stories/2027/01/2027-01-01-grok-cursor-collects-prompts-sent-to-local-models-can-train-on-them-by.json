@@ -1,20 +1,23 @@
 {
   "id": "s-580acbe29f49",
   "slug": "grok-cursor-collects-prompts-sent-to-local-models-can-train-on-them-by",
-  "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+  "title": "Grok/Cursor collects prompts sent to local models and can train on them by default",
   "date": "2027-01-01T15:59:54Z",
-  "category": "open-source",
+  "category": "security",
   "tags": [
     "grok",
     "cursor"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Grok/Cursor collects prompts that users send to local AI models and can use those prompts for training by default, according to awfulaitools.com. The report highlights data collection occurring even when developers run models locally.",
+  "key_points": [
+    "Grok/Cursor collects prompts sent to local models, according to awfulaitools.com",
+    "The collected prompts can be used for model training by default"
+  ],
+  "why_it_matters": "Collecting and training on prompts meant for local models undermines the privacy expectations of developers using local AI setups.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Collecting and training by default on prompts sent to local models undermines user privacy",
+    "score": -40,
+    "why": "Default collection and training on local model prompts erodes developer privacy and data control.",
     "by": "ai"
   },
   "sources": [
@@ -35,6 +38,11 @@
   },
   "importance": 26,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-01T23:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-02T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T11:52:56Z"
 }

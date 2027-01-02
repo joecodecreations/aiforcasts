@@ -3,17 +3,21 @@
   "slug": "spacex-takes-ownership-of-all-inputs-to-grok",
   "title": "SpaceX takes ownership of all inputs to Grok",
   "date": "2027-01-01T17:37:41Z",
-  "category": "models",
+  "category": "companies",
   "tags": [
-    "grok"
+    "spacex",
+    "grok",
+    "x"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "SpaceX has taken ownership of all user inputs submitted to Grok, according to a post on X. The move places prompts and data entered into the AI system under SpaceX's control.",
+  "key_points": [
+    "SpaceX now owns all inputs submitted to Grok, according to a post on X"
+  ],
+  "why_it_matters": "Corporate ownership of user prompts raises privacy and intellectual property concerns for people and businesses using Grok.",
   "outlook": {
     "side": "bad",
-    "score": -45,
-    "why": "Corporate claim of ownership over all user prompts concentrates power and erodes user data rights",
+    "score": -30,
+    "why": "Broad corporate ownership of user inputs reduces privacy and concentrates data control.",
     "by": "ai"
   },
   "sources": [
@@ -34,6 +38,11 @@
   },
   "importance": 40,
   "origin": "hn",
-  "ai": null,
-  "updated": "2027-01-01T23:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-02T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T11:52:56Z"
 }

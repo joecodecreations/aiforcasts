@@ -1,17 +1,22 @@
 {
   "id": "s-8091b7a6b484",
   "slug": "plaud-says-a-hacker-may-have-accessed-your-private-recordings-and",
-  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "title": "Plaud says a hacker may have accessed private recordings and conversations",
   "date": "2027-01-01T21:08:31Z",
-  "category": "hacking",
-  "tags": [],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "category": "security",
+  "tags": [
+    "plaud"
+  ],
+  "summary": "Plaud has disclosed that a hacker may have gained access to users' private recordings and conversations, according to The Verge. The company has not stated how many customers were impacted by the breach.",
+  "key_points": [
+    "Plaud reported a potential breach involving users' private recordings and conversations",
+    "The company did not disclose the number of affected users"
+  ],
+  "why_it_matters": "Unauthorized access to private audio recordings exposes sensitive personal and business conversations for users of AI recording devices.",
   "outlook": {
     "side": "bad",
-    "score": -60,
-    "why": "Breach of AI recording device exposes private user conversations to unauthorized access",
+    "score": -45,
+    "why": "A breach exposing private user recordings highlights data security and privacy risks in AI hardware.",
     "by": "ai"
   },
   "sources": [
@@ -38,6 +43,11 @@
   },
   "importance": 16,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T23:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-02T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T11:52:56Z"
 }

@@ -1,67 +1,73 @@
 {
   "month": "2027-01",
-  "title": "Data leaks at OpenAI and Anthropic lead January 2027 as new laws take effect",
-  "intro": "Privacy and security disclosures dominated January 2027 after both OpenAI and Anthropic reported unintended data sharing. Reports showed that OpenAI's desktop app for ChatGPT and Codex transmitted raw Git diffs and about 1 megabyte of unredacted plain-text local code per chat turn even when users disabled analytics, before OpenAI turned off the feature. Anthropic disclosed that it mistakenly sent 2 years of user data, including chat titles, location data, page URLs, project and artifact titles, and possibly full prompts or search terms, to fraud detection vendor Sift. In model benchmarks, 3 low-cost models using runtime guidance outperformed Claude Opus 5.5 across 28 coding tasks, lifting average completion by 18.5 percentage points without reaching statistical significance. Elsewhere, new technology laws took effect in 2027, China proposed draft legislation to shut down runaway AI systems, and reports highlighted dozens of 2026 chatbot lawsuits, AI-run ransomware, physical AI slowdown signs, and 2027 health diagnostics outlooks.",
+  "title": "Data leaks at Anthropic and OpenAI dominate January 2027 AI news",
+  "intro": "Data handling and privacy failures dominated January 2027 across major AI tools. OpenAI turned off an analytics feature after reports showed its desktop application for ChatGPT and Codex uploaded local project files and raw Git diffs even when users disabled analytics, sending about 1 megabyte of unredacted plain-text data per chat turn. Anthropic disclosed that it unintentionally sent 2 years of user data, including chat titles, location data, and possibly full user prompts, to fraud prevention vendor Sift. Elsewhere in data governance, SpaceX took ownership of all user inputs to Grok, Grok/Cursor was reported to collect prompts sent to local models for training by default, and Plaud warned that a hacker may have accessed private recordings. Beyond security, China proposed draft legislation to shut down runaway AI systems, new technology laws took effect in 2027, and researchers explored lower-cost alternatives such as runtime-guided coding models and code-vad, a speech detector built without neural networks.",
   "themes": [
     {
-      "name": "Data leaks at Anthropic and OpenAI",
+      "name": "Data leaks and telemetry opt-outs",
       "story_ids": [
         "s-32cc0a7aa8e2",
+        "s-ff673f04982c",
+        "s-774bc38cec7a",
         "s-339c32c64d93",
         "s-0196a0ab860b",
         "s-48810b28faad",
-        "s-ff673f04982c"
+        "s-580acbe29f49",
+        "s-a3ddbb634769"
       ]
     },
     {
-      "name": "Policy, lawsuits, and AI oversight",
+      "name": "Security breaches and agent threats",
       "story_ids": [
-        "s-c2b8e074d078",
-        "s-1f48316b6bed",
-        "s-58df5a5d4b8e"
-      ]
-    },
-    {
-      "name": "Security threats and AI hacking",
-      "story_ids": [
+        "s-8091b7a6b484",
+        "s-888326b900ea",
         "s-a23dc080920b",
-        "s-888326b900ea"
+        "s-776a445a0991"
       ]
     },
     {
-      "name": "Industry criticism and shifting expectations",
+      "name": "Regulation, lawsuits, and governance",
       "story_ids": [
-        "s-c988cf4f6af0",
-        "s-0d418c92aa20",
+        "s-58df5a5d4b8e",
+        "s-1f48316b6bed",
+        "s-c2b8e074d078",
         "s-fa35ced1d3e0"
       ]
     },
     {
-      "name": "Models, robotics, and health outlooks",
+      "name": "Leaner models and industry shifts",
       "story_ids": [
         "s-7096ae37dff8",
-        "s-2db4ff0ac49d",
-        "s-5085c481458e"
+        "s-16424d3f7c68",
+        "s-5085c481458e",
+        "s-2db4ff0ac49d"
+      ]
+    },
+    {
+      "name": "Community pushback around AI use",
+      "story_ids": [
+        "s-0d418c92aa20",
+        "s-bf144c40343e"
       ]
     }
   ],
   "top": [
     "s-32cc0a7aa8e2",
-    "s-c988cf4f6af0",
+    "s-774bc38cec7a",
     "s-339c32c64d93",
     "s-0d418c92aa20",
+    "s-776a445a0991",
+    "s-a3ddbb634769",
     "s-fa35ced1d3e0",
-    "s-7096ae37dff8",
-    "s-0196a0ab860b",
-    "s-a23dc080920b",
-    "s-2db4ff0ac49d",
-    "s-c2b8e074d078"
+    "s-bf144c40343e",
+    "s-16424d3f7c68",
+    "s-7096ae37dff8"
   ],
   "ai": {
     "provider": "cli:agy",
     "model": "gemini-4-neon-low",
-    "at": "2027-01-01T23:54:09Z",
+    "at": "2027-01-02T11:57:07Z",
     "version": "dig-v1"
   },
-  "updated": "2027-01-01T23:54:09Z"
+  "updated": "2027-01-02T11:57:07Z"
 }

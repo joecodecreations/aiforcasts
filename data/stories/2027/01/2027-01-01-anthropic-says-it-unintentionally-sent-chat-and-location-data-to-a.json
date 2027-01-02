@@ -1,19 +1,23 @@
 {
   "id": "s-774bc38cec7a",
   "slug": "anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a",
-  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "title": "Anthropic says it unintentionally sent chat and location data to a third party",
   "date": "2027-01-01T16:56:47Z",
-  "category": "companies",
+  "category": "security",
   "tags": [
-    "anthropic"
+    "anthropic",
+    "sift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "Anthropic stated that it unintentionally transmitted user chat and location data to a third-party company named Sift, according to The Verge. The AI firm acknowledged that it should not have shared the information with Sift.",
+  "key_points": [
+    "Anthropic unintentionally sent user chat and location data to Sift",
+    "The company acknowledged it should not have shared the data with the third party"
+  ],
+  "why_it_matters": "Accidental transfers of chat logs and location records undermine user trust in how AI providers safeguard personal data.",
   "outlook": {
     "side": "bad",
-    "score": -50,
-    "why": "Unintended transmission of user chat and location data to a third party compromises privacy",
+    "score": -35,
+    "why": "Unintended sharing of chat and location data with third parties weakens user privacy.",
     "by": "ai"
   },
   "sources": [
@@ -40,6 +44,11 @@
   },
   "importance": 44,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T23:22:53Z"
+  "ai": {
+    "provider": "cli:agy",
+    "model": "gemini-4-neon-low",
+    "at": "2027-01-02T11:52:56Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T11:52:56Z"
 }

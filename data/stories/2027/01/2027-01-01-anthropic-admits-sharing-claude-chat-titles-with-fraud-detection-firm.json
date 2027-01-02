@@ -6,15 +6,20 @@
   "category": "security",
   "tags": [
     "anthropic",
-    "claude"
+    "claude",
+    "sift"
   ],
-  "summary": null,
-  "key_points": [],
-  "why_it_matters": null,
+  "summary": "The Hacker News reports that Anthropic shared the titles of Claude chats with Sift, which it calls a fraud-prevention vendor, for 2.5 years. Anthropic said the practice ran for more than two years and could expose the exact text of a prompt.",
+  "key_points": [
+    "Claude chat titles were sent to fraud vendor Sift",
+    "Anthropic puts the sharing at 2.5 years",
+    "Exact prompt text may have been exposed"
+  ],
+  "why_it_matters": "Claude users had chat titles shared with Sift for 2.5 years, with a risk that exact prompt text leaked.",
   "outlook": {
     "side": "bad",
-    "score": -55,
-    "why": "Undisclosed sharing of user chat titles with a third party for years erodes privacy",
+    "score": -45,
+    "why": "Claude chat titles, and possibly prompt text, were shared with Sift for years.",
     "by": "ai"
   },
   "sources": [
@@ -41,6 +46,11 @@
   },
   "importance": 12,
   "origin": "rss",
-  "ai": null,
-  "updated": "2027-01-01T23:22:53Z"
+  "ai": {
+    "provider": "cli:grok",
+    "model": "default",
+    "at": "2027-01-02T11:56:13Z",
+    "version": "summ-v1"
+  },
+  "updated": "2027-01-02T11:56:13Z"
 }
